@@ -1,0 +1,482 @@
+
+
+
+<!DOCTYPE html>
+<html lang=ko>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>한국사능력검정시험</title>
+<link rel="stylesheet" href="/css/common.css" />
+<style type="text/css">
+.tab_main{min-width:320px;max-width:100%;border-radius:7px;background:#ffffff;font-size:1.4em;font-weight:700;letter-spacing:-1px;word-spacing:-1px;}
+.tab_main input{display:none;}
+.tab_main label{display:inline-block;vertical-align:bottom;padding:11px 23px;color:#747474;border:thin solid #C2C2C2;border-left:hidden;border-bottom:1px solid #406B98;background:#FAFAFA;text-align:center;}
+.tab_main label:hover{color:#406B98;cursor:pointer;}
+.tab_main .checked + label{letter-spacing:-1px;word-spacing:-1px;padding:12px 23px;font-size:1.1em;color:#407DBB;background:#FFF;border:1px solid #406B98;border-top:2px solid #406B98;border-bottom:hidden;text-align:center;}
+</style>
+<script type="text/javascript" src="/js/jquery/jquery-1.11.1.min.js"></script>
+<script type="text/javascript" src="/js/jquery/jquery-ui-1.10.4.min.js"></script>
+<script type="text/javascript" src="/js/jquery/jquery.ui.datepicker-ko.js"></script>
+<script type="text/javascript" src="/js/jQuery.slide_v2.js"></script>
+<script type="text/javascript" src="/js/slider.script.js"></script>
+<script type="text/javascript" src="/js/flexslider.js"></script>
+<script type="text/javascript" src="/js/menu.js"></script>
+<script type="text/javascript">
+//새로고침(F5) 방지
+const status1="새로고침을 할 수 없습니다.";
+function noEvent(){
+	if ( event.keyCode == 116 ){
+		event.keyCode = 2;
+		//alert(status1);
+		return false;
+	}
+	else if ( event.ctrlKey && (event.keyCode == 78 || event.keyCode == 82) ){
+		//alert(status1);
+		return false;
+	}
+}
+document.onkeydown = noEvent;
+//우측 클릭 방지
+//const status2="Right click is not available.";
+const status2="오른쪽버튼을 이용할 수 없습니다.";
+function disableclick(event){
+	if ( event.button == 2 ){
+		//alert(status2);
+		return false;
+	}
+}
+//document.onmousedown = disableclick;
+//우클릭 방지
+document.oncontextmenu = function(e){
+//	alert("오른쪽버튼을 이용할 수 없습니다...");
+	return false;
+}
+//드래그 방지
+document.ondragstart = new Function('return false');
+//선택 방지
+document.onselectstart = new Function('return false');
+</script>
+</head>
+
+<body>
+<div class="skipNav">
+	<a href="#header_btn" id="header_btn">상단메뉴 바로가기 </a>
+	<a href="#container_btn" id="container_btn">본문 내용 바로가기 </a>
+	<a href="#footer_btn" id="footer_btn">하단 주소 바로가기 </a>
+</div>
+<div id="header">
+
+
+<script type="text/javascript">
+var mobileKeyWords = new Array('iPhone', 'iPod', 'BlackBerry', 'Android', 'Windows CE', 'LG', 'MOT', 'SAMSUNG', 'SonyEricsson');
+for (var word in mobileKeyWords){
+	if ( navigator.userAgent.match(mobileKeyWords[word]) != null ){
+		
+		location.href = "http://m.historyexam.go.kr";
+		break;
+	}
+}
+</script>
+<script type="text/javascript">
+$(document).ready(function(){
+	$('#searchKeyword2').focus();
+	$('#searchKeyword2').bind('keydown', function(e){
+		if ( e.keyCode == 13 ){// enter key
+			fn_goSearch2();
+			return false;
+		}
+	});
+});
+function fn_goSearch2(){
+	if ( $('#searchKeyword2').val() === "" ){
+		alert("검색어를 입력하세요.");
+		$('#searchKeyword2').focus();
+		return;
+	}
+	//NetFunnel Action
+	NetFunnel_Action({action_id:'etcService'}, function(ev,ret){
+		$('#searchFrm').attr('action', '/pst/searchList.do?netfunnel_key=' + ret.data.key);// 암호화된 넷퍼넬 키
+		$('#searchFrm').submit();
+	});
+}
+
+function gnbShow(){
+	$('#gnb .close').show();
+	$('.depth02').slideDown();	
+}
+function gnbClose(){
+	$('.depth02').stop().slideUp();
+	$('#gnb .close').hide();
+};
+
+</script>
+<div id="wrapper">
+	<div class="wrap">
+		<div class="top_menu">
+			
+			
+			<a href="/user/userLgin.do">로그인</a>
+			<a href="javascript:void(0);" onclick="fnNetFunnelAction('/user/userEntAgreeBefore.do', 'mbrService')">회원가입</a>
+			
+			
+			<a href="javascript:void(0);" onclick="fnNetFunnelAction('/etcPageLink.do?link=siteMap', 'etcService')">사이트맵</a>
+			<div>
+				<form id="searchFrm" name="searchFrm" method="post" action="/pst/searchList.do">
+					<input type="hidden" name="searchCondition" value="titleCntn" />
+					<div class="se_left">
+						<label class="blind" for="searchKeyword2">검색 입력창</label>
+						<input type="text" name="searchKeyword2" id="searchKeyword2" />
+					</div>
+					<div class="se_right"><a href="javascript:void(0)" onclick="fn_goSearch2();"><img src="/images/common/main_14.jpg" alt="검색" /></a></div>
+				</form>
+			</div>
+		</div>
+		<div class="clear"></div>
+		<div class="logo"><a href="/"><img src="/images/common/main_17.jpg" alt='국사편찬위원회 한국사능력검정시험' /></a></div>
+		<div id="gnb">
+			<ul class="list">
+				<li>
+					<a href="javascript:void(0);" onfocus="gnbShow()">시험 안내</a>
+					<div class="depth02">
+						<div class="depth02_bottom">
+							<ul>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pageLink.do?link=examInfo', 'examInfo')">시험 소개</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pageLink.do?link=apyexmInfo', 'examInfo')">응시 안내</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pageLink.do?link=sclpstRegltn', 'examInfo')">응시 규정</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pageLink.do?link=examArea', 'examInfo')">시험장 현황</a></li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="li_left">
+					<a href="javascript:void(0);" onfocus="gnbShow()">원서 접수</a>
+					<div class="depth02">
+						<div class="depth02_bottom">
+							<ul>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/exam/apply.do', 'step01')">원서 접수 신청</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/exam/confirm.do', 'confirm')">원서 접수 확인</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/exam/print.do', 'print')">수험표 출력</a></li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="li_left">
+					<a href="javascript:void(0);" onfocus="gnbShow()">문제 관리</a>
+					<div class="depth02">
+						<div class="depth02_bottom">
+							<ul>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=dat', 'bbsDat')">시험 자료실</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/req/pst/list.do', 'reqPst')">문항 이의 신청</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/answer/list.do', 'answer')">정답 보기</a></li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="li_left">
+					<a href="javascript:void(0);" onfocus="gnbShow()">알림마당</a>
+					<div class="depth02">
+						<div class="depth02_bottom">
+							<ul>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=noti', 'bbsNoti')">공지사항</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=faq', 'bbsFaq')">자주하는 질문</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=pat', 'bbsPat')">각종 서식</a></li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="li_left" id="li_long">
+					<a href="javascript:void(0);" onfocus="gnbShow()">나의 시험 정보</a>
+					<div class="depth02">
+						<div class="depth02_bottom">
+							<ul>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/info/examlist.do', 'examList')">나의 접수 정보</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/info/examresult.do', 'examResult')">나의 응시 결과</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/info/issuelist.do', 'issueList')">발급 내역 조회</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/userModify.do', 'userModify')">회원 정보 수정</a></li>
+								<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/mypage/info/renameReq.do', 'renameReq')" onblur="gnbClose()">개명신청 및 내역</a></li>
+							</ul>
+						</div>
+					</div>
+				</li>
+			</ul>
+			<a href="javascript:;" class="close"><img src="/images/common/closed.png" alt="메뉴닫기" /></a>
+		</div>
+	</div>
+</div></div>
+<!-- 컨텐츠 메인 -->
+<div id="sub_content">
+	
+
+<div class="left_sider">
+	<div class="left_gnb">
+		<div class="left_tit">알림마당</div>
+		<ul>
+			<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=noti', 'bbsNoti')" class="mouse_on">공지사항</a></li>
+			<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=faq', 'bbsFaq')">자주하는 질문</a></li>
+			<li><a href="javascript:void(0);" onclick="fnNetFunnelAction('/pst/list.do?bbs=pat', 'bbsPat')">각종 서식</a></li>
+		</ul>
+	</div>
+</div>
+	
+
+
+
+
+
+
+
+<script language="javascript">
+	
+	function fn_goList(){
+		//NetFunnel Action
+		NetFunnel_Action({action_id:'bbsNoti'}, function(ev,ret){
+			document.frm.action = "/pst/list.do?bbs=noti";
+			document.frm.submit();	
+		});
+	}
+
+</script>
+
+<div class="right_sider">
+	<div class="sub_location notice_bg">
+		<div>HOME &gt; 알림마당 &gt;  <strong>공지사항</strong></div>
+		<p class="clear"></p>
+		<h1>공지사항</h1>
+	</div>
+	<div class="clear"></div>
+	<div class="right_contents">
+		<form name="frm" id="frm" method="post" action="">
+		<input name="pageIndex" type="hidden" value="1"/>
+		<input name="searchCondition" type="hidden" value=""/>
+		<input name="searchKeyword" type="hidden" value=""/>
+			<table cellpadding="0" cellspacing="0" border="0" summary="제목, 작성자, 등록일, 첨부파일, 내용 정보를 확인할 수 있는 공지사항 상세" class="material">
+			<caption>공지사항 상세 표</caption>
+			<colgroup>
+				<col width="20%" />
+				<col width="80%" />
+			</colgroup>
+			<tbody>
+			<tr>
+				<th class="border_left" scope="row">제목</th>
+				<td class="text_left1 color1"><2027년도 한국사능력검정시험 시행 일정></td>
+			</tr>
+			<tr>
+				<th class="border_left" scope="row">작성자</th>
+				<td class="text_left1">관리자</td>
+			</tr>
+			<tr>
+				<th class="border_left" scope="row">등록일</th>
+				<td class="text_left1">2026-11-03</td>
+			</tr>
+			<tr>
+				<th class="border_left" scope="row">첨부파일</th>
+				<td class="text_left1">
+					
+						
+					
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+<!--
+    function fn_egov_downFile(atch_file_id){
+        window.open("/atchFile/FileDown.do?atch_file_id="+atch_file_id+"");
+    }   
+    
+    function fn_egov_deleteFile(atch_file_id) {
+    	if(confirm('게시물을 저장하지않아도 삭제처리 됩니다.\n삭제하시겠습니까?')){
+	        forms = document.getElementsByTagName("form");
+	
+	        for (var i = 0; i < forms.length; i++) {
+	            if (typeof(forms[i].atch_file_id) != "undefined" &&
+	                    typeof(forms[i].fileListCnt) != "undefined") {
+	                form = forms[i];
+	            }
+	        }
+	        //form = document.forms[0];
+	        form.atch_file_id.value = atch_file_id;
+	        form.action = "/atchFile/delete.do";
+	        form.submit();
+    	}
+    }
+    
+    function fn_egov_check_file(flag) {
+        if (flag=="Y") {
+            document.getElementById('file_upload_posbl').style.display = "block";
+            document.getElementById('file_upload_imposbl').style.display = "none";          
+        } else {
+            document.getElementById('file_upload_posbl').style.display = "none";
+            document.getElementById('file_upload_imposbl').style.display = "block";
+        }
+    }
+//-->
+function fnFileDownload(_atchFileId){
+	//NetFunnel Action
+	NetFunnel_Action({action_id:'filedown'}, function(ev,ret){
+		window.open('/atchFile/FileDown.do?atch_file_id=' + _atchFileId, '_blank');
+	});
+}
+</script>
+<input type="hidden" name="atch_file_id">
+<input type="hidden" name="fileListCnt" value="0">
+
+
+
+				</td>
+			</tr>
+			<tr>
+				<th class="border_left" scope="row">내용</th>
+				<td class="text_left1"><div align="" style=""><div align="" style=""><div align="" style=""><div align=""><p class="0" align="center" style="text-align: center; line-height: 21px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 15pt;">&lt;2027</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 15pt;">년도 한국사능력검정시험 시행 일정</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 15pt;">&gt;</span></p><p class="0" style="line-height: 35px; font-weight: bold; font-size: 15pt;">&nbsp;<o:p></o:p></p><div id="hwpEditorBoardContent" class="hwp_editor_board_content" data-hjsonver="1.0" data-jsonlen="57045"></div><table style="text-align: center; border-collapse: collapse; table-layout: fixed; border-width: initial; border-style: none; border-color: initial;"><tbody><tr><td colspan="2" valign="middle" style="width: 82.72pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt 1.7pt 0.28pt medium; border-style: solid solid solid none; border-color: rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0) currentcolor; background: rgb(163, 215, 221);"><p class="0" align="center" style="word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">구분</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(163, 215, 221);"><p class="1" align="center" style="line-height: 19.2px; vertical-align: baseline;"><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">제</span><span lang="EN-US" style="letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">82</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">회</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt 0.28pt 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(163, 215, 221);"><p class="1" align="center" style="line-height: 19.2px; vertical-align: baseline;"><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">제</span><span lang="EN-US" style="letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">83</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">회</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt 0.28pt 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(163, 215, 221);"><p class="1" align="center" style="line-height: 19.2px; vertical-align: baseline;"><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">제</span><span lang="EN-US" style="letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">84</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">회</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt 0.28pt 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(163, 215, 221);"><p class="1" align="center" style="line-height: 19.2px; vertical-align: baseline;"><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">제</span><span lang="EN-US" style="letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">85</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">회</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 1.7pt medium 0.28pt 0.28pt; border-style: solid none solid solid; border-color: rgb(0, 0, 0) currentcolor rgb(0, 0, 0) rgb(0, 0, 0); background: rgb(163, 215, 221);"><p class="1" align="center" style="line-height: 19.2px; vertical-align: baseline;"><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">제</span><span lang="EN-US" style="letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">86</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0.8pt; font-weight: bold; font-size: 12pt;">회</span></p></td></tr><tr><td colspan="2" valign="middle" style="width: 82.72pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt 1.7pt 0.28pt medium; border-style: solid solid solid none; border-color: rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0) currentcolor; background: rgb(255, 255, 186);"><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">시험일</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(255, 255, 186);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">2.13.(</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">토</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">)</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(255, 255, 186);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">5.23.(일</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">)</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(255, 255, 186);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">8.7.(</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">토</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">)</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(255, 255, 186);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">10.16.(</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">토</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">)</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt medium 0.28pt 0.28pt; border-style: solid none solid solid; border-color: rgb(0, 0, 0) currentcolor rgb(0, 0, 0) rgb(0, 0, 0); background: rgb(255, 255, 186);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">11.27.(</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">토</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">)</span></p></td></tr><tr><td colspan="2" valign="middle" style="width: 82.72pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt 1.7pt 0.28pt medium; border-style: solid solid solid none; border-color: rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0) currentcolor; background: rgb(231, 244, 246);"><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">시험 종류</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 16px; font-weight: 700;">심화</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">기본</span><span lang="EN-US" style="letter-spacing: 0pt; font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">/</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">심화</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">기본</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 0pt; font-weight: bold; font-size: 12pt;">/</span><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">심화</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">심화</span></p></td><td valign="middle" style="width: 77.22pt; height: 26.12pt; padding: 1.41pt; border-width: 0.28pt medium 0.28pt 0.28pt; border-style: solid none solid solid; border-color: rgb(0, 0, 0) currentcolor rgb(0, 0, 0) rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 12px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">심화</span></p></td></tr><tr><td rowspan="2" valign="middle" style="width: 32.87pt; height: 117.96pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 1.7pt medium; border-style: solid solid solid none; border-color: rgb(0, 0, 0) rgb(0, 0, 0) rgb(0, 0, 0) currentcolor; background: rgb(231, 244, 246);"><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">원</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">서</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">접</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-weight: bold; font-size: 12pt;">수</span></p></td><td valign="middle" style="width: 49.85pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 1.7pt 0.28pt 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(231, 244, 246);"><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 12pt;">정기</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 12pt;">접수</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">1.12.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">1.19.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">4.20.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">4.27.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">7.6.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">7.13.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">9.6.(월</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">9.13.(월</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt medium 0.28pt 0.28pt; border-style: solid none solid solid; border-color: rgb(0, 0, 0) currentcolor rgb(0, 0, 0) rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">11.2.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">11.9.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td></tr><tr><td valign="middle" style="width: 49.85pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 1.7pt 1.7pt 0.28pt; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(231, 244, 246);"><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 12pt;">취소</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 12pt;">좌석</span></p><p class="0" align="center" style="line-height: 15.6px; word-break: keep-all;"><span style="font-family: &quot;맑은 고딕&quot;; font-size: 12pt;">접수</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 1.7pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">1.26.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">1.29.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">5.4.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">5.7.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">7.20.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">7.23.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt 0.28pt 1.7pt; border-style: solid; border-color: rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">9.28.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">화</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">10.1.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td><td valign="middle" style="width: 77.22pt; height: 58.98pt; padding: 1.41pt; border-width: 0.28pt medium 1.7pt 0.28pt; border-style: solid none solid solid; border-color: rgb(0, 0, 0) currentcolor rgb(0, 0, 0) rgb(0, 0, 0);"><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">11.10.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">수</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">13:00</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">~</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">11.12.(</span><span style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">)</span></p><p class="0" align="center" style="margin: 0px 0px 0px 2pt; line-height: 10.8px; word-break: keep-all;"><span lang="EN-US" style="font-family: &quot;맑은 고딕&quot;; letter-spacing: 1.2pt; font-size: 11pt;">17:00</span></p></td></tr></tbody></table></div><p>&nbsp;</p><p><br></p><p><span style="font-size: 12px;">※ 제83회 시험은 토요근무자 등의 편의를 위해 일요일에 실시</span></p></div><p>&nbsp;</p></div><p>&nbsp;</p></div><p><br></p></td>
+				
+			</tr>
+			</tbody>
+			</table>
+		</form>
+		<div class="mar_tp20 overflow_hidden">
+			<div class="float_right"><a href="javascript:void(0);" onclick="fn_goList();"><img src="/images/question/list.gif" alt="공지사항 목록 페이지 바로가기" /></a></div>
+		</div>
+	</div>
+</div>
+</div>
+<!-- 컨텐츠 메인 -->
+<div id="footer_warp">
+
+<div class="footer_warp_bt">	
+	<div class="sublogo"><img src="/images/common/main_47.jpg" alt='국사편찬위원회 한국사능력검정시험' class="서브로고" /></div>
+	<div class="copy">
+		<p>
+			<a href="javascript:void(0);" onclick="fnNetFunnelAction('/etcPageLink.do?link=prsnlInfo', 'etcService')" class="first" style="text-decoration:underline">개인정보처리방침</a>
+			<a href="javascript:void(0);" onclick="fnNetFunnelAction('/etcPageLink.do?link=emlCollect', 'etcService')" style="font-weight: normal;">이메일무단수집거부 </a>
+		</p>
+		
+		<p class="copy_un">
+			경기도 과천시 교육원로86  전화 : 1577-8322(유료) 팩스 : 0502-0813-8230<br/>
+			Copyright <span>National Institute of Korean History</span>. ALL RIGHTS RESERVED.
+		</p>
+	</div>
+</div>
+<style type="text/css">
+#container{width:40%; height:60%; top:10%; left:30%; padding: 10px;background:#fff; color:#fff;position:absolute; z-index: 1; overFlow: auto;}
+.lay_pop_wrap{position:fixed;_position:absolute;top:0;left:0;z-index:10000;width:100%;height:100%}
+.lay_pop_wrap.open{display:block}
+.lay_pop_wrap .bg{position:absolute;top:0;left:0;width:100%;height:100%;background:#000;opacity:.5;filter:alpha(opacity=50)}
+</style></div>
+
+<script type="text/javascript" src="/js/mbuster/resource/js/mbuster_meta.js?lastMD=20261102"></script>
+<script type="text/javascript" src="/js/mbuster/resource/js/mbuster_api_plain.js?lastMD=20261102"></script>
+
+<script type="text/javascript" src="/js/netfunnel.js?lastMD=202408"></script>
+<script type="text/javascript">
+//엠버스터 WEB연동
+const _userIpAddress = "104.28.211.29";
+const _userId = "";
+function fnMbusterAction(_url, _aid){
+	MBUSTER_API({
+		clientIp : _userIpAddress,
+		user_login_id : _userId,
+		callback : function(res){
+			fnNetFunnelAction(_url, _aid, 'check');
+		}
+	});
+}
+
+function fnNetFunnelAction(_url, _aid, _mgubun){
+	if ( _mgubun == undefined && _aid === "step01"){
+		fnMbusterAction(_url, _aid);
+		return;
+	}
+	if ( _aid == undefined ){
+		_aid = "load";
+	}
+	NetFunnel_Action({action_id:_aid}, {
+		//진입 성공 시 호출되는 수행
+		success:function(ev,ret){
+			if ( _url.indexOf('?') > -1 ){
+				_url = _url + "&";
+			}
+			else {
+				_url = _url + "?";
+			}
+			location.href = _url + "netfunnel_key=" + ret.data.key;// 암호화된 넷퍼넬 키;
+		},
+		//넷퍼넬 서버에 의해 Block 처리될 때 수행
+		block:function(ev,ret){
+			//alert(NetFunnel.TS_BLOCK_MSG);
+			if ( _aid === "step01" ){
+				NetFunnel.PopupSetup("alert", ret, "blockSkin");
+			}
+			else if ( _aid === "bbsDat" ){	//시험자료실
+				NetFunnel.PopupSetup("alert", ret, "blockSkin2");
+			}
+			else {
+				alert("원서접수 기간이 아닙니다.");
+				//location.href = "/";
+			}
+			return false;
+		}/*,
+		//진입 대기 시 대기창을 보여주지 않고 백그라운드 대기 루틴 수행
+		continued:function(ev,ret){
+		},
+		//대기창의 [중ए] 버튼 누를 경우 수행
+		stop:function(ev,ret){
+		},
+		//넷퍼넬 API 실행 간 error 발생 시 수행
+		error:function(ev,ret){
+		},
+		//넷퍼넬 서버가 Bypass 설정으로 진입 시 수행
+		bypass:function(ev,ret){
+		},
+		//넷퍼넬 서버߾서 IP Block 처리가 되었을 때 수행
+		ipblock:function(ev,ret){
+		},
+		//넷퍼넬 서버에 등록된 우회 사용࢕의 Bypass 진입 시 수행
+		expressnumber:function(ev,ret){
+		}
+		*/
+	});
+}
+</script>
+
+
+<style>
+#chatbot{
+/*position:absolute;*/
+position:fixed;
+z-index: 100;
+bottom: 120px;
+left: 50%;
+margin-left: 500px;
+width:200px;
+height:122px;
+font-size:0;
+background: url(/images/chatbot/chatbot.svg) no-repeat center / contain;
+}
+</style>
+<a id="chatbot" href="javascript:void(0);" onclick="fn_openChatbotPop()">한국사능력검정시험 정보 상담 서비스</a>
+<script type="text/javascript">
+function fn_openChatbotPop() {
+	var _frm = document.createElement('form');
+	var _objs;
+	_objs = document.createElement('input');
+	_objs.setAttribute('type', 'hidden');
+	_objs.setAttribute('name', 'bnrId');
+	_objs.setAttribute('value', 'pKOV7zWG0ckcXZk');
+	_frm.appendChild(_objs);
+	_frm.setAttribute('method', 'post');
+	_frm.setAttribute('action', 'https://chatbot.ips.go.kr/chatbotPop.ndo');
+	_frm.setAttribute('target', 'chatbot_popup');
+	document.body.appendChild(_frm);
+	window.open("", "chatbot_popup", "width=10,height=10");
+	_frm.submit();
+}
+</script>
+
+</body>
+</html>

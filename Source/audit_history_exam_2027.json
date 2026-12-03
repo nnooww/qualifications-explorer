@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.historyexam.go.kr/pst/view.do?bbs=noti&pst_sno=1000030163",
-  "source_sha256": "8ba7ce211d60bfab636f1a36e0c3d5e97080044b9177598b5b2e38f02e538bce",
+  "source_sha256": "4ce50ae44da3c14c9fe7d443771fe04d8c2f2dfdca6878454637dc2dec312d5c",
   "published_on": "2026-11-03",
   "family": "public_certification",
   "qualification_name": "한국사능력검정시험",
@@ -48,23 +48,12 @@
       "round": 85,
       "exam_date": "2027-10-16",
       "exam_kind": "심화",
-      "registration_start": null,
-      "registration_end": null,
-      "registration_weekday_conflict": [
-        {
-          "date": "2027-09-06",
-          "published_weekday": "화",
-          "calendar_weekday": "월"
-        },
-        {
-          "date": "2027-09-13",
-          "published_weekday": "화",
-          "calendar_weekday": "월"
-        }
-      ],
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-13",
+      "registration_weekday_conflict": [],
       "cancellation_registration_start": "2027-09-28",
       "cancellation_registration_end": "2027-10-01",
-      "registration_raw": "9.6.( 화 ) 10:00 ~ 9.13.( 화 ) 17:00",
+      "registration_raw": "9.6.(월 ) 10:00 ~ 9.13.(월 ) 17:00",
       "cancellation_registration_raw": "9.28.( 화 ) 10:00 ~ 10.1.( 금 ) 17:00",
       "exam_date_raw": "10.16.( 토 )"
     },

@@ -32,7 +32,9 @@ QUALIFICATION_ID = "PUBLIC:history-exam"
 QUALIFICATION_NAME = "한국사능력검정시험"
 FAMILY = "public_certification"
 PROVIDER = "국사편찬위원회"
-EXPECTED_SHA256 = "8ba7ce211d60bfab636f1a36e0c3d5e97080044b9177598b5b2e38f02e538bce"
+# The issuer corrected the weekday for round 85 registration (9/6 and 9/13)
+# from Tuesday to Monday. Pin the corrected official page so reruns preserve it.
+EXPECTED_SHA256 = "4ce50ae44da3c14c9fe7d443771fe04d8c2f2dfdca6878454637dc2dec312d5c"
 OLD_FAMILIES = "('private', 'national_professional', 'national_technical')"
 NEW_FAMILIES = "('private', 'national_professional', 'national_technical', 'public_certification')"
 DATE = re.compile(r"(?<!\d)(\d{1,2})\.(\d{1,2})\.\s*\(\s*([월화수목금토일])\s*\)")

@@ -13,7 +13,7 @@ from web import search_index
 
 
 class HistoryExam2027Tests(unittest.TestCase):
-    def test_official_five_rounds_and_ambiguous_registration(self):
+    def test_official_five_rounds_and_corrected_registration(self):
         rows = history.official_rows()
         self.assertEqual([row["round"] for row in rows], [82, 83, 84, 85, 86])
         self.assertEqual(
@@ -22,10 +22,11 @@ class HistoryExam2027Tests(unittest.TestCase):
              "2027-10-16", "2027-11-27"],
         )
         self.assertEqual(rows[0]["registration_start"], "2027-01-12")
-        self.assertIsNone(rows[3]["registration_start"])
-        self.assertIsNone(rows[3]["registration_end"])
-        self.assertEqual(len(rows[3]["registration_weekday_conflict"]), 2)
-        self.assertEqual(rows[3]["registration_weekday_conflict"][0]["date"], "2027-09-06")
+        self.assertEqual((rows[3]["registration_start"], rows[3]["registration_end"]),
+                         ("2027-09-06", "2027-09-13"))
+        self.assertEqual((rows[4]["registration_start"], rows[4]["registration_end"]),
+                         ("2027-11-02", "2027-11-09"))
+        self.assertTrue(all(not row["registration_weekday_conflict"] for row in rows))
 
     def test_legacy_family_migration_keeps_foreign_keys_and_indexes(self):
         with tempfile.TemporaryDirectory() as directory:

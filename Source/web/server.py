@@ -111,6 +111,31 @@ PQI_DETAIL_IDS = PQI_DETAIL_LINKS["by_qualification"]
 PQI_DETAIL_URL_TEMPLATE = PQI_DETAIL_LINKS["url_template"]
 KST = timezone(timedelta(hours=9))
 FAMILIES = {"private", "national_technical", "national_professional", "public_certification"}
+
+# Keep representative, fully sourced records visible before the date-sorted catalog.
+# IDs are used instead of names so a renamed qualification does not move silently.
+FEATURED_QUALIFICATION_IDS = (
+    "NT:기능사:프로그래밍기능사",
+    "NT:기능사:웹디자인개발기능사",
+    "LAW2026:377",  # 정보보안기사
+    "LAW2026:389",  # 정보통신기사
+    "NT:기능사:정보기기운용기능사",
+    "NT:기능사:컴퓨터그래픽기능사",
+    "LAW2026:366",  # 게임프로그래밍전문가
+    "NT:기사:로봇소프트웨어개발기사",
+    "NT:기사:전자기사",
+    "NT:기술사:정보관리기술사",
+    "NP:사회복지사",
+    "NP:공인회계사",
+    "NP:간호사",
+    "NP:약사",
+    "NP:변리사",
+    "NP:유통관리사",
+    "NP:공인노무사",
+    "NP:동물보건사",
+    "NP:세무사",
+    "NP:소방시설관리사",
+)
 PHASES = {"written", "practical", "practical_or_oral", "unspecified"}
 def connect() -> sqlite3.Connection:
     connection = sqlite3.connect(f"file:{DATABASE.as_posix()}?mode=ro", uri=True)
@@ -485,6 +510,10 @@ def enrich_qualification_items(connection: sqlite3.Connection, items: list[dict]
                                search_query: str = "") -> list[dict]:
     """Add a verified field and the next usable exam period to search cards."""
     identities: list[tuple[str, str] | None] = []
+    has_overview_evidence = connection.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' "
+        "AND name='qualification_overview_evidence'"
+    ).fetchone() is not None
     for item in items:
         item["pqi_registration_url"] = pqi_registration_url(item)
         institution_evidence = VERIFIED_INSTITUTIONS.get(item["id"])
@@ -512,6 +541,12 @@ def enrich_qualification_items(connection: sqlite3.Connection, items: list[dict]
         item["field_name"] = (
             law_field if item["family"] == "national_technical" else None
         ) or " > ".join(field_parts) or None
+        if not item["field_name"] and has_overview_evidence:
+            display = connection.execute(
+                "SELECT display_group FROM qualification_overview_evidence "
+                "WHERE qualification_id=?", (item["id"],)
+            ).fetchone()
+            item["field_name"] = display[0] if display else None
 
         identity = (str(qnet["qnet_code"]).zfill(4),
                     "T" if item["family"] == "national_technical" else "S") if qnet else None
@@ -625,15 +660,21 @@ def qualifications(connection: sqlite3.Connection, query: dict[str, list[str]]) 
         ranked_from = featured_from.replace(
             "WHERE q.id=u.qualification_id", annual_join + "WHERE q.id=u.qualification_id"
         )
+        featured_rank = (
+            "CASE q.id " + " ".join("WHEN ? THEN ?" for _ in FEATURED_QUALIFICATION_IDS)
+            + " ELSE 100 END"
+        )
+        rank_values = [value for rank, identifier in enumerate(FEATURED_QUALIFICATION_IDS)
+                       for value in (identifier, rank)]
         featured_sql = (
             upcoming + f"SELECT {columns} " + ranked_from +
             " ORDER BY CASE q.family WHEN 'national_technical' THEN 0 "
             "WHEN 'national_professional' THEN 1 WHEN 'private' THEN 2 ELSE 3 END, "
-            f"{annual_count} DESC, u.next_exam, q.name COLLATE NOCASE, q.id "
+            f"{featured_rank}, {annual_count} DESC, u.next_exam, q.name COLLATE NOCASE, q.id "
             "LIMIT ? OFFSET ?"
         )
         items.extend(dict(row) for row in connection.execute(
-            featured_sql, [today, *values, limit, offset]
+            featured_sql, [today, *values, *rank_values, limit, offset]
         ))
     if len(items) < limit:
         remaining = limit - len(items)
@@ -816,6 +857,24 @@ def qualification_detail(connection: sqlite3.Connection, identifier: str,
         f"SELECT id, title, provider, source_url, retrieved_at_kst FROM source_dataset "
         f"WHERE id IN ({placeholders}) ORDER BY title", tuple(source_ids)
     )]
+    if connection.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' "
+        "AND name='qualification_overview_evidence'"
+    ).fetchone():
+        overview_source = connection.execute(
+            "SELECT source_title, source_url, reviewed_on "
+            "FROM qualification_overview_evidence WHERE qualification_id=?",
+            (identifier,),
+        ).fetchone()
+        if overview_source and not any(
+                source["source_url"] == overview_source["source_url"] for source in sources):
+            sources.append({
+                "id": f"overview:{identifier}",
+                "title": overview_source["source_title"],
+                "provider": "",
+                "source_url": overview_source["source_url"],
+                "retrieved_at_kst": overview_source["reviewed_on"],
+            })
     if live_result and live_result.status == "live" and not any(
         source["source_url"] == LIVE_SOURCE_URL for source in sources
     ):

@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-03T09:35:51+09:00",
+  "as_of_kst": "2026-12-03T13:47:03+09:00",
   "meaning": "An announced multi-day exam window without an exact subject date is counted in preliminary_window_only and without_saved_future_date, not saved_future_or_ongoing_date. A source note explains the checked official page or method, not that every individual qualification was inspected or has no exam.",
   "by_scope": {
     "national_professional": {
@@ -20,14 +20,14 @@
       "source_note:official_notice": 2
     },
     "private": {
-      "visible": 68518,
-      "without_saved_future_date": 68216,
-      "no_verified_schedule_note": 60327,
+      "visible": 68032,
+      "without_saved_future_date": 67730,
+      "no_verified_schedule_note": 59851,
       "source_note:on_demand_exam": 2920,
-      "source_note:pqi_registration": 935,
+      "source_note:pqi_registration": 926,
       "source_note:issuer_course_guide": 724,
       "source_note:official_course_online_exam": 200,
-      "source_note:issuer_exam_guide": 500,
+      "source_note:issuer_exam_guide": 499,
       "source_note:issuer_home": 955,
       "source_note:registration_record": 601,
       "source_note:provider_access_limited": 218,
@@ -42,8 +42,10 @@
       "source_note:issuer_schedule_page": 1
     },
     "public_certification": {
-      "visible": 3,
-      "saved_future_or_ongoing_date": 3
+      "visible": 10,
+      "saved_future_or_ongoing_date": 7,
+      "without_saved_future_date": 3,
+      "source_note:official_notice": 3
     },
     "qnet": {
       "visible": 590,
@@ -85,12 +87,12 @@
       "qualifications": 65
     },
     {
-      "issuer": "한국교육협회",
+      "issuer": "(주)한국평생교육진흥협회",
       "qualifications": 64
     },
     {
-      "issuer": "(주)한국평생교육진흥협회",
-      "qualifications": 64
+      "issuer": "한국교육협회",
+      "qualifications": 63
     },
     {
       "issuer": "주식회사 미라클에이지아이",
@@ -137,10 +139,6 @@
       "qualifications": 57
     },
     {
-      "issuer": "한국창업능력개발원",
-      "qualifications": 57
-    },
-    {
       "issuer": "한국방과후교육진흥원",
       "qualifications": 57
     },
@@ -175,6 +173,10 @@
     {
       "issuer": "(주)이이비네트웍스",
       "qualifications": 54
+    },
+    {
+      "issuer": "주식회사 휴넷이지런",
+      "qualifications": 52
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "checked_at_kst": "2026-12-01T09:57:37+09:00",
-  "snapshot_path": "raw/pqi_current_20261201.json",
-  "snapshot_sha256": "9f1f39815083496c85c7ff4573f7080532e62d706bdafa5093be240ef06f136e",
-  "snapshot_retrieved_at_kst": "2026-12-01T09:51:48+09:00",
-  "current_registrations": 68518,
-  "unique_detail_ids": 68518,
+  "checked_at_kst": "2026-12-03T13:46:55+09:00",
+  "snapshot_path": "raw/pqi_current_20261203.json",
+  "snapshot_sha256": "bfea24dfcd6c608fd371b0c5b99d19256c991d5e13dad3484baf981c3d0a28d1",
+  "snapshot_retrieved_at_kst": "2026-12-03T13:46:34+09:00",
+  "current_registrations": 68032,
+  "unique_detail_ids": 68032,
   "database_identity_mismatches": 0,
   "sample_count": 5,
   "live_samples": [
@@ -14,34 +14,34 @@
       "detail_id": "1",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1",
       "http_status": 200,
-      "response_sha256": "6728b54242d7cd39caccf5eda5b0ae90c66b5ede3bc9913313ece2a0dd4f7ac8",
+      "response_sha256": "16017479ba490579b5daa5b966ee4ca4627d4290acc8070664bb99b582cbf540",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2017-004497",
-      "name": "기후변화전문지도사",
-      "detail_id": "46556",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46556",
+      "registration_number": "2017-004538",
+      "name": "멘사게임지도사",
+      "detail_id": "48530",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48530",
       "http_status": 200,
-      "response_sha256": "8032d60bd5702960351db90d7081a784650c882c7380ce3be849377cea0078af",
+      "response_sha256": "34260c3042c1ad06c1bb5bd94d79adbda8c06256f27276d8bea4771337f32140",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2021-003577",
-      "name": "자이로밸런스지도자",
-      "detail_id": "84010",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=84010",
+      "registration_number": "2021-003621",
+      "name": "소프트웨어교육지도사",
+      "detail_id": "85633",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85633",
       "http_status": 200,
-      "response_sha256": "a1608946fa90d7dc11e85afe8b8336826d53d59fcb8e89a699a9c20923b3148d",
+      "response_sha256": "2e7b79e1e1258f7dd88222b41c34f979c6d2db0a6eee72aa9572f613ef87bd1b",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2024-005308",
-      "name": "GYMRINGTRAINER",
-      "detail_id": "119030",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119030",
+      "registration_number": "2024-005352",
+      "name": "디지털튜터",
+      "detail_id": "119089",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119089",
       "http_status": 200,
-      "response_sha256": "1aebe3b7b46d144b4ccda724ffc90436c623db77488d14973c3845c695675169",
+      "response_sha256": "cdd11c01a9cf763dc690832245ae8621878abd98f6e43568923d037589e691fc",
       "registration_and_name_visible": true
     },
     {
@@ -50,9 +50,9 @@
       "detail_id": "147429",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147429",
       "http_status": 200,
-      "response_sha256": "d7b522fcb5c9064fb1bb33eb2225ec2b6577727c0860188e5a09374826e1aa3d",
+      "response_sha256": "cd050517b67c1cdb5b9cd378270921e65a93c135cb35b00d523b351afc2464d5",
       "registration_and_name_visible": true
     }
   ],
-  "output_sha256": "95eec1d599df703875411d928b7f9e9706ae6f18952feef1a634c3966ee92462"
+  "output_sha256": "824b49f7822ad1334a4ca08d2875efbc36fa627daad14fe5dd7f875e28eb42ea"
 }

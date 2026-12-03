@@ -99,7 +99,7 @@ function familyInfo(family) {
   return {
     national_technical: ['국가기술자격', 'technical'],
     national_professional: ['국가전문자격', 'professional'],
-    public_certification: ['공공 능력시험', 'certification'],
+    public_certification: ['공공 시험', 'certification'],
     private: ['등록 민간자격', 'private'],
   }[family] || ['자격', 'neutral'];
 }
@@ -123,8 +123,8 @@ function dateText(value) {
   return text;
 }
 
-function dateRange(start, end) {
-  if (!start && !end) return '미확인';
+function dateRange(start, end, missing = '미확인') {
+  if (!start && !end) return missing;
   if (!start) return dateText(end);
   if (!end || start === end) return dateText(start);
   return `${dateText(start)} ~ ${dateText(end)}`;
@@ -409,6 +409,7 @@ function eventMarkup(event) {
   const invalidResult = event.result_date && event.exam_start && event.result_date < event.exam_start;
   const past = eventIsPast(event);
   const publicExam = String(event.qualification_id || '').startsWith('PUBLIC:');
+  const missingDate = publicExam ? '공고에 날짜 없음' : '미확인';
   const preliminaryWindow = event.schedule_year_basis === 'official_preannouncement_window'
     || (event.source_id === 'qnet-2027-professional-preannouncement'
       && event.phase_raw === '종목별 분산 시행기간');
@@ -420,7 +421,7 @@ function eventMarkup(event) {
   const resultDates = invalidResult ? '원본 날짜 확인 필요' : String(event.source_id || '').startsWith('moel-2027-')
     && event.result_date && event.result_date_end && event.result_date !== event.result_date_end
     ? `1차 ${dateText(event.result_date)}, 2차 ${dateText(event.result_date_end)}`
-    : dateRange(event.result_date, event.result_date_end);
+    : dateRange(event.result_date, event.result_date_end, missingDate);
   const onlineRegistration = registrationRawText(event.online_registration_raw);
   const inPersonRegistration = registrationRawText(event.in_person_registration_raw);
   const twoInterviewRegistrationWindows = event.source_id === 'moel-2027-other-grades-plan'
@@ -432,8 +433,8 @@ function eventMarkup(event) {
   return `<article class="event-card${review ? ' review' : ''}${past ? ' past' : ''}">
     <div class="event-head"><div><strong>${escapeHtml(title)}</strong><small>${escapeHtml(event.schedule_year || '연도 미확인')}, ${escapeHtml(event.qualification_name || '')}</small>${past ? '<small class="event-past-label">지난 일정</small>' : eventIsOngoing(event) ? '<small class="event-ongoing-label">진행 중</small>' : ''}</div><span class="tag ${review ? 'review' : publicExam ? 'certification' : 'technical'}">${review ? '확인 필요' : escapeHtml(phase)}</span></div>
     <dl class="event-dates">
-      <div><dt>원서접수</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : dateRange(event.registration_start, event.registration_end))}</dd></div>
-      <div><dt>${preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end))}</dd></div>
+      <div><dt>원서접수</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : dateRange(event.registration_start, event.registration_end, missingDate))}</dd></div>
+      <div><dt>${preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingDate))}</dd></div>
       <div><dt>${publicExam ? '성적 발표' : '합격 발표'}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>
       ${event.round_label ? `<div><dt>회차, 지역</dt><dd>${escapeHtml(event.round_label)}</dd></div>` : ''}
       ${event.exam_start_time ? `<div><dt>시험 시각</dt><dd>${escapeHtml(event.exam_start_time)}</dd></div>` : ''}

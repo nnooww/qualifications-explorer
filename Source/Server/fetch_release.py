@@ -10,12 +10,12 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 
-RELEASE = "qualifications-web-ui-20261203-093652-fe381b"
+RELEASE = "qualifications-web-20261203-135059-ca2942"
 URL = (
     "https://github.com/nnooww/qualifications-explorer/releases/"
-    f"download/v0.1.0/{RELEASE}.zip"
+    f"download/v0.2.0/{RELEASE}.zip"
 )
-SHA256 = "9c3b79baced552e98e4a586a6e33372f0bf1353efc9d8cfa463dbb724780617d"
+SHA256 = "b4f8f97dcc5387eb37db2f29a09dbb4fc71c3387ec88a2ad2a1f2840344e8de7"
 DESTINATION = Path("/app")
 
 
