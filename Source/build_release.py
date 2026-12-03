@@ -144,9 +144,11 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "dataq_2027_notice_page2.jpg",
         ROOT / "raw" / "dataq_2027_notice_page3.jpg",
         ROOT / "raw" / "kcg_lifeguard_exam_20261125.json",
+        ROOT / "raw" / "kdima_dec2026_notice_1631.txt",
         ROOT / "dataq_2027_notice_manifest.json",
         ROOT / "audit_dataq_2027_notice.json",
         ROOT / "audit_kcg_lifeguard_2026_2027.json",
+        ROOT / "audit_kdima_dec2026_registration.json",
         ROOT / "quality_issues.json",
     }
     mapping = {path: path.relative_to(ROOT) for path in roots | web_files | others}

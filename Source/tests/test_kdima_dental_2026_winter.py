@@ -5,6 +5,7 @@ import unittest
 from pathlib import Path
 
 import import_kdima_dental_2026_winter as dental
+from enrich_kdima_dental_dec2026 import NOTICE as DECEMBER_NOTICE
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,8 +32,9 @@ class KdimaDental2026WinterTests(unittest.TestCase):
             ).fetchall()
         self.assertEqual(identity["id"], dental.QUALIFICATION_ID)
         self.assertEqual(len(rows), 4)
-        self.assertTrue(all(row[0] == dental.QUALIFICATION_ID and
-                            row[4] == dental.SOURCE_URL for row in rows))
+        self.assertTrue(all(row[0] == dental.QUALIFICATION_ID for row in rows))
+        self.assertEqual([row[4] for row in rows],
+                         [DECEMBER_NOTICE] * 3 + [dental.SOURCE_URL])
         self.assertEqual([(row[2], row[3]) for row in rows],
                          [("written", "2026-12-20"), ("written", "2026-12-20"),
                           ("written", "2026-12-20"), ("practical", "2027-01-17")])

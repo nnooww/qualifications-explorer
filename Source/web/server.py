@@ -627,8 +627,16 @@ def qualifications(connection: sqlite3.Connection, query: dict[str, list[str]]) 
         "AND COALESCE(schedule_year_basis, '')<>'official_preannouncement_window'"
         if "schedule_year_basis" in event_columns else ""
     )
+    complete_dates = (
+        "MIN(CASE WHEN registration_start IS NOT NULL "
+        "AND registration_end IS NOT NULL AND result_date IS NOT NULL "
+        "THEN 1 ELSE 0 END)"
+        if {"registration_start", "registration_end", "result_date"} <= event_columns
+        else "1"
+    )
     upcoming = (
-        "WITH upcoming AS (SELECT qualification_id, MIN(exam_start) AS next_exam "
+        "WITH upcoming AS (SELECT qualification_id, MIN(exam_start) AS next_exam, "
+        f"{complete_dates} AS all_dates_published "
         "FROM exam_event WHERE qualification_id IS NOT NULL AND exam_start>=? "
         "AND (exam_end IS NULL OR exam_end>=exam_start) "
         "AND (result_date IS NULL OR result_date>=exam_start) "
@@ -668,7 +676,8 @@ def qualifications(connection: sqlite3.Connection, query: dict[str, list[str]]) 
             upcoming + f"SELECT {columns} " + ranked_from +
             " ORDER BY CASE q.family WHEN 'national_technical' THEN 0 "
             "WHEN 'national_professional' THEN 1 WHEN 'private' THEN 2 ELSE 3 END, "
-            f"{featured_rank}, {annual_count} DESC, u.next_exam, q.name COLLATE NOCASE, q.id "
+            f"{featured_rank}, u.all_dates_published DESC, "
+            f"{annual_count} DESC, u.next_exam, q.name COLLATE NOCASE, q.id "
             "LIMIT ? OFFSET ?"
         )
         items.extend(dict(row) for row in connection.execute(

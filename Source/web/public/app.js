@@ -7,6 +7,7 @@ const refs = {
   quickSearch: $('.quick-search'),
   familyTabs: $('.category-tabs'),
   results: $('#results'), resultsCount: $('#results-count'),
+  sortNote: $('#sort-note'),
   prev: $('#page-prev'), next: $('#page-next'), pageLabel: $('#page-label'),
   backdrop: $('#detail-backdrop'), detailPanel: $('#detail-panel'),
   detailClose: $('#detail-close'), detailContent: $('#detail-content'),
@@ -354,6 +355,7 @@ async function loadQualifications() {
   refs.results.innerHTML = '<div class="detail-loading">자료를 불러오는 중입니다.</div>';
   const params = new URLSearchParams({ page: state.qualificationPage, limit: 15 });
   const search = refs.search.value.trim();
+  refs.sortNote.hidden = Boolean(search);
   if (search) params.set('q', search);
   if (refs.family.value) params.set('family', refs.family.value);
   try {

@@ -22,6 +22,7 @@ button { cursor:pointer; }
 .result-panel { overflow:hidden; border:1px solid var(--line); background:#fff; }
 .result-toolbar { display:flex; align-items:center; justify-content:space-between; gap:15px; padding:18px 24px; border-bottom:1px solid var(--line); }
 .result-toolbar h2 { margin:0; font-size:1.08rem; font-weight:750; letter-spacing:-.04em; }
+.result-toolbar p { margin:0; color:#78818a; font-size:.76rem; }
 
 /* Shared qualification detail layout */
 .detail-backdrop { position: fixed; z-index: 19; inset: 0; background: #1d2733a8; }
@@ -164,7 +165,7 @@ body.detail-open { overflow: hidden; }
   .category-tabs button { padding: 12px 14px; font-size: .77rem; }
   .category-tabs button.selected:after { left: 8px; right: 8px; }
   .content-layout { margin-top: 14px; margin-bottom: 60px; }
-  .result-toolbar { padding: 16px 16px 14px; }
+  .result-toolbar { flex-wrap:wrap; gap:5px; padding: 16px 16px 14px; }
   .result-toolbar h2 { font-size: 1rem; }
   .result-card { display: block; min-height: 0; padding: 17px 16px 19px; }
   .result-main, .result-side { display: block; width: 100%; }
