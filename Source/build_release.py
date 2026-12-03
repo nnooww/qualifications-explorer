@@ -173,6 +173,7 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_youth_worker_grade2_2027.json",
         ROOT / "audit_kkf_cumulative_2024_2025.json",
         ROOT / "audit_kyopyeong_hospital_dec2026.json",
+        ROOT / "audit_kmaa_2027.json",
         ROOT / "raw" / "kdima_dental_2027_notice.html",
         ROOT / "raw" / "kdima_dental_2027_schedule.jpg",
         ROOT / "raw" / "origami_master_81_20261203.html",
@@ -201,6 +202,9 @@ def required_files() -> dict[Path, Path]:
         *(ROOT / "raw" / f"kkf_{name}_statistics_proxy_20261203.txt"
           for name in ("handler", "trainer", "companion")),
         ROOT / "raw" / "kyopyeong_hospital_accompany_dec2026_20261203.html",
+        ROOT / "raw" / "kmaa_2027_calendar_20261203.html",
+        ROOT / "raw" / "pqi_kmaa_stage_2_20261203.html",
+        ROOT / "raw" / "pqi_kmaa_broadcast_20261203.html",
         *(ROOT / "raw" / filename for filename in (
             "teps_teps_identity_proxy_20261203.txt",
             "teps_speaking_identity_proxy_20261203.txt",

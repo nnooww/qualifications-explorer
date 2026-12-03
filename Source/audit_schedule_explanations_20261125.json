@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-03T15:44:48+09:00",
+  "as_of_kst": "2026-12-03T15:53:20+09:00",
   "meaning": "An announced multi-day exam window without an exact subject date is counted in preliminary_window_only and without_saved_future_date, not saved_future_or_ongoing_date. A source note explains the checked official page or method, not that every individual qualification was inspected or has no exam.",
   "by_scope": {
     "national_professional": {
@@ -21,8 +21,8 @@
     },
     "private": {
       "visible": 68032,
-      "without_saved_future_date": 67692,
-      "no_verified_schedule_note": 59819,
+      "without_saved_future_date": 67690,
+      "no_verified_schedule_note": 59817,
       "source_note:on_demand_exam": 2919,
       "source_note:pqi_registration": 926,
       "source_note:issuer_course_guide": 724,
@@ -35,7 +35,7 @@
       "source_note:course_schedule": 248,
       "source_note:issuer_notice": 172,
       "source_note:official_registered_list": 109,
-      "saved_future_or_ongoing_date": 340,
+      "saved_future_or_ongoing_date": 342,
       "source_note:issuer_recurring_exam_guide": 69,
       "source_note:issuer_calendar": 64,
       "source_note:institution_exam_calendar_unconfirmed": 25,
