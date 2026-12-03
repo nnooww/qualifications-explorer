@@ -1,12 +1,12 @@
 {
-  "as_of_kst": "2026-12-03T14:39:49+09:00",
+  "as_of_kst": "2026-12-03T15:24:03+09:00",
   "meaning": "An announced multi-day exam window without an exact subject date is counted in preliminary_window_only and without_saved_future_date, not saved_future_or_ongoing_date. A source note explains the checked official page or method, not that every individual qualification was inspected or has no exam.",
   "by_scope": {
     "national_professional": {
       "visible": 182,
-      "saved_future_or_ongoing_date": 76,
-      "without_saved_future_date": 106,
-      "source_note:official_notice": 70,
+      "saved_future_or_ongoing_date": 77,
+      "without_saved_future_date": 105,
+      "source_note:official_notice": 69,
       "source_note:issuer_exam_guide": 31,
       "preliminary_window_only": 1,
       "source_note:rolling_exam": 3,
@@ -21,8 +21,8 @@
     },
     "private": {
       "visible": 68032,
-      "without_saved_future_date": 67727,
-      "no_verified_schedule_note": 59851,
+      "without_saved_future_date": 67703,
+      "no_verified_schedule_note": 59829,
       "source_note:on_demand_exam": 2920,
       "source_note:pqi_registration": 926,
       "source_note:issuer_course_guide": 724,
@@ -30,14 +30,14 @@
       "source_note:issuer_exam_guide": 499,
       "source_note:issuer_home": 955,
       "source_note:registration_record": 601,
-      "source_note:provider_access_limited": 218,
+      "source_note:provider_access_limited": 217,
       "source_note:academic_assessment": 144,
       "source_note:course_schedule": 248,
       "source_note:issuer_notice": 172,
       "source_note:official_registered_list": 109,
-      "saved_future_or_ongoing_date": 305,
+      "saved_future_or_ongoing_date": 329,
       "source_note:issuer_recurring_exam_guide": 69,
-      "source_note:issuer_calendar": 65,
+      "source_note:issuer_calendar": 64,
       "source_note:institution_exam_calendar_unconfirmed": 25,
       "source_note:issuer_schedule_page": 1
     },
@@ -49,10 +49,9 @@
     },
     "qnet": {
       "visible": 590,
-      "saved_future_or_ongoing_date": 552,
-      "without_saved_future_date": 38,
+      "saved_future_or_ongoing_date": 555,
+      "without_saved_future_date": 35,
       "source_note:official_notice": 11,
-      "no_verified_schedule_note": 3,
       "preliminary_window_only": 24,
       "source_note:preliminary_window": 24
     }

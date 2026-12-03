@@ -29,10 +29,13 @@ class QnetWrittenPracticalTests(unittest.TestCase):
         self.assertEqual(old_name["phase_raw"], "필답형 실기")
         self.assertEqual({event["exam_start"] for event in events},
                          {"2027-11-06", "2027-11-14"})
+        self.assertEqual({event["result_date"] for event in events}, {"2027-12-31"})
         self.assertEqual({(event["registration_start"], event["registration_end"])
                           for event in events}, {("2027-09-21", "2027-09-24")})
         for event in events:
-            self.assertEqual(event["raw_payload_json"].count("registration_source_event_id"), 1)
+            payload = event["raw_payload_json"]
+            self.assertEqual(payload.count("registration_source_event_id"), 1)
+            self.assertIn("result_date_inference", payload)
 
 
 if __name__ == "__main__":

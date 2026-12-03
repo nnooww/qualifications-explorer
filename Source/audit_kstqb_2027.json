@@ -1,0 +1,169 @@
+{
+  "checked_at_kst": "2026-12-03T15:00:06+09:00",
+  "official_source": "https://kstqb.org/test/test_day.asp?bbs_code=12&chk=1&ndate=2027-01-01",
+  "raw_sha256": "d835d31846132986d57f8b5970a3020b2f000554cff4c074bba46bb32211e0a3",
+  "qualification_ids": {
+    "basic": "P:2017-003044",
+    "iso29119": "P:2017-005241",
+    "genait": "P:2025-004539"
+  },
+  "events": [
+    {
+      "kind": "iso29119",
+      "qualification_id": "P:2017-005241",
+      "round": 4,
+      "special": false,
+      "exam_title": "KSTQB ISO 29119 4회 정기(한/영)",
+      "registration_start": "2026-12-03",
+      "registration_end": "2026-12-09",
+      "exam_date": "2026-12-16"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 4,
+      "special": false,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT) 4회 정기(한글)",
+      "registration_start": "2026-12-03",
+      "registration_end": "2026-12-09",
+      "exam_date": "2026-12-16"
+    },
+    {
+      "kind": "basic",
+      "qualification_id": "P:2017-003044",
+      "round": 1,
+      "special": false,
+      "exam_title": "KSTQB Basic Level (KSTQB CTBL) 1회 정기(한글)",
+      "registration_start": "2027-01-21",
+      "registration_end": "2027-01-27",
+      "exam_date": "2027-02-03"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 1,
+      "special": true,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT)(한글) 1회 특별 시험",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_date": "2027-02-16"
+    },
+    {
+      "kind": "iso29119",
+      "qualification_id": "P:2017-005241",
+      "round": 1,
+      "special": false,
+      "exam_title": "KSTQB ISO 29119 1회 정기(한/영)",
+      "registration_start": "2027-03-11",
+      "registration_end": "2027-03-17",
+      "exam_date": "2027-03-24"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 1,
+      "special": false,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT) 1회 정기(한글)",
+      "registration_start": "2027-03-11",
+      "registration_end": "2027-03-17",
+      "exam_date": "2027-03-24"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 2,
+      "special": true,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT)(한글) 2회 특별 시험",
+      "registration_start": "2027-04-06",
+      "registration_end": "2027-04-13",
+      "exam_date": "2027-04-20"
+    },
+    {
+      "kind": "basic",
+      "qualification_id": "P:2017-003044",
+      "round": 2,
+      "special": false,
+      "exam_title": "KSTQB Basic Level (KSTQB CTBL) 2회 정기(한글)",
+      "registration_start": "2027-05-20",
+      "registration_end": "2027-05-26",
+      "exam_date": "2027-06-02"
+    },
+    {
+      "kind": "iso29119",
+      "qualification_id": "P:2017-005241",
+      "round": 2,
+      "special": false,
+      "exam_title": "KSTQB ISO 29119 2회 정기(한/영)",
+      "registration_start": "2027-06-10",
+      "registration_end": "2027-06-16",
+      "exam_date": "2027-06-23"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 2,
+      "special": false,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT) 2회 정기(한글)",
+      "registration_start": "2027-06-10",
+      "registration_end": "2027-06-16",
+      "exam_date": "2027-06-23"
+    },
+    {
+      "kind": "iso29119",
+      "qualification_id": "P:2017-005241",
+      "round": 3,
+      "special": false,
+      "exam_title": "KSTQB ISO 29119 3회 정기(한/영)",
+      "registration_start": "2027-09-20",
+      "registration_end": "2027-09-24",
+      "exam_date": "2027-09-29"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 3,
+      "special": false,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT) 3회 정기(한글)",
+      "registration_start": "2027-09-20",
+      "registration_end": "2027-09-24",
+      "exam_date": "2027-09-29"
+    },
+    {
+      "kind": "basic",
+      "qualification_id": "P:2017-003044",
+      "round": 3,
+      "special": false,
+      "exam_title": "KSTQB Basic Level (KSTQB CTBL) 3회 정기(한글)",
+      "registration_start": "2027-10-21",
+      "registration_end": "2027-10-27",
+      "exam_date": "2027-11-03"
+    },
+    {
+      "kind": "iso29119",
+      "qualification_id": "P:2017-005241",
+      "round": 4,
+      "special": false,
+      "exam_title": "KSTQB ISO 29119 4회 정기(한/영)",
+      "registration_start": "2027-12-02",
+      "registration_end": "2027-12-08",
+      "exam_date": "2027-12-15"
+    },
+    {
+      "kind": "genait",
+      "qualification_id": "P:2025-004539",
+      "round": 4,
+      "special": false,
+      "exam_title": "KSTQB 생성형 AI 활용 테스팅(Gen-AIT) 4회 정기(한글)",
+      "registration_start": "2027-12-02",
+      "registration_end": "2027-12-08",
+      "exam_date": "2027-12-15"
+    }
+  ],
+  "result_date_limit": "The official annual table does not publish exact result dates.",
+  "excluded_other_certificates": [
+    "ISTQB",
+    "IREB",
+    "KSTQB Gen-AIT Add-on"
+  ],
+  "imported": true
+}

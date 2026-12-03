@@ -1,0 +1,60 @@
+"""Validate KIE 개인정보보호사 dates and cumulative PQI threshold."""
+
+from __future__ import annotations
+
+import sqlite3
+import tempfile
+import unittest
+from contextlib import closing
+from pathlib import Path
+
+from build_catalog import INSERT_QUALIFICATION, base_row, create_schema as catalog_schema
+from build_exam_events import create_schema as event_schema
+from import_kie_privacy_2026_2027 import (
+    NAME, QID, SOURCE_ID, acquisition_total, build_events, catalog_identity,
+    import_events, official_rows,
+)
+
+
+class KiePrivacyTests(unittest.TestCase):
+    def test_pqi_total_and_two_official_rounds(self) -> None:
+        self.assertEqual(acquisition_total(), 1277)
+        self.assertEqual(official_rows(), [
+            {"round": "제26-12회", "registration_start": "2026-11-23",
+             "registration_end": "2026-12-06", "exam_date": "2026-12-13",
+             "result_date": "2026-12-18"},
+            {"round": "제27-1회", "registration_start": "2026-12-21",
+             "registration_end": "2026-12-29", "exam_date": "2027-01-10",
+             "result_date": "2027-01-15"},
+        ])
+
+    def test_repeat_import_is_idempotent(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            with closing(sqlite3.connect(Path(directory) / "test.sqlite3")) as connection:
+                catalog_schema(connection)
+                event_schema(connection)
+                connection.execute(
+                    "INSERT INTO source_dataset VALUES (?,?,?,?,?,?,?,?,?)",
+                    ("test-catalog", "test", "test", "https://www.pqi.or.kr/",
+                     "test", "2026-12-03", None, "test", 1),
+                )
+                row = base_row(QID, "private", NAME, {"id": "test-catalog"}, 1)
+                row.update(managing_body="(사)한국정보평가협회", status="등록완료",
+                           registration_number="2011-0713")
+                connection.execute(INSERT_QUALIFICATION, row)
+                catalog_identity(connection)
+                events = build_events(official_rows())
+                import_events(connection, events)
+                import_events(connection, events)
+                actual = connection.execute(
+                    "SELECT exam_start,result_date,phase FROM exam_event WHERE source_id=? "
+                    "ORDER BY exam_start", (SOURCE_ID,),
+                ).fetchall()
+                self.assertEqual(actual, [
+                    ("2026-12-13", "2026-12-18", "written"),
+                    ("2027-01-10", "2027-01-15", "written"),
+                ])
+
+
+if __name__ == "__main__":
+    unittest.main()

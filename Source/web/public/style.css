@@ -61,6 +61,7 @@ body.detail-open { overflow: hidden; }
 .schedule-status strong { color: var(--ink); white-space: nowrap; }
 .schedule-status small { color: var(--muted); font-size: .72rem; font-variant-numeric: tabular-nums; }
 .schedule-status-links { margin-left: auto; }
+.related-detail-button { border: 0; padding: 0; background: none; color: var(--accent); font: inherit; text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .schedule-status.partial strong, .schedule-status.unavailable strong { color: #78502a; }
 .event-list { border-top: 1px solid var(--line); }
 .event-card { padding: 13px 1px; border-bottom: 1px solid var(--line); background: none; }

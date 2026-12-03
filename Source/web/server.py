@@ -443,6 +443,8 @@ def apply_schedule_lookup(connection: sqlite3.Connection, item: dict,
         "source_label": source.get("label"),
         "source_kind": source.get("kind"),
         "status_label": source.get("status_label"),
+        "related_qualification_id": qualification_source.get("related_qualification_id"),
+        "related_qualification_label": qualification_source.get("related_qualification_label"),
         "registration_url": source.get("registration_url") or pqi_registration_url(item),
         "reason": reason,
     }

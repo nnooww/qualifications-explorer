@@ -71,12 +71,14 @@ WEEKDAY = "월화수목금토일"
 ROUND_RE = re.compile(r"^[1-4](?:[·‧⋅∙][1-4])*$")
 
 # The reviewed 2027 MOEL table abbreviates or rearranges these official
-# qualification names. Q-Net identifies 보석감정기능사 as 보석감정사, and the two
-# 염색 specialties put 기능사 before the parenthesis in the current catalog.
+# qualification names. Resolve each variant to the current catalog record.
 PDF_FUNCTIONARY_TO_CATALOG = {
     "보석감정기능사": "보석감정사",
     "염색(날염)기능사": "염색기능사(날염)",
     "염색(침염)기능사": "염색기능사(침염)",
+    "신재생에너지발전설비(태양광)기능사": "신재생에너지발전설비기능사(태양광)",
+    "이용기능사": "이용사",
+    "항공전기‧전자정비기능사": "항공전기·전자정비기능사",
 }
 
 

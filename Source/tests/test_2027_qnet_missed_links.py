@@ -18,7 +18,7 @@ from search_index import former_names, search_matches
 
 
 class QNetMissedLinks2027Tests(unittest.TestCase):
-    def test_five_reviewed_moel_subject_names_resolve_to_current_catalog(self):
+    def test_reviewed_moel_subject_names_resolve_to_current_catalog(self):
         source = functionary.source_document()
         with fitz.open(functionary.PDF) as pdf, sqlite3.connect(functionary.DB) as db:
             basic, basic_audit = functionary.build_events(
@@ -31,12 +31,15 @@ class QNetMissedLinks2027Tests(unittest.TestCase):
                 other.catalog_index(db), source,
             )
 
-        self.assertEqual(len(basic), 637)
+        self.assertEqual(len(basic), 655)
         self.assertEqual(len(articles), 890)
         names = {
             "보석감정": "NT:기능사:보석감정사",
             "염색(날염)": "NT:기능사:염색기능사(날염)",
             "염색(침염)": "NT:기능사:염색기능사(침염)",
+            "신재생에너지발전설비(태양광)": "NT:기능사:신재생에너지발전설비기능사(태양광)",
+            "이용": "NT:기능사:이용사",
+            "항공전기‧전자정비": "NT:기능사:항공전기·전자정비기능사",
         }
         for source_name, identifier in names.items():
             rows = [row for row in basic_audit if row["name"] == source_name]
@@ -47,6 +50,17 @@ class QNetMissedLinks2027Tests(unittest.TestCase):
                                 event["qualification_name"] == identifier.rsplit(":", 1)[1] and
                                 event["exam_start"].startswith("2027-")
                                 for event in basic))
+        for identifier, rounds in (
+            ("NT:기능사:신재생에너지발전설비기능사(태양광)", {2, 3, 4}),
+            ("NT:기능사:이용사", {1, 2, 3, 4}),
+            ("NT:기능사:항공전기·전자정비기능사", {2, 4}),
+        ):
+            linked = [event for event in basic if event["qualification_id"] == identifier]
+            self.assertEqual(len(linked), len(rounds) * 2)
+            self.assertEqual({int(event["round_label"].split("기능사 ")[1][0])
+                              for event in linked}, rounds)
+            self.assertEqual({event["phase"] for event in linked},
+                             {"written", "practical"})
         article_rows = [row for row in article_audit
                         if row["name"] == "기상기후" and row["column"] == "기사"]
         self.assertEqual(len(article_rows), 1)

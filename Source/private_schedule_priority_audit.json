@@ -1,29 +1,15 @@
 {
-  "as_of_kst": "2026-11-27T19:17:53+09:00",
+  "as_of_kst": "2026-12-03T14:50:25+09:00",
   "meaning": "PQI-reported 2025 acquisitions >1,000; no saved future exam date. Annual counts do not determine the cumulative 1,000-person exclusion.",
   "high_annual_reported": 151,
-  "high_annual_without_saved_future_exam": 99,
+  "high_annual_without_saved_future_exam": 96,
   "items": [
-    {
-      "id": "P:2014-1112",
-      "name": "데이터분석",
-      "managing_body": "재단법인 한국데이터산업진흥원",
-      "website": "https://www.kdata.or.kr",
-      "reported_acquisitions_2025": 48925
-    },
     {
       "id": "P:2008-0118",
       "name": "한자실력급수",
       "managing_body": "(사)한자교육진흥회",
       "website": "https://www.hanja114.org",
       "reported_acquisitions_2025": 47264
-    },
-    {
-      "id": "P:2011-0771",
-      "name": "SQL",
-      "managing_body": "재단법인 한국데이터산업진흥원",
-      "website": "https://www.kdata.or.kr",
-      "reported_acquisitions_2025": 26160
     },
     {
       "id": "P:2013-1581",
@@ -313,6 +299,13 @@
       "reported_acquisitions_2025": 4823
     },
     {
+      "id": "P:2023-003043",
+      "name": "AICE Future",
+      "managing_body": "주식회사 케이티",
+      "website": "https://kt.com",
+      "reported_acquisitions_2025": 4455
+    },
+    {
       "id": "P:2016-003237",
       "name": "병원코디네이터",
       "managing_body": "한국자격검정진흥원",
@@ -334,13 +327,6 @@
       "reported_acquisitions_2025": 4230
     },
     {
-      "id": "P:2008-0436",
-      "name": "외환전문역I,II종",
-      "managing_body": "(사)한국금융연수원",
-      "website": "https://www.kbi.or.kr",
-      "reported_acquisitions_2025": 4176
-    },
-    {
       "id": "P:2014-0915",
       "name": "암산급수",
       "managing_body": "세광마스터피스",
@@ -355,10 +341,10 @@
       "reported_acquisitions_2025": 3698
     },
     {
-      "id": "P:2008-0438",
-      "name": "신용분석사",
-      "managing_body": "(사)한국금융연수원",
-      "website": "https://www.kbi.or.kr",
+      "id": "P:2013-2423",
+      "name": "펀드투자권유자문인력",
+      "managing_body": "한국금융투자협회",
+      "website": "https://www.kofia.or.kr",
       "reported_acquisitions_2025": 3687
     },
     {
@@ -369,11 +355,25 @@
       "reported_acquisitions_2025": 3685
     },
     {
+      "id": "P:2008-0218",
+      "name": "무역영어",
+      "managing_body": "대한상공회의소",
+      "website": "https://license.korcham.net/",
+      "reported_acquisitions_2025": 3678
+    },
+    {
       "id": "P:2017-002047",
       "name": "커피핸드드립전문가",
       "managing_body": "한국커피바리스타협의회",
       "website": null,
       "reported_acquisitions_2025": 3652
+    },
+    {
+      "id": "P:2008-0013",
+      "name": "국제무역사",
+      "managing_body": "한국무역협회",
+      "website": "https://www.kita.net",
+      "reported_acquisitions_2025": 3144
     },
     {
       "id": "P:2008-0280",
@@ -453,13 +453,6 @@
       "reported_acquisitions_2025": 2092
     },
     {
-      "id": "P:2008-0307",
-      "name": "데이터아키텍처",
-      "managing_body": "재단법인 한국데이터산업진흥원",
-      "website": "https://www.kdata.or.kr",
-      "reported_acquisitions_2025": 2045
-    },
-    {
       "id": "P:2008-0429",
       "name": "신용관리사",
       "managing_body": "신용정보협회",
@@ -507,6 +500,13 @@
       "managing_body": "(사)대한병원행정관리자협회",
       "website": "https://www.kcha.or.kr",
       "reported_acquisitions_2025": 1689
+    },
+    {
+      "id": "P:2015-001261",
+      "name": "펀드투자권유대행인",
+      "managing_body": "한국금융투자협회",
+      "website": "https://www.kofia.or.kr",
+      "reported_acquisitions_2025": 1671
     },
     {
       "id": "P:2014-2881",
@@ -579,13 +579,6 @@
       "reported_acquisitions_2025": 1259
     },
     {
-      "id": "P:2008-0441",
-      "name": "자산관리사(FP)",
-      "managing_body": "(사)한국금융연수원",
-      "website": "https://www.kbi.or.kr",
-      "reported_acquisitions_2025": 1258
-    },
-    {
       "id": "P:2018-002754",
       "name": "국제선항공예약",
       "managing_body": "한진세이버(주)",
@@ -626,20 +619,6 @@
       "managing_body": "사단법인 대한민국줄넘기협회",
       "website": "https://skiprope.co.kr",
       "reported_acquisitions_2025": 1151
-    },
-    {
-      "id": "P:2023-004792",
-      "name": "자금세탁방지업무능력검정시험",
-      "managing_body": "(사)한국금융연수원",
-      "website": "https://www.kbi.or.kr",
-      "reported_acquisitions_2025": 1133
-    },
-    {
-      "id": "P:2010-0118",
-      "name": "영업점컴플라이언스오피서(은행)",
-      "managing_body": "(사)한국금융연수원",
-      "website": "https://www.kbi.or.kr",
-      "reported_acquisitions_2025": 1128
     },
     {
       "id": "P:2023-005987",

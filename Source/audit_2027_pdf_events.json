@@ -5,11 +5,10 @@
   "scope": "2027 regular 기능사; school-only exemption and rolling exams excluded",
   "source_subject_count": 151,
   "status_counts": {
-    "matched": 133,
-    "no_regular_date": 15,
-    "unmatched": 3
+    "matched": 136,
+    "no_regular_date": 15
   },
-  "event_count": 637,
+  "event_count": 655,
   "dates_by_round": {
     "1": {
       "source_page": 9,
@@ -190,59 +189,7 @@
       "status": "matched"
     }
   ],
-  "unmatched_or_ambiguous": [
-    {
-      "pdf_page": 22,
-      "side": "right",
-      "name": "신재생에너지발전설비(태양광)",
-      "rounds_raw": "2·3·4",
-      "rounds": [
-        2,
-        3,
-        4
-      ],
-      "has_written": true,
-      "kind_raw": "",
-      "anchor_y": 358.8,
-      "candidate_qualification_name": "신재생에너지발전설비(태양광)기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
-    },
-    {
-      "pdf_page": 23,
-      "side": "left",
-      "name": "이용",
-      "rounds_raw": "1·2·3·4",
-      "rounds": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "has_written": true,
-      "kind_raw": "",
-      "anchor_y": 162.0,
-      "candidate_qualification_name": "이용기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
-    },
-    {
-      "pdf_page": 24,
-      "side": "right",
-      "name": "항공전기‧전자정비",
-      "rounds_raw": "2·4",
-      "rounds": [
-        2,
-        4
-      ],
-      "has_written": true,
-      "kind_raw": "",
-      "anchor_y": 130.4,
-      "candidate_qualification_name": "항공전기‧전자정비기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
-    }
-  ],
+  "unmatched_or_ambiguous": [],
   "events_sample": [
     {
       "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:1:written",
@@ -1650,8 +1597,10 @@
       "kind_raw": "",
       "anchor_y": 358.8,
       "candidate_qualification_name": "신재생에너지발전설비(태양광)기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
+      "qualification_ids": [
+        "NT:기능사:신재생에너지발전설비기능사(태양광)"
+      ],
+      "status": "matched"
     },
     {
       "pdf_page": 22,
@@ -1998,8 +1947,10 @@
       "kind_raw": "",
       "anchor_y": 162.0,
       "candidate_qualification_name": "이용기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
+      "qualification_ids": [
+        "NT:기능사:이용사"
+      ],
+      "status": "matched"
     },
     {
       "pdf_page": 23,
@@ -3165,8 +3116,10 @@
       "kind_raw": "",
       "anchor_y": 130.4,
       "candidate_qualification_name": "항공전기‧전자정비기능사",
-      "qualification_ids": [],
-      "status": "unmatched"
+      "qualification_ids": [
+        "NT:기능사:항공전기·전자정비기능사"
+      ],
+      "status": "matched"
     },
     {
       "pdf_page": 24,

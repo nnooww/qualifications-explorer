@@ -225,7 +225,7 @@ def _read_aliases(connection: sqlite3.Connection) -> dict[str, tuple[SearchAlias
             continue
         kind = record.get("alias_kind", "former_name")
         if kind not in ("former_name", "abbreviation", "grade", "official_exam_name",
-                        "future_name", "display_name"):
+                        "future_name", "display_name", "related_qualification"):
             continue
         for display in record["aliases"]:
             if not isinstance(display, str):
@@ -391,13 +391,17 @@ def search_matches(
         matched_alias: str | None = None
         matched_alias_kind: str | None = None
         for alias in entry.aliases:
-            alias_score = (
-                0 if alias.key == key else None
-            ) if alias.kind == "grade" else (
-                _initial_score(alias.initials, key, alias=True) if initial_query
-                else _mixed_score(alias.key, alias.initials, key, alias=True) if mixed_query
-                else _name_score(alias.key, key, alias=True)
-            )
+            if alias.kind == "grade":
+                alias_score = 0 if alias.key == key else None
+            elif alias.kind == "related_qualification" and alias.key == key:
+                # The related entry is the public exam; its exact title remains distinct.
+                alias_score = -1
+            elif initial_query:
+                alias_score = _initial_score(alias.initials, key, alias=True)
+            elif mixed_query:
+                alias_score = _mixed_score(alias.key, alias.initials, key, alias=True)
+            else:
+                alias_score = _name_score(alias.key, key, alias=True)
             if alias_score is not None and (score is None or alias_score < score):
                 score = alias_score
                 matched_alias = alias.display

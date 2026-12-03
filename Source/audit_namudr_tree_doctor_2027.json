@@ -1,0 +1,25 @@
+{
+  "checked_at_kst": "2026-12-03T15:13:59+09:00",
+  "applied": true,
+  "qualification_id": "NP:나무의사",
+  "source_url": "https://namudr.kifds.or.kr/customer/notice/selectFileDown.do?atchmnflNo=387&atchmnflSeq=1&boardId=241",
+  "source_sha256": "040b033574430509658be3c5aeaf2e86c2180b7f5b1f03607ba91b5947c0499e",
+  "events": [
+    {
+      "id": "kifds-tree-doctor-2027-plan:1",
+      "phase_raw": "1차 필기",
+      "registration_start": "2027-01-04",
+      "registration_end": "2027-01-08",
+      "exam_start": "2027-02-27",
+      "result_date": "2027-04-16"
+    },
+    {
+      "id": "kifds-tree-doctor-2027-plan:2",
+      "phase_raw": "2차 필기 및 실기",
+      "registration_start": "2027-05-31",
+      "registration_end": "2027-06-04",
+      "exam_start": "2027-07-10",
+      "result_date": "2027-09-10"
+    }
+  ]
+}

@@ -240,11 +240,13 @@
       "status_label": "자격요건과 등록 확인"
     },
     "NP:주택관리사": {
-      "url": "https://www.q-net.or.kr/anc001.do?gId=59&gSite=L&id=anc00101",
+      "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032693809",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "연결된 Q-Net 시험은 주택관리사보 시험입니다. 주택관리사 자격에 그 시험 날짜를 그대로 표시하지 않습니다. 확인한 페이지에서 다음 날짜도 검증되지 않았습니다.",
-      "status_label": "주택관리사보와 구분"
+      "note": "주택관리사는 주택관리사보 자격시험 합격과 법령에 정한 실무경력을 갖춰 자격증을 발급받습니다. 주택관리사만을 위한 별도 정기시험은 없으며, 2027년 주택관리사보 시험 일정은 관련 자격에서 확인할 수 있습니다.",
+      "status_label": "별도 시험 없음",
+      "related_qualification_id": "QN:S:9744",
+      "related_qualification_label": "주택관리사보 2027 시험 일정 보기"
     },
     "NP:준교사": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
@@ -324,11 +326,13 @@
       "status_label": "선행 시험 일정 미공개"
     },
     "NP:한국어교원": {
-      "url": "https://www.q-net.or.kr/rcv003.do?gId=36&gSite=L&id=rcv00305",
+      "url": "https://klp.korean.go.kr/certif/info/detail/relNote",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "Q-Net의 한국어교육능력검정시험은 한국어교원 자격 취득의 한 경로에서 요구되는 별도 시험입니다. 지난 검정시험 날짜를 한국어교원 자격의 다음 시험일로 표시하지 않습니다.",
-      "status_label": "자격심사와 선행 시험 구분"
+      "note": "한국어교원은 등급과 취득 경로에 따라 자격심사를 받습니다. 양성과정 이수자가 3급을 취득하려면 한국어교육능력검정시험에 합격한 후 개인 자격심사를 거쳐야 합니다. 2027년 검정시험 날짜는 이 경로의 선행 시험이며 모든 한국어교원 자격의 시험일은 아닙니다.",
+      "status_label": "3급 양성과정 선행 시험",
+      "related_qualification_id": "QN:S:9660",
+      "related_qualification_label": "양성과정 이수자 3급 검정시험 보기"
     },
     "NP:한약업사": {
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261112&lsiSeq=291819",

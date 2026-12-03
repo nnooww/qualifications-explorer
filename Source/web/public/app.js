@@ -162,6 +162,13 @@ function checkedAtText(value) {
   return `${parts.year}.${parts.month}.${parts.day} ${parts.hour}:${parts.minute} KST`;
 }
 
+function publishedNoDateStatus(lookup) {
+  if (lookup?.date_state !== 'checked_no_date') return '';
+  const label = lookup.status_label || '';
+  return lookup.related_qualification_id || /미시행|별도 시험 없음|폐지 예정/.test(label)
+    ? label : '';
+}
+
 function scheduleLookupMarkup(qualification) {
   const lookup = qualification.schedule_lookup;
   if (!lookup) return '';
@@ -195,11 +202,12 @@ function scheduleLookupMarkup(qualification) {
   };
   const details = sourceDetails[lookup.source_kind] || labels[lookup.status];
   if (!details) return '';
+  const specialStatus = publishedNoDateStatus(lookup);
   const title = qualification.next_exam_is_preliminary_window
     ? '사전공고 시험 기간'
-    : lookup.date_state === 'checked_no_date' ? '아직 일정 공개 안됨'
+    : specialStatus || (lookup.date_state === 'checked_no_date' ? '아직 일정 공개 안됨'
       : lookup.status !== 'live' && lookup.status_label
-        ? lookup.status_label.replaceAll('미확인', '확인 필요') : details[0];
+        ? lookup.status_label.replaceAll('미확인', '확인 필요') : details[0]);
   const rawExplanation = lookup.status === 'stored' && qualification.next_exam_start
     ? '공식 공고에 저장된 일정입니다. 최신 변경은 공식 출처에서 확인해 주세요.'
     : lookup.status !== 'live' && typeof lookup.reason === 'string' && lookup.reason.trim()
@@ -218,7 +226,9 @@ function scheduleLookupMarkup(qualification) {
     ? link(lookup.registration_url, 'PQI 등록정보') : '';
   const issuer = lookup.status === 'unsupported' && !source && qualification.website
     ? link(qualification.website, '시행기관 홈페이지') : '';
-  const links = [source, registration, issuer].filter(Boolean).join(' ');
+  const related = lookup.related_qualification_id
+    ? `<button type="button" class="related-detail-button" data-related-qualification="${escapeMarkup(lookup.related_qualification_id)}">${escapeHtml(lookup.related_qualification_label || '관련 시험 일정 보기')}</button>` : '';
+  const links = [source, registration, issuer, related].filter(Boolean).join(' ');
   return `<div class="schedule-status ${escapeMarkup(lookup.status)}"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(explanation)}</span>${checked ? `<small>${lookup.status === 'stored' && qualification.qnet_live_lookup_attempted ? 'Q-Net 확인' : '확인'} ${escapeHtml(checked)}</small>` : ''}${links ? `<span class="schedule-status-links">${links}</span>` : ''}</div>`;
 }
 
@@ -257,7 +267,8 @@ function resultMarkup(item) {
     : item.matched_alias_kind === 'grade' ? '등급명'
     : item.matched_alias_kind === 'official_exam_name' ? '현재 시험 명칭'
     : item.matched_alias_kind === 'future_name' ? '2027년 시험 명칭'
-    : item.matched_alias_kind === 'display_name' ? '다른 표기' : '이전 명칭';
+    : item.matched_alias_kind === 'display_name' ? '다른 표기'
+    : item.matched_alias_kind === 'related_qualification' ? '관련 자격' : '이전 명칭';
   const alias = item.matched_alias && item.matched_alias !== item.name
     ? `<span class="result-alias">${aliasLabel}: ${escapeHtml(item.matched_alias)}</span>` : '';
   const lookupStatus = item.schedule_lookup?.status;
@@ -293,18 +304,19 @@ function resultMarkup(item) {
   const nextPhase = hasNextExam && item.next_exam_phase && item.next_exam_phase !== 'unspecified'
     ? `, ${phaseLabel(item.next_exam_phase)}` : '';
   const statusLabel = dateState === 'checked_no_date'
-    ? '아직 일정 공개 안됨'
+    ? (publishedNoDateStatus(item.schedule_lookup) || '아직 일정 공개 안됨')
     : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요');
   const nextDate = hasNextExam
     ? compactCardDateRange(item.next_exam_start, item.next_exam_end)
     : dateState === 'rolling' ? (statusLabel || '지역별 상시검정')
       : dateState === 'individual' ? (statusLabel || '개인별 응시')
-        : dateState === 'checked_no_date' ? '아직 일정 공개 안됨' : '공식 일정 확인 필요';
+        : dateState === 'checked_no_date' ? statusLabel : '공식 일정 확인 필요';
   const noDateNote = preliminaryWindow ? '종목별 정확한 시험일 미공개, 최종 공고 확인'
     : hasNextExam ? ''
     : dateState === 'rolling' ? '공식 접수 화면에서 시험장별 날짜 확인'
     : dateState === 'individual' ? '기관 안내에서 응시 시점 확인'
-    : dateState === 'checked_no_date' ? '새 공고는 공식 출처에서 확인'
+    : dateState === 'checked_no_date' ? (publishedNoDateStatus(item.schedule_lookup)
+      ? '공식 출처에서 시행 방식 확인' : '새 공고는 공식 출처에서 확인')
     : lookupStatus === 'unavailable' ? '공식 API 조회 불가, 공개 여부 확인 필요'
     : item.next_exam_requested_grade ? `${requestedGrade}공식 시험 날짜 확인 필요`
     : statusLabel || (lookupStatus === 'empty' ? '공식 API에 현재 등록된 일정 없음'
@@ -422,6 +434,9 @@ function eventMarkup(event) {
   const past = eventIsPast(event);
   const publicExam = String(event.qualification_id || '').startsWith('PUBLIC:');
   const missingDate = publicExam || event.source_id === 'qnet-2027-third-written-practical'
+    || event.source_id === 'kdima-dental-2027-annual'
+    || event.source_id === 'kstqb-2026-2027-annual'
+    || String(event.source_id || '').startsWith('kkf-')
     || String(event.source_id || '').startsWith('kcg-lifeguard-live-')
     || String(event.source_id || '').startsWith('kotsa-air-2026-')
     ? '아직 일정 공개 안됨' : '공식 날짜 확인 필요';
@@ -502,7 +517,7 @@ function detailMarkup(data) {
   const dateScope = q.next_exam_requested_grade ? `요청한 ${q.next_exam_requested_grade}급의` : '이 자격의';
   const noNextTitle = dateState === 'rolling' ? (q.schedule_lookup?.status_label || '상시검정')
     : dateState === 'individual' ? (q.schedule_lookup?.status_label || '개인별 응시')
-      : dateState === 'checked_no_date' ? '아직 일정 공개 안됨' : '공식 일정 확인 필요';
+      : dateState === 'checked_no_date' ? (publishedNoDateStatus(q.schedule_lookup) || '아직 일정 공개 안됨') : '공식 일정 확인 필요';
   const noNextExplanation = dateState === 'rolling'
     ? '시험일은 지역과 시험장별로 다릅니다. 공식 접수 화면에서 예약 가능한 날짜를 확인해 주세요.'
     : dateState === 'individual'
@@ -664,6 +679,8 @@ refs.results.addEventListener('click', (event) => {
 refs.detailClose.addEventListener('click', closeDetail);
 refs.backdrop.addEventListener('click', closeDetail);
 refs.detailContent.addEventListener('click', (event) => {
+  const related = event.target.closest('[data-related-qualification]');
+  if (related) return openDetail(related.dataset.relatedQualification);
   if (event.target.closest('[data-detail-retry]') && state.detailId) return openDetail(state.detailId);
   if (event.target.closest('[data-show-events]') && state.detailData) {
     state.showAllEvents = !state.showAllEvents;
