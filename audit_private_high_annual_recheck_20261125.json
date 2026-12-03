@@ -1,0 +1,3622 @@
+{
+  "generated_at_kst": "2026-11-25T21:40:54+09:00",
+  "as_of_date_kst": "2026-11-25",
+  "scope": "Registered private qualifications with more than 1,000 PQI-reported acquisitions in 2025, used for research priority only",
+  "counts": {
+    "annual_priority_qualifications": 151,
+    "with_saved_future_exam": 52,
+    "without_saved_future_exam": 99,
+    "initial_no_date_qualifications_with_prior_source_audit": 107,
+    "initial_no_date_qualifications_rechecked_this_sweep": 107,
+    "initial_no_date_qualifications_not_rechecked_this_sweep": 0,
+    "second_pass_http_visible_text_probe_only": 28,
+    "second_pass_individual_or_issuer_calendar_review": 79,
+    "new_event_rows_from_this_sweep": 44,
+    "own_import_source_counts": {
+      "brainsem-abacus-2026-27": 4,
+      "kobea-barista-2026-calendar": 7,
+      "topas-online-test-20261125": 9,
+      "topas-reservation-online-test-20261125": 22,
+      "wta-international-instructor-3-oral-2026": 1,
+      "wta-international-instructor-theory-2026-dec": 1
+    },
+    "official_cumulative_acquisition_threshold_exclusions_from_this_sweep": 0
+  },
+  "interpretation": "Every initial no-date qualification has a prior checked-source audit and a second pass. For 28 qualifications the second pass was an HTTP and visible-text probe only; their prior individual source audit remains the main evidence, and inaccessible or dynamic pages remain unresolved. Absence of a saved future date is not proof that no exam is scheduled. Training course dates, model résumé dates, and unverified foreign-issuer dates are excluded. Annual acquisitions are not cumulative totals; no qualification was removed on that basis.",
+  "items": [
+    {
+      "annual_priority_rank": 1,
+      "qualification_id": "P:2008-0191",
+      "registration_number": "2008-0191",
+      "qualification_name": "정보기술자격(ITQ)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 215506,
+      "saved_future_exam_event_count": 16,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 2,
+      "qualification_id": "P:2008-0255",
+      "registration_number": "2008-0255",
+      "qualification_name": "한자급수자격검정",
+      "issuer": "사단법인 대한민국한자교육연구회ㆍ대한검정회",
+      "annual_acquisitions_2025_for_priority_only": 110969,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 3,
+      "qualification_id": "P:2008-0265",
+      "registration_number": "2008-0265",
+      "qualification_name": "디지털정보활용능력(DIAT)",
+      "issuer": "사단법인 한국정보통신진흥협회",
+      "annual_acquisitions_2025_for_priority_only": 74594,
+      "saved_future_exam_event_count": 14,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 4,
+      "qualification_id": "P:2008-0259",
+      "registration_number": "2008-0259",
+      "qualification_name": "전산세무회계",
+      "issuer": "한국세무사회",
+      "annual_acquisitions_2025_for_priority_only": 67389,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 5,
+      "qualification_id": "P:2014-1112",
+      "registration_number": "2014-1112",
+      "qualification_name": "데이터분석",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "annual_acquisitions_2025_for_priority_only": 48925,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 1,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "metadata_date_not_exam",
+          "finding": "2027-01-22 is the public dataset next registration/update date, not a qualification test date; 2026 issuer data file was checked in the prior audit.",
+          "checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 6,
+      "qualification_id": "P:2008-0118",
+      "registration_number": "2008-0118",
+      "qualification_name": "한자실력급수",
+      "issuer": "(사)한자교육진흥회",
+      "annual_acquisitions_2025_for_priority_only": 47264,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 2,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hanja114_highannual_recheck_20261125.json",
+          "status": "official_calendar_last_2026_exam_expired_2027_not_published_on_page"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 7,
+      "qualification_id": "P:2008-0645",
+      "registration_number": "2008-0645",
+      "qualification_name": "한자능력급수",
+      "issuer": "(사)한국어문회",
+      "annual_acquisitions_2025_for_priority_only": 41646,
+      "saved_future_exam_event_count": 2,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 8,
+      "qualification_id": "P:2008-0192",
+      "registration_number": "2008-0192",
+      "qualification_name": "GTQ(그래픽기술자격)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 34899,
+      "saved_future_exam_event_count": 12,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 9,
+      "qualification_id": "P:2011-0771",
+      "registration_number": "2011-0771",
+      "qualification_name": "SQL",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "annual_acquisitions_2025_for_priority_only": 26160,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 3,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "metadata_date_not_exam",
+          "finding": "2027-01-22 is the public dataset next registration/update date, not a qualification test date; 2026 issuer data file was checked in the prior audit.",
+          "checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 10,
+      "qualification_id": "P:2008-0050",
+      "registration_number": "2008-0050",
+      "qualification_name": "KBS한국어능력시험",
+      "issuer": "KBS한국방송공사",
+      "annual_acquisitions_2025_for_priority_only": 22305,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 11,
+      "qualification_id": "P:2013-0384",
+      "registration_number": "2013-0384",
+      "qualification_name": "SMAT(서비스경영자격)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 21168,
+      "saved_future_exam_event_count": 8,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 12,
+      "qualification_id": "P:2009-0342",
+      "registration_number": "2009-0342",
+      "qualification_name": "매경TEST",
+      "issuer": "매일경제신문사",
+      "annual_acquisitions_2025_for_priority_only": 20478,
+      "saved_future_exam_event_count": 8,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 13,
+      "qualification_id": "P:2013-1581",
+      "registration_number": "2013-1581",
+      "qualification_name": "음악실기급수자격(피아노)",
+      "issuer": "(사)한국학원총연합회",
+      "annual_acquisitions_2025_for_priority_only": 19130,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 4,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 14,
+      "qualification_id": "P:2012-0587",
+      "registration_number": "2012-0587",
+      "qualification_name": "바리스타",
+      "issuer": "사단법인한국커피협회",
+      "annual_acquisitions_2025_for_priority_only": 18278,
+      "saved_future_exam_event_count": 54,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 15,
+      "qualification_id": "P:2020-005716",
+      "registration_number": "2020-005716",
+      "qualification_name": "커피관리바리스타",
+      "issuer": "사단법인한국커피협회",
+      "annual_acquisitions_2025_for_priority_only": 15176,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 5,
+      "initial_source_checked": true,
+      "initial_status": "center reservation",
+      "initial_checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 16,
+      "qualification_id": "P:2012-0697",
+      "registration_number": "2012-0697",
+      "qualification_name": "GTQi(그래픽기술자격 일러스트)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 12278,
+      "saved_future_exam_event_count": 12,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 17,
+      "qualification_id": "P:2022-005386",
+      "registration_number": "2022-005386",
+      "qualification_name": "병원동행매니저",
+      "issuer": "주식회사 미래사회교육재단",
+      "annual_acquisitions_2025_for_priority_only": 12024,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 6,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_miraepass_two_highannual_20261125.json",
+          "status": "issuer_self_paced_online_exam_no_fixed_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 18,
+      "qualification_id": "P:2024-005509",
+      "registration_number": "2024-005509",
+      "qualification_name": "통합생활지도사",
+      "issuer": "주식회사 미래사회교육재단",
+      "annual_acquisitions_2025_for_priority_only": 12000,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 7,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_miraepass_two_highannual_20261125.json",
+          "status": "issuer_self_paced_online_exam_no_fixed_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 19,
+      "qualification_id": "P:2013-2421",
+      "registration_number": "2013-2421",
+      "qualification_name": "투자자산운용사",
+      "issuer": "한국금융투자협회",
+      "annual_acquisitions_2025_for_priority_only": 11750,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 8,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kofia_investment_recheck_20261125.json",
+          "status": "official_live_json_no_future_date"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 20,
+      "qualification_id": "P:2018-001151",
+      "registration_number": "2018-001151",
+      "qualification_name": "주산암산검정자격증",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "annual_acquisitions_2025_for_priority_only": 10509,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 9,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_mismatch_and_empty_exam_board",
+          "finding": "PQI-linked exam board contains zero posts and identifies a different legal issuer; exact future exam cannot be attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 21,
+      "qualification_id": "P:2016-005355",
+      "registration_number": "2016-005355",
+      "qualification_name": "코딩창의개발능력(CDT)",
+      "issuer": "사단법인 창의융합인재교육원",
+      "annual_acquisitions_2025_for_priority_only": 10426,
+      "saved_future_exam_event_count": 16,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 22,
+      "qualification_id": "P:2013-1188",
+      "registration_number": "2013-1188",
+      "qualification_name": "AT(Accounting Technician)",
+      "issuer": "한국공인회계사회",
+      "annual_acquisitions_2025_for_priority_only": 10216,
+      "saved_future_exam_event_count": 8,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 23,
+      "qualification_id": "P:2018-004718",
+      "registration_number": "2018-004718",
+      "qualification_name": "파크골프지도자",
+      "issuer": "사단법인 대한파크골프협회",
+      "annual_acquisitions_2025_for_priority_only": 10190,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 10,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.kpga7330.com/news-library/announcements",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.kpga7330.com/news-library/announcements"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 24,
+      "qualification_id": "P:2008-0496",
+      "registration_number": "2008-0496",
+      "qualification_name": "한국한자검정",
+      "issuer": "(사)한국평생교육평가원",
+      "annual_acquisitions_2025_for_priority_only": 8969,
+      "saved_future_exam_event_count": 2,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 25,
+      "qualification_id": "P:2017-000963",
+      "registration_number": "2017-000963",
+      "qualification_name": "원예심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 8536,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 11,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 26,
+      "qualification_id": "P:2018-000166",
+      "registration_number": "2018-000166",
+      "qualification_name": "요양병원관리사",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 8524,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 12,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=546"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 27,
+      "qualification_id": "P:2017-002251",
+      "registration_number": "2017-002251",
+      "qualification_name": "실버병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 7952,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 13,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 28,
+      "qualification_id": "P:2025-001566",
+      "registration_number": "2025-001566",
+      "qualification_name": "프리다이빙",
+      "issuer": "피에스에이 코리아",
+      "annual_acquisitions_2025_for_priority_only": 7947,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 14,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.psaifreediving.com/services-4",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.psaifreediving.com/services-4"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 29,
+      "qualification_id": "P:2019-002047",
+      "registration_number": "2019-002047",
+      "qualification_name": "독서심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7691,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 15,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 30,
+      "qualification_id": "P:2018-001149",
+      "registration_number": "2018-001149",
+      "qualification_name": "실버두뇌활동주산교육지도사",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "annual_acquisitions_2025_for_priority_only": 7660,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 16,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_mismatch_and_empty_exam_board",
+          "finding": "Same site mismatch and empty board; exact future exam cannot be attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 31,
+      "qualification_id": "P:2022-004642",
+      "registration_number": "2022-004642",
+      "qualification_name": "AI CERTIFICATE FOR EVERYONE",
+      "issuer": "주식회사 케이티",
+      "annual_acquisitions_2025_for_priority_only": 7639,
+      "saved_future_exam_event_count": 5,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 32,
+      "qualification_id": "P:2016-003235",
+      "registration_number": "2016-003235",
+      "qualification_name": "병원행정지도관리사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7568,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 17,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 33,
+      "qualification_id": "P:2016-002551",
+      "registration_number": "2016-002551",
+      "qualification_name": "안전교육지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7541,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 18,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 34,
+      "qualification_id": "P:2016-002982",
+      "registration_number": "2016-002982",
+      "qualification_name": "색종이접기지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7526,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 19,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 35,
+      "qualification_id": "P:2016-003205",
+      "registration_number": "2016-003205",
+      "qualification_name": "음악심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7525,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 20,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 36,
+      "qualification_id": "P:2017-001044",
+      "registration_number": "2017-001044",
+      "qualification_name": "병원행정관리사",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 7524,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 21,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=392"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 37,
+      "qualification_id": "P:2017-000681",
+      "registration_number": "2017-000681",
+      "qualification_name": "한자지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 7523,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 22,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 38,
+      "qualification_id": "P:2017-001040",
+      "registration_number": "2017-001040",
+      "qualification_name": "병원서비스매니저",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 7520,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 23,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 39,
+      "qualification_id": "P:2016-003203",
+      "registration_number": "2016-003203",
+      "qualification_name": "노인미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6912,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 24,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 40,
+      "qualification_id": "P:2016-002983",
+      "registration_number": "2016-002983",
+      "qualification_name": "웃음건강지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6854,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 25,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 41,
+      "qualification_id": "P:2019-002049",
+      "registration_number": "2019-002049",
+      "qualification_name": "인지행동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6587,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 26,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 42,
+      "qualification_id": "P:2016-002636",
+      "registration_number": "2016-002636",
+      "qualification_name": "커피바리스타",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6583,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 27,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 43,
+      "qualification_id": "P:2016-002984",
+      "registration_number": "2016-002984",
+      "qualification_name": "캘리그라피지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6583,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 28,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 44,
+      "qualification_id": "P:2018-001749",
+      "registration_number": "2018-001749",
+      "qualification_name": "요양병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 6539,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 29,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 45,
+      "qualification_id": "P:2017-001915",
+      "registration_number": "2017-001915",
+      "qualification_name": "퍼스널컬러컨설턴트",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 6523,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 30,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 46,
+      "qualification_id": "P:2017-001038",
+      "registration_number": "2017-001038",
+      "qualification_name": "병원CSLeaders(관리사)",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 6452,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 31,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 47,
+      "qualification_id": "P:2008-0204",
+      "registration_number": "2008-0204",
+      "qualification_name": "애견미용사",
+      "issuer": "사단법인한국애견연맹",
+      "annual_acquisitions_2025_for_priority_only": 6329,
+      "saved_future_exam_event_count": 53,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 32,
+      "initial_source_checked": true,
+      "initial_status": "published",
+      "initial_checked_source_url": "https://www.thekkf.or.kr/new_home/05_license/test_apply.php?t=1",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kkf_groomer_applications_20261125.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 48,
+      "qualification_id": "P:2012-1381",
+      "registration_number": "2012-1381",
+      "qualification_name": "정리수납전문가",
+      "issuer": "한국정리수납협회",
+      "annual_acquisitions_2025_for_priority_only": 6146,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 33,
+      "initial_source_checked": true,
+      "initial_status": "center reservation",
+      "initial_checked_source_url": "https://exam.dumin.co.kr/login/TC21-012",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://exam.dumin.co.kr/login/TC21-012"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 49,
+      "qualification_id": "P:2008-0106",
+      "registration_number": "2008-0106",
+      "qualification_name": "재경관리사",
+      "issuer": "삼일회계법인",
+      "annual_acquisitions_2025_for_priority_only": 6117,
+      "saved_future_exam_event_count": 8,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 50,
+      "qualification_id": "P:2017-004205",
+      "registration_number": "2017-004205",
+      "qualification_name": "요양병원보험심사청구사",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 6012,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 34,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 51,
+      "qualification_id": "P:2017-003360",
+      "registration_number": "2017-003360",
+      "qualification_name": "병원진료접수매니저",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 5985,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 35,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 52,
+      "qualification_id": "P:2016-003209",
+      "registration_number": "2016-003209",
+      "qualification_name": "미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5771,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 36,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 53,
+      "qualification_id": "P:2016-003206",
+      "registration_number": "2016-003206",
+      "qualification_name": "아동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5698,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 37,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 54,
+      "qualification_id": "P:2008-0268",
+      "registration_number": "2008-0268",
+      "qualification_name": "리눅스마스터",
+      "issuer": "사단법인 한국정보통신진흥협회",
+      "annual_acquisitions_2025_for_priority_only": 5520,
+      "saved_future_exam_event_count": 12,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 55,
+      "qualification_id": "P:2008-0212",
+      "registration_number": "2008-0212",
+      "qualification_name": "네트워크관리사",
+      "issuer": "(사)한국정보통신자격협회",
+      "annual_acquisitions_2025_for_priority_only": 5443,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 56,
+      "qualification_id": "P:2016-003204",
+      "registration_number": "2016-003204",
+      "qualification_name": "아동청소년심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5369,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 38,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 57,
+      "qualification_id": "P:2016-003234",
+      "registration_number": "2016-003234",
+      "qualification_name": "병원진료접수매니저",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5363,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 39,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 58,
+      "qualification_id": "P:2008-0194",
+      "registration_number": "2008-0194",
+      "qualification_name": "ERP인사정보관리사",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 5354,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 59,
+      "qualification_id": "P:2008-0105",
+      "registration_number": "2008-0105",
+      "qualification_name": "회계관리",
+      "issuer": "삼일회계법인",
+      "annual_acquisitions_2025_for_priority_only": 5325,
+      "saved_future_exam_event_count": 16,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 60,
+      "qualification_id": "P:2016-003207",
+      "registration_number": "2016-003207",
+      "qualification_name": "아동미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5298,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 40,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 61,
+      "qualification_id": "P:2016-003208",
+      "registration_number": "2016-003208",
+      "qualification_name": "노인심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 5239,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 41,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 62,
+      "qualification_id": "P:2017-001363",
+      "registration_number": "2017-001363",
+      "qualification_name": "커피바리스타전문가",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 5236,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 42,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=390"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 63,
+      "qualification_id": "P:2008-0221",
+      "registration_number": "2008-0221",
+      "qualification_name": "상공회의소한자",
+      "issuer": "대한상공회의소",
+      "annual_acquisitions_2025_for_priority_only": 5207,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 43,
+      "initial_source_checked": true,
+      "initial_status": "center reservation",
+      "initial_checked_source_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 64,
+      "qualification_id": "P:2008-0193",
+      "registration_number": "2008-0193",
+      "qualification_name": "ERP회계정보관리사",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 5096,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 65,
+      "qualification_id": "P:2021-004248",
+      "registration_number": "2021-004248",
+      "qualification_name": "커피바리스타",
+      "issuer": "주식회사 국제커피바리스타협회",
+      "annual_acquisitions_2025_for_priority_only": 4856,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 44,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "official_pqi_no_issuer_calendar;_training_date_is_not_exam_date",
+          "finding": "PQI names the exact qualification and no issuer public calendar. Work24 shows an exact-number training course ending in December 2026, but the course dates do not identify the qualification exam date.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 66,
+      "qualification_id": "P:2017-001042",
+      "registration_number": "2017-001042",
+      "qualification_name": "병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 4823,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 45,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 67,
+      "qualification_id": "P:2008-0045",
+      "registration_number": "2008-0045",
+      "qualification_name": "CS Leaders(관리사)",
+      "issuer": "(사)한국정보평가협회",
+      "annual_acquisitions_2025_for_priority_only": 4745,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 68,
+      "qualification_id": "P:2009-0020",
+      "registration_number": "2009-0020",
+      "qualification_name": "주산과암산",
+      "issuer": "(사)한국주산협회",
+      "annual_acquisitions_2025_for_priority_only": 4671,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 69,
+      "qualification_id": "P:2023-003043",
+      "registration_number": "2023-003043",
+      "qualification_name": "AICE Future",
+      "issuer": "주식회사 케이티",
+      "annual_acquisitions_2025_for_priority_only": 4455,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 70,
+      "qualification_id": "P:2016-003237",
+      "registration_number": "2016-003237",
+      "qualification_name": "병원코디네이터",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 4321,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 46,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 71,
+      "qualification_id": "P:2017-001041",
+      "registration_number": "2017-001041",
+      "qualification_name": "병원원무행정사",
+      "issuer": "한국병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 4236,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 47,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=602"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 72,
+      "qualification_id": "P:2015-006363",
+      "registration_number": "2015-006363",
+      "qualification_name": "치과보험청구사",
+      "issuer": "대한치과건강보험협회",
+      "annual_acquisitions_2025_for_priority_only": 4232,
+      "saved_future_exam_event_count": 4,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 73,
+      "qualification_id": "P:2016-003210",
+      "registration_number": "2016-003210",
+      "qualification_name": "심리분석사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 4230,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 48,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 74,
+      "qualification_id": "P:2008-0436",
+      "registration_number": "2008-0436",
+      "qualification_name": "외환전문역I,II종",
+      "issuer": "(사)한국금융연수원",
+      "annual_acquisitions_2025_for_priority_only": 4176,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 49,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 75,
+      "qualification_id": "P:2014-0915",
+      "registration_number": "2014-0915",
+      "qualification_name": "암산급수",
+      "issuer": "세광마스터피스",
+      "annual_acquisitions_2025_for_priority_only": 3904,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 50,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://magicsem.co.kr/test/mental.html",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_magicsem_amsan_recheck_20261125.json",
+          "status": "official_public_home_only_past_exam"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 76,
+      "qualification_id": "P:2017-001266",
+      "registration_number": "2017-001266",
+      "qualification_name": "항공예약",
+      "issuer": "토파스여행정보주식회사",
+      "annual_acquisitions_2025_for_priority_only": 3842,
+      "saved_future_exam_event_count": 22,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 51,
+      "initial_source_checked": true,
+      "initial_status": "center reservation",
+      "initial_checked_source_url": "https://edu.topasweb.com/academy",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_topas_reservation_online_test_20261125.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 77,
+      "qualification_id": "P:2016-002635",
+      "registration_number": "2016-002635",
+      "qualification_name": "아동요리지도사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 3698,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 52,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://nile-edu.net/home/order/enroll.php?item=407",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 78,
+      "qualification_id": "P:2008-0438",
+      "registration_number": "2008-0438",
+      "qualification_name": "신용분석사",
+      "issuer": "(사)한국금융연수원",
+      "annual_acquisitions_2025_for_priority_only": 3687,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 53,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 79,
+      "qualification_id": "P:2013-2423",
+      "registration_number": "2013-2423",
+      "qualification_name": "펀드투자권유자문인력",
+      "issuer": "한국금융투자협회",
+      "annual_acquisitions_2025_for_priority_only": 3687,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 80,
+      "qualification_id": "P:2017-002046",
+      "registration_number": "2017-002046",
+      "qualification_name": "커피품질평가사",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 3685,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 54,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=463"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 81,
+      "qualification_id": "P:2008-0218",
+      "registration_number": "2008-0218",
+      "qualification_name": "무역영어",
+      "issuer": "대한상공회의소",
+      "annual_acquisitions_2025_for_priority_only": 3678,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 82,
+      "qualification_id": "P:2017-002047",
+      "registration_number": "2017-002047",
+      "qualification_name": "커피핸드드립전문가",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 3652,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 55,
+      "initial_source_checked": true,
+      "initial_status": "no fixed date announced",
+      "initial_checked_source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "initial_audit_path": "audit_private_priority_a_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=464"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 83,
+      "qualification_id": "P:2024-001939",
+      "registration_number": "2024-001939",
+      "qualification_name": "코딩활용능력",
+      "issuer": "사단법인 한국정보통신진흥협회",
+      "annual_acquisitions_2025_for_priority_only": 3615,
+      "saved_future_exam_event_count": 12,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 84,
+      "qualification_id": "P:2017-002743",
+      "registration_number": "2017-002743",
+      "qualification_name": "SW코딩자격",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 3429,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 85,
+      "qualification_id": "P:2013-2422",
+      "registration_number": "2013-2422",
+      "qualification_name": "파생상품투자권유자문인력",
+      "issuer": "한국금융투자협회",
+      "annual_acquisitions_2025_for_priority_only": 3281,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 86,
+      "qualification_id": "P:2018-005136",
+      "registration_number": "2018-005136",
+      "qualification_name": "CAD실무능력평가(CAT)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 3201,
+      "saved_future_exam_event_count": 12,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 87,
+      "qualification_id": "P:2008-0196",
+      "registration_number": "2008-0196",
+      "qualification_name": "ERP물류정보관리사",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 3170,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 88,
+      "qualification_id": "P:2008-0013",
+      "registration_number": "2008-0013",
+      "qualification_name": "국제무역사",
+      "issuer": "한국무역협회",
+      "annual_acquisitions_2025_for_priority_only": 3144,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 89,
+      "qualification_id": "P:2024-002196",
+      "registration_number": "2024-002196",
+      "qualification_name": "AI-POT(AI프롬프트활용능력)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 3113,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 90,
+      "qualification_id": "P:2008-0280",
+      "registration_number": "2008-0280",
+      "qualification_name": "한자어능력",
+      "issuer": "사단법인 한국정보관리협회",
+      "annual_acquisitions_2025_for_priority_only": 2986,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 56,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 91,
+      "qualification_id": "P:2016-003236",
+      "registration_number": "2016-003236",
+      "qualification_name": "병원서비스매니저",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 2698,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 57,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://nile-edu.net/",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 92,
+      "qualification_id": "P:2014-5715",
+      "registration_number": "2014-5715",
+      "qualification_name": "GTQid(그래픽기술자격인디자인)",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 2692,
+      "saved_future_exam_event_count": 4,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 93,
+      "qualification_id": "P:2021-005939",
+      "registration_number": "2021-005939",
+      "qualification_name": "알파인스키지도자",
+      "issuer": "사단법인 대한스키스노보드협회",
+      "annual_acquisitions_2025_for_priority_only": 2637,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 58,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://ski.sports.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://ski.sports.or.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 94,
+      "qualification_id": "P:2008-0195",
+      "registration_number": "2008-0195",
+      "qualification_name": "ERP생산정보관리사",
+      "issuer": "한국생산성본부",
+      "annual_acquisitions_2025_for_priority_only": 2551,
+      "saved_future_exam_event_count": 6,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 95,
+      "qualification_id": "P:2016-002714",
+      "registration_number": "2016-002714",
+      "qualification_name": "심리복지상담사",
+      "issuer": "한국자격검정진흥원",
+      "annual_acquisitions_2025_for_priority_only": 2504,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 59,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://nile-edu.net/",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 96,
+      "qualification_id": "P:2008-0630",
+      "registration_number": "2008-0630",
+      "qualification_name": "반려견스타일리스트",
+      "issuer": "(사)한국애견협회",
+      "annual_acquisitions_2025_for_priority_only": 2501,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 97,
+      "qualification_id": "P:2010-0266",
+      "registration_number": "2010-0266",
+      "qualification_name": "학교폭력상담사",
+      "issuer": "비티에프푸른나무재단",
+      "annual_acquisitions_2025_for_priority_only": 2342,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 60,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.btf.or.kr/",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "unrelated_news_dates_not_exam",
+          "finding": "Future-looking dates are for BTF donation report, teacher training, and UN youth program, not the registered 학교폭력상담사 exam.",
+          "checked_source_url": "https://www.btf.or.kr/"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 98,
+      "qualification_id": "P:2010-0138",
+      "registration_number": "2010-0138",
+      "qualification_name": "KAC/Korea Associate Coach",
+      "issuer": "(사)한국코치협회",
+      "annual_acquisitions_2025_for_priority_only": 2338,
+      "saved_future_exam_event_count": 13,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 99,
+      "qualification_id": "P:2020-004171",
+      "registration_number": "2020-004171",
+      "qualification_name": "은퇴설계전문가(ARPS)",
+      "issuer": "사단법인한국에프피협회",
+      "annual_acquisitions_2025_for_priority_only": 2325,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 61,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.fpkorea.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_fpkorea_arps_cpe_recheck_20261125.json",
+          "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 100,
+      "qualification_id": "P:2019-000525",
+      "registration_number": "2019-000525",
+      "qualification_name": "책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "annual_acquisitions_2025_for_priority_only": 2258,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 62,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.bookplays.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.bookplays.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 101,
+      "qualification_id": "P:2019-003839",
+      "registration_number": "2019-003839",
+      "qualification_name": "임산부운동처방사",
+      "issuer": "(주)맘스",
+      "annual_acquisitions_2025_for_priority_only": 2226,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 63,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://momsbodycare.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://momsbodycare.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 102,
+      "qualification_id": "P:2021-002652",
+      "registration_number": "2021-002652",
+      "qualification_name": "영상정보관리사",
+      "issuer": "(사)한국정보통신자격협회",
+      "annual_acquisitions_2025_for_priority_only": 2171,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 103,
+      "qualification_id": "P:2013-2420",
+      "registration_number": "2013-2420",
+      "qualification_name": "증권투자권유자문인력",
+      "issuer": "한국금융투자협회",
+      "annual_acquisitions_2025_for_priority_only": 2158,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 64,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 104,
+      "qualification_id": "P:2013-2672",
+      "registration_number": "2013-2672",
+      "qualification_name": "음악실기급수자격(실용피아노)",
+      "issuer": "(사)한국학원총연합회",
+      "annual_acquisitions_2025_for_priority_only": 2148,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 65,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.ma.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.ma.or.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 105,
+      "qualification_id": "P:2015-000114",
+      "registration_number": "2015-000114",
+      "qualification_name": "카페바리스타",
+      "issuer": "주식회사 한국바리스타산업진흥원",
+      "annual_acquisitions_2025_for_priority_only": 2116,
+      "saved_future_exam_event_count": 15,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 106,
+      "qualification_id": "P:2014-2181",
+      "registration_number": "2014-2181",
+      "qualification_name": "창의프로그래밍능력평가",
+      "issuer": "(사)한국정보통신능력개발원",
+      "annual_acquisitions_2025_for_priority_only": 2092,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 66,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.csk.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+          "finding": "The official issuer lists the exact CPT registration and examination information but no future fixed exam date on these public pages.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 107,
+      "qualification_id": "P:2008-0646",
+      "registration_number": "2008-0646",
+      "qualification_name": "AFPK(재무설계사)",
+      "issuer": "사단법인한국재무설계협회",
+      "annual_acquisitions_2025_for_priority_only": 2059,
+      "saved_future_exam_event_count": 3,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 108,
+      "qualification_id": "P:2008-0307",
+      "registration_number": "2008-0307",
+      "qualification_name": "데이터아키텍처",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "annual_acquisitions_2025_for_priority_only": 2045,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 67,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.dataq.or.kr/www/accept/schedule.do"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 109,
+      "qualification_id": "P:2008-0429",
+      "registration_number": "2008-0429",
+      "qualification_name": "신용관리사",
+      "issuer": "신용정보협회",
+      "annual_acquisitions_2025_for_priority_only": 2040,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 68,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 110,
+      "qualification_id": "P:2017-001364",
+      "registration_number": "2017-001364",
+      "qualification_name": "와인소믈리에",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 2036,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 69,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "no_public_issuer_site_or_exact_future_calendar",
+          "finding": "PQI exact-registration detail has no issuer site; no current issuer-operated calendar for this wine sommelier registration was located.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 111,
+      "qualification_id": "P:2025-006458",
+      "registration_number": "2025-006458",
+      "qualification_name": "커피감정평가사",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 1985,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 70,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=846"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 112,
+      "qualification_id": "P:2021-005427",
+      "registration_number": "2021-005427",
+      "qualification_name": "연금상담전문가",
+      "issuer": "사단법인한국에프피협회",
+      "annual_acquisitions_2025_for_priority_only": 1842,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 71,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.fpkorea.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_fpkorea_arps_cpe_recheck_20261125.json",
+          "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 113,
+      "qualification_id": "P:2012-1118",
+      "registration_number": "2012-1118",
+      "qualification_name": "카페바리스타",
+      "issuer": "(사)한국식음료외식조리교육협회",
+      "annual_acquisitions_2025_for_priority_only": 1780,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 72,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.ncook.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+          "finding": "The official issuer lists the exact Cafe Barista registration. The exam-information board displays old national technical exam entries, not a current date for this private registration.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 114,
+      "qualification_id": "P:2018-005340",
+      "registration_number": "2018-005340",
+      "qualification_name": "초등책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "annual_acquisitions_2025_for_priority_only": 1700,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 73,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.bookplays.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.bookplays.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 115,
+      "qualification_id": "P:2008-0033",
+      "registration_number": "2008-0033",
+      "qualification_name": "병원행정사",
+      "issuer": "(사)대한병원행정관리자협회",
+      "annual_acquisitions_2025_for_priority_only": 1689,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 74,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.kcha.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kcha_hospital_admin_health_insurance_20261125.json",
+          "status": "2026_issuer_notice_exam_expired_and_2027_notice_not_located",
+          "finding": "The attached original issuer letter names this exact exam and issuer. The issuer website timed out during direct recheck. No future date is inferred from the 2026 letter.",
+          "checked_source_url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 116,
+      "qualification_id": "P:2012-1136",
+      "registration_number": "2012-1136",
+      "qualification_name": "검색광고마케터",
+      "issuer": "사단법인 한국정보통신진흥협회",
+      "annual_acquisitions_2025_for_priority_only": 1673,
+      "saved_future_exam_event_count": 8,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 117,
+      "qualification_id": "P:2015-001261",
+      "registration_number": "2015-001261",
+      "qualification_name": "펀드투자권유대행인",
+      "issuer": "한국금융투자협회",
+      "annual_acquisitions_2025_for_priority_only": 1671,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 118,
+      "qualification_id": "P:2014-2881",
+      "registration_number": "2014-2881",
+      "qualification_name": "병원서비스코디네이터",
+      "issuer": "한국서비스인증협회",
+      "annual_acquisitions_2025_for_priority_only": 1642,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 75,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.kservicecs.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.kservicecs.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 119,
+      "qualification_id": "P:2017-001265",
+      "registration_number": "2017-001265",
+      "qualification_name": "항공발권",
+      "issuer": "토파스여행정보주식회사",
+      "annual_acquisitions_2025_for_priority_only": 1624,
+      "saved_future_exam_event_count": 9,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 76,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_topas_online_test_20261125.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 120,
+      "qualification_id": "P:2015-001256",
+      "registration_number": "2015-001256",
+      "qualification_name": "안전요원",
+      "issuer": "사단법인 대한안전연합",
+      "annual_acquisitions_2025_for_priority_only": 1613,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 77,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://kshu.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "different_qualification_or_course_dates_not_exam",
+          "finding": "The 2027 dates on the issuer home page refer to 숲길등산지도사 training registration, not registered 안전요원 exam.",
+          "checked_source_url": "https://kshu.or.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 121,
+      "qualification_id": "P:2017-003336",
+      "registration_number": "2017-003336",
+      "qualification_name": "커피로스팅마스터",
+      "issuer": "한국커피바리스타협의회",
+      "annual_acquisitions_2025_for_priority_only": 1589,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 78,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=519"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 122,
+      "qualification_id": "P:2018-003772",
+      "registration_number": "2018-003772",
+      "qualification_name": "관리소ERP운영사",
+      "issuer": "사단법인 한국주거문화정보협회",
+      "annual_acquisitions_2025_for_priority_only": 1586,
+      "saved_future_exam_event_count": 4,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 79,
+      "initial_source_checked": true,
+      "initial_status": "published_future_date_saved",
+      "initial_checked_source_url": "https://kaeia.or.kr/bbs/board.php?bo_table=news&wr_id=481",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kaeia_erp_2026_dec.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 123,
+      "qualification_id": "P:2018-005392",
+      "registration_number": "2018-005392",
+      "qualification_name": "홈카페마스터",
+      "issuer": "사단법인한국커피협회",
+      "annual_acquisitions_2025_for_priority_only": 1580,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 80,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 124,
+      "qualification_id": "P:2023-002556",
+      "registration_number": "2023-002556",
+      "qualification_name": "병원동행매니저",
+      "issuer": "(주)한국교육평가개발원",
+      "annual_acquisitions_2025_for_priority_only": 1580,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 81,
+      "initial_source_checked": true,
+      "initial_status": "center_reservation_or_on_demand",
+      "initial_checked_source_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 125,
+      "qualification_id": "P:2023-006090",
+      "registration_number": "2023-006090",
+      "qualification_name": "통·번역사자격시험",
+      "issuer": "(주) 케이비티영어교육",
+      "annual_acquisitions_2025_for_priority_only": 1511,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 82,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://api.kutest.kr/tests/store/",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "official_exam_api_requires_authentication",
+          "finding": "The issuer-linked exam API returns HTTP 401 without an account, so its dates cannot be publicly verified.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 126,
+      "qualification_id": "P:2021-002870",
+      "registration_number": "2021-002870",
+      "qualification_name": "병원코디네이터",
+      "issuer": "대한병원코디네이터협회",
+      "annual_acquisitions_2025_for_priority_only": 1493,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 83,
+      "initial_source_checked": true,
+      "initial_status": "published_future_date_saved",
+      "initial_checked_source_url": "https://www.khca.or.kr/community/notice.asp?idx=6125&mode=view",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_khca_hospital_coordinator_2026_dec.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 127,
+      "qualification_id": "P:2018-003566",
+      "registration_number": "2018-003566",
+      "qualification_name": "바리스타",
+      "issuer": "한국바리스타교육협회(KBEA)",
+      "annual_acquisitions_2025_for_priority_only": 1478,
+      "saved_future_exam_event_count": 7,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 84,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "http://www.kobea.co.kr/bbs/board.php?bo_table=notice&wr_id=57",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kobea_barista_2026.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 128,
+      "qualification_id": "P:2010-0482",
+      "registration_number": "2010-0482",
+      "qualification_name": "바둑급증",
+      "issuer": "한국바둑협회",
+      "annual_acquisitions_2025_for_priority_only": 1419,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 85,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.hbaduk.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_page_unreliable_no_qualification_calendar_verified",
+          "finding": "The landing frame has recent unrelated spam-like posts; the exact qualification registration and any verifiable current exam calendar are absent from the public page.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 129,
+      "qualification_id": "P:2013-0972",
+      "registration_number": "2013-0972",
+      "qualification_name": "커피바리스타",
+      "issuer": "사단법인한국관광음식문화협회",
+      "annual_acquisitions_2025_for_priority_only": 1315,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 86,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.kofa.co.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.kofa.co.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 130,
+      "qualification_id": "P:2009-0207",
+      "registration_number": "2009-0207",
+      "qualification_name": "6시그마프로젝트자격인증",
+      "issuer": "주식회사 한국커리어개발원",
+      "annual_acquisitions_2025_for_priority_only": 1307,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 87,
+      "initial_source_checked": true,
+      "initial_status": "center_reservation_or_on_demand",
+      "initial_checked_source_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 131,
+      "qualification_id": "P:2015-000456",
+      "registration_number": "2015-000456",
+      "qualification_name": "커피바리스타",
+      "issuer": "(주) 월드커피바리스타협회",
+      "annual_acquisitions_2025_for_priority_only": 1259,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 88,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.cbaw.co.kr/page/sub2_1.php",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.cbaw.co.kr/page/sub2_1.php"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 132,
+      "qualification_id": "P:2008-0441",
+      "registration_number": "2008-0441",
+      "qualification_name": "자산관리사(FP)",
+      "issuer": "(사)한국금융연수원",
+      "annual_acquisitions_2025_for_priority_only": 1258,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 89,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 133,
+      "qualification_id": "P:2018-002754",
+      "registration_number": "2018-002754",
+      "qualification_name": "국제선항공예약",
+      "issuer": "한진세이버(주)",
+      "annual_acquisitions_2025_for_priority_only": 1257,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 90,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.hanjinsabre.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "airline_news_dates_not_exam",
+          "finding": "The issuer home page dates refer to airline ticketing news, promotions, and maintenance, not the international air reservation qualification exam.",
+          "checked_source_url": "https://www.hanjinsabre.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 134,
+      "qualification_id": "P:2014-6226",
+      "registration_number": "2014-6226",
+      "qualification_name": "커피지도사",
+      "issuer": "사단법인한국커피협회",
+      "annual_acquisitions_2025_for_priority_only": 1219,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 91,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 135,
+      "qualification_id": "P:2020-004060",
+      "registration_number": "2020-004060",
+      "qualification_name": "매직셈뉴암산급수",
+      "issuer": "세광마스터피스",
+      "annual_acquisitions_2025_for_priority_only": 1218,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 92,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://www.magicsem.co.kr/main/main.html",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "last_visible_exam_expired",
+          "finding": "Official page shows 뉴암산급수 84회 test on 2026-11-21, already past; no later fixed test on checked home page.",
+          "checked_source_url": "https://www.magicsem.co.kr/main/main.html"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 136,
+      "qualification_id": "P:2023-001378",
+      "registration_number": "2023-001378",
+      "qualification_name": "영어독서문해력자격인증",
+      "issuer": "케이알에스에이(KRSA)영어독서코칭전문가협회",
+      "annual_acquisitions_2025_for_priority_only": 1172,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 93,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_site_not_verified_for_exact_registration",
+          "finding": "A KRSA conference domain uses a different association name and has no exact registration number or qualification exam calendar; no date was attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 137,
+      "qualification_id": "P:2024-004478",
+      "registration_number": "2024-004478",
+      "qualification_name": "노인돌봄생활지원사",
+      "issuer": "한국안전돌봄",
+      "annual_acquisitions_2025_for_priority_only": 1165,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 94,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "no_public_issuer_site_or_exact_future_calendar",
+          "finding": "PQI lists no issuer website or examination schedule for this exact registration; no official future date was verified.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 138,
+      "qualification_id": "P:2021-004929",
+      "registration_number": "2021-004929",
+      "qualification_name": "줄넘기지도자",
+      "issuer": "사단법인 대한민국줄넘기협회",
+      "annual_acquisitions_2025_for_priority_only": 1151,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 95,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://skiprope.co.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://skiprope.co.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 139,
+      "qualification_id": "P:2010-0516",
+      "registration_number": "2010-0516",
+      "qualification_name": "개인정보관리사(CPPG)",
+      "issuer": "(사)한국씨피오포럼",
+      "annual_acquisitions_2025_for_priority_only": 1133,
+      "saved_future_exam_event_count": 1,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": null,
+      "initial_source_checked": false,
+      "initial_status": "had_saved_future_exam_at_initial_snapshot",
+      "initial_checked_source_url": null,
+      "initial_audit_path": null,
+      "rechecked_this_sweep": false,
+      "second_pass_depth": "no_second_pass",
+      "recheck_audits": [],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 140,
+      "qualification_id": "P:2023-004792",
+      "registration_number": "2023-004792",
+      "qualification_name": "자금세탁방지업무능력검정시험",
+      "issuer": "(사)한국금융연수원",
+      "annual_acquisitions_2025_for_priority_only": 1133,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 96,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.kbi.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 141,
+      "qualification_id": "P:2010-0118",
+      "registration_number": "2010-0118",
+      "qualification_name": "영업점컴플라이언스오피서(은행)",
+      "issuer": "(사)한국금융연수원",
+      "annual_acquisitions_2025_for_priority_only": 1128,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 97,
+      "initial_source_checked": true,
+      "initial_status": "no_published_future_date_on_checked_calendar",
+      "initial_checked_source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 142,
+      "qualification_id": "P:2012-0404",
+      "registration_number": "2012-0404",
+      "qualification_name": "주산",
+      "issuer": "한국브레인셈교육연구회",
+      "annual_acquisitions_2025_for_priority_only": 1101,
+      "saved_future_exam_event_count": 2,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 98,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://brainsem.co.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_brainsem_abacus_2026_27.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 143,
+      "qualification_id": "P:2019-003621",
+      "registration_number": "2019-003621",
+      "qualification_name": "국제태권도사범자격",
+      "issuer": "국기원",
+      "annual_acquisitions_2025_for_priority_only": 1073,
+      "saved_future_exam_event_count": 2,
+      "has_saved_future_exam": true,
+      "initial_no_date_audit_rank": 99,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://wta.kukkiwon.or.kr/kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_wta_international_instructor_2026.json",
+          "status": "published_future_events_imported"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 144,
+      "qualification_id": "P:2023-005987",
+      "registration_number": "2023-005987",
+      "qualification_name": "NFT인증평가사",
+      "issuer": "한국데이터공인인증원 주식회사",
+      "annual_acquisitions_2025_for_priority_only": 1060,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 100,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://kornft.org/exam/",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kdca_nft_exam_mode_20261125.json",
+          "status": "issuer_online_exam_application_no_public_fixed_exam_date_on_checked_page"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 145,
+      "qualification_id": "P:2014-4410",
+      "registration_number": "2014-4410",
+      "qualification_name": "인명구조",
+      "issuer": "사단법인 대한안전연합",
+      "annual_acquisitions_2025_for_priority_only": 1050,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 101,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": "https://www.kshu.or.kr/5-1.htm",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "old_official_link_404;_current_site_no_exact_registration_exam_calendar",
+          "finding": "The old PQI-linked path is 404. The current issuer site is reachable but did not publish a calendar tied to 2014-4410 on checked pages; other rescue-related course notices are not this qualification exam.",
+          "checked_source_url": null
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 146,
+      "qualification_id": "P:2008-0389",
+      "registration_number": "2008-0389",
+      "qualification_name": "건강보험사",
+      "issuer": "(사)대한병원행정관리자협회",
+      "annual_acquisitions_2025_for_priority_only": 1040,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 102,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.kcha.or.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kcha_hospital_admin_health_insurance_20261125.json",
+          "status": "2026_issuer_notice_exam_expired_and_2027_notice_not_located",
+          "finding": "The attached original issuer letter names this exact exam and issuer. The issuer website timed out during direct recheck. No future date is inferred from the 2026 letter.",
+          "checked_source_url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 147,
+      "qualification_id": "P:2017-002050",
+      "registration_number": "2017-002050",
+      "qualification_name": "반려동물행동교정사",
+      "issuer": "한국반려동물자격협회",
+      "annual_acquisitions_2025_for_priority_only": 1022,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 103,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=502"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 148,
+      "qualification_id": "P:2017-001391",
+      "registration_number": "2017-001391",
+      "qualification_name": "반려동물관리사",
+      "issuer": "한국반려동물자격협회",
+      "annual_acquisitions_2025_for_priority_only": 1021,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 104,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=501"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 149,
+      "qualification_id": "P:2020-005038",
+      "registration_number": "2020-005038",
+      "qualification_name": "애견미용사",
+      "issuer": "(주)웨이브홀딩스",
+      "annual_acquisitions_2025_for_priority_only": 1020,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 105,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_located",
+      "initial_checked_source_url": "https://www.evawpet.com",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.evawpet.com"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 150,
+      "qualification_id": "P:2019-001960",
+      "registration_number": "2019-001960",
+      "qualification_name": "커피바리스타",
+      "issuer": "사)월드커피바리스타협회",
+      "annual_acquisitions_2025_for_priority_only": 1007,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 106,
+      "initial_source_checked": true,
+      "initial_status": "official_calendar_not_accessible_from_public_page",
+      "initial_checked_source_url": "https://www.cbaw.co.kr",
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "http_visible_text_probe_only",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.cbaw.co.kr"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    },
+    {
+      "annual_priority_rank": 151,
+      "qualification_id": "P:2017-004414",
+      "registration_number": "2017-004414",
+      "qualification_name": "반려동물장례지도사",
+      "issuer": "한국반려동물자격협회",
+      "annual_acquisitions_2025_for_priority_only": 1002,
+      "saved_future_exam_event_count": 0,
+      "has_saved_future_exam": false,
+      "initial_no_date_audit_rank": 107,
+      "initial_source_checked": true,
+      "initial_status": "inaccessible",
+      "initial_checked_source_url": null,
+      "initial_audit_path": "audit_private_published_b_20261125.json",
+      "rechecked_this_sweep": true,
+      "second_pass_depth": "individual_or_issuer_calendar_review",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=557"
+        }
+      ],
+      "official_cumulative_acquisitions_evaluated_in_this_sweep": false
+    }
+  ]
+}

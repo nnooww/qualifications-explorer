@@ -1,0 +1,51 @@
+{
+  "official_notice_url": "https://www.ftaedu.or.kr/bskin2/?boardDataIDX=5002&boardIDX=2&boardType=A&noticeYN=Y&page=201&type=view",
+  "official_image_url": "https://www.ftaedu.or.kr/data/summernote/723777d0559de1a4667dadb9ffce9629.png",
+  "notice_published_on": "2026-11-19",
+  "notice_text_snapshot": "raw/fta_origin_2027_notice_reader.txt",
+  "notice_text_sha256": "32d49fbaff817f1011c27c176cc81b4acb5bcc80f3bbfbb972f8f74aa4eeb01f",
+  "image_capture_url": "https://image.thum.io/get/width/1200/https://www.ftaedu.or.kr/data/summernote/723777d0559de1a4667dadb9ffce9629.png",
+  "image_capture_path": "raw/fta_origin_2027_schedule_capture.png",
+  "image_capture_sha256": "df4f20469cd500e6e895b539a7d82ec2fa1510e33c1fbeb16fd5ce4029bcf7c5",
+  "image_capture_note": "The issuer PNG was captured through a remote screenshot service because direct access timed out; SHA-256 identifies the capture, not the original server bytes.",
+  "visual_review": {
+    "method": "Read both rows of the pinned issuer image at 1200 px width; checked all five printed weekdays against 2027 calendar dates.",
+    "table_headers": [
+      "구분",
+      "회차",
+      "시험일",
+      "시험공고",
+      "원서 접수기간",
+      "합격자발표"
+    ],
+    "rows": [
+      {
+        "qualification_id": "P:2010-0438",
+        "printed_name": "원산지관리사",
+        "printed_round": "제40회 (국가공인33회)",
+        "exam_notice": "2027-06-30",
+        "registration_start": "2027-07-02",
+        "registration_end": "2027-07-15",
+        "exam_date": "2027-08-07",
+        "result_date": "2027-09-03"
+      },
+      {
+        "qualification_id": "P:2015-004250",
+        "printed_name": "원산지실무사",
+        "printed_round": "제22회",
+        "exam_notice": "2027-06-30",
+        "registration_start": "2027-07-02",
+        "registration_end": "2027-07-15",
+        "exam_date": "2027-08-07",
+        "result_date": "2027-09-03"
+      }
+    ],
+    "same_date_evidence": "Both qualification rows in the same official image independently print 8.7.(토), with the same registration and result dates."
+  },
+  "cumulative_acquisitions_threshold_evidence": {
+    "원산지관리사": "Issuer's 2020-2025 annual pass totals sum to 3,704: https://www.origin.or.kr/download.do?uuid=b655195f-db05-4f4b-883a-7342720a1d95.pdf",
+    "원산지실무사": "Official PQI 2015-2023 acquisitions sum to 1,846: https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28361"
+  },
+  "imported": true,
+  "event_count": 2
+}

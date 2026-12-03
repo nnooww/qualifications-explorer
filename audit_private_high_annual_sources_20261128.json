@@ -1,0 +1,3420 @@
+{
+  "checked_at_kst": "2026-11-28T13:21:49+09:00",
+  "purpose": "Recheck official public source accessibility, not proof that every exam date is published",
+  "prior_priority_audit_sha256": "c5d5de2a6b2917aa6c2854ec23f82e592405e474bb17c13c9233e38f8c50790c",
+  "prior_nile_audit_sha256": "4627168566af7f4138090ef03406892f58db74edbd9b4adbf6072dbe0cdf22de",
+  "prior_hospital_audit_sha256": "b3ab8d58aa75c100623c5db5321db030bf4e4a719ce7649474f1f5a21c861f0b",
+  "qualifications": 99,
+  "unique_urls": 56,
+  "http_200_pages": 45,
+  "items": [
+    {
+      "id": "P:2014-1112",
+      "name": "데이터분석",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "rank": 5,
+      "source_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "metadata_date_not_exam",
+          "finding": "2027-01-22 is the public dataset next registration/update date, not a qualification test date; 2026 issuer data file was checked in the prior audit.",
+          "checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "status": 200,
+        "final_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 40033,
+        "sha256": "51b07a431ff158db7495319a63f2f2d6f71194d66935dbb9a596044c1fe77c2d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 2,
+        "visible_text_excerpt": "데이터자격시험 바로가기 메뉴 본문 바로가기 회원가입 로그인 전체 메뉴 닫기 KDATA : 데이터 자격시험 회원가입 로그인 메뉴보기 --> 홈 2026년도 일정 전체 빅데이터분석기사 데이터분석 SQL 데이터아키텍처 접수가능 시험 2026년 국가공인 데이터 관련 자격증 시험 일정표 구분 회차 원서접수 수험표발급 시험일 사전점수공개 및 재검토 접수 합격(예정)자 발표 응시자격 서류제출 (합격자 결정) 빅데이터 분석기사 제12회 필기 3.3~9 3.20 4.4(토) 4.17~21 4.24 4.24~5.6 실기 5.18~22 6.5 6.20",
+        "raw_path": "raw/private_high_annual_sources_20261128/ee6896514a1fe9e27dd6.html"
+      }
+    },
+    {
+      "id": "P:2008-0118",
+      "name": "한자실력급수",
+      "issuer": "(사)한자교육진흥회",
+      "rank": 6,
+      "source_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hanja114_highannual_recheck_20261125.json",
+          "status": "official_calendar_last_2026_exam_expired_2027_not_published_on_page"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+        "status": 200,
+        "final_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 26932,
+        "sha256": "8ecb9924d80e9f7129a7ad759ddee7f64d3d9788fac744bc719882fc4cfff2e2",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국한자실력평가원 로그인 | 회원가입 | 이용안내 자격시험소개 원서접수 합격자발표 자격증·증명서 신청 마이페이지 고객센터 시험소개 시험일정 시험요강/응시료 평가한자(급수별) 자격취득시우대사항 고사장 안내 자격증교부안내 기출문제 원서접수 신청 시험일정 시험요강/응시료 고사장 안내 접수처 안내 합격자 발표 조회 의견제시 최종 정답 발표 지난시험 확인 자격증·증명서 신청 자격증·증명서 신청 내역 조회 원서접수 확인 및 수험표 출력 자격증 재발급 신청 내역조회 결제 및 환불정보확인 개인정보 수정 회원탈퇴 공지사항 자주찾는 질문(FAQ) 1",
+        "raw_path": "raw/private_high_annual_sources_20261128/57f89925a64e37eb04ba.html"
+      }
+    },
+    {
+      "id": "P:2011-0771",
+      "name": "SQL",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "rank": 9,
+      "source_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "metadata_date_not_exam",
+          "finding": "2027-01-22 is the public dataset next registration/update date, not a qualification test date; 2026 issuer data file was checked in the prior audit.",
+          "checked_source_url": "https://www.data.go.kr/data/15062838/fileData.do"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "status": 200,
+        "final_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 40033,
+        "sha256": "51b07a431ff158db7495319a63f2f2d6f71194d66935dbb9a596044c1fe77c2d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 2,
+        "visible_text_excerpt": "데이터자격시험 바로가기 메뉴 본문 바로가기 회원가입 로그인 전체 메뉴 닫기 KDATA : 데이터 자격시험 회원가입 로그인 메뉴보기 --> 홈 2026년도 일정 전체 빅데이터분석기사 데이터분석 SQL 데이터아키텍처 접수가능 시험 2026년 국가공인 데이터 관련 자격증 시험 일정표 구분 회차 원서접수 수험표발급 시험일 사전점수공개 및 재검토 접수 합격(예정)자 발표 응시자격 서류제출 (합격자 결정) 빅데이터 분석기사 제12회 필기 3.3~9 3.20 4.4(토) 4.17~21 4.24 4.24~5.6 실기 5.18~22 6.5 6.20",
+        "raw_path": "raw/private_high_annual_sources_20261128/ee6896514a1fe9e27dd6.html"
+      }
+    },
+    {
+      "id": "P:2013-1581",
+      "name": "음악실기급수자격(피아노)",
+      "issuer": "(사)한국학원총연합회",
+      "rank": 13,
+      "source_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+        "status": 200,
+        "final_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 35897,
+        "sha256": "4a7962e4007cbad96bfdd4ef83dff50296292b57d659e3a76926edecfad47b6b",
+        "visible_2027_count": 0,
+        "visible_2026_count": 4,
+        "visible_text_excerpt": "공지사항  페이지 | (사)한국학원총연합회 음악교육협의회 회원가입 로그인 협회소개 소개 회장 인사말 오시는 길 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 주요행사 자유게시판 자료실 협회소개 소개 회장 인사말 오시는 길 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 주요행사 자유게시판 자료실 공지·알림 공지·알림 협회소개 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 공지사항 주요행사 자유게시판 자료실 공유하기 공지사항 티로그테마를 이용해주셔서 감사합니다. Total 13건 1 페이지 게시판 검색 공지사항 목록 번호 제",
+        "raw_path": "raw/private_high_annual_sources_20261128/03335c344c59b8d136c7.html"
+      }
+    },
+    {
+      "id": "P:2020-005716",
+      "name": "커피관리바리스타",
+      "issuer": "사단법인한국커피협회",
+      "rank": 15,
+      "source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "prior_status": "center reservation",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+        "status": 200,
+        "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 104454,
+        "sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+        "visible_2027_count": 0,
+        "visible_2026_count": 5,
+        "visible_text_excerpt": "심사평가 > 자격종목 > 커피관리바리스타 3급 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 ",
+        "raw_path": "raw/private_high_annual_sources_20261128/2117433318849fd72917.html"
+      }
+    },
+    {
+      "id": "P:2022-005386",
+      "name": "병원동행매니저",
+      "issuer": "주식회사 미래사회교육재단",
+      "rank": 17,
+      "source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_miraepass_two_highannual_20261125.json",
+          "status": "issuer_self_paced_online_exam_no_fixed_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+        "status": 200,
+        "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+        "content_type": "text/html",
+        "bytes": 58081,
+        "sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 21,
+        "visible_text_excerpt": "미래사회교육재단 에듀 본문 영역 바로가기 메인 메뉴 바로가기 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 일반과정 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실 자격증 신청 자격증 발급내역 관심 과정 관리 나의 쿠폰 내 정보 수정 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 법정의무교육 법정의무교육 산업안전보건교육 직무교육 이벤트 진행중인 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실",
+        "raw_path": "raw/private_high_annual_sources_20261128/5475b5d3b13a21a287aa.html"
+      }
+    },
+    {
+      "id": "P:2024-005509",
+      "name": "통합생활지도사",
+      "issuer": "주식회사 미래사회교육재단",
+      "rank": 18,
+      "source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_miraepass_two_highannual_20261125.json",
+          "status": "issuer_self_paced_online_exam_no_fixed_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+        "status": 200,
+        "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+        "content_type": "text/html",
+        "bytes": 59287,
+        "sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 21,
+        "visible_text_excerpt": "미래사회교육재단 에듀 본문 영역 바로가기 메인 메뉴 바로가기 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 일반과정 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실 자격증 신청 자격증 발급내역 관심 과정 관리 나의 쿠폰 내 정보 수정 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 법정의무교육 법정의무교육 산업안전보건교육 직무교육 이벤트 진행중인 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실",
+        "raw_path": "raw/private_high_annual_sources_20261128/e1506399d0128ac5998e.html"
+      }
+    },
+    {
+      "id": "P:2013-2421",
+      "name": "투자자산운용사",
+      "issuer": "한국금융투자협회",
+      "rank": 19,
+      "source_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kofia_investment_recheck_20261125.json",
+          "status": "official_live_json_no_future_date"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+        "status": 200,
+        "final_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 43276,
+        "sha256": "9cc17cd55fad509d7eab28ac8eecabd4ec1d0c9251621ece39bc1ebacea2a2f6",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "금융투자협회 자격시험센터 자격시험센터 로그인 회원가입 자격시험규정 찾기 메뉴 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조 교재안내 시험교재 개정내역 알림마당 공지사항 자주하는 질문(FAQ) 1:1상담 채용정보마당 Contact Us MY자격정보 자격조회 정보수정 개명신청 시험일정 찾기 메뉴 삭제 Way to Dream 당신의 꿈을 향한 도전! 로그인 회원가입 자격시험규정 시험일정 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조",
+        "raw_path": "raw/private_high_annual_sources_20261128/524ad11ed5717b55dbba.html"
+      }
+    },
+    {
+      "id": "P:2018-001151",
+      "name": "주산암산검정자격증",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "rank": 20,
+      "source_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_mismatch_and_empty_exam_board",
+          "finding": "PQI-linked exam board contains zero posts and identifies a different legal issuer; exact future exam cannot be attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+        "status": 200,
+        "final_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 34812,
+        "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "급수시험정보 1 페이지 | (주)나노암산 회원가입 로그인 Toggle navigation 검색어 입력 필수 나노암산소개 나노암산소개 대표자인사말 연혁 찾아오시는길 정보마당 교구 및 홍보물 전국지역본부 검정평가&경기대회 급수시험정보 참여마당 공지사항 자유게시판 질문답변 갤러리 선생님공간 선생님자유게시판 선생님 갤러리 자료실 쇼핑몰 Total 0건 1 페이지 급수시험정보 목록 번호 제목 글쓴이 조회 날짜 게시물이 없습니다. × 급수시험정보 검색 검색대상 제목 내용 제목+내용 회원아이디 회원아이디(코) 글쓴이 글쓴이(코) 검색어 필수 검",
+        "raw_path": "raw/private_high_annual_sources_20261128/22b50dcdf7e12d2ae8c1.html"
+      }
+    },
+    {
+      "id": "P:2018-004718",
+      "name": "파크골프지도자",
+      "issuer": "사단법인 대한파크골프협회",
+      "rank": 23,
+      "source_url": "https://www.kpga7330.com/news-library/announcements",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.kpga7330.com/news-library/announcements"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kpga7330.com/news-library/announcements",
+        "status": 200,
+        "final_url": "https://www.kpga7330.com/news-library/announcements",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 30785,
+        "sha256": "6749aed95625665594791b7ebc557e52a308ede4ee49fc8fcdd18443eaa6f9a9",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "공지사항 대회・행사 파크골프 소식・자료실 공인인증 커뮤니티 협회정보 로그인 회원가입 공지사항 홈화면 > 소식 · 자료실 > 공지사항 로딩 중... 네이버 밴드 블로그 찾아오시는 길 사단법인 대한파크골프협회 대표자명: 홍석주 사업자등록번호 592-82-00067 kpgakpga7330@naver.com 서울특별시 송파구 올림픽로 424 올림픽회관 신관 207호 TEL 02-2135-7811 FAX 02-416-7331 이용약관 | 개인정보처리방침 | 마케팅 수신 동의 Copyright © 사단법인 대한파크골프협회 All Rights ",
+        "raw_path": "raw/private_high_annual_sources_20261128/8ad1611711526c23de6e.html"
+      }
+    },
+    {
+      "id": "P:2017-000963",
+      "name": "원예심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 25,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2018-000166",
+      "name": "요양병원관리사",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 26,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=546"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84935,
+        "sha256": "9ade6d24d2ddf7f024ee882b454629ca0702e2a9cdd4bc7dfc5c68083ee1ce81",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/ae290b91459627fc7d6d.html"
+      }
+    },
+    {
+      "id": "P:2017-002251",
+      "name": "실버병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 27,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84792,
+        "sha256": "dccf7b612cc551a366041787858a12d41fb04981172bee7a75fe950094354941",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/2a0fc4ec9e18ad35c3d8.html"
+      }
+    },
+    {
+      "id": "P:2025-001566",
+      "name": "프리다이빙",
+      "issuer": "피에스에이 코리아",
+      "rank": 28,
+      "source_url": "https://www.psaifreediving.com/services-4",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.psaifreediving.com/services-4"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.psaifreediving.com/services-4",
+        "status": 200,
+        "final_url": "https://www.psaifreediving.com/services-4",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 821517,
+        "sha256": "3bbeb5851109a38d66d554de77be5509b47ed5f395cf7ca4b9760c40ce8b410e",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "COURSES | Psaifreediving top of page Log In PSA HOME COURSES MANUALS CERTIFICATES MEMBERS E-Book More Use tab to navigate through the menu items. PSA FREEDIVING COURSES We lead the global culture of freediving — continuously advancing knowledge, refining skills, and inspiring the growth of freedivin",
+        "raw_path": "raw/private_high_annual_sources_20261128/0bc25efe3a558a8fc9da.html"
+      }
+    },
+    {
+      "id": "P:2019-002047",
+      "name": "독서심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 29,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2018-001149",
+      "name": "실버두뇌활동주산교육지도사",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "rank": 30,
+      "source_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_mismatch_and_empty_exam_board",
+          "finding": "Same site mismatch and empty board; exact future exam cannot be attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+        "status": 200,
+        "final_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 34812,
+        "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "급수시험정보 1 페이지 | (주)나노암산 회원가입 로그인 Toggle navigation 검색어 입력 필수 나노암산소개 나노암산소개 대표자인사말 연혁 찾아오시는길 정보마당 교구 및 홍보물 전국지역본부 검정평가&경기대회 급수시험정보 참여마당 공지사항 자유게시판 질문답변 갤러리 선생님공간 선생님자유게시판 선생님 갤러리 자료실 쇼핑몰 Total 0건 1 페이지 급수시험정보 목록 번호 제목 글쓴이 조회 날짜 게시물이 없습니다. × 급수시험정보 검색 검색대상 제목 내용 제목+내용 회원아이디 회원아이디(코) 글쓴이 글쓴이(코) 검색어 필수 검",
+        "raw_path": "raw/private_high_annual_sources_20261128/22b50dcdf7e12d2ae8c1.html"
+      }
+    },
+    {
+      "id": "P:2016-003235",
+      "name": "병원행정지도관리사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 32,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-002551",
+      "name": "안전교육지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 33,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-002982",
+      "name": "색종이접기지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 34,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003205",
+      "name": "음악심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 35,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2017-001044",
+      "name": "병원행정관리사",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 36,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=392"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84350,
+        "sha256": "21da9da328dd0a36b37e5a5751e46ba708b786cffbb50a93cc2106ffa159c592",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/46dc2c0e249d571a4828.html"
+      }
+    },
+    {
+      "id": "P:2017-000681",
+      "name": "한자지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 37,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2017-001040",
+      "name": "병원서비스매니저",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 38,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84667,
+        "sha256": "394dfa63fce920a9cfe4c0b9740eb40b53f9dbb38f356b42b4561a610a112eee",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/cca044909dd5765cff1e.html"
+      }
+    },
+    {
+      "id": "P:2016-003203",
+      "name": "노인미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 39,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-002983",
+      "name": "웃음건강지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 40,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2019-002049",
+      "name": "인지행동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 41,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-002636",
+      "name": "커피바리스타",
+      "issuer": "한국자격검정진흥원",
+      "rank": 42,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-002984",
+      "name": "캘리그라피지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 43,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2018-001749",
+      "name": "요양병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 44,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467380,
+        "sha256": "bd6141ca7f8813bf0ba27a68de691026e770cc5504d740ce50785099f6e8c8e5",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/a7da2e5738d19f4ec207.html"
+      }
+    },
+    {
+      "id": "P:2017-001915",
+      "name": "퍼스널컬러컨설턴트",
+      "issuer": "한국자격검정진흥원",
+      "rank": 45,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2017-001038",
+      "name": "병원CSLeaders(관리사)",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 46,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467380,
+        "sha256": "bd6141ca7f8813bf0ba27a68de691026e770cc5504d740ce50785099f6e8c8e5",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/a7da2e5738d19f4ec207.html"
+      }
+    },
+    {
+      "id": "P:2012-1381",
+      "name": "정리수납전문가",
+      "issuer": "한국정리수납협회",
+      "rank": 48,
+      "source_url": "https://exam.dumin.co.kr/login/TC21-012",
+      "prior_status": "center reservation",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://exam.dumin.co.kr/login/TC21-012"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://exam.dumin.co.kr/login/TC21-012",
+        "status": 200,
+        "final_url": "https://exam.dumin.co.kr/login/TC21-012",
+        "content_type": "text/html",
+        "bytes": 2397,
+        "sha256": "a3d891f5ea22d4f29d917dd125088364d780d62c2c77f7eec9075ddc256b4926",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "한정협 온라인 검정시스템 You need to enable JavaScript to run this app.",
+        "raw_path": "raw/private_high_annual_sources_20261128/7321ea16cfb9d1dc5b93.html"
+      }
+    },
+    {
+      "id": "P:2017-004205",
+      "name": "요양병원보험심사청구사",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 50,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "exact_registration_course_or_exam_calendar_not_located_in_checked_public_provider",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467380,
+        "sha256": "bd6141ca7f8813bf0ba27a68de691026e770cc5504d740ce50785099f6e8c8e5",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/a7da2e5738d19f4ec207.html"
+      }
+    },
+    {
+      "id": "P:2017-003360",
+      "name": "병원진료접수매니저",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 51,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84804,
+        "sha256": "b7efc3c77c2e40a18778f72cf752394eb0a75c123617d886bc5da8b97b0173b4",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/cf97595892bfca6c55d8.html"
+      }
+    },
+    {
+      "id": "P:2016-003209",
+      "name": "미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 52,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003206",
+      "name": "아동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 53,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003204",
+      "name": "아동청소년심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 56,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003234",
+      "name": "병원진료접수매니저",
+      "issuer": "한국자격검정진흥원",
+      "rank": 57,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003207",
+      "name": "아동미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 60,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2016-003208",
+      "name": "노인심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 61,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2017-001363",
+      "name": "커피바리스타전문가",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 62,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=390"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467370,
+        "sha256": "b08361bcf8bb6156014a2aa73ab2fce0b1bbb74f6a551f011d0bc22370be1d7f",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/26914234da013b7952fe.html"
+      }
+    },
+    {
+      "id": "P:2008-0221",
+      "name": "상공회의소한자",
+      "issuer": "대한상공회의소",
+      "rank": 63,
+      "source_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+      "prior_status": "center reservation",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+        "status": 200,
+        "final_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+        "content_type": "text/html; charset=EUC-KR",
+        "bytes": 40322,
+        "sha256": "7c1f247e568008aaffc181025cb4da34df0ad57fd2c26151ea1deccf58be69fe",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "종목소개 시험일정 로그인 회원가입 기관소개 대한상공회의소 자격평가사업단 종목소개 시험일정 사무정보 컴퓨터활용능력 경영정보시각화능력 워드프로세서 비서 유통/화장품 유통관리사 맞춤형화장품조제관리사 전자상거래관리사 전자상거래운용사 회계/세무 전산회계운용사 외국어/한자 무역영어 상공회의소 한자 전문기술 한글속기 우대법령 개별접수 접수안내 원서접수안내 접수유의사항 시험장정보조회 결제내역조회 시험접수 장애인상시시험접수 접수내역변경 환불신청 수험료 환불 기타 100% 예외환불 단체접수 접수안내 접수안내 접수유의사항 시험장정보조회 정기시험접수 수",
+        "raw_path": "raw/private_high_annual_sources_20261128/80db1d13e99a6473ec42.html"
+      }
+    },
+    {
+      "id": "P:2021-004248",
+      "name": "커피바리스타",
+      "issuer": "주식회사 국제커피바리스타협회",
+      "rank": 65,
+      "source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "official_pqi_no_issuer_calendar;_training_date_is_not_exam_date",
+          "finding": "PQI names the exact qualification and no issuer public calendar. Work24 shows an exact-number training course ending in December 2026, but the course dates do not identify the qualification exam date.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+        "status": 200,
+        "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 61774,
+        "sha256": "2877829c2286a94c73fcfaf663c9779420876942b0d2b6c666ef292a2eafddee",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "민간자격기본정보(커피바리스타)-민간자격검색-자격정보-민간자격정보서비스 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 회원가입 민간자격소개 민간자격소개 민간자격소개 자격연구센터 민간자격제도 민간자격 등록제도 민간자격 국가공인제도 관련기관 자격정보 민간자격 민간자격 민간자격 현황 민간자격 검색(등록/공인) 등록폐지자격 검색 국가자격 국가자격 국가자격 현황 개별법 국가자격 검색 민간자격등록신청 민간자격등록신청 민간자격등록신청 신규등록신청 변경등록신청 등록 폐지 신고 등록증 발급 오류 신고 알림마당 알림마당 알림마당 공지사항 자",
+        "raw_path": "raw/private_high_annual_sources_20261128/564d96d3942ff8f79b65.html"
+      }
+    },
+    {
+      "id": "P:2017-001042",
+      "name": "병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 66,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 84911,
+        "sha256": "002a13041a85c17d831bcf474dc350b54c495a68c2dca62166c2306dc9dfe6d1",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/4de074b673c5f239d2bc.html"
+      }
+    },
+    {
+      "id": "P:2016-003237",
+      "name": "병원코디네이터",
+      "issuer": "한국자격검정진흥원",
+      "rank": 70,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2017-001041",
+      "name": "병원원무행정사",
+      "issuer": "한국병원코디네이터협회",
+      "rank": 71,
+      "source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_hospitalcoordinator_10_highannual_20261125.json",
+          "status": "provider_course_lists_online_exam_without_common_date",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=602"
+        }
+      ],
+      "special_audit": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "page": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 85201,
+        "sha256": "76b3af437e91ebed5035088c849f961c0d2b673a3915de9c00cf0b2a98e4782a",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/17534299477fd5fee608.html"
+      }
+    },
+    {
+      "id": "P:2016-003210",
+      "name": "심리분석사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 73,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2008-0436",
+      "name": "외환전문역I,II종",
+      "issuer": "(사)한국금융연수원",
+      "rank": 74,
+      "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+        "status": 200,
+        "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 15585,
+        "sha256": "13ed8bca2a55713dfb5e131161fb6980b60a12535d7dbbeaea2c1fba8a6df263",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "시험일정 :: 자격 :: 한국금융연수원 헤더영역 Home 자격 시험일정 시험일정 구분전체 국가공인자격 민간자격 인증테스트 선택하세요 2026년 2025년 2024년 2023년 2022년 2021년 선택하세요 키워드를 입력해주세요. 초기화 검색 시험일정 다운로드 시험일정 목록 구분 자격명 회차 응시료 시험일 합격자발표일 원서접수 (시작일 10:00~ 마감일 20:00) 시험지역 원서접수 푸터영역",
+        "raw_path": "raw/private_high_annual_sources_20261128/6e746602ebc4f217c686.html"
+      }
+    },
+    {
+      "id": "P:2014-0915",
+      "name": "암산급수",
+      "issuer": "세광마스터피스",
+      "rank": 75,
+      "source_url": "https://magicsem.co.kr/test/mental.html",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_magicsem_amsan_recheck_20261125.json",
+          "status": "official_public_home_only_past_exam"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://magicsem.co.kr/test/mental.html",
+        "status": 200,
+        "final_url": "https://magicsem.co.kr/test/mental.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 406,
+        "sha256": "b35358617585a7d00daa684065094d7ed30dd562228630fb9784c2db583c70b3",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "",
+        "raw_path": "raw/private_high_annual_sources_20261128/18ea0896dc2c8739dee3.html"
+      }
+    },
+    {
+      "id": "P:2016-002635",
+      "name": "아동요리지도사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 77,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2008-0438",
+      "name": "신용분석사",
+      "issuer": "(사)한국금융연수원",
+      "rank": 78,
+      "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+        "status": 200,
+        "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 15585,
+        "sha256": "13ed8bca2a55713dfb5e131161fb6980b60a12535d7dbbeaea2c1fba8a6df263",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "시험일정 :: 자격 :: 한국금융연수원 헤더영역 Home 자격 시험일정 시험일정 구분전체 국가공인자격 민간자격 인증테스트 선택하세요 2026년 2025년 2024년 2023년 2022년 2021년 선택하세요 키워드를 입력해주세요. 초기화 검색 시험일정 다운로드 시험일정 목록 구분 자격명 회차 응시료 시험일 합격자발표일 원서접수 (시작일 10:00~ 마감일 20:00) 시험지역 원서접수 푸터영역",
+        "raw_path": "raw/private_high_annual_sources_20261128/6e746602ebc4f217c686.html"
+      }
+    },
+    {
+      "id": "P:2017-002046",
+      "name": "커피품질평가사",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 80,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=463"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467370,
+        "sha256": "b08361bcf8bb6156014a2aa73ab2fce0b1bbb74f6a551f011d0bc22370be1d7f",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/26914234da013b7952fe.html"
+      }
+    },
+    {
+      "id": "P:2017-002047",
+      "name": "커피핸드드립전문가",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 82,
+      "source_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "prior_status": "no fixed date announced",
+      "prior_audit": "audit_private_priority_a_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_coffee_council_three_highannual_20261125.json",
+          "status": "provider_online_candidate_exam_no_common_future_date_on_page",
+          "finding": null,
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=464"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.korea-edu.net/home/order/enroll.php",
+        "status": 200,
+        "final_url": "https://www.korea-edu.net/home/order/enroll.php",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 467370,
+        "sha256": "b08361bcf8bb6156014a2aa73ab2fce0b1bbb74f6a551f011d0bc22370be1d7f",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+        "raw_path": "raw/private_high_annual_sources_20261128/26914234da013b7952fe.html"
+      }
+    },
+    {
+      "id": "P:2008-0280",
+      "name": "한자어능력",
+      "issuer": "사단법인 한국정보관리협회",
+      "rank": 90,
+      "source_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+        "status": 200,
+        "final_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+        "content_type": "text/html",
+        "bytes": 87786,
+        "sha256": "e7bbb0cb20609522c79774a8895451c9c8c975f175aa04eb60f3be5e1924928c",
+        "visible_2027_count": 0,
+        "visible_2026_count": 4,
+        "visible_text_excerpt": "한국정보관리협회 지식정보화의 Vision 전체메뉴 MENU 개인회원로그인 단체회원로그인 아이디/비밀번호 기관소개 기관소개 인사말 법인연혁 설립목적 조직도 사업활동 국제협력 SIEC-ISBE 중국공자문화연구원 남북공동사업 남북공동사업 기부안내 기부하기 기부금 활용실적 특허권 협회위치 국제공인제휴협정서 자격종목소개 자격종목소개 정보(IT)사무관리분야 문서실무사 통합컴퓨터드라이브자격 언어능력분야 한자어능력 실무영어검정 영어보컬트레이닝자격검정(EVT) 회계사무관리분야 회계실무 세무실무 상업계산정보처리평가분야 주산암산기능자격 경영마케팅분야 ",
+        "raw_path": "raw/private_high_annual_sources_20261128/044818637a80a811d595.html"
+      }
+    },
+    {
+      "id": "P:2016-003236",
+      "name": "병원서비스매니저",
+      "issuer": "한국자격검정진흥원",
+      "rank": 91,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2021-005939",
+      "name": "알파인스키지도자",
+      "issuer": "사단법인 대한스키스노보드협회",
+      "rank": 93,
+      "source_url": "https://ski.sports.or.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://ski.sports.or.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://ski.sports.or.kr",
+        "status": 200,
+        "final_url": "https://ski.sports.or.kr/",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 118873,
+        "sha256": "fd878b6da47307cdb2bc36c586264a321c70a93947e3bcc19d8fe978d8320ca8",
+        "visible_2027_count": 0,
+        "visible_2026_count": 3,
+        "visible_text_excerpt": "대한스키·스노보드협회 – 대한스키·스노보드협회 Skip to content 회원가입 로그인 스포츠윤리센터 협회소개 인사말 미션&비전 연혁 역대회장 조직도 사무처 소개 관련규정 경영공시 CI 찾아오시는길 종목소개 알파인스키 크로스컨트리 스키점프 스노보드 프리스타일 노르딕복합 국가대표 국가대표 명단 후보 명단 청소년 명단 꿈나무 명단 국제대회 결과 대회정보 대회일정 및 요강 대회참가신청 대회결과 생활체육 미디어 센터 보도자료 스키/스노보드뉴스 사진 자료실 동영상 자료실 경기인등록/증명서 경기인 등록 안내 증명서 발급 안내 커뮤니티 공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/d704baf317c9614150b4.html"
+      }
+    },
+    {
+      "id": "P:2016-002714",
+      "name": "심리복지상담사",
+      "issuer": "한국자격검정진흥원",
+      "rank": 95,
+      "source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_nile_24_highannual_20261125.json",
+          "status": "no_exact_registration_in_current_public_catalog;_future_exam_date_unverified",
+          "finding": null,
+          "checked_source_url": "https://nile-edu.net/home/order/enroll.php?clc=00000"
+        }
+      ],
+      "special_audit": "audit_nile_24_highannual_20261125.json",
+      "page": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "status": 200,
+        "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 1002419,
+        "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+        "visible_2027_count": 0,
+        "visible_2026_count": 24,
+        "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+        "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+      }
+    },
+    {
+      "id": "P:2010-0266",
+      "name": "학교폭력상담사",
+      "issuer": "비티에프푸른나무재단",
+      "rank": 97,
+      "source_url": "https://www.btf.or.kr/",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "unrelated_news_dates_not_exam",
+          "finding": "Future-looking dates are for BTF donation report, teacher training, and UN youth program, not the registered 학교폭력상담사 exam.",
+          "checked_source_url": "https://www.btf.or.kr/"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.btf.or.kr/",
+        "status": 200,
+        "final_url": "https://www.btf.or.kr/",
+        "content_type": "text/html; Charset=utf-8",
+        "bytes": 143905,
+        "sha256": "857e2ae83b4b1cfb49ac804b51b2c0f76be71720726deb1fe9dd102dc7df2105",
+        "visible_2027_count": 2,
+        "visible_2026_count": 20,
+        "visible_text_excerpt": "BTF 푸른나무재단 (청소년폭력예방재단) BTF 푸른나무재단 재단소개 인사말 연혁 CI 조직현황 홍보대사 찾아오시는길 재단소식 공지사항 언론보도 채용안내 사업소개 상담 · 사업 교육 인식개선활동 대현장학사업 기부하기 정기·일시기부 유산기부 부동산기부 가상자산기부 고액기부 재능·물품기부 기업기부 명예의 전당 캠페인 비폭력 지지 서명 비 더 블루스타 비긴어게인 학교폭력제로@광운 소셜 펀딩 펀딩 후기 자료실 뉴스레터 언론동향 연차보고서 투명경영 SNS 블로그 해피빈 카카오 페이스북 트위터 인스타그램 청소년이 희망을 꿈꾸는 행복하고 평화로",
+        "raw_path": "raw/private_high_annual_sources_20261128/9611ce002aa1a265c1c2.html"
+      }
+    },
+    {
+      "id": "P:2020-004171",
+      "name": "은퇴설계전문가(ARPS)",
+      "issuer": "사단법인한국에프피협회",
+      "rank": 99,
+      "source_url": "https://www.fpkorea.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_fpkorea_arps_cpe_recheck_20261125.json",
+          "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.fpkorea.com",
+        "status": 200,
+        "final_url": "https://www.fpkorea.com/",
+        "content_type": "text/html",
+        "bytes": 880,
+        "sha256": "cfd9c5b7fcb0af39e408a97c49e3c541ea9fefedff82f0ea73e9262b66a00416",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "한국FP협회",
+        "raw_path": "raw/private_high_annual_sources_20261128/ab41d4f44ab69aa75bc2.html"
+      }
+    },
+    {
+      "id": "P:2019-000525",
+      "name": "책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "rank": 100,
+      "source_url": "https://www.bookplays.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.bookplays.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.bookplays.com",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2019-003839",
+      "name": "임산부운동처방사",
+      "issuer": "(주)맘스",
+      "rank": 101,
+      "source_url": "https://momsbodycare.com",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://momsbodycare.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://momsbodycare.com",
+        "status": 200,
+        "final_url": "https://momsbodycare.com/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 29185,
+        "sha256": "20dee047663784b97ed91c4052e950b04cc99cc27576083debfa27fab6200c40",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "맘스바디케어 팝업레이어 알림 12 시간 동안 다시 열람하지 않습니다. 닫기 https://www.kmib.co.kr/article/view.asp?arcid=0029275280 12 시간 동안 다시 열람하지 않습니다. 닫기 https://www.forbeskorea.co.kr/news/articleView.html?idxno=401628 12 시간 동안 다시 열람하지 않습니다. 닫기 12 시간 동안 다시 열람하지 않습니다. 닫기 Open menu 장바구니 주문조회 마이페이지 회원가입 로그인 맘스바디케어소개 맘스바디케어의 비전 및 핵",
+        "raw_path": "raw/private_high_annual_sources_20261128/6a9c32ff8376005f9c0b.html"
+      }
+    },
+    {
+      "id": "P:2013-2420",
+      "name": "증권투자권유자문인력",
+      "issuer": "한국금융투자협회",
+      "rank": 103,
+      "source_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+        "status": 200,
+        "final_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 65018,
+        "sha256": "3164cd01d548273ef415b82d975e9a19cc88591dc4145f188c640812c35f2b16",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "금융투자협회 자격시험센터 자격시험센터 로그인 회원가입 자격시험규정 찾기 메뉴 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조 교재안내 시험교재 개정내역 알림마당 공지사항 자주하는 질문(FAQ) 1:1상담 채용정보마당 Contact Us MY자격정보 자격조회 정보수정 개명신청 시험일정 찾기 메뉴 삭제 Way to Dream 당신의 꿈을 향한 도전! 로그인 회원가입 자격시험규정 시험일정 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조",
+        "raw_path": "raw/private_high_annual_sources_20261128/b5d7b0109780dd0b4a11.html"
+      }
+    },
+    {
+      "id": "P:2013-2672",
+      "name": "음악실기급수자격(실용피아노)",
+      "issuer": "(사)한국학원총연합회",
+      "rank": 104,
+      "source_url": "https://www.ma.or.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.ma.or.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.ma.or.kr",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2014-2181",
+      "name": "창의프로그래밍능력평가",
+      "issuer": "(사)한국정보통신능력개발원",
+      "rank": 106,
+      "source_url": "https://www.csk.or.kr",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+          "finding": "The official issuer lists the exact CPT registration and examination information but no future fixed exam date on these public pages.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.csk.or.kr",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2008-0307",
+      "name": "데이터아키텍처",
+      "issuer": "재단법인 한국데이터산업진흥원",
+      "rank": 108,
+      "source_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.dataq.or.kr/www/accept/schedule.do"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "status": 200,
+        "final_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 40033,
+        "sha256": "51b07a431ff158db7495319a63f2f2d6f71194d66935dbb9a596044c1fe77c2d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 2,
+        "visible_text_excerpt": "데이터자격시험 바로가기 메뉴 본문 바로가기 회원가입 로그인 전체 메뉴 닫기 KDATA : 데이터 자격시험 회원가입 로그인 메뉴보기 --> 홈 2026년도 일정 전체 빅데이터분석기사 데이터분석 SQL 데이터아키텍처 접수가능 시험 2026년 국가공인 데이터 관련 자격증 시험 일정표 구분 회차 원서접수 수험표발급 시험일 사전점수공개 및 재검토 접수 합격(예정)자 발표 응시자격 서류제출 (합격자 결정) 빅데이터 분석기사 제12회 필기 3.3~9 3.20 4.4(토) 4.17~21 4.24 4.24~5.6 실기 5.18~22 6.5 6.20",
+        "raw_path": "raw/private_high_annual_sources_20261128/ee6896514a1fe9e27dd6.html"
+      }
+    },
+    {
+      "id": "P:2008-0429",
+      "name": "신용관리사",
+      "issuer": "신용정보협회",
+      "rank": 109,
+      "source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+        "status": 200,
+        "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 63699,
+        "sha256": "6630c24e4753669357e93b4bba6fd1eacc4bd66fdc84183bcd287d165cfba25f",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "민간자격기본정보(신용관리사)-민간자격검색-자격정보-민간자격정보서비스 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 회원가입 민간자격소개 민간자격소개 민간자격소개 자격연구센터 민간자격제도 민간자격 등록제도 민간자격 국가공인제도 관련기관 자격정보 민간자격 민간자격 민간자격 현황 민간자격 검색(등록/공인) 등록폐지자격 검색 국가자격 국가자격 국가자격 현황 개별법 국가자격 검색 민간자격등록신청 민간자격등록신청 민간자격등록신청 신규등록신청 변경등록신청 등록 폐지 신고 등록증 발급 오류 신고 알림마당 알림마당 알림마당 공지사항 자격",
+        "raw_path": "raw/private_high_annual_sources_20261128/8e89d15d548548f18be0.html"
+      }
+    },
+    {
+      "id": "P:2017-001364",
+      "name": "와인소믈리에",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 110,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "no_public_issuer_site_or_exact_future_calendar",
+          "finding": "PQI exact-registration detail has no issuer site; no current issuer-operated calendar for this wine sommelier registration was located.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2025-006458",
+      "name": "커피감정평가사",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 111,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=846"
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2021-005427",
+      "name": "연금상담전문가",
+      "issuer": "사단법인한국에프피협회",
+      "rank": 112,
+      "source_url": "https://www.fpkorea.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_fpkorea_arps_cpe_recheck_20261125.json",
+          "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.fpkorea.com",
+        "status": 200,
+        "final_url": "https://www.fpkorea.com/",
+        "content_type": "text/html",
+        "bytes": 880,
+        "sha256": "cfd9c5b7fcb0af39e408a97c49e3c541ea9fefedff82f0ea73e9262b66a00416",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "한국FP협회",
+        "raw_path": "raw/private_high_annual_sources_20261128/ab41d4f44ab69aa75bc2.html"
+      }
+    },
+    {
+      "id": "P:2012-1118",
+      "name": "카페바리스타",
+      "issuer": "(사)한국식음료외식조리교육협회",
+      "rank": 113,
+      "source_url": "https://www.ncook.or.kr",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+          "finding": "The official issuer lists the exact Cafe Barista registration. The exam-information board displays old national technical exam entries, not a current date for this private registration.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.ncook.or.kr",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2018-005340",
+      "name": "초등책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "rank": 114,
+      "source_url": "https://www.bookplays.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.bookplays.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.bookplays.com",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2008-0033",
+      "name": "병원행정사",
+      "issuer": "(사)대한병원행정관리자협회",
+      "rank": 115,
+      "source_url": "https://www.kcha.or.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kcha_hospital_admin_health_insurance_20261125.json",
+          "status": "2026_issuer_notice_exam_expired_and_2027_notice_not_located",
+          "finding": "The attached original issuer letter names this exact exam and issuer. The issuer website timed out during direct recheck. No future date is inferred from the 2026 letter.",
+          "checked_source_url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kcha.or.kr",
+        "status": null,
+        "error": "ConnectionError"
+      }
+    },
+    {
+      "id": "P:2014-2881",
+      "name": "병원서비스코디네이터",
+      "issuer": "한국서비스인증협회",
+      "rank": 118,
+      "source_url": "https://www.kservicecs.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.kservicecs.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kservicecs.com",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2015-001256",
+      "name": "안전요원",
+      "issuer": "사단법인 대한안전연합",
+      "rank": 120,
+      "source_url": "https://kshu.or.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "different_qualification_or_course_dates_not_exam",
+          "finding": "The 2027 dates on the issuer home page refer to 숲길등산지도사 training registration, not registered 안전요원 exam.",
+          "checked_source_url": "https://kshu.or.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://kshu.or.kr",
+        "status": 200,
+        "final_url": "https://kshu.or.kr/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 64610,
+        "sha256": "b9f0cd2a9937951089d3c8419d8fb40652a17ba9ee0f1416de173f181bfd2a04",
+        "visible_2027_count": 2,
+        "visible_2026_count": 32,
+        "visible_text_excerpt": "대한안전연합 대한안전연합 본문 바로가기 팝업레이어 알림 24 시간 동안 다시 열람하지 않습니다. 닫기 24 시간 동안 다시 열람하지 않습니다. 닫기 로그인 회원가입 사이트맵 마이페이지 주메뉴입니다. 연합소개 인사말 정관 비전 연혁 주요사업 계획 및 성과 조직도 구성원소개 CI소개 캐릭터소개 지역본부안내 지역본부가입안내 유관기관 후원하기 오시는길 청소년 KSUY 소개 청소년 활동 청소년 인증프로그램 인증제도 인증 신청자 인증프로그램 학교밖 청소년 지원사업(꿈드림) 국제청소년성취포상제 청소년자기도전포상제 교육안내 교육소개 자격(이수증)",
+        "raw_path": "raw/private_high_annual_sources_20261128/156be096e6a46276ec0c.html"
+      }
+    },
+    {
+      "id": "P:2017-003336",
+      "name": "커피로스팅마스터",
+      "issuer": "한국커피바리스타협의회",
+      "rank": 121,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=519"
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2018-005392",
+      "name": "홈카페마스터",
+      "issuer": "사단법인한국커피협회",
+      "rank": 123,
+      "source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+        "status": 200,
+        "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 104308,
+        "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+        "visible_2027_count": 0,
+        "visible_2026_count": 5,
+        "visible_text_excerpt": "심사평가 > 자격종목 > 홈카페마스터 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 기관회원 ",
+        "raw_path": "raw/private_high_annual_sources_20261128/e5b64792fae0ca0b0d90.html"
+      }
+    },
+    {
+      "id": "P:2023-002556",
+      "name": "병원동행매니저",
+      "issuer": "(주)한국교육평가개발원",
+      "rank": 124,
+      "source_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+      "prior_status": "center_reservation_or_on_demand",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+        "status": 200,
+        "final_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 28529,
+        "sha256": "d0aee65a306b42439e7a9cddeb23696d663e873acb46562eab7239990492118c",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "한국교육평가개발원 필요한 자격증 한국교육평가개발원 에서 간편하게 취득하세요. 검색 로그인 회원가입 로그인 회원가입 수강신청 전체카테고리 고객센터 자격증발급 합격후기 전체메뉴 여러분의 성공을 함께하는, 신뢰받는 한국교육평가개발원! 로그인 회원가입 아이디 찾기 비밀번호 찾기 수강신청 고객센터 자격증발급 합격후기 병원동행매니저 1급 학습기간\n\t\t\t\t\t\t\t2025-07-11 ~\n\t\t\t\t\t\t\t2025-08-10 강의목차 병원동행매니저 2강 강의진도율 0% 강의진도율 0% Q 동영상이 정상적으로 재생되지 않을 때는 어떻게 하나요? A 새로고침",
+        "raw_path": "raw/private_high_annual_sources_20261128/86f7ff8a9a89f290ec79.html"
+      }
+    },
+    {
+      "id": "P:2023-006090",
+      "name": "통·번역사자격시험",
+      "issuer": "(주) 케이비티영어교육",
+      "rank": 125,
+      "source_url": "https://api.kutest.kr/tests/store/",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "official_exam_api_requires_authentication",
+          "finding": "The issuer-linked exam API returns HTTP 401 without an account, so its dates cannot be publicly verified.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://api.kutest.kr/tests/store/",
+        "status": 401,
+        "final_url": "https://api.kutest.kr/tests/store/",
+        "content_type": "application/json; charset=utf-8",
+        "bytes": 59,
+        "sha256": "08676cba3c79cde52d50b54bc1ce3864318dbc8169ab812fe0223ac10e36add9",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "{\"detail\":\"자격 증명이 제공되지 않았습니다.\"}",
+        "raw_path": null
+      }
+    },
+    {
+      "id": "P:2010-0482",
+      "name": "바둑급증",
+      "issuer": "한국바둑협회",
+      "rank": 128,
+      "source_url": "https://www.hbaduk.com",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_redirect_frames_recheck_20261125.json",
+          "status": "official_issuer_page_unreliable_no_qualification_calendar_verified",
+          "finding": "The landing frame has recent unrelated spam-like posts; the exact qualification registration and any verifiable current exam calendar are absent from the public page.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.hbaduk.com",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2013-0972",
+      "name": "커피바리스타",
+      "issuer": "사단법인한국관광음식문화협회",
+      "rank": 129,
+      "source_url": "https://www.kofa.co.kr",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://www.kofa.co.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kofa.co.kr",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2009-0207",
+      "name": "6시그마프로젝트자격인증",
+      "issuer": "주식회사 한국커리어개발원",
+      "rank": 130,
+      "source_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+      "prior_status": "center_reservation_or_on_demand",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+        "status": 200,
+        "final_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 30463,
+        "sha256": "e696e0aa974ccde85638eaaa9793edbd698e99948717ee6834ae83664283dd0a",
+        "visible_2027_count": 0,
+        "visible_2026_count": 1,
+        "visible_text_excerpt": "수강안내 - 한국커리어개발원 주 메뉴 바로가기 컨텐츠 바로가기 동영상 과정 신청/할인 및 수강안내 네이버 카페 네이버 블로그 오늘 방문자수 238명 로그인 회원가입 마이페이지 2008~2025년 수강생 홈페이지 바로가기 공지사항 공지사항 수강안내 대학/기업교육 교육신청 오프라인 과정 온라인 과정 동영상 과정 특별할인 과정 수료증 시험응시 시험응시(2,3급) 시험응시(1급) 자격증 출력 고객센터 FAQ Q&A 취업준비전략 자격증 진위확인 공지사항 공지사항 수강안내 대학/기업교육 교육신청 오프라인 과정 온라인 과정 동영상 과정 특별할인",
+        "raw_path": "raw/private_high_annual_sources_20261128/fee3e9b283196dcfc49c.html"
+      }
+    },
+    {
+      "id": "P:2015-000456",
+      "name": "커피바리스타",
+      "issuer": "(주) 월드커피바리스타협회",
+      "rank": 131,
+      "source_url": "https://www.cbaw.co.kr/page/sub2_1.php",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.cbaw.co.kr/page/sub2_1.php"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.cbaw.co.kr/page/sub2_1.php",
+        "status": 200,
+        "final_url": "https://www.cbaw.co.kr/page/sub2_1.php",
+        "content_type": "text/html",
+        "bytes": 18197,
+        "sha256": "9b2f21beb2e5da14f5491958bd9d83c04ae561cb512c4d8acf14ceab6874b413",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "사)월드커피바리스타협회 공식 홈페이지 인사말 설립정신 및 방향 협회조직도 WCBC 대회 조직도 찾아오시는 길 커피바리스타 커피로스팅 라떼아트 핸드드립 커피머신정비사 커피감별사 커피향미분석 홈카페마스터 검정장 안내 ACJ 소개 바리스타 핸드드립 라떼아트 로스팅 커피향미분석 커피머신정비사 커피감별사 정회원 게시판 정회원 활동내역 기업회원 게시판 기업회원 현황 인증 개요및절차 인증 혜택 및 인증서 CQ서비스인증 현황 공지사항 공지사항 질문과답변 자격증발급문의 대회질문답변 자주묻는질문 포토갤러리 커피바리스타 커피로스팅 라떼아트 핸드드립 커",
+        "raw_path": "raw/private_high_annual_sources_20261128/722dfd2ffa6245594a91.html"
+      }
+    },
+    {
+      "id": "P:2008-0441",
+      "name": "자산관리사(FP)",
+      "issuer": "(사)한국금융연수원",
+      "rank": 132,
+      "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+        "status": 200,
+        "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 109635,
+        "sha256": "7bf9e0b7d8b585308d411b0bc2be23bc199b612b4bff5516b30cea0780a3de8d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 2,
+        "visible_text_excerpt": "자격시험안내 :: 자격 :: 한국금융연수원 자격시험 공지사항 [자격][합격자 발표] 제69회 자산관리사(FP)자격검정시험 합격자 발표 [자격][성적발표] 제14회 KBI 금융DT 테스트 오늘 하루 보지 않기 닫기 헤더영역 이전 앞서가는 금융인은 한국금융연수원의 자격을 취득합니다. 당신의 미래, 한국금융연수원의 자격증으로 한발 먼저 준비하세요~! 다음 자격시험 합격자 전격 인터뷰! iM뱅크 이옥철 과장_KBI 금융DT   테스트 인증자 facebook line kakao talk url 217 최준혁_신용분석사 합격자 facebook",
+        "raw_path": "raw/private_high_annual_sources_20261128/6eaf65630c87b2faa09e.html"
+      }
+    },
+    {
+      "id": "P:2018-002754",
+      "name": "국제선항공예약",
+      "issuer": "한진세이버(주)",
+      "rank": 133,
+      "source_url": "https://www.hanjinsabre.com",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "airline_news_dates_not_exam",
+          "finding": "The issuer home page dates refer to airline ticketing news, promotions, and maintenance, not the international air reservation qualification exam.",
+          "checked_source_url": "https://www.hanjinsabre.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.hanjinsabre.com",
+        "status": 200,
+        "final_url": "https://www.hanjinsabre.com/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 155511,
+        "sha256": "e65d146363ed9316e0e20a5945ea2b7054146084ea8f9053bc6d7131e99e1b19",
+        "visible_2027_count": 0,
+        "visible_2026_count": 14,
+        "visible_text_excerpt": "한진세이버 본문 바로가기 주메뉴 바로가기 상품소개 Agency Workspace Agency Workspace 웹 자동화 솔루션 온라인솔루션 백오피스시스템 BEYOND NDC Air Non-Air 교육용시스템 광고서비스 교육지원 공지 사항 민간 자격증 교육 과정 교육용 시스템 교육 자료 교육 FAQ 교육 Q&A 내 강의실 Sabre소식 공지 사항 프로모션 ET 종합안내 EMD 종합안내 AW 알리미 업계소식 항공사소식 항공사홈 채용정보 고객센터 FAQ Q&A 보상/오류 고객의말씀 찾아오시는길 AW 장애접수 설치 자료실 API 회사소개",
+        "raw_path": "raw/private_high_annual_sources_20261128/0fc230968eea0950506e.html"
+      }
+    },
+    {
+      "id": "P:2014-6226",
+      "name": "커피지도사",
+      "issuer": "사단법인한국커피협회",
+      "rank": 134,
+      "source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kca_coffee_three_highannual_20261125.json",
+          "status": "provider_course_completion_testing_no_common_future_date_on_checked_page",
+          "finding": null,
+          "checked_source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+        "status": 200,
+        "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+        "content_type": "text/html;charset=utf-8",
+        "bytes": 105307,
+        "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+        "visible_2027_count": 0,
+        "visible_2026_count": 5,
+        "visible_text_excerpt": "심사평가 > 자격종목 > 커피지도사 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 기관회원 입",
+        "raw_path": "raw/private_high_annual_sources_20261128/9c7ff1c7264e6e06ae07.html"
+      }
+    },
+    {
+      "id": "P:2020-004060",
+      "name": "매직셈뉴암산급수",
+      "issuer": "세광마스터피스",
+      "rank": 135,
+      "source_url": "https://www.magicsem.co.kr/main/main.html",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "last_visible_exam_expired",
+          "finding": "Official page shows 뉴암산급수 84회 test on 2026-11-21, already past; no later fixed test on checked home page.",
+          "checked_source_url": "https://www.magicsem.co.kr/main/main.html"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.magicsem.co.kr/main/main.html",
+        "status": 200,
+        "final_url": "https://www.magicsem.co.kr/main/main.html",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 42840,
+        "sha256": "bcc42a68710bfc97cf7e605b9389ea0eae40a3da5eb9cbc736f2470b1f6c8cd5",
+        "visible_2027_count": 0,
+        "visible_2026_count": 10,
+        "visible_text_excerpt": "매직셈 로그인 회원가입 장바구니 매직셈소개 CEO인사말 경영이념 회원가입안내 전국지회, 전국지사, 학원찾기 찾아오시는길 교육시스템 주산,암산교육의 특징 매직셈교육시스템 교사공간 문의사항 본사공지 자유게시판 교육자료 동영상강의 지역별모임 홍보물주문 플래시학습 호산암산 주판의 원리 수인지 학습 주산 학습 노래 주판 수 읽기 구구단을 외자 초시계 교재&교구 매직셈교재 매직셈교구 홍보디자인 시험신청 인터넷접수안내 암산급수평가시험 뉴암산급수평가시험 주산급수평가시험 KMMC경기대회 지역대회 커뮤니티 공지사항 자유게시판 문의사항 자료실 삽니다팝",
+        "raw_path": "raw/private_high_annual_sources_20261128/55fa6d4c0def4e79ea60.html"
+      }
+    },
+    {
+      "id": "P:2023-001378",
+      "name": "영어독서문해력자격인증",
+      "issuer": "케이알에스에이(KRSA)영어독서코칭전문가협회",
+      "rank": 136,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "issuer_site_not_verified_for_exact_registration",
+          "finding": "A KRSA conference domain uses a different association name and has no exact registration number or qualification exam calendar; no date was attributed.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2024-004478",
+      "name": "노인돌봄생활지원사",
+      "issuer": "한국안전돌봄",
+      "rank": 137,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "no_public_issuer_site_or_exact_future_calendar",
+          "finding": "PQI lists no issuer website or examination schedule for this exact registration; no official future date was verified.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2021-004929",
+      "name": "줄넘기지도자",
+      "issuer": "사단법인 대한민국줄넘기협회",
+      "rank": 138,
+      "source_url": "https://skiprope.co.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "inaccessible_on_second_probe",
+          "finding": null,
+          "checked_source_url": "https://skiprope.co.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://skiprope.co.kr",
+        "status": null,
+        "error": "SSLError"
+      }
+    },
+    {
+      "id": "P:2023-004792",
+      "name": "자금세탁방지업무능력검정시험",
+      "issuer": "(사)한국금융연수원",
+      "rank": 140,
+      "source_url": "https://www.kbi.or.kr",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kbi.or.kr",
+        "status": 200,
+        "final_url": "https://www.kbi.or.kr/",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 771,
+        "sha256": "6e0d8ca9f6367cae1332496142ab5d19e9390bde52f148be907f035d17755250",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "",
+        "raw_path": "raw/private_high_annual_sources_20261128/adad273026241071ff39.html"
+      }
+    },
+    {
+      "id": "P:2010-0118",
+      "name": "영업점컴플라이언스오피서(은행)",
+      "issuer": "(사)한국금융연수원",
+      "rank": 141,
+      "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "prior_status": "no_published_future_date_on_checked_calendar",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kbi_five_private_20261125.json",
+          "status": "official_2026_schedule_expired_2027_unpublished",
+          "finding": null,
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+        "status": 200,
+        "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+        "content_type": "text/html;charset=UTF-8",
+        "bytes": 109635,
+        "sha256": "7bf9e0b7d8b585308d411b0bc2be23bc199b612b4bff5516b30cea0780a3de8d",
+        "visible_2027_count": 0,
+        "visible_2026_count": 2,
+        "visible_text_excerpt": "자격시험안내 :: 자격 :: 한국금융연수원 자격시험 공지사항 [자격][합격자 발표] 제69회 자산관리사(FP)자격검정시험 합격자 발표 [자격][성적발표] 제14회 KBI 금융DT 테스트 오늘 하루 보지 않기 닫기 헤더영역 이전 앞서가는 금융인은 한국금융연수원의 자격을 취득합니다. 당신의 미래, 한국금융연수원의 자격증으로 한발 먼저 준비하세요~! 다음 자격시험 합격자 전격 인터뷰! iM뱅크 이옥철 과장_KBI 금융DT   테스트 인증자 facebook line kakao talk url 217 최준혁_신용분석사 합격자 facebook",
+        "raw_path": "raw/private_high_annual_sources_20261128/6eaf65630c87b2faa09e.html"
+      }
+    },
+    {
+      "id": "P:2023-005987",
+      "name": "NFT인증평가사",
+      "issuer": "한국데이터공인인증원 주식회사",
+      "rank": 144,
+      "source_url": "https://kornft.org/exam/",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kdca_nft_exam_mode_20261125.json",
+          "status": "issuer_online_exam_application_no_public_fixed_exam_date_on_checked_page"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://kornft.org/exam/",
+        "status": 200,
+        "final_url": "https://kdca.io/app/exam/index.php",
+        "content_type": "text/html; charset=UTF-8",
+        "bytes": 133869,
+        "sha256": "5d1979817325322a756fcf15c51337ed331764b27c8d35afd303f3a372c5be1f",
+        "visible_2027_count": 0,
+        "visible_2026_count": 7,
+        "visible_text_excerpt": "ë�°ì�´í„°(NFT)ì�¸ì¦�í�‰ê°€ì‚¬ ì˜¨ë�¼ì�¸ ì‹œí—˜ ì‹œìŠ¤í…œ | í•œêµ­ë�°ì�´í„°ê³µì�¸ì�¸ì¦�ì›�(KDCA) 🌐 í•œêµ­ì–´ ▾ 🇰🇷 í•œêµ­ì–´ 🇺🇸 English 🇯🇵 æ—¥æœ¬èª� 🇨🇳 ä¸­æ–‡ 🇻🇳 Tiáº¿ng Viá»‡t KDCA KR ë¡œê·¸ì�¸ class=\"body\"> ë�°ì�´í„°(NFT)ì�¸ì¦�í�‰ê°€ì‚¬ ì˜¨ë�¼ì�¸ ì‹œí—˜ ì‹œìŠ¤í…œ        KDCA(í•œêµ­ë�°ì�´í„°ê³µì�¸ì�¸",
+        "raw_path": "raw/private_high_annual_sources_20261128/3b91d36b7dd2476d05f0.html"
+      }
+    },
+    {
+      "id": "P:2014-4410",
+      "name": "인명구조",
+      "issuer": "사단법인 대한안전연합",
+      "rank": 145,
+      "source_url": "https://www.kshu.or.kr/5-1.htm",
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_inaccessible_20261125.json",
+          "status": "old_official_link_404;_current_site_no_exact_registration_exam_calendar",
+          "finding": "The old PQI-linked path is 404. The current issuer site is reachable but did not publish a calendar tied to 2014-4410 on checked pages; other rescue-related course notices are not this qualification exam.",
+          "checked_source_url": null
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kshu.or.kr/5-1.htm",
+        "status": 404,
+        "final_url": "https://www.kshu.or.kr/5-1.htm",
+        "content_type": "text/html; charset=iso-8859-1",
+        "bytes": 196,
+        "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+        "raw_path": null
+      }
+    },
+    {
+      "id": "P:2008-0389",
+      "name": "건강보험사",
+      "issuer": "(사)대한병원행정관리자협회",
+      "rank": 146,
+      "source_url": "https://www.kcha.or.kr",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_kcha_hospital_admin_health_insurance_20261125.json",
+          "status": "2026_issuer_notice_exam_expired_and_2027_notice_not_located",
+          "finding": "The attached original issuer letter names this exact exam and issuer. The issuer website timed out during direct recheck. No future date is inferred from the 2026 letter.",
+          "checked_source_url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.kcha.or.kr",
+        "status": null,
+        "error": "ConnectionError"
+      }
+    },
+    {
+      "id": "P:2017-002050",
+      "name": "반려동물행동교정사",
+      "issuer": "한국반려동물자격협회",
+      "rank": 147,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=502"
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2017-001391",
+      "name": "반려동물관리사",
+      "issuer": "한국반려동물자격협회",
+      "rank": 148,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=501"
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    },
+    {
+      "id": "P:2020-005038",
+      "name": "애견미용사",
+      "issuer": "(주)웨이브홀딩스",
+      "rank": 149,
+      "source_url": "https://www.evawpet.com",
+      "prior_status": "official_calendar_not_located",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.evawpet.com"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.evawpet.com",
+        "status": 200,
+        "final_url": "https://www.evawpet.com/",
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 813668,
+        "sha256": "e472bd10152bde62d3bb7dcacaaa16e2abe9448534a8e33db4b38dbab9d4c052",
+        "visible_2027_count": 0,
+        "visible_2026_count": 3,
+        "visible_text_excerpt": "ì�´ë°”ìš°í�« ì• ê²¬ë¯¸ìš©í•™ì›� 1ì�¼ ë�™ì•ˆ ë³´ì§€ ì•Šì�Œ ë‹«ê¸° ì•Œë¦¼ ë’¤ë¡œ ì•Œë¦¼ ì„¤ì • ë’¤ë¡œ ë�”ë³´ê¸° ê²Œì‹œë¬¼ ì•Œë¦¼ ë‚´ ê¸€ ë°˜ì�‘ ë‚´ê°€ ì�‘ì„±í•œ ê²Œì‹œë¬¼ì�´ë‚˜ ëŒ“ê¸€ì—� ë‹¤ë¥¸ ì‚¬ë�Œì�´ ëŒ“ê¸€ì�´ë‚˜ ë‹µê¸€ì�„ ì�‘ì„±í•˜ë©´ ì•Œë ¤ì¤�ë‹ˆë‹¤. ê³µì§€ì‚¬í•­ ì‚¬ì�´íŠ¸ì—�ì„œ ë³´ë‚´ëŠ” ì¤‘ìš”",
+        "raw_path": "raw/private_high_annual_sources_20261128/c3bb085f4057a3ee640f.html"
+      }
+    },
+    {
+      "id": "P:2019-001960",
+      "name": "커피바리스타",
+      "issuer": "사)월드커피바리스타협회",
+      "rank": 150,
+      "source_url": "https://www.cbaw.co.kr",
+      "prior_status": "official_calendar_not_accessible_from_public_page",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_remaining_28_second_probe_20261125.json",
+          "status": "no_machine_visible_future_date_on_checked_page;_not_proof_of_no_exam",
+          "finding": null,
+          "checked_source_url": "https://www.cbaw.co.kr"
+        }
+      ],
+      "special_audit": null,
+      "page": {
+        "url": "https://www.cbaw.co.kr",
+        "status": 200,
+        "final_url": "https://www.cbaw.co.kr/",
+        "content_type": "text/html",
+        "bytes": 396,
+        "sha256": "be20e58dbc905b75d1346334059bd2c1cc8ebc60e68ca4202eba02927dc18113",
+        "visible_2027_count": 0,
+        "visible_2026_count": 0,
+        "visible_text_excerpt": "",
+        "raw_path": "raw/private_high_annual_sources_20261128/7a0bfae6c509fccd9c4b.html"
+      }
+    },
+    {
+      "id": "P:2017-004414",
+      "name": "반려동물장례지도사",
+      "issuer": "한국반려동물자격협회",
+      "rank": 151,
+      "source_url": null,
+      "prior_status": "inaccessible",
+      "prior_audit": "audit_private_published_b_20261125.json",
+      "recheck_audits": [
+        {
+          "audit_path": "audit_private_partner_online_modes_20261125.json",
+          "status": "registered_qualification_taught_online_with_candidate_exam_no_published_common_date",
+          "finding": "2026.07.01 is an example date in an illustrative résumé, not a scheduled examination.",
+          "checked_source_url": "https://www.korea-edu.net/home/curriculum/info.php?item=557"
+        }
+      ],
+      "special_audit": null,
+      "page": null
+    }
+  ],
+  "pages": [
+    {
+      "url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "status": 200,
+      "final_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "content_type": "text/html",
+      "bytes": 87786,
+      "sha256": "e7bbb0cb20609522c79774a8895451c9c8c975f175aa04eb60f3be5e1924928c",
+      "visible_2027_count": 0,
+      "visible_2026_count": 4,
+      "visible_text_excerpt": "한국정보관리협회 지식정보화의 Vision 전체메뉴 MENU 개인회원로그인 단체회원로그인 아이디/비밀번호 기관소개 기관소개 인사말 법인연혁 설립목적 조직도 사업활동 국제협력 SIEC-ISBE 중국공자문화연구원 남북공동사업 남북공동사업 기부안내 기부하기 기부금 활용실적 특허권 협회위치 국제공인제휴협정서 자격종목소개 자격종목소개 정보(IT)사무관리분야 문서실무사 통합컴퓨터드라이브자격 언어능력분야 한자어능력 실무영어검정 영어보컬트레이닝자격검정(EVT) 회계사무관리분야 회계실무 세무실무 상업계산정보처리평가분야 주산암산기능자격 경영마케팅분야 ",
+      "raw_path": "raw/private_high_annual_sources_20261128/044818637a80a811d595.html"
+    },
+    {
+      "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "status": 200,
+      "final_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 35897,
+      "sha256": "4a7962e4007cbad96bfdd4ef83dff50296292b57d659e3a76926edecfad47b6b",
+      "visible_2027_count": 0,
+      "visible_2026_count": 4,
+      "visible_text_excerpt": "공지사항  페이지 | (사)한국학원총연합회 음악교육협의회 회원가입 로그인 협회소개 소개 회장 인사말 오시는 길 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 주요행사 자유게시판 자료실 협회소개 소개 회장 인사말 오시는 길 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 주요행사 자유게시판 자료실 공지·알림 공지·알림 협회소개 시도협의회 급수자격검정 콩쿠르 공지·알림 공지사항 공지사항 주요행사 자유게시판 자료실 공유하기 공지사항 티로그테마를 이용해주셔서 감사합니다. Total 13건 1 페이지 게시판 검색 공지사항 목록 번호 제",
+      "raw_path": "raw/private_high_annual_sources_20261128/03335c344c59b8d136c7.html"
+    },
+    {
+      "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "status": 200,
+      "final_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 34812,
+      "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "급수시험정보 1 페이지 | (주)나노암산 회원가입 로그인 Toggle navigation 검색어 입력 필수 나노암산소개 나노암산소개 대표자인사말 연혁 찾아오시는길 정보마당 교구 및 홍보물 전국지역본부 검정평가&경기대회 급수시험정보 참여마당 공지사항 자유게시판 질문답변 갤러리 선생님공간 선생님자유게시판 선생님 갤러리 자료실 쇼핑몰 Total 0건 1 페이지 급수시험정보 목록 번호 제목 글쓴이 조회 날짜 게시물이 없습니다. × 급수시험정보 검색 검색대상 제목 내용 제목+내용 회원아이디 회원아이디(코) 글쓴이 글쓴이(코) 검색어 필수 검",
+      "raw_path": "raw/private_high_annual_sources_20261128/22b50dcdf7e12d2ae8c1.html"
+    },
+    {
+      "url": "https://api.kutest.kr/tests/store/",
+      "status": 401,
+      "final_url": "https://api.kutest.kr/tests/store/",
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 59,
+      "sha256": "08676cba3c79cde52d50b54bc1ce3864318dbc8169ab812fe0223ac10e36add9",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "{\"detail\":\"자격 증명이 제공되지 않았습니다.\"}",
+      "raw_path": null
+    },
+    {
+      "url": "https://exam.dumin.co.kr/login/TC21-012",
+      "status": 200,
+      "final_url": "https://exam.dumin.co.kr/login/TC21-012",
+      "content_type": "text/html",
+      "bytes": 2397,
+      "sha256": "a3d891f5ea22d4f29d917dd125088364d780d62c2c77f7eec9075ddc256b4926",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "한정협 온라인 검정시스템 You need to enable JavaScript to run this app.",
+      "raw_path": "raw/private_high_annual_sources_20261128/7321ea16cfb9d1dc5b93.html"
+    },
+    {
+      "url": "https://kornft.org/exam/",
+      "status": 200,
+      "final_url": "https://kdca.io/app/exam/index.php",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 133869,
+      "sha256": "5d1979817325322a756fcf15c51337ed331764b27c8d35afd303f3a372c5be1f",
+      "visible_2027_count": 0,
+      "visible_2026_count": 7,
+      "visible_text_excerpt": "ë�°ì�´í„°(NFT)ì�¸ì¦�í�‰ê°€ì‚¬ ì˜¨ë�¼ì�¸ ì‹œí—˜ ì‹œìŠ¤í…œ | í•œêµ­ë�°ì�´í„°ê³µì�¸ì�¸ì¦�ì›�(KDCA) 🌐 í•œêµ­ì–´ ▾ 🇰🇷 í•œêµ­ì–´ 🇺🇸 English 🇯🇵 æ—¥æœ¬èª� 🇨🇳 ä¸­æ–‡ 🇻🇳 Tiáº¿ng Viá»‡t KDCA KR ë¡œê·¸ì�¸ class=\"body\"> ë�°ì�´í„°(NFT)ì�¸ì¦�í�‰ê°€ì‚¬ ì˜¨ë�¼ì�¸ ì‹œí—˜ ì‹œìŠ¤í…œ        KDCA(í•œêµ­ë�°ì�´í„°ê³µì�¸ì�¸",
+      "raw_path": "raw/private_high_annual_sources_20261128/3b91d36b7dd2476d05f0.html"
+    },
+    {
+      "url": "https://kshu.or.kr",
+      "status": 200,
+      "final_url": "https://kshu.or.kr/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 64610,
+      "sha256": "b9f0cd2a9937951089d3c8419d8fb40652a17ba9ee0f1416de173f181bfd2a04",
+      "visible_2027_count": 2,
+      "visible_2026_count": 32,
+      "visible_text_excerpt": "대한안전연합 대한안전연합 본문 바로가기 팝업레이어 알림 24 시간 동안 다시 열람하지 않습니다. 닫기 24 시간 동안 다시 열람하지 않습니다. 닫기 로그인 회원가입 사이트맵 마이페이지 주메뉴입니다. 연합소개 인사말 정관 비전 연혁 주요사업 계획 및 성과 조직도 구성원소개 CI소개 캐릭터소개 지역본부안내 지역본부가입안내 유관기관 후원하기 오시는길 청소년 KSUY 소개 청소년 활동 청소년 인증프로그램 인증제도 인증 신청자 인증프로그램 학교밖 청소년 지원사업(꿈드림) 국제청소년성취포상제 청소년자기도전포상제 교육안내 교육소개 자격(이수증)",
+      "raw_path": "raw/private_high_annual_sources_20261128/156be096e6a46276ec0c.html"
+    },
+    {
+      "url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+      "status": 200,
+      "final_url": "https://kyopyeong.com/currculum.php?idx=47090&subidx=19",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 28529,
+      "sha256": "d0aee65a306b42439e7a9cddeb23696d663e873acb46562eab7239990492118c",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "한국교육평가개발원 필요한 자격증 한국교육평가개발원 에서 간편하게 취득하세요. 검색 로그인 회원가입 로그인 회원가입 수강신청 전체카테고리 고객센터 자격증발급 합격후기 전체메뉴 여러분의 성공을 함께하는, 신뢰받는 한국교육평가개발원! 로그인 회원가입 아이디 찾기 비밀번호 찾기 수강신청 고객센터 자격증발급 합격후기 병원동행매니저 1급 학습기간\n\t\t\t\t\t\t\t2025-07-11 ~\n\t\t\t\t\t\t\t2025-08-10 강의목차 병원동행매니저 2강 강의진도율 0% 강의진도율 0% Q 동영상이 정상적으로 재생되지 않을 때는 어떻게 하나요? A 새로고침",
+      "raw_path": "raw/private_high_annual_sources_20261128/86f7ff8a9a89f290ec79.html"
+    },
+    {
+      "url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+      "status": 200,
+      "final_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FWM006",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 65018,
+      "sha256": "3164cd01d548273ef415b82d975e9a19cc88591dc4145f188c640812c35f2b16",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "금융투자협회 자격시험센터 자격시험센터 로그인 회원가입 자격시험규정 찾기 메뉴 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조 교재안내 시험교재 개정내역 알림마당 공지사항 자주하는 질문(FAQ) 1:1상담 채용정보마당 Contact Us MY자격정보 자격조회 정보수정 개명신청 시험일정 찾기 메뉴 삭제 Way to Dream 당신의 꿈을 향한 도전! 로그인 회원가입 자격시험규정 시험일정 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조",
+      "raw_path": "raw/private_high_annual_sources_20261128/b5d7b0109780dd0b4a11.html"
+    },
+    {
+      "url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "status": 200,
+      "final_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 43276,
+      "sha256": "9cc17cd55fad509d7eab28ac8eecabd4ec1d0c9251621ece39bc1ebacea2a2f6",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "금융투자협회 자격시험센터 자격시험센터 로그인 회원가입 자격시험규정 찾기 메뉴 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조 교재안내 시험교재 개정내역 알림마당 공지사항 자주하는 질문(FAQ) 1:1상담 채용정보마당 Contact Us MY자격정보 자격조회 정보수정 개명신청 시험일정 찾기 메뉴 삭제 Way to Dream 당신의 꿈을 향한 도전! 로그인 회원가입 자격시험규정 시험일정 시험안내 시험일정 시험개요 원서접수 원서접수 접수확인/취소 환불신청 합격조회 합격확인 합격증원본대조",
+      "raw_path": "raw/private_high_annual_sources_20261128/524ad11ed5717b55dbba.html"
+    },
+    {
+      "url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+      "status": 200,
+      "final_url": "https://license.korcham.net/co/examguide03.do?cd=0401&mm=53",
+      "content_type": "text/html; charset=EUC-KR",
+      "bytes": 40322,
+      "sha256": "7c1f247e568008aaffc181025cb4da34df0ad57fd2c26151ea1deccf58be69fe",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "종목소개 시험일정 로그인 회원가입 기관소개 대한상공회의소 자격평가사업단 종목소개 시험일정 사무정보 컴퓨터활용능력 경영정보시각화능력 워드프로세서 비서 유통/화장품 유통관리사 맞춤형화장품조제관리사 전자상거래관리사 전자상거래운용사 회계/세무 전산회계운용사 외국어/한자 무역영어 상공회의소 한자 전문기술 한글속기 우대법령 개별접수 접수안내 원서접수안내 접수유의사항 시험장정보조회 결제내역조회 시험접수 장애인상시시험접수 접수내역변경 환불신청 수험료 환불 기타 100% 예외환불 단체접수 접수안내 접수안내 접수유의사항 시험장정보조회 정기시험접수 수",
+      "raw_path": "raw/private_high_annual_sources_20261128/80db1d13e99a6473ec42.html"
+    },
+    {
+      "url": "https://magicsem.co.kr/test/mental.html",
+      "status": 200,
+      "final_url": "https://magicsem.co.kr/test/mental.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 406,
+      "sha256": "b35358617585a7d00daa684065094d7ed30dd562228630fb9784c2db583c70b3",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "",
+      "raw_path": "raw/private_high_annual_sources_20261128/18ea0896dc2c8739dee3.html"
+    },
+    {
+      "url": "https://momsbodycare.com",
+      "status": 200,
+      "final_url": "https://momsbodycare.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 29185,
+      "sha256": "20dee047663784b97ed91c4052e950b04cc99cc27576083debfa27fab6200c40",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "맘스바디케어 팝업레이어 알림 12 시간 동안 다시 열람하지 않습니다. 닫기 https://www.kmib.co.kr/article/view.asp?arcid=0029275280 12 시간 동안 다시 열람하지 않습니다. 닫기 https://www.forbeskorea.co.kr/news/articleView.html?idxno=401628 12 시간 동안 다시 열람하지 않습니다. 닫기 12 시간 동안 다시 열람하지 않습니다. 닫기 Open menu 장바구니 주문조회 마이페이지 회원가입 로그인 맘스바디케어소개 맘스바디케어의 비전 및 핵",
+      "raw_path": "raw/private_high_annual_sources_20261128/6a9c32ff8376005f9c0b.html"
+    },
+    {
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "status": 200,
+      "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 1002419,
+      "sha256": "ec20e401296af6c517c4ea320371a298ff9a5a5a5088d93e1afb15abaad55202",
+      "visible_2027_count": 0,
+      "visible_2026_count": 24,
+      "visible_text_excerpt": "한국자격검정진흥원｜자격증 공식 발급기관 한국자격검정진흥원 Korea Certification Association 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정진흥원 Korea Certification Association 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리스타전문가 7 심리상담사 8 인공지",
+      "raw_path": "raw/private_high_annual_sources_20261128/b02fd79fdccb53a91855.html"
+    },
+    {
+      "url": "https://ski.sports.or.kr",
+      "status": 200,
+      "final_url": "https://ski.sports.or.kr/",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 118873,
+      "sha256": "fd878b6da47307cdb2bc36c586264a321c70a93947e3bcc19d8fe978d8320ca8",
+      "visible_2027_count": 0,
+      "visible_2026_count": 3,
+      "visible_text_excerpt": "대한스키·스노보드협회 – 대한스키·스노보드협회 Skip to content 회원가입 로그인 스포츠윤리센터 협회소개 인사말 미션&비전 연혁 역대회장 조직도 사무처 소개 관련규정 경영공시 CI 찾아오시는길 종목소개 알파인스키 크로스컨트리 스키점프 스노보드 프리스타일 노르딕복합 국가대표 국가대표 명단 후보 명단 청소년 명단 꿈나무 명단 국제대회 결과 대회정보 대회일정 및 요강 대회참가신청 대회결과 생활체육 미디어 센터 보도자료 스키/스노보드뉴스 사진 자료실 동영상 자료실 경기인등록/증명서 경기인 등록 안내 증명서 발급 안내 커뮤니티 공지",
+      "raw_path": "raw/private_high_annual_sources_20261128/d704baf317c9614150b4.html"
+    },
+    {
+      "url": "https://skiprope.co.kr",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.bookplays.com",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.btf.or.kr/",
+      "status": 200,
+      "final_url": "https://www.btf.or.kr/",
+      "content_type": "text/html; Charset=utf-8",
+      "bytes": 143905,
+      "sha256": "857e2ae83b4b1cfb49ac804b51b2c0f76be71720726deb1fe9dd102dc7df2105",
+      "visible_2027_count": 2,
+      "visible_2026_count": 20,
+      "visible_text_excerpt": "BTF 푸른나무재단 (청소년폭력예방재단) BTF 푸른나무재단 재단소개 인사말 연혁 CI 조직현황 홍보대사 찾아오시는길 재단소식 공지사항 언론보도 채용안내 사업소개 상담 · 사업 교육 인식개선활동 대현장학사업 기부하기 정기·일시기부 유산기부 부동산기부 가상자산기부 고액기부 재능·물품기부 기업기부 명예의 전당 캠페인 비폭력 지지 서명 비 더 블루스타 비긴어게인 학교폭력제로@광운 소셜 펀딩 펀딩 후기 자료실 뉴스레터 언론동향 연차보고서 투명경영 SNS 블로그 해피빈 카카오 페이스북 트위터 인스타그램 청소년이 희망을 꿈꾸는 행복하고 평화로",
+      "raw_path": "raw/private_high_annual_sources_20261128/9611ce002aa1a265c1c2.html"
+    },
+    {
+      "url": "https://www.cbaw.co.kr",
+      "status": 200,
+      "final_url": "https://www.cbaw.co.kr/",
+      "content_type": "text/html",
+      "bytes": 396,
+      "sha256": "be20e58dbc905b75d1346334059bd2c1cc8ebc60e68ca4202eba02927dc18113",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "",
+      "raw_path": "raw/private_high_annual_sources_20261128/7a0bfae6c509fccd9c4b.html"
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_1.php",
+      "status": 200,
+      "final_url": "https://www.cbaw.co.kr/page/sub2_1.php",
+      "content_type": "text/html",
+      "bytes": 18197,
+      "sha256": "9b2f21beb2e5da14f5491958bd9d83c04ae561cb512c4d8acf14ceab6874b413",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "사)월드커피바리스타협회 공식 홈페이지 인사말 설립정신 및 방향 협회조직도 WCBC 대회 조직도 찾아오시는 길 커피바리스타 커피로스팅 라떼아트 핸드드립 커피머신정비사 커피감별사 커피향미분석 홈카페마스터 검정장 안내 ACJ 소개 바리스타 핸드드립 라떼아트 로스팅 커피향미분석 커피머신정비사 커피감별사 정회원 게시판 정회원 활동내역 기업회원 게시판 기업회원 현황 인증 개요및절차 인증 혜택 및 인증서 CQ서비스인증 현황 공지사항 공지사항 질문과답변 자격증발급문의 대회질문답변 자주묻는질문 포토갤러리 커피바리스타 커피로스팅 라떼아트 핸드드립 커",
+      "raw_path": "raw/private_high_annual_sources_20261128/722dfd2ffa6245594a91.html"
+    },
+    {
+      "url": "https://www.csk.or.kr",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "status": 200,
+      "final_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 40033,
+      "sha256": "51b07a431ff158db7495319a63f2f2d6f71194d66935dbb9a596044c1fe77c2d",
+      "visible_2027_count": 0,
+      "visible_2026_count": 2,
+      "visible_text_excerpt": "데이터자격시험 바로가기 메뉴 본문 바로가기 회원가입 로그인 전체 메뉴 닫기 KDATA : 데이터 자격시험 회원가입 로그인 메뉴보기 --> 홈 2026년도 일정 전체 빅데이터분석기사 데이터분석 SQL 데이터아키텍처 접수가능 시험 2026년 국가공인 데이터 관련 자격증 시험 일정표 구분 회차 원서접수 수험표발급 시험일 사전점수공개 및 재검토 접수 합격(예정)자 발표 응시자격 서류제출 (합격자 결정) 빅데이터 분석기사 제12회 필기 3.3~9 3.20 4.4(토) 4.17~21 4.24 4.24~5.6 실기 5.18~22 6.5 6.20",
+      "raw_path": "raw/private_high_annual_sources_20261128/ee6896514a1fe9e27dd6.html"
+    },
+    {
+      "url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+      "status": 200,
+      "final_url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 30463,
+      "sha256": "e696e0aa974ccde85638eaaa9793edbd698e99948717ee6834ae83664283dd0a",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "수강안내 - 한국커리어개발원 주 메뉴 바로가기 컨텐츠 바로가기 동영상 과정 신청/할인 및 수강안내 네이버 카페 네이버 블로그 오늘 방문자수 238명 로그인 회원가입 마이페이지 2008~2025년 수강생 홈페이지 바로가기 공지사항 공지사항 수강안내 대학/기업교육 교육신청 오프라인 과정 온라인 과정 동영상 과정 특별할인 과정 수료증 시험응시 시험응시(2,3급) 시험응시(1급) 자격증 출력 고객센터 FAQ Q&A 취업준비전략 자격증 진위확인 공지사항 공지사항 수강안내 대학/기업교육 교육신청 오프라인 과정 온라인 과정 동영상 과정 특별할인",
+      "raw_path": "raw/private_high_annual_sources_20261128/fee3e9b283196dcfc49c.html"
+    },
+    {
+      "url": "https://www.evawpet.com",
+      "status": 200,
+      "final_url": "https://www.evawpet.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 813668,
+      "sha256": "e472bd10152bde62d3bb7dcacaaa16e2abe9448534a8e33db4b38dbab9d4c052",
+      "visible_2027_count": 0,
+      "visible_2026_count": 3,
+      "visible_text_excerpt": "ì�´ë°”ìš°í�« ì• ê²¬ë¯¸ìš©í•™ì›� 1ì�¼ ë�™ì•ˆ ë³´ì§€ ì•Šì�Œ ë‹«ê¸° ì•Œë¦¼ ë’¤ë¡œ ì•Œë¦¼ ì„¤ì • ë’¤ë¡œ ë�”ë³´ê¸° ê²Œì‹œë¬¼ ì•Œë¦¼ ë‚´ ê¸€ ë°˜ì�‘ ë‚´ê°€ ì�‘ì„±í•œ ê²Œì‹œë¬¼ì�´ë‚˜ ëŒ“ê¸€ì—� ë‹¤ë¥¸ ì‚¬ë�Œì�´ ëŒ“ê¸€ì�´ë‚˜ ë‹µê¸€ì�„ ì�‘ì„±í•˜ë©´ ì•Œë ¤ì¤�ë‹ˆë‹¤. ê³µì§€ì‚¬í•­ ì‚¬ì�´íŠ¸ì—�ì„œ ë³´ë‚´ëŠ” ì¤‘ìš”",
+      "raw_path": "raw/private_high_annual_sources_20261128/c3bb085f4057a3ee640f.html"
+    },
+    {
+      "url": "https://www.fpkorea.com",
+      "status": 200,
+      "final_url": "https://www.fpkorea.com/",
+      "content_type": "text/html",
+      "bytes": 880,
+      "sha256": "cfd9c5b7fcb0af39e408a97c49e3c541ea9fefedff82f0ea73e9262b66a00416",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "한국FP협회",
+      "raw_path": "raw/private_high_annual_sources_20261128/ab41d4f44ab69aa75bc2.html"
+    },
+    {
+      "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "status": 200,
+      "final_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 26932,
+      "sha256": "8ecb9924d80e9f7129a7ad759ddee7f64d3d9788fac744bc719882fc4cfff2e2",
+      "visible_2027_count": 0,
+      "visible_2026_count": 24,
+      "visible_text_excerpt": "한국한자실력평가원 로그인 | 회원가입 | 이용안내 자격시험소개 원서접수 합격자발표 자격증·증명서 신청 마이페이지 고객센터 시험소개 시험일정 시험요강/응시료 평가한자(급수별) 자격취득시우대사항 고사장 안내 자격증교부안내 기출문제 원서접수 신청 시험일정 시험요강/응시료 고사장 안내 접수처 안내 합격자 발표 조회 의견제시 최종 정답 발표 지난시험 확인 자격증·증명서 신청 자격증·증명서 신청 내역 조회 원서접수 확인 및 수험표 출력 자격증 재발급 신청 내역조회 결제 및 환불정보확인 개인정보 수정 회원탈퇴 공지사항 자주찾는 질문(FAQ) 1",
+      "raw_path": "raw/private_high_annual_sources_20261128/57f89925a64e37eb04ba.html"
+    },
+    {
+      "url": "https://www.hanjinsabre.com",
+      "status": 200,
+      "final_url": "https://www.hanjinsabre.com/",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 155511,
+      "sha256": "e65d146363ed9316e0e20a5945ea2b7054146084ea8f9053bc6d7131e99e1b19",
+      "visible_2027_count": 0,
+      "visible_2026_count": 14,
+      "visible_text_excerpt": "한진세이버 본문 바로가기 주메뉴 바로가기 상품소개 Agency Workspace Agency Workspace 웹 자동화 솔루션 온라인솔루션 백오피스시스템 BEYOND NDC Air Non-Air 교육용시스템 광고서비스 교육지원 공지 사항 민간 자격증 교육 과정 교육용 시스템 교육 자료 교육 FAQ 교육 Q&A 내 강의실 Sabre소식 공지 사항 프로모션 ET 종합안내 EMD 종합안내 AW 알리미 업계소식 항공사소식 항공사홈 채용정보 고객센터 FAQ Q&A 보상/오류 고객의말씀 찾아오시는길 AW 장애접수 설치 자료실 API 회사소개",
+      "raw_path": "raw/private_high_annual_sources_20261128/0fc230968eea0950506e.html"
+    },
+    {
+      "url": "https://www.hbaduk.com",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.kbi.or.kr",
+      "status": 200,
+      "final_url": "https://www.kbi.or.kr/",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 771,
+      "sha256": "6e0d8ca9f6367cae1332496142ab5d19e9390bde52f148be907f035d17755250",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "",
+      "raw_path": "raw/private_high_annual_sources_20261128/adad273026241071ff39.html"
+    },
+    {
+      "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "status": 200,
+      "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualMain",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 109635,
+      "sha256": "7bf9e0b7d8b585308d411b0bc2be23bc199b612b4bff5516b30cea0780a3de8d",
+      "visible_2027_count": 0,
+      "visible_2026_count": 2,
+      "visible_text_excerpt": "자격시험안내 :: 자격 :: 한국금융연수원 자격시험 공지사항 [자격][합격자 발표] 제69회 자산관리사(FP)자격검정시험 합격자 발표 [자격][성적발표] 제14회 KBI 금융DT 테스트 오늘 하루 보지 않기 닫기 헤더영역 이전 앞서가는 금융인은 한국금융연수원의 자격을 취득합니다. 당신의 미래, 한국금융연수원의 자격증으로 한발 먼저 준비하세요~! 다음 자격시험 합격자 전격 인터뷰! iM뱅크 이옥철 과장_KBI 금융DT   테스트 인증자 facebook line kakao talk url 217 최준혁_신용분석사 합격자 facebook",
+      "raw_path": "raw/private_high_annual_sources_20261128/6eaf65630c87b2faa09e.html"
+    },
+    {
+      "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "status": 200,
+      "final_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "content_type": "text/html;charset=UTF-8",
+      "bytes": 15585,
+      "sha256": "13ed8bca2a55713dfb5e131161fb6980b60a12535d7dbbeaea2c1fba8a6df263",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "시험일정 :: 자격 :: 한국금융연수원 헤더영역 Home 자격 시험일정 시험일정 구분전체 국가공인자격 민간자격 인증테스트 선택하세요 2026년 2025년 2024년 2023년 2022년 2021년 선택하세요 키워드를 입력해주세요. 초기화 검색 시험일정 다운로드 시험일정 목록 구분 자격명 회차 응시료 시험일 합격자발표일 원서접수 (시작일 10:00~ 마감일 20:00) 시험지역 원서접수 푸터영역",
+      "raw_path": "raw/private_high_annual_sources_20261128/6e746602ebc4f217c686.html"
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "status": 200,
+      "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 104308,
+      "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+      "visible_2027_count": 0,
+      "visible_2026_count": 5,
+      "visible_text_excerpt": "심사평가 > 자격종목 > 홈카페마스터 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 기관회원 ",
+      "raw_path": "raw/private_high_annual_sources_20261128/e5b64792fae0ca0b0d90.html"
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "status": 200,
+      "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 105307,
+      "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+      "visible_2027_count": 0,
+      "visible_2026_count": 5,
+      "visible_text_excerpt": "심사평가 > 자격종목 > 커피지도사 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 기관회원 입",
+      "raw_path": "raw/private_high_annual_sources_20261128/9c7ff1c7264e6e06ae07.html"
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "status": 200,
+      "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 104454,
+      "sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+      "visible_2027_count": 0,
+      "visible_2026_count": 5,
+      "visible_text_excerpt": "심사평가 > 자격종목 > 커피관리바리스타 3급 | (사)한국커피협회 컨텐츠 바로가기 메뉴 바로가기 푸터 바로가기 MENU 협회소개 회장인사말 연혁 조직소개 임원소개 권역부소개 오시는길 명예의 전당 협회사업 자격 검정 시험 바리스타 교육연수 실기평가단 한국커피문화연구(학회지) 논문투고안내 발간목적 및 연혁 회칙 규정안내 논문검색 사회공헌사업 민간자격소개 MOU 협약기관 K-Cafe 인증 회원센터 정회원 입회규정 입회신청 뱃지신청 실기평가위원 활동내역 참여이력 실기평가위원 게시판 실기평가가능일 신청 강사 활동내역 수업관리 강사 게시판 ",
+      "raw_path": "raw/private_high_annual_sources_20261128/2117433318849fd72917.html"
+    },
+    {
+      "url": "https://www.kcha.or.kr",
+      "status": null,
+      "error": "ConnectionError"
+    },
+    {
+      "url": "https://www.kofa.co.kr",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84350,
+      "sha256": "21da9da328dd0a36b37e5a5751e46ba708b786cffbb50a93cc2106ffa159c592",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/46dc2c0e249d571a4828.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84911,
+      "sha256": "002a13041a85c17d831bcf474dc350b54c495a68c2dca62166c2306dc9dfe6d1",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/4de074b673c5f239d2bc.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84804,
+      "sha256": "b7efc3c77c2e40a18778f72cf752394eb0a75c123617d886bc5da8b97b0173b4",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/cf97595892bfca6c55d8.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84667,
+      "sha256": "394dfa63fce920a9cfe4c0b9740eb40b53f9dbb38f356b42b4561a610a112eee",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/cca044909dd5765cff1e.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84792,
+      "sha256": "dccf7b612cc551a366041787858a12d41fb04981172bee7a75fe950094354941",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/2a0fc4ec9e18ad35c3d8.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 84935,
+      "sha256": "9ade6d24d2ddf7f024ee882b454629ca0702e2a9cdd4bc7dfc5c68083ee1ce81",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/ae290b91459627fc7d6d.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 85201,
+      "sha256": "76b3af437e91ebed5035088c849f961c0d2b673a3915de9c00cf0b2a98e4782a",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/17534299477fd5fee608.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/order/enroll.php",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/order/enroll.php",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 467370,
+      "sha256": "b08361bcf8bb6156014a2aa73ab2fce0b1bbb74f6a551f011d0bc22370be1d7f",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/26914234da013b7952fe.html"
+    },
+    {
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "status": 200,
+      "final_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 467380,
+      "sha256": "bd6141ca7f8813bf0ba27a68de691026e770cc5504d740ce50785099f6e8c8e5",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "한국자격검정평가진흥원(한검평)｜자격증 공식 발급기관 한국자격검정평가진흥원 KCE Korea Certification Evaluation 찾으시는 자격증 과정을 입력하세요! 필요한 자격증 한국자격검정평가진흥원 에서 간편하게 시작하세요. 로그인 회원가입 수강신청 자격증 발급신청 합격후기 고객센터 공지사항 전체메뉴 한국자격검정평가진흥원 KCE Korea Certification Evaluation 인기과정 보기 추천과정 보기 인기 키워드 TOP. 10 1 병원동행매니저 2 생활지원사 3 간병사 4 베이비시터 5 병원코디네이터 6 커피바리",
+      "raw_path": "raw/private_high_annual_sources_20261128/a7da2e5738d19f4ec207.html"
+    },
+    {
+      "url": "https://www.kpga7330.com/news-library/announcements",
+      "status": 200,
+      "final_url": "https://www.kpga7330.com/news-library/announcements",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 30785,
+      "sha256": "6749aed95625665594791b7ebc557e52a308ede4ee49fc8fcdd18443eaa6f9a9",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "공지사항 대회・행사 파크골프 소식・자료실 공인인증 커뮤니티 협회정보 로그인 회원가입 공지사항 홈화면 > 소식 · 자료실 > 공지사항 로딩 중... 네이버 밴드 블로그 찾아오시는 길 사단법인 대한파크골프협회 대표자명: 홍석주 사업자등록번호 592-82-00067 kpgakpga7330@naver.com 서울특별시 송파구 올림픽로 424 올림픽회관 신관 207호 TEL 02-2135-7811 FAX 02-416-7331 이용약관 | 개인정보처리방침 | 마케팅 수신 동의 Copyright © 사단법인 대한파크골프협회 All Rights ",
+      "raw_path": "raw/private_high_annual_sources_20261128/8ad1611711526c23de6e.html"
+    },
+    {
+      "url": "https://www.kservicecs.com",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.kshu.or.kr/5-1.htm",
+      "status": 404,
+      "final_url": "https://www.kshu.or.kr/5-1.htm",
+      "content_type": "text/html; charset=iso-8859-1",
+      "bytes": 196,
+      "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "404 Not Found Not Found The requested URL was not found on this server.",
+      "raw_path": null
+    },
+    {
+      "url": "https://www.ma.or.kr",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.magicsem.co.kr/main/main.html",
+      "status": 200,
+      "final_url": "https://www.magicsem.co.kr/main/main.html",
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 42840,
+      "sha256": "bcc42a68710bfc97cf7e605b9389ea0eae40a3da5eb9cbc736f2470b1f6c8cd5",
+      "visible_2027_count": 0,
+      "visible_2026_count": 10,
+      "visible_text_excerpt": "매직셈 로그인 회원가입 장바구니 매직셈소개 CEO인사말 경영이념 회원가입안내 전국지회, 전국지사, 학원찾기 찾아오시는길 교육시스템 주산,암산교육의 특징 매직셈교육시스템 교사공간 문의사항 본사공지 자유게시판 교육자료 동영상강의 지역별모임 홍보물주문 플래시학습 호산암산 주판의 원리 수인지 학습 주산 학습 노래 주판 수 읽기 구구단을 외자 초시계 교재&교구 매직셈교재 매직셈교구 홍보디자인 시험신청 인터넷접수안내 암산급수평가시험 뉴암산급수평가시험 주산급수평가시험 KMMC경기대회 지역대회 커뮤니티 공지사항 자유게시판 문의사항 자료실 삽니다팝",
+      "raw_path": "raw/private_high_annual_sources_20261128/55fa6d4c0def4e79ea60.html"
+    },
+    {
+      "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "status": 200,
+      "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "content_type": "text/html",
+      "bytes": 59287,
+      "sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+      "visible_2027_count": 0,
+      "visible_2026_count": 21,
+      "visible_text_excerpt": "미래사회교육재단 에듀 본문 영역 바로가기 메인 메뉴 바로가기 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 일반과정 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실 자격증 신청 자격증 발급내역 관심 과정 관리 나의 쿠폰 내 정보 수정 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 법정의무교육 법정의무교육 산업안전보건교육 직무교육 이벤트 진행중인 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실",
+      "raw_path": "raw/private_high_annual_sources_20261128/e1506399d0128ac5998e.html"
+    },
+    {
+      "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "status": 200,
+      "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "content_type": "text/html",
+      "bytes": 58081,
+      "sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+      "visible_2027_count": 0,
+      "visible_2026_count": 21,
+      "visible_text_excerpt": "미래사회교육재단 에듀 본문 영역 바로가기 메인 메뉴 바로가기 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 일반과정 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실 자격증 신청 자격증 발급내역 관심 과정 관리 나의 쿠폰 내 정보 수정 로그인 회원가입 민간자격증 방과후과정 심리상담과정 반려동물과정 지도사과정 전문가과정 법정의무교육 법정의무교육 산업안전보건교육 직무교육 이벤트 진행중인 이벤트 고객 센터 공지사항 자주 묻는 질문 1:1 문의 자료실 강의실 나의 강의실",
+      "raw_path": "raw/private_high_annual_sources_20261128/5475b5d3b13a21a287aa.html"
+    },
+    {
+      "url": "https://www.ncook.or.kr",
+      "status": null,
+      "error": "SSLError"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+      "status": 200,
+      "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 63699,
+      "sha256": "6630c24e4753669357e93b4bba6fd1eacc4bd66fdc84183bcd287d165cfba25f",
+      "visible_2027_count": 0,
+      "visible_2026_count": 1,
+      "visible_text_excerpt": "민간자격기본정보(신용관리사)-민간자격검색-자격정보-민간자격정보서비스 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 회원가입 민간자격소개 민간자격소개 민간자격소개 자격연구센터 민간자격제도 민간자격 등록제도 민간자격 국가공인제도 관련기관 자격정보 민간자격 민간자격 민간자격 현황 민간자격 검색(등록/공인) 등록폐지자격 검색 국가자격 국가자격 국가자격 현황 개별법 국가자격 검색 민간자격등록신청 민간자격등록신청 민간자격등록신청 신규등록신청 변경등록신청 등록 폐지 신고 등록증 발급 오류 신고 알림마당 알림마당 알림마당 공지사항 자격",
+      "raw_path": "raw/private_high_annual_sources_20261128/8e89d15d548548f18be0.html"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "status": 200,
+      "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 61774,
+      "sha256": "2877829c2286a94c73fcfaf663c9779420876942b0d2b6c666ef292a2eafddee",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "민간자격기본정보(커피바리스타)-민간자격검색-자격정보-민간자격정보서비스 이 누리집은 대한민국 공식 전자정부 누리집입니다. 로그인 회원가입 민간자격소개 민간자격소개 민간자격소개 자격연구센터 민간자격제도 민간자격 등록제도 민간자격 국가공인제도 관련기관 자격정보 민간자격 민간자격 민간자격 현황 민간자격 검색(등록/공인) 등록폐지자격 검색 국가자격 국가자격 국가자격 현황 개별법 국가자격 검색 민간자격등록신청 민간자격등록신청 민간자격등록신청 신규등록신청 변경등록신청 등록 폐지 신고 등록증 발급 오류 신고 알림마당 알림마당 알림마당 공지사항 자",
+      "raw_path": "raw/private_high_annual_sources_20261128/564d96d3942ff8f79b65.html"
+    },
+    {
+      "url": "https://www.psaifreediving.com/services-4",
+      "status": 200,
+      "final_url": "https://www.psaifreediving.com/services-4",
+      "content_type": "text/html; charset=UTF-8",
+      "bytes": 821517,
+      "sha256": "3bbeb5851109a38d66d554de77be5509b47ed5f395cf7ca4b9760c40ce8b410e",
+      "visible_2027_count": 0,
+      "visible_2026_count": 0,
+      "visible_text_excerpt": "COURSES | Psaifreediving top of page Log In PSA HOME COURSES MANUALS CERTIFICATES MEMBERS E-Book More Use tab to navigate through the menu items. PSA FREEDIVING COURSES We lead the global culture of freediving — continuously advancing knowledge, refining skills, and inspiring the growth of freedivin",
+      "raw_path": "raw/private_high_annual_sources_20261128/0bc25efe3a558a8fc9da.html"
+    }
+  ]
+}

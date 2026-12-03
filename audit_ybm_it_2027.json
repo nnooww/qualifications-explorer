@@ -1,0 +1,43 @@
+{
+  "issuer": "(주)와이비엠",
+  "source_modified_at": "2026-11-19",
+  "sources": {
+    "cos": {
+      "source_url": "https://www.ybmit.com/cos/cos_info.jsp",
+      "sha256": "2e5234f54681ac801886bf3e536df75e8eed69e9d6522cc99ec676d15f4c606c",
+      "qualifications": [
+        "2021-002223"
+      ],
+      "rounds": 12,
+      "events": 12,
+      "first_exam": "2027-01-09",
+      "last_exam": "2027-12-04"
+    },
+    "cos_pro": {
+      "source_url": "https://www.ybmit.com/cos_pro/cos_pro_info.jsp",
+      "sha256": "96e1a7345260a10daab16c54a7f5137f2ed113acc45214510be8905c1d623f87",
+      "qualifications": [
+        "2018-000443",
+        "2018-000444",
+        "2018-000445",
+        "2018-000446",
+        "2022-002866"
+      ],
+      "rounds": 12,
+      "events": 60,
+      "first_exam": "2027-01-23",
+      "last_exam": "2027-12-18"
+    },
+    "data": {
+      "source_url": "https://www.ybmit.com/data/data_info.jsp",
+      "sha256": "c1354af4cb6f45ef5db0f340a6f3b7f1feac6cace48265680d606df77e388b54",
+      "qualifications": [
+        "2021-003229"
+      ],
+      "rounds": 12,
+      "events": 12,
+      "first_exam": "2027-01-23",
+      "last_exam": "2027-12-18"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "checked_at_kst": "2026-11-25T21:32:35+09:00",
+  "qualification": {
+    "id": "P:2021-002870",
+    "name": "병원코디네이터",
+    "grade": "단일등급",
+    "managing_body": "대한병원코디네이터협회",
+    "registration_number": "2021-002870",
+    "status": "등록완료",
+    "family": "private"
+  },
+  "notice_url": "https://www.khca.or.kr/community/notice.asp?idx=6125&mode=view",
+  "identity_url": "https://www.khca.or.kr/license/coordinatorN.asp",
+  "image_url": "https://www.khca.or.kr/upload/board/2026-1.jpg",
+  "pinned_sources": [
+    {
+      "path": "raw/khca_2026_annual_notice_20261125.html",
+      "sha256": "3f9342248da097badef1f20e7aaffbb72e31a6ad03a7f6ee7192d23c33485bf8"
+    },
+    {
+      "path": "raw/khca_2026_annual_schedule_20261125.jpg",
+      "sha256": "bbf0233eccbf8ec7a03b0d55cef4dd66325de17803c437a0af16a9e7d63107dc"
+    },
+    {
+      "path": "raw/khca_coordinator_identity_20261125.html",
+      "sha256": "722c2c90d1fd04de3480bc701bf11c0b659a76d22fc1a1f52fae7a28dd1ab2b1"
+    }
+  ],
+  "published_future_events": 1,
+  "exam_date": "2026-12-06",
+  "round": "제92회",
+  "registration": "2026-11-09~2026-11-20",
+  "result_date": "2026-12-14",
+  "limitation": "The annual image does not give an exam time or specify online versus in-person for round 92; neither is inferred. This issuer is distinct from 한국병원코디네이터협회.",
+  "imported": false,
+  "duplicate_resolution": {
+    "resolved_at_kst": "2026-11-25T21:37:45+09:00",
+    "reason": "The same official 92nd exam had already been imported by the canonical khca-hospital-coordinator-2026-dec-r92 source. Removed the duplicate exam_event and source_dataset rows.",
+    "removed_source_id": "khca-hospital-coordinator-92-2026",
+    "retained_source_id": "khca-hospital-coordinator-2026-dec-r92",
+    "exam_rows_after_resolution": 1,
+    "foreign_key_violations": 0
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source_id": "15061941",
+  "source_provider": "한국보건의료인국가시험원",
+  "source_url": "https://www.data.go.kr/data/15061941/fileData.do",
+  "source_retrieved_at_kst": "2026-11-24T08:44:12+09:00",
+  "source_rows": 862,
+  "candidate_event_rows": 537,
+  "candidate_qualifications": 20,
+  "candidate_rows_by_name": {
+    "간호사": 27,
+    "간호조무사": 28,
+    "물리치료사": 27,
+    "방사선사": 27,
+    "보건의료정보관리사": 27,
+    "보조공학사": 8,
+    "안경사": 27,
+    "영양사": 27,
+    "요양보호사": 42,
+    "위생사": 27,
+    "의사": 27,
+    "의지·보조기기사": 26,
+    "임상병리사": 27,
+    "작업치료사": 28,
+    "조산사": 27,
+    "치과기공사": 27,
+    "치과위생사": 27,
+    "치과의사": 27,
+    "한약사": 27,
+    "한의사": 27
+  },
+  "candidate_2026_examples": [
+    {
+      "qualification_name": "한약사",
+      "qualification_id": "NP:한약사",
+      "exam_start": "2026-01-07",
+      "exam_title": "2026년 제27회 한약사 시험"
+    },
+    {
+      "qualification_name": "의사",
+      "qualification_id": "NP:의사",
+      "exam_start": "2026-01-08",
+      "exam_title": "2026년 제90회 의사국가시험 필기시험"
+    },
+    {
+      "qualification_name": "치과의사",
+      "qualification_id": "NP:치과의사",
+      "exam_start": "2026-01-15",
+      "exam_title": "2026년 제78회 치과의사 시험"
+    },
+    {
+      "qualification_name": "조산사",
+      "qualification_id": "NP:조산사",
+      "exam_start": "2026-01-16",
+      "exam_title": "2026년 제37회 조산사 시험"
+    },
+    {
+      "qualification_name": "한의사",
+      "qualification_id": "NP:한의사",
+      "exam_start": "2026-01-16",
+      "exam_title": "2026년 제81회 한의사 시험"
+    },
+    {
+      "qualification_name": "간호사",
+      "qualification_id": "NP:간호사",
+      "exam_start": "2026-01-23",
+      "exam_title": "2026년 제66회 간호사 시험"
+    },
+    {
+      "qualification_name": "보조공학사",
+      "qualification_id": "NP:보조공학사",
+      "exam_start": "2026-02-07",
+      "exam_title": "2026년 제8회 보조공학사 시험"
+    }
+  ],
+  "skipped_rows_by_reason": {
+    "no_exact_national_professional_name": 325
+  },
+  "skipped_names_by_reason": {
+    "no_exact_national_professional_name": {
+      "1급 언어재활사": 11,
+      "1급 언어재활사 특례": 2,
+      "1급 응급구조사": 27,
+      "1급 장애인재활상담사": 10,
+      "1급 장애인재활상담사 특례": 3,
+      "2급 언어재활사": 14,
+      "2급 언어재활사 특례": 2,
+      "2급 응급구조사": 27,
+      "2급 장애인재활상담사": 10,
+      "2급 장애인재활상담사 특례": 3,
+      "3급 장애인재활상담사": 5,
+      "3급 장애인재활상담사 특례": 3,
+      "보건교육사 1급": 16,
+      "보건교육사 2급": 17,
+      "보건교육사 3급": 17,
+      "보조공학사 특례": 3,
+      "약사(4년제)": 18,
+      "약사(6년제)": 12,
+      "약사예비시험": 6,
+      "의사(실기)": 19,
+      "의사예비시험(1차시험-필기)": 21,
+      "의사예비시험(2차시험-실기)": 21,
+      "의지·보조기기사(실기)": 5,
+      "치과의사(실기)": 5,
+      "치과의사예비시험(1차시험-필기)": 21,
+      "치과의사예비시험(2차시험-실기)": 21,
+      "한약조제자격": 6
+    }
+  },
+  "applied_event_rows": 537
+}

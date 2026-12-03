@@ -1,0 +1,139 @@
+{
+  "checked_at_kst": "2026-11-25T20:35:34+09:00",
+  "qualification": {
+    "id": "P:2017-001265",
+    "name": "항공발권",
+    "grade": "1급,2급",
+    "managing_body": "토파스여행정보주식회사",
+    "status": "등록완료",
+    "registration_number": "2017-001265",
+    "family": "private"
+  },
+  "list_url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+  "identity_url": "https://www.topasweb.com/user/intro/TopasCertificate.do?_menuNo=237",
+  "list_raw_path": "raw/topas_online_test_20261125.html",
+  "identity_raw_path": "raw/topas_certificate_20261125.html",
+  "list_sha256": "63f169c1c0f20758e7067cb47a54e66e1a3fc74594fbb62e74ae4ef5f17b3488",
+  "identity_sha256": "f613b675ec08e5b47f0581ddfede718c775f40bb595f86c208bca7c9e3b05c1a",
+  "imported": true,
+  "valid_future_events": 9,
+  "excluded_source_rows": [
+    {
+      "course_id": "B026326111802",
+      "title": "[민간자격증 항공발권 2급]항공발권_코리아취업아카데미부산_11/26_12:10",
+      "displayed_period": "26/11/26 ~ 26/11/25",
+      "reason": "official date-range column ends before it starts; the title alone is insufficient to resolve the error"
+    }
+  ],
+  "scope_note": "Institution-specific Online Test sessions. Public list does not establish who may enroll in each session; titles preserve the opening institution and direct applicants to verify eligibility. Date on the list is a one-day Online Test period, not a nationwide common session.",
+  "events": [
+    {
+      "course_id": "B026326112301",
+      "row_number": 14,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_코리아취업아카데미_11/29_12:20",
+      "center": "코리아취업아카데미",
+      "exam_start": "2026-11-29",
+      "exam_start_time": "12:20",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-11-29",
+      "raw_period": "26/11/29 ~ 26/11/29",
+      "raw_detail": "신청 기간 26/11/23 ~ 26/11/29 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026226110501",
+      "row_number": 26,
+      "raw_title": "[민간자격증 항공발권 2급]항공운임_국립창원대학교 남해캠퍼스_12/02_14:20",
+      "center": "국립창원대학교 남해캠퍼스",
+      "exam_start": "2026-12-02",
+      "exam_start_time": "14:20",
+      "registration_start": "2026-11-05",
+      "registration_end": "2026-12-02",
+      "raw_period": "26/12/02 ~ 26/12/02",
+      "raw_detail": "신청 기간 26/11/05 ~ 26/12/02 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026326112302",
+      "row_number": 28,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_코리아승무원학원 홍대점_12/02_16:00",
+      "center": "코리아승무원학원 홍대점",
+      "exam_start": "2026-12-02",
+      "exam_start_time": "16:00",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-12-02",
+      "raw_period": "26/12/02 ~ 26/12/02",
+      "raw_detail": "신청 기간 26/11/23 ~ 26/12/02 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026326112001",
+      "row_number": 44,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_극동대학교B_12/09_10:00",
+      "center": "극동대학교B",
+      "exam_start": "2026-12-09",
+      "exam_start_time": "10:00",
+      "registration_start": "2026-11-20",
+      "registration_end": "2026-12-09",
+      "raw_period": "26/12/09 ~ 26/12/09",
+      "raw_detail": "신청 기간 26/11/20 ~ 26/12/09 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026326112002",
+      "row_number": 48,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_극동대학교A_12/09_13:30",
+      "center": "극동대학교A",
+      "exam_start": "2026-12-09",
+      "exam_start_time": "13:30",
+      "registration_start": "2026-11-20",
+      "registration_end": "2026-12-09",
+      "raw_period": "26/12/09 ~ 26/12/09",
+      "raw_detail": "신청 기간 26/11/20 ~ 26/12/09 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026226111901",
+      "row_number": 54,
+      "raw_title": "[민간자격증 항공발권 2급]항공운임_용인예술과학대학교_12/10_14:00",
+      "center": "용인예술과학대학교",
+      "exam_start": "2026-12-10",
+      "exam_start_time": "14:00",
+      "registration_start": "2026-11-19",
+      "registration_end": "2026-12-10",
+      "raw_period": "26/12/10 ~ 26/12/10",
+      "raw_detail": "신청 기간 26/11/19 ~ 26/12/10 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026326111801",
+      "row_number": 58,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_한양여자대학교_12/14_13:30",
+      "center": "한양여자대학교",
+      "exam_start": "2026-12-14",
+      "exam_start_time": "13:30",
+      "registration_start": "2026-11-18",
+      "registration_end": "2026-12-14",
+      "raw_period": "26/12/14 ~ 26/12/14",
+      "raw_detail": "신청 기간 26/11/18 ~ 26/12/14 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026226112301",
+      "row_number": 64,
+      "raw_title": "[민간자격증 항공발권 2급]항공운임_신구대학교_12/14_14:30",
+      "center": "신구대학교",
+      "exam_start": "2026-12-14",
+      "exam_start_time": "14:30",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-12-14",
+      "raw_period": "26/12/14 ~ 26/12/14",
+      "raw_detail": "신청 기간 26/11/23 ~ 26/12/14 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    },
+    {
+      "course_id": "B026326110901",
+      "row_number": 66,
+      "raw_title": "[민간자격증 항공발권 2급]항공발권_코리아취업아카데미강남_12/20_11:30",
+      "center": "코리아취업아카데미강남",
+      "exam_start": "2026-12-20",
+      "exam_start_time": "11:30",
+      "registration_start": "2026-11-09",
+      "registration_end": "2026-12-20",
+      "raw_period": "26/12/20 ~ 26/12/20",
+      "raw_detail": "신청 기간 26/11/09 ~ 26/12/20 교육 정원 제한없음 과정 안내 [민간자격 항공발권 2급]항공운임"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source_id": "kca-2027-professional-wireless",
+  "official_url": "https://www.cq.or.kr/qh_quagm03_001.do",
+  "retrieved_at_kst": "2026-12-01T18:58:39+09:00",
+  "html_sha256": "f16680e16379904d289ea74aa946d3baf4c9d6ba72d7e76e0640536e99d209ee",
+  "raw_snapshot": "raw/kca_2027_annual_national.html",
+  "common_six_rounds": 9,
+  "aviation_phase_rows": 18,
+  "qualification_ids": [
+    "NP:무선통신사",
+    "NP:아마추어무선기사"
+  ],
+  "subjects": [
+    "육상무선통신사",
+    "제1급아마추어무선기사",
+    "제2급아마추어무선기사",
+    "제3급아마추어무선기사(전신)",
+    "제3급아마추어무선기사(전화)",
+    "항공무선통신사",
+    "해상무선통신사"
+  ],
+  "exam_events": 72,
+  "reserve_day_policy": "The aviation table labels a second day 예비. Only the primary day populates exam_start/exam_end; the reserve day remains in exam_date_raw and raw_payload_json.",
+  "source_weekday_typo": "Six-subject round 3 registration prints 3.22(화); 2027-03-22 is Monday. Calendar date retained, weekday discarded.",
+  "applied": true
+}

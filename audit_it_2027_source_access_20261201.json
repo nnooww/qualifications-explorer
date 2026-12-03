@@ -1,0 +1,54 @@
+{
+  "checked_date_kst": "2026-12-01",
+  "purpose": "Verify issuer-published future schedules for major IT qualifications before adding exam_event rows",
+  "dataq": {
+    "qualification_ids": ["P:2011-0771", "P:2014-1112", "P:2008-0307"],
+    "purported_official_notice_title": "2027년도 데이터자격검정 시행 공고",
+    "purported_notice_date": "2026-11-27",
+    "issuer_notice_url_linked_by_independent_sites": "https://www.dataq.or.kr/www/board/view.do?bbsKey=eyJiYnNhdHRyU2VxIjoxLCJiYnNTZXEiOjU4ODA2NH0%3D&boardKind=notice",
+    "issuer_notice_verified": false,
+    "issuer_schedule_verified": false,
+    "attempts": [
+      {
+        "method": "HTTP GET with browser user agent",
+        "result": "HTTP 200 carrying TRACER service-wait/access-block HTML rather than the announcement",
+        "response_path": "raw/dataq_2027_notice_blocked_response.html",
+        "response_sha256": "93531645a41f15b293760cc3c7e15454d97721b63208d8859bbfaca62be3a668"
+      },
+      {
+        "method": "HTTP GET later and alternate official schedule URL",
+        "result": "HTTP 400; no issuer schedule content"
+      },
+      {
+        "method": "Browser open of official notice URL",
+        "result": "Redirected to /www/tracer/info.jsp showing 개발자도구감지; no issuer announcement content"
+      }
+    ],
+    "secondary_reports_for_later_verification": [
+      "https://www.moducbt.com/info/adsp/adsp-exam-day-checklist",
+      "https://theworkgym.com/ko/siheom/iljeong/hanguk/",
+      "https://www.eraonedu.com/"
+    ],
+    "official_public_data_url": "https://www.data.go.kr/data/15062838/fileData.do",
+    "official_public_data_latest_file_date": "2026-01-06",
+    "official_public_data_next_planned_publication": "2027-01-22",
+    "decision": "Do not import 2027 SQL, data-analysis, or data-architecture rows from inaccessible issuer pages or secondary transcriptions. Recheck once issuer original or updated public data is available."
+  },
+  "icqa": {
+    "qualification_ids": ["P:2008-0212", "P:2008-0213"],
+    "official_network_schedule_url": "https://www.icqa.or.kr/cn/page/network",
+    "official_pc_schedule_url": "https://www.icqa.or.kr/cn/page/pc",
+    "official_2027_fixed_dates_found": false,
+    "latest_confirmed_future_exam": "2026-12-06",
+    "existing_future_date_already_saved": true,
+    "decision": "No 2027 row added; do not extrapolate 2026 rounds."
+  },
+  "nia": {
+    "qualification_id": "P:2008-0506",
+    "official_exam_notice_list_url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99977",
+    "latest_listing": "2026년 제27회 정보시스템 감리사 자격검정 시행공고",
+    "official_2027_fixed_dates_found": false,
+    "decision": "No 2027 row added; 2027 April dates on private training sites are not issuer announcements."
+  },
+  "new_events_added": 0
+}

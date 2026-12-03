@@ -1,0 +1,3266 @@
+{
+  "official_notice": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+  "source_pdf": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\2027_national_technical_exam_plan_full.pdf",
+  "sha256": "3df76662e21b720feca3d73f446e927b4143f276b611b3c7263dc11b03915aa0",
+  "scope": "2027 regular 기능사; school-only exemption and rolling exams excluded",
+  "source_subject_count": 151,
+  "status_counts": {
+    "matched": 133,
+    "no_regular_date": 15,
+    "unmatched": 3
+  },
+  "event_count": 637,
+  "dates_by_round": {
+    "1": {
+      "source_page": 9,
+      "raw_cells": [
+        "제1회",
+        "1. 5.(화)∼\n1. 8.(금)",
+        "1. 19.(화)∼1. 23.(토)",
+        "1. 29.(금)",
+        "2. 2.(화)∼\n2. 5.(금)",
+        "3. 13.(토)∼3. 31.(수)",
+        "1차4. 9.(금)\n2차4. 16.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-01-05",
+          "2027-01-08"
+        ],
+        "exam": [
+          "2027-01-19",
+          "2027-01-23"
+        ],
+        "results": [
+          "2027-01-29"
+        ]
+      },
+      "practical": {
+        "registration": [
+          "2027-02-02",
+          "2027-02-05"
+        ],
+        "exam": [
+          "2027-03-13",
+          "2027-03-31"
+        ],
+        "results": [
+          "2027-04-09",
+          "2027-04-16"
+        ]
+      }
+    },
+    "2": {
+      "source_page": 9,
+      "raw_cells": [
+        "제2회",
+        "3. 15.(월)∼\n3. 19.(금)\n*3.18.(목) 제외",
+        "4. 3.(토)∼4. 8.(목)",
+        "4. 21.(수)",
+        "4. 26.(월)∼\n4. 29.(목)",
+        "5. 29.(토)∼6. 13.(일)",
+        "1차6. 25.(금)\n2차7. 2.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-03-15",
+          "2027-03-19"
+        ],
+        "exam": [
+          "2027-04-03",
+          "2027-04-08"
+        ],
+        "results": [
+          "2027-04-21"
+        ]
+      },
+      "practical": {
+        "registration": [
+          "2027-04-26",
+          "2027-04-29"
+        ],
+        "exam": [
+          "2027-05-29",
+          "2027-06-13"
+        ],
+        "results": [
+          "2027-06-25",
+          "2027-07-02"
+        ]
+      }
+    },
+    "3": {
+      "source_page": 9,
+      "raw_cells": [
+        "제3회",
+        "6. 7.(월)∼\n6. 10.(목)",
+        "6. 26.(토)∼6. 30.(수)",
+        "7. 7.(수)",
+        "7. 26.(월)∼\n7. 29.(목)",
+        "8. 28.(토)∼9. 17.(금)",
+        "1차9. 24.(금)\n2차9. 30.(목)"
+      ],
+      "written": {
+        "registration": [
+          "2027-06-07",
+          "2027-06-10"
+        ],
+        "exam": [
+          "2027-06-26",
+          "2027-06-30"
+        ],
+        "results": [
+          "2027-07-07"
+        ]
+      },
+      "practical": {
+        "registration": [
+          "2027-07-26",
+          "2027-07-29"
+        ],
+        "exam": [
+          "2027-08-28",
+          "2027-09-17"
+        ],
+        "results": [
+          "2027-09-24",
+          "2027-09-30"
+        ]
+      }
+    },
+    "4": {
+      "source_page": 9,
+      "raw_cells": [
+        "제4회",
+        "8. 23.(월)∼\n8. 26.(목)",
+        "9 21.(화)∼9. 25.(토)",
+        "9. 30.(목)",
+        "10. 5.(화)∼\n10. 8.(금)",
+        "11. 27.(토)∼12. 15.(수)",
+        "1차12. 24.(금)\n2차12. 31.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-08-23",
+          "2027-08-26"
+        ],
+        "exam": [
+          "2027-09-21",
+          "2027-09-25"
+        ],
+        "results": [
+          "2027-09-30"
+        ]
+      },
+      "practical": {
+        "registration": [
+          "2027-10-05",
+          "2027-10-08"
+        ],
+        "exam": [
+          "2027-11-27",
+          "2027-12-15"
+        ],
+        "results": [
+          "2027-12-24",
+          "2027-12-31"
+        ]
+      }
+    }
+  },
+  "programming_functionary": [
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "프로그래밍",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 739.2,
+      "candidate_qualification_name": "프로그래밍기능사",
+      "qualification_ids": [
+        "NT:기능사:프로그래밍기능사"
+      ],
+      "status": "matched"
+    }
+  ],
+  "unmatched_or_ambiguous": [
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "신재생에너지발전설비(태양광)",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 358.8,
+      "candidate_qualification_name": "신재생에너지발전설비(태양광)기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "이용",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 162.0,
+      "candidate_qualification_name": "이용기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "항공전기‧전자정비",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 130.4,
+      "candidate_qualification_name": "항공전기‧전자정비기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    }
+  ],
+  "events_sample": [
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:1:written",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:1:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 1회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-01-05",
+      "registration_end": "2027-01-08",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "1. 19.(화)∼1. 23.(토)",
+      "exam_start": "2027-01-19",
+      "exam_end": "2027-01-23",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-01-29",
+      "result_date_end": null,
+      "raw_payload_json": "{\"date_cells\": [\"제1회\", \"1. 5.(화)∼\\n1. 8.(금)\", \"1. 19.(화)∼1. 23.(토)\", \"1. 29.(금)\", \"2. 2.(화)∼\\n2. 5.(금)\", \"3. 13.(토)∼3. 31.(수)\", \"1차4. 9.(금)\\n2차4. 16.(금)\"], \"date_details\": {\"exam\": [\"2027-01-19\", \"2027-01-23\"], \"registration\": [\"2027-01-05\", \"2027-01-08\"], \"results\": [\"2027-01-29\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"written\", \"registration_excludes_holiday\": false, \"round\": 1, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:1:practical",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:1:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 1회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-02-02",
+      "registration_end": "2027-02-05",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "3. 13.(토)∼3. 31.(수)",
+      "exam_start": "2027-03-13",
+      "exam_end": "2027-03-31",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-04-09",
+      "result_date_end": "2027-04-16",
+      "raw_payload_json": "{\"date_cells\": [\"제1회\", \"1. 5.(화)∼\\n1. 8.(금)\", \"1. 19.(화)∼1. 23.(토)\", \"1. 29.(금)\", \"2. 2.(화)∼\\n2. 5.(금)\", \"3. 13.(토)∼3. 31.(수)\", \"1차4. 9.(금)\\n2차4. 16.(금)\"], \"date_details\": {\"exam\": [\"2027-03-13\", \"2027-03-31\"], \"registration\": [\"2027-02-02\", \"2027-02-05\"], \"results\": [\"2027-04-09\", \"2027-04-16\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"practical\", \"registration_excludes_holiday\": false, \"round\": 1, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:2:written",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:2:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 2회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-03-15",
+      "registration_end": "2027-03-19",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "4. 3.(토)∼4. 8.(목)",
+      "exam_start": "2027-04-03",
+      "exam_end": "2027-04-08",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-04-21",
+      "result_date_end": null,
+      "raw_payload_json": "{\"date_cells\": [\"제2회\", \"3. 15.(월)∼\\n3. 19.(금)\\n*3.18.(목) 제외\", \"4. 3.(토)∼4. 8.(목)\", \"4. 21.(수)\", \"4. 26.(월)∼\\n4. 29.(목)\", \"5. 29.(토)∼6. 13.(일)\", \"1차6. 25.(금)\\n2차7. 2.(금)\"], \"date_details\": {\"exam\": [\"2027-04-03\", \"2027-04-08\"], \"registration\": [\"2027-03-15\", \"2027-03-19\"], \"results\": [\"2027-04-21\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"written\", \"registration_excludes_holiday\": true, \"round\": 2, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:2:practical",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:2:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 2회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-04-26",
+      "registration_end": "2027-04-29",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "5. 29.(토)∼6. 13.(일)",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-06-13",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-25",
+      "result_date_end": "2027-07-02",
+      "raw_payload_json": "{\"date_cells\": [\"제2회\", \"3. 15.(월)∼\\n3. 19.(금)\\n*3.18.(목) 제외\", \"4. 3.(토)∼4. 8.(목)\", \"4. 21.(수)\", \"4. 26.(월)∼\\n4. 29.(목)\", \"5. 29.(토)∼6. 13.(일)\", \"1차6. 25.(금)\\n2차7. 2.(금)\"], \"date_details\": {\"exam\": [\"2027-05-29\", \"2027-06-13\"], \"registration\": [\"2027-04-26\", \"2027-04-29\"], \"results\": [\"2027-06-25\", \"2027-07-02\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"practical\", \"registration_excludes_holiday\": false, \"round\": 2, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:3:written",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:3:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 3회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-06-07",
+      "registration_end": "2027-06-10",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "6. 26.(토)∼6. 30.(수)",
+      "exam_start": "2027-06-26",
+      "exam_end": "2027-06-30",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-07-07",
+      "result_date_end": null,
+      "raw_payload_json": "{\"date_cells\": [\"제3회\", \"6. 7.(월)∼\\n6. 10.(목)\", \"6. 26.(토)∼6. 30.(수)\", \"7. 7.(수)\", \"7. 26.(월)∼\\n7. 29.(목)\", \"8. 28.(토)∼9. 17.(금)\", \"1차9. 24.(금)\\n2차9. 30.(목)\"], \"date_details\": {\"exam\": [\"2027-06-26\", \"2027-06-30\"], \"registration\": [\"2027-06-07\", \"2027-06-10\"], \"results\": [\"2027-07-07\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"written\", \"registration_excludes_holiday\": false, \"round\": 3, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:3:practical",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:3:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 3회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-29",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "8. 28.(토)∼9. 17.(금)",
+      "exam_start": "2027-08-28",
+      "exam_end": "2027-09-17",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-24",
+      "result_date_end": "2027-09-30",
+      "raw_payload_json": "{\"date_cells\": [\"제3회\", \"6. 7.(월)∼\\n6. 10.(목)\", \"6. 26.(토)∼6. 30.(수)\", \"7. 7.(수)\", \"7. 26.(월)∼\\n7. 29.(목)\", \"8. 28.(토)∼9. 17.(금)\", \"1차9. 24.(금)\\n2차9. 30.(목)\"], \"date_details\": {\"exam\": [\"2027-08-28\", \"2027-09-17\"], \"registration\": [\"2027-07-26\", \"2027-07-29\"], \"results\": [\"2027-09-24\", \"2027-09-30\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"practical\", \"registration_excludes_holiday\": false, \"round\": 3, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:4:written",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:4:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제4회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 4회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-08-23",
+      "registration_end": "2027-08-26",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "9 21.(화)∼9. 25.(토)",
+      "exam_start": "2027-09-21",
+      "exam_end": "2027-09-25",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-30",
+      "result_date_end": null,
+      "raw_payload_json": "{\"date_cells\": [\"제4회\", \"8. 23.(월)∼\\n8. 26.(목)\", \"9 21.(화)∼9. 25.(토)\", \"9. 30.(목)\", \"10. 5.(화)∼\\n10. 8.(금)\", \"11. 27.(토)∼12. 15.(수)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"date_details\": {\"exam\": [\"2027-09-21\", \"2027-09-25\"], \"registration\": [\"2027-08-23\", \"2027-08-26\"], \"results\": [\"2027-09-30\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"written\", \"registration_excludes_holiday\": false, \"round\": 4, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    },
+    {
+      "id": "moel-2027-national-technical-plan:NT:기능사:프로그래밍기능사:4:practical",
+      "source_id": "moel-2027-national-technical-plan",
+      "source_row": 23,
+      "source_record_id": "pdf:23:right:프로그래밍기능사:4:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qualification_code": null,
+      "qualification_name": "프로그래밍기능사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기능사 제4회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기능사 4회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-10-05",
+      "registration_end": "2027-10-08",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "11. 27.(토)∼12. 15.(수)",
+      "exam_start": "2027-11-27",
+      "exam_end": "2027-12-15",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-12-24",
+      "result_date_end": "2027-12-31",
+      "raw_payload_json": "{\"date_cells\": [\"제4회\", \"8. 23.(월)∼\\n8. 26.(목)\", \"9 21.(화)∼9. 25.(토)\", \"9. 30.(목)\", \"10. 5.(화)∼\\n10. 8.(금)\", \"11. 27.(토)∼12. 15.(수)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"date_details\": {\"exam\": [\"2027-11-27\", \"2027-12-15\"], \"registration\": [\"2027-10-05\", \"2027-10-08\"], \"results\": [\"2027-12-24\", \"2027-12-31\"]}, \"pdf_page_schedule\": 9, \"pdf_page_subject\": 23, \"phase\": \"practical\", \"registration_excludes_holiday\": false, \"round\": 4, \"rounds_raw\": \"1·2·3·4\", \"side\": \"right\", \"subject_label\": \"프로그래밍\"}"
+    }
+  ],
+  "all_subjects": [
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "3D프린터운용",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 409.9,
+      "candidate_qualification_name": "3D프린터운용기능사",
+      "qualification_ids": [
+        "NT:기능사:3D프린터운용기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "가구제작",
+      "rounds_raw": "2·3",
+      "rounds": [
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 438.2,
+      "candidate_qualification_name": "가구제작기능사",
+      "qualification_ids": [
+        "NT:기능사:가구제작기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "가스",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 461.8,
+      "candidate_qualification_name": "가스기능사",
+      "qualification_ids": [
+        "NT:기능사:가스기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "가스텅스텐아크용접",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 485.7,
+      "candidate_qualification_name": "가스텅스텐아크용접기능사",
+      "qualification_ids": [
+        "NT:기능사:가스텅스텐아크용접기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "거푸집",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 509.6,
+      "candidate_qualification_name": "거푸집기능사",
+      "qualification_ids": [
+        "NT:기능사:거푸집기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "건설기계정비",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 528.9,
+      "candidate_qualification_name": "건설기계정비기능사",
+      "qualification_ids": [
+        "NT:기능사:건설기계정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "건설재료시험",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 548.5,
+      "candidate_qualification_name": "건설재료시험기능사",
+      "qualification_ids": [
+        "NT:기능사:건설재료시험기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "건축도장",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 567.9,
+      "candidate_qualification_name": "건축도장기능사",
+      "qualification_ids": [
+        "NT:기능사:건축도장기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "건축목공",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 587.2,
+      "candidate_qualification_name": "건축목공기능사",
+      "qualification_ids": [
+        "NT:기능사:건축목공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "공간정보융합",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 611.3,
+      "candidate_qualification_name": "공간정보융합기능사",
+      "qualification_ids": [
+        "NT:기능사:공간정보융합기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "공조냉동기계",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 635.0,
+      "candidate_qualification_name": "공조냉동기계기능사",
+      "qualification_ids": [
+        "NT:기능사:공조냉동기계기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "굴착기운전",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 654.5,
+      "candidate_qualification_name": "굴착기운전기능사",
+      "qualification_ids": [
+        "NT:기능사:굴착기운전기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "궤도장비정비",
+      "rounds_raw": "미시행",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 674.3,
+      "candidate_qualification_name": "궤도장비정비기능사",
+      "qualification_ids": [
+        "NT:기능사:궤도장비정비기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "귀금속가공",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 697.6,
+      "candidate_qualification_name": "귀금속가공기능사",
+      "qualification_ids": [
+        "NT:기능사:귀금속가공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "name": "금속도장",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 725.9,
+      "candidate_qualification_name": "금속도장기능사",
+      "qualification_ids": [
+        "NT:기능사:금속도장기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "금속재료시험",
+      "rounds_raw": "1·4",
+      "rounds": [
+        1,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 410.1,
+      "candidate_qualification_name": "금속재료시험기능사",
+      "qualification_ids": [
+        "NT:기능사:금속재료시험기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "금속재창호",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 438.2,
+      "candidate_qualification_name": "금속재창호기능사",
+      "qualification_ids": [
+        "NT:기능사:금속재창호기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "금형",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 462.0,
+      "candidate_qualification_name": "금형기능사",
+      "qualification_ids": [
+        "NT:기능사:금형기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "기계가공조립",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 485.7,
+      "candidate_qualification_name": "기계가공조립기능사",
+      "qualification_ids": [
+        "NT:기능사:기계가공조립기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "기중기운전",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 509.6,
+      "candidate_qualification_name": "기중기운전기능사",
+      "qualification_ids": [
+        "NT:기능사:기중기운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "남성복",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 529.3,
+      "candidate_qualification_name": "남성복기능사",
+      "qualification_ids": [
+        "NT:기능사:남성복기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "농기계운전",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 548.5,
+      "candidate_qualification_name": "농기계운전기능사",
+      "qualification_ids": [
+        "NT:기능사:농기계운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "농업기계정비",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 567.9,
+      "candidate_qualification_name": "농업기계정비기능사",
+      "qualification_ids": [
+        "NT:기능사:농업기계정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "도배",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 587.2,
+      "candidate_qualification_name": "도배기능사",
+      "qualification_ids": [
+        "NT:기능사:도배기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "도자공예",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 611.1,
+      "candidate_qualification_name": "도자공예기능사",
+      "qualification_ids": [
+        "NT:기능사:도자공예기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "도화",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 634.8,
+      "candidate_qualification_name": "도화기능사",
+      "qualification_ids": [
+        "NT:기능사:도화기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "떡제조",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 654.3,
+      "candidate_qualification_name": "떡제조기능사",
+      "qualification_ids": [
+        "NT:기능사:떡제조기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "로더운전",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 673.7,
+      "candidate_qualification_name": "로더운전기능사",
+      "qualification_ids": [
+        "NT:기능사:로더운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "롤러운전",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 697.6,
+      "candidate_qualification_name": "롤러운전기능사",
+      "qualification_ids": [
+        "NT:기능사:롤러운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "name": "목공예",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 725.7,
+      "candidate_qualification_name": "목공예기능사",
+      "qualification_ids": [
+        "NT:기능사:목공예기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "목재가공",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 125.9,
+      "candidate_qualification_name": "목재가공기능사",
+      "qualification_ids": [
+        "NT:기능사:목재가공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "미용(네일)",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 157.1,
+      "candidate_qualification_name": "미용(네일)기능사",
+      "qualification_ids": [],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "미용(메이크업)",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 199.4,
+      "candidate_qualification_name": "미용(메이크업)기능사",
+      "qualification_ids": [],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "미용(일반)",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 241.9,
+      "candidate_qualification_name": "미용(일반)기능사",
+      "qualification_ids": [],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "미용(피부)",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 284.4,
+      "candidate_qualification_name": "미용(피부)기능사",
+      "qualification_ids": [],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "미장",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 315.3,
+      "candidate_qualification_name": "미장기능사",
+      "qualification_ids": [
+        "NT:기능사:미장기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "바이오공정",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 334.8,
+      "candidate_qualification_name": "바이오공정기능사",
+      "qualification_ids": [
+        "QN:T:9775"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "반도체설비보전",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 358.5,
+      "candidate_qualification_name": "반도체설비보전기능사",
+      "qualification_ids": [
+        "NT:기능사:반도체설비보전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "방사선비파괴검사",
+      "rounds_raw": "1·2",
+      "rounds": [
+        1,
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 386.6,
+      "candidate_qualification_name": "방사선비파괴검사기능사",
+      "qualification_ids": [
+        "NT:기능사:방사선비파괴검사기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "방수",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 410.3,
+      "candidate_qualification_name": "방수기능사",
+      "qualification_ids": [
+        "NT:기능사:방수기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "배관",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 429.7,
+      "candidate_qualification_name": "배관기능사",
+      "qualification_ids": [
+        "NT:기능사:배관기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "버섯종균",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 449.2,
+      "candidate_qualification_name": "버섯종균기능사",
+      "qualification_ids": [
+        "NT:기능사:버섯종균기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "보석가공",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 473.1,
+      "candidate_qualification_name": "보석가공기능사",
+      "qualification_ids": [
+        "NT:기능사:보석가공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "보석감정",
+      "rounds_raw": "1·3",
+      "rounds": [
+        1,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 501.2,
+      "candidate_qualification_name": "보석감정기능사",
+      "qualification_ids": [
+        "NT:기능사:보석감정사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "복어조리",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 525.1,
+      "candidate_qualification_name": "복어조리기능사",
+      "qualification_ids": [
+        "NT:기능사:복어조리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "봉제",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 544.5,
+      "candidate_qualification_name": "봉제기능사",
+      "qualification_ids": [
+        "NT:기능사:봉제기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "불도저운전",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 564.3,
+      "candidate_qualification_name": "불도저운전기능사",
+      "qualification_ids": [
+        "NT:기능사:불도저운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "비계",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 583.8,
+      "candidate_qualification_name": "비계기능사",
+      "qualification_ids": [
+        "NT:기능사:비계기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "사진",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 607.1,
+      "candidate_qualification_name": "사진기능사",
+      "qualification_ids": [
+        "NT:기능사:사진기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "산림",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 635.7,
+      "candidate_qualification_name": "산림기능사",
+      "qualification_ids": [
+        "NT:기능사:산림기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "석공",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 659.4,
+      "candidate_qualification_name": "석공기능사",
+      "qualification_ids": [
+        "NT:기능사:석공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "선박기관정비",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 678.4,
+      "candidate_qualification_name": "선박기관정비기능사",
+      "qualification_ids": [
+        "NT:기능사:선박기관정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "선체건조",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 698.4,
+      "candidate_qualification_name": "선체건조기능사",
+      "qualification_ids": [
+        "NT:기능사:선체건조기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "선체설계",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 717.4,
+      "candidate_qualification_name": "선체설계기능사",
+      "qualification_ids": [
+        "NT:기능사:선체설계기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "left",
+      "name": "설비보전",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 736.8,
+      "candidate_qualification_name": "설비보전기능사",
+      "qualification_ids": [
+        "NT:기능사:설비보전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "세탁",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 126.4,
+      "candidate_qualification_name": "세탁기능사",
+      "qualification_ids": [
+        "NT:기능사:세탁기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "수산양식",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 157.3,
+      "candidate_qualification_name": "수산양식기능사",
+      "qualification_ids": [
+        "NT:기능사:수산양식기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "스마트공장",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 199.8,
+      "candidate_qualification_name": "스마트공장기능사",
+      "qualification_ids": [
+        "QN:T:9771"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "승강기",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 241.7,
+      "candidate_qualification_name": "승강기기능사",
+      "qualification_ids": [
+        "NT:기능사:승강기기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "식육처리",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 284.7,
+      "candidate_qualification_name": "식육처리기능사",
+      "qualification_ids": [
+        "NT:기능사:식육처리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "식품가공",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 315.6,
+      "candidate_qualification_name": "식품가공기능사",
+      "qualification_ids": [
+        "NT:기능사:식품가공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "신발제조",
+      "rounds_raw": "미시행",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 335.1,
+      "candidate_qualification_name": "신발제조기능사",
+      "qualification_ids": [
+        "NT:기능사:신발제조기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "신재생에너지발전설비(태양광)",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 358.8,
+      "candidate_qualification_name": "신재생에너지발전설비(태양광)기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "실내건축",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 386.4,
+      "candidate_qualification_name": "실내건축기능사",
+      "qualification_ids": [
+        "NT:기능사:실내건축기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "압연",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 410.8,
+      "candidate_qualification_name": "압연기능사",
+      "qualification_ids": [
+        "NT:기능사:압연기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "양식조리",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 430.2,
+      "candidate_qualification_name": "양식조리기능사",
+      "qualification_ids": [
+        "NT:기능사:양식조리기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "양화장치운전",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 449.7,
+      "candidate_qualification_name": "양화장치운전기능사",
+      "qualification_ids": [
+        "NT:기능사:양화장치운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "에너지관리",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 472.9,
+      "candidate_qualification_name": "에너지관리기능사",
+      "qualification_ids": [
+        "NT:기능사:에너지관리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "여성복",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 501.6,
+      "candidate_qualification_name": "여성복기능사",
+      "qualification_ids": [
+        "NT:기능사:여성복기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "열처리",
+      "rounds_raw": "1·2",
+      "rounds": [
+        1,
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 525.4,
+      "candidate_qualification_name": "열처리기능사",
+      "qualification_ids": [
+        "NT:기능사:열처리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "염색(날염)",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 544.8,
+      "candidate_qualification_name": "염색(날염)기능사",
+      "qualification_ids": [
+        "NT:기능사:염색기능사(날염)"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "염색(침염)",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 564.3,
+      "candidate_qualification_name": "염색(침염)기능사",
+      "qualification_ids": [
+        "NT:기능사:염색기능사(침염)"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "온수온돌",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 583.2,
+      "candidate_qualification_name": "온수온돌기능사",
+      "qualification_ids": [
+        "NT:기능사:온수온돌기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "원예",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 607.6,
+      "candidate_qualification_name": "원예기능사",
+      "qualification_ids": [
+        "NT:기능사:원예기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "웹디자인개발",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 635.7,
+      "candidate_qualification_name": "웹디자인개발기능사",
+      "qualification_ids": [
+        "NT:기능사:웹디자인개발기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "위험물",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 658.9,
+      "candidate_qualification_name": "위험물기능사",
+      "qualification_ids": [
+        "NT:기능사:위험물기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "유기농업",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 678.4,
+      "candidate_qualification_name": "유기농업기능사",
+      "qualification_ids": [
+        "NT:기능사:유기농업기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "유리시공",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 697.9,
+      "candidate_qualification_name": "유리시공기능사",
+      "qualification_ids": [
+        "NT:기능사:유리시공기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "의료전자",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 717.4,
+      "candidate_qualification_name": "의료전자기능사",
+      "qualification_ids": [
+        "NT:기능사:의료전자기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 22,
+      "side": "right",
+      "name": "이륜자동차정비",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 737.3,
+      "candidate_qualification_name": "이륜자동차정비기능사",
+      "qualification_ids": [
+        "NT:기능사:이륜자동차정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "이산화탄소가스아크용접",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 126.7,
+      "candidate_qualification_name": "이산화탄소가스아크용접기능사",
+      "qualification_ids": [
+        "NT:기능사:이산화탄소가스아크용접기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "이용",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 162.0,
+      "candidate_qualification_name": "이용기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "인쇄",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 197.3,
+      "candidate_qualification_name": "인쇄기능사",
+      "qualification_ids": [
+        "NT:기능사:인쇄기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "일식조리",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 223.8,
+      "candidate_qualification_name": "일식조리기능사",
+      "qualification_ids": [
+        "NT:기능사:일식조리기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "임베디드",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 245.9,
+      "candidate_qualification_name": "임베디드기능사",
+      "qualification_ids": [
+        "NT:기능사:임베디드기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "임업종묘",
+      "rounds_raw": "1",
+      "rounds": [
+        1
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 265.3,
+      "candidate_qualification_name": "임업종묘기능사",
+      "qualification_ids": [
+        "NT:기능사:임업종묘기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "자기비파괴검사",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 284.9,
+      "candidate_qualification_name": "자기비파괴검사기능사",
+      "qualification_ids": [
+        "NT:기능사:자기비파괴검사기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "자동차보수도장",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 304.3,
+      "candidate_qualification_name": "자동차보수도장기능사",
+      "qualification_ids": [
+        "NT:기능사:자동차보수도장기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "자동차정비",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 323.8,
+      "candidate_qualification_name": "자동차정비기능사",
+      "qualification_ids": [
+        "NT:기능사:자동차정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "자동차차체수리",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 343.2,
+      "candidate_qualification_name": "자동차차체수리기능사",
+      "qualification_ids": [
+        "NT:기능사:자동차차체수리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "자동화설비",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 362.7,
+      "candidate_qualification_name": "자동화설비기능사",
+      "qualification_ids": [
+        "NT:기능사:자동화설비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "잠수",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 382.1,
+      "candidate_qualification_name": "잠수기능사",
+      "qualification_ids": [
+        "NT:기능사:잠수기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전기",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 401.7,
+      "candidate_qualification_name": "전기기능사",
+      "qualification_ids": [
+        "NT:기능사:전기기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전산응용건축제도",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 421.3,
+      "candidate_qualification_name": "전산응용건축제도기능사",
+      "qualification_ids": [
+        "NT:기능사:전산응용건축제도기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전산응용기계제도",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 440.7,
+      "candidate_qualification_name": "전산응용기계제도기능사",
+      "qualification_ids": [
+        "NT:기능사:전산응용기계제도기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전산응용토목제도",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 460.2,
+      "candidate_qualification_name": "전산응용토목제도기능사",
+      "qualification_ids": [
+        "NT:기능사:전산응용토목제도기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전자",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 479.6,
+      "candidate_qualification_name": "전자기능사",
+      "qualification_ids": [
+        "NT:기능사:전자기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전자출판",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 503.4,
+      "candidate_qualification_name": "전자출판기능사",
+      "qualification_ids": [
+        "NT:기능사:전자출판기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "전자캐드",
+      "rounds_raw": "2·3‧4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 531.6,
+      "candidate_qualification_name": "전자캐드기능사",
+      "qualification_ids": [
+        "NT:기능사:전자캐드기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "정밀측정",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 555.3,
+      "candidate_qualification_name": "정밀측정기능사",
+      "qualification_ids": [
+        "NT:기능사:정밀측정기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "정보기기운용",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 574.8,
+      "candidate_qualification_name": "정보기기운용기능사",
+      "qualification_ids": [
+        "NT:기능사:정보기기운용기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "제강",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 594.2,
+      "candidate_qualification_name": "제강기능사",
+      "qualification_ids": [
+        "NT:기능사:제강기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "제과",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 613.7,
+      "candidate_qualification_name": "제과기능사",
+      "qualification_ids": [
+        "NT:기능사:제과기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "제빵",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 633.5,
+      "candidate_qualification_name": "제빵기능사",
+      "qualification_ids": [
+        "NT:기능사:제빵기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "제선",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 652.9,
+      "candidate_qualification_name": "제선기능사",
+      "qualification_ids": [
+        "NT:기능사:제선기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "제품응용모델링",
+      "rounds_raw": "미시행",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 676.7,
+      "candidate_qualification_name": "제품응용모델링기능사",
+      "qualification_ids": [
+        "NT:기능사:제품응용모델링기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "조경",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 700.6,
+      "candidate_qualification_name": "조경기능사",
+      "qualification_ids": [
+        "NT:기능사:조경기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "조적",
+      "rounds_raw": "1·2",
+      "rounds": [
+        1,
+        2
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 720.0,
+      "candidate_qualification_name": "조적기능사",
+      "qualification_ids": [
+        "NT:기능사:조적기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "left",
+      "name": "조주",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 739.5,
+      "candidate_qualification_name": "조주기능사",
+      "qualification_ids": [
+        "NT:기능사:조주기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "종자",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 127.3,
+      "candidate_qualification_name": "종자기능사",
+      "qualification_ids": [
+        "NT:기능사:종자기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "주조",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 162.6,
+      "candidate_qualification_name": "주조기능사",
+      "qualification_ids": [
+        "NT:기능사:주조기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "중식조리",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 197.9,
+      "candidate_qualification_name": "중식조리기능사",
+      "qualification_ids": [
+        "NT:기능사:중식조리기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "지게차운전",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 224.3,
+      "candidate_qualification_name": "지게차운전기능사",
+      "qualification_ids": [
+        "NT:기능사:지게차운전기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "지도제작",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 246.5,
+      "candidate_qualification_name": "지도제작기능사",
+      "qualification_ids": [
+        "NT:기능사:지도제작기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "지적",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 265.9,
+      "candidate_qualification_name": "지적기능사",
+      "qualification_ids": [
+        "NT:기능사:지적기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "천공기운전",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 285.4,
+      "candidate_qualification_name": "천공기운전기능사",
+      "qualification_ids": [
+        "NT:기능사:천공기운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "천장크레인운전",
+      "rounds_raw": "1·2·4",
+      "rounds": [
+        1,
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 304.8,
+      "candidate_qualification_name": "천장크레인운전기능사",
+      "qualification_ids": [
+        "NT:기능사:천장크레인운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "철근",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 324.3,
+      "candidate_qualification_name": "철근기능사",
+      "qualification_ids": [
+        "NT:기능사:철근기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "철도전기신호",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 343.7,
+      "candidate_qualification_name": "철도전기신호기능사",
+      "qualification_ids": [
+        "NT:기능사:철도전기신호기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "철도차량정비",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 363.3,
+      "candidate_qualification_name": "철도차량정비기능사",
+      "qualification_ids": [
+        "NT:기능사:철도차량정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "철도토목",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 382.7,
+      "candidate_qualification_name": "철도토목기능사",
+      "qualification_ids": [
+        "NT:기능사:철도토목기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "초음파비파괴검사",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 402.1,
+      "candidate_qualification_name": "초음파비파괴검사기능사",
+      "qualification_ids": [
+        "NT:기능사:초음파비파괴검사기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "축로",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 421.6,
+      "candidate_qualification_name": "축로기능사",
+      "qualification_ids": [
+        "NT:기능사:축로기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "축산",
+      "rounds_raw": "2·3·4",
+      "rounds": [
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 441.0,
+      "candidate_qualification_name": "축산기능사",
+      "qualification_ids": [
+        "NT:기능사:축산기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "측량",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 460.5,
+      "candidate_qualification_name": "측량기능사",
+      "qualification_ids": [
+        "NT:기능사:측량기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "침투비파괴검사",
+      "rounds_raw": "1·3·4",
+      "rounds": [
+        1,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 479.4,
+      "candidate_qualification_name": "침투비파괴검사기능사",
+      "qualification_ids": [
+        "NT:기능사:침투비파괴검사기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "컨테이너크레인운전",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 503.3,
+      "candidate_qualification_name": "컨테이너크레인운전기능사",
+      "qualification_ids": [
+        "NT:기능사:컨테이너크레인운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "컴퓨터그래픽",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 531.4,
+      "candidate_qualification_name": "컴퓨터그래픽기능사",
+      "qualification_ids": [
+        "NT:기능사:컴퓨터그래픽기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "컴퓨터응용밀링",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 555.1,
+      "candidate_qualification_name": "컴퓨터응용밀링기능사",
+      "qualification_ids": [
+        "NT:기능사:컴퓨터응용밀링기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "컴퓨터응용선반",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 574.6,
+      "candidate_qualification_name": "컴퓨터응용선반기능사",
+      "qualification_ids": [
+        "NT:기능사:컴퓨터응용선반기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "콘크리트",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 594.0,
+      "candidate_qualification_name": "콘크리트기능사",
+      "qualification_ids": [
+        "NT:기능사:콘크리트기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "타워크레인운전",
+      "rounds_raw": "1·4",
+      "rounds": [
+        1,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 613.7,
+      "candidate_qualification_name": "타워크레인운전기능사",
+      "qualification_ids": [
+        "NT:기능사:타워크레인운전기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "타일",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 633.2,
+      "candidate_qualification_name": "타일기능사",
+      "qualification_ids": [
+        "NT:기능사:타일기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "판금제관",
+      "rounds_raw": "1",
+      "rounds": [
+        1
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 652.7,
+      "candidate_qualification_name": "판금제관기능사",
+      "qualification_ids": [
+        "NT:기능사:판금제관기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "펄프종이제조",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 676.2,
+      "candidate_qualification_name": "펄프종이제조기능사",
+      "qualification_ids": [
+        "NT:기능사:펄프종이제조기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "표면실장장비",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 700.2,
+      "candidate_qualification_name": "표면실장장비기능사",
+      "qualification_ids": [
+        "NT:기능사:표면실장장비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "표면처리",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 719.5,
+      "candidate_qualification_name": "표면처리기능사",
+      "qualification_ids": [
+        "NT:기능사:표면처리기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 23,
+      "side": "right",
+      "name": "프로그래밍",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 739.2,
+      "candidate_qualification_name": "프로그래밍기능사",
+      "qualification_ids": [
+        "NT:기능사:프로그래밍기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "플라스틱창호",
+      "rounds_raw": "2",
+      "rounds": [
+        2
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 130.2,
+      "candidate_qualification_name": "플라스틱창호기능사",
+      "qualification_ids": [
+        "NT:기능사:플라스틱창호기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "피복아크용접",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 156.6,
+      "candidate_qualification_name": "피복아크용접기능사",
+      "qualification_ids": [
+        "NT:기능사:피복아크용접기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "피아노조율",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 183.3,
+      "candidate_qualification_name": "피아노조율기능사",
+      "qualification_ids": [
+        "NT:기능사:피아노조율기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "한복",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 209.7,
+      "candidate_qualification_name": "한복기능사",
+      "qualification_ids": [
+        "NT:기능사:한복기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "한식조리",
+      "rounds_raw": "상시",
+      "rounds": [],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 231.9,
+      "candidate_qualification_name": "한식조리기능사",
+      "qualification_ids": [
+        "NT:기능사:한식조리기능사"
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "항공기정비",
+      "rounds_raw": "1·2·3",
+      "rounds": [
+        1,
+        2,
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 251.4,
+      "candidate_qualification_name": "항공기정비기능사",
+      "qualification_ids": [
+        "NT:기능사:항공기정비기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "left",
+      "name": "항공사진",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": false,
+      "kind_raw": "-",
+      "anchor_y": 270.8,
+      "candidate_qualification_name": "항공사진기능사",
+      "qualification_ids": [
+        "NT:기능사:항공사진기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "항공전기‧전자정비",
+      "rounds_raw": "2·4",
+      "rounds": [
+        2,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 130.4,
+      "candidate_qualification_name": "항공전기‧전자정비기능사",
+      "qualification_ids": [],
+      "status": "unmatched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "항로표지",
+      "rounds_raw": "3",
+      "rounds": [
+        3
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 156.8,
+      "candidate_qualification_name": "항로표지기능사",
+      "qualification_ids": [
+        "NT:기능사:항로표지기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "화약취급",
+      "rounds_raw": "4",
+      "rounds": [
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 183.3,
+      "candidate_qualification_name": "화약취급기능사",
+      "qualification_ids": [
+        "NT:기능사:화약취급기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "화학분석",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 209.7,
+      "candidate_qualification_name": "화학분석기능사",
+      "qualification_ids": [
+        "NT:기능사:화학분석기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "화훼장식",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 231.9,
+      "candidate_qualification_name": "화훼장식기능사",
+      "qualification_ids": [
+        "NT:기능사:화훼장식기능사"
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 24,
+      "side": "right",
+      "name": "환경",
+      "rounds_raw": "1·2·3·4",
+      "rounds": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "has_written": true,
+      "kind_raw": "",
+      "anchor_y": 251.4,
+      "candidate_qualification_name": "환경기능사",
+      "qualification_ids": [
+        "NT:기능사:환경기능사"
+      ],
+      "status": "matched"
+    }
+  ]
+}

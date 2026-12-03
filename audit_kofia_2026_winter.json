@@ -1,0 +1,32 @@
+{
+  "api_url": "https://license.kofia.or.kr/examInfo/ajax/examMstInfo.do",
+  "records": [
+    {
+      "qualification_id": "P:2013-2422",
+      "source_sha256": "b5b7b5e33020914a861a68287631ae4929b515a757b1d024126dda205dadca85",
+      "source_record_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FCD006",
+      "exam_start": "2026-12-20",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-11-27",
+      "result_date": "2026-12-31"
+    },
+    {
+      "qualification_id": "P:2013-2423",
+      "source_sha256": "6c7d15fce26192ea237a038a9babfd04c6a8c375b740420838ab7ecd4ae6650d",
+      "source_record_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=FCF008",
+      "exam_start": "2026-11-29",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-06",
+      "result_date": "2026-12-10"
+    },
+    {
+      "qualification_id": "P:2015-001261",
+      "source_sha256": "9e59f7171af441f3403ad08c98edaa335aae19c4ea4386f565a9fc6dafb54b94",
+      "source_record_url": "https://license.kofia.or.kr/examInfo/examInfo.do?selLicenseCd=SCF003",
+      "exam_start": "2026-11-29",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-06",
+      "result_date": "2026-12-10"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "source_id": "kcg-boat-licence-2026-dec",
+  "status": "published_and_imported",
+  "official_notice": "https://boat.kcg.go.kr/home/custCnter/ntcInfo/infoView2.do (POST pstg_no=1014)",
+  "official_pdf": "https://boat.kcg.go.kr/home/downloadfile.do?fname=26%EB%85%84%20%EC%A1%B0%EC%A2%85%EB%A9%B4%ED%97%88%EC%8B%9C%ED%96%89%20%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&fid=8609",
+  "pdf_sha256": "56d41005bf12750d2dfa2f6e279993bbb04c3ee996efb9467888693c01aa9439",
+  "qualification_id": "NP:동력수상레저기구조종면허",
+  "exam_count": 48,
+  "by_kind": {
+    "요트조종 실기": 6,
+    "일반조종 실기": 38,
+    "특별 필기": 4
+  },
+  "first_exam": "2026-12-02",
+  "last_exam": "2026-12-28",
+  "caveat": "KCG says schedules/venues may change and each site has limited seats. The annual notice lists PC written exams as rolling through December 31 without individual dates; those were not imported. Grades are shown in each event title.",
+  "events": [
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경남(마산)",
+      "date": "2026-12-02",
+      "pdf_cell": "2(수), 16(수)",
+      "pdf_y": 1447.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경북2(안동)",
+      "date": "2026-12-02",
+      "pdf_cell": "2(수), 16(수)",
+      "pdf_y": 1357.0
+    },
+    {
+      "kind": "특별 필기",
+      "phase": "written",
+      "grade": "일반 1급/2급 및 요트",
+      "site": "경북(안동)",
+      "date": "2026-12-02",
+      "pdf_cell": "2(수)",
+      "pdf_y": 848.2
+    },
+    {
+      "kind": "특별 필기",
+      "phase": "written",
+      "grade": "일반 1급/2급 및 요트",
+      "site": "경기(가평)",
+      "date": "2026-12-03",
+      "pdf_cell": "3(목)",
+      "pdf_y": 788.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경기(시흥)",
+      "date": "2026-12-04",
+      "pdf_cell": "4(금), 19(토)",
+      "pdf_y": 1116.6
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경북(포항)",
+      "date": "2026-12-04",
+      "pdf_cell": "4(금), 11(금)",
+      "pdf_y": 1296.9
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서울(반포)",
+      "date": "2026-12-04",
+      "pdf_cell": "4(금), 15(화)",
+      "pdf_y": 1055.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남동부(여수)",
+      "date": "2026-12-04",
+      "pdf_cell": "4(금), 18(금)",
+      "pdf_y": 1567.3
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경남(사천)",
+      "date": "2026-12-05",
+      "pdf_cell": "5(토)",
+      "pdf_y": 1537.3
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "제주",
+      "date": "2026-12-05",
+      "pdf_cell": "5(토)",
+      "pdf_y": 1687.5
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경기(여주)",
+      "date": "2026-12-06",
+      "pdf_cell": "6(일)",
+      "pdf_y": 1146.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경남(통영)",
+      "date": "2026-12-06",
+      "pdf_cell": "6(일)",
+      "pdf_y": 1507.2
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서울(마포)",
+      "date": "2026-12-06",
+      "pdf_cell": "6(일)",
+      "pdf_y": 995.0
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "충남(아산)",
+      "date": "2026-12-06",
+      "pdf_cell": "6(일), 19(토)",
+      "pdf_y": 1206.8
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "경남(거제)",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월)",
+      "pdf_y": 1837.8
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "전남",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월)",
+      "pdf_y": 1897.9
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서부경남(합천)",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월), 20(일)",
+      "pdf_y": 1477.2
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서울(양화)",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월), 14(월)",
+      "pdf_y": 1025.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "충북(충주)",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월), 20(일)",
+      "pdf_y": 1266.9
+    },
+    {
+      "kind": "특별 필기",
+      "phase": "written",
+      "grade": "일반 1급/2급 및 요트",
+      "site": "충북(충주)",
+      "date": "2026-12-07",
+      "pdf_cell": "7(월)",
+      "pdf_y": 818.4
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "경북",
+      "date": "2026-12-08",
+      "pdf_cell": "8(화)",
+      "pdf_y": 1777.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "강원(춘천)",
+      "date": "2026-12-08",
+      "pdf_cell": "8(화), 22(화)",
+      "pdf_y": 1176.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "부산",
+      "date": "2026-12-09",
+      "pdf_cell": "9(수), 27(일)",
+      "pdf_y": 1417.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경기(가평)",
+      "date": "2026-12-10",
+      "pdf_cell": "10(목)",
+      "pdf_y": 1085.9
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남(나주)",
+      "date": "2026-12-10",
+      "pdf_cell": "10(목), 20(일)",
+      "pdf_y": 1627.4
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경북(포항)",
+      "date": "2026-12-11",
+      "pdf_cell": "4(금), 11(금)",
+      "pdf_y": 1296.9
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "경남(통영)",
+      "date": "2026-12-12",
+      "pdf_cell": "12(토)",
+      "pdf_y": 1807.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남서부(영암)",
+      "date": "2026-12-12",
+      "pdf_cell": "12(토), 22(화)",
+      "pdf_y": 1597.4
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경북(영덕)",
+      "date": "2026-12-13",
+      "pdf_cell": "13(일)",
+      "pdf_y": 1327.0
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "울산",
+      "date": "2026-12-13",
+      "pdf_cell": "13(일)",
+      "pdf_y": 1387.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서울(양화)",
+      "date": "2026-12-14",
+      "pdf_cell": "7(월), 14(월)",
+      "pdf_y": 1025.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서울(반포)",
+      "date": "2026-12-15",
+      "pdf_cell": "4(금), 15(화)",
+      "pdf_y": 1055.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경남(마산)",
+      "date": "2026-12-16",
+      "pdf_cell": "2(수), 16(수)",
+      "pdf_y": 1447.1
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경북2(안동)",
+      "date": "2026-12-16",
+      "pdf_cell": "2(수), 16(수)",
+      "pdf_y": 1357.0
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전북(김제)",
+      "date": "2026-12-17",
+      "pdf_cell": "17(목)",
+      "pdf_y": 1657.5
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남동부(여수)",
+      "date": "2026-12-18",
+      "pdf_cell": "4(금), 18(금)",
+      "pdf_y": 1567.3
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "경기(시흥)",
+      "date": "2026-12-19",
+      "pdf_cell": "4(금), 19(토)",
+      "pdf_y": 1116.6
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "충남(아산)",
+      "date": "2026-12-19",
+      "pdf_cell": "6(일), 19(토)",
+      "pdf_y": 1206.8
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "서부경남(합천)",
+      "date": "2026-12-20",
+      "pdf_cell": "7(월), 20(일)",
+      "pdf_y": 1477.2
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남(나주)",
+      "date": "2026-12-20",
+      "pdf_cell": "10(목), 20(일)",
+      "pdf_y": 1627.4
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "충남(태안)",
+      "date": "2026-12-20",
+      "pdf_cell": "20(일)",
+      "pdf_y": 1236.8
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "충북(충주)",
+      "date": "2026-12-20",
+      "pdf_cell": "7(월), 20(일)",
+      "pdf_y": 1266.9
+    },
+    {
+      "kind": "특별 필기",
+      "phase": "written",
+      "grade": "일반 1급/2급 및 요트",
+      "site": "경남(합천)",
+      "date": "2026-12-20",
+      "pdf_cell": "20(일)",
+      "pdf_y": 878.0
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "강원(춘천)",
+      "date": "2026-12-22",
+      "pdf_cell": "8(화), 22(화)",
+      "pdf_y": 1176.7
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "전남서부(영암)",
+      "date": "2026-12-22",
+      "pdf_cell": "12(토), 22(화)",
+      "pdf_y": 1597.4
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "제주",
+      "date": "2026-12-26",
+      "pdf_cell": "26(토)",
+      "pdf_y": 1927.9
+    },
+    {
+      "kind": "일반조종 실기",
+      "phase": "practical",
+      "grade": "일반 1급/2급",
+      "site": "부산",
+      "date": "2026-12-27",
+      "pdf_cell": "9(수), 27(일)",
+      "pdf_y": 1417.1
+    },
+    {
+      "kind": "요트조종 실기",
+      "phase": "practical",
+      "grade": "요트",
+      "site": "부산",
+      "date": "2026-12-28",
+      "pdf_cell": "28(월)",
+      "pdf_y": 1867.8
+    }
+  ]
+}

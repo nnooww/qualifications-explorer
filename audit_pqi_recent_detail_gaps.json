@@ -1,0 +1,24 @@
+{
+  "checked_at_kst": "2026-12-01T10:26:50+09:00",
+  "source_id": "pqi_current_20261201",
+  "snapshot_sha256": "9f1f39815083496c85c7ff4573f7080532e62d706bdafa5093be240ef06f136e",
+  "target_count": 3736,
+  "verified": 3736,
+  "fetched": 3733,
+  "cached": 3,
+  "failed": [],
+  "cache_dir": "raw/pqi_recent_detail_pages_20261201",
+  "meaning": "Official PQI detail pages supply grade/ministry/duties; exact exam dates and registration date are not inferred.",
+  "apply_result": {
+    "applied": {
+      "overview": 0,
+      "grade": 3735,
+      "ministry": 3735,
+      "job_duties": 3735,
+      "website": 0
+    },
+    "skipped": [],
+    "cache_files": 3736
+  },
+  "applied_at_kst": "2026-12-01T10:40:26+09:00"
+}

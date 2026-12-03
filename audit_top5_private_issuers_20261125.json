@@ -1,0 +1,212 @@
+{
+  "checked_at_kst": "2026-11-25T20:19:11+09:00",
+  "scope": "Five large issuers from the current PQI private catalog; issuer-level and exact-registration sample-page checks, not an individual audit of every registration",
+  "providers_checked": 5,
+  "current_registered_qualifications_in_scope": 927,
+  "new_future_exam_events_imported": 0,
+  "reason_no_new_events": "No exact future shared qualification exam date was published on the inspected pages; online enrollment or candidate-specific windows are not shared exam-event dates.",
+  "providers": [
+    {
+      "issuer": "(주)한국검정평가원",
+      "sample": {
+        "id": "P:2026-004821",
+        "name": "실버체조지도사",
+        "registration_number": "2026-004821",
+        "managing_body": "(주)한국검정평가원",
+        "status": "등록완료",
+        "website": "https://www.kied.kr"
+      },
+      "status": "candidate_initiated_online_exam",
+      "evidence": "Exact-registration course page says 상시검정 and FAQ says candidates use 시험응시 in 나의강의실 on PC/mobile whenever ready. The checked schedule board has no dated exam entries.",
+      "limit": "Other registrations under this issuer were not individually checked; the schedule board's empty rendering does not prove no separate announcements exist.",
+      "current_registered_in_local_catalog": 216,
+      "other_catalog_status_counts": {
+        "현재 등록 목록에 없음": 1
+      },
+      "official_sources": [
+        {
+          "url": "https://www.kied.kr/lecture/senior-education/silver-gymnastics-instructor.asp",
+          "final_url": "https://www.kied.kr/lecture/senior-education/silver-gymnastics-instructor.asp",
+          "http_status": 200,
+          "raw_path": "raw/top5_kied_course_20261125.html",
+          "sha256": "dea96ca1e3ebaf25cd3f97b569ed78d365bcded834d6490940ed3077c8d133ce"
+        },
+        {
+          "url": "https://www.kied.kr/sub/c_notice/notice_08.asp",
+          "final_url": "https://www.kied.kr/sub/c_notice/notice_08.asp",
+          "http_status": 200,
+          "raw_path": "raw/top5_kied_schedule_20261125.html",
+          "sha256": "7b5f9a06dcbdedb5aa23c9162db8441810b72d32733536e29b5d4b17a5aa6a45"
+        }
+      ],
+      "fixed_future_exam_date_found_on_checked_pages": false
+    },
+    {
+      "issuer": "(주)한국교육진흥협회",
+      "sample": {
+        "id": "P:2018-000052",
+        "name": "바리스타",
+        "registration_number": "2018-000052",
+        "managing_body": "(주)한국교육진흥협회",
+        "status": "등록완료",
+        "website": "https://www.klsp.co.kr"
+      },
+      "status": "candidate_initiated_online_exam",
+      "evidence": "FAQ says candidates take the online test at a convenient time after enrolling and until one week after their 42-day learning period. The 2026-11-02 notice image says 상시개강 (rolling class opening), not a common exam date.",
+      "limit": "An unrelated course page for 스마트폰중독예방지도사 displays registration 2026-003415, while the local PQI record for this issuer/name is 2026-003315. That page was excluded from identity proof. The barista page matches exactly.",
+      "current_registered_in_local_catalog": 196,
+      "other_catalog_status_counts": {},
+      "official_sources": [
+        {
+          "url": "https://www.klsp.co.kr/faq",
+          "final_url": "https://www.klsp.co.kr/faq",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_faq_20261125.html",
+          "sha256": "e13c19e0b960c201d57fccc064326a37e8dff413c2c32de7f5ccf727c814adf5"
+        },
+        {
+          "url": "https://www.klsp.co.kr/schedule",
+          "final_url": "https://www.klsp.co.kr/schedule",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_schedule_20261125.html",
+          "sha256": "19ae66119887cb21e972f7875e935f185427a800c1377e1f8b78b26c6d3f902b"
+        },
+        {
+          "url": "https://www.klsp.co.kr/sub.html?r_page=board_view.html&b=schedule&no=419",
+          "final_url": "https://www.klsp.co.kr/sub.html?r_page=board_view.html&b=schedule&no=419",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_class_notice_20261125.html",
+          "sha256": "c6436a958a230a033fe007415767e22a75da0a0e53eaea6ad128c0c2fefafc83"
+        },
+        {
+          "url": "https://www.klsp.co.kr/pack/naver_editor/upload/PCF6C3919C2611190736.jpg",
+          "final_url": "https://www.klsp.co.kr/pack/naver_editor/upload/PCF6C3919C2611190736.jpg",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_class_image_20261125.jpg",
+          "sha256": "cb6b81862d909b25a28d0214e76dc05d3ec4ee125e80c5fdaf283c262c4ceff4"
+        },
+        {
+          "url": "https://www.klsp.co.kr/course?catecode=70",
+          "final_url": "https://www.klsp.co.kr/course?catecode=70",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_barista_20261125.html",
+          "sha256": "6ee4209d0264cdb3543326df3fbfae87d0c90f7d444c23078dbd369d094f9116"
+        },
+        {
+          "url": "https://www.klsp.co.kr/course?catecode=280",
+          "final_url": "https://www.klsp.co.kr/course?catecode=280",
+          "http_status": 200,
+          "raw_path": "raw/top5_klsp_mismatched_course_20261125.html",
+          "sha256": "42b99286993f8a03729c8f530caa623182a0937355c56d0cea996a2329bfdd9e"
+        }
+      ],
+      "fixed_future_exam_date_found_on_checked_pages": false
+    },
+    {
+      "issuer": "(주)한국교육검정원",
+      "sample": {
+        "id": "P:2017-005487",
+        "name": "심리상담사",
+        "registration_number": "2017-005487",
+        "managing_body": "(주)한국교육검정원",
+        "status": "등록완료",
+        "website": "https://www.kefe.co.kr"
+      },
+      "status": "online_exam_timing_unverified",
+      "evidence": "Exact-registration course page says qualification issuance follows an online exam. The checked schedule and FAQ board render without dated posts.",
+      "limit": "The inspected pages do not establish when an applicant can start the online exam or whether another channel announces fixed dates. No exam date was inferred.",
+      "current_registered_in_local_catalog": 188,
+      "other_catalog_status_counts": {},
+      "official_sources": [
+        {
+          "url": "https://www.kefe.co.kr/sub/c_license/license1_01.asp",
+          "final_url": "https://www.kefe.co.kr/sub/c_license/license1_01.asp",
+          "http_status": 200,
+          "raw_path": "raw/top5_kefe_course_20261125.html",
+          "sha256": "670433af72705581e37a99dff78facc0dec24403728166c3a08c6d70aaa5e2b7"
+        },
+        {
+          "url": "https://www.kefe.co.kr/sub/c_notice/notice_08.asp",
+          "final_url": "https://www.kefe.co.kr/sub/c_notice/notice_08.asp",
+          "http_status": 200,
+          "raw_path": "raw/top5_kefe_schedule_20261125.html",
+          "sha256": "e25216cd7a4533273dfe771c3197561b3a3e7ed5de395aaae189d71117a6638a"
+        },
+        {
+          "url": "https://www.kefe.co.kr/sub/c_notice/notice_02.asp",
+          "final_url": "https://www.kefe.co.kr/sub/c_notice/notice_02.asp",
+          "http_status": 200,
+          "raw_path": "raw/top5_kefe_faq_20261125.html",
+          "sha256": "09d141e5b093633b504824d6f1b752efa7a07528d03689793aec29d4d5030478"
+        }
+      ],
+      "fixed_future_exam_date_found_on_checked_pages": false
+    },
+    {
+      "issuer": "한국교육과정평가협회",
+      "sample": {
+        "id": "P:2026-004796",
+        "name": "파크골프지도자",
+        "registration_number": "2026-004796",
+        "managing_body": "한국교육과정평가협회",
+        "status": "등록완료",
+        "website": "https://www.kcea.pe.kr"
+      },
+      "status": "candidate_initiated_online_exam",
+      "evidence": "Exact-registration park-golf page says a four-week online course with online exam. FAQ says after enrollment candidates may start an online exam regardless of progress via their class page.",
+      "limit": "FAQ names 색종이접기지도사 as a practical-assessment exception. It was not assigned the standard online theory mode; other registrations were not individually checked.",
+      "current_registered_in_local_catalog": 168,
+      "other_catalog_status_counts": {},
+      "official_sources": [
+        {
+          "url": "https://www.kcea.pe.kr/community/faq.asp?m1=88&m2=498&no=2",
+          "final_url": "https://www.kcea.pe.kr/community/faq.asp?m1=88&m2=498&no=2",
+          "http_status": 200,
+          "raw_path": "raw/top5_kcea_faq_20261125.html",
+          "sha256": "775295472a1e15eadad3af5a8227b37c2b6259215b7f08e3d2da9f1f5d63cd7e"
+        },
+        {
+          "url": "https://www.kcea.pe.kr/lecture/view.asp?c1=01&c2=01022&num=149",
+          "final_url": "https://www.kcea.pe.kr/lecture/view.asp?c1=01&c2=01022&num=149",
+          "http_status": 200,
+          "raw_path": "raw/top5_kcea_park_golf_20261125.html",
+          "sha256": "f744d791a21f357746db476acbadb1b1fd1851096811347a689b917bf2413838"
+        }
+      ],
+      "fixed_future_exam_date_found_on_checked_pages": false
+    },
+    {
+      "issuer": "한국자격관리평가원",
+      "sample": {
+        "id": "P:2016-001689",
+        "name": "화장품전문가",
+        "registration_number": "2016-001689",
+        "managing_body": "한국자격관리평가원",
+        "status": "등록완료",
+        "website": "https://band.us/band/48661291"
+      },
+      "status": "issuer_schedule_inaccessible",
+      "evidence": "PQI official detail matches issuer, registration number, and the BAND URL; its 검정시행일정 cell is empty. The public BAND page returned only a JavaScript Loading screen without exam posts.",
+      "limit": "No claim about actual exam mode or absence of future dates can be made from the inaccessible BAND content.",
+      "current_registered_in_local_catalog": 159,
+      "other_catalog_status_counts": {},
+      "official_sources": [
+        {
+          "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33872",
+          "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33872",
+          "http_status": 200,
+          "raw_path": "raw/top5_pqi_band_sample_20261125.html",
+          "sha256": "416f6cd0cc3261a75b1157841398ebfed46e0b28a04fe132b7016ee715159573"
+        },
+        {
+          "url": "https://band.us/band/48661291",
+          "final_url": "https://www.band.us/band/48661291",
+          "http_status": 200,
+          "raw_path": "raw/top5_band_page_20261125.html",
+          "sha256": "3c66bac9dacae55af682e98cf2aea6e719ba500217a57ba5b3148f8b6133b2d2"
+        }
+      ],
+      "fixed_future_exam_date_found_on_checked_pages": false
+    }
+  ]
+}

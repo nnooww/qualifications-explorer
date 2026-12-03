@@ -1,0 +1,218 @@
+"""Build a checked, self-contained deployment bundle without API credentials."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+import sqlite3
+import sys
+import uuid
+import zipfile
+from contextlib import closing
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parent
+WEB = ROOT / "web"
+DIST = ROOT / "dist"
+KST = timezone(timedelta(hours=9))
+sys.path.insert(0, str(WEB))
+import server  # noqa: E402: load the same source-file list as the application
+from audit_schedule_coverage import audit as current_coverage  # noqa: E402
+
+
+def sha256(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def validate_catalog(path: Path) -> dict:
+    today = datetime.now(KST).date().isoformat()
+    with closing(sqlite3.connect(f"file:{path.as_posix()}?mode=ro", uri=True)) as connection:
+        if connection.execute("PRAGMA integrity_check").fetchone()[0] != "ok":
+            raise ValueError("Catalog integrity check failed")
+        if connection.execute("PRAGMA foreign_key_check").fetchone():
+            raise ValueError("Catalog has broken foreign keys")
+        future_bad = connection.execute(
+            "SELECT COUNT(*) FROM exam_event e JOIN source_dataset s ON s.id=e.source_id "
+            "WHERE COALESCE(e.exam_end,e.exam_start)>=? AND "
+            "((s.source_url IS NULL OR s.source_url='') OR "
+            "(e.exam_end IS NOT NULL AND e.exam_start IS NOT NULL AND e.exam_end<e.exam_start) OR "
+            "(e.registration_end IS NOT NULL AND e.registration_start IS NOT NULL "
+            " AND e.registration_end<e.registration_start) OR "
+            "(e.result_date IS NOT NULL AND e.exam_start IS NOT NULL "
+            " AND e.result_date<e.exam_start))",
+            (today,),
+        ).fetchone()[0]
+        if future_bad:
+            raise ValueError(f"Future schedules without source or with invalid dates: {future_bad}")
+        items = connection.execute(
+            "SELECT COUNT(*) FROM qualification q WHERE "
+            + server.visible_qualification_sql(connection)
+        ).fetchone()[0]
+        events = connection.execute("SELECT COUNT(*) FROM exam_event").fetchone()[0]
+        if items < 60_000 or events < 1_000:
+            raise ValueError("Catalog unexpectedly small")
+        current_private = {
+            row[0] for row in connection.execute(
+                "SELECT id FROM qualification WHERE family='private' AND status='등록완료'"
+            )
+        }
+        if set(server.PQI_DETAIL_IDS) != current_private:
+            raise ValueError("Exact PQI detail links do not cover current private registrations")
+        latest_pqi = connection.execute(
+            "SELECT id FROM source_dataset WHERE id LIKE 'pqi_current_%' "
+            "ORDER BY retrieved_at_kst DESC LIMIT 1"
+        ).fetchone()
+        if not latest_pqi or server.PQI_DETAIL_LINKS["source_id"] != latest_pqi[0]:
+            raise ValueError("PQI detail links were built from an older registration snapshot")
+        return {"searchable_qualification_rows": items, "exam_event_rows": events,
+                "future_source_or_date_errors": future_bad,
+                "exact_private_registration_links": len(current_private)}
+
+
+def required_files() -> dict[Path, Path]:
+    roots = {
+        ROOT / "law_fields_2026.json",
+        ROOT / "pqi_detail_links.json",
+        server.SCHEDULE_SOURCES_FILE,
+        *(ROOT / name for name in server.INSTITUTION_FILES),
+        *server.PRIVATE_SOURCE_FILES,
+        *server.QUALIFICATION_SOURCE_FILES,
+    }
+    web_files = {
+        WEB / "server.py", WEB / "live_schedule.py", WEB / "search_index.py",
+        WEB / "search_aliases.json", WEB / "wsgi.py", WEB / "serve_release.py",
+        *(path for path in (WEB / "public").glob("*") if path.is_file()),
+    }
+    others = {
+        ROOT / "requirements-runtime.txt", ROOT / "README.md", ROOT / "RELEASE.md",
+        ROOT / "PRESENTATION.md",
+        ROOT / "schedule_coverage_audit.json",
+        ROOT / "audit_schedule_explanations_20261125.json",
+        ROOT / "audit_pqi_detail_links.json",
+        ROOT / "audit_pqi_detail_gap_enrichment.json",
+        ROOT / "audit_pqi_recent_detail_gaps.json",
+        ROOT / "audit_pqi_recent_detail_pages_20261201.json",
+        ROOT / "audit_pqi_registration_date_website_sources_20261201.json",
+        ROOT / "audit_kidi_insurance_2026_20261201.json",
+        ROOT / "audit_fsc_cpa_2027_20261201.json",
+        ROOT / "audit_kifds_tree_doctor_info_20261201.json",
+        ROOT / "audit_kuksiwon_two_unannounced_20261201.json",
+        ROOT / "audit_health_result_anomalies_20261201.json",
+        ROOT / "audit_national_technical_duty_overviews_20261201.json",
+        ROOT / "audit_qnet_professional_overviews_20261201.json",
+        ROOT / "audit_qnet_korean_teacher_exam_overview_20261201.json",
+        ROOT / "audit_kuksiwon_professional_overviews_20261201.json",
+        ROOT / "audit_transport_professional_overviews_20261201.json",
+        ROOT / "audit_qnet_technical_overviews_20261201.json",
+        ROOT / "audit_nonqnet_technical_overviews_20261201.json",
+        ROOT / "audit_nonqnet_technical_extra_overviews_20261201.json",
+        ROOT / "qnet_technical_reviewed_summaries_20261201.json",
+        ROOT / "audit_fta_origin_2027.json",
+        ROOT / "audit_private_new_notice_recheck_20261201.json",
+        ROOT / "audit_famous_nonit_schedule_20261201.json",
+        ROOT / "audit_it_priority_schedule_recheck_20261201.json",
+        ROOT / "audit_2027_technologist_oral_registration_20261201.json",
+        ROOT / "audit_kbi_2027_20261201.json",
+        ROOT / "audit_korcham_2027_dec01_plan.json",
+        ROOT / "audit_kca_professional_2027.json",
+        ROOT / "audit_kofia_2027_check_20261201.json",
+        ROOT / "audit_daehan_hanja_2027_20261201.json",
+        ROOT / "audit_it_2027_source_access_20261201.json",
+        ROOT / "audit_qnet_heritage_windows_2027.json",
+        ROOT / "raw" / "kbi_exam_calendar_2027_20261201.json",
+        ROOT / "raw" / "kcci_2027_examschedule01.jpg",
+        ROOT / "raw" / "kca_2027_annual_national.html",
+        ROOT / "raw" / "kofia_annual_all_20261201.json",
+        ROOT / "raw" / "hanja_daehan_2027_info01_20261201.html",
+        ROOT / "raw" / "qnet_2027_heritage_functionary_preliminary.pdf",
+        ROOT / "raw" / "qnet_professional_2027_preplan_20261128.hwp",
+        ROOT / "quality_issues.json",
+    }
+    mapping = {path: path.relative_to(ROOT) for path in roots | web_files | others}
+    mapping[ROOT / "Dockerfile.runtime"] = Path("Dockerfile")
+    for path in mapping:
+        if not path.is_file() or not path.resolve().is_relative_to(ROOT):
+            raise ValueError(f"Release file missing or outside project: {path}")
+    return mapping
+
+
+def validate_audits(catalog_counts: dict) -> None:
+    day = datetime.now(KST).date().isoformat()
+    coverage = json.loads((ROOT / "schedule_coverage_audit.json").read_text(encoding="utf-8"))
+    explanations = json.loads((ROOT / "audit_schedule_explanations_20261125.json").read_text(
+        encoding="utf-8"
+    ))
+    quality = json.loads((ROOT / "quality_issues.json").read_text(encoding="utf-8"))
+    pqi_links = json.loads((ROOT / "audit_pqi_detail_links.json").read_text(encoding="utf-8"))
+    for filename, report, time_field in (
+        ("schedule_coverage_audit.json", coverage, "as_of_kst"),
+        ("audit_schedule_explanations_20261125.json", explanations, "as_of_kst"),
+        ("quality_issues.json", quality, "generated_at_kst"),
+        ("audit_pqi_detail_links.json", pqi_links, "checked_at_kst"),
+    ):
+        if str(report.get(time_field, ""))[:10] != day:
+            raise ValueError(f"Refresh the release audit before packaging: {filename}")
+    recalculated = current_coverage()
+    if (coverage.get("visible_items") != catalog_counts["searchable_qualification_rows"]
+            or coverage.get("by_source_scope") != recalculated["by_source_scope"]):
+        raise ValueError("Coverage audit no longer matches the catalog")
+    if sum(group.get("visible", 0) for group in explanations["by_scope"].values()) != coverage["visible_items"]:
+        raise ValueError("Schedule explanation audit no longer matches the catalog")
+    if (pqi_links.get("current_registrations") != catalog_counts["exact_private_registration_links"]
+            or pqi_links.get("database_identity_mismatches") != 0
+            or pqi_links.get("output_sha256") != sha256(ROOT / "pqi_detail_links.json")
+            or pqi_links.get("snapshot_sha256") != server.PQI_DETAIL_LINKS["snapshot_sha256"]):
+        raise ValueError("PQI direct-link audit no longer matches the catalog or link map")
+
+
+def build() -> tuple[Path, Path]:
+    catalog = ROOT / "catalog.sqlite3"
+    counts = validate_catalog(catalog)
+    validate_audits(counts)
+    mapping = required_files()
+    DIST.mkdir(exist_ok=True)
+    label = datetime.now(KST).strftime("%Y%m%d-%H%M%S")
+    bundle = DIST / f"qualifications-web-{label}-{uuid.uuid4().hex[:6]}"
+    bundle.mkdir()
+    for source, relative in mapping.items():
+        target = bundle / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, target)
+    with closing(sqlite3.connect(f"file:{catalog.as_posix()}?mode=ro", uri=True)) as source:
+        with closing(sqlite3.connect(bundle / "catalog.sqlite3")) as target:
+            source.backup(target)
+    validate_catalog(bundle / "catalog.sqlite3")
+    files = {
+        path.relative_to(bundle).as_posix(): {"sha256": sha256(path), "bytes": path.stat().st_size}
+        for path in sorted(bundle.rglob("*")) if path.is_file()
+    }
+    manifest = {
+        "created_at_kst": datetime.now(KST).isoformat(timespec="seconds"),
+        "catalog": counts,
+        "files": files,
+        "runtime_key_required": "DATA_GO_KR_SERVICE_KEY",
+        "note": "Published dates only; see schedule_coverage_audit.json for missing schedules.",
+    }
+    (bundle / "release_manifest.json").write_text(
+        json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    archive = bundle.with_suffix(".zip")
+    with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED,
+                         compresslevel=6, allowZip64=True) as output:
+        for path in sorted(bundle.rglob("*")):
+            if path.is_file():
+                output.write(path, arcname=(Path(bundle.name) / path.relative_to(bundle)).as_posix())
+    return bundle, archive
+
+
+if __name__ == "__main__":
+    folder, zip_path = build()
+    print(json.dumps({"folder": str(folder), "zip": str(zip_path),
+                      "zip_bytes": zip_path.stat().st_size}, ensure_ascii=False))

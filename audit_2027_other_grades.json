@@ -1,0 +1,6860 @@
+{
+  "official_notice": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+  "source_pdf": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\2027_national_technical_exam_plan_full.pdf",
+  "sha256": "3df76662e21b720feca3d73f446e927b4143f276b611b3c7263dc11b03915aa0",
+  "scope": "2027 regular 기술사/기능장/기사/산업기사/서비스; excludes no-qualification and no-regular-date cells",
+  "source_subject_count": 273,
+  "grade_subject_counts": {
+    "기술사": 79,
+    "기능장": 29,
+    "기사_산업기사_서비스_nonempty_cells": 230
+  },
+  "status_counts": {
+    "matched": 333,
+    "no_regular_date": 5
+  },
+  "event_count": 1262,
+  "dates_by_round": {
+    "1": {
+      "source_page": 8,
+      "raw_cells": [
+        "제1회",
+        "1. 18.(월)∼\n1. 21.(목)",
+        "2. 12.(금)∼\n3. 2.(화)",
+        "3. 10.(수)",
+        "2. 12.(금)∼\n3. 19.(금)",
+        "3. 2.(화)",
+        "3. 22.(월)∼\n3. 25.(목)",
+        "4. 17.(토)∼\n5. 4.(화)",
+        "1차6. 4.(금)\n2차6. 11.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-01-18",
+          "2027-01-21"
+        ],
+        "exam": [
+          "2027-02-12",
+          "2027-03-02"
+        ],
+        "results": [
+          "2027-03-10"
+        ],
+        "raw_exam": "2. 12.(금)∼\n3. 2.(화)"
+      },
+      "practical": {
+        "registration": [
+          "2027-03-22",
+          "2027-03-25"
+        ],
+        "exam": [
+          "2027-04-17",
+          "2027-05-04"
+        ],
+        "results": [
+          "2027-06-04",
+          "2027-06-11"
+        ],
+        "raw_exam": "4. 17.(토)∼\n5. 4.(화)"
+      }
+    },
+    "2": {
+      "source_page": 8,
+      "raw_cells": [
+        "제2회",
+        "4. 12.(월)∼\n4. 15.(목)",
+        "5. 7.(금)∼\n5. 26.(수)",
+        "6. 2.(수)",
+        "5. 7.(금)∼\n6. 11.(금)",
+        "5. 26.(수)",
+        "6. 15.(화)∼\n6. 18.(금)",
+        "7 10.(토)∼\n7. 28.(수)",
+        "1차9. 3.(금)\n2차9. 10.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-04-12",
+          "2027-04-15"
+        ],
+        "exam": [
+          "2027-05-07",
+          "2027-05-26"
+        ],
+        "results": [
+          "2027-06-02"
+        ],
+        "raw_exam": "5. 7.(금)∼\n5. 26.(수)"
+      },
+      "practical": {
+        "registration": [
+          "2027-06-15",
+          "2027-06-18"
+        ],
+        "exam": [
+          "2027-07-10",
+          "2027-07-28"
+        ],
+        "results": [
+          "2027-09-03",
+          "2027-09-10"
+        ],
+        "raw_exam": "7 10.(토)∼\n7. 28.(수)"
+      }
+    },
+    "3": {
+      "source_page": 8,
+      "raw_cells": [
+        "제3회",
+        "7. 20.(화)∼\n7. 23.(금)",
+        "8. 13.(금)∼\n9. 1.(수)",
+        "9. 8.(수)",
+        "8. 13.(금)∼\n9. 17.(금)",
+        "9. 1.(수)",
+        "9. 21.(화)∼\n9. 24.(금)",
+        "10 30.(토)∼\n11. 19.(금)",
+        "1차12. 24.(금)\n2차12. 31.(금)"
+      ],
+      "written": {
+        "registration": [
+          "2027-07-20",
+          "2027-07-23"
+        ],
+        "exam": [
+          "2027-08-13",
+          "2027-09-01"
+        ],
+        "results": [
+          "2027-09-08"
+        ],
+        "raw_exam": "8. 13.(금)∼\n9. 1.(수)"
+      },
+      "practical": {
+        "registration": [
+          "2027-09-21",
+          "2027-09-24"
+        ],
+        "exam": [
+          "2027-10-30",
+          "2027-11-19"
+        ],
+        "results": [
+          "2027-12-24",
+          "2027-12-31"
+        ],
+        "raw_exam": "10 30.(토)∼\n11. 19.(금)"
+      }
+    }
+  },
+  "high_dates_by_round": {
+    "기술사": {
+      "141": {
+        "source_page": 8,
+        "raw_cells": [
+          "제141회",
+          "1. 5.(화)∼\n1. 8.(금)",
+          "1. 30.(토)",
+          "3. 17.(수)",
+          "2. 1.(월)∼\n3. 26.(금)",
+          "1. 30.(토)",
+          "3. 11.(목)\n3. 29.(월)∼\n4. 1.(목)",
+          "5. 1.(토)∼\n5. 14.(금)",
+          "5. 28.(금)"
+        ],
+        "written": {
+          "registration": [
+            "2027-01-05",
+            "2027-01-08"
+          ],
+          "exam": [
+            "2027-01-30",
+            "2027-01-30"
+          ],
+          "results": [
+            "2027-03-17"
+          ],
+          "raw_exam": "1. 30.(토)"
+        },
+        "practical_or_oral": {
+          "registration": null,
+          "exam": [
+            "2027-05-01",
+            "2027-05-14"
+          ],
+          "results": [
+            "2027-05-28"
+          ],
+          "raw_exam": "5. 1.(토)∼\n5. 14.(금)"
+        }
+      },
+      "142": {
+        "source_page": 8,
+        "raw_cells": [
+          "제142회",
+          "4. 5.(월)∼\n4. 8.(목)",
+          "5. 22.(토)",
+          "6. 30.(수)",
+          "5. 24.(월)∼\n7. 9.(금)",
+          "5. 22.(토)",
+          "6. 21.(월)∼\n6. 24.(목)\n7. 5.(월)∼\n7. 8.(목)",
+          "8. 7.(토)∼\n8. 20.(금)",
+          "9. 3.(금)"
+        ],
+        "written": {
+          "registration": [
+            "2027-04-05",
+            "2027-04-08"
+          ],
+          "exam": [
+            "2027-05-22",
+            "2027-05-22"
+          ],
+          "results": [
+            "2027-06-30"
+          ],
+          "raw_exam": "5. 22.(토)"
+        },
+        "practical_or_oral": {
+          "registration": null,
+          "exam": [
+            "2027-08-07",
+            "2027-08-20"
+          ],
+          "results": [
+            "2027-09-03"
+          ],
+          "raw_exam": "8. 7.(토)∼\n8. 20.(금)"
+        }
+      },
+      "143": {
+        "source_page": 8,
+        "raw_cells": [
+          "제143회",
+          "7. 12.(월)∼\n7. 15.(목)",
+          "8. 21.(토)",
+          "10. 20.(수)",
+          "8. 23.(월)∼\n10. 29.(금)",
+          "8. 21.(토)",
+          "9. 20.(월)∼\n9. 23.(목)\n11. 1.(월)∼\n11. 4.(목)",
+          "12. 4.(토)∼\n12. 17.(금)",
+          "12. 31.(금)"
+        ],
+        "written": {
+          "registration": [
+            "2027-07-12",
+            "2027-07-15"
+          ],
+          "exam": [
+            "2027-08-21",
+            "2027-08-21"
+          ],
+          "results": [
+            "2027-10-20"
+          ],
+          "raw_exam": "8. 21.(토)"
+        },
+        "practical_or_oral": {
+          "registration": null,
+          "exam": [
+            "2027-12-04",
+            "2027-12-17"
+          ],
+          "results": [
+            "2027-12-31"
+          ],
+          "raw_exam": "12. 4.(토)∼\n12. 17.(금)"
+        }
+      }
+    },
+    "기능장": {
+      "81": {
+        "source_page": 8,
+        "raw_cells": [
+          "제81회",
+          "1. 5.(화)∼\n1. 8.(금)",
+          "1. 23.(토)",
+          "1. 29.(금)",
+          "1. 25.(월)∼\n2. 11.(목)",
+          "1. 23.(토)",
+          "2. 2.(화)∼\n2. 5.(금)",
+          "3. 13.(토)∼\n3. 31.(수)",
+          "1차4.9.(금)\n2차4.16.(금)"
+        ],
+        "written": {
+          "registration": [
+            "2027-01-05",
+            "2027-01-08"
+          ],
+          "exam": [
+            "2027-01-23",
+            "2027-01-23"
+          ],
+          "results": [
+            "2027-01-29"
+          ],
+          "raw_exam": "1. 23.(토)"
+        },
+        "practical": {
+          "registration": [
+            "2027-02-02",
+            "2027-02-05"
+          ],
+          "exam": [
+            "2027-03-13",
+            "2027-03-31"
+          ],
+          "results": [
+            "2027-04-09",
+            "2027-04-16"
+          ],
+          "raw_exam": "3. 13.(토)∼\n3. 31.(수)"
+        }
+      },
+      "82": {
+        "source_page": 8,
+        "raw_cells": [
+          "제82회",
+          "6. 7.(월)∼\n6. 10.(목)",
+          "6. 26.(토)",
+          "7. 7.(수)",
+          "6. 28.(월)∼\n7. 16.(금)",
+          "6. 26.(토)",
+          "7. 26.(월)∼\n7. 29.(목)",
+          "8. 28.(토)∼\n9. 17.(금)",
+          "1차9.24.(금)\n2차9.30.(목)"
+        ],
+        "written": {
+          "registration": [
+            "2027-06-07",
+            "2027-06-10"
+          ],
+          "exam": [
+            "2027-06-26",
+            "2027-06-26"
+          ],
+          "results": [
+            "2027-07-07"
+          ],
+          "raw_exam": "6. 26.(토)"
+        },
+        "practical": {
+          "registration": [
+            "2027-07-26",
+            "2027-07-29"
+          ],
+          "exam": [
+            "2027-08-28",
+            "2027-09-17"
+          ],
+          "results": [
+            "2027-09-24",
+            "2027-09-30"
+          ],
+          "raw_exam": "8. 28.(토)∼\n9. 17.(금)"
+        }
+      }
+    }
+  },
+  "spot_checks": [
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:1:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:1:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 1회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-01-18",
+      "registration_end": "2027-01-21",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "2. 12.(금)∼\n3. 2.(화)",
+      "exam_start": "2027-02-12",
+      "exam_end": "2027-03-02",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-03-10",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"written\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:1:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:1:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 1회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-03-22",
+      "registration_end": "2027-03-25",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "4. 17.(토)∼\n5. 4.(화)",
+      "exam_start": "2027-04-17",
+      "exam_end": "2027-05-04",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-04",
+      "result_date_end": "2027-06-11",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"practical\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:2:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:2:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 2회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-15",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "5. 7.(금)∼\n5. 26.(수)",
+      "exam_start": "2027-05-07",
+      "exam_end": "2027-05-26",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-02",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"written\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:2:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:2:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 2회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-06-15",
+      "registration_end": "2027-06-18",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "7 10.(토)∼\n7. 28.(수)",
+      "exam_start": "2027-07-10",
+      "exam_end": "2027-07-28",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-03",
+      "result_date_end": "2027-09-10",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"practical\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:3:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:3:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 3회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-07-20",
+      "registration_end": "2027-07-23",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "8. 13.(금)∼\n9. 1.(수)",
+      "exam_start": "2027-08-13",
+      "exam_end": "2027-09-01",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-08",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"written\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:산업안전기사:3:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 19,
+      "source_record_id": "pdf:19:left:산업안전기사:3:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:산업안전기사",
+      "qualification_code": null,
+      "qualification_name": "산업안전기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 3회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-09-21",
+      "registration_end": "2027-09-24",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "10 30.(토)∼\n11. 19.(금)",
+      "exam_start": "2027-10-30",
+      "exam_end": "2027-11-19",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-12-24",
+      "result_date_end": "2027-12-31",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 19, \"phase\": \"practical\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"산업안전\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:1:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:1:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 1회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-01-18",
+      "registration_end": "2027-01-21",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "2. 12.(금)∼\n3. 2.(화)",
+      "exam_start": "2027-02-12",
+      "exam_end": "2027-03-02",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-03-10",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:1:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:1:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 1회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-03-22",
+      "registration_end": "2027-03-25",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "4. 17.(토)∼\n5. 4.(화)",
+      "exam_start": "2027-04-17",
+      "exam_end": "2027-05-04",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-04",
+      "result_date_end": "2027-06-11",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:2:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:2:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 2회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-15",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "5. 7.(금)∼\n5. 26.(수)",
+      "exam_start": "2027-05-07",
+      "exam_end": "2027-05-26",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-02",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:2:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:2:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 2회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-06-15",
+      "registration_end": "2027-06-18",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "7 10.(토)∼\n7. 28.(수)",
+      "exam_start": "2027-07-10",
+      "exam_end": "2027-07-28",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-03",
+      "result_date_end": "2027-09-10",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:3:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:3:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 3회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-07-20",
+      "registration_end": "2027-07-23",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "8. 13.(금)∼\n9. 1.(수)",
+      "exam_start": "2027-08-13",
+      "exam_end": "2027-09-01",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-08",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:기사:정보처리기사:3:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리기사:3:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:기사:정보처리기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 기사 3회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-09-21",
+      "registration_end": "2027-09-24",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "10 30.(토)∼\n11. 19.(금)",
+      "exam_start": "2027-10-30",
+      "exam_end": "2027-11-19",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-12-24",
+      "result_date_end": "2027-12-31",
+      "raw_payload_json": "{\"column\": \"기사\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:1:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:1:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 1회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-01-18",
+      "registration_end": "2027-01-21",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "2. 12.(금)∼\n3. 2.(화)",
+      "exam_start": "2027-02-12",
+      "exam_end": "2027-03-02",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-03-10",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:1:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:1:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제1회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 1회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-03-22",
+      "registration_end": "2027-03-25",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "4. 17.(토)∼\n5. 4.(화)",
+      "exam_start": "2027-04-17",
+      "exam_end": "2027-05-04",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-04",
+      "result_date_end": "2027-06-11",
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제1회\", \"1. 18.(월)∼\\n1. 21.(목)\", \"2. 12.(금)∼\\n3. 2.(화)\", \"3. 10.(수)\", \"2. 12.(금)∼\\n3. 19.(금)\", \"3. 2.(화)\", \"3. 22.(월)∼\\n3. 25.(목)\", \"4. 17.(토)∼\\n5. 4.(화)\", \"1차6. 4.(금)\\n2차6. 11.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 1, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:2:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:2:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 2회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-15",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "5. 7.(금)∼\n5. 26.(수)",
+      "exam_start": "2027-05-07",
+      "exam_end": "2027-05-26",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-06-02",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:2:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:2:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제2회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 2회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-06-15",
+      "registration_end": "2027-06-18",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "7 10.(토)∼\n7. 28.(수)",
+      "exam_start": "2027-07-10",
+      "exam_end": "2027-07-28",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-03",
+      "result_date_end": "2027-09-10",
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제2회\", \"4. 12.(월)∼\\n4. 15.(목)\", \"5. 7.(금)∼\\n5. 26.(수)\", \"6. 2.(수)\", \"5. 7.(금)∼\\n6. 11.(금)\", \"5. 26.(수)\", \"6. 15.(화)∼\\n6. 18.(금)\", \"7 10.(토)∼\\n7. 28.(수)\", \"1차9. 3.(금)\\n2차9. 10.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 2, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:3:written",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:3:written",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 3회",
+      "phase": "written",
+      "phase_raw": "필기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-07-20",
+      "registration_end": "2027-07-23",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "8. 13.(금)∼\n9. 1.(수)",
+      "exam_start": "2027-08-13",
+      "exam_end": "2027-09-01",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-09-08",
+      "result_date_end": null,
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"written\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    },
+    {
+      "id": "moel-2027-other-grades-plan:NT:산업기사:정보처리산업기사:3:practical",
+      "source_id": "moel-2027-other-grades-plan",
+      "source_row": 20,
+      "source_record_id": "pdf:20:left:정보처리산업기사:3:practical",
+      "source_record_url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261101476&bbs_seq=20261100752&bbs_id=9&file_ext=pdf",
+      "qualification_id": "NT:산업기사:정보처리산업기사",
+      "qualification_code": null,
+      "qualification_name": "정보처리산업기사",
+      "qualification_type": null,
+      "exam_title": "2027년 정기 산업기사 제3회",
+      "exam_kind": "정기검정",
+      "round_label": "2027년 정기 산업기사 3회",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "schedule_year": "2027",
+      "schedule_year_basis": "official_announcement",
+      "registration_start": "2027-09-21",
+      "registration_end": "2027-09-24",
+      "online_registration_raw": null,
+      "online_registration_start": null,
+      "online_registration_end": null,
+      "in_person_registration_raw": null,
+      "in_person_registration_start": null,
+      "in_person_registration_end": null,
+      "exam_date_raw": "10 30.(토)∼\n11. 19.(금)",
+      "exam_start": "2027-10-30",
+      "exam_end": "2027-11-19",
+      "exam_start_time": null,
+      "exam_location": null,
+      "admission_ticket_available_on": null,
+      "result_date": "2027-12-24",
+      "result_date_end": "2027-12-31",
+      "raw_payload_json": "{\"column\": \"산업기사_서비스\", \"date_cells\": [\"제3회\", \"7. 20.(화)∼\\n7. 23.(금)\", \"8. 13.(금)∼\\n9. 1.(수)\", \"9. 8.(수)\", \"8. 13.(금)∼\\n9. 17.(금)\", \"9. 1.(수)\", \"9. 21.(화)∼\\n9. 24.(금)\", \"10 30.(토)∼\\n11. 19.(금)\", \"1차12. 24.(금)\\n2차12. 31.(금)\"], \"pdf_page_schedule\": 8, \"pdf_page_subject\": 20, \"phase\": \"practical\", \"round\": 3, \"rounds_raw\": \"1·2·3\", \"side\": \"left\", \"subject_label\": \"정보처리\"}"
+    }
+  ],
+  "unmatched_or_ambiguous": [],
+  "all_subjects": [
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 178.9,
+      "name": "3D프린터개발",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:3D프린터개발산업기사",
+          "3D프린터개발산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 201.2,
+      "name": "가구제작",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:가구제작산업기사",
+          "가구제작산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 223.3,
+      "name": "가스",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:가스기사",
+          "가스기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 223.3,
+      "name": "가스",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:가스산업기사",
+          "가스산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 245.4,
+      "name": "건설기계설비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:건설기계설비기사",
+          "건설기계설비기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 245.4,
+      "name": "건설기계설비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건설기계설비산업기사",
+          "건설기계설비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 267.6,
+      "name": "건설기계정비",
+      "기사": "2",
+      "산업기사_서비스": "1·3",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:건설기계정비기사",
+          "건설기계정비기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 267.6,
+      "name": "건설기계정비",
+      "기사": "2",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건설기계정비산업기사",
+          "건설기계정비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 287.1,
+      "name": "건설안전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:건설안전기사",
+          "건설안전기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 287.1,
+      "name": "건설안전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건설안전산업기사",
+          "건설안전산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 306.5,
+      "name": "건설재료시험",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:건설재료시험기사",
+          "건설재료시험기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 306.5,
+      "name": "건설재료시험",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건설재료시험산업기사",
+          "건설재료시험산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 330.0,
+      "name": "건축",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:건축기사",
+          "건축기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 330.0,
+      "name": "건축",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건축산업기사",
+          "건축산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 357.7,
+      "name": "건축목공",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건축목공산업기사",
+          "건축목공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 385.3,
+      "name": "건축설비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:건축설비기사",
+          "건축설비기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 385.3,
+      "name": "건축설비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건축설비산업기사",
+          "건축설비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 413.2,
+      "name": "건축일반시공",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:건축일반시공산업기사",
+          "건축일반시공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 439.5,
+      "name": "공간정보융합",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:공간정보융합산업기사",
+          "공간정보융합산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 463.9,
+      "name": "공공조달관리사",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:전문사무:공공조달관리사",
+          "공공조달관리사",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 488.5,
+      "name": "공조냉동기계",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:공조냉동기계기사",
+          "공조냉동기계기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 488.5,
+      "name": "공조냉동기계",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:공조냉동기계산업기사",
+          "공조냉동기계산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 513.3,
+      "name": "광학",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:광학기사",
+          "광학기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 537.1,
+      "name": "광학기기",
+      "기사": "♤",
+      "산업기사_서비스": "미시행",
+      "column": "산업기사_서비스",
+      "rounds_raw": "미시행",
+      "candidate_matches": [
+        [
+          "NT:산업기사:광학기기산업기사",
+          "광학기기산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 560.4,
+      "name": "교통",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:교통기사",
+          "교통기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 560.4,
+      "name": "교통",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:교통산업기사",
+          "교통산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 586.6,
+      "name": "국제의료관광코디네이터",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:전문사무:국제의료관광코디네이터",
+          "국제의료관광코디네이터",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 611.9,
+      "name": "궤도장비정비",
+      "기사": "3",
+      "산업기사_서비스": "미시행",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:궤도장비정비기사",
+          "궤도장비정비기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 611.9,
+      "name": "궤도장비정비",
+      "기사": "3",
+      "산업기사_서비스": "미시행",
+      "column": "산업기사_서비스",
+      "rounds_raw": "미시행",
+      "candidate_matches": [
+        [
+          "NT:산업기사:궤도장비정비산업기사",
+          "궤도장비정비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 635.1,
+      "name": "귀금속가공",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:귀금속가공산업기사",
+          "귀금속가공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 659.9,
+      "name": "그린전동자동차",
+      "기사": "2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:그린전동자동차기사",
+          "그린전동자동차기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 684.7,
+      "name": "금속재료",
+      "기사": "2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:금속재료기사",
+          "금속재료기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 684.7,
+      "name": "금속재료",
+      "기사": "2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:금속재료산업기사",
+          "금속재료산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 709.5,
+      "name": "기계설계",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:기계설계산업기사",
+          "기계설계산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "left",
+      "anchor_y": 731.9,
+      "name": "기계조립",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:기계조립산업기사",
+          "기계조립산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 178.8,
+      "name": "기상기후",
+      "기사": "1·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:기상기사",
+          "기상기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 201.0,
+      "name": "기상감정",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:기상감정기사",
+          "기상감정기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 223.1,
+      "name": "농업기계",
+      "기사": "2",
+      "산업기사_서비스": "2·3",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:농업기계기사",
+          "농업기계기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 223.1,
+      "name": "농업기계",
+      "기사": "2",
+      "산업기사_서비스": "2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:농업기계산업기사",
+          "농업기계산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 245.7,
+      "name": "농작업안전보건",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:농작업안전보건기사",
+          "농작업안전보건기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 267.5,
+      "name": "누설비파괴검사",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:누설비파괴검사기사",
+          "누설비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 287.3,
+      "name": "대기환경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:대기환경기사",
+          "대기환경기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 287.3,
+      "name": "대기환경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:대기환경산업기사",
+          "대기환경산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 306.7,
+      "name": "도시계획",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:도시계획기사",
+          "도시계획기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 330.0,
+      "name": "디지털인쇄",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:디지털인쇄산업기사",
+          "디지털인쇄산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 357.7,
+      "name": "로봇기구개발",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:로봇기구개발기사",
+          "로봇기구개발기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 385.3,
+      "name": "로봇소프트웨어개발",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:로봇소프트웨어개발기사",
+          "로봇소프트웨어개발기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 412.9,
+      "name": "로봇하드웨어개발",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:로봇하드웨어개발기사",
+          "로봇하드웨어개발기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 439.5,
+      "name": "멀티미디어콘텐츠제작전문가",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:전문사무:멀티미디어콘텐츠제작전문가",
+          "멀티미디어콘텐츠제작전문가",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 464.2,
+      "name": "바이오화학제품제조",
+      "기사": "1·2",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "1·2",
+      "candidate_matches": [
+        [
+          "NT:기사:바이오화학제품제조기사",
+          "바이오화학제품제조기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 464.2,
+      "name": "바이오화학제품제조",
+      "기사": "1·2",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:바이오화학제품제조산업기사",
+          "바이오화학제품제조산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 489.0,
+      "name": "반도체커스텀레이아웃",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:반도체커스텀레이아웃산업기사",
+          "반도체커스텀레이아웃산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 513.9,
+      "name": "방사선비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:방사선비파괴검사기사",
+          "방사선비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 513.9,
+      "name": "방사선비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:방사선비파괴검사산업기사",
+          "방사선비파괴검사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 537.4,
+      "name": "방수",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:방수산업기사",
+          "방수산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 560.9,
+      "name": "방재",
+      "기사": "2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:방재기사",
+          "방재기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 587.1,
+      "name": "배관",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:배관산업기사",
+          "배관산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 612.0,
+      "name": "버섯",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:버섯산업기사",
+          "버섯산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 635.7,
+      "name": "보석감정",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:보석감정산업기사",
+          "보석감정산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 660.4,
+      "name": "보석디자인",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:보석디자인산업기사",
+          "보석디자인산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 685.2,
+      "name": "복어조리",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:복어조리산업기사",
+          "복어조리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 710.1,
+      "name": "사무자동화",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:사무자동화산업기사",
+          "사무자동화산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 732.1,
+      "name": "사출금형",
+      "기사": "2",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:사출금형기사",
+          "사출금형기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 18,
+      "side": "right",
+      "anchor_y": 732.1,
+      "name": "사출금형",
+      "기사": "2",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:사출금형산업기사",
+          "사출금형산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 126.6,
+      "name": "사회조사분석사1급",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "QN:T:9520",
+          "사회조사분석사1급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 151.5,
+      "name": "사회조사분석사2급",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "QN:T:9521",
+          "사회조사분석사2급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 173.5,
+      "name": "산림",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:산림기사",
+          "산림기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 173.5,
+      "name": "산림",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:산림산업기사",
+          "산림산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 195.3,
+      "name": "산림종묘",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:임업종묘기사",
+          "임업종묘기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 217.8,
+      "name": "산업안전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:산업안전기사",
+          "산업안전기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 217.8,
+      "name": "산업안전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:산업안전산업기사",
+          "산업안전산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 237.3,
+      "name": "산업위생관리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:산업위생관리기사",
+          "산업위생관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 237.3,
+      "name": "산업위생관리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:산업위생관리산업기사",
+          "산업위생관리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 256.5,
+      "name": "생물분류(동물)",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:생물분류기사(동물)",
+          "생물분류기사(동물)",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 280.1,
+      "name": "생물분류(식물)",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:생물분류기사(식물)",
+          "생물분류기사(식물)",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 307.9,
+      "name": "설비보전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:설비보전기사",
+          "설비보전기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 307.9,
+      "name": "설비보전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:설비보전산업기사",
+          "설비보전산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 335.5,
+      "name": "섬유",
+      "기사": "2",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:섬유기사",
+          "섬유기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 335.5,
+      "name": "섬유",
+      "기사": "2",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:섬유산업기사",
+          "섬유산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 362.9,
+      "name": "섬유디자인",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:섬유디자인산업기사",
+          "섬유디자인산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 387.8,
+      "name": "소방설비(기계분야)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:소방설비기사(기계분야)",
+          "소방설비기사(기계분야)",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 387.8,
+      "name": "소방설비(기계분야)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:소방설비산업기사(기계분야)",
+          "소방설비산업기사(기계분야)",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 410.1,
+      "name": "소방설비(전기분야)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:소방설비기사(전기분야)",
+          "소방설비기사(전기분야)",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 410.1,
+      "name": "소방설비(전기분야)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:소방설비산업기사(전기분야)",
+          "소방설비산업기사(전기분야)",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 433.9,
+      "name": "소비자전문상담사1급",
+      "기사": "♤",
+      "산업기사_서비스": "미시행",
+      "column": "산업기사_서비스",
+      "rounds_raw": "미시행",
+      "candidate_matches": [
+        [
+          "QN:T:9537",
+          "소비자전문상담사1급",
+          ""
+        ]
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 458.5,
+      "name": "소비자전문상담사2급",
+      "기사": "♤",
+      "산업기사_서비스": "1·2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2",
+      "candidate_matches": [
+        [
+          "QN:T:9538",
+          "소비자전문상담사2급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 482.0,
+      "name": "소음진동",
+      "기사": "2·3",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:소음진동기사",
+          "소음진동기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 482.0,
+      "name": "소음진동",
+      "기사": "2·3",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:소음진동산업기사",
+          "소음진동산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 505.5,
+      "name": "수산양식",
+      "기사": "1·3",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:수산양식기사",
+          "수산양식기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 505.5,
+      "name": "수산양식",
+      "기사": "1·3",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:수산양식산업기사",
+          "수산양식산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 531.8,
+      "name": "수산제조",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:수산제조기사",
+          "수산제조기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 556.8,
+      "name": "수질환경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:수질환경기사",
+          "수질환경기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 556.8,
+      "name": "수질환경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:수질환경산업기사",
+          "수질환경산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 580.3,
+      "name": "스마트공장",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "QN:T:9772",
+          "스마트공장산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 610.5,
+      "name": "스포츠경영관리사",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:전문사무:스포츠경영관리사",
+          "스포츠경영관리사",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 640.9,
+      "name": "승강기",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:승강기기사",
+          "승강기기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 640.9,
+      "name": "승강기",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:승강기산업기사",
+          "승강기산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 665.7,
+      "name": "시각디자인",
+      "기사": "2",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:시각디자인기사",
+          "시각디자인기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 665.7,
+      "name": "시각디자인",
+      "기사": "2",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:시각디자인산업기사",
+          "시각디자인산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 687.8,
+      "name": "시설원예",
+      "기사": "1",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:기사:시설원예기사",
+          "시설원예기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 707.3,
+      "name": "식물보호",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:식물보호기사",
+          "식물보호기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 707.3,
+      "name": "식물보호",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:식물보호산업기사",
+          "식물보호산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "left",
+      "anchor_y": 726.7,
+      "name": "식육가공",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:식육가공기사",
+          "식육가공기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 126.3,
+      "name": "식품",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:식품산업기사",
+          "식품산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 151.2,
+      "name": "식품안전",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:식품안전기사",
+          "식품안전기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 173.3,
+      "name": "신발",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:신발산업기사",
+          "신발산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 195.3,
+      "name": "신재생에너지발전설비(태양광)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:신재생에너지발전설비기사(태양광)",
+          "신재생에너지발전설비기사(태양광)",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 195.3,
+      "name": "신재생에너지발전설비(태양광)",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:신재생에너지발전설비산업기사(태양광)",
+          "신재생에너지발전설비산업기사(태양광)",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 217.5,
+      "name": "실내건축",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:실내건축기사",
+          "실내건축기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 217.5,
+      "name": "실내건축",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:실내건축산업기사",
+          "실내건축산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 237.0,
+      "name": "양식조리",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:양식조리산업기사",
+          "양식조리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 256.5,
+      "name": "어로",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:어로산업기사",
+          "어로산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 279.9,
+      "name": "어업생산관리",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:어업생산관리기사",
+          "어업생산관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 307.5,
+      "name": "에너지관리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:에너지관리기사",
+          "에너지관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 307.5,
+      "name": "에너지관리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:에너지관리산업기사",
+          "에너지관리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 335.1,
+      "name": "온실가스관리",
+      "기사": "2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:온실가스관리기사",
+          "온실가스관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 362.7,
+      "name": "와전류비파괴검사",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:와전류비파괴검사기사",
+          "와전류비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 387.6,
+      "name": "용접",
+      "기사": "1·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:용접기사",
+          "용접기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 387.6,
+      "name": "용접",
+      "기사": "1·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:용접산업기사",
+          "용접산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 410.4,
+      "name": "위험물",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:위험물산업기사",
+          "위험물산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 433.5,
+      "name": "유기농업",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:유기농업기사",
+          "유기농업기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 433.5,
+      "name": "유기농업",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:유기농업산업기사",
+          "유기농업산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 458.3,
+      "name": "응용지질",
+      "기사": "1·2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2",
+      "candidate_matches": [
+        [
+          "NT:기사:응용지질기사",
+          "응용지질기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 482.1,
+      "name": "의공",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:의공기사",
+          "의공기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 482.1,
+      "name": "의공",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:의공산업기사",
+          "의공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 505.3,
+      "name": "의류",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:의류기사",
+          "의류기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 531.6,
+      "name": "이러닝운영관리사",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:전문사무:이러닝운영관리사",
+          "이러닝운영관리사",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 556.8,
+      "name": "인간공학",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:인간공학기사",
+          "인간공학기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 580.1,
+      "name": "인쇄설계",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:인쇄설계기사",
+          "인쇄설계기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 610.5,
+      "name": "일반기계",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:일반기계기사",
+          "일반기계기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 640.7,
+      "name": "일식조리",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:일식조리산업기사",
+          "일식조리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 665.6,
+      "name": "임베디드",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:임베디드기사",
+          "임베디드기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 687.6,
+      "name": "임산가공",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:임산가공기사",
+          "임산가공기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 707.4,
+      "name": "임상심리사1급",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "QN:T:9539",
+          "임상심리사1급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 19,
+      "side": "right",
+      "anchor_y": 726.8,
+      "name": "임상심리사2급",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "QN:T:9540",
+          "임상심리사2급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 135.3,
+      "name": "자기비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:자기비파괴검사기사",
+          "자기비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 135.3,
+      "name": "자기비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:자기비파괴검사산업기사",
+          "자기비파괴검사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 157.1,
+      "name": "자동차정비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:자동차정비기사",
+          "자동차정비기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 157.1,
+      "name": "자동차정비",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:자동차정비산업기사",
+          "자동차정비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 179.5,
+      "name": "자동화설비",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:자동화설비산업기사",
+          "자동화설비산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 201.4,
+      "name": "자연생태복원",
+      "기사": "1·2·3",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:자연생태복원기사",
+          "자연생태복원기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 201.4,
+      "name": "자연생태복원",
+      "기사": "1·2·3",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:자연생태복원산업기사",
+          "자연생태복원산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 223.6,
+      "name": "잠수",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:잠수산업기사",
+          "잠수산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 244.7,
+      "name": "전기",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:전기기사",
+          "전기기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 244.7,
+      "name": "전기",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:전기산업기사",
+          "전기산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 265.8,
+      "name": "전기공사",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:전기공사기사",
+          "전기공사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 265.8,
+      "name": "전기공사",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:전기공사산업기사",
+          "전기공사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 289.3,
+      "name": "전기철도",
+      "기사": "3",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:전기철도기사",
+          "전기철도기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 289.3,
+      "name": "전기철도",
+      "기사": "3",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:전기철도산업기사",
+          "전기철도산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 316.9,
+      "name": "전자",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:전자기사",
+          "전자기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 316.9,
+      "name": "전자",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:전자산업기사",
+          "전자산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 344.9,
+      "name": "정밀측정",
+      "기사": "♤",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:정밀측정산업기사",
+          "정밀측정산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 372.5,
+      "name": "정밀화학",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:정밀화학기사",
+          "정밀화학기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 397.5,
+      "name": "정보처리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:정보처리기사",
+          "정보처리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 397.5,
+      "name": "정보처리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:정보처리산업기사",
+          "정보처리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 420.0,
+      "name": "제과",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:제과산업기사",
+          "제과산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 443.5,
+      "name": "제빵",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:제빵산업기사",
+          "제빵산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 468.4,
+      "name": "제품디자인",
+      "기사": "2",
+      "산업기사_서비스": "미시행",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:제품디자인기사",
+          "제품디자인기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 468.4,
+      "name": "제품디자인",
+      "기사": "2",
+      "산업기사_서비스": "미시행",
+      "column": "산업기사_서비스",
+      "rounds_raw": "미시행",
+      "candidate_matches": [
+        [
+          "NT:산업기사:제품디자인산업기사",
+          "제품디자인산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 491.6,
+      "name": "조경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:조경기사",
+          "조경기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 491.6,
+      "name": "조경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:조경산업기사",
+          "조경산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 515.2,
+      "name": "조선",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:조선산업기사",
+          "조선산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 541.3,
+      "name": "조선선체",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:조선선체기사",
+          "조선선체기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 567.4,
+      "name": "조선의장",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:조선의장기사",
+          "조선의장기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 592.4,
+      "name": "종자",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:종자기사",
+          "종자기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 592.4,
+      "name": "종자",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:종자산업기사",
+          "종자산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 617.2,
+      "name": "주조",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:주조산업기사",
+          "주조산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 642.0,
+      "name": "중식조리",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:중식조리산업기사",
+          "중식조리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 666.8,
+      "name": "지적",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:지적기사",
+          "지적기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 666.8,
+      "name": "지적",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:지적산업기사",
+          "지적산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 690.9,
+      "name": "직업상담사1급",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "QN:T:9510",
+          "직업상담사1급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 714.4,
+      "name": "직업상담사2급",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "QN:T:9511",
+          "직업상담사2급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 736.5,
+      "name": "철도신호",
+      "기사": "2·3",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:철도신호기사",
+          "철도신호기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "left",
+      "anchor_y": 736.5,
+      "name": "철도신호",
+      "기사": "2·3",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:철도신호산업기사",
+          "철도신호산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 135.3,
+      "name": "철도운송",
+      "기사": "♤",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:철도운송산업기사",
+          "철도운송산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 157.4,
+      "name": "철도차량",
+      "기사": "2",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:철도차량기사",
+          "철도차량기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 157.4,
+      "name": "철도차량",
+      "기사": "2",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:철도차량산업기사",
+          "철도차량산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 179.5,
+      "name": "철도토목",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:철도토목기사",
+          "철도토목기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 201.6,
+      "name": "초음파비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:초음파비파괴검사기사",
+          "초음파비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 201.6,
+      "name": "초음파비파괴검사",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:초음파비파괴검사산업기사",
+          "초음파비파괴검사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 223.8,
+      "name": "축산",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:축산기사",
+          "축산기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 223.8,
+      "name": "축산",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:축산산업기사",
+          "축산산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 244.9,
+      "name": "측량및지형공간정보",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:측량및지형공간정보기사",
+          "측량및지형공간정보기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 244.9,
+      "name": "측량및지형공간정보",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:측량및지형공간정보산업기사",
+          "측량및지형공간정보산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 265.8,
+      "name": "침투비파괴검사",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:침투비파괴검사기사",
+          "침투비파괴검사기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 265.8,
+      "name": "침투비파괴검사",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:침투비파괴검사산업기사",
+          "침투비파괴검사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 289.5,
+      "name": "컨벤션기획사1급",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "QN:T:9535",
+          "컨벤션기획사1급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 317.2,
+      "name": "컨벤션기획사2급",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "QN:T:9536",
+          "컨벤션기획사2급",
+          ""
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 344.8,
+      "name": "컬러리스트",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:컬러리스트기사",
+          "컬러리스트기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 344.8,
+      "name": "컬러리스트",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:컬러리스트산업기사",
+          "컬러리스트산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 372.5,
+      "name": "컴퓨터시스템",
+      "기사": "1·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:컴퓨터시스템기사",
+          "컴퓨터시스템기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 397.5,
+      "name": "컴퓨터응용가공",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:컴퓨터응용가공산업기사",
+          "컴퓨터응용가공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 420.0,
+      "name": "콘크리트",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:콘크리트기사",
+          "콘크리트기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 420.0,
+      "name": "콘크리트",
+      "기사": "1·2·3",
+      "산업기사_서비스": "2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:콘크리트산업기사",
+          "콘크리트산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 443.5,
+      "name": "텔레마케팅관리사",
+      "기사": "♤",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:전문사무:텔레마케팅관리사",
+          "텔레마케팅관리사",
+          "전문사무"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 468.1,
+      "name": "토목",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:토목기사",
+          "토목기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 468.1,
+      "name": "토목",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:토목산업기사",
+          "토목산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 491.6,
+      "name": "토양환경",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:토양환경기사",
+          "토양환경기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 515.4,
+      "name": "판금제관",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:판금제관산업기사",
+          "판금제관산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 541.3,
+      "name": "패션디자인",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:패션디자인산업기사",
+          "패션디자인산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 567.6,
+      "name": "패션머천다이징",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:패션머천다이징산업기사",
+          "패션머천다이징산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 592.4,
+      "name": "폐기물처리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:폐기물처리기사",
+          "폐기물처리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 592.4,
+      "name": "폐기물처리",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:폐기물처리산업기사",
+          "폐기물처리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 617.4,
+      "name": "포장",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:포장기사",
+          "포장기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 642.3,
+      "name": "표면처리",
+      "기사": "♤",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:표면처리산업기사",
+          "표면처리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 666.8,
+      "name": "품질경영",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:품질경영기사",
+          "품질경영기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 666.8,
+      "name": "품질경영",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:품질경영산업기사",
+          "품질경영산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 690.9,
+      "name": "프레스금형",
+      "기사": "미시행",
+      "산업기사_서비스": "3",
+      "column": "기사",
+      "rounds_raw": "미시행",
+      "candidate_matches": [
+        [
+          "NT:기사:프레스금형기사",
+          "프레스금형기사",
+          "기사"
+        ]
+      ],
+      "status": "no_regular_date"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 690.9,
+      "name": "프레스금형",
+      "기사": "미시행",
+      "산업기사_서비스": "3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:프레스금형산업기사",
+          "프레스금형산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 714.6,
+      "name": "피아노조율",
+      "기사": "♤",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:피아노조율산업기사",
+          "피아노조율산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 20,
+      "side": "right",
+      "anchor_y": 736.8,
+      "name": "한식조리",
+      "기사": "♤",
+      "산업기사_서비스": "1·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:한식조리산업기사",
+          "한식조리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 135.3,
+      "name": "항공",
+      "기사": "3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:항공기사",
+          "항공기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 135.3,
+      "name": "항공",
+      "기사": "3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:항공산업기사",
+          "항공산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 157.7,
+      "name": "항로표지",
+      "기사": "1",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:기사:항로표지기사",
+          "항로표지기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 157.7,
+      "name": "항로표지",
+      "기사": "1",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:항로표지산업기사",
+          "항로표지산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 179.5,
+      "name": "해양공학",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:해양공학기사",
+          "해양공학기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 201.6,
+      "name": "해양자원개발",
+      "기사": "2",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:기사:해양자원개발기사",
+          "해양자원개발기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 224.1,
+      "name": "해양조사",
+      "기사": "♤",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:해양조사산업기사",
+          "해양조사산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 243.0,
+      "name": "해양환경",
+      "기사": "2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:해양환경기사",
+          "해양환경기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "left",
+      "anchor_y": 262.7,
+      "name": "화공",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:화공기사",
+          "화공기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 135.5,
+      "name": "화약류관리",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1·3",
+      "candidate_matches": [
+        [
+          "NT:기사:화약류관리기사",
+          "화약류관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 135.5,
+      "name": "화약류관리",
+      "기사": "1·3",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:화약류관리산업기사",
+          "화약류관리산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 157.7,
+      "name": "화약류제조",
+      "기사": "1",
+      "산업기사_서비스": "1",
+      "column": "기사",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:기사:화약류제조기사",
+          "화약류제조기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 157.7,
+      "name": "화약류제조",
+      "기사": "1",
+      "산업기사_서비스": "1",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1",
+      "candidate_matches": [
+        [
+          "NT:산업기사:화약류제조산업기사",
+          "화약류제조산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 179.5,
+      "name": "화재감식평가",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:화재감식평가기사",
+          "화재감식평가기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 179.5,
+      "name": "화재감식평가",
+      "기사": "1·2·3",
+      "산업기사_서비스": "1·2·3",
+      "column": "산업기사_서비스",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:산업기사:화재감식평가산업기사",
+          "화재감식평가산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 201.6,
+      "name": "화학분석",
+      "기사": "1·2·3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "1·2·3",
+      "candidate_matches": [
+        [
+          "NT:기사:화학분석기사",
+          "화학분석기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 224.1,
+      "name": "화훼장식",
+      "기사": "3",
+      "산업기사_서비스": "2",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:화훼장식기사",
+          "화훼장식기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 224.1,
+      "name": "화훼장식",
+      "기사": "3",
+      "산업기사_서비스": "2",
+      "column": "산업기사_서비스",
+      "rounds_raw": "2",
+      "candidate_matches": [
+        [
+          "NT:산업기사:화훼장식산업기사",
+          "화훼장식산업기사",
+          "산업기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 21,
+      "side": "right",
+      "anchor_y": 243.3,
+      "name": "환경위해관리",
+      "기사": "3",
+      "산업기사_서비스": "♤",
+      "column": "기사",
+      "rounds_raw": "3",
+      "candidate_matches": [
+        [
+          "NT:기사:환경위해관리기사",
+          "환경위해관리기사",
+          "기사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "가스",
+      "rounds_raw": "141",
+      "anchor_y": 164.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:가스기술사",
+          "가스기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건설기계",
+      "rounds_raw": "141·143",
+      "anchor_y": 184.2,
+      "candidate_matches": [
+        [
+          "NT:기술사:건설기계기술사",
+          "건설기계기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건설안전",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 203.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:건설안전기술사",
+          "건설안전기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건축구조",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 223.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:건축구조기술사",
+          "건축구조기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건축기계설비",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 242.5,
+      "candidate_matches": [
+        [
+          "NT:기술사:건축기계설비기술사",
+          "건축기계설비기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건축시공",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 262.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:건축시공기술사",
+          "건축시공기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건축전기설비",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 281.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:건축전기설비기술사",
+          "건축전기설비기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "건축품질시험",
+      "rounds_raw": "141",
+      "anchor_y": 301.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:건축품질시험기술사",
+          "건축품질시험기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "공장관리",
+      "rounds_raw": "142",
+      "anchor_y": 326.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:공장관리기술사",
+          "공장관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "공조냉동기계",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 352.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:공조냉동기계기술사",
+          "공조냉동기계기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "교통",
+      "rounds_raw": "141·143",
+      "anchor_y": 371.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:교통기술사",
+          "교통기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "금속가공",
+      "rounds_raw": "141",
+      "anchor_y": 391.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:금속가공기술사",
+          "금속가공기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "금속재료",
+      "rounds_raw": "141",
+      "anchor_y": 411.6,
+      "candidate_matches": [
+        [
+          "NT:기술사:금속재료기술사",
+          "금속재료기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "금속제련",
+      "rounds_raw": "142",
+      "anchor_y": 431.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:금속제련기술사",
+          "금속제련기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "금형",
+      "rounds_raw": "141·142",
+      "anchor_y": 451.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:금형기술사",
+          "금형기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "기계",
+      "rounds_raw": "142",
+      "anchor_y": 471.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:기계기술사",
+          "기계기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "기계안전",
+      "rounds_raw": "141·142",
+      "anchor_y": 491.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:기계안전기술사",
+          "기계안전기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "기상예보",
+      "rounds_raw": "142",
+      "anchor_y": 511.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:기상예보기술사",
+          "기상예보기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "농어업토목",
+      "rounds_raw": "141·142",
+      "anchor_y": 530.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:농어업토목기술사",
+          "농어업토목기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "농화학",
+      "rounds_raw": "143",
+      "anchor_y": 550.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:농화학기술사",
+          "농화학기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "대기관리",
+      "rounds_raw": "141",
+      "anchor_y": 570.6,
+      "candidate_matches": [
+        [
+          "NT:기술사:대기관리기술사",
+          "대기관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "도로및공항",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 590.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:도로및공항기술사",
+          "도로및공항기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "도시계획",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 612.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:도시계획기술사",
+          "도시계획기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "발송배전",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 640.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:발송배전기술사",
+          "발송배전기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "비파괴검사",
+      "rounds_raw": "141",
+      "anchor_y": 668.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:비파괴검사기술사",
+          "비파괴검사기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "산림",
+      "rounds_raw": "141·143",
+      "anchor_y": 690.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:산림기술사",
+          "산림기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "산업계측제어",
+      "rounds_raw": "142",
+      "anchor_y": 714.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:산업계측제어기술사",
+          "산업계측제어기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "산업기계설비",
+      "rounds_raw": "141",
+      "anchor_y": 735.6,
+      "candidate_matches": [
+        [
+          "NT:기술사:산업기계설비기술사",
+          "산업기계설비기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "left",
+      "grade": "기술사",
+      "name": "차량",
+      "rounds_raw": "141·143",
+      "anchor_y": 755.2,
+      "candidate_matches": [
+        [
+          "NT:기술사:차량기술사",
+          "차량기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "산업위생관리",
+      "rounds_raw": "141·143",
+      "anchor_y": 164.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:산업위생관리기술사",
+          "산업위생관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "상하수도",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 184.2,
+      "candidate_matches": [
+        [
+          "NT:기술사:상하수도기술사",
+          "상하수도기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "섬유",
+      "rounds_raw": "142",
+      "anchor_y": 203.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:섬유기술사",
+          "섬유기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "세라믹",
+      "rounds_raw": "142",
+      "anchor_y": 223.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:세라믹기술사",
+          "세라믹기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "소방",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 242.5,
+      "candidate_matches": [
+        [
+          "NT:기술사:소방기술사",
+          "소방기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "소음진동",
+      "rounds_raw": "143",
+      "anchor_y": 262.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:소음진동기술사",
+          "소음진동기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "수산양식",
+      "rounds_raw": "141",
+      "anchor_y": 281.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:수산양식기술사",
+          "수산양식기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "수산제조",
+      "rounds_raw": "142",
+      "anchor_y": 301.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:수산제조기술사",
+          "수산제조기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "수자원개발",
+      "rounds_raw": "141·143",
+      "anchor_y": 326.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:수자원개발기술사",
+          "수자원개발기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "수질관리",
+      "rounds_raw": "141·143",
+      "anchor_y": 352.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:수질관리기술사",
+          "수질관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "시설원예",
+      "rounds_raw": "142",
+      "anchor_y": 371.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:시설원예기술사",
+          "시설원예기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "식품",
+      "rounds_raw": "141·143",
+      "anchor_y": 392.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:식품기술사",
+          "식품기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "어업",
+      "rounds_raw": "141",
+      "anchor_y": 411.6,
+      "candidate_matches": [
+        [
+          "NT:기술사:어업기술사",
+          "어업기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "용접",
+      "rounds_raw": "141·143",
+      "anchor_y": 431.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:용접기술사",
+          "용접기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "의류",
+      "rounds_raw": "142",
+      "anchor_y": 451.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:의류기술사",
+          "의류기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "인간공학",
+      "rounds_raw": "142",
+      "anchor_y": 471.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:인간공학기술사",
+          "인간공학기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "자연환경관리",
+      "rounds_raw": "142·143",
+      "anchor_y": 491.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:자연환경관리기술사",
+          "자연환경관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "전기안전",
+      "rounds_raw": "141·143",
+      "anchor_y": 511.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:전기안전기술사",
+          "전기안전기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "전기응용",
+      "rounds_raw": "141·143",
+      "anchor_y": 530.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:전기응용기술사",
+          "전기응용기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "전기철도",
+      "rounds_raw": "142·143",
+      "anchor_y": 550.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:전기철도기술사",
+          "전기철도기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "전자응용",
+      "rounds_raw": "141",
+      "anchor_y": 570.6,
+      "candidate_matches": [
+        [
+          "NT:기술사:전자응용기술사",
+          "전자응용기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "정보관리",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 590.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:정보관리기술사",
+          "정보관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "제품디자인",
+      "rounds_raw": "142",
+      "anchor_y": 612.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:제품디자인기술사",
+          "제품디자인기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "조경",
+      "rounds_raw": "141·142",
+      "anchor_y": 640.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:조경기술사",
+          "조경기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "조선",
+      "rounds_raw": "142",
+      "anchor_y": 668.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:조선기술사",
+          "조선기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "종자",
+      "rounds_raw": "141",
+      "anchor_y": 690.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:종자기술사",
+          "종자기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "지적",
+      "rounds_raw": "141·143",
+      "anchor_y": 713.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:지적기술사",
+          "지적기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "지질및지반",
+      "rounds_raw": "141·143",
+      "anchor_y": 735.1,
+      "candidate_matches": [
+        [
+          "NT:기술사:지질및지반기술사",
+          "지질및지반기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 16,
+      "side": "right",
+      "grade": "기술사",
+      "name": "폐기물처리",
+      "rounds_raw": "143",
+      "anchor_y": 755.2,
+      "candidate_matches": [
+        [
+          "NT:기술사:폐기물처리기술사",
+          "폐기물처리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "철도",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 104.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:철도기술사",
+          "철도기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "철도신호",
+      "rounds_raw": "141·143",
+      "anchor_y": 129.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:철도신호기술사",
+          "철도신호기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "철도차량",
+      "rounds_raw": "142·143",
+      "anchor_y": 155.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:철도차량기술사",
+          "철도차량기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "축산",
+      "rounds_raw": "141",
+      "anchor_y": 180.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:축산기술사",
+          "축산기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "측량및지형공간정보",
+      "rounds_raw": "141·143",
+      "anchor_y": 202.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:측량및지형공간정보기술사",
+          "측량및지형공간정보기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "컴퓨터시스템응용",
+      "rounds_raw": "141·143",
+      "anchor_y": 231.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:컴퓨터시스템응용기술사",
+          "컴퓨터시스템응용기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "토목구조",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 256.5,
+      "candidate_matches": [
+        [
+          "NT:기술사:토목구조기술사",
+          "토목구조기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "토목시공",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 275.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:토목시공기술사",
+          "토목시공기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "토목품질시험",
+      "rounds_raw": "141·142",
+      "anchor_y": 295.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:토목품질시험기술사",
+          "토목품질시험기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "토양환경",
+      "rounds_raw": "142",
+      "anchor_y": 314.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:토양환경기술사",
+          "토양환경기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기술사",
+      "name": "토질및기초",
+      "rounds_raw": "141·142·143",
+      "anchor_y": 334.2,
+      "candidate_matches": [
+        [
+          "NT:기술사:토질및기초기술사",
+          "토질및기초기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "포장",
+      "rounds_raw": "141",
+      "anchor_y": 104.4,
+      "candidate_matches": [
+        [
+          "NT:기술사:포장기술사",
+          "포장기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "표면처리",
+      "rounds_raw": "141",
+      "anchor_y": 129.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:표면처리기술사",
+          "표면처리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "품질관리",
+      "rounds_raw": "142·143",
+      "anchor_y": 155.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:품질관리기술사",
+          "품질관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "항공기관",
+      "rounds_raw": "143",
+      "anchor_y": 180.7,
+      "candidate_matches": [
+        [
+          "NT:기술사:항공기관기술사",
+          "항공기관기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "항공기체",
+      "rounds_raw": "143",
+      "anchor_y": 202.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:항공기체기술사",
+          "항공기체기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "항만및해안",
+      "rounds_raw": "141",
+      "anchor_y": 231.0,
+      "candidate_matches": [
+        [
+          "NT:기술사:항만및해안기술사",
+          "항만및해안기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "해양",
+      "rounds_raw": "142",
+      "anchor_y": 256.5,
+      "candidate_matches": [
+        [
+          "NT:기술사:해양기술사",
+          "해양기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "화공",
+      "rounds_raw": "142",
+      "anchor_y": 275.9,
+      "candidate_matches": [
+        [
+          "NT:기술사:화공기술사",
+          "화공기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "화공안전",
+      "rounds_raw": "141·143",
+      "anchor_y": 295.3,
+      "candidate_matches": [
+        [
+          "NT:기술사:화공안전기술사",
+          "화공안전기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기술사",
+      "name": "화약류관리",
+      "rounds_raw": "142",
+      "anchor_y": 314.8,
+      "candidate_matches": [
+        [
+          "NT:기술사:화약류관리기술사",
+          "화약류관리기술사",
+          "기술사"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "가스",
+      "rounds_raw": "81·82",
+      "anchor_y": 430.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:가스기능장",
+          "가스기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "건설기계정비",
+      "rounds_raw": "81·82",
+      "anchor_y": 452.3,
+      "candidate_matches": [
+        [
+          "NT:기능장:건설기계정비기능장",
+          "건설기계정비기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "건축목재시공",
+      "rounds_raw": "81",
+      "anchor_y": 471.7,
+      "candidate_matches": [
+        [
+          "NT:기능장:건축목재시공기능장",
+          "건축목재시공기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "건축일반시공",
+      "rounds_raw": "81",
+      "anchor_y": 491.2,
+      "candidate_matches": [
+        [
+          "NT:기능장:건축일반시공기능장",
+          "건축일반시공기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "귀금속가공",
+      "rounds_raw": "82",
+      "anchor_y": 516.6,
+      "candidate_matches": [
+        [
+          "NT:기능장:귀금속가공기능장",
+          "귀금속가공기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "금속재료",
+      "rounds_raw": "81·82",
+      "anchor_y": 542.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:금속재료기능장",
+          "금속재료기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "금형",
+      "rounds_raw": "81",
+      "anchor_y": 561.5,
+      "candidate_matches": [
+        [
+          "NT:기능장:금형기능장",
+          "금형기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "기계가공",
+      "rounds_raw": "81·82",
+      "anchor_y": 580.9,
+      "candidate_matches": [
+        [
+          "NT:기능장:기계가공기능장",
+          "기계가공기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "미용",
+      "rounds_raw": "81·82",
+      "anchor_y": 603.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:미용장",
+          "미용장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "배관",
+      "rounds_raw": "81·82",
+      "anchor_y": 625.2,
+      "candidate_matches": [
+        [
+          "NT:기능장:배관기능장",
+          "배관기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "산림",
+      "rounds_raw": "82",
+      "anchor_y": 644.7,
+      "candidate_matches": [
+        [
+          "NT:기능장:산림기능장",
+          "산림기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "압연",
+      "rounds_raw": "81·82",
+      "anchor_y": 664.2,
+      "candidate_matches": [
+        [
+          "NT:기능장:압연기능장",
+          "압연기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "에너지관리",
+      "rounds_raw": "81·82",
+      "anchor_y": 683.7,
+      "candidate_matches": [
+        [
+          "NT:기능장:에너지관리기능장",
+          "에너지관리기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "용접",
+      "rounds_raw": "81·82",
+      "anchor_y": 703.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:용접기능장",
+          "용접기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "left",
+      "grade": "기능장",
+      "name": "위험물",
+      "rounds_raw": "81·82",
+      "anchor_y": 722.5,
+      "candidate_matches": [
+        [
+          "NT:기능장:위험물기능장",
+          "위험물기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "이용",
+      "rounds_raw": "81·82",
+      "anchor_y": 430.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:이용장",
+          "이용장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "자동차정비",
+      "rounds_raw": "81·82",
+      "anchor_y": 452.3,
+      "candidate_matches": [
+        [
+          "NT:기능장:자동차정비기능장",
+          "자동차정비기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "잠수",
+      "rounds_raw": "82",
+      "anchor_y": 471.9,
+      "candidate_matches": [
+        [
+          "NT:기능장:잠수기능장",
+          "잠수기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "전기",
+      "rounds_raw": "81·82",
+      "anchor_y": 491.2,
+      "candidate_matches": [
+        [
+          "NT:기능장:전기기능장",
+          "전기기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "전자",
+      "rounds_raw": "81·82",
+      "anchor_y": 516.6,
+      "candidate_matches": [
+        [
+          "NT:기능장:전자기능장",
+          "전자기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "제강",
+      "rounds_raw": "81·82",
+      "anchor_y": 542.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:제강기능장",
+          "제강기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "제과",
+      "rounds_raw": "81·82",
+      "anchor_y": 561.5,
+      "candidate_matches": [
+        [
+          "NT:기능장:제과기능장",
+          "제과기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "제선",
+      "rounds_raw": "81·82",
+      "anchor_y": 580.9,
+      "candidate_matches": [
+        [
+          "NT:기능장:제선기능장",
+          "제선기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "조리",
+      "rounds_raw": "81·82",
+      "anchor_y": 603.1,
+      "candidate_matches": [
+        [
+          "NT:기능장:조리기능장",
+          "조리기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "주조",
+      "rounds_raw": "81·82",
+      "anchor_y": 625.2,
+      "candidate_matches": [
+        [
+          "NT:기능장:주조기능장",
+          "주조기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "철도차량정비",
+      "rounds_raw": "81·82",
+      "anchor_y": 644.7,
+      "candidate_matches": [
+        [
+          "NT:기능장:철도차량정비기능장",
+          "철도차량정비기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "판금제관",
+      "rounds_raw": "81",
+      "anchor_y": 664.3,
+      "candidate_matches": [
+        [
+          "NT:기능장:판금제관기능장",
+          "판금제관기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "표면처리",
+      "rounds_raw": "82",
+      "anchor_y": 683.9,
+      "candidate_matches": [
+        [
+          "NT:기능장:표면처리기능장",
+          "표면처리기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    },
+    {
+      "pdf_page": 17,
+      "side": "right",
+      "grade": "기능장",
+      "name": "한복",
+      "rounds_raw": "82",
+      "anchor_y": 703.6,
+      "candidate_matches": [
+        [
+          "NT:기능장:한복기능장",
+          "한복기능장",
+          "기능장"
+        ]
+      ],
+      "status": "matched"
+    }
+  ]
+}

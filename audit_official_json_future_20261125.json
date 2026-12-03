@@ -1,0 +1,59 @@
+{
+  "checked_at_kst": "2026-11-25",
+  "purpose": "Check whether additional officially published future exam dates are available in machine-readable sources. An empty response is not a forecast about later announcements.",
+  "new_exam_events_imported": 0,
+  "sources": [
+    {
+      "source": "Q-Net integrated exam schedule API",
+      "documentation_url": "https://www.data.go.kr/data/15074408/openapi.do",
+      "api_url_without_key": "https://apis.data.go.kr/B490007/qualExamSchd/getQualExamSchdList",
+      "query_scope": "implYy=2028, all qualification types and codes",
+      "http_status": 200,
+      "result_code": "00",
+      "total_count": 0,
+      "finding": "No 2028 exam dates were returned by the official JSON API. Do not expand the live lookup horizon solely on the assumption of 2028 data."
+    },
+    {
+      "source": "Korea Banking Institute qualification schedule JSON",
+      "schedule_page_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "api_url_without_key": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=qualTestScheduleList",
+      "request_method": "POST",
+      "year_2026_rows": 37,
+      "year_2026_exam_dates_on_or_after_2026_11_25": 0,
+      "year_2027_rows": 0,
+      "finding": "No additional future exam date was present in the returned schedule rows."
+    },
+    {
+      "source": "DataQ qualification schedule public file",
+      "source_url": "https://www.data.go.kr/data/15062838/fileData.do",
+      "source_updated_on": "2026-01-06",
+      "file_rows": 947,
+      "existing_future_db_events_from_source": 1,
+      "existing_future_exam_date": "2026-11-28",
+      "finding": "The remaining published future date from this file is already linked in the database."
+    },
+    {
+      "source": "Korea Hanja Qualification Association exam list",
+      "source_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "latest_exam_round": 126,
+      "latest_exam_date": "2026-11-21",
+      "finding": "The latest listed test had passed; no later exam date was found on this checked page."
+    },
+    {
+      "source": "Korea Institute of Maritime and Fisheries Technology 2026 seaman interview schedule public CSV",
+      "source_url": "https://www.data.go.kr/data/15116999/fileData.do",
+      "local_snapshot": "raw/seaman_2026_interview.csv",
+      "snapshot_sha256": "1909224276fc098ccd07df44be9c237cba882ba92df1d8a9eb2cbf246deae3f6",
+      "file_rows": 16,
+      "exam_dates_on_or_after_2026_11_25": 0,
+      "last_exam_month": "2026-10",
+      "finding": "No future exam date in this CSV."
+    },
+    {
+      "source": "Korea Financial Investment Association schedule",
+      "source_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "verification_status": "inconclusive",
+      "finding": "Direct requests were disconnected by the issuer site; this check did not establish whether further JSON dates were published. Three previously imported November-December 2026 JSON events remain separately documented in audit_kofia_2026_winter.json."
+    }
+  ]
+}

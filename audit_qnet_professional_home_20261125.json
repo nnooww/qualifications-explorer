@@ -1,0 +1,3189 @@
+{
+  "checked_at_kst": "2026-11-25T21:18:41+09:00",
+  "scope": "85 undated national-professional Q-Net mapped IDs from audit_qnet_missing_live_20261125.json",
+  "counts": {
+    "scope": 85,
+    "official_home_exam_stage_still_future": 0,
+    "preliminary_2027_month_only": 24,
+    "exact_future_day_found_and_imported": 0,
+    "individual_ids_without_official_group_check": 0
+  },
+  "sources": [
+    {
+      "group": "가맹거래사",
+      "g_id": "07",
+      "url": "https://www.q-net.or.kr/man001.do?gId=07&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_07.html",
+      "sha256": "d5168b664e8dc4ef593cba28da0fa5731348d337d37cabf6731e89de7ca1223e",
+      "schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.01.26 ~ 2026.01.30",
+          "result": "2026.04.15 ~ 2026.06.13"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.08.12 ~ 2026.10.10"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "감정사",
+      "g_id": "64",
+      "url": "https://www.q-net.or.kr/man001.do?gId=64&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_64.html",
+      "sha256": "f8d09f33b468f558a376a85e3f21efa01c81a83b233c357aa327e319fadd0358",
+      "schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "감정평가사",
+      "g_id": "60",
+      "url": "https://www.q-net.or.kr/man001.do?gId=60&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_60.html",
+      "sha256": "509a04030fa9bf4a4af95ccdbab2725d41806cc37d69bab23c3350b0ac5d2f9e",
+      "schedule_tabs": [
+        {
+          "round_stage": "37회 1차",
+          "exam_start": "2026-04-04",
+          "exam_end": "2026-04-04",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.05.06 ~ 2026.07.08"
+        },
+        {
+          "round_stage": "37회 2차",
+          "exam_start": "2026-07-04",
+          "exam_end": "2026-07-04",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.10.21 ~ 2026.12.19"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "검량사",
+      "g_id": "63",
+      "url": "https://www.q-net.or.kr/man001.do?gId=63&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_63.html",
+      "sha256": "64bb20ba5787ed63c8a749d79d03b36ef7bffd9209a4a558f1d20d466bca91eb",
+      "schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "검수사",
+      "g_id": "62",
+      "url": "https://www.q-net.or.kr/man001.do?gId=62&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_62.html",
+      "sha256": "ab73dc8a775ebac0e4974905c373da4f58385d153e48c580df4d22dc1bcc6f1e",
+      "schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "경매사",
+      "g_id": "46",
+      "url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_46.html",
+      "sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "경비지도사",
+      "g_id": "09",
+      "url": "https://www.q-net.or.kr/man001.do?gId=09&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_09.html",
+      "sha256": "d3275f9c426b5ef8a2388c1cbc6362a298b8ecb65dc113125b0c6a1d1d140db9",
+      "schedule_tabs": [
+        {
+          "round_stage": "28회 1차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        },
+        {
+          "round_stage": "28회 2차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "경영지도사",
+      "g_id": "49",
+      "url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_49.html",
+      "sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "공인중개사",
+      "g_id": "08",
+      "url": "https://www.q-net.or.kr/man001.do?gId=08&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_08.html",
+      "sha256": "fb7e4a44b2e96fb64e4aec7409c254825ad0d1181f293fbb822d31e203654217",
+      "schedule_tabs": [
+        {
+          "round_stage": "37회 1차",
+          "exam_start": "2026-10-31",
+          "exam_end": "2026-10-31",
+          "registration": "2026.08.03 ~ 2026.08.07",
+          "result": "2026.12.02 ~ 2027.01.31"
+        },
+        {
+          "round_stage": "37회 2차",
+          "exam_start": "2026-10-31",
+          "exam_end": "2026-10-31",
+          "registration": "2026.08.03 ~ 2026.08.07",
+          "result": "2026.12.02 ~ 2027.01.31"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "관광통역안내사",
+      "g_id": "37",
+      "url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_37.html",
+      "sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "관세사",
+      "g_id": "24",
+      "url": "https://www.q-net.or.kr/man001.do?gId=24&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_24.html",
+      "sha256": "f684572d1cd5b55fa9de745c0c2ccdf7cf2733314969e9fe405110e57bca5b5c",
+      "schedule_tabs": [
+        {
+          "round_stage": "43회 1차",
+          "exam_start": "2026-03-14",
+          "exam_end": "2026-03-14",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.15 ~ 2026.06.13"
+        },
+        {
+          "round_stage": "43회 2차",
+          "exam_start": "2026-06-13",
+          "exam_end": "2026-06-13",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.10.14 ~ 2026.12.12"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "기술지도사",
+      "g_id": "50",
+      "url": "https://www.q-net.or.kr/man001.do?gId=50&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_50.html",
+      "sha256": "80f30f2811c4a96034b92dde029c1bb74f2d01ff83bc49d25f93bc973e1d697e",
+      "schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "농산물품질관리사",
+      "g_id": "45",
+      "url": "https://www.q-net.or.kr/man001.do?gId=45&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_45.html",
+      "sha256": "4616bb6cf45ef74a62e1d77af8b63687cc4c49a9b82df306b8330f4bc7b8ee8a",
+      "schedule_tabs": [
+        {
+          "round_stage": "23회 1차",
+          "exam_start": "2026-04-04",
+          "exam_end": "2026-04-04",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.06 ~ 2026.07.04"
+        },
+        {
+          "round_stage": "23회 2차",
+          "exam_start": "2026-07-04",
+          "exam_end": "2026-07-04",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.08.12 ~ 2026.10.10"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "국가유산수리기능자",
+      "g_id": "43",
+      "url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_43.html",
+      "sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "visible_2027_notices": [
+        {
+          "title_on_home": "2027년도 국가유산수리기능자 시험일정 사전 안",
+          "official_notice_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402"
+        }
+      ]
+    },
+    {
+      "group": "국가유산수리기술자",
+      "g_id": "42",
+      "url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_42.html",
+      "sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "물류관리사",
+      "g_id": "61",
+      "url": "https://www.q-net.or.kr/man001.do?gId=61&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_61.html",
+      "sha256": "ac42b2e69e412d2e0e24852e28ea09529c0e4431f9be98af922146456ad9f13e",
+      "schedule_tabs": [
+        {
+          "round_stage": "30회 필기",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.26 ~ 2026.10.24"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "박물관 및 미술관 준학예사",
+      "g_id": "35",
+      "url": "https://www.q-net.or.kr/man001.do?gId=35&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_35.html",
+      "sha256": "a1ee4217cacc05e6c6f0410d4f4e5bb4f998f1a9dceeadd0d0937011c0ededec",
+      "schedule_tabs": [
+        {
+          "round_stage": "27회 1차",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-14",
+          "registration": "2026.10.12 ~ 2026.10.16",
+          "result": "2026.12.23 ~ 2027.02.20"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "산업보건지도사",
+      "g_id": "57",
+      "url": "https://www.q-net.or.kr/man001.do?gId=57&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_57.html",
+      "sha256": "82582641f6215c65f01834fdaeec8a24ece81dc547b660c396b5a94230e113e6",
+      "schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "산업안전지도사",
+      "g_id": "56",
+      "url": "https://www.q-net.or.kr/man001.do?gId=56&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_56.html",
+      "sha256": "39105df877966cc0aeb88369d3c5436c7d1eb58e4de150fc948816cfd9cd7132",
+      "schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "세무사",
+      "g_id": "22",
+      "url": "https://www.q-net.or.kr/man001.do?gId=22&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_22.html",
+      "sha256": "d310af1feb5aed3dbc74f7102a42c9e7c32434e696c9512577e89643b3ae89e0",
+      "schedule_tabs": [
+        {
+          "round_stage": "63회 1차",
+          "exam_start": "2026-04-25",
+          "exam_end": "2026-04-25",
+          "registration": "2026.03.23 ~ 2026.03.27",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "63회 2차",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-07-18",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.28 ~ 2026.12.26"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "소방시설관리사",
+      "g_id": "34",
+      "url": "https://www.q-net.or.kr/man001.do?gId=34&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_34.html",
+      "sha256": "a910ec5b4edc3b043efce784248ec652c75554511b308165d9ce5290f346ad2b",
+      "schedule_tabs": [
+        {
+          "round_stage": "26회 1차",
+          "exam_start": "2026-05-02",
+          "exam_end": "2026-05-02",
+          "registration": "2026.03.30 ~ 2026.04.03",
+          "result": "2026.06.04 ~ 2026.08.02"
+        },
+        {
+          "round_stage": "26회 2차",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.09 ~ 2027.02.06"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "소방안전교육사",
+      "g_id": "33",
+      "url": "https://www.q-net.or.kr/man001.do?gId=33&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_33.html",
+      "sha256": "22466eabf06e48bb766d539a414f8c3b218e7b83e4f89b035dda91ebc8572f33",
+      "schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "registration": "2026.06.08 ~ 2026.06.12",
+          "result": "2026.10.14 ~ 2026.12.12"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "registration": "2026.06.08 ~ 2026.06.12",
+          "result": "2026.12.09 ~ 2027.02.06"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "손해평가사",
+      "g_id": "73",
+      "url": "https://www.q-net.or.kr/man001.do?gId=73&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_73.html",
+      "sha256": "b156dfab811770e8724f887307a4033401d232ee020eb2a028ab4830a6a53c76",
+      "schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-09",
+          "registration": "2026.04.06 ~ 2026.04.10",
+          "result": "2026.06.10 ~ 2026.08.08"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-08-29",
+          "exam_end": "2026-08-29",
+          "registration": "2026.07.20 ~ 2026.07.24",
+          "result": "2026.11.18 ~ 2027.01.16"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "수산물품질관리사",
+      "g_id": "72",
+      "url": "https://www.q-net.or.kr/man001.do?gId=72&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_72.html",
+      "sha256": "8006a59d91a72f2984af0c2a52ca3ec9b66df760b0b33698f359ae36b52ea286",
+      "schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-09",
+          "registration": "2026.04.06 ~ 2026.04.10",
+          "result": "2026.06.10 ~ 2026.08.08"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-09-19",
+          "exam_end": "2026-09-19",
+          "registration": "2026.08.10 ~ 2026.08.14",
+          "result": "2026.10.28 ~ 2026.12.26"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "주택관리사보",
+      "g_id": "59",
+      "url": "https://www.q-net.or.kr/man001.do?gId=59&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_59.html",
+      "sha256": "2bc3ab54d68b6fe101f7737d40e9b9780ca723d96e0faa80bdc4539427eb66db",
+      "schedule_tabs": [
+        {
+          "round_stage": "29회 1차",
+          "exam_start": "2026-06-27",
+          "exam_end": "2026-06-27",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.29 ~ 2026.09.26"
+        },
+        {
+          "round_stage": "29회 2차",
+          "exam_start": "2026-09-19",
+          "exam_end": "2026-09-19",
+          "registration": "2026.08.10 ~ 2026.08.14",
+          "result": "2026.12.02 ~ 2027.01.30"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "청소년지도사",
+      "g_id": "66",
+      "url": "https://www.q-net.or.kr/man001.do?gId=66&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_66.html",
+      "sha256": "dbf800f3b716048578c049a08dbbe13848c9f75a9a1e4837da7fd6ad3aed930c",
+      "schedule_tabs": [
+        {
+          "round_stage": "34회 필기",
+          "exam_start": "2026-08-22",
+          "exam_end": "2026-08-22",
+          "registration": "2026.06.29 ~ 2026.07.03",
+          "result": "2026.11.04 ~ 2027.01.02"
+        },
+        {
+          "round_stage": "34회 면접",
+          "exam_start": "2026-12-07",
+          "exam_end": "2026-12-12",
+          "registration": "2026.11.16 ~ 2026.11.20",
+          "result": "2026.12.30 ~ 2027.02.27"
+        }
+      ],
+      "visible_2027_notices": [
+        {
+          "title_on_home": "2027년도 청소년지도사 2급 자격검정 제도 변경",
+          "official_notice_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5265924&BOARD_ID=Q001&gId=66&gSite=L&id=man00402"
+        }
+      ]
+    },
+    {
+      "group": "한국어교육능력검정시험",
+      "g_id": "36",
+      "url": "https://www.q-net.or.kr/man001.do?gId=36&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_36.html",
+      "sha256": "8819fe90964ddafe2cb07081c93697db7644e11f5dc1f26e03c9167b3bc928e5",
+      "schedule_tabs": [
+        {
+          "round_stage": "21회 필기",
+          "exam_start": "2026-08-08",
+          "exam_end": "2026-08-08",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.09.16 ~ 2026.11.14"
+        },
+        {
+          "round_stage": "21회 면접",
+          "exam_start": "2026-11-07",
+          "exam_end": "2026-11-07",
+          "registration": "2026.10.19 ~ 2026.10.23",
+          "result": "2026.11.25 ~ 2027.01.23"
+        }
+      ],
+      "visible_2027_notices": []
+    },
+    {
+      "group": "행정사",
+      "g_id": "31",
+      "url": "https://www.q-net.or.kr/man001.do?gId=31&gSite=L",
+      "raw_path": "raw/qnet_professional_group_homes_20261125/qnet_professional_group_31.html",
+      "sha256": "7abac88a4537fb5c4c6e85fcf750acc28055b2ac446d3e4674418a309761cf10",
+      "schedule_tabs": [
+        {
+          "round_stage": "14회 1차",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.13 ~ 2026.04.17",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "14회 2차",
+          "exam_start": "2026-10-03",
+          "exam_end": "2026-10-03",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ],
+      "visible_2027_notices": []
+    }
+  ],
+  "heritage_preliminary_pdf": {
+    "official_notice_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+    "raw_path": "raw/qnet_2027_heritage_functionary_preliminary_20261125.pdf",
+    "sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80",
+    "first_round_18_trades": [
+      "가공석공",
+      "대목수",
+      "드잡이공",
+      "목조각공",
+      "박제및표본제작공",
+      "번와와공",
+      "석조각공",
+      "세척공",
+      "소목수",
+      "식물보호공",
+      "실측설계사보",
+      "쌓기석공",
+      "온돌공",
+      "제작와공",
+      "조경공",
+      "철물공",
+      "한식미장공",
+      "훈증공"
+    ],
+    "second_round_6_trades": [
+      "도금공",
+      "모사공",
+      "보존처리공",
+      "칠공",
+      "표구공",
+      "화공"
+    ],
+    "manual_image_review": true
+  },
+  "qualifications": [
+    {
+      "id": "NP:가맹거래사",
+      "name": "가맹거래사",
+      "qnet_code": "9503",
+      "qnet_name": "가맹거래사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "가맹거래사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=07&gSite=L",
+      "checked_source_sha256": "d5168b664e8dc4ef593cba28da0fa5731348d337d37cabf6731e89de7ca1223e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.01.26 ~ 2026.01.30",
+          "result": "2026.04.15 ~ 2026.06.13"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.08.12 ~ 2026.10.10"
+        }
+      ]
+    },
+    {
+      "id": "NP:관세사",
+      "name": "관세사",
+      "qnet_code": "9640",
+      "qnet_name": "관세사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관세사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=24&gSite=L",
+      "checked_source_sha256": "f684572d1cd5b55fa9de745c0c2ccdf7cf2733314969e9fe405110e57bca5b5c",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "43회 1차",
+          "exam_start": "2026-03-14",
+          "exam_end": "2026-03-14",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.15 ~ 2026.06.13"
+        },
+        {
+          "round_stage": "43회 2차",
+          "exam_start": "2026-06-13",
+          "exam_end": "2026-06-13",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.10.14 ~ 2026.12.12"
+        }
+      ]
+    },
+    {
+      "id": "NP:감정평가사",
+      "name": "감정평가사",
+      "qnet_code": "9745",
+      "qnet_name": "감정평가사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "감정평가사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=60&gSite=L",
+      "checked_source_sha256": "509a04030fa9bf4a4af95ccdbab2725d41806cc37d69bab23c3350b0ac5d2f9e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "37회 1차",
+          "exam_start": "2026-04-04",
+          "exam_end": "2026-04-04",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.05.06 ~ 2026.07.08"
+        },
+        {
+          "round_stage": "37회 2차",
+          "exam_start": "2026-07-04",
+          "exam_end": "2026-07-04",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.10.21 ~ 2026.12.19"
+        }
+      ]
+    },
+    {
+      "id": "NP:공인중개사",
+      "name": "공인중개사",
+      "qnet_code": "9630",
+      "qnet_name": "공인중개사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "공인중개사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=08&gSite=L",
+      "checked_source_sha256": "fb7e4a44b2e96fb64e4aec7409c254825ad0d1181f293fbb822d31e203654217",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "37회 1차",
+          "exam_start": "2026-10-31",
+          "exam_end": "2026-10-31",
+          "registration": "2026.08.03 ~ 2026.08.07",
+          "result": "2026.12.02 ~ 2027.01.31"
+        },
+        {
+          "round_stage": "37회 2차",
+          "exam_start": "2026-10-31",
+          "exam_end": "2026-10-31",
+          "registration": "2026.08.03 ~ 2026.08.07",
+          "result": "2026.12.02 ~ 2027.01.31"
+        }
+      ]
+    },
+    {
+      "id": "NP:물류관리사",
+      "name": "물류관리사",
+      "qnet_code": "9746",
+      "qnet_name": "물류관리사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "물류관리사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=61&gSite=L",
+      "checked_source_sha256": "ac42b2e69e412d2e0e24852e28ea09529c0e4431f9be98af922146456ad9f13e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "30회 필기",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.26 ~ 2026.10.24"
+        }
+      ]
+    },
+    {
+      "id": "NP:세무사",
+      "name": "세무사",
+      "qnet_code": "9641",
+      "qnet_name": "세무사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "세무사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=22&gSite=L",
+      "checked_source_sha256": "d310af1feb5aed3dbc74f7102a42c9e7c32434e696c9512577e89643b3ae89e0",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "63회 1차",
+          "exam_start": "2026-04-25",
+          "exam_end": "2026-04-25",
+          "registration": "2026.03.23 ~ 2026.03.27",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "63회 2차",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-07-18",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.28 ~ 2026.12.26"
+        }
+      ]
+    },
+    {
+      "id": "NP:농산물품질관리사",
+      "name": "농산물품질관리사",
+      "qnet_code": "9695",
+      "qnet_name": "농산물품질관리사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "농산물품질관리사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=45&gSite=L",
+      "checked_source_sha256": "4616bb6cf45ef74a62e1d77af8b63687cc4c49a9b82df306b8330f4bc7b8ee8a",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "23회 1차",
+          "exam_start": "2026-04-04",
+          "exam_end": "2026-04-04",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.06 ~ 2026.07.04"
+        },
+        {
+          "round_stage": "23회 2차",
+          "exam_start": "2026-07-04",
+          "exam_end": "2026-07-04",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.08.12 ~ 2026.10.10"
+        }
+      ]
+    },
+    {
+      "id": "NP:손해평가사",
+      "name": "손해평가사",
+      "qnet_code": "9763",
+      "qnet_name": "손해평가사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "손해평가사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=73&gSite=L",
+      "checked_source_sha256": "b156dfab811770e8724f887307a4033401d232ee020eb2a028ab4830a6a53c76",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-09",
+          "registration": "2026.04.06 ~ 2026.04.10",
+          "result": "2026.06.10 ~ 2026.08.08"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-08-29",
+          "exam_end": "2026-08-29",
+          "registration": "2026.07.20 ~ 2026.07.24",
+          "result": "2026.11.18 ~ 2027.01.16"
+        }
+      ]
+    },
+    {
+      "id": "NP:소방시설관리사",
+      "name": "소방시설관리사",
+      "qnet_code": "9658",
+      "qnet_name": "소방시설관리사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "소방시설관리사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=34&gSite=L",
+      "checked_source_sha256": "a910ec5b4edc3b043efce784248ec652c75554511b308165d9ce5290f346ad2b",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 1차",
+          "exam_start": "2026-05-02",
+          "exam_end": "2026-05-02",
+          "registration": "2026.03.30 ~ 2026.04.03",
+          "result": "2026.06.04 ~ 2026.08.02"
+        },
+        {
+          "round_stage": "26회 2차",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.09 ~ 2027.02.06"
+        }
+      ]
+    },
+    {
+      "id": "NP:소방안전교육사",
+      "name": "소방안전교육사",
+      "qnet_code": "9657",
+      "qnet_name": "소방안전교육사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "소방안전교육사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=33&gSite=L",
+      "checked_source_sha256": "22466eabf06e48bb766d539a414f8c3b218e7b83e4f89b035dda91ebc8572f33",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "registration": "2026.06.08 ~ 2026.06.12",
+          "result": "2026.10.14 ~ 2026.12.12"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "registration": "2026.06.08 ~ 2026.06.12",
+          "result": "2026.12.09 ~ 2027.02.06"
+        }
+      ]
+    },
+    {
+      "id": "NP:감정사",
+      "name": "감정사",
+      "qnet_code": "9749",
+      "qnet_name": "감정사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "감정사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=64&gSite=L",
+      "checked_source_sha256": "f8d09f33b468f558a376a85e3f21efa01c81a83b233c357aa327e319fadd0358",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ]
+    },
+    {
+      "id": "NP:검량사",
+      "name": "검량사",
+      "qnet_code": "9748",
+      "qnet_name": "검량사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "검량사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=63&gSite=L",
+      "checked_source_sha256": "64bb20ba5787ed63c8a749d79d03b36ef7bffd9209a4a558f1d20d466bca91eb",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ]
+    },
+    {
+      "id": "NP:검수사",
+      "name": "검수사",
+      "qnet_code": "9747",
+      "qnet_name": "검수사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "검수사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=62&gSite=L",
+      "checked_source_sha256": "ab73dc8a775ebac0e4974905c373da4f58385d153e48c580df4d22dc1bcc6f1e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-08-21",
+          "exam_end": "2026-08-21",
+          "registration": "2026.04.20 ~ 2026.04.24",
+          "result": "2026.09.16 ~ 2026.11.14"
+        }
+      ]
+    },
+    {
+      "id": "NP:수산물품질관리사",
+      "name": "수산물품질관리사",
+      "qnet_code": "9762",
+      "qnet_name": "수산물품질관리사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "수산물품질관리사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=72&gSite=L",
+      "checked_source_sha256": "8006a59d91a72f2984af0c2a52ca3ec9b66df760b0b33698f359ae36b52ea286",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "12회 1차",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-09",
+          "registration": "2026.04.06 ~ 2026.04.10",
+          "result": "2026.06.10 ~ 2026.08.08"
+        },
+        {
+          "round_stage": "12회 2차",
+          "exam_start": "2026-09-19",
+          "exam_end": "2026-09-19",
+          "registration": "2026.08.10 ~ 2026.08.14",
+          "result": "2026.10.28 ~ 2026.12.26"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9502",
+      "name": "기계경비지도사",
+      "qnet_code": "9502",
+      "qnet_name": "기계경비지도사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경비지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=09&gSite=L",
+      "checked_source_sha256": "d3275f9c426b5ef8a2388c1cbc6362a298b8ecb65dc113125b0c6a1d1d140db9",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "28회 1차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        },
+        {
+          "round_stage": "28회 2차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9501",
+      "name": "일반경비지도사",
+      "qnet_code": "9501",
+      "qnet_name": "일반경비지도사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경비지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=09&gSite=L",
+      "checked_source_sha256": "d3275f9c426b5ef8a2388c1cbc6362a298b8ecb65dc113125b0c6a1d1d140db9",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "28회 1차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        },
+        {
+          "round_stage": "28회 2차",
+          "exam_start": "2026-11-21",
+          "exam_end": "2026-11-21",
+          "registration": "2026.09.14 ~ 2026.09.18",
+          "result": "2026.12.31 ~ 2027.02.28"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9722",
+      "name": "외국어번역행정사",
+      "qnet_code": "9722",
+      "qnet_name": "외국어번역행정사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "행정사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=31&gSite=L",
+      "checked_source_sha256": "7abac88a4537fb5c4c6e85fcf750acc28055b2ac446d3e4674418a309761cf10",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "14회 1차",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.13 ~ 2026.04.17",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "14회 2차",
+          "exam_start": "2026-10-03",
+          "exam_end": "2026-10-03",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9721",
+      "name": "일반행정사",
+      "qnet_code": "9721",
+      "qnet_name": "일반행정사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "행정사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=31&gSite=L",
+      "checked_source_sha256": "7abac88a4537fb5c4c6e85fcf750acc28055b2ac446d3e4674418a309761cf10",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "14회 1차",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.13 ~ 2026.04.17",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "14회 2차",
+          "exam_start": "2026-10-03",
+          "exam_end": "2026-10-03",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9723",
+      "name": "해사행정사",
+      "qnet_code": "9723",
+      "qnet_name": "해사행정사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "행정사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=31&gSite=L",
+      "checked_source_sha256": "7abac88a4537fb5c4c6e85fcf750acc28055b2ac446d3e4674418a309761cf10",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "14회 1차",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-05-30",
+          "registration": "2026.04.13 ~ 2026.04.17",
+          "result": "2026.07.01 ~ 2026.08.29"
+        },
+        {
+          "round_stage": "14회 2차",
+          "exam_start": "2026-10-03",
+          "exam_end": "2026-10-03",
+          "registration": "2026.07.27 ~ 2026.07.31",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9659",
+      "name": "박물관및미술관준학예사",
+      "qnet_code": "9659",
+      "qnet_name": "박물관및미술관준학예사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "박물관 및 미술관 준학예사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=35&gSite=L",
+      "checked_source_sha256": "a1ee4217cacc05e6c6f0410d4f4e5bb4f998f1a9dceeadd0d0937011c0ededec",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "27회 1차",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-14",
+          "registration": "2026.10.12 ~ 2026.10.16",
+          "result": "2026.12.23 ~ 2027.02.20"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9660",
+      "name": "한국어교육능력검정시험",
+      "qnet_code": "9660",
+      "qnet_name": "한국어교육능력검정시험",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "한국어교육능력검정시험",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=36&gSite=L",
+      "checked_source_sha256": "8819fe90964ddafe2cb07081c93697db7644e11f5dc1f26e03c9167b3bc928e5",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "21회 필기",
+          "exam_start": "2026-08-08",
+          "exam_end": "2026-08-08",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.09.16 ~ 2026.11.14"
+        },
+        {
+          "round_stage": "21회 면접",
+          "exam_start": "2026-11-07",
+          "exam_end": "2026-11-07",
+          "registration": "2026.10.19 ~ 2026.10.23",
+          "result": "2026.11.25 ~ 2027.01.23"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9625",
+      "name": "관광통역안내사(독어)",
+      "qnet_code": "9625",
+      "qnet_name": "관광통역안내사(독어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9627",
+      "name": "관광통역안내사(러시아어)",
+      "qnet_code": "9627",
+      "qnet_name": "관광통역안내사(러시아어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9634",
+      "name": "관광통역안내사(말레이/인도네시아어)",
+      "qnet_code": "9634",
+      "qnet_name": "관광통역안내사(말레이/인도네시아어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9633",
+      "name": "관광통역안내사(베트남어)",
+      "qnet_code": "9633",
+      "qnet_name": "관광통역안내사(베트남어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9624",
+      "name": "관광통역안내사(불어)",
+      "qnet_code": "9624",
+      "qnet_name": "관광통역안내사(불어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9626",
+      "name": "관광통역안내사(스페인어)",
+      "qnet_code": "9626",
+      "qnet_name": "관광통역안내사(스페인어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9635",
+      "name": "관광통역안내사(아랍어)",
+      "qnet_code": "9635",
+      "qnet_name": "관광통역안내사(아랍어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9661",
+      "name": "관광통역안내사(영어)",
+      "qnet_code": "9661",
+      "qnet_name": "관광통역안내사(영어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9631",
+      "name": "관광통역안내사(이탈리아어)",
+      "qnet_code": "9631",
+      "qnet_name": "관광통역안내사(이탈리아어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9628",
+      "name": "관광통역안내사(일본어)",
+      "qnet_code": "9628",
+      "qnet_name": "관광통역안내사(일본어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9629",
+      "name": "관광통역안내사(중국어)",
+      "qnet_code": "9629",
+      "qnet_name": "관광통역안내사(중국어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9632",
+      "name": "관광통역안내사(태국어)",
+      "qnet_code": "9632",
+      "qnet_name": "관광통역안내사(태국어)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "관광통역안내사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=37&gSite=L",
+      "checked_source_sha256": "c011824e5ad1c80b51eb46556524b1f3afb141d9b22cdfe62edd83efccfeb72d",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "26회 필기",
+          "exam_start": "2026-09-05",
+          "exam_end": "2026-09-05",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.10.21 ~ 2026.12.19"
+        },
+        {
+          "round_stage": "26회 면접",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-11-15",
+          "registration": "2026.07.06 ~ 2026.07.10",
+          "result": "2026.12.16 ~ 2027.02.13"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9667",
+      "name": "국가유산수리기술자(단청)",
+      "qnet_code": "9667",
+      "qnet_name": "국가유산수리기술자(단청)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9666",
+      "name": "국가유산수리기술자(보수)",
+      "qnet_code": "9666",
+      "qnet_name": "국가유산수리기술자(보수)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9670",
+      "name": "국가유산수리기술자(보존과학)",
+      "qnet_code": "9670",
+      "qnet_name": "국가유산수리기술자(보존과학)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9671",
+      "name": "국가유산수리기술자(식물보호)",
+      "qnet_code": "9671",
+      "qnet_name": "국가유산수리기술자(식물보호)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9668",
+      "name": "국가유산수리기술자(실측설계)",
+      "qnet_code": "9668",
+      "qnet_name": "국가유산수리기술자(실측설계)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9669",
+      "name": "국가유산수리기술자(조경)",
+      "qnet_code": "9669",
+      "qnet_name": "국가유산수리기술자(조경)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기술자",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=42&gSite=L",
+      "checked_source_sha256": "6aa384efb6d4810033e1bcdc5951b3a67d82bcd3bc3d491bc9d78bf71d087732",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "44회 필기",
+          "exam_start": "2026-03-21",
+          "exam_end": "2026-03-21",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "44회 면접",
+          "exam_start": "2026-07-25",
+          "exam_end": "2026-07-25",
+          "registration": "2026.06.22 ~ 2026.06.26",
+          "result": "2026.08.12 ~ 2026.10.11"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9674",
+      "name": "국가유산수리기능자(가공석공)",
+      "qnet_code": "9674",
+      "qnet_name": "국가유산수리기능자(가공석공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9672",
+      "name": "국가유산수리기능자(대목수)",
+      "qnet_code": "9672",
+      "qnet_name": "국가유산수리기능자(대목수)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9685",
+      "name": "국가유산수리기능자(도금공)",
+      "qnet_code": "9685",
+      "qnet_name": "국가유산수리기능자(도금공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9677",
+      "name": "국가유산수리기능자(드잡이공)",
+      "qnet_code": "9677",
+      "qnet_name": "국가유산수리기능자(드잡이공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9706",
+      "name": "국가유산수리기능자(모사공)",
+      "qnet_code": "9706",
+      "qnet_name": "국가유산수리기능자(모사공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9682",
+      "name": "국가유산수리기능자(목조각공)",
+      "qnet_code": "9682",
+      "qnet_name": "국가유산수리기능자(목조각공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9693",
+      "name": "국가유산수리기능자(박제및표본제작공)",
+      "qnet_code": "9693",
+      "qnet_name": "국가유산수리기능자(박제및표본제작공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9678",
+      "name": "국가유산수리기능자(번와와공)",
+      "qnet_code": "9678",
+      "qnet_name": "국가유산수리기능자(번와와공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9690",
+      "name": "국가유산수리기능자(보존처리공)",
+      "qnet_code": "9690",
+      "qnet_name": "국가유산수리기능자(보존처리공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9683",
+      "name": "국가유산수리기능자(석조각공)",
+      "qnet_code": "9683",
+      "qnet_name": "국가유산수리기능자(석조각공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9688",
+      "name": "국가유산수리기능자(세척공)",
+      "qnet_code": "9688",
+      "qnet_name": "국가유산수리기능자(세척공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9673",
+      "name": "국가유산수리기능자(소목수)",
+      "qnet_code": "9673",
+      "qnet_name": "국가유산수리기능자(소목수)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9691",
+      "name": "국가유산수리기능자(식물보호공)",
+      "qnet_code": "9691",
+      "qnet_name": "국가유산수리기능자(식물보호공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9692",
+      "name": "국가유산수리기능자(실측설계사보)",
+      "qnet_code": "9692",
+      "qnet_name": "국가유산수리기능자(실측설계사보)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9675",
+      "name": "국가유산수리기능자(쌓기석공)",
+      "qnet_code": "9675",
+      "qnet_name": "국가유산수리기능자(쌓기석공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9694",
+      "name": "국가유산수리기능자(온돌공)",
+      "qnet_code": "9694",
+      "qnet_name": "국가유산수리기능자(온돌공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9679",
+      "name": "국가유산수리기능자(제작와공)",
+      "qnet_code": "9679",
+      "qnet_name": "국가유산수리기능자(제작와공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9687",
+      "name": "국가유산수리기능자(조경공)",
+      "qnet_code": "9687",
+      "qnet_name": "국가유산수리기능자(조경공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9681",
+      "name": "국가유산수리기능자(철물공)",
+      "qnet_code": "9681",
+      "qnet_name": "국가유산수리기능자(철물공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9684",
+      "name": "국가유산수리기능자(칠공)",
+      "qnet_code": "9684",
+      "qnet_name": "국가유산수리기능자(칠공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9686",
+      "name": "국가유산수리기능자(표구공)",
+      "qnet_code": "9686",
+      "qnet_name": "국가유산수리기능자(표구공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9680",
+      "name": "국가유산수리기능자(한식미장공)",
+      "qnet_code": "9680",
+      "qnet_name": "국가유산수리기능자(한식미장공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9676",
+      "name": "국가유산수리기능자(화공)",
+      "qnet_code": "9676",
+      "qnet_name": "국가유산수리기능자(화공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_late_june_early_july_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for late June to early July 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9689",
+      "name": "국가유산수리기능자(훈증공)",
+      "qnet_code": "9689",
+      "qnet_name": "국가유산수리기능자(훈증공)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "국가유산수리기능자",
+      "status": "2027_preliminary_april_mid_no_exact_day",
+      "finding": "Official Q-Net preliminary PDF schedules this exact trade for mid-April 2027; exact exam and registration dates will be announced later.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=43&gSite=L",
+      "checked_source_sha256": "24183bd1dcc539609224868d1c1312ca22fe0f921adc06394c75319ea00b6b52",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "1회 실기",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-24",
+          "registration": "2026.02.09 ~ 2026.02.13",
+          "result": "2026.05.27 ~ 2026.07.25"
+        },
+        {
+          "round_stage": "2회 실기",
+          "exam_start": "2026-06-26",
+          "exam_end": "2026-07-16",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.08.19 ~ 2026.10.17"
+        }
+      ],
+      "additional_official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+      "additional_source_sha256": "0bd189cd76dfe91611bb7a26955f92823f96278a61c012162d2a3c6b4deebd80"
+    },
+    {
+      "id": "QN:S:9697",
+      "name": "경매사(수산)",
+      "qnet_code": "9697",
+      "qnet_name": "경매사(수산)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9700",
+      "name": "경매사(약용)",
+      "qnet_code": "9700",
+      "qnet_name": "경매사(약용)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9728",
+      "name": "경매사(양곡)",
+      "qnet_code": "9728",
+      "qnet_name": "경매사(양곡)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9696",
+      "name": "경매사(청과)",
+      "qnet_code": "9696",
+      "qnet_name": "경매사(청과)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9698",
+      "name": "경매사(축산)",
+      "qnet_code": "9698",
+      "qnet_name": "경매사(축산)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9699",
+      "name": "경매사(화훼)",
+      "qnet_code": "9699",
+      "qnet_name": "경매사(화훼)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경매사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=46&gSite=L",
+      "checked_source_sha256": "712dba4ed4e506c20ec9a0a9c1db1eab7b3026283a9c2cc81e5aebd87513ec83",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "24회 1차",
+          "exam_start": "2026-03-07",
+          "exam_end": "2026-03-07",
+          "registration": "2026.02.02 ~ 2026.02.06",
+          "result": "2026.04.08 ~ 2026.06.06"
+        },
+        {
+          "round_stage": "24회 2차",
+          "exam_start": "2026-06-20",
+          "exam_end": "2026-06-20",
+          "registration": "2026.05.18 ~ 2026.05.22",
+          "result": "2026.07.15 ~ 2026.09.12"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9705",
+      "name": "경영지도사(1차공통)",
+      "qnet_code": "9705",
+      "qnet_name": "경영지도사(1차공통)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경영지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "checked_source_sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9704",
+      "name": "경영지도사(마케팅)",
+      "qnet_code": "9704",
+      "qnet_name": "경영지도사(마케팅)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경영지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "checked_source_sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9703",
+      "name": "경영지도사(생산관리)",
+      "qnet_code": "9703",
+      "qnet_name": "경영지도사(생산관리)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경영지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "checked_source_sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9701",
+      "name": "경영지도사(인적자원관리)",
+      "qnet_code": "9701",
+      "qnet_name": "경영지도사(인적자원관리)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경영지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "checked_source_sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9702",
+      "name": "경영지도사(재무관리)",
+      "qnet_code": "9702",
+      "qnet_name": "경영지도사(재무관리)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "경영지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=49&gSite=L",
+      "checked_source_sha256": "6e72fc87aceebc8e328df58a763b624188a05a7ba206126836ffc9a7c862e572",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9729",
+      "name": "기술지도사(1차공통)",
+      "qnet_code": "9729",
+      "qnet_name": "기술지도사(1차공통)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "기술지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=50&gSite=L",
+      "checked_source_sha256": "80f30f2811c4a96034b92dde029c1bb74f2d01ff83bc49d25f93bc973e1d697e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9758",
+      "name": "기술지도사(기술혁신관리)",
+      "qnet_code": "9758",
+      "qnet_name": "기술지도사(기술혁신관리)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "기술지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=50&gSite=L",
+      "checked_source_sha256": "80f30f2811c4a96034b92dde029c1bb74f2d01ff83bc49d25f93bc973e1d697e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9759",
+      "name": "기술지도사(정보기술관리)",
+      "qnet_code": "9759",
+      "qnet_name": "기술지도사(정보기술관리)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "기술지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=50&gSite=L",
+      "checked_source_sha256": "80f30f2811c4a96034b92dde029c1bb74f2d01ff83bc49d25f93bc973e1d697e",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "41회 1차",
+          "exam_start": "2026-04-11",
+          "exam_end": "2026-04-11",
+          "registration": "2026.03.09 ~ 2026.03.13",
+          "result": "2026.05.13 ~ 2026.07.12"
+        },
+        {
+          "round_stage": "41회 2차",
+          "exam_start": "2026-07-11",
+          "exam_end": "2026-07-11",
+          "registration": "2026.06.15 ~ 2026.06.19",
+          "result": "2026.10.07 ~ 2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9714",
+      "name": "산업안전지도사(건설안전)",
+      "qnet_code": "9714",
+      "qnet_name": "산업안전지도사(건설안전)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업안전지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=56&gSite=L",
+      "checked_source_sha256": "39105df877966cc0aeb88369d3c5436c7d1eb58e4de150fc948816cfd9cd7132",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9711",
+      "name": "산업안전지도사(기계안전)",
+      "qnet_code": "9711",
+      "qnet_name": "산업안전지도사(기계안전)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업안전지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=56&gSite=L",
+      "checked_source_sha256": "39105df877966cc0aeb88369d3c5436c7d1eb58e4de150fc948816cfd9cd7132",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9712",
+      "name": "산업안전지도사(전기안전)",
+      "qnet_code": "9712",
+      "qnet_name": "산업안전지도사(전기안전)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업안전지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=56&gSite=L",
+      "checked_source_sha256": "39105df877966cc0aeb88369d3c5436c7d1eb58e4de150fc948816cfd9cd7132",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9713",
+      "name": "산업안전지도사(화공안전)",
+      "qnet_code": "9713",
+      "qnet_name": "산업안전지도사(화공안전)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업안전지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=56&gSite=L",
+      "checked_source_sha256": "39105df877966cc0aeb88369d3c5436c7d1eb58e4de150fc948816cfd9cd7132",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9716",
+      "name": "산업보건지도사(산업위생공학)",
+      "qnet_code": "9716",
+      "qnet_name": "산업보건지도사(산업위생공학)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업보건지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=57&gSite=L",
+      "checked_source_sha256": "82582641f6215c65f01834fdaeec8a24ece81dc547b660c396b5a94230e113e6",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9715",
+      "name": "산업보건지도사(직업환경의학)",
+      "qnet_code": "9715",
+      "qnet_name": "산업보건지도사(직업환경의학)",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "산업보건지도사",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=57&gSite=L",
+      "checked_source_sha256": "82582641f6215c65f01834fdaeec8a24ece81dc547b660c396b5a94230e113e6",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "16회 1차",
+          "exam_start": "2026-03-28",
+          "exam_end": "2026-03-28",
+          "registration": "2026.02.23 ~ 2026.02.27",
+          "result": "2026.04.29 ~ 2026.06.27"
+        },
+        {
+          "round_stage": "16회 2차",
+          "exam_start": "2026-06-06",
+          "exam_end": "2026-06-06",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.22 ~ 2026.09.21"
+        },
+        {
+          "round_stage": "16회 3차",
+          "exam_start": "2026-08-12",
+          "exam_end": "2026-08-15",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.09.23 ~ 2026.11.22"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9744",
+      "name": "주택관리사보",
+      "qnet_code": "9744",
+      "qnet_name": "주택관리사보",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "주택관리사보",
+      "status": "latest_qnet_home_exam_past_2027_exact_day_unannounced",
+      "finding": "All currently listed Q-Net group-home exam stages ended before 2026-11-25. No exact future day for this code was published on the checked group home.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=59&gSite=L",
+      "checked_source_sha256": "2bc3ab54d68b6fe101f7737d40e9b9780ca723d96e0faa80bdc4539427eb66db",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "29회 1차",
+          "exam_start": "2026-06-27",
+          "exam_end": "2026-06-27",
+          "registration": "2026.05.11 ~ 2026.05.15",
+          "result": "2026.07.29 ~ 2026.09.26"
+        },
+        {
+          "round_stage": "29회 2차",
+          "exam_start": "2026-09-19",
+          "exam_end": "2026-09-19",
+          "registration": "2026.08.10 ~ 2026.08.14",
+          "result": "2026.12.02 ~ 2027.01.30"
+        }
+      ]
+    },
+    {
+      "id": "QN:S:9750",
+      "name": "1급 청소년지도사",
+      "qnet_code": "9750",
+      "qnet_name": "1급 청소년지도사",
+      "qnet_qualgbcd": "S",
+      "qnet_group": "청소년지도사",
+      "status": "first_grade_written_past_group_interview_other_grades",
+      "finding": "2026 Q-Net homepage has a December interview, but the official Youth Framework Act exam table assigns the 1st grade written examination only; the interview belongs to other grades. No exact next 1st-grade written day is published here.",
+      "checked_official_url": "https://www.q-net.or.kr/man001.do?gId=66&gSite=L",
+      "checked_source_sha256": "dbf800f3b716048578c049a08dbbe13848c9f75a9a1e4837da7fd6ad3aed930c",
+      "group_schedule_tabs": [
+        {
+          "round_stage": "34회 필기",
+          "exam_start": "2026-08-22",
+          "exam_end": "2026-08-22",
+          "registration": "2026.06.29 ~ 2026.07.03",
+          "result": "2026.11.04 ~ 2027.01.02"
+        },
+        {
+          "round_stage": "34회 면접",
+          "exam_start": "2026-12-07",
+          "exam_end": "2026-12-12",
+          "registration": "2026.11.16 ~ 2026.11.20",
+          "result": "2026.12.30 ~ 2027.02.27"
+        }
+      ],
+      "additional_official_rule": "https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=157074249&gubun="
+    }
+  ],
+  "limitation": "A Q-Net group home describes the currently displayed exam cycle, and this sweep does not prove that an exact future day is absent from every other notice or future update. The 2027 heritage PDF supplies only month-level windows, so none was converted into an invented exact date. 2026-12 and 2027-01/02 result-publication periods on homepages are not examination days."
+}

@@ -1,0 +1,230 @@
+{
+  "checked_at_kst": "2026-11-25T21:19:20+09:00",
+  "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=qualTestScheduleList",
+  "source_method": "POST year request; 2026 schedule returned 37 rows and 2027 returned no rows",
+  "raw_sources": {
+    "2026": {
+      "path": "raw/kbi_exam_calendar_2026_20261125.json",
+      "sha256": "92ccc84c371ea22ffa6ea7722d69d7b232af7d7bb42da069ca3c11c1947c20e3",
+      "schedule_rows": 37
+    },
+    "2027": {
+      "path": "raw/kbi_exam_calendar_2027_20261125.json",
+      "sha256": "67f7cf56fa6c98cfc5585e4d7e8765185294f8cf7aef793bab9e19200af3bead",
+      "schedule_rows": 0
+    }
+  },
+  "items": [
+    {
+      "qualification": {
+        "id": "P:2008-0436",
+        "name": "외환전문역I,II종",
+        "registration_number": "2008-0436",
+        "managing_body": "(사)한국금융연수원",
+        "status": "등록완료"
+      },
+      "official_calendar_names": [
+        "외환전문역Ⅰ종",
+        "외환전문역Ⅱ종"
+      ],
+      "calendar_rows": [
+        {
+          "year": 2026,
+          "round": "55",
+          "name": "외환전문역Ⅰ종",
+          "exam_date_raw": "03.28 (토)",
+          "application_raw": "02.17 (화)~02.24 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "56",
+          "name": "외환전문역Ⅰ종",
+          "exam_date_raw": "07.11 (토)",
+          "application_raw": "06.02 (화)~06.09 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "57",
+          "name": "외환전문역Ⅰ종",
+          "exam_date_raw": "11.21 (토)",
+          "application_raw": "10.13 (화)~10.20 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "55",
+          "name": "외환전문역Ⅱ종",
+          "exam_date_raw": "03.28 (토)",
+          "application_raw": "02.17 (화)~02.24 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "56",
+          "name": "외환전문역Ⅱ종",
+          "exam_date_raw": "07.11 (토)",
+          "application_raw": "06.02 (화)~06.09 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "57",
+          "name": "외환전문역Ⅱ종",
+          "exam_date_raw": "11.21 (토)",
+          "application_raw": "10.13 (화)~10.20 (화)",
+          "schedule_row_type": "국가공인자격"
+        }
+      ],
+      "future_rows": [],
+      "status": "official_2026_schedule_expired_2027_unpublished"
+    },
+    {
+      "qualification": {
+        "id": "P:2008-0438",
+        "name": "신용분석사",
+        "registration_number": "2008-0438",
+        "managing_body": "(사)한국금융연수원",
+        "status": "등록완료"
+      },
+      "official_calendar_names": [
+        "신용분석사"
+      ],
+      "calendar_rows": [
+        {
+          "year": 2026,
+          "round": "64",
+          "name": "신용분석사",
+          "exam_date_raw": "02.28 (토)",
+          "application_raw": "01.20 (화)~01.27 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "65",
+          "name": "신용분석사",
+          "exam_date_raw": "06.13 (토)",
+          "application_raw": "05.05 (화)~05.12 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "66",
+          "name": "신용분석사",
+          "exam_date_raw": "10.31 (토)",
+          "application_raw": "09.22 (화)~09.29 (화)",
+          "schedule_row_type": "국가공인자격"
+        }
+      ],
+      "future_rows": [],
+      "status": "official_2026_schedule_expired_2027_unpublished"
+    },
+    {
+      "qualification": {
+        "id": "P:2008-0441",
+        "name": "자산관리사(FP)",
+        "registration_number": "2008-0441",
+        "managing_body": "(사)한국금융연수원",
+        "status": "등록완료"
+      },
+      "official_calendar_names": [
+        "자산관리사(FP)"
+      ],
+      "calendar_rows": [
+        {
+          "year": 2026,
+          "round": "67",
+          "name": "자산관리사(FP)",
+          "exam_date_raw": "04.11 (토)",
+          "application_raw": "03.03 (화)~03.10 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "68",
+          "name": "자산관리사(FP)",
+          "exam_date_raw": "07.25 (토)",
+          "application_raw": "06.16 (화)~06.23 (화)",
+          "schedule_row_type": "국가공인자격"
+        },
+        {
+          "year": 2026,
+          "round": "69",
+          "name": "자산관리사(FP)",
+          "exam_date_raw": "11.14 (토)",
+          "application_raw": "10.06 (화)~10.13 (화)",
+          "schedule_row_type": "국가공인자격"
+        }
+      ],
+      "future_rows": [],
+      "status": "official_2026_schedule_expired_2027_unpublished"
+    },
+    {
+      "qualification": {
+        "id": "P:2023-004792",
+        "name": "자금세탁방지업무능력검정시험",
+        "registration_number": "2023-004792",
+        "managing_body": "(사)한국금융연수원",
+        "status": "등록완료"
+      },
+      "official_calendar_names": [
+        "자금세탁방지 업무능력 검정시험"
+      ],
+      "calendar_rows": [
+        {
+          "year": 2026,
+          "round": "5",
+          "name": "자금세탁방지 업무능력 검정시험",
+          "exam_date_raw": "05.30 (토)",
+          "application_raw": "04.21 (화)~04.28 (화)",
+          "schedule_row_type": "민간자격"
+        },
+        {
+          "year": 2026,
+          "round": "6",
+          "name": "자금세탁방지 업무능력 검정시험",
+          "exam_date_raw": "09.19 (토)",
+          "application_raw": "08.11 (화)~08.18 (화)",
+          "schedule_row_type": "민간자격"
+        }
+      ],
+      "future_rows": [],
+      "status": "official_2026_schedule_expired_2027_unpublished"
+    },
+    {
+      "qualification": {
+        "id": "P:2010-0118",
+        "name": "영업점컴플라이언스오피서(은행)",
+        "registration_number": "2010-0118",
+        "managing_body": "(사)한국금융연수원",
+        "status": "등록완료"
+      },
+      "official_calendar_names": [
+        "영업점 컴플라이언스 오피서(은행)"
+      ],
+      "calendar_rows": [
+        {
+          "year": 2026,
+          "round": "35",
+          "name": "영업점 컴플라이언스 오피서(은행)",
+          "exam_date_raw": "05.30 (토)",
+          "application_raw": "04.21 (화)~04.28 (화)",
+          "schedule_row_type": "민간자격"
+        },
+        {
+          "year": 2026,
+          "round": "36",
+          "name": "영업점 컴플라이언스 오피서(은행)",
+          "exam_date_raw": "09.05 (토)",
+          "application_raw": "07.28 (화)~08.04 (화)",
+          "schedule_row_type": "민간자격"
+        }
+      ],
+      "future_rows": [],
+      "status": "official_2026_schedule_expired_2027_unpublished"
+    }
+  ],
+  "caution": "2027 empty response means this official calendar has not published a 2027 row; no future exam date is invented. Annual acquisitions are not cumulative.",
+  "official_calendar_page_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList"
+}

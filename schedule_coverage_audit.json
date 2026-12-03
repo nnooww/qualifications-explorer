@@ -1,0 +1,1113 @@
+{
+  "as_of_kst": "2026-12-03T09:35:50+09:00",
+  "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
+  "visible_qualifications": 69340,
+  "visible_certification_exams": 3,
+  "visible_items": 69343,
+  "by_source_scope": {
+    "national_non_qnet": {
+      "visible": 232,
+      "saved_future_exam": 116,
+      "without_saved_future_exam": 116,
+      "without_future_exam_or_window": 115,
+      "preliminary_window_only": 1
+    },
+    "private": {
+      "visible": 68518,
+      "without_saved_future_exam": 68216,
+      "without_future_exam_or_window": 68216,
+      "saved_future_exam": 302
+    },
+    "public_certification": {
+      "visible": 3,
+      "saved_future_exam": 3
+    },
+    "qnet": {
+      "visible": 590,
+      "saved_future_exam": 552,
+      "without_saved_future_exam": 38,
+      "without_future_exam_or_window": 14,
+      "preliminary_window_only": 24
+    }
+  },
+  "national_without_saved_future_exam": [
+    {
+      "id": "NP:자동차운전면허",
+      "name": "자동차운전면허",
+      "family": "national_professional",
+      "managing_body": "도로교통공단 운전면허본부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:자동차운전전문학원강사",
+      "name": "자동차운전전문학원강사",
+      "family": "national_professional",
+      "managing_body": "도로교통공단 운전면허본부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:자동차운전전문학원기능검정원",
+      "name": "자동차운전전문학원기능검정원",
+      "family": "national_professional",
+      "managing_body": "도로교통공단 운전면허본부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:직업능력개발훈련교사",
+      "name": "직업능력개발훈련교사",
+      "family": "national_professional",
+      "managing_body": "한국기술교육대학교 능력개발교육원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:데이터거래사",
+      "name": "데이터거래사",
+      "family": "national_professional",
+      "managing_body": "한국AI데이터산업협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:연구실안전관리사",
+      "name": "연구실안전관리사",
+      "family": "national_professional",
+      "managing_body": "한국생산성본부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:보세사",
+      "name": "보세사",
+      "family": "national_professional",
+      "managing_body": "한국관세물류협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:보건교사",
+      "name": "보건교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:보육교사",
+      "name": "보육교사",
+      "family": "national_professional",
+      "managing_body": "한국보육진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:사서교사",
+      "name": "사서교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:실기교사",
+      "name": "실기교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(전문대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:어린이집원장",
+      "name": "어린이집원장",
+      "family": "national_professional",
+      "managing_body": "한국보육진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:영양교사",
+      "name": "영양교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:전문상담교사",
+      "name": "전문상담교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:정교사",
+      "name": "정교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:준교사",
+      "name": "준교사",
+      "family": "national_professional",
+      "managing_body": "교원양성기관(대학) 또는 시도교육청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:평생교육사",
+      "name": "평생교육사",
+      "family": "national_professional",
+      "managing_body": "평생교육기관, 국가평생교육진흥원(자격관리)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:국가유산수리기능자",
+      "name": "국가유산수리기능자",
+      "family": "national_professional",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": true
+    },
+    {
+      "id": "NP:국방무인기조종사",
+      "name": "국방무인기조종사",
+      "family": "national_professional",
+      "managing_body": "육군정보학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:국방보안관리사",
+      "name": "국방보안관리사",
+      "family": "national_professional",
+      "managing_body": "군사안보지원학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:국방사업관리사",
+      "name": "국방사업관리사",
+      "family": "national_professional",
+      "managing_body": "방위사업교육원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:군항공기사고구조사",
+      "name": "군항공기사고구조사",
+      "family": "national_professional",
+      "managing_body": "공군 군수2학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:낙하산전문포장사",
+      "name": "낙하산전문포장사",
+      "family": "national_professional",
+      "managing_body": "육군특수전학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:방호기술관리사",
+      "name": "방호기술관리사",
+      "family": "national_professional",
+      "managing_body": "국방시설본부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:수중무인기조작사",
+      "name": "수중무인기조작사",
+      "family": "national_professional",
+      "managing_body": "해군사관학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:수중발파사",
+      "name": "수중발파사",
+      "family": "national_professional",
+      "managing_body": "해군특수전전단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:심해잠수사",
+      "name": "심해잠수사",
+      "family": "national_professional",
+      "managing_body": "해군특수전전단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:영상판독사",
+      "name": "영상판독사",
+      "family": "national_professional",
+      "managing_body": "육군정보학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:탄약안전관리사",
+      "name": "탄약안전관리사",
+      "family": "national_professional",
+      "managing_body": "육군종합군수학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:폭발물처리사",
+      "name": "폭발물처리사",
+      "family": "national_professional",
+      "managing_body": "공군군수1학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:함정손상통제사",
+      "name": "함정손상통제사",
+      "family": "national_professional",
+      "managing_body": "해군8전단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:항공장구관리사",
+      "name": "항공장구관리사",
+      "family": "national_professional",
+      "managing_body": "공군군수1학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:헬기정비사",
+      "name": "헬기정비사",
+      "family": "national_professional",
+      "managing_body": "육군항공학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:군항공교통관제사",
+      "name": "군항공교통관제사",
+      "family": "national_professional",
+      "managing_body": "공군정보통신학교",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:건축물에너지평가사",
+      "name": "건축물에너지평가사",
+      "family": "national_professional",
+      "managing_body": "한국에너지공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:건축사",
+      "name": "건축사",
+      "family": "national_professional",
+      "managing_body": "대한건축사협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:버스운전자격",
+      "name": "버스운전자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:주택관리사",
+      "name": "주택관리사",
+      "family": "national_professional",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:철도안전전문기술자",
+      "name": "철도안전전문기술자",
+      "family": "national_professional",
+      "managing_body": "한국전기철도기술협회, 한국철도신호기술협회, 한국철도시설협회, 한국철도차량엔지니어링",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:철도운행안전관리자",
+      "name": "철도운행안전관리자",
+      "family": "national_professional",
+      "managing_body": "한국철도운전기술협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:초경량비행장치조종자",
+      "name": "초경량비행장치조종자",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:택시운전자격",
+      "name": "택시운전자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:화물운송종사자격",
+      "name": "화물운송종사자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:보험계리사",
+      "name": "보험계리사",
+      "family": "national_professional",
+      "managing_body": "보험개발원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:보험중개사",
+      "name": "보험중개사",
+      "family": "national_professional",
+      "managing_body": "보험개발원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:손해사정사",
+      "name": "손해사정사",
+      "family": "national_professional",
+      "managing_body": "보험개발원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:기상면허",
+      "name": "기상면허",
+      "family": "national_professional",
+      "managing_body": "한국기상산업기술원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:가축인공수정사",
+      "name": "가축인공수정사",
+      "family": "national_professional",
+      "managing_body": "시·도 또는 농촌진흥청 국립축산과학원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:농산물검사관",
+      "name": "농산물검사관",
+      "family": "national_professional",
+      "managing_body": "국립농산물품질관리원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:도시농업관리사",
+      "name": "도시농업관리사",
+      "family": "national_professional",
+      "managing_body": "농림수산식품교육문화정보원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:스마트농업관리사",
+      "name": "스마트농업관리사",
+      "family": "national_professional",
+      "managing_body": "한국농업기술진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:종자관리사",
+      "name": "종자관리사",
+      "family": "national_professional",
+      "managing_body": "국립종자원, 산림청 국립산림품종관리센터",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:축산물품질평가사",
+      "name": "축산물품질평가사",
+      "family": "national_professional",
+      "managing_body": "축산물품질평가원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:치유농업사",
+      "name": "치유농업사",
+      "family": "national_professional",
+      "managing_body": "한국농업기술진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:건강운동관리사",
+      "name": "건강운동관리사",
+      "family": "national_professional",
+      "managing_body": "서울올림픽기념국민체육진흥공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:경주선수",
+      "name": "경주선수",
+      "family": "national_professional",
+      "managing_body": "서울올림픽기념국민체육진흥공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:경주심판",
+      "name": "경주심판",
+      "family": "national_professional",
+      "managing_body": "서울올림픽기념국민체육진흥공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:국외여행인솔자",
+      "name": "국외여행인솔자",
+      "family": "national_professional",
+      "managing_body": "한국여행업협회(해외여행팀)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:무대예술전문인",
+      "name": "무대예술전문인",
+      "family": "national_professional",
+      "managing_body": "국립중앙극장",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:문화예술교육사",
+      "name": "문화예술교육사",
+      "family": "national_professional",
+      "managing_body": "한국문화예술교육진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:박물관·미술관학예사",
+      "name": "박물관·미술관학예사",
+      "family": "national_professional",
+      "managing_body": "국립중앙박물관(미래전략담당관), 준학예사(한국산업인력공단)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:사서",
+      "name": "사서",
+      "family": "national_professional",
+      "managing_body": "한국도서관협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:스포츠지도사",
+      "name": "스포츠지도사",
+      "family": "national_professional",
+      "managing_body": "서울올림픽기념국민체육진흥공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:한국수어교원",
+      "name": "한국수어교원",
+      "family": "national_professional",
+      "managing_body": "국립국어원(특수언어진흥과), 한국수어교육능력검정시험(한국생산성본부)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:한국어교원",
+      "name": "한국어교원",
+      "family": "national_professional",
+      "managing_body": "국립국어원(한국어진흥과), 한국어교육능력검정시험(한국산업인력공단)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:진술조력인",
+      "name": "진술조력인",
+      "family": "national_professional",
+      "managing_body": "법무부",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:법무사",
+      "name": "법무사",
+      "family": "national_professional",
+      "managing_body": "법원행정처",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:간호조무사",
+      "name": "간호조무사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:안마사",
+      "name": "안마사",
+      "family": "national_professional",
+      "managing_body": "시각장애특수학교 또는 지정 수련기관",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:위생사",
+      "name": "위생사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:응급구조사",
+      "name": "응급구조사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:의료사회복지사",
+      "name": "의료사회복지사",
+      "family": "national_professional",
+      "managing_body": "수련기관(대한의료사회복지사협회)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:임상영양사",
+      "name": "임상영양사",
+      "family": "national_professional",
+      "managing_body": "한국영양교육평가원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:장례지도사",
+      "name": "장례지도사",
+      "family": "national_professional",
+      "managing_body": "신고된 교육기관",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:전문간호사",
+      "name": "전문간호사",
+      "family": "national_professional",
+      "managing_body": "대한간호협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:정신건강간호사",
+      "name": "정신건강간호사",
+      "family": "national_professional",
+      "managing_body": "국립정신건강센터",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:정신건강사회복지사",
+      "name": "정신건강사회복지사",
+      "family": "national_professional",
+      "managing_body": "국립정신건강센터",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:정신건강임상심리사",
+      "name": "정신건강임상심리사",
+      "family": "national_professional",
+      "managing_body": "국립정신건강센터",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:정신건강작업치료사",
+      "name": "정신건강작업치료사",
+      "family": "national_professional",
+      "managing_body": "국립정신건강센터",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:치과기공사",
+      "name": "치과기공사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:학교사회복지사",
+      "name": "학교사회복지사",
+      "family": "national_professional",
+      "managing_body": "수련기관(한국학교사회복지사협회)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:나무의사",
+      "name": "나무의사",
+      "family": "national_professional",
+      "managing_body": "한국산림재난안전기술공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:목구조기술자",
+      "name": "목구조기술자",
+      "family": "national_professional",
+      "managing_body": "산림청(양성기관: 한국목조건축직업학교)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:목재등급평가사",
+      "name": "목재등급평가사",
+      "family": "national_professional",
+      "managing_body": "한국임업진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:산림교육전문가",
+      "name": "산림교육전문가",
+      "family": "national_professional",
+      "managing_body": "지정 양성기관(＇24.8월 기준 숲해설 32, 유아숲 19, 숲길등산 10)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:산림기술자",
+      "name": "산림기술자",
+      "family": "national_professional",
+      "managing_body": "산림청(산림기술정보통합관리시스템)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:산림레포츠지도사",
+      "name": "산림레포츠지도사",
+      "family": "national_professional",
+      "managing_body": "산림교육원-국립등산학교 협업 운영",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:수목치료기술자",
+      "name": "수목치료기술자",
+      "family": "national_professional",
+      "managing_body": "지정 양성기관(＇24.6 기준 13곳)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:기술거래사",
+      "name": "기술거래사",
+      "family": "national_professional",
+      "managing_body": "한국산업기술진흥원(한국기술거래사회)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:소방안전교육사",
+      "name": "소방안전교육사",
+      "family": "national_professional",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:화재조사관",
+      "name": "화재조사관",
+      "family": "national_professional",
+      "managing_body": "소방청 교육훈련담당관",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:아이돌봄사",
+      "name": "아이돌봄사",
+      "family": "national_professional",
+      "managing_body": "한국건강가정진흥원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:고속구조정조종사",
+      "name": "고속구조정조종사",
+      "family": "national_professional",
+      "managing_body": "지방해양수산청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:구명정조종사",
+      "name": "구명정조종사",
+      "family": "national_professional",
+      "managing_body": "지방해양수산청",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:도선사",
+      "name": "도선사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:산지경매사",
+      "name": "산지경매사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:선박안전관리사",
+      "name": "선박안전관리사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:선박조리사",
+      "name": "선박조리사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:수면비행선박조종사",
+      "name": "수면비행선박조종사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:수산물검사관",
+      "name": "수산물검사관",
+      "family": "national_professional",
+      "managing_body": "국립수산물품질관리원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:운항사",
+      "name": "운항사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:의료관리자",
+      "name": "의료관리자",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:전자기관사",
+      "name": "전자기관사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:통신사",
+      "name": "통신사",
+      "family": "national_professional",
+      "managing_body": "한국해양수산연수원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:기록물관리전문요원",
+      "name": "기록물관리전문요원",
+      "family": "national_professional",
+      "managing_body": "국가기록원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:기업재난관리사",
+      "name": "기업재난관리사",
+      "family": "national_professional",
+      "managing_body": "기업재해경감협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:환경영향평가사",
+      "name": "환경영향평가사",
+      "family": "national_professional",
+      "managing_body": "한국환경산업기술원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기사:프레스금형기사",
+      "name": "프레스금형기사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:산업기사:광학기기산업기사",
+      "name": "광학기기산업기사",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:산업기사:궤도장비정비산업기사",
+      "name": "궤도장비정비산업기사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:산업기사:제품디자인산업기사",
+      "name": "제품디자인산업기사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:산업기사:포장산업기사",
+      "name": "포장산업기사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:궤도장비정비기능사",
+      "name": "궤도장비정비기능사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:석공예기능사",
+      "name": "석공예기능사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:신발제조기능사",
+      "name": "신발제조기능사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:신재생에너지발전설비기능사(태양광)",
+      "name": "신재생에너지발전설비기능사(태양광)",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:이용사",
+      "name": "이용사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:제품응용모델링기능사",
+      "name": "제품응용모델링기능사",
+      "family": "national_technical",
+      "managing_body": "한국산업인력공단",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NT:기능사:항공전기·전자정비기능사",
+      "name": "항공전기·전자정비기능사",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "QN:T:9537",
+      "name": "소비자전문상담사1급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "QN:S:9674",
+      "name": "국가유산수리기능자(가공석공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9672",
+      "name": "국가유산수리기능자(대목수)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9685",
+      "name": "국가유산수리기능자(도금공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9677",
+      "name": "국가유산수리기능자(드잡이공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9706",
+      "name": "국가유산수리기능자(모사공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9682",
+      "name": "국가유산수리기능자(목조각공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9693",
+      "name": "국가유산수리기능자(박제및표본제작공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9678",
+      "name": "국가유산수리기능자(번와와공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9690",
+      "name": "국가유산수리기능자(보존처리공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9683",
+      "name": "국가유산수리기능자(석조각공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9688",
+      "name": "국가유산수리기능자(세척공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9673",
+      "name": "국가유산수리기능자(소목수)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9691",
+      "name": "국가유산수리기능자(식물보호공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9692",
+      "name": "국가유산수리기능자(실측설계사보)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9675",
+      "name": "국가유산수리기능자(쌓기석공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9694",
+      "name": "국가유산수리기능자(온돌공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9679",
+      "name": "국가유산수리기능자(제작와공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9687",
+      "name": "국가유산수리기능자(조경공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9681",
+      "name": "국가유산수리기능자(철물공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9684",
+      "name": "국가유산수리기능자(칠공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9686",
+      "name": "국가유산수리기능자(표구공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9680",
+      "name": "국가유산수리기능자(한식미장공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9676",
+      "name": "국가유산수리기능자(화공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "QN:S:9689",
+      "name": "국가유산수리기능자(훈증공)",
+      "family": "national_professional",
+      "managing_body": null,
+      "preliminary_window_only": true
+    },
+    {
+      "id": "LAW2026:9",
+      "name": "전산회계운용사2급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:10",
+      "name": "전산회계운용사3급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:11",
+      "name": "비서1급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:12",
+      "name": "비서2급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:13",
+      "name": "비서3급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:14",
+      "name": "워드프로세서",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:15",
+      "name": "컴퓨터활용능력1급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:16",
+      "name": "컴퓨터활용능력2급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:49",
+      "name": "전자상거래관리사1급",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    },
+    {
+      "id": "LAW2026:226",
+      "name": "타워크레인설치·해체기능사",
+      "family": "national_technical",
+      "managing_body": null,
+      "preliminary_window_only": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "checked_at_kst": "2026-11-24",
+  "scope": "Current PQI registrations grouped by managing_body; the evidence describes the cited issuer pages, not every registered qualification in the group.",
+  "issuers": [
+    {
+      "managing_body": "한국능력개발진흥원",
+      "current_pqi_registrations": 503,
+      "official_urls_in_pqi": ["https://www.edupool.kr"],
+      "finding": "inaccessible",
+      "evidence": "The PQI-listed site timed out in a direct HTTPS request and was inaccessible to the web reader; no current test method or 2027 dates could be verified.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "한국자격검정평가진흥원",
+      "current_pqi_registrations": 445,
+      "official_urls_in_pqi": ["https://www.korea-edu.net/"],
+      "finding": "course_based_online_exam",
+      "evidence_urls": ["https://www.korea-edu.net/home/customer/faq.php"],
+      "evidence": "Official FAQ: after 60% attendance, the learner may take the online exam within 14 days of course end. This is learner-specific, rather than one nationwide exam day.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "(주)한국직업능력검정협회",
+      "current_pqi_registrations": 357,
+      "official_urls_in_pqi": ["https://www.kllo.kr"],
+      "finding": "course_based_online_exam_with_issuer_label_ambiguity",
+      "evidence_urls": ["https://kllo.kr/sub/board/faq/list.asp?Search=&Search_string=&brd_code=ganaedu_01_01_02_09&nCount=&qType=studyMethod&sort=brd_idx&sort_how=desc"],
+      "evidence": "The site FAQ places the online test inside a learner's course room and tells them to take it during their exam period. Its account recipient is 한국직업능력검정협회, but its legal footer identifies 한국직업능력교육협회; this page alone does not prove the mode of all 357 PQI registrations.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "한국평생교육인증원",
+      "current_pqi_registrations": 321,
+      "official_urls_in_pqi": ["https://npkoles.kr/", "https://www.koles.kr/"],
+      "finding": "course_based_online_exam",
+      "evidence_urls": ["https://www.npkoles.kr/sub2_24.asp", "https://www.koles.kr/sub2_1.asp"],
+      "evidence": "Official sample courses on both listed domains allow test-taking for 14 days starting two weeks before the learner's course end, so their dates depend on enrollment.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "한국엔씨에스자격개발원(주)",
+      "current_pqi_registrations": 299,
+      "official_urls_in_pqi": ["https://ncs.or.kr"],
+      "finding": "course_based_online_exam",
+      "evidence_urls": ["https://www.ncs.or.kr/sub2/c_license/license1.asp?lec_open_no=201900120180020000020"],
+      "evidence": "Official sample course permits the online exam during the individual's course period after reaching 60% progress.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "(주)한국자격증협회",
+      "current_pqi_registrations": 294,
+      "official_urls_in_pqi": ["https://korea-kca.com"],
+      "finding": "course_based_online_exam",
+      "evidence_urls": ["https://korea-kca.com/home/curriculum/info.php?item=693"],
+      "evidence": "Official sample course describes a roughly one-to-two-week online course and an online exam after 60% attendance.",
+      "annual_dates_imported": 0
+    },
+    {
+      "managing_body": "한국자격검정진흥원",
+      "current_pqi_registrations": 273,
+      "official_urls_in_pqi": ["https://ksap.kr", "https://nile-edu.net/"],
+      "website_record_counts": {"https://ksap.kr": 246, "https://nile-edu.net/": 27},
+      "finding": "course_based_or_assessment_specific_platform",
+      "evidence_urls": ["https://nile-edu.net/home/customer/faq.php", "https://ksap.kr/"],
+      "evidence": "The nile-edu FAQ permits an online exam within 14 days of course end after 60% attendance. The ksap platform describes course completion followed by a test or video assignment; it also supports joint certificates and lists another legal operator. A common fixed nationwide date cannot be inferred from these pages, and course mode must be verified per qualification.",
+      "annual_dates_imported": 0
+    }
+  ]
+}

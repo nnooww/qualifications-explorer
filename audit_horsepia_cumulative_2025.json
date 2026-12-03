@@ -1,0 +1,16 @@
+{
+  "source_id": "horsepia-national-horse-cumulative-through-2025",
+  "source_url": "https://horsepia.com/hp/pa/hq/HQ0010C_001_001_001.do",
+  "snapshot": "raw/horsepia_cumulative_table_20261125.txt",
+  "snapshot_type": "Official page rendered table text, not raw HTML; direct HTML fetch was intermittently rejected. Counts cross-checked against the page itself.",
+  "source_sha256": "16137518a157e2ba3d54436aa40d5f06b6a6be5da389a228c1e13b38f86494e5",
+  "completed_cohorts_through": 2025,
+  "counts": {
+    "말조련사": 758,
+    "장제사": 109,
+    "재활승마지도사": 490
+  },
+  "verdict": "at_or_below_1000_verified",
+  "caveat": "Horsepia's table was still through 2025 on 2026-11-25. The 2026 practical pass list was published but final qualification eligibility review was pending; recheck the cumulative total after the site updates the completed cohort.",
+  "applied": true
+}

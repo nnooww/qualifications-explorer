@@ -1,0 +1,238 @@
+{
+  "sources": {
+    "tesat-general-2027": {
+      "url": "https://www.tesat.or.kr/app.frm.general.exam/schedule.regular",
+      "sha256": "4ba2b6d3c50906cffd7a18ab9b4642e85b6faaee83c68e20a05b90159aafd0be"
+    },
+    "tesat-junior-2027": {
+      "url": "https://www.tesat.or.kr/app.frm.junior.exam/schedule.regular",
+      "sha256": "af36dd638c800876fb097ca7a111d413a450e460b6b9138c005dae154f4b9dc1"
+    },
+    "maekyung-2027": {
+      "url": "https://exam.mk.co.kr/online_main.php?MM=2%3A",
+      "sha256": "288706954e212769304695088c8bac8af0b37b6292a7e1be96ea4c7cbbc4c60b"
+    }
+  },
+  "events": [
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제118회",
+      "registration_start": "2027-11-09",
+      "registration_end": "2027-12-06",
+      "exam_start": "2027-12-18",
+      "result_date": "2027-12-24"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제117회",
+      "registration_start": "2027-10-05",
+      "registration_end": "2027-10-25",
+      "exam_start": "2027-11-06",
+      "result_date": "2027-11-12"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제116회",
+      "registration_start": "2027-08-10",
+      "registration_end": "2027-09-20",
+      "exam_start": "2027-10-02",
+      "result_date": "2027-10-08"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제115회",
+      "registration_start": "2027-06-29",
+      "registration_end": "2027-08-02",
+      "exam_start": "2027-08-14",
+      "result_date": "2027-08-20"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제114회",
+      "registration_start": "2027-05-18",
+      "registration_end": "2027-06-14",
+      "exam_start": "2027-06-26",
+      "result_date": "2027-07-02"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제113회",
+      "registration_start": "2027-03-30",
+      "registration_end": "2027-05-03",
+      "exam_start": "2027-05-15",
+      "result_date": "2027-05-21"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제112회",
+      "registration_start": "2027-02-23",
+      "registration_end": "2027-03-15",
+      "exam_start": "2027-03-27",
+      "result_date": "2027-04-02"
+    },
+    {
+      "source_id": "tesat-general-2027",
+      "qualification_id": "P:2009-0008",
+      "qualification_name": "경제이해력검증시험TESAT",
+      "round_label": "제111회",
+      "registration_start": "2026-12-22",
+      "registration_end": "2027-02-08",
+      "exam_start": "2027-02-20",
+      "result_date": "2027-02-26"
+    },
+    {
+      "source_id": "tesat-junior-2027",
+      "qualification_id": "P:2012-0732",
+      "qualification_name": "청소년경제이해력검증시험 주니어 TESAT(테샛)",
+      "round_label": "제49회",
+      "registration_start": "2027-10-05",
+      "registration_end": "2027-10-25",
+      "exam_start": "2027-11-06",
+      "result_date": "2027-11-12"
+    },
+    {
+      "source_id": "tesat-junior-2027",
+      "qualification_id": "P:2012-0732",
+      "qualification_name": "청소년경제이해력검증시험 주니어 TESAT(테샛)",
+      "round_label": "제48회",
+      "registration_start": "2027-06-29",
+      "registration_end": "2027-08-02",
+      "exam_start": "2027-08-14",
+      "result_date": "2027-08-20"
+    },
+    {
+      "source_id": "tesat-junior-2027",
+      "qualification_id": "P:2012-0732",
+      "qualification_name": "청소년경제이해력검증시험 주니어 TESAT(테샛)",
+      "round_label": "제47회",
+      "registration_start": "2026-12-22",
+      "registration_end": "2027-02-08",
+      "exam_start": "2027-02-20",
+      "result_date": "2027-02-26"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제119회",
+      "registration_start": "2026-12-07",
+      "registration_end": "2026-12-28",
+      "exam_start": "2027-01-09",
+      "result_date": "2027-01-15"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제120회",
+      "registration_start": "2027-01-11",
+      "registration_end": "2027-02-15",
+      "exam_start": "2027-02-27",
+      "result_date": "2027-03-05"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제121회",
+      "registration_start": "2027-03-01",
+      "registration_end": "2027-03-29",
+      "exam_start": "2027-04-10",
+      "result_date": "2027-04-16"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제122회",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-05-17",
+      "exam_start": "2027-05-29",
+      "result_date": "2027-06-04"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2012-0277",
+      "qualification_name": "경제·금융이해력인증시험틴매경TEST",
+      "round_label": "제56회",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-05-17",
+      "exam_start": "2027-05-29",
+      "result_date": "2027-06-04"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제123회",
+      "registration_start": "2027-05-31",
+      "registration_end": "2027-06-28",
+      "exam_start": "2027-07-10",
+      "result_date": "2027-07-16"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제124회",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-08-23",
+      "exam_start": "2027-09-04",
+      "result_date": "2027-09-10"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제125회",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-10-11",
+      "exam_start": "2027-10-23",
+      "result_date": "2027-10-29"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2012-0277",
+      "qualification_name": "경제·금융이해력인증시험틴매경TEST",
+      "round_label": "제57회",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-10-11",
+      "exam_start": "2027-10-23",
+      "result_date": "2027-10-29"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2009-0342",
+      "qualification_name": "매경TEST",
+      "round_label": "제126회",
+      "registration_start": "2027-10-25",
+      "registration_end": "2027-11-22",
+      "exam_start": "2027-12-04",
+      "result_date": "2027-12-10"
+    },
+    {
+      "source_id": "maekyung-2027",
+      "qualification_id": "P:2012-0277",
+      "qualification_name": "경제·금융이해력인증시험틴매경TEST",
+      "round_label": "제58회",
+      "registration_start": "2027-10-25",
+      "registration_end": "2027-11-22",
+      "exam_start": "2027-12-04",
+      "result_date": "2027-12-10"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "checked_at_kst": "2026-11-25T21:52:38+09:00",
+  "official_pages": [
+    {
+      "issuer": "(주)핵심인재개발원",
+      "url": "https://m.blog.naver.com/coretalent21",
+      "raw": "raw/private_b_coretalent_blog_20261125.html",
+      "sha256": "1987ce7d894efb4d3088b2af562fd546dfc6a73a1316431132a2bd92a74890ef"
+    },
+    {
+      "issuer": "사단법인 나눔고용복지재단",
+      "url": "https://nanumfoundation.org/news/notice",
+      "raw": "raw/private_b_nanum_notice_20261125.html",
+      "sha256": "6e037d8f0ebf68aecfbdbf98517f2b066c5a09a6d9d6fb05f5274917d27a0c43"
+    }
+  ],
+  "pqi_detail_archive_path": "raw/private_batch_b_pqi_details_20261125.zip",
+  "pqi_detail_archive_sha256": "0fc5c4d4f9ce0c3348c502efdaa797c88d65701e5b75f35bc9de72f33a215f12",
+  "pqi_schedule_field_status_counts": {
+    "pqi_schedule_site_link_only": 56,
+    "pqi_schedule_field_empty": 362
+  },
+  "issuer_website_access_limits": {
+    "한국심리상담복지교육개발원": "ksde.kr and www.ksde.kr failed DNS lookup over HTTP and HTTPS",
+    "지역사회플랫폼": "PQI issuer homepage field blank",
+    "주식회사 365직무교육원": "PQI issuer homepage field blank",
+    "(주)핵심인재개발원": "One PQI schedule-site link 배우기.net failed DNS; PQI-listed Naver blog loaded without a dated announcement on the first page",
+    "사단법인 나눔고용복지재단": "36 PQI schedule-site links nanumgosi.kr failed DNS; 19 nanumedu.kr/application/guide.asp returned 404 and the domain now shows an unrelated property website; the current foundation notices did not identify a future qualification exam"
+  },
+  "future_exam_events_added": 0
+}

@@ -1,0 +1,118 @@
+{
+  "source_id": "seaman-2026-dec-cbt",
+  "status": "published_and_imported",
+  "official_calendar_url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",
+  "raw_snapshot": "raw/seaman_2026_dec_rounds.json",
+  "raw_snapshot_sha256": "bff4dd49736129ad8f488be1e0c789120b2dfbfaf4d94f380eeb1acd487bc8d0",
+  "collected_at_kst": "2026-11-25T20:10:23+09:00",
+  "event_count": 7,
+  "covered_qualification_names": [
+    "기관사",
+    "소형선박조종사",
+    "항해사"
+  ],
+  "events": [
+    {
+      "id": "seaman-2026-dec-cbt:22:항해사",
+      "qualification_id": "NP:항해사",
+      "round_label": "상시필기 제22회, 1급, 2급 (상선/어선)",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-02",
+      "result_date": "2026-12-02"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:22:기관사",
+      "qualification_id": "NP:기관사",
+      "round_label": "상시필기 제22회, 1급, 2급",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-02",
+      "result_date": "2026-12-02"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:23:항해사",
+      "qualification_id": "NP:항해사",
+      "round_label": "상시필기 제23회, 3급, 5급 (상선/어선, 5급 국내한정 포함)",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-03",
+      "result_date": "2026-12-03"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:23:기관사",
+      "qualification_id": "NP:기관사",
+      "round_label": "상시필기 제23회, 3급, 5급 (5급 국내한정 포함)",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-03",
+      "result_date": "2026-12-03"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:24:항해사",
+      "qualification_id": "NP:항해사",
+      "round_label": "상시필기 제24회, 4급, 6급 (상선/어선)",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-04",
+      "result_date": "2026-12-04"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:24:기관사",
+      "qualification_id": "NP:기관사",
+      "round_label": "상시필기 제24회, 4급, 6급",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-04",
+      "result_date": "2026-12-04"
+    },
+    {
+      "id": "seaman-2026-dec-cbt:24:소형선박조종사",
+      "qualification_id": "NP:소형선박조종사",
+      "round_label": "상시필기 제24회, 단일종목",
+      "registration_start": "2026-11-24",
+      "exam_start": "2026-12-04",
+      "result_date": "2026-12-04"
+    }
+  ],
+  "grade_evidence_by_round": {
+    "22": {
+      "항해사": [
+        "1급항해사(상선)",
+        "2급항해사(상선)",
+        "1급항해사(어선)",
+        "2급항해사(어선)"
+      ],
+      "기관사": [
+        "1급기관사",
+        "2급기관사"
+      ]
+    },
+    "23": {
+      "항해사": [
+        "3급항해사(상선)",
+        "5급항해사(상선)",
+        "3급항해사(어선)",
+        "5급항해사(어선)",
+        "5급항해사(국내한정 상선)",
+        "5급항해사(국내한정 어선)"
+      ],
+      "기관사": [
+        "3급기관사",
+        "5급기관사",
+        "5급기관사(국내한정)"
+      ]
+    },
+    "24": {
+      "항해사": [
+        "4급항해사(상선)",
+        "6급항해사(상선)",
+        "4급항해사(어선)",
+        "6급항해사(어선)"
+      ],
+      "기관사": [
+        "4급기관사",
+        "6급기관사"
+      ],
+      "소형선박조종사": [
+        "소형선박조종사"
+      ]
+    }
+  },
+  "unmapped": "상선교류/어선교류 시험은 운항사와 같은 자격으로 입증되지 않아 연결하지 않음.",
+  "caveat": "Official site says round dates may change. CBT seats are limited, so application may close before the listed 18:00 deadline."
+}

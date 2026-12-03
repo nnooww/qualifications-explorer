@@ -1,0 +1,27 @@
+{
+  "checked_at_kst": "2026-11-27T19:23:35+09:00",
+  "pqi_archive_sha256": "0f3d777d3d76f33feea5a5373ad00e7b11354394b78576b3680307d92e8b3b6e",
+  "exact_current_qualifications": 349,
+  "official_guide_counts": {
+    "gonr_recurring_guide_no_exact_exam": 69,
+    "keca_linked_2017_notice_no_future_exam": 45,
+    "pqi_identity_only:한국교육문화협회": 25,
+    "pqi_identity_only:한국미디어창업연구소": 72,
+    "pqi_identity_only:한국심리교육협회": 32,
+    "pqi_identity_only:한국예술교육원": 69,
+    "psychology_dated_course_windows": 37
+  },
+  "gonr_schedule_url": "https://www.gonr.kr/main/page.html?pid=93",
+  "gonr_schedule_image": "raw/private_batch_d_gonr_exam_schedule_20261127.jpg",
+  "gonr_schedule_sha256": "ff70605b7650c6e5b927339bb6435264bc203311116831422e43ecb736f78640",
+  "gonr_current_qualification_list_url": "https://www.gonr.kr/main/page.html?pid=26",
+  "gonr_current_qualification_list_image": "raw/private_batch_d_gonr_registration_20261127.jpg",
+  "gonr_current_qualification_list_sha256": "dc8f43104255ad919f7da48d3a12ebdee2266af9392ba8d624b75c5f0f9e8fc2",
+  "gonr_no_import_reason": "The weekly rule is issuer-wide but does not explicitly assign each registered qualification and grade to every Friday. The qualification introduction also requires course completion before the exam.",
+  "modoo_closed_raw": "raw/private_batch_d_modoo_closed_20261127.html",
+  "modoo_closed_sha256": "fa26d1417b43bd1a93b5d59906a85de4cd38abddb83605fc3e837b1ab1c74506",
+  "keca_legacy_notices_archive_sha256": "8dc8fcb0fe6515d0042ebcf7e3215f7279fbbf8191bf22e84442217b86eb2b4b",
+  "keca_legacy_notices_checked": 45,
+  "psychology_2026_exam_events": 371,
+  "future_exam_events_imported_by_this_script": 0
+}

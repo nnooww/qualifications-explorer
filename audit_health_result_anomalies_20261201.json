@@ -1,0 +1,68 @@
+{
+  "checked_at_kst": "2026-12-01T10:50:53+09:00",
+  "source_url": "https://www.data.go.kr/data/15061941/fileData.do",
+  "raw_path": "raw/health_exam_schedule.csv",
+  "raw_sha256": "26d6f31ca3aec42807af0e459be55ab764e6cd7d31ca82735cd45b765df65e6b",
+  "source_encoding": "cp949",
+  "anomalies": [
+    {
+      "event_id": "15061941:174",
+      "source_row": 174,
+      "exam_title": "2007년 제7회 의지보조기기사 시험",
+      "exam_start": "2007-03-17",
+      "source_announced_result": "2007-03-03",
+      "same_round_general_exam": null,
+      "api_needs_review": true,
+      "api_quality_issue": "합격 발표일이 시험일보다 빠릅니다",
+      "interpretation": "The source prints a result date before the exam; the correct date is unknown."
+    },
+    {
+      "event_id": "15061941:692",
+      "source_row": 692,
+      "exam_title": "2021년 제22회 의지보조기기사 실기시험",
+      "exam_start": "2022-02-05",
+      "source_announced_result": "2021-12-16",
+      "same_round_general_exam": {
+        "id": "15061941:678",
+        "exam_start": "2021-11-27",
+        "result_date": "2022-02-16"
+      },
+      "api_needs_review": true,
+      "api_quality_issue": "합격 발표일이 시험일보다 빠릅니다",
+      "interpretation": "The source's practical-exam result date falls between its written and practical exams; it cannot be treated as the practical result."
+    },
+    {
+      "event_id": "15061941:735",
+      "source_row": 735,
+      "exam_title": "2022년 제23회 의지보조기기사 실기시험",
+      "exam_start": "2023-02-11",
+      "source_announced_result": "2022-12-15",
+      "same_round_general_exam": {
+        "id": "15061941:722",
+        "exam_start": "2022-11-26",
+        "result_date": "2023-02-22"
+      },
+      "api_needs_review": true,
+      "api_quality_issue": "합격 발표일이 시험일보다 빠릅니다",
+      "interpretation": "The source's practical-exam result date falls between its written and practical exams; it cannot be treated as the practical result."
+    },
+    {
+      "event_id": "15061941:773",
+      "source_row": 773,
+      "exam_title": "2023년 제24회 의지보조기기사 실기시험",
+      "exam_start": "2024-02-17",
+      "source_announced_result": "2023-12-14",
+      "same_round_general_exam": {
+        "id": "15061941:760",
+        "exam_start": "2023-11-25",
+        "result_date": "2024-02-27"
+      },
+      "api_needs_review": true,
+      "api_quality_issue": "합격 발표일이 시험일보다 빠릅니다",
+      "interpretation": "The source's practical-exam result date falls between its written and practical exams; it cannot be treated as the practical result."
+    }
+  ],
+  "frontend_invalid_result_hidden": true,
+  "decision": "Keep the exact source in raw_payload_json and flag it in the API. The frontend hides these four invalid announcement dates. Do not invent or substitute a corrected result date. All four exams are historical and cannot become a next exam.",
+  "database_writes": 0
+}

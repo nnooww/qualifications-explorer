@@ -1,0 +1,50 @@
+{
+  "checked_at_kst": "2026-11-25T20:49:12+09:00",
+  "qualifications": [
+    {
+      "id": "P:2012-0403",
+      "name": "암산",
+      "managing_body": "한국브레인셈교육연구회",
+      "status": "등록완료",
+      "registration_number": "2012-0403",
+      "family": "private"
+    },
+    {
+      "id": "P:2012-0404",
+      "name": "주산",
+      "managing_body": "한국브레인셈교육연구회",
+      "status": "등록완료",
+      "registration_number": "2012-0404",
+      "family": "private"
+    }
+  ],
+  "identity_url": "https://brainsem.co.kr/brain/board.php?board=licenceonly&command=body&config=1&no=1",
+  "schedule_url": "https://brainsem.co.kr/brain/board.php?board=licenceonly&command=body&config=5&no=6",
+  "identity_raw_path": "raw/brainsem_identity_20261125.html",
+  "schedule_raw_path": "raw/brainsem_schedule_20261125.html",
+  "identity_sha256": "f70fa4db54e162016f21278b4f27f0a2ce78da80c9a2d1d193d61b935dbd82a2",
+  "schedule_sha256": "52c66d96907d2c8a81507dd34baf9563a3053986a22714a8ba9be61a23696bf2",
+  "imported": true,
+  "future_event_count": 4,
+  "published_rounds": [
+    {
+      "round": 3,
+      "registration_start": "2026-10-26",
+      "registration_end": "2026-11-15",
+      "exam_start": "2026-11-30",
+      "exam_end": "2026-12-12",
+      "registration_raw": "2026. 10. 26 - 11. 15",
+      "exam_raw": "11월 : 30 일 ~ 12월 12일"
+    },
+    {
+      "round": 4,
+      "registration_start": "2026-11-30",
+      "registration_end": "2026-12-20",
+      "exam_start": "2027-01-04",
+      "exam_end": "2027-01-16",
+      "registration_raw": "2026. 11. 30 - 12. 20",
+      "exam_raw": "2027년 1월 : 4일 ~ 16일"
+    }
+  ],
+  "limit": "The official calendar states a regional exam window. Individual examination date, time and center require confirmation by region; result weeks are not exact dates. No cumulative acquisition count was inferred from annual data."
+}

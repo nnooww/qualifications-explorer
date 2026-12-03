@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "verified_at_kst": "2026-11-25T21:22:15+09:00",
+  "scope": "National professional names 56-110, excluding four with saved dated future exams",
+  "counts": {
+    "total": 51,
+    "saved_dated_excluded": 4,
+    "source_statuses": {
+      "center_and_candidate_booking": 1,
+      "credential_review_no_common_exam": 1,
+      "credential_routes_and_course_assessment_no_common_day": 1,
+      "designated_training_no_separate_national_exam": 2,
+      "distinct_exam_qualification": 1,
+      "future_date_not_announced_on_checked_page": 1,
+      "institutional_application_no_common_exam": 1,
+      "last_published_exam_past": 8,
+      "official_military_method_no_public_future_day": 9,
+      "official_overview_no_next_date": 2,
+      "official_program_page_no_future_day": 1,
+      "official_teacher_license_framework_no_future_day": 5,
+      "prerequisite_exam_schedule_empty": 1,
+      "provider_overview_no_next_day": 1,
+      "province_announced_exam_no_national_day": 1,
+      "recognized_training_no_common_exam": 1,
+      "separate_prerequisite_exam_past": 1,
+      "statutory_eligibility_and_continuing_education": 1,
+      "statutory_exam_notice_no_future_day_verified": 1,
+      "statutory_provider_exam_no_public_future_day_verified": 1,
+      "statutory_provider_selection_exam_no_future_day": 1,
+      "training_and_application_no_common_exam": 4,
+      "training_and_credential_application_no_common_exam": 1,
+      "training_and_recognition_no_common_exam": 1,
+      "training_and_review_no_common_exam": 1,
+      "training_and_screening_no_common_exam": 1,
+      "training_selection_not_common_exam": 1
+    }
+  },
+  "by_qualification": {
+    "NP:수산물검사관": {
+      "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000478503",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "법령상 국가검역검사기관의 장이 수산물검사관 전형시험을 시행합니다. 확인한 조문에는 다음 시험 날짜가 없으며, 수산물품질관리사 시험과는 다른 자격입니다.",
+      "status_label": "다음 전형일 미공개"
+    },
+    "NP:수중무인기조작사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:수중발파사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:실기교사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "교원자격검정령에는 서류심사 방식의 무시험검정 경로가 명시되어 있습니다. 이 조문에는 해당 교원 자격의 다음 시험 날짜가 없으며, 다른 검정 경로의 가능성을 배제하지 않습니다.",
+      "status_label": "자격검정 경로별 확인"
+    },
+    "NP:심해잠수사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:아마추어무선기사": {
+      "url": "https://www.cq.or.kr/qh_quagm02_003.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 자격검정 안내에는 정기 또는 수시 검정 방식이 설명되어 있지만, 확인한 페이지에는 개별 다음 시험 날짜가 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:아이돌봄사": {
+      "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713596&mid=mda700",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "소관 부처 안내는 교육 이수와 결격사유 및 건강 확인 후 자격을 발급하는 절차를 설명합니다. 이 페이지에는 전국 공통 자격시험 날짜가 없습니다.",
+      "status_label": "교육과 심사 일정 확인"
+    },
+    "NP:안마사": {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025773703",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "법령은 지정 교육 또는 수련과 시도지사의 자격 인정을 규정합니다. 확인한 조문에는 전국 공통 시험 날짜가 없습니다.",
+      "status_label": "교육과 인정 절차 확인"
+    },
+    "NP:어린이집원장": {
+      "url": "https://chrd.childcare.go.kr/ctis/content/cnt_intro_06.jsp",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 자격 안내는 학력과 경력 등의 요건을 서류로 심사하는 발급 방식을 설명합니다. 이 자료에는 공통 시험 날짜가 없습니다.",
+      "status_label": "자격 심사 방식"
+    },
+    "NP:연구실안전관리사": {
+      "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=96&mId=310&mPid=121&nttSeqNo=3186641&sCode=user",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "과학기술정보통신부의 2026년 결과 공고를 확인했습니다. 이 공고에는 다음 시험 날짜가 없습니다.",
+      "status_label": "2027년 시험일 미공개"
+    },
+    "NP:영상판독사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:영양교사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "교원자격검정령에는 서류심사 방식의 무시험검정 경로가 명시되어 있습니다. 이 조문에는 해당 교원 자격의 다음 시험 날짜가 없으며, 다른 검정 경로의 가능성을 배제하지 않습니다.",
+      "status_label": "자격검정 경로별 확인"
+    },
+    "NP:위생사": {
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?itm_seq=21&seq=7",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국시원에 표시된 2026년 시험일은 11월 21일로 지났습니다. 확인한 페이지에는 2027년 시험일이 없습니다.",
+      "status_label": "2027년 시험일 미공개"
+    },
+    "NP:의료사회복지사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "사회복지사업법은 사회복지사 1급 취득 후 지정기관 수련을 통해 이 영역별 자격을 부여한다고 규정합니다. 사회복지사 1급 국가시험 날짜를 이 자격의 시험일로 옮기지 않습니다.",
+      "status_label": "지정 수련기관 확인"
+    },
+    "NP:임상영양사": {
+      "url": "https://www.kidee2011.or.kr/board/uploaded/hz_board_notice/17691569161.pdf",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 2026년 시험 공고의 시험일은 4월 26일로 지났습니다. 확인한 공고에는 이후 시험 날짜가 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:자동차운전면허": {
+      "url": "https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 예약 페이지에서 시험장과 면허 종류를 선택해야 가능한 날짜를 확인할 수 있습니다. 전국에 공통으로 적용할 한 날짜는 이 페이지에 없습니다.",
+      "status_label": "시험장별 예약일 확인"
+    },
+    "NP:자동차운전전문학원강사": {
+      "url": "https://www.safedriving.or.kr/itGuide/selectItGuide01.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 안내는 연간 시험 계획을 해당 연도 초에 공고한다고 설명합니다. 확인한 안내 페이지에는 이후 시험 날짜가 없습니다.",
+      "status_label": "다음 시행일 미공개"
+    },
+    "NP:자동차운전전문학원기능검정원": {
+      "url": "https://www.safedriving.or.kr/itGuide/selectItGuide01.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 안내는 연간 시험 계획을 해당 연도 초에 공고한다고 설명합니다. 확인한 안내 페이지에는 이후 시험 날짜가 없습니다.",
+      "status_label": "다음 시행일 미공개"
+    },
+    "NP:장례지도사": {
+      "url": "https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=1000572164",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "법령은 지정 교육과 자격 심사 절차를 규정합니다. 확인한 조문에는 전국 공통 시험 날짜가 없습니다.",
+      "status_label": "교육 이수와 자격 심사"
+    },
+    "NP:장제사": {
+      "url": "https://www.horsepia.com/hp/pa/hq/PAHQ2010/list.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "한국마사회 공식 검정 목록의 2026년 실기일은 10월 23일로 지났습니다. 확인한 목록에는 이후 시험일이 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:재활승마지도사": {
+      "url": "https://www.horsepia.com/hp/pa/hq/PAHQ2010/list.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "한국마사회 공식 검정 목록의 2026년 실기기간은 10월 16일에 끝났습니다. 확인한 목록에는 이후 시험일이 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:전문간호사": {
+      "url": "https://exam.koreanursing.or.kr/www/front/exam/schedule.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "대한간호협회 공식 일정의 2026년 1차와 2차 시험은 7월 5일과 8월 23일로 지났습니다. 확인한 공식 일정에는 2027년 시험일이 없습니다.",
+      "status_label": "2027년 시험일 미공개"
+    },
+    "NP:전문상담교사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "교원자격검정령에는 서류심사 방식의 무시험검정 경로가 명시되어 있습니다. 이 조문에는 해당 교원 자격의 다음 시험 날짜가 없으며, 다른 검정 경로의 가능성을 배제하지 않습니다.",
+      "status_label": "자격검정 경로별 확인"
+    },
+    "NP:정교사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "교원자격검정령에는 서류심사 방식의 무시험검정 경로가 명시되어 있습니다. 이 조문에는 해당 교원 자격의 다음 시험 날짜가 없으며, 다른 검정 경로의 가능성을 배제하지 않습니다.",
+      "status_label": "자격검정 경로별 확인"
+    },
+    "NP:정신건강간호사": {
+      "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+      "status_label": "수련 후 자격 신청"
+    },
+    "NP:정신건강사회복지사": {
+      "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+      "status_label": "수련 후 자격 신청"
+    },
+    "NP:정신건강임상심리사": {
+      "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+      "status_label": "수련 후 자격 신청"
+    },
+    "NP:정신건강작업치료사": {
+      "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+      "status_label": "수련 후 자격 신청"
+    },
+    "NP:종자관리사": {
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1021657079",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "법령은 관련 자격과 경력에 따른 종자관리사 등록 요건을 규정합니다. 공식 종자원 정기교육 공고는 기존 등록자 대상 교육으로 신규 자격시험일이 아닙니다.",
+      "status_label": "자격요건과 등록 확인"
+    },
+    "NP:주택관리사": {
+      "url": "https://www.q-net.or.kr/anc001.do?gId=59&gSite=L&id=anc00101",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "연결된 Q-Net 시험은 주택관리사보 시험입니다. 주택관리사 자격에 그 시험 날짜를 그대로 표시하지 않습니다. 확인한 페이지에서 다음 날짜도 검증되지 않았습니다.",
+      "status_label": "주택관리사보와 구분"
+    },
+    "NP:준교사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "교원자격검정령에는 서류심사 방식의 무시험검정 경로가 명시되어 있습니다. 이 조문에는 해당 교원 자격의 다음 시험 날짜가 없으며, 다른 검정 경로의 가능성을 배제하지 않습니다.",
+      "status_label": "자격검정 경로별 확인"
+    },
+    "NP:직업능력개발훈련교사": {
+      "url": "https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsId=000117&lsJoLnkSeq=1000907327&print=print",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "법령은 직업능력개발훈련교사 양성과정 이수 등 자격요건을 갖춘 뒤 자격증을 발급받도록 규정합니다. 과정별 평가는 있을 수 있지만 이 조문은 전국 공통 시험일을 정하지 않습니다.",
+      "status_label": "양성과정과 발급 확인"
+    },
+    "NP:진술조력인": {
+      "url": "https://moj.go.kr/bbs/moj/184/603872/artclView.do",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "확인한 법무부 공고는 진술조력인 교육 대상자 선발 안내입니다. 해당 공고의 선발일을 공통 자격시험일로 표시하지 않습니다.",
+      "status_label": "교육 대상자 선발 공고"
+    },
+    "NP:철도안전전문기술자": {
+      "url": "https://kreta.kr/apply/qualify-standard.php",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 협회 안내에는 경력에 따른 자격 경로와 교육과정 수료 시의 검정이 있습니다. 분야와 과정에 따라 달라지므로 확인한 페이지에는 모든 등급에 공통인 다음 시험일이 없습니다.",
+      "status_label": "분야별 과정 일정 확인"
+    },
+    "NP:철도운행안전관리자": {
+      "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=64665",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "철도안전법 시행령은 인정된 교육기관의 교육훈련 수료를 자격요건으로 규정합니다. 확인한 조문에는 전국 공통 시험일이 없습니다.",
+      "status_label": "인정 교육기관 일정 확인"
+    },
+    "NP:축산물품질평가사": {
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0037&lsiSeq=289591&urlMode=lsScJoRltInfoR",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "축산법은 축산물품질평가원이 시행하는 자격시험 합격과 양성교육 이수를 요구합니다. 확인한 공식 자료에서 다음 자격시험일은 검증되지 않았으며 직원 채용시험 날짜를 대입하지 않습니다.",
+      "status_label": "다음 자격시험일 미공개"
+    },
+    "NP:탄약안전관리사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:평생교육사": {
+      "url": "https://lledu.nile.or.kr/issue/application/",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국가평생교육진흥원 안내는 교육과 실습을 이수한 기관을 통한 자격증 신청 절차를 설명합니다. 이 페이지에는 공통 시험일이 없습니다.",
+      "status_label": "이수 기관 통해 신청"
+    },
+    "NP:폭발물처리사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:학교사회복지사": {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "사회복지사업법은 사회복지사 1급 취득 후 지정기관 수련을 통해 이 영역별 자격을 부여한다고 규정합니다. 사회복지사 1급 국가시험 날짜를 이 자격의 시험일로 옮기지 않습니다.",
+      "status_label": "지정 수련기관 확인"
+    },
+    "NP:한국수어교원": {
+      "url": "https://license.kpc.or.kr/nasec/qplus/main.do?qcertiCode=KSLT&qtype=qplus",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "공식 한국수어 교육능력 검정시험 페이지에는 시험일정이 없다고 표시됩니다. 이 검정시험은 한국수어교원 자격 취득 경로 중 하나로, 두 자격의 일정을 혼동하지 않습니다.",
+      "status_label": "선행 시험 일정 미공개"
+    },
+    "NP:한국어교원": {
+      "url": "https://www.q-net.or.kr/rcv003.do?gId=36&gSite=L&id=rcv00305",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "Q-Net의 한국어교육능력검정시험은 한국어교원 자격 취득의 한 경로에서 요구되는 별도 시험입니다. 지난 검정시험 날짜를 한국어교원 자격의 다음 시험일로 표시하지 않습니다.",
+      "status_label": "자격심사와 선행 시험 구분"
+    },
+    "NP:한약업사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&efYd=20261112&lsiSeq=291819",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "약사법 시행령은 한약업사 시험을 시도지사가 시행하고 시험 30일 전 공고하도록 규정합니다. 이 조문에는 전국 공통 시험 날짜가 없습니다.",
+      "status_label": "시도별 시험공고 확인"
+    },
+    "NP:한약조제사": {
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2011/1/view.do?itm_seq=25&seq=7",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "국시원 공식 일정 페이지는 시험일과 접수일 및 발표일을 추후 공지로 표시합니다. 정확한 날짜가 게시되기 전에는 다음 시험일을 확정할 수 없습니다.",
+      "status_label": "시험일 추후 공지"
+    },
+    "NP:함정손상통제사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:항공장구관리사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:행정사": {
+      "url": "https://www.q-net.or.kr/site/haengjung",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "Q-Net 행정사 홈페이지는 2026년 제14회 시행계획을 안내합니다. 확인한 페이지에서는 2027년 시험일을 검증하지 못했습니다.",
+      "status_label": "2027년 시험일 미공개"
+    },
+    "NP:헬기정비사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260804&lsiSeq=288529",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "현행 군인사법 시행규칙에서 해당 국방자격의 종목과 검정 체계를 확인했습니다. 이 법령에는 해당 종목의 다음 공개 검정 날짜가 없습니다.",
+      "status_label": "부대별 검정일 미공개"
+    },
+    "NP:화재조사관": {
+      "url": "https://www.nfsa.go.kr/nfa/news/notice/",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "소방청 공지에서 2026년 시험 결과 공고를 확인했습니다. 확인한 공지에는 다음 시험 날짜가 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:환경영향평가사": {
+      "url": "https://keiti.re.kr/site/keiti/02/10202020000002018092810.jsp?tabNo=2",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "한국환경산업기술원 안내는 환경영향평가사의 필기와 면접 자격검정 절차를 설명합니다. 확인한 페이지에는 다음 시험 날짜가 없습니다.",
+      "status_label": "다음 시험일 미공개"
+    },
+    "NP:환지사": {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260918&lsiSeq=288867",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "농어촌정비법 시행령은 환지사 시험의 일시와 장소를 90일 전에 공고하도록 규정합니다. 확인한 법령에는 다음 시험 날짜가 없고 소관 부처 공고도 이번 확인에서 검증되지 않았습니다.",
+      "status_label": "다음 시험공고 대기"
+    }
+  },
+  "display_rule": "Show a note only when no exact future exam date is available for the qualification. Notes describe the linked page, not all possible future notices."
+}

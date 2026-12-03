@@ -1,0 +1,85 @@
+{
+  "source_url": "https://www.historyexam.go.kr/pst/view.do?bbs=noti&pst_sno=1000030163",
+  "source_sha256": "8ba7ce211d60bfab636f1a36e0c3d5e97080044b9177598b5b2e38f02e538bce",
+  "published_on": "2026-11-03",
+  "family": "public_certification",
+  "qualification_name": "한국사능력검정시험",
+  "events": [
+    {
+      "round": 82,
+      "exam_date": "2027-02-13",
+      "exam_kind": "심화",
+      "registration_start": "2027-01-12",
+      "registration_end": "2027-01-19",
+      "registration_weekday_conflict": [],
+      "cancellation_registration_start": "2027-01-26",
+      "cancellation_registration_end": "2027-01-29",
+      "registration_raw": "1.12.( 화 ) 10:00 ~ 1.19.( 화 ) 17:00",
+      "cancellation_registration_raw": "1.26.( 화 ) 10:00 ~ 1.29.( 금 ) 17:00",
+      "exam_date_raw": "2.13.( 토 )"
+    },
+    {
+      "round": 83,
+      "exam_date": "2027-05-23",
+      "exam_kind": "기본 및 심화",
+      "registration_start": "2027-04-20",
+      "registration_end": "2027-04-27",
+      "registration_weekday_conflict": [],
+      "cancellation_registration_start": "2027-05-04",
+      "cancellation_registration_end": "2027-05-07",
+      "registration_raw": "4.20.( 화 ) 10:00 ~ 4.27.( 화 ) 17:00",
+      "cancellation_registration_raw": "5.4.( 화 ) 10:00 ~ 5.7.( 금 ) 17:00",
+      "exam_date_raw": "5.23.(일 )"
+    },
+    {
+      "round": 84,
+      "exam_date": "2027-08-07",
+      "exam_kind": "기본 및 심화",
+      "registration_start": "2027-07-06",
+      "registration_end": "2027-07-13",
+      "registration_weekday_conflict": [],
+      "cancellation_registration_start": "2027-07-20",
+      "cancellation_registration_end": "2027-07-23",
+      "registration_raw": "7.6.( 화 ) 10:00 ~ 7.13.( 화 ) 17:00",
+      "cancellation_registration_raw": "7.20.( 화 ) 10:00 ~ 7.23.( 금 ) 17:00",
+      "exam_date_raw": "8.7.( 토 )"
+    },
+    {
+      "round": 85,
+      "exam_date": "2027-10-16",
+      "exam_kind": "심화",
+      "registration_start": null,
+      "registration_end": null,
+      "registration_weekday_conflict": [
+        {
+          "date": "2027-09-06",
+          "published_weekday": "화",
+          "calendar_weekday": "월"
+        },
+        {
+          "date": "2027-09-13",
+          "published_weekday": "화",
+          "calendar_weekday": "월"
+        }
+      ],
+      "cancellation_registration_start": "2027-09-28",
+      "cancellation_registration_end": "2027-10-01",
+      "registration_raw": "9.6.( 화 ) 10:00 ~ 9.13.( 화 ) 17:00",
+      "cancellation_registration_raw": "9.28.( 화 ) 10:00 ~ 10.1.( 금 ) 17:00",
+      "exam_date_raw": "10.16.( 토 )"
+    },
+    {
+      "round": 86,
+      "exam_date": "2027-11-27",
+      "exam_kind": "심화",
+      "registration_start": "2027-11-02",
+      "registration_end": "2027-11-09",
+      "registration_weekday_conflict": [],
+      "cancellation_registration_start": "2027-11-10",
+      "cancellation_registration_end": "2027-11-12",
+      "registration_raw": "11.2.( 화 ) 10:00 ~ 11.9.( 화 ) 17:00",
+      "cancellation_registration_raw": "11.10.( 수 ) 13:00 ~ 11.12.( 금 ) 17:00",
+      "exam_date_raw": "11.27.( 토 )"
+    }
+  ]
+}

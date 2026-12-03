@@ -1,0 +1,180 @@
+{
+  "as_of_kst": "2026-12-03T09:35:51+09:00",
+  "meaning": "An announced multi-day exam window without an exact subject date is counted in preliminary_window_only and without_saved_future_date, not saved_future_or_ongoing_date. A source note explains the checked official page or method, not that every individual qualification was inspected or has no exam.",
+  "by_scope": {
+    "national_professional": {
+      "visible": 182,
+      "saved_future_or_ongoing_date": 76,
+      "without_saved_future_date": 106,
+      "source_note:official_notice": 70,
+      "source_note:issuer_exam_guide": 31,
+      "preliminary_window_only": 1,
+      "source_note:rolling_exam": 3,
+      "source_note:issuer_schedule_page": 2
+    },
+    "national_technical": {
+      "visible": 50,
+      "saved_future_or_ongoing_date": 40,
+      "without_saved_future_date": 10,
+      "source_note:rolling_exam": 8,
+      "source_note:official_notice": 2
+    },
+    "private": {
+      "visible": 68518,
+      "without_saved_future_date": 68216,
+      "no_verified_schedule_note": 60327,
+      "source_note:on_demand_exam": 2920,
+      "source_note:pqi_registration": 935,
+      "source_note:issuer_course_guide": 724,
+      "source_note:official_course_online_exam": 200,
+      "source_note:issuer_exam_guide": 500,
+      "source_note:issuer_home": 955,
+      "source_note:registration_record": 601,
+      "source_note:provider_access_limited": 218,
+      "source_note:academic_assessment": 144,
+      "source_note:course_schedule": 248,
+      "source_note:issuer_notice": 172,
+      "source_note:official_registered_list": 109,
+      "saved_future_or_ongoing_date": 302,
+      "source_note:issuer_recurring_exam_guide": 69,
+      "source_note:issuer_calendar": 68,
+      "source_note:institution_exam_calendar_unconfirmed": 25,
+      "source_note:issuer_schedule_page": 1
+    },
+    "public_certification": {
+      "visible": 3,
+      "saved_future_or_ongoing_date": 3
+    },
+    "qnet": {
+      "visible": 590,
+      "saved_future_or_ongoing_date": 552,
+      "without_saved_future_date": 38,
+      "source_note:official_notice": 11,
+      "no_verified_schedule_note": 3,
+      "preliminary_window_only": 24,
+      "source_note:preliminary_window": 24
+    }
+  },
+  "top_private_issuers_without_a_source_note": [
+    {
+      "issuer": "사단법인대한공예협회",
+      "qualifications": 68
+    },
+    {
+      "issuer": "큰나무사회적협동조합",
+      "qualifications": 68
+    },
+    {
+      "issuer": "주식회사 더존에듀",
+      "qualifications": 68
+    },
+    {
+      "issuer": "(사)한국문화교육협회",
+      "qualifications": 68
+    },
+    {
+      "issuer": "(주)한국자격증교육협회",
+      "qualifications": 66
+    },
+    {
+      "issuer": "한국평생학습진흥원",
+      "qualifications": 66
+    },
+    {
+      "issuer": "(주)한국민간자격교육협회",
+      "qualifications": 65
+    },
+    {
+      "issuer": "한국교육협회",
+      "qualifications": 64
+    },
+    {
+      "issuer": "(주)한국평생교육진흥협회",
+      "qualifications": 64
+    },
+    {
+      "issuer": "주식회사 미라클에이지아이",
+      "qualifications": 63
+    },
+    {
+      "issuer": "주식회사 미래사회교육재단",
+      "qualifications": 62
+    },
+    {
+      "issuer": "미래창의영재교육연구원",
+      "qualifications": 62
+    },
+    {
+      "issuer": "(주)중앙교육",
+      "qualifications": 61
+    },
+    {
+      "issuer": "주)하람",
+      "qualifications": 60
+    },
+    {
+      "issuer": "시민작은도서관협회",
+      "qualifications": 60
+    },
+    {
+      "issuer": "한국행복평생교육원",
+      "qualifications": 59
+    },
+    {
+      "issuer": "(주)여기스터디",
+      "qualifications": 59
+    },
+    {
+      "issuer": "한국직업교육평가개발원",
+      "qualifications": 58
+    },
+    {
+      "issuer": "(주)한국원격교육진흥원",
+      "qualifications": 58
+    },
+    {
+      "issuer": "산해정인성문화진흥회",
+      "qualifications": 57
+    },
+    {
+      "issuer": "한국창업능력개발원",
+      "qualifications": 57
+    },
+    {
+      "issuer": "한국방과후교육진흥원",
+      "qualifications": 57
+    },
+    {
+      "issuer": "(주)휴넷",
+      "qualifications": 57
+    },
+    {
+      "issuer": "주식회사 한국자격관리협회",
+      "qualifications": 57
+    },
+    {
+      "issuer": "주식회사 한국이러닝교육센터",
+      "qualifications": 56
+    },
+    {
+      "issuer": "사단법인 한국복지목회협의회",
+      "qualifications": 55
+    },
+    {
+      "issuer": "사단법인국제생활공예연합회",
+      "qualifications": 55
+    },
+    {
+      "issuer": "세종사이버대학교",
+      "qualifications": 54
+    },
+    {
+      "issuer": "한국일자리창출협회",
+      "qualifications": 54
+    },
+    {
+      "issuer": "(주)이이비네트웍스",
+      "qualifications": 54
+    }
+  ]
+}

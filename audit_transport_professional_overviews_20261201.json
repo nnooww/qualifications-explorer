@@ -1,0 +1,76 @@
+{
+  "checked_at_kst": "2026-12-01T11:03:17+09:00",
+  "rows": [
+    {
+      "id": "NP:자동차운전면허",
+      "name": "자동차운전면허",
+      "file": "driving_license.html",
+      "url": "https://www.safedriving.or.kr/dtGuide/selectDtGuide16.do?menuCd=MN-PO-1116",
+      "evidence": [
+        "운전면허의 종류",
+        "운전할 수 있는 차량"
+      ],
+      "overview": "면허 종류에 따라 운전할 수 있는 차량의 범위가 정해지는 운전 자격입니다.",
+      "raw_path": "raw/transport_professional_overviews_20261201/driving_license.html",
+      "sha256": "e4778cced6be6bdf2114152e95e7eace1899fd6bf5ef3d1d217a917bad4330a8",
+      "evidence_found": [
+        "운전면허의 종류",
+        "운전할 수 있는 차량"
+      ]
+    },
+    {
+      "id": "NP:버스운전자격",
+      "name": "버스운전자격",
+      "file": "bus.html",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050200",
+      "evidence": [
+        "버스운전 자격시험",
+        "사업용(영업용) 여객자동차를 운전하고자 하는 자"
+      ],
+      "overview": "사업용 여객자동차 운전업무에 필요한 자격으로, 안전운행과 운송서비스를 다룹니다.",
+      "raw_path": "raw/transport_professional_overviews_20261201/bus.html",
+      "sha256": "035b82128b69385b65296a709fd020dc8a1bba4704fac290506d6337ad8f322f",
+      "evidence_found": [
+        "버스운전 자격시험",
+        "사업용(영업용) 여객자동차를 운전하고자 하는 자"
+      ]
+    },
+    {
+      "id": "NP:화물운송종사자격",
+      "name": "화물운송종사자격",
+      "file": "freight.html",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050300",
+      "evidence": [
+        "화물운송종사 자격시험",
+        "사업용(영업용) 화물자동차를 운전하고자 하는 자"
+      ],
+      "overview": "사업용 화물자동차 운전업무에 필요한 자격으로, 화물취급과 안전운행을 다룹니다.",
+      "raw_path": "raw/transport_professional_overviews_20261201/freight.html",
+      "sha256": "89dec175d2a14710d81eb42dd260d94a1cfc9bf7fcb05c8887ecdf11ce0ef224",
+      "evidence_found": [
+        "화물운송종사 자격시험",
+        "사업용(영업용) 화물자동차를 운전하고자 하는 자"
+      ]
+    },
+    {
+      "id": "NP:택시운전자격",
+      "name": "택시운전자격",
+      "file": "taxi.html",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050400",
+      "evidence": [
+        "택시운전 자격시험",
+        "택시운수종사자의 자질"
+      ],
+      "overview": "택시 운수종사자에게 필요한 자격으로, 안전운행과 운송서비스를 다룹니다.",
+      "raw_path": "raw/transport_professional_overviews_20261201/taxi.html",
+      "sha256": "a134840be3f940047ae10295e526e73a57e01e9e57d3b8e4c71f88333e276039",
+      "evidence_found": [
+        "택시운전 자격시험",
+        "택시운수종사자의 자질"
+      ]
+    }
+  ],
+  "applied": true,
+  "applied_count": 4,
+  "applied_at_kst": "2026-12-01T11:04:06+09:00"
+}

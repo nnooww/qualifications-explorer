@@ -1,0 +1,54 @@
+{
+  "checked_at_kst": "2026-11-24",
+  "scope": "Official issuer pages examined for 2027 exam days. A missing date in these pages is not proof that the issuer will never publish a later announcement.",
+  "qualifications": [
+    {
+      "qualification_id": "P:2008-0645",
+      "name": "한자능력급수",
+      "managing_body": "(사)한국어문회",
+      "finding": "no_2027_exam_day_on_checked_official_pages",
+      "checked_pages": [
+        {
+          "url": "https://www.hanja.re.kr/",
+          "snapshot": "raw/hanja_re_home_20261124.html",
+          "sha256": "ddfbbd4ca931edb640ba0d240458a26b67c7f380dca9e295bb54156885b70591",
+          "exam_calendar_year": "2026",
+          "rounds": "112-115",
+          "last_exam_day": "2026-11-21"
+        },
+        {
+          "url": "https://www.hanja.re.kr/kccpt/apply/raMainExam.do",
+          "snapshot": "raw/hanja_re_regular_20261124.html",
+          "sha256": "63f05e82a5fe45c404820372be004a50832b1856322d68abbd0e850e1f16fcc6",
+          "last_exam_day": "2026-11-21"
+        },
+        {
+          "url": "https://www.hanja.re.kr/kccpt/apply/eaEveryExam.do",
+          "snapshot": "raw/hanja_re_special_20261124.html",
+          "sha256": "969c4ba8d3629c53ca7fd72e3db8655d0d3d9091048cd149487ea139a59f45c9",
+          "last_exam_day": "2026-12-19",
+          "date_disambiguation": "2027-01-15 on this page is the result announcement for 2026-12-19, not an exam day."
+        }
+      ],
+      "2027_events_imported": 0
+    },
+    {
+      "qualification_id": "P:2008-0255",
+      "name": "한자급수자격검정",
+      "managing_body": "사단법인 대한민국한자교육연구회ㆍ대한검정회",
+      "finding": "no_2027_exam_day_on_checked_official_calendar",
+      "checked_pages": [
+        {
+          "url": "https://www.hanja.ne.kr/apply/info01.asp",
+          "snapshot": "raw/hanja_ne_regular_20261124.html",
+          "sha256": "222a78ba065dca04e5715fe1ca069e158cee3ff25879ad674f4deac6dc990486",
+          "exam_calendar_year": "2026",
+          "rounds": "110-113",
+          "last_exam_day": "2026-11-28"
+        }
+      ],
+      "related_different_qualification": "The same issuer announced a 2027-02-27 한자·한문전문지도사 test, linked separately to P:2008-0254; it is not a 한자급수자격검정 date.",
+      "2027_events_imported": 0
+    }
+  ]
+}

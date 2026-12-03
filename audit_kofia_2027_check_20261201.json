@@ -1,0 +1,15 @@
+{
+  "checked_at_kst": "2026-12-01",
+  "issuer": "한국금융투자협회",
+  "official_schedule_page": "https://license.kofia.or.kr/examInfo/examYearly.do",
+  "official_json_url": "https://license.kofia.or.kr/examInfo/ajax/examYearlyMstInfo.do?rcptSttType=ALL&licenseCd=ALL",
+  "request_parameters": {"rcptSttType": "ALL", "licenseCd": "ALL"},
+  "raw_path": "raw/kofia_annual_all_20261201.json",
+  "raw_sha256": "68d62ae52f7b0828a3b8b4df417508a55102b47afe8e19a07551afcb7ef34c1a",
+  "returned_rows": 19,
+  "year_2027_rows": 0,
+  "latest_exam_date": "2026-12-20",
+  "latest_exam_already_in_database": true,
+  "new_events_imported": 0,
+  "interpretation": "The official annual JSON currently lists 2026 examinations only. Its later 2026 examinations were already saved. This check does not imply that 2027 examinations will not be announced later."
+}

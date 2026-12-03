@@ -1,0 +1,46 @@
+{
+  "checked_at_kst": "2026-11-25T20:43:59+09:00",
+  "scope": "ARPS and CPE official association exam center schedules, as published when checked",
+  "identity_source_url": "https://cyber.fpkorea.com/main/",
+  "identity_raw_path": "raw/fpkorea_qualification_identity_20261125.html",
+  "identity_sha256": "7959c3f2f4aee78515b1271cdabb77b6b4d81a9da788254ece81df5087128177",
+  "items": [
+    {
+      "rank": 61,
+      "qualification_id": "P:2020-004171",
+      "registration_number": "2020-004171",
+      "identity_verified_against_issuer": true,
+      "official_issuer_identity_url": "https://cyber.fpkorea.com/main/",
+      "official_exam_schedule_url": "https://test.fpkorea.com/schedule/?ct=arps",
+      "raw_schedule_path": "raw/fpkorea_arps_schedule_20261125.html",
+      "raw_schedule_sha256": "a5b08a10696ff3c3c396a9da09559cd1537abe8fba7a4ba28270f8ecff98f037",
+      "published_2026_exam_starts": [
+        "2026-11-21",
+        "2026-08-22",
+        "2026-04-25"
+      ],
+      "latest_published_exam_date": "2026-11-21",
+      "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+      "future_events_imported": 0
+    },
+    {
+      "rank": 71,
+      "qualification_id": "P:2021-005427",
+      "registration_number": "2021-005427",
+      "identity_verified_against_issuer": true,
+      "official_issuer_identity_url": "https://cyber.fpkorea.com/main/",
+      "official_exam_schedule_url": "https://test.fpkorea.com/schedule/?ct=cpe",
+      "raw_schedule_path": "raw/fpkorea_cpe_schedule_20261125.html",
+      "raw_schedule_sha256": "ac09c58c5e3e4e11b220da91b8caa84c88c710a11cb66758e771402b91c71b94",
+      "published_2026_exam_starts": [
+        "2026-11-07",
+        "2026-08-08",
+        "2026-04-11"
+      ],
+      "latest_published_exam_date": "2026-11-07",
+      "status": "official_calendar_no_future_exam_as_of_2026-11-25",
+      "future_events_imported": 0
+    }
+  ],
+  "limit": "The association presently shows only 2026 rounds and none after 2026-11-25; future publication remains possible. Annual PQI acquisitions were not used as cumulative totals."
+}

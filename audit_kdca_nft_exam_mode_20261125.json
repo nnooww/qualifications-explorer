@@ -1,0 +1,17 @@
+{
+  "checked_at_kst": "2026-11-25T21:36:31+09:00",
+  "qualification": {
+    "id": "P:2023-005987",
+    "name": "NFT인증평가사",
+    "registration_number": "2023-005987",
+    "managing_body": "한국데이터공인인증원 주식회사",
+    "status": "등록완료"
+  },
+  "requested_url": "https://kornft.org/exam/",
+  "final_official_url": "https://kdca.io/app/exam/index.php",
+  "raw_path": "raw/kdca_nft_exam_system_20261125.html",
+  "sha256": "9c5d6b6313e272c0a8db30df3b4cf395f18316ed660ba05bfc83ab451dd46f4b",
+  "status": "issuer_online_exam_application_no_public_fixed_exam_date_on_checked_page",
+  "name_difference": "Issuer page calls the same registration 데이터(NFT)인증평가사, whereas current PQI catalog name is NFT인증평가사. Do not treat them as two separate registered qualifications.",
+  "evidence": "Official exam system gives registration number 2023-005987 and separate exam application and participation steps; no common dated future session is shown on the checked public page."
+}

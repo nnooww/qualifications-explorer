@@ -1,0 +1,30 @@
+{
+  "checked_at_kst": "2026-11-25T20:40:33+09:00",
+  "qualification_id": "P:2013-2421",
+  "status": "official_live_json_no_future_date",
+  "official_page_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+  "official_ajax_url": "https://license.kofia.or.kr/examInfo/ajax/examYearlyMstInfo.do",
+  "ajax_request": {
+    "rcptSttType": "ALL",
+    "licenseCd": "FWM006"
+  },
+  "page_raw_path": "raw/kofia_investment_schedule_page_20261125.html",
+  "page_sha256": "6f45778acd12a33592f2695393ff0200f64064882720923e756a77f2d40dbb0a",
+  "json_raw_path": "raw/kofia_investment_20261125.json",
+  "json_sha256": "6cbae0469712560000c728fc0b87bc7f7a8a73db425dbc7f6bd9f30ffef57e5b",
+  "qualification_identity": {
+    "name": "투자자산운용사",
+    "issuer": "한국금융투자협회",
+    "status": "등록완료",
+    "registration_number": "2013-2421"
+  },
+  "published_exam_dates": [
+    "20260118",
+    "20260510",
+    "20260823",
+    "20261108"
+  ],
+  "latest_published_exam_date": "2026-11-08",
+  "future_events_imported": 0,
+  "limit": "The live AJAX response currently lists only 2026 dates; no 2027 dates for this registration were returned. This is a current response, not a prediction about future publication."
+}

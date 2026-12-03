@@ -1,0 +1,53 @@
+{
+  "source_id": "kotsa-traffic-safety-2026-dec",
+  "official_notice": "https://lic.kotsa.or.kr/tsportal/board/view.do?board_idx=1469&manage_idx=11&menu_idx=10&viewPage=1",
+  "official_pdf": "https://lic.kotsa.or.kr/board/boardFile/download/11/1469/4458.do",
+  "pdf_sha256": "98749b1a60a0aa0ffe5d99885230831dc781c12cf0b92121c7a34e232e26356c",
+  "qualification_id": "NP:교통안전관리자",
+  "event_rows": 15,
+  "first_exam": "2026-12-20",
+  "last_exam": "2026-12-24",
+  "venue_groups": [
+    {
+      "venues": "구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산",
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "sessions": "오전/오후 각 1회"
+    },
+    {
+      "venues": "청주",
+      "days": [
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "sessions": "20일 오후만, 평일 오전/오후 각 1회"
+    },
+    {
+      "venues": "상주/제주",
+      "days": [
+        "2026-12-20",
+        "2026-12-22",
+        "2026-12-24"
+      ],
+      "sessions": "20일 오후만, 22/24일 오전/오후 각 1회"
+    },
+    {
+      "venues": "화성",
+      "days": [
+        "2026-12-22",
+        "2026-12-24"
+      ],
+      "sessions": "22/24일 오전/오후 각 1회"
+    }
+  ],
+  "caveat": "The PDF covers five traffic safety manager fields in one credential. Sundays exclude Hwaseong; Cheongju, Sangju and Jeju are afternoon-only Sunday. Published calendar days are not guaranteed available seats; registration and changes must be checked on TS.",
+  "applied": true
+}

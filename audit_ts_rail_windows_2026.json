@@ -1,0 +1,40 @@
+{
+  "source_id": "ts-rail-2026-amended-windows",
+  "status": "published_and_imported",
+  "official_portal": "https://lic.kotsa.or.kr/railroad/",
+  "agency_authored_hwp_mirror_notice": "https://crownbook.co.kr/bbs/board.php?bo_table=s31&me_id=2010&page=1&wr_id=668",
+  "agency_authored_hwp_mirror_download": "https://crownbook.co.kr/bbs/download.php?bo_table=s31&me_id=2010&no=0&page=1&wr_id=668",
+  "provenance_note": "TS official licence portal blocked automated access. This is the TS-authored amended 2026 notice copied to a publisher site; the original HWP bytes are preserved. A newer TS per-round notice may change dates or available seats.",
+  "hwp_sha256": "dbe7ab70fb27ff13feab14d797201a68af2a1b4e2a6eb3cea29688c615e970e7",
+  "event_count": 3,
+  "events": [
+    {
+      "id": "ts-rail-2026-amended-windows:7:철도차량운전면허",
+      "qualification_id": "NP:철도차량운전면허",
+      "exam_title": "2026년 제7차 철도차량운전면허 제2종 전기차량, 노면전차 시험기간 (개인별 날짜 상이)",
+      "registration_start": "2026-10-19",
+      "registration_end": "2026-10-20",
+      "exam_start": "2026-10-28",
+      "exam_end": "2026-12-13"
+    },
+    {
+      "id": "ts-rail-2026-amended-windows:8:철도차량운전면허",
+      "qualification_id": "NP:철도차량운전면허",
+      "exam_title": "2026년 제8차 철도차량운전면허 디젤차량, 철도장비, 고속철도차량 시험기간 (개인별 날짜 상이)",
+      "registration_start": "2026-11-16",
+      "registration_end": "2026-11-17",
+      "exam_start": "2026-11-25",
+      "exam_end": "2026-12-27"
+    },
+    {
+      "id": "ts-rail-2026-amended-windows:8:철도교통관제사",
+      "qualification_id": "NP:철도교통관제사",
+      "exam_title": "2026년 제8차 철도교통관제사 철도관제, 도시철도관제 시험기간 (개인별 날짜 상이)",
+      "registration_start": "2026-11-16",
+      "registration_end": "2026-11-17",
+      "exam_start": "2026-11-25",
+      "exam_end": "2026-12-27"
+    }
+  ],
+  "caveat": "These are official exam periods, not the day assigned to each applicant. The stage 7 period began before this collection date but remained open. The HWP says the functional/practical dates can change with pass counts and equipment demand, and results are checked after 18:00 on the individual exam day."
+}

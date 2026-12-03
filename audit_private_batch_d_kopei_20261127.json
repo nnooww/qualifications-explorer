@@ -1,0 +1,97 @@
+{
+  "checked_at_kst": "2026-11-27T19:17:21+09:00",
+  "as_of": "2026-11-27",
+  "scope": "Only exact current PQI registration numbers in each site's official qualification list",
+  "course_caveat": "Dates are exam windows for each course cohort. Applicants must confirm their own cohort; grades, exact sitting time, and eligibility are not published in this table.",
+  "imported": true,
+  "import_requested_in_this_run": false,
+  "total_qualifications": 37,
+  "total_events": 371,
+  "sites": [
+    {
+      "host": "npkopei.kr",
+      "schedule_url": "https://npkopei.kr/sub5_4_2026.asp",
+      "schedule_raw": "raw/private_batch_d_kopei_2026_exam_schedule_20261127.html",
+      "schedule_sha256": "aac4fe6c1f974079015e925018eacf6b2878804fd0e2acbd3c618226a71f9090",
+      "qualifications_url": "https://npkopei.kr/sub5_2.asp",
+      "qualifications_raw": "raw/private_batch_d_npkopei_qualifications_20261127.html",
+      "qualifications_sha256": "c6450aeaaefd0ef0b9f1633e755cd9c0cd9b8d24cec9f66d7ac3ec083d4e1b2f",
+      "listed_courses": 38,
+      "exact_current_registration_matches": 33,
+      "excluded_schedule_names_without_same_site_registration": [
+        "반려동물매개심리상담사",
+        "병영심리상담사",
+        "성심리상담사",
+        "외상심리상담사",
+        "이혼상담사"
+      ],
+      "future_or_ongoing_windows_by_duration": {
+        "4": 9,
+        "5": 10,
+        "6": 11
+      },
+      "linked_events": 330,
+      "stored_events_verified": true,
+      "registration_numbers": {
+        "심리상담사": "2022-002420",
+        "위기심리상담사": "2022-000421",
+        "명리심리상담사": "2022-000887",
+        "심리분석상담사": "2022-001241",
+        "인지행동심리상담사": "2022-000724",
+        "아동심리상담사": "2022-000418",
+        "음악심리상담사": "2022-000422",
+        "미술심리상담사": "2022-001238",
+        "가족심리상담사": "2022-001239",
+        "청소년심리상담사": "2022-000424",
+        "노인심리상담사": "2022-001242",
+        "놀이심리상담사": "2022-001240",
+        "분노조절상담사": "2022-001044",
+        "긍정심리상담사": "2022-000414",
+        "원예심리상담사": "2022-001042",
+        "색채심리상담사": "2022-000417",
+        "부부심리상담사": "2022-000416",
+        "역할극심리상담사": "2022-000420",
+        "여성심리상담사": "2022-000419",
+        "타로심리상담사": "2022-000888",
+        "도형심리상담사": "2022-000415",
+        "에니어그램분석사": "2022-001043",
+        "경제심리학전문가": "2022-000725",
+        "정서조절심리상담사": "2022-000423",
+        "경계선지능상담사": "2024-000381",
+        "연애심리상담사": "2024-004870",
+        "디지털중독상담지도사": "2023-005986",
+        "힐링명상지도사": "2023-004054",
+        "사주풀이상담사": "2025-000974",
+        "MBTI성격분석사": "2025-004611",
+        "대인관계스트레스관리사": "2024-003090",
+        "탐닉심리상담사": "2022-000425",
+        "범죄심리분석사": "2022-001563"
+      }
+    },
+    {
+      "host": "kopei.kr",
+      "schedule_url": "https://kopei.kr/sub5_4_2025.asp",
+      "schedule_raw": "raw/private_batch_d_kopei_old_2026_exam_schedule_20261127.html",
+      "schedule_sha256": "38b08e8e57bdefba78270cb667887b42071b506fa50e9a3a92818d15c770f617",
+      "qualifications_url": "https://kopei.kr/sub5_2.asp",
+      "qualifications_raw": "raw/private_batch_d_kopei_old_qualifications_20261127.html",
+      "qualifications_sha256": "aa54c26261894f3c58c20d7181dfaacc23972c0c856dbed72b41c3449c56bafe",
+      "listed_courses": 4,
+      "exact_current_registration_matches": 4,
+      "excluded_schedule_names_without_same_site_registration": [],
+      "future_or_ongoing_windows_by_duration": {
+        "4": 0,
+        "5": 10,
+        "6": 11
+      },
+      "linked_events": 41,
+      "stored_events_verified": true,
+      "registration_numbers": {
+        "외상심리상담사": "2019-004047",
+        "성심리상담사": "2019-005944",
+        "병영심리상담사": "2020-001952",
+        "반려동물매개심리상담사": "2020-005792"
+      }
+    }
+  ]
+}

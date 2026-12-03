@@ -1,0 +1,47 @@
+{
+  "checked_at_kst": "2026-11-25T21:53:56+09:00",
+  "issuer_pqi_website_counts": {
+    "(사)한국능력교육개발원": {
+      "https://www.caeaedu.or.kr": 91
+    },
+    "사단법인국제민간자격전문협회": {
+      "https://iaqa.hompee.net/": 91
+    },
+    "창의와인성 사회적협동조합": {
+      "https://www.bigidea.or.kr": 99
+    },
+    "한국산업자격협회(KLA)": {
+      "(PQI 홈페이지 미등록)": 94
+    },
+    "한국자격인증교육원": {
+      "(PQI 홈페이지 미등록)": 99
+    }
+  },
+  "site_probes": {
+    "창의와인성 사회적협동조합": {
+      "url": "https://www.bigidea.or.kr/",
+      "classification": "connection_failed",
+      "error_type": "ConnectionError",
+      "error_summary": "HTTPSConnectionPool(host='www.bigidea.or.kr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001E649859400>: Failed to resolve 'www.bigidea.or.kr' ([Errno 11001] getaddrinfo failed)\"))"
+    },
+    "사단법인국제민간자격전문협회": {
+      "url": "https://iaqa.hompee.net/",
+      "http_status": 200,
+      "final_url": "https://iaqa.hompee.net/frnt/error/index?errorCd=404",
+      "bytes": 2963,
+      "sha256": "8c98538031838105c7fefa9606d13642e02b54afa329896c08a6c8b5e9c8a117",
+      "raw_path": "raw/private_next_iaqa_404_20261125.html",
+      "classification": "hompee_404_error_page"
+    },
+    "(사)한국능력교육개발원": {
+      "url": "https://www.caeaedu.or.kr/caea/bbs/board.php?bo_table=notice",
+      "http_status": 200,
+      "final_url": "https://www.caeaedu.or.kr/caea/bbs/board.php?bo_table=notice",
+      "bytes": 25479,
+      "sha256": "43535c061a4a20b5da21af274c27bf04e0dfae1880944aae282273b62267e64f",
+      "raw_path": "raw/private_next_caea_notice_20261125.html",
+      "classification": "official_notice_list; no qualification exam notice in its two public posts"
+    }
+  },
+  "limit": "Access failure and a blank PQI schedule field do not prove no exam. Official calendar is separately saved for P:2008-0125."
+}

@@ -1,0 +1,295 @@
+{
+  "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+  "endpoint": "http://openapi.q-net.or.kr/api/service/rest/InquiryQualRelaPtcondSVC/getMajorList",
+  "source_sha256": "cb5f57179d3db49e8814b1748a63a2e1ad2c643b6a64c4182273761af1c23827",
+  "period_end_year": 2025,
+  "current_2026_api_note": "2026 baseYY returned resultCode 00 with totalCount 0 on 2026-11-25; no current <=1,000 exclusion is supported",
+  "api_codes": 981,
+  "mapped_new_over_1000": 15,
+  "mapped_new_pending": 1,
+  "excluded_now": 0,
+  "new_over_1000": [
+    {
+      "qualification_id": "NT:기능사:농업기계정비기능사",
+      "qnet_code": "6300",
+      "lower_bound_count": 50468,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 50468,
+          "source_name": "농업기계정비기능사",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:신재생에너지발전설비기능사(태양광)",
+      "qnet_code": "7114",
+      "lower_bound_count": 8348,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 8348,
+          "source_name": "신재생에너지발전설비기능사(태양광)",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:염색기능사(날염)",
+      "qnet_code": "7302",
+      "lower_bound_count": 11426,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 11426,
+          "source_name": "염색기능사(날염)",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:염색기능사(침염)",
+      "qnet_code": "7301",
+      "lower_bound_count": 13881,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 13881,
+          "source_name": "염색기능사(침염)",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:임베디드기능사",
+      "qnet_code": "6801",
+      "lower_bound_count": 104508,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 104508,
+          "source_name": "임베디드기능사",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:표면실장장비기능사",
+      "qnet_code": "6835",
+      "lower_bound_count": 6959,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 6959,
+          "source_name": "표면실장장비기능사",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기능사:프로그래밍기능사",
+      "qnet_code": "6921",
+      "lower_bound_count": 772226,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 772226,
+          "source_name": "프로그래밍기능사",
+          "grade": "기능사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기사:생물분류기사(동물)",
+      "qnet_code": "1989",
+      "lower_bound_count": 1601,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 1601,
+          "source_name": "생물분류기사(동물)",
+          "grade": "기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기사:생물분류기사(식물)",
+      "qnet_code": "1988",
+      "lower_bound_count": 1321,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 1321,
+          "source_name": "생물분류기사(식물)",
+          "grade": "기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기사:소방설비기사(기계분야)",
+      "qnet_code": "1900",
+      "lower_bound_count": 80466,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 80466,
+          "source_name": "소방설비기사(기계분야)",
+          "grade": "기사"
+        },
+        {
+          "major_related": "Y",
+          "count": 537,
+          "source_name": "소방설비기사(기계분야)",
+          "grade": "기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기사:소방설비기사(전기분야)",
+      "qnet_code": "1910",
+      "lower_bound_count": 145807,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 145807,
+          "source_name": "소방설비기사(전기분야)",
+          "grade": "기사"
+        },
+        {
+          "major_related": "Y",
+          "count": 1185,
+          "source_name": "소방설비기사(전기분야)",
+          "grade": "기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:기사:신재생에너지발전설비기사(태양광)",
+      "qnet_code": "1114",
+      "lower_bound_count": 9838,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 9838,
+          "source_name": "신재생에너지발전설비기사(태양광)",
+          "grade": "기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:산업기사:소방설비산업기사(기계분야)",
+      "qnet_code": "2900",
+      "lower_bound_count": 28077,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 28077,
+          "source_name": "소방설비산업기사(기계분야)",
+          "grade": "산업기사"
+        },
+        {
+          "major_related": "Y",
+          "count": 122,
+          "source_name": "소방설비산업기사(기계분야)",
+          "grade": "산업기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:산업기사:소방설비산업기사(전기분야)",
+      "qnet_code": "2910",
+      "lower_bound_count": 46301,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 46301,
+          "source_name": "소방설비산업기사(전기분야)",
+          "grade": "산업기사"
+        },
+        {
+          "major_related": "Y",
+          "count": 419,
+          "source_name": "소방설비산업기사(전기분야)",
+          "grade": "산업기사"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NT:산업기사:신재생에너지발전설비산업기사(태양광)",
+      "qnet_code": "2114",
+      "lower_bound_count": 3701,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "over_1000_verified",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 3701,
+          "source_name": "신재생에너지발전설비산업기사(태양광)",
+          "grade": "산업기사"
+        }
+      ]
+    }
+  ],
+  "new_pending": [
+    {
+      "qualification_id": "NT:산업기사:반도체커스텀레이아웃산업기사",
+      "qnet_code": "2175",
+      "lower_bound_count": 594,
+      "period_end_year": 2025,
+      "source_url": "https://www.data.go.kr/data/15039800/openapi.do",
+      "verdict": "current_total_unknown",
+      "category_counts": [
+        {
+          "major_related": "N",
+          "count": 594,
+          "source_name": "반도체커스텀레이아웃산업기사",
+          "grade": "산업기사"
+        }
+      ]
+    }
+  ]
+}

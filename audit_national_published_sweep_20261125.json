@@ -1,0 +1,84 @@
+{
+  "checked_at_kst": "2026-11-25",
+  "scope": "Targeted sweep of national qualifications with no saved future exam as of 2026-11-25. This is not an exhaustive certification-by-certification proof that every future exam has been published or imported.",
+  "outcomes": [
+    {
+      "provider": "해양경찰청 수상구조사 자격관리본부",
+      "qualification_id": "NP:수상구조사",
+      "status": "published_and_imported",
+      "official_table_url": "https://imsm.kcg.go.kr/CLMS/main/emg/ExamScheYearList.do",
+      "official_notice_url": "https://imsm.kcg.go.kr/CLMS/main/cen/selectBoardArticle.do?bbsId=BBS_0000000000007&nttId=609",
+      "source_notice_date": "2026-11-23",
+      "saved_future_event_count": 110,
+      "saved_exam_range": ["2026-11-28", "2027-11-28"],
+      "raw_snapshot": "raw/kcg_lifeguard_exam_20261125.json",
+      "detail_audit": "audit_kcg_lifeguard_2026_2027.json",
+      "caveat": "Official notice says the venue/operator plans can change dates and applicants should reconfirm each sitting two months before it. Cancelled or not-held rows were excluded."
+    },
+    {
+      "provider": "대한의학회",
+      "qualification_id": "NP:전문의",
+      "status": "published_and_imported",
+      "official_notice_url": "https://exam.kams.or.kr/bbs/?code=notice_a&mode=view&number=159",
+      "source_notice_date": "2026-11-10",
+      "saved_future_event_count": 3,
+      "saved_exam_range": ["2027-01-27", "2027-02-16"],
+      "raw_snapshot": "raw/kams_specialist_2027_70.pdf",
+      "detail_audit": "audit_kams_specialist_2027.json",
+      "caveat": "Physician specialist exam only. The second-stage date for each specialty will be announced separately within the published 2027-02-05 through 2027-02-16 range."
+    },
+    {
+      "provider": "한국산림복지진흥원",
+      "qualification_id": "NP:산림치유지도사",
+      "status": "published_and_imported",
+      "official_site_url": "https://license.fowi.or.kr/index.do",
+      "source_notice_date": "2026-11-11",
+      "saved_future_event_count": 2,
+      "saved_exam_range": ["2027-01-23", "2027-01-23"],
+      "raw_snapshot": "raw/fowi_forest_healing_2027.pdf",
+      "detail_audit": "audit_fowi_forest_healing_2027.json",
+      "caveat": "The agency-authored notice PDF was obtained from a university training center mirror after direct access to the issuing site disconnected. Both 1st and 2nd grade exam times are stated in the PDF."
+    },
+    {
+      "provider": "대한상공회의소",
+      "qualification_names": ["컴퓨터활용능력1급", "컴퓨터활용능력2급", "워드프로세서", "전산회계운용사2급", "전산회계운용사3급"],
+      "status": "partial_future_calendar_not_individual_next_exam",
+      "official_notice_url": "https://license.korcham.net/customer/noticeview.do?num=267646&pg=1&search=&word=",
+      "source_notice_date": "2026-11-25",
+      "finding": "2027 rolling exams begin accepting applications 2027-01-04; first exam at Seoul and participating regional chambers is 2027-01-08. Individual seat availability varies by regional chamber. 2026 rolling exams may still occur earlier than this date.",
+      "db_action": "Not imported as each qualification's next exam date because this would imply that no earlier 2026 rolling date exists."
+    },
+    {
+      "provider": "한국교통안전공단",
+      "qualification_names": ["교통안전관리자", "택시운전자격", "버스운전자격", "화물운송종사자격", "항공정비사", "자가용조종사", "초경량비행장치조종자"],
+      "status": "detailed_schedule_inaccessible_to_automated_fetch",
+      "official_overview_url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050500",
+      "official_schedule_site_url": "https://lic.kotsa.or.kr",
+      "finding": "The public TS overview directs applicants to the license portal for dates. Automated requests to the license portal returned a 307 redirect to its security page. This check does not show that there are no future dates. Several tests are offered by reservation or year-specific venue calendar."
+    },
+    {
+      "provider": "국민체육진흥공단",
+      "qualification_names": ["건강운동관리사", "스포츠지도사"],
+      "status": "next_annual_exam_not_yet_shown_on_checked_page",
+      "official_calendar_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo",
+      "finding": "The checked annual calendar displays 2026 plans. Dates after 2026-11-25 visible in the checked grade pages were result or training dates, not a new qualifying exam. No 2027 exam table was displayed."
+    },
+    {
+      "provider": "산림청 / 한국산림재난안전기술공단",
+      "qualification_name": "나무의사",
+      "status": "only_month_published_no_exact_day",
+      "official_calendar_url": "https://namudr.kifds.or.kr/intro/ExamSchedule.do?MENU_ID=A-01-02",
+      "official_preliminary_notice_url": "https://namudr.kifds.or.kr/customer/notice/noticeDetail.do?boardId=240&noticeCheck=1&MENU_ID=G-01-00",
+      "raw_notice_image": "raw/kifds_tree_doctor_2027_preliminary.jpg",
+      "raw_notice_image_sha256": "a4df8abb644dabd1b153d5a190dc4aa2ac82e861325a0f4508b3c31da9976ec8",
+      "finding": "The September 2026 official preliminary notice gives first stage in February 2027 and second stage in July 2027, without exact days. It says the detailed annual plan is due 2026-12-01. These month-only windows cannot populate an exact exam-date field."
+    },
+    {
+      "provider": "대한치과의사협회 / 대한한의사협회",
+      "qualification_name": "전문의",
+      "status": "separate_exam_not_verified",
+      "official_dental_exam_url": "https://kda-exam.or.kr/main/examGuide.do",
+      "finding": "The KAMS physician-specialist announcement is not applicable to dental or Korean-medicine specialists. Their 2027 dates were not established by this sweep."
+    }
+  ]
+}

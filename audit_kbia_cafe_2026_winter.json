@@ -1,0 +1,44 @@
+{
+  "source_pages": {
+    "1": {
+      "url": "http://www.baristaschool.or.kr/shop_contents/myboard_list.htm?myboard_code=app&page=1",
+      "sha256": "57266ad73483c4944626f609cf4258794c839f13a326efa33366ddbcbf39ba2d"
+    },
+    "2": {
+      "url": "http://www.baristaschool.or.kr/shop_contents/myboard_list.htm?myboard_code=app&page=2",
+      "sha256": "16310e2852a0cce15976797a15737df5bdb8beb53307177baa6713fde0beef37"
+    },
+    "3": {
+      "url": "http://www.baristaschool.or.kr/shop_contents/myboard_list.htm?myboard_code=app&page=3",
+      "sha256": "4175c2ece2a4166c2740262d0a93427bb4a8923e466fe9bf1f045e0c3f4510f9"
+    }
+  },
+  "included_events": {
+    "1": 14,
+    "2": 3,
+    "3": 1
+  },
+  "excluded_rows": [
+    {
+      "page": 1,
+      "row": 5,
+      "reason": "chronology_conflict",
+      "labels": [
+        "카페바리스타2급"
+      ],
+      "exam_date": "2026-12-04",
+      "result_date": "2026-11-24"
+    },
+    {
+      "page": 1,
+      "row": 9,
+      "reason": "chronology_conflict",
+      "labels": [
+        "핸드드립전문가"
+      ],
+      "exam_date": "2026-12-07",
+      "result_date": "2026-11-23"
+    }
+  ],
+  "scope": "Venue-specific announced sessions only; excludes conflicting dates"
+}

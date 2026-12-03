@@ -1,0 +1,118 @@
+{
+  "checked_at_kst": "2026-11-25T21:52:24+09:00",
+  "identity": {
+    "id": "P:2008-0125",
+    "name": "커피바리스타",
+    "family": "private",
+    "managing_body": "(사)한국능력교육개발원",
+    "status": "등록완료",
+    "registration_number": "2008-0125"
+  },
+  "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=229",
+  "identity_sources": [
+    {
+      "path": "raw/private_next_caea_home_20261125.html",
+      "sha256": "c6aa82e83d56f06d1392d213e086917fe7dbec458b49b840ca10a0f8862791ce"
+    },
+    {
+      "path": "raw/private_next_coffee_pqi_20261125.html",
+      "sha256": "17a2d7fbb9d6013f42a0221242ee041e3167ceb16f54c088ce0df9048a935388"
+    }
+  ],
+  "sources": [
+    {
+      "grade": 1,
+      "kind": "annual",
+      "path": "raw/private_next_coffee_grade1_annual_20261125.html",
+      "sha256": "74dc8511b556a3fc0b94b87d8da3b9285c431a500a8e1f85e5b9534a9db6aad6",
+      "url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=42",
+      "id": "caea-coffee-grade1-annual-2027",
+      "events": 26
+    },
+    {
+      "grade": 2,
+      "kind": "annual",
+      "path": "raw/private_next_coffee_grade2_annual_20261125.html",
+      "sha256": "e6e4cdfff5af071190b68c28bc8a86061694910d6b7cef4d6bab209113acd444",
+      "url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=52",
+      "id": "caea-coffee-grade2-annual-2027",
+      "events": 26
+    },
+    {
+      "grade": 1,
+      "kind": "practical",
+      "path": "raw/private_next_coffee_grade1_practical_20261125.html",
+      "sha256": "b8ccf21edcba67a33e6f66b34b1ce028faf03bf249722a26c102eabc4fee5a25",
+      "url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_2.php",
+      "id": "caea-coffee-grade1-sites-2026",
+      "events": 6
+    },
+    {
+      "grade": 2,
+      "kind": "practical",
+      "path": "raw/private_next_coffee_grade2_practical_20261125.html",
+      "sha256": "a57e0a5be49214d36acc4005f33047c3bbf0b818481cbab2a2b80c220465ec8b",
+      "url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_1.php",
+      "id": "caea-coffee-grade2-sites-2026",
+      "events": 13
+    }
+  ],
+  "events": 71,
+  "warnings": [
+    {
+      "grade": 1,
+      "round": 216,
+      "issue": "registration_weekday_or_order_mismatch",
+      "raw": [
+        "216 회",
+        "커피바리스타 1급",
+        "2027-03-21( 일 ) ~ 2027-04-14( 토 )",
+        "2027-04-24( 토 ) 10시",
+        "2027-04-24( 토 ) 14시"
+      ]
+    },
+    {
+      "grade": 1,
+      "round": 227,
+      "issue": "registration_weekday_or_order_mismatch",
+      "raw": [
+        "227 회",
+        "커피바리스타 1급",
+        "2027-09-08( 일 ) ~ 2027-10-02( 토 )",
+        "2027-10-09( 토 ) 10시",
+        "2027-10-09( 토 ) 14시"
+      ]
+    },
+    {
+      "grade": 2,
+      "round": 285,
+      "issue": "registration_weekday_or_order_mismatch",
+      "raw": [
+        "285 회",
+        "커피바리스타 2급",
+        "2027-03-21( 일 ) ~ 2027-04-14( 토 )",
+        "2027-04-24( 토 ) 10시",
+        "2027-04-24( 토 ) 14시"
+      ]
+    },
+    {
+      "grade": 2,
+      "round": 296,
+      "issue": "registration_weekday_or_order_mismatch",
+      "raw": [
+        "296 회",
+        "커피바리스타 2급",
+        "2027-09-08( 일 ) ~ 2027-10-02( 토 )",
+        "2027-10-09( 토 ) 10시",
+        "2027-10-09( 토 ) 14시"
+      ]
+    }
+  ],
+  "limits": [
+    "PQI registration has one number for grades 1 and 2; event titles preserve each grade.",
+    "Annual written plan provides explicit years. The local practical lists omit years; 2026 is anchored to matching December tests in the explicit annual plan and the November 2026 collection date.",
+    "Annual rows with weekday errors in registration windows retain exam dates only; no registration dates are invented.",
+    "Practical sessions are site-specific and may be changed or closed by the issuer."
+  ],
+  "imported": true
+}

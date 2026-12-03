@@ -1,0 +1,614 @@
+{
+  "checked_at_kst": "2026-12-01T18:22:26+09:00",
+  "as_of_date_kst": "2026-12-01",
+  "scope": "Popular non-IT qualifications' saved future dates and official schedule pointers",
+  "qualification_count": 23,
+  "with_saved_future_date": 14,
+  "without_saved_future_date": 9,
+  "identity_guard": "KCA 바리스타 P:2012-0587 and 커피관리바리스타 P:2020-005716 are distinct registrations; dates are not copied between them.",
+  "new_event_rows": 0,
+  "database_writes": 0,
+  "qualifications": [
+    {
+      "id": "NP:공인중개사",
+      "name": "공인중개사",
+      "family": "national_professional",
+      "issuer": "한국산업인력공단",
+      "grade": "없음",
+      "future_event_count": 1,
+      "next_exam_start": "2027-10-30",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 1,
+          "next_event": {
+            "round_label": "제38회 1,2차 동시",
+            "phase": "unspecified",
+            "registration_start": "2027-08-02",
+            "registration_end": "2027-08-06",
+            "exam_start": "2027-10-30",
+            "exam_end": "2027-10-30",
+            "result_date": "2027-12-01",
+            "source_id": "qnet-2027-professional-preannouncement",
+            "source_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:감정평가사",
+      "name": "감정평가사",
+      "family": "national_professional",
+      "issuer": "한국산업인력공단",
+      "grade": "없음",
+      "future_event_count": 2,
+      "next_exam_start": "2027-04-03",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 2,
+          "next_event": {
+            "round_label": "제38회 1차",
+            "phase": "unspecified",
+            "registration_start": "2027-02-01",
+            "registration_end": "2027-02-05",
+            "exam_start": "2027-04-03",
+            "exam_end": "2027-04-03",
+            "result_date": "2027-05-06",
+            "source_id": "qnet-2027-professional-preannouncement",
+            "source_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:세무사",
+      "name": "세무사",
+      "family": "national_professional",
+      "issuer": "한국산업인력공단",
+      "grade": "없음",
+      "future_event_count": 2,
+      "next_exam_start": "2027-04-24",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 2,
+          "next_event": {
+            "round_label": "제64회 1차",
+            "phase": "unspecified",
+            "registration_start": "2027-03-22",
+            "registration_end": "2027-03-26",
+            "exam_start": "2027-04-24",
+            "exam_end": "2027-04-24",
+            "result_date": "2027-05-26",
+            "source_id": "qnet-2027-professional-preannouncement",
+            "source_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:변리사",
+      "name": "변리사",
+      "family": "national_professional",
+      "issuer": "한국산업인력공단",
+      "grade": "없음",
+      "future_event_count": 2,
+      "next_exam_start": "2027-02-27",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "written": {
+          "count": 2,
+          "next_event": {
+            "round_label": "제64회 1차",
+            "phase": "written",
+            "registration_start": "2027-01-11",
+            "registration_end": "2027-01-15",
+            "exam_start": "2027-02-27",
+            "exam_end": "2027-02-27",
+            "result_date": "2027-03-31",
+            "source_id": "qnet-2027-patent-attorney-plan",
+            "source_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282728&BOARD_ID=Q001&gId=51&gSite=L&id=man00402"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:관세사",
+      "name": "관세사",
+      "family": "national_professional",
+      "issuer": "한국산업인력공단",
+      "grade": "없음",
+      "future_event_count": 2,
+      "next_exam_start": "2027-03-13",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 2,
+          "next_event": {
+            "round_label": "제44회 1차",
+            "phase": "unspecified",
+            "registration_start": "2027-02-01",
+            "registration_end": "2027-02-05",
+            "exam_start": "2027-03-13",
+            "exam_end": "2027-03-13",
+            "result_date": "2027-04-14",
+            "source_id": "qnet-2027-professional-preannouncement",
+            "source_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:사회복지사",
+      "name": "사회복지사",
+      "family": "national_professional",
+      "issuer": "한국사회복지사협회, 1급(한국산업인력공단)",
+      "grade": "1, 2급",
+      "future_event_count": 1,
+      "next_exam_start": "2027-01-16",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "written": {
+          "count": 1,
+          "next_event": {
+            "round_label": "제25회",
+            "phase": "written",
+            "registration_start": "2026-12-07",
+            "registration_end": "2026-12-11",
+            "exam_start": "2027-01-16",
+            "exam_end": "2027-01-16",
+            "result_date": "2027-03-24",
+            "source_id": "qnet-2027-welfare-25",
+            "source_url": "https://www.q-net.or.kr/man001.do?gId=52&gSite=L"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:요양보호사",
+      "name": "요양보호사",
+      "family": "national_professional",
+      "issuer": "한국보건의료인국가시험원",
+      "grade": "없음",
+      "future_event_count": 2,
+      "next_exam_start": "2027-01-18",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 2,
+          "next_event": {
+            "round_label": "1월",
+            "phase": "unspecified",
+            "registration_start": null,
+            "registration_end": null,
+            "exam_start": "2027-01-18",
+            "exam_end": "2027-01-28",
+            "result_date": null,
+            "source_id": "kuksiwon-2027-caregiver-windows",
+            "source_url": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?etc1=35&itm_seq_1=1&seq=4016"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "PUBLIC:history-exam",
+      "name": "한국사능력검정시험",
+      "family": "public_certification",
+      "issuer": "국사편찬위원회",
+      "grade": "심화 및 기본",
+      "future_event_count": 5,
+      "next_exam_start": "2027-02-13",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "unspecified": {
+          "count": 5,
+          "next_event": {
+            "round_label": "제82회",
+            "phase": "unspecified",
+            "registration_start": "2027-01-12",
+            "registration_end": "2027-01-19",
+            "exam_start": "2027-02-13",
+            "exam_end": "2027-02-13",
+            "result_date": null,
+            "source_id": "history-exam-2027-notice",
+            "source_url": "https://www.historyexam.go.kr/pst/view.do?bbs=noti&pst_sno=1000030163"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NT:기사:전기기사",
+      "name": "전기기사",
+      "family": "national_technical",
+      "issuer": "한국산업인력공단",
+      "grade": "기사",
+      "future_event_count": 7,
+      "next_exam_start": "2027-02-12",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "practical": {
+          "count": 4,
+          "next_event": {
+            "round_label": "2027년 정기 기사 1회",
+            "phase": "practical",
+            "registration_start": "2027-03-22",
+            "registration_end": "2027-03-25",
+            "exam_start": "2027-04-17",
+            "exam_end": "2027-05-04",
+            "result_date": "2027-06-04",
+            "source_id": "moel-2027-other-grades-plan",
+            "source_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752"
+          }
+        },
+        "written": {
+          "count": 3,
+          "next_event": {
+            "round_label": "2027년 정기 기사 1회",
+            "phase": "written",
+            "registration_start": "2027-01-18",
+            "registration_end": "2027-01-21",
+            "exam_start": "2027-02-12",
+            "exam_end": "2027-03-02",
+            "result_date": "2027-03-10",
+            "source_id": "moel-2027-other-grades-plan",
+            "source_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NT:기사:산업안전기사",
+      "name": "산업안전기사",
+      "family": "national_technical",
+      "issuer": "한국산업인력공단",
+      "grade": "기사",
+      "future_event_count": 7,
+      "next_exam_start": "2027-02-12",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "practical": {
+          "count": 4,
+          "next_event": {
+            "round_label": "2027년 정기 기사 1회",
+            "phase": "practical",
+            "registration_start": "2027-03-22",
+            "registration_end": "2027-03-25",
+            "exam_start": "2027-04-17",
+            "exam_end": "2027-05-04",
+            "result_date": "2027-06-04",
+            "source_id": "moel-2027-other-grades-plan",
+            "source_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752"
+          }
+        },
+        "written": {
+          "count": 3,
+          "next_event": {
+            "round_label": "2027년 정기 기사 1회",
+            "phase": "written",
+            "registration_start": "2027-01-18",
+            "registration_end": "2027-01-21",
+            "exam_start": "2027-02-12",
+            "exam_end": "2027-03-02",
+            "result_date": "2027-03-10",
+            "source_id": "moel-2027-other-grades-plan",
+            "source_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NT:기능사:한식조리기능사",
+      "name": "한식조리기능사",
+      "family": "national_technical",
+      "issuer": "한국산업인력공단",
+      "grade": "기능사",
+      "future_event_count": 6,
+      "next_exam_start": "2026-12-07",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "practical_or_oral": {
+          "count": 2,
+          "next_event": {
+            "round_label": "2026년 상시 기능사 24회",
+            "phase": "practical_or_oral",
+            "registration_start": "2026-11-26",
+            "registration_end": "2026-11-27",
+            "exam_start": "2026-12-07",
+            "exam_end": "2026-12-16",
+            "result_date": "2026-12-22",
+            "source_id": "qnet-legacy-2026",
+            "source_url": "https://www.data.go.kr/data/15003029/openapi.do"
+          }
+        },
+        "written": {
+          "count": 4,
+          "next_event": {
+            "round_label": "2026년 상시 기능사 39회",
+            "phase": "written",
+            "registration_start": "2026-12-01",
+            "registration_end": "2026-12-02",
+            "exam_start": "2026-12-07",
+            "exam_end": "2026-12-11",
+            "result_date": "2026-12-07",
+            "source_id": "qnet-legacy-2026",
+            "source_url": "https://www.data.go.kr/data/15003029/openapi.do"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NT:기능사:지게차운전기능사",
+      "name": "지게차운전기능사",
+      "family": "national_technical",
+      "issuer": "한국산업인력공단",
+      "grade": "기능사",
+      "future_event_count": 6,
+      "next_exam_start": "2026-12-07",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "practical_or_oral": {
+          "count": 2,
+          "next_event": {
+            "round_label": "2026년 상시 기능사 24회",
+            "phase": "practical_or_oral",
+            "registration_start": "2026-11-26",
+            "registration_end": "2026-11-27",
+            "exam_start": "2026-12-07",
+            "exam_end": "2026-12-16",
+            "result_date": "2026-12-22",
+            "source_id": "qnet-legacy-2026",
+            "source_url": "https://www.data.go.kr/data/15003029/openapi.do"
+          }
+        },
+        "written": {
+          "count": 4,
+          "next_event": {
+            "round_label": "2026년 상시 기능사 39회",
+            "phase": "written",
+            "registration_start": "2026-12-01",
+            "registration_end": "2026-12-02",
+            "exam_start": "2026-12-07",
+            "exam_end": "2026-12-11",
+            "result_date": "2026-12-07",
+            "source_id": "qnet-legacy-2026",
+            "source_url": "https://www.data.go.kr/data/15003029/openapi.do"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:소방안전관리자",
+      "name": "소방안전관리자",
+      "family": "national_professional",
+      "issuer": "한국소방안전원",
+      "grade": "특, 1, 2, 3급",
+      "future_event_count": 69,
+      "next_exam_start": "2026-12-04",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "written": {
+          "count": 69,
+          "next_event": {
+            "round_label": "2급, 전남광주 광주",
+            "phase": "written",
+            "registration_start": "2026-11-19",
+            "registration_end": null,
+            "exam_start": "2026-12-04",
+            "exam_end": "2026-12-04",
+            "result_date": null,
+            "source_id": "kfsi-fire-safety-slots-20261125:22",
+            "source_url": "https://safe.kfsi.or.kr/exam/ExamApplyGridList.do?tcd=22&viewName=common/schdule/gridBody/examGridBody"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "P:2012-0587",
+      "name": "바리스타",
+      "family": "private",
+      "issuer": "사단법인한국커피협회",
+      "grade": "2급,1급",
+      "future_event_count": 54,
+      "next_exam_start": "2027-01-09",
+      "next_exam_status": "upcoming",
+      "future_by_phase": {
+        "practical": {
+          "count": 36,
+          "next_event": {
+            "round_label": "제108-1회",
+            "phase": "practical",
+            "registration_start": "2027-01-04",
+            "registration_end": "2027-01-05",
+            "exam_start": "2027-01-15",
+            "exam_end": "2027-01-17",
+            "result_date": "2027-01-24",
+            "source_id": "kca-barista-1-2027",
+            "source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=1220"
+          }
+        },
+        "written": {
+          "count": 18,
+          "next_event": {
+            "round_label": "제108-2회",
+            "phase": "written",
+            "registration_start": "2026-12-21",
+            "registration_end": "2026-12-22",
+            "exam_start": "2027-01-09",
+            "exam_end": "2027-01-09",
+            "result_date": "2027-01-17",
+            "source_id": "kca-barista-1-2027",
+            "source_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=1220"
+          }
+        }
+      },
+      "without_future_date_official_pointer": null
+    },
+    {
+      "id": "NP:건축사",
+      "name": "건축사",
+      "family": "national_professional",
+      "issuer": "대한건축사협회",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?ba_id=263386&mode=read",
+        "kind": "official_notice",
+        "status_label": "다음 시험일 미확인",
+        "note": "대한건축사협회의 확인한 2026 공고에는 남은 시험일이 없습니다. 2027 예상 일정은 확정 공고가 아니므로 넣지 않았습니다."
+      }
+    },
+    {
+      "id": "NP:법무사",
+      "name": "법무사",
+      "family": "national_professional",
+      "issuer": "법원행정처",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://exam.scourt.go.kr/",
+        "kind": "official_notice",
+        "status_label": "다음 시험일 미확인",
+        "note": "법원 시험포털 진입 페이지는 확인했으나 2027 상세 시행계획 문서가 확인되지 않음. 2026 1, 2차 시행일은 지남. 포털 상세 접근 한계 있음."
+      }
+    },
+    {
+      "id": "NP:간호조무사",
+      "name": "간호조무사",
+      "family": "national_professional",
+      "issuer": "한국보건의료인국가시험원",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://www.kuksiwon.or.kr/subcnt/c_2028/1/view.do?itm_seq=28&seq=7",
+        "kind": "official_notice",
+        "status_label": "다음 시험일 미확인",
+        "note": "국시원 2026 3월, 9월 시험은 지남. 확인한 2027 요양보호사 공고를 간호조무사 일정으로 혼용하지 않음."
+      }
+    },
+    {
+      "id": "NP:자동차운전면허",
+      "name": "자동차운전면허",
+      "family": "national_professional",
+      "issuer": "도로교통공단 운전면허본부",
+      "grade": "제1종(보통연습, 대형, 보통, 소형, 특수-구난차, 특수-대형견인차, 특수-소형견인차), 제2종(보통연습, 보통, 소형), 원동기장치자전거면허",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131",
+        "kind": "official_notice",
+        "status_label": "시험장별 예약일 확인",
+        "note": "공식 예약 페이지에서 시험장과 면허 종류를 선택해야 가능한 날짜를 확인할 수 있습니다. 전국에 공통으로 적용할 한 날짜는 이 페이지에 없습니다."
+      }
+    },
+    {
+      "id": "NP:버스운전자격",
+      "name": "버스운전자격",
+      "family": "national_professional",
+      "issuer": "한국교통안전공단",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050200",
+        "kind": "rolling_exam",
+        "status_label": "시험장 예약 확인",
+        "note": "한국교통안전공단은 시험일과 접수를 TS 국가자격시험 예약 화면에서 확인하도록 안내합니다. 지점, 자격 종류, 잔여 좌석에 따라 선택 가능한 날이 달라 공개 연간 목록에서 개인의 다음 시험일을 확정할 수 없습니다."
+      }
+    },
+    {
+      "id": "NP:화물운송종사자격",
+      "name": "화물운송종사자격",
+      "family": "national_professional",
+      "issuer": "한국교통안전공단",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050300",
+        "kind": "rolling_exam",
+        "status_label": "시험장 예약 확인",
+        "note": "한국교통안전공단은 시험일과 접수를 TS 국가자격시험 예약 화면에서 확인하도록 안내합니다. 지점, 자격 종류, 잔여 좌석에 따라 선택 가능한 날이 달라 공개 연간 목록에서 개인의 다음 시험일을 확정할 수 없습니다."
+      }
+    },
+    {
+      "id": "NP:택시운전자격",
+      "name": "택시운전자격",
+      "family": "national_professional",
+      "issuer": "한국교통안전공단",
+      "grade": "없음",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050400",
+        "kind": "rolling_exam",
+        "status_label": "시험장 예약 확인",
+        "note": "한국교통안전공단은 시험일과 접수를 TS 국가자격시험 예약 화면에서 확인하도록 안내합니다. 지점, 자격 종류, 잔여 좌석에 따라 선택 가능한 날이 달라 공개 연간 목록에서 개인의 다음 시험일을 확정할 수 없습니다."
+      }
+    },
+    {
+      "id": "P:2008-0118",
+      "name": "한자실력급수",
+      "family": "private",
+      "issuer": "(사)한자교육진흥회",
+      "grade": "사범,1급,2급,3급,준3급,4급,준4급,5급,준5급,6급,7급,8급",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+        "kind": "issuer_calendar",
+        "status_label": "다음 회차 미발표",
+        "note": "2026년 11월 28일 공식 회차표의 마지막 시험은 제126회, 2026년 11월 21일입니다. 다음 회차 날짜가 게시되면 확인해야 합니다."
+      }
+    },
+    {
+      "id": "P:2020-005716",
+      "name": "커피관리바리스타",
+      "family": "private",
+      "issuer": "사단법인한국커피협회",
+      "grade": "3급",
+      "future_event_count": 0,
+      "next_exam_start": null,
+      "next_exam_status": null,
+      "future_by_phase": {},
+      "without_future_date_official_pointer": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+        "kind": "on_demand_exam",
+        "status_label": "교육기관 과정별 평가",
+        "note": "등록번호 2020-005716의 3급은 인증 교육기관의 과정을 수료하고 필기 및 실기 평가를 받는 방식입니다. 교육기관별 평가일을 확인해야 합니다. 바리스타 1급 및 2급의 공개 회차는 다른 등록번호입니다."
+      }
+    }
+  ]
+}

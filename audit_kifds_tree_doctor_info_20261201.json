@@ -1,0 +1,29 @@
+{
+  "checked_at_kst": "2026-12-01T10:13:22+09:00",
+  "qualification_id": "NP:나무의사",
+  "sources": [
+    {
+      "url": "https://namudr.kifds.or.kr/intro/ExamInfo.do?MENU_ID=A-01-01",
+      "raw_path": "raw\\kifds_tree_doctor_exam_info_20261201.html",
+      "sha256": "013284dd942b3fd8e5d1792746bc6d1788fda4ecc001efc6b77825c913f02f85"
+    },
+    {
+      "url": "https://namudr.kifds.or.kr/intro/ExamIntro.do?MENU_ID=A-01-00",
+      "raw_path": "raw\\kifds_tree_doctor_intro_20261201.html",
+      "sha256": "4bc4ba5555d886846af84db6eb07e25f85773c3a9d2e12c621c2f7e3f6f36662"
+    }
+  ],
+  "applied": true,
+  "change": {
+    "before": {
+      "managing_body": "한국임업진흥원",
+      "website": "https://namudr.kofpi.or.kr",
+      "overview": null
+    },
+    "after": {
+      "managing_body": "한국산림재난안전기술공단",
+      "website": "https://namudr.kifds.or.kr/",
+      "overview": "나무의사는 수목 피해를 진단하고 처방하며, 피해 예방과 진료를 담당합니다. 양성기관 교육을 이수한 뒤 자격시험에 합격해야 합니다."
+    }
+  }
+}

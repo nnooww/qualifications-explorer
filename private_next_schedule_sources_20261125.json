@@ -1,0 +1,2733 @@
+{
+  "checked_at_kst": "2026-11-25T21:52:14+09:00",
+  "scope": "473 empty PQI schedule fields and one coffee-test-site link, across 474 current registrations. A blank field does not prove no exam.",
+  "source_audit": "audit_private_next_pqi_20261125.json",
+  "source_audit_sha256": "8672e5b9a32415a24b07cd32b4992aaab814cca17233d2c975766ab36c4cafe1",
+  "by_private_issuer": {
+    "한국자격인증교육원": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulList.do",
+      "label": "PQI 공식 등록 목록",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "창의와인성 사회적협동조합": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulList.do",
+      "label": "PQI 공식 등록 목록",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "한국산업자격협회(KLA)": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulList.do",
+      "label": "PQI 공식 등록 목록",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "사단법인국제민간자격전문협회": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulList.do",
+      "label": "PQI 공식 등록 목록",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "(사)한국능력교육개발원": {
+      "url": "https://www.caeaedu.or.kr/caea/bbs/board.php?bo_table=notice",
+      "label": "한국능력교육개발원 공지",
+      "kind": "issuer_home",
+      "status_label": "종목별 일정 확인 필요",
+      "note": "발급기관의 공개 공지와 PQI 등록번호별 일정란에서 이 종목의 미래 시험일을 확인하지 못했습니다. 커피바리스타는 별도 검정 사이트에서 일정이 게시되지만 다른 자격에 이를 적용할 수는 없습니다."
+    }
+  },
+  "by_qualification": {
+    "P:2010-0026": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1592",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2010-0027": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1591",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2010-0227": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1601",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2011-0413": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3014",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2011-0479": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3188",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2011-0481": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3186",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2011-0624": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3523",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0350": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4808",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0351": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4886",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0354": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4806",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0355": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4585",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0356": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4581",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0357": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4580",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0358": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4890",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0359": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4584",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0361": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4811",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0362": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4889",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0364": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4888",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0366": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4887",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0367": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4884",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0368": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4810",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0370": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4583",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0371": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4582",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0372": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4586",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0540": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5537",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0541": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5535",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0542": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5525",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0609": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5524",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-0858": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6864",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-1403": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5476",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-1406": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5493",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-1408": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5539",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-1427": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4813",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2012-1443": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5480",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2013-0028": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7703",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2013-0085": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7702",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2013-0656": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8832",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2013-0659": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8819",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2013-1367": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9130",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-0810": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14155",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-0812": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14273",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-1474": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=13552",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-2264": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=13546",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-2785": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14153",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2014-6024": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21231",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-000085": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21229",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-000101": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21230",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-000554": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21206",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-002926": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25411",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-004072": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28400",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-005681": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28402",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2016-001624": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=34208",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2016-002779": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35310",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2016-002780": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35298",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2016-004962": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=38319",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2017-001326": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42043",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2017-004136": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47701",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2017-005013": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48366",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2017-005254": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48378",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2017-006268": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51165",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000167": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51113",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000212": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51172",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000381": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51179",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000382": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51178",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000383": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51177",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000572": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51106",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000579": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48358",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000656": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51164",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-000657": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51133",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-001012": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51163",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-001275": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51174",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-002294": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=54888",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2018-003341": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51168",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2019-002567": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=64114",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2019-003463": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=64115",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2019-003464": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=64113",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2022-003116": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=93462",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2022-005288": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=97452",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2023-000577": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99225",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2023-002880": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103490",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2023-005870": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106499",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2024-004957": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119478",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2024-004958": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119194",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2024-005783": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119198",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2025-003675": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128017",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2025-003676": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128012",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2026-000038": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=131295",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2026-001379": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=136700",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2026-001683": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=136699",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2026-001684": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=136698",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2026-008796": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=146764",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 협회 홈페이지는 이번 확인에서 404 오류로 열리지 않았습니다. 시험 미시행으로 단정하지 않고 협회의 종목별 공고를 따로 확인해야 합니다."
+    },
+    "P:2015-002245": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25203",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2015-002246": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25202",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2015-002247": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25200",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2015-002576": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25940",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000318": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32191",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000319": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32140",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000320": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32022",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000321": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31977",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000462": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33251",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000463": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33249",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000473": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33116",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000474": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33112",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000475": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33111",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000476": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33102",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000477": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33100",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000478": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33099",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000479": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33090",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000480": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33088",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000481": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33086",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000484": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33067",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000559": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32200",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000560": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32198",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000562": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32186",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000563": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32184",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000564": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32183",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000565": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32182",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000566": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32180",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000567": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32179",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000568": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32177",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000569": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32176",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000570": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32175",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000571": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32150",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000572": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32149",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000573": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32138",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000574": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32129",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000575": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32128",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000576": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32127",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000578": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32120",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000579": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32119",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000580": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32118",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000581": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32115",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000582": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32113",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000583": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32112",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000584": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32111",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000585": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32109",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000586": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32108",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000587": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32061",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000588": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32059",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000589": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32058",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000590": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32041",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000591": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32037",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000592": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32034",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000594": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32027",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000595": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32025",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000596": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32023",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000597": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32019",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000598": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32018",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000599": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32006",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000600": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32005",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000601": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32004",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000602": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32003",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000603": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32001",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000604": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31995",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000605": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31989",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000606": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31988",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000607": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31986",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000608": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31983",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000661": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32135",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000673": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33117",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000674": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33115",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000677": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=31994",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000764": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32151",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000765": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32147",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000766": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32141",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000768": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32057",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000769": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32055",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000770": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32044",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-000820": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32114",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001018": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33736",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001020": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33734",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001021": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33733",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001249": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33085",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001250": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33068",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001251": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33065",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001252": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33063",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001255": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33066",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001446": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32196",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001447": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32190",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001912": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33114",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001913": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=33096",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001918": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32187",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001919": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32178",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001920": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32052",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-002829": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32193",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-002830": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32121",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-002831": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32116",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-002832": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32062",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-002833": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32050",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2017-000061": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=38717",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "등록번호별 PQI 검정시행일정란은 공란입니다. PQI에 적힌 기관 홈페이지는 이번 확인에서 연결되지 않았습니다. 시험이 없다는 뜻은 아니며 발급기관의 종목별 공고를 별도로 확인해야 합니다."
+    },
+    "P:2016-001353": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=34045",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-003576": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35608",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-003920": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=37384",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-003983": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=37791",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-004973": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=39490",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-005030": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=39476",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2016-005034": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=39489",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-000035": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=37790",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-000329": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41553",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-000348": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41646",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-000482": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41707",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-001686": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41656",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-001867": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=44495",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-002336": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=44437",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-003086": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45078",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-003125": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45080",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-003404": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46985",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-003703": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46986",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-003896": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45081",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-004087": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45077",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-004162": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47303",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-004821": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48675",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-005665": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=49340",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-005691": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=50230",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2017-005931": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48685",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-001778": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=54062",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-002457": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=54389",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-002666": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=55870",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-003009": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=55826",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-003058": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=55525",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-004272": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57513",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-004400": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=58065",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2018-005253": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57519",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-000029": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57521",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-000059": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=58874",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-000961": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=61378",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-002218": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=63343",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-002292": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=54479",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-002303": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=58050",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-003563": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=64116",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-005839": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68793",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-006092": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68432",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-006093": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=65373",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-006452": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68558",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-006559": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68423",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2019-006560": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68795",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000279": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70768",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000280": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70767",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000281": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70734",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000282": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70567",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000283": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70769",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000284": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70765",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000285": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70736",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000286": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70732",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000464": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70771",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000465": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70578",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000772": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=71802",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-000894": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70568",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001026": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70770",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001111": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=71393",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001293": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70557",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001321": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=71705",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001443": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=70733",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-001656": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=72240",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2020-003980": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=76069",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-000331": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=79416",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-000517": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=80483",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-000518": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=80518",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-000519": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=80488",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-000661": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=80487",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-002135": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=80456",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-002933": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=84581",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-005216": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=87229",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-005378": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=87618",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2022-002507": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=92502",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2022-003000": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=94718",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2022-003248": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=94719",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2022-004035": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=95698",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2023-002731": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103695",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2023-002732": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103696",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2023-005113": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108306",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2024-001811": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112319",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2024-001996": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113755",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2024-002195": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113756",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2024-006293": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=120613",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-000150": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=120612",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-000510": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121694",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-002513": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=124382",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-002869": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=124479",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-002870": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=124380",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-005733": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=129994",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2025-006661": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=131018",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2026-000079": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=131014",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2026-006185": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=141448",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았고 등록번호별 검정시행일정란도 공란입니다. 일부 교육기관에서 별도로 검정을 운영하므로 해당 자격의 접수 및 평가일을 발급기관이나 운영 교육원에서 확인해야 합니다."
+    },
+    "P:2021-004367": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86705",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004368": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86698",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004369": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86695",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004370": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86714",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004625": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86721",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004626": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86696",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004861": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86719",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-004862": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86707",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005021": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86723",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005022": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86718",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005023": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86712",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005024": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86709",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005025": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86704",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2021-005220": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86706",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-000510": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100616",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-000742": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100621",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001066": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101393",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001067": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101374",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001068": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101371",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001160": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101375",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001161": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101341",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001489": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100625",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001956": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100620",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001957": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101307",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001958": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100628",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001959": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103516",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001960": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103514",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001961": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103510",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001962": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103484",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001963": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103513",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-001964": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101304",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002149": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99348",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002150": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103344",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002323": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100615",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002324": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103507",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002325": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103480",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002326": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101349",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002327": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103521",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002328": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103491",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002427": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101320",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002538": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100609",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002539": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101329",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002540": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103512",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-002751": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101303",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-003081": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100611",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-003104": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103969",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2023-003523": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103519",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-003887": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115679",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-003888": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101390",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-003889": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101386",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-003963": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115676",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-004105": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103492",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-004106": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103488",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-004107": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103342",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-004108": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103279",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-005108": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103482",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006310": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121137",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006311": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121134",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006312": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121132",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006313": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121127",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006314": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121126",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2024-006315": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121123",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000309": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121129",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000310": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121121",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000311": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121120",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000312": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121117",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000615": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121130",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-000947": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123067",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001366": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123056",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001367": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121116",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001592": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123058",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001593": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101392",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001594": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101378",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001595": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101334",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001802": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123068",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001803": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123053",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-001804": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101380",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-002423": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123059",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-002526": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125315",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-003777": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125305",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-003908": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125308",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-004615": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125313",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-005420": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=103424",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006500": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133487",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006501": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133463",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006793": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133479",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006794": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133475",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006795": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133473",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006796": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133472",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006833": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133464",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-006942": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133490",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2025-007286": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133454",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-000288": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133481",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-000289": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133467",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-001100": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133468",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-001101": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133460",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-006931": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133470",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-006932": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133465",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2026-008071": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=148078",
+      "label": "이 자격의 PQI 공식 등록정보",
+      "kind": "registration_record",
+      "status_label": "기관 공고 확인 필요",
+      "note": "이 기관의 PQI 등록정보에는 홈페이지가 입력되지 않았습니다. 등록번호별 검정시행일정란도 공란입니다. 이는 시험이 없다는 뜻이 아니므로 발급기관이나 운영 교육원의 종목별 공고를 확인해야 합니다."
+    },
+    "P:2008-0125": {
+      "url": "https://www.caea.or.kr/pc/index.html",
+      "label": "커피바리스타 1급, 2급 공식 검정일정",
+      "kind": "course_schedule",
+      "status_label": "등급별 공식 일정 확인",
+      "note": "한국능력교육개발원 홈페이지와 이 자격의 PQI 검정시행일정란은 커피 검정 사이트로 연결됩니다. 1급, 2급 필기 연간계획과 지역별 실기 일정은 각각 확인해야 하며, 공개되지 않은 향후 실기일은 추정하지 않습니다."
+    }
+  }
+}

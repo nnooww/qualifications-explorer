@@ -1,0 +1,73 @@
+{
+  "checked_at_kst": "2026-12-01",
+  "scope": "Official bulk source audit for private-qualification registration dates and issuer homepages; database was read only.",
+  "active_private_qualifications": 68518,
+  "missing_registered_on": 3849,
+  "missing_website": 29378,
+  "missing_both": 1850,
+  "registration_date_gap": {
+    "all_missing_registration_year": "2026",
+    "minimum_registration_number": "2026-005054",
+    "maximum_registration_number": "2026-008910",
+    "latest_public_bulk_file": "https://www.data.go.kr/data/15075600/fileData.do",
+    "latest_public_bulk_file_reference_date": "2026-06-30",
+    "portal_update_frequency": "half-yearly",
+    "portal_next_registration_planned_on": "2027-01-31",
+    "portal_openapi_family": "https://api.odcloud.kr/api/15075600/v1/",
+    "portal_latest_openapi_dataset": "uddi:6f36844c-a64b-4543-8e8c-82e0fc5f24c8",
+    "finding": "The portal's OpenAPI lists the same dated half-year snapshots, with 2026-06-30 the newest. The live PQI list shows newer registrations but omits the exact registration day. The 3,849 blanks start immediately after the latest file's 2026-005053 registration. Registration-number order is not a verified registration date."
+  },
+  "website_gap": {
+    "current_live_pqi_list": "https://www.pqi.or.kr/inf/qul/infQulList.do",
+    "live_list_total": 68518,
+    "list_rows_without_website": 29378,
+    "blank_rows_with_one_other_website_under_same_issuer_name": 395,
+    "blank_rows_with_multiple_other_websites_under_same_issuer_name": 55,
+    "finding": "The PQI public list and qualification detail pages expose a website when the issuer supplied one. Many official records have no website. A website from another registration under the same issuer name cannot be copied safely, because different organizations can share a name and a single organization may use different sites."
+  },
+  "verified_samples": [
+    {
+      "registration_number": "2026-005053",
+      "source": "raw/private_qualifications.csv, registration number match",
+      "registered_on": "2026-06-23",
+      "website_raw": "www.happyanding.net"
+    },
+    {
+      "registration_number": "2026-005012",
+      "source": "raw/private_qualifications.csv, registration number match",
+      "registered_on": "2026-06-23",
+      "website_raw": "미입력",
+      "website_interpretation": "missing"
+    },
+    {
+      "registration_number": "2026-008909",
+      "official_detail_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147540",
+      "registered_on": null,
+      "website": null,
+      "finding": "Current PQI list and detail show this active registration, but neither gives an exact registration date or homepage."
+    },
+    {
+      "registration_number": "2026-008910",
+      "official_detail_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147429",
+      "registered_on": null,
+      "website": "https://blog.naver.com/happycolortherapy",
+      "finding": "Adjacent new record with a published homepage proves the parser recognizes a homepage when PQI supplies one; its registration date is still unpublished on the public detail."
+    }
+  ],
+  "other_official_routes_checked": [
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulSitRegView.do",
+      "finding": "Yearly aggregate registration counts, no registration-number-level dates or websites."
+    },
+    {
+      "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13420000010",
+      "finding": "Government24 explains the registration application procedure; it does not publish a downloadable current credential-level registry."
+    },
+    {
+      "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=12&pstNo=PB0000000759",
+      "finding": "The institute's annual registration-management report is an aggregate/activity report, not a current per-registration export."
+    }
+  ],
+  "decision": "No additional official public bulk field was found for the exact 3,849 dates or 29,378 missing homepages as of the check. Leave these cells blank rather than infer dates or copy another issuer's URL. Reconcile by registration number from the next official half-year file when published, after separately verifying current registration status in PQI. No new importer was prepared because there is no newer public credential-level source to validate it against.",
+  "database_writes": 0
+}

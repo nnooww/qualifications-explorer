@@ -1,0 +1,231 @@
+{
+  "checked_at_kst": "2026-12-01T18:58:07+09:00",
+  "imported": true,
+  "source_notice_url": "https://license.korcham.net/customer/noticeview.do?num=268906&pg=1&search=&word=",
+  "source_image_url": "https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg",
+  "source_image_path": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\kcci_2027_examschedule01.jpg",
+  "source_image_sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469",
+  "operator_change_official_url": "https://www.mfds.go.kr/brd/m_74/view.do?seq=44796",
+  "operator_change_effective_date": "2024-03-19",
+  "operator_change": {
+    "qualification_id": "NP:맞춤형화장품조제관리사",
+    "old_managing_body": "한국생산성본부",
+    "new_managing_body": "대한상공회의소",
+    "old_website": "https://ccmm.kpc.or.kr",
+    "new_website": "https://license.korcham.net"
+  },
+  "replaced_existing_visualization_events": [
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:written:1",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "written",
+      "exam_start": "2027-01-23",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:practical_or_oral:1",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "practical_or_oral",
+      "exam_start": "2027-02-20",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:written:2",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "written",
+      "exam_start": "2027-04-03",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:practical_or_oral:2",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "practical_or_oral",
+      "exam_start": "2027-05-08",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:written:3",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "written",
+      "exam_start": "2027-07-03",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:practical_or_oral:3",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "practical_or_oral",
+      "exam_start": "2027-08-07",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:written:4",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "written",
+      "exam_start": "2027-10-02",
+      "result_date": null
+    },
+    {
+      "id": "korcham-2027-always-notice:LAW2026:20:practical_or_oral:4",
+      "source_id": "korcham-2027-always-notice",
+      "qualification_id": "LAW2026:20",
+      "phase": "practical_or_oral",
+      "exam_start": "2027-11-06",
+      "result_date": null
+    }
+  ],
+  "event_count": 13,
+  "new_national_professional_events": 5,
+  "replaced_visualization_events": 8,
+  "events": [
+    {
+      "id": "korcham-2027-dec01-plan:NP:유통관리사:1",
+      "qualification_id": "NP:유통관리사",
+      "qualification_name": "유통관리사",
+      "exam_title": "2027년 유통관리사 제1회 2·3급 필기",
+      "phase": "written",
+      "registration_start": "2027-04-01",
+      "registration_end": "2027-04-07",
+      "exam_start": "2027-04-24",
+      "result_date": "2027-05-25"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:NP:유통관리사:2",
+      "qualification_id": "NP:유통관리사",
+      "qualification_name": "유통관리사",
+      "exam_title": "2027년 유통관리사 제2회 1·2·3급 필기",
+      "phase": "written",
+      "registration_start": "2027-07-22",
+      "registration_end": "2027-07-28",
+      "exam_start": "2027-08-14",
+      "result_date": "2027-09-13"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:NP:유통관리사:3",
+      "qualification_id": "NP:유통관리사",
+      "qualification_name": "유통관리사",
+      "exam_title": "2027년 유통관리사 제3회 2·3급 필기",
+      "phase": "written",
+      "registration_start": "2027-11-04",
+      "registration_end": "2027-11-10",
+      "exam_start": "2027-11-27",
+      "result_date": "2027-12-28"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:NP:맞춤형화장품조제관리사:1",
+      "qualification_id": "NP:맞춤형화장품조제관리사",
+      "qualification_name": "맞춤형화장품조제관리사",
+      "exam_title": "2027년 맞춤형화장품조제관리사 제1회 단일등급 필기",
+      "phase": "written",
+      "registration_start": "2027-04-29",
+      "registration_end": "2027-05-05",
+      "exam_start": "2027-05-22",
+      "result_date": "2027-06-21"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:NP:맞춤형화장품조제관리사:2",
+      "qualification_id": "NP:맞춤형화장품조제관리사",
+      "qualification_name": "맞춤형화장품조제관리사",
+      "exam_title": "2027년 맞춤형화장품조제관리사 제2회 단일등급 필기",
+      "phase": "written",
+      "registration_start": "2027-09-02",
+      "registration_end": "2027-09-08",
+      "exam_start": "2027-09-25",
+      "result_date": "2027-10-25"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:written:1",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 필기 제1회",
+      "phase": "written",
+      "registration_start": null,
+      "registration_end": "2027-01-19",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-01-24"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:written:2",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 필기 제2회",
+      "phase": "written",
+      "registration_start": null,
+      "registration_end": "2027-03-30",
+      "exam_start": "2027-04-03",
+      "result_date": "2027-04-04"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:written:3",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 필기 제3회",
+      "phase": "written",
+      "registration_start": null,
+      "registration_end": "2027-06-29",
+      "exam_start": "2027-07-03",
+      "result_date": "2027-07-04"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:written:4",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 필기 제4회",
+      "phase": "written",
+      "registration_start": null,
+      "registration_end": "2027-09-28",
+      "exam_start": "2027-10-02",
+      "result_date": "2027-10-03"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:practical:1",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 실기 제1회",
+      "phase": "practical",
+      "registration_start": null,
+      "registration_end": "2027-02-16",
+      "exam_start": "2027-02-20",
+      "result_date": "2027-04-02"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:practical:2",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 실기 제2회",
+      "phase": "practical",
+      "registration_start": null,
+      "registration_end": "2027-05-04",
+      "exam_start": "2027-05-08",
+      "result_date": "2027-06-18"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:practical:3",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 실기 제3회",
+      "phase": "practical",
+      "registration_start": null,
+      "registration_end": "2027-08-03",
+      "exam_start": "2027-08-07",
+      "result_date": "2027-09-17"
+    },
+    {
+      "id": "korcham-2027-dec01-plan:LAW2026:20:practical:4",
+      "qualification_id": "LAW2026:20",
+      "qualification_name": "경영정보시각화능력",
+      "exam_title": "2027년 경영정보시각화능력 실기 제4회",
+      "phase": "practical",
+      "registration_start": null,
+      "registration_end": "2027-11-02",
+      "exam_start": "2027-11-06",
+      "result_date": "2027-12-17"
+    }
+  ]
+}

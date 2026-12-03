@@ -1,0 +1,58 @@
+{
+  "checked_at_kst": "2026-12-01T09:57:37+09:00",
+  "snapshot_path": "raw/pqi_current_20261201.json",
+  "snapshot_sha256": "9f1f39815083496c85c7ff4573f7080532e62d706bdafa5093be240ef06f136e",
+  "snapshot_retrieved_at_kst": "2026-12-01T09:51:48+09:00",
+  "current_registrations": 68518,
+  "unique_detail_ids": 68518,
+  "database_identity_mismatches": 0,
+  "sample_count": 5,
+  "live_samples": [
+    {
+      "registration_number": "2008-0001",
+      "name": "언어상호작용지도사",
+      "detail_id": "1",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1",
+      "http_status": 200,
+      "response_sha256": "6728b54242d7cd39caccf5eda5b0ae90c66b5ede3bc9913313ece2a0dd4f7ac8",
+      "registration_and_name_visible": true
+    },
+    {
+      "registration_number": "2017-004497",
+      "name": "기후변화전문지도사",
+      "detail_id": "46556",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46556",
+      "http_status": 200,
+      "response_sha256": "8032d60bd5702960351db90d7081a784650c882c7380ce3be849377cea0078af",
+      "registration_and_name_visible": true
+    },
+    {
+      "registration_number": "2021-003577",
+      "name": "자이로밸런스지도자",
+      "detail_id": "84010",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=84010",
+      "http_status": 200,
+      "response_sha256": "a1608946fa90d7dc11e85afe8b8336826d53d59fcb8e89a699a9c20923b3148d",
+      "registration_and_name_visible": true
+    },
+    {
+      "registration_number": "2024-005308",
+      "name": "GYMRINGTRAINER",
+      "detail_id": "119030",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119030",
+      "http_status": 200,
+      "response_sha256": "1aebe3b7b46d144b4ccda724ffc90436c623db77488d14973c3845c695675169",
+      "registration_and_name_visible": true
+    },
+    {
+      "registration_number": "2026-008910",
+      "name": "컬러타로심리상담사",
+      "detail_id": "147429",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147429",
+      "http_status": 200,
+      "response_sha256": "d7b522fcb5c9064fb1bb33eb2225ec2b6577727c0860188e5a09374826e1aa3d",
+      "registration_and_name_visible": true
+    }
+  ],
+  "output_sha256": "95eec1d599df703875411d928b7f9e9706ae6f18952feef1a634c3966ee92462"
+}

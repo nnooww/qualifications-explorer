@@ -1,0 +1,1648 @@
+{
+  "checked_at_kst": "2026-11-28T13:32:33+09:00",
+  "official_notice": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402",
+  "source_modified_at": "2026-11-27",
+  "hwp_path": "raw/qnet_professional_2027_preplan_20261128.hwp",
+  "hwp_sha256": "3f4bc4568589e5677c73a973b81dfb4d43abd3861136dba3ac2b6d7a435e57cf",
+  "converted_html_sha256": "4207667e3ad417cf88cf157015c709a260beb0bcd0e6f8d0883287ddf69e60af",
+  "qualification_names_in_notice": 35,
+  "new_event_count": 156,
+  "already_covered_by_more_specific_source": [
+    {
+      "qualification_id": "NP:변리사",
+      "stage": "1차",
+      "existing_id": "qnet-2027-patent-attorney-plan:1",
+      "existing_source_id": "qnet-2027-patent-attorney-plan"
+    },
+    {
+      "qualification_id": "NP:변리사",
+      "stage": "2차",
+      "existing_id": "qnet-2027-patent-attorney-plan:2",
+      "existing_source_id": "qnet-2027-patent-attorney-plan"
+    },
+    {
+      "qualification_id": "QN:S:9738",
+      "stage": "1차",
+      "existing_id": "qnet-2027-welfare-25:2",
+      "existing_source_id": "qnet-2027-welfare-25"
+    },
+    {
+      "qualification_id": "NP:정수시설운영관리사",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:1",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9739",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:3",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9740",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:5",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "NP:정수시설운영관리사",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:7",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9739",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:9",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9740",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:11",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "NP:정수시설운영관리사",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:13",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9739",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:15",
+      "existing_source_id": "qnet-2027-water-41-43"
+    },
+    {
+      "qualification_id": "QN:S:9740",
+      "stage": "1,2차 통합",
+      "existing_id": "qnet-2027-water-41-43:17",
+      "existing_source_id": "qnet-2027-water-41-43"
+    }
+  ],
+  "events": [
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:가맹거래사:제25회:1차",
+      "qualification_id": "NP:가맹거래사",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-01-25",
+      "registration_end": "2027-01-29",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:가맹거래사:제25회:2차",
+      "qualification_id": "NP:가맹거래사",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:감정평가사:제38회:1차",
+      "qualification_id": "NP:감정평가사",
+      "round_label": "제38회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-04-03",
+      "exam_end": "2027-04-03",
+      "result_date": "2027-05-06"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:감정평가사:제38회:2차",
+      "qualification_id": "NP:감정평가사",
+      "round_label": "제38회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-07-03",
+      "exam_end": "2027-07-03",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:검수사:2027년도:1차",
+      "qualification_id": "NP:검수사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:검수사:2027년도:2차",
+      "qualification_id": "NP:검수사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-08-20",
+      "exam_end": "2027-08-20",
+      "result_date": "2027-09-22"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:검량사:2027년도:1차",
+      "qualification_id": "NP:검량사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:검량사:2027년도:2차",
+      "qualification_id": "NP:검량사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-08-20",
+      "exam_end": "2027-08-20",
+      "result_date": "2027-09-22"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:감정사:2027년도:1차",
+      "qualification_id": "NP:감정사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:감정사:2027년도:2차",
+      "qualification_id": "NP:감정사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-04-19",
+      "registration_end": "2027-04-22",
+      "exam_start": "2027-08-20",
+      "exam_end": "2027-08-20",
+      "result_date": "2027-09-22"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:경매사:제25회:1차",
+      "qualification_id": "NP:경매사",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9696:제25회:1차",
+      "qualification_id": "QN:S:9696",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9697:제25회:1차",
+      "qualification_id": "QN:S:9697",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9698:제25회:1차",
+      "qualification_id": "QN:S:9698",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9699:제25회:1차",
+      "qualification_id": "QN:S:9699",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9700:제25회:1차",
+      "qualification_id": "QN:S:9700",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9728:제25회:1차",
+      "qualification_id": "QN:S:9728",
+      "round_label": "제25회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-06",
+      "exam_end": "2027-03-06",
+      "result_date": "2027-04-07"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:경매사:제25회:2차",
+      "qualification_id": "NP:경매사",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9696:제25회:2차",
+      "qualification_id": "QN:S:9696",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9697:제25회:2차",
+      "qualification_id": "QN:S:9697",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9698:제25회:2차",
+      "qualification_id": "QN:S:9698",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9699:제25회:2차",
+      "qualification_id": "QN:S:9699",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9700:제25회:2차",
+      "qualification_id": "QN:S:9700",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9728:제25회:2차",
+      "qualification_id": "QN:S:9728",
+      "round_label": "제25회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-06-19",
+      "exam_end": "2027-06-19",
+      "result_date": "2027-07-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:경비지도사:제29회:1,2차 동시",
+      "qualification_id": "NP:경비지도사",
+      "round_label": "제29회 1,2차 동시",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-20",
+      "exam_end": "2027-11-20",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9501:제29회:1,2차 동시",
+      "qualification_id": "QN:S:9501",
+      "round_label": "제29회 1,2차 동시",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-20",
+      "exam_end": "2027-11-20",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9502:제29회:1,2차 동시",
+      "qualification_id": "QN:S:9502",
+      "round_label": "제29회 1,2차 동시",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-20",
+      "exam_end": "2027-11-20",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:경영지도사:제42회:1차",
+      "qualification_id": "NP:경영지도사",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9701:제42회:1차",
+      "qualification_id": "QN:S:9701",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9702:제42회:1차",
+      "qualification_id": "QN:S:9702",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9703:제42회:1차",
+      "qualification_id": "QN:S:9703",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9704:제42회:1차",
+      "qualification_id": "QN:S:9704",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9705:제42회:1차",
+      "qualification_id": "QN:S:9705",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:경영지도사:제42회:2차",
+      "qualification_id": "NP:경영지도사",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9701:제42회:2차",
+      "qualification_id": "QN:S:9701",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9702:제42회:2차",
+      "qualification_id": "QN:S:9702",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9703:제42회:2차",
+      "qualification_id": "QN:S:9703",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9704:제42회:2차",
+      "qualification_id": "QN:S:9704",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:기술지도사:제42회:1차",
+      "qualification_id": "NP:기술지도사",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9729:제42회:1차",
+      "qualification_id": "QN:S:9729",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9758:제42회:1차",
+      "qualification_id": "QN:S:9758",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9759:제42회:1차",
+      "qualification_id": "QN:S:9759",
+      "round_label": "제42회 1차",
+      "registration_start": "2027-03-08",
+      "registration_end": "2027-03-12",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-10",
+      "result_date": "2027-05-12"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:기술지도사:제42회:2차",
+      "qualification_id": "NP:기술지도사",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9758:제42회:2차",
+      "qualification_id": "QN:S:9758",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9759:제42회:2차",
+      "qualification_id": "QN:S:9759",
+      "round_label": "제42회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-17",
+      "exam_end": "2027-07-17",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:공인노무사:제36회:1차",
+      "qualification_id": "NP:공인노무사",
+      "round_label": "제36회 1차",
+      "registration_start": "2027-03-29",
+      "registration_end": "2027-04-01",
+      "exam_start": "2027-05-15",
+      "exam_end": "2027-05-15",
+      "result_date": "2027-06-23"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:공인노무사:제36회:2차",
+      "qualification_id": "NP:공인노무사",
+      "round_label": "제36회 2차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-15",
+      "exam_start": "2027-08-28",
+      "exam_end": "2027-08-29",
+      "result_date": "2027-11-17"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:공인노무사:제36회:3차",
+      "qualification_id": "NP:공인노무사",
+      "round_label": "제36회 3차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-15",
+      "exam_start": "2027-11-26",
+      "exam_end": "2027-11-26",
+      "result_date": "2027-12-08"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:공인중개사:제38회:1,2차 동시",
+      "qualification_id": "NP:공인중개사",
+      "round_label": "제38회 1,2차 동시",
+      "registration_start": "2027-08-02",
+      "registration_end": "2027-08-06",
+      "exam_start": "2027-10-30",
+      "exam_end": "2027-10-30",
+      "result_date": "2027-12-01"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:관광통역안내사:2027년도:1차",
+      "qualification_id": "NP:관광통역안내사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9624:2027년도:1차",
+      "qualification_id": "QN:S:9624",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9625:2027년도:1차",
+      "qualification_id": "QN:S:9625",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9626:2027년도:1차",
+      "qualification_id": "QN:S:9626",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9627:2027년도:1차",
+      "qualification_id": "QN:S:9627",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9628:2027년도:1차",
+      "qualification_id": "QN:S:9628",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9629:2027년도:1차",
+      "qualification_id": "QN:S:9629",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9631:2027년도:1차",
+      "qualification_id": "QN:S:9631",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9632:2027년도:1차",
+      "qualification_id": "QN:S:9632",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9633:2027년도:1차",
+      "qualification_id": "QN:S:9633",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9634:2027년도:1차",
+      "qualification_id": "QN:S:9634",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9635:2027년도:1차",
+      "qualification_id": "QN:S:9635",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9661:2027년도:1차",
+      "qualification_id": "QN:S:9661",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:관광통역안내사:2027년도:2차",
+      "qualification_id": "NP:관광통역안내사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9624:2027년도:2차",
+      "qualification_id": "QN:S:9624",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9625:2027년도:2차",
+      "qualification_id": "QN:S:9625",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9626:2027년도:2차",
+      "qualification_id": "QN:S:9626",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9627:2027년도:2차",
+      "qualification_id": "QN:S:9627",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9628:2027년도:2차",
+      "qualification_id": "QN:S:9628",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9629:2027년도:2차",
+      "qualification_id": "QN:S:9629",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9631:2027년도:2차",
+      "qualification_id": "QN:S:9631",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9632:2027년도:2차",
+      "qualification_id": "QN:S:9632",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9633:2027년도:2차",
+      "qualification_id": "QN:S:9633",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9634:2027년도:2차",
+      "qualification_id": "QN:S:9634",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9635:2027년도:2차",
+      "qualification_id": "QN:S:9635",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9661:2027년도:2차",
+      "qualification_id": "QN:S:9661",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-14",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:관세사:제44회:1차",
+      "qualification_id": "NP:관세사",
+      "round_label": "제44회 1차",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-05",
+      "exam_start": "2027-03-13",
+      "exam_end": "2027-03-13",
+      "result_date": "2027-04-14"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:관세사:제44회:2차",
+      "qualification_id": "NP:관세사",
+      "round_label": "제44회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-12",
+      "exam_end": "2027-06-12",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국내여행안내사:2027년도:1차",
+      "qualification_id": "NP:국내여행안내사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-06",
+      "exam_end": "2027-11-06",
+      "result_date": "2027-12-01"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국내여행안내사:2027년도:2차",
+      "qualification_id": "NP:국내여행안내사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-12-11",
+      "exam_end": "2027-12-11",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:호텔관리사:2027년도:1차",
+      "qualification_id": "NP:호텔관리사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-06",
+      "exam_end": "2027-11-06",
+      "result_date": "2027-12-01"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:호텔관리사:2027년도:2차",
+      "qualification_id": "NP:호텔관리사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-12-11",
+      "exam_end": "2027-12-11",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:호텔서비스사:2027년도:1차",
+      "qualification_id": "NP:호텔서비스사",
+      "round_label": "2027년도 1차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-11-06",
+      "exam_end": "2027-11-06",
+      "result_date": "2027-12-01"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:호텔서비스사:2027년도:2차",
+      "qualification_id": "NP:호텔서비스사",
+      "round_label": "2027년도 2차",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-09-10",
+      "exam_start": "2027-12-11",
+      "exam_end": "2027-12-11",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:농산물품질관리사:제24회:1차",
+      "qualification_id": "NP:농산물품질관리사",
+      "round_label": "제24회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-04-03",
+      "exam_end": "2027-04-03",
+      "result_date": "2027-05-06"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:농산물품질관리사:제24회:2차",
+      "qualification_id": "NP:농산물품질관리사",
+      "round_label": "제24회 2차",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-05-21",
+      "exam_start": "2027-07-10",
+      "exam_end": "2027-07-10",
+      "result_date": "2027-08-18"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국가유산수리기능자:2027년 1회차:종목별 분산 시행기간",
+      "qualification_id": "NP:국가유산수리기능자",
+      "round_label": "2027년 1회차 종목별 분산 시행기간",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-04-10",
+      "exam_end": "2027-04-20",
+      "result_date": "2027-05-26"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국가유산수리기능자:2027년 2회차:종목별 분산 시행기간",
+      "qualification_id": "NP:국가유산수리기능자",
+      "round_label": "2027년 2회차 종목별 분산 시행기간",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-15",
+      "exam_start": "2027-06-24",
+      "exam_end": "2027-07-08",
+      "result_date": "2027-08-18"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국가유산수리기술자:제45회:1차",
+      "qualification_id": "NP:국가유산수리기술자",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9666:제45회:1차",
+      "qualification_id": "QN:S:9666",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9667:제45회:1차",
+      "qualification_id": "QN:S:9667",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9668:제45회:1차",
+      "qualification_id": "QN:S:9668",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9669:제45회:1차",
+      "qualification_id": "QN:S:9669",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9670:제45회:1차",
+      "qualification_id": "QN:S:9670",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9671:제45회:1차",
+      "qualification_id": "QN:S:9671",
+      "round_label": "제45회 1차",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-02-26",
+      "exam_start": "2027-03-27",
+      "exam_end": "2027-03-27",
+      "result_date": "2027-05-19"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:국가유산수리기술자:제45회:2차",
+      "qualification_id": "NP:국가유산수리기술자",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9666:제45회:2차",
+      "qualification_id": "QN:S:9666",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9667:제45회:2차",
+      "qualification_id": "QN:S:9667",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9668:제45회:2차",
+      "qualification_id": "QN:S:9668",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9669:제45회:2차",
+      "qualification_id": "QN:S:9669",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9670:제45회:2차",
+      "qualification_id": "QN:S:9670",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9671:제45회:2차",
+      "qualification_id": "QN:S:9671",
+      "round_label": "제45회 2차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-08-11"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:물류관리사:제31회:1차",
+      "qualification_id": "NP:물류관리사",
+      "round_label": "제31회 1차",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-06-25",
+      "exam_start": "2027-08-07",
+      "exam_end": "2027-08-07",
+      "result_date": "2027-09-08"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9659:제28회:1차",
+      "qualification_id": "QN:S:9659",
+      "round_label": "제28회 1차",
+      "registration_start": "2027-10-25",
+      "registration_end": "2027-10-29",
+      "exam_start": "2027-11-13",
+      "exam_end": "2027-11-13",
+      "result_date": "2027-12-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업안전지도사:제17회:1차",
+      "qualification_id": "NP:산업안전지도사",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9711:제17회:1차",
+      "qualification_id": "QN:S:9711",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9712:제17회:1차",
+      "qualification_id": "QN:S:9712",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9713:제17회:1차",
+      "qualification_id": "QN:S:9713",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9714:제17회:1차",
+      "qualification_id": "QN:S:9714",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업안전지도사:제17회:2차",
+      "qualification_id": "NP:산업안전지도사",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9711:제17회:2차",
+      "qualification_id": "QN:S:9711",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9712:제17회:2차",
+      "qualification_id": "QN:S:9712",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9713:제17회:2차",
+      "qualification_id": "QN:S:9713",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9714:제17회:2차",
+      "qualification_id": "QN:S:9714",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업안전지도사:제17회:3차",
+      "qualification_id": "NP:산업안전지도사",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9711:제17회:3차",
+      "qualification_id": "QN:S:9711",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9712:제17회:3차",
+      "qualification_id": "QN:S:9712",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9713:제17회:3차",
+      "qualification_id": "QN:S:9713",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9714:제17회:3차",
+      "qualification_id": "QN:S:9714",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업보건지도사:제17회:1차",
+      "qualification_id": "NP:산업보건지도사",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9715:제17회:1차",
+      "qualification_id": "QN:S:9715",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9716:제17회:1차",
+      "qualification_id": "QN:S:9716",
+      "round_label": "제17회 1차",
+      "registration_start": "2027-02-15",
+      "registration_end": "2027-02-19",
+      "exam_start": "2027-03-20",
+      "exam_end": "2027-03-20",
+      "result_date": "2027-04-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업보건지도사:제17회:2차",
+      "qualification_id": "NP:산업보건지도사",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9715:제17회:2차",
+      "qualification_id": "QN:S:9715",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9716:제17회:2차",
+      "qualification_id": "QN:S:9716",
+      "round_label": "제17회 2차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-05",
+      "exam_end": "2027-06-05",
+      "result_date": "2027-07-21"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:산업보건지도사:제17회:3차",
+      "qualification_id": "NP:산업보건지도사",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9715:제17회:3차",
+      "qualification_id": "QN:S:9715",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9716:제17회:3차",
+      "qualification_id": "QN:S:9716",
+      "round_label": "제17회 3차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-01",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-09-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:세무사:제64회:1차",
+      "qualification_id": "NP:세무사",
+      "round_label": "제64회 1차",
+      "registration_start": "2027-03-22",
+      "registration_end": "2027-03-26",
+      "exam_start": "2027-04-24",
+      "exam_end": "2027-04-24",
+      "result_date": "2027-05-26"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:세무사:제64회:2차",
+      "qualification_id": "NP:세무사",
+      "round_label": "제64회 2차",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-06-18",
+      "exam_start": "2027-07-24",
+      "exam_end": "2027-07-24",
+      "result_date": "2027-11-17"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:소방시설관리사:제27회:1차",
+      "qualification_id": "NP:소방시설관리사",
+      "round_label": "제27회 1차",
+      "registration_start": "2027-03-29",
+      "registration_end": "2027-04-02",
+      "exam_start": "2027-05-01",
+      "exam_end": "2027-05-01",
+      "result_date": "2027-06-02"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:소방시설관리사:제27회:2차",
+      "qualification_id": "NP:소방시설관리사",
+      "round_label": "제27회 2차",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-30",
+      "exam_start": "2027-09-04",
+      "exam_end": "2027-09-04",
+      "result_date": "2027-12-08"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:손해평가사:제13회:1차",
+      "qualification_id": "NP:손해평가사",
+      "round_label": "제13회 1차",
+      "registration_start": "2027-04-05",
+      "registration_end": "2027-04-09",
+      "exam_start": "2027-05-08",
+      "exam_end": "2027-05-08",
+      "result_date": "2027-06-09"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:손해평가사:제13회:2차",
+      "qualification_id": "NP:손해평가사",
+      "round_label": "제13회 2차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-16",
+      "exam_start": "2027-08-14",
+      "exam_end": "2027-08-14",
+      "result_date": "2027-11-17"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:수산물품질관리사:제13회:1차",
+      "qualification_id": "NP:수산물품질관리사",
+      "round_label": "제13회 1차",
+      "registration_start": "2027-03-29",
+      "registration_end": "2027-04-02",
+      "exam_start": "2027-05-08",
+      "exam_end": "2027-05-08",
+      "result_date": "2027-06-09"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:수산물품질관리사:제13회:2차",
+      "qualification_id": "NP:수산물품질관리사",
+      "round_label": "제13회 2차",
+      "registration_start": "2027-08-02",
+      "registration_end": "2027-08-06",
+      "exam_start": "2027-09-25",
+      "exam_end": "2027-09-25",
+      "result_date": "2027-11-03"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9744:제30회:1차",
+      "qualification_id": "QN:S:9744",
+      "round_label": "제30회 1차",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-26",
+      "exam_end": "2027-06-26",
+      "result_date": "2027-07-28"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9744:제30회:2차",
+      "qualification_id": "QN:S:9744",
+      "round_label": "제30회 2차",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-08-13",
+      "exam_start": "2027-09-25",
+      "exam_end": "2027-09-25",
+      "result_date": "2027-12-08"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:청소년상담사:제26회:1차",
+      "qualification_id": "NP:청소년상담사",
+      "round_label": "제26회 1차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-16",
+      "exam_start": "2027-09-11",
+      "exam_end": "2027-09-11",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9753:제26회:1차",
+      "qualification_id": "QN:S:9753",
+      "round_label": "제26회 1차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-16",
+      "exam_start": "2027-09-11",
+      "exam_end": "2027-09-11",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9754:제26회:1차",
+      "qualification_id": "QN:S:9754",
+      "round_label": "제26회 1차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-16",
+      "exam_start": "2027-09-11",
+      "exam_end": "2027-09-11",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9755:제26회:1차",
+      "qualification_id": "QN:S:9755",
+      "round_label": "제26회 1차",
+      "registration_start": "2027-07-12",
+      "registration_end": "2027-07-16",
+      "exam_start": "2027-09-11",
+      "exam_end": "2027-09-11",
+      "result_date": "2027-10-27"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:청소년상담사:제26회:2차",
+      "qualification_id": "NP:청소년상담사",
+      "round_label": "제26회 2차",
+      "registration_start": "2027-11-01",
+      "registration_end": "2027-11-05",
+      "exam_start": "2027-11-29",
+      "exam_end": "2027-12-04",
+      "result_date": "2028-03-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9753:제26회:2차",
+      "qualification_id": "QN:S:9753",
+      "round_label": "제26회 2차",
+      "registration_start": "2027-11-01",
+      "registration_end": "2027-11-05",
+      "exam_start": "2027-11-29",
+      "exam_end": "2027-12-04",
+      "result_date": "2028-03-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9754:제26회:2차",
+      "qualification_id": "QN:S:9754",
+      "round_label": "제26회 2차",
+      "registration_start": "2027-11-01",
+      "registration_end": "2027-11-05",
+      "exam_start": "2027-11-29",
+      "exam_end": "2027-12-04",
+      "result_date": "2028-03-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9755:제26회:2차",
+      "qualification_id": "QN:S:9755",
+      "round_label": "제26회 2차",
+      "registration_start": "2027-11-01",
+      "registration_end": "2027-11-05",
+      "exam_start": "2027-11-29",
+      "exam_end": "2027-12-04",
+      "result_date": "2028-03-29"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9750:제35회:1차",
+      "qualification_id": "QN:S:9750",
+      "round_label": "제35회 1차",
+      "registration_start": "2027-06-28",
+      "registration_end": "2027-07-02",
+      "exam_start": "2027-08-21",
+      "exam_end": "2027-08-21",
+      "result_date": "2027-11-03"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9660:제22회:1차",
+      "qualification_id": "QN:S:9660",
+      "round_label": "제22회 1차",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-07-09",
+      "exam_start": "2027-08-14",
+      "exam_end": "2027-08-14",
+      "result_date": "2027-09-22"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9660:제22회:2차",
+      "qualification_id": "QN:S:9660",
+      "round_label": "제22회 2차",
+      "registration_start": "2027-10-01",
+      "registration_end": "2027-10-07",
+      "exam_start": "2027-11-06",
+      "exam_end": "2027-11-06",
+      "result_date": "2027-11-24"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:행정사:제15회:1차",
+      "qualification_id": "NP:행정사",
+      "round_label": "제15회 1차",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-16",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9721:제15회:1차",
+      "qualification_id": "QN:S:9721",
+      "round_label": "제15회 1차",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-16",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9722:제15회:1차",
+      "qualification_id": "QN:S:9722",
+      "round_label": "제15회 1차",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-16",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9723:제15회:1차",
+      "qualification_id": "QN:S:9723",
+      "round_label": "제15회 1차",
+      "registration_start": "2027-04-12",
+      "registration_end": "2027-04-16",
+      "exam_start": "2027-05-29",
+      "exam_end": "2027-05-29",
+      "result_date": "2027-06-30"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:NP:행정사:제15회:2차",
+      "qualification_id": "NP:행정사",
+      "round_label": "제15회 2차",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-30",
+      "exam_start": "2027-10-02",
+      "exam_end": "2027-10-02",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9721:제15회:2차",
+      "qualification_id": "QN:S:9721",
+      "round_label": "제15회 2차",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-30",
+      "exam_start": "2027-10-02",
+      "exam_end": "2027-10-02",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9722:제15회:2차",
+      "qualification_id": "QN:S:9722",
+      "round_label": "제15회 2차",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-30",
+      "exam_start": "2027-10-02",
+      "exam_end": "2027-10-02",
+      "result_date": "2027-12-15"
+    },
+    {
+      "id": "qnet-2027-professional-preannouncement:QN:S:9723:제15회:2차",
+      "qualification_id": "QN:S:9723",
+      "round_label": "제15회 2차",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-07-30",
+      "exam_start": "2027-10-02",
+      "exam_end": "2027-10-02",
+      "result_date": "2027-12-15"
+    }
+  ],
+  "imported": true,
+  "caveat": "Preliminary schedule; final dates and venues require each qualification's later official plan."
+}

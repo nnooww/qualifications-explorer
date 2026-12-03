@@ -1,0 +1,153 @@
+{
+  "checked_at_kst": "2026-11-25T20:54:44+09:00",
+  "scope": "Remaining eight previously inaccessible high-priority private registrations, with conservative exact-number matching",
+  "sources": [
+    {
+      "name": "nanoedu_exam_board",
+      "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "final_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "http_status": 200,
+      "raw_path": "raw/nanoedu_exam_board_recheck_20261125.html",
+      "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+      "bytes": 34812
+    },
+    {
+      "name": "pqi_international_coffee",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "final_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "http_status": 200,
+      "raw_path": "raw/pqi_international_coffee_recheck_20261125.html",
+      "sha256": "43794b74251bf5e43eb5088103f19bbf3b436350c9ed2b11fb3c60256ecf6c2f",
+      "bytes": 61775
+    },
+    {
+      "name": "work24_international_coffee_training",
+      "url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&tracseId=AIG20260000543414&tracseTme=17",
+      "final_url": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?crseTracseSe=C0061&tracseId=AIG20260000543414&tracseTme=17",
+      "http_status": 200,
+      "raw_path": "raw/work24_international_coffee_training_recheck_20261125.html",
+      "sha256": "2fe697a0d60ddf0677ac4bd195907a01187f56fecec088b2f09d5125d56c065b",
+      "bytes": 403235
+    },
+    {
+      "name": "kutest_auth_api",
+      "url": "https://api.kutest.kr/tests/store/",
+      "final_url": "https://api.kutest.kr/tests/store/",
+      "http_status": 401,
+      "raw_path": "raw/kutest_auth_api_recheck_20261125.html",
+      "sha256": "08676cba3c79cde52d50b54bc1ce3864318dbc8169ab812fe0223ac10e36add9",
+      "bytes": 59
+    },
+    {
+      "name": "krsa_conference_site",
+      "url": "https://www.krsa-reading.org/?lang=ko",
+      "final_url": "https://www.krsa-reading.org/?lang=ko",
+      "http_status": 200,
+      "raw_path": "raw/krsa_conference_site_recheck_20261125.html",
+      "sha256": "30d9a61770e0f4f3fec1781fd7dd468ecf32367c531a94b5637f498eb1cf78c0",
+      "bytes": 3758
+    },
+    {
+      "name": "kshu_current_home",
+      "url": "https://www.kshu.or.kr/",
+      "final_url": "https://www.kshu.or.kr/",
+      "http_status": 200,
+      "raw_path": "raw/kshu_current_home_recheck_20261125.html",
+      "sha256": "f43a5086e03408e477a18408a39ff23d36f2e71edc9300f7bc4c6cc115c005c1",
+      "bytes": 64617
+    },
+    {
+      "name": "kshu_cert_list",
+      "url": "https://www.kshu.or.kr/bbs/board.php?bo_table=education_02",
+      "final_url": "https://www.kshu.or.kr/bbs/board.php?bo_table=education_02",
+      "http_status": 200,
+      "raw_path": "raw/kshu_cert_list_recheck_20261125.html",
+      "sha256": "722be447fa5251a1b3dfba5ebff250d99108e8b11905704f91518ec7adb48107",
+      "bytes": 77174
+    },
+    {
+      "name": "kshu_old_pqi_pointer",
+      "url": "https://www.kshu.or.kr/5-1.htm",
+      "final_url": "https://www.kshu.or.kr/5-1.htm",
+      "http_status": 404,
+      "raw_path": "raw/kshu_old_pqi_pointer_recheck_20261125.html",
+      "sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+      "bytes": 196
+    }
+  ],
+  "items": [
+    {
+      "rank": 9,
+      "qualification_id": "P:2018-001151",
+      "status": "issuer_mismatch_and_empty_exam_board",
+      "source_names": [
+        "nanoedu_exam_board"
+      ],
+      "finding": "PQI-linked exam board contains zero posts and identifies a different legal issuer; exact future exam cannot be attributed."
+    },
+    {
+      "rank": 16,
+      "qualification_id": "P:2018-001149",
+      "status": "issuer_mismatch_and_empty_exam_board",
+      "source_names": [
+        "nanoedu_exam_board"
+      ],
+      "finding": "Same site mismatch and empty board; exact future exam cannot be attributed."
+    },
+    {
+      "rank": 44,
+      "qualification_id": "P:2021-004248",
+      "status": "official_pqi_no_issuer_calendar;_training_date_is_not_exam_date",
+      "source_names": [
+        "pqi_international_coffee",
+        "work24_international_coffee_training"
+      ],
+      "finding": "PQI names the exact qualification and no issuer public calendar. Work24 shows an exact-number training course ending in December 2026, but the course dates do not identify the qualification exam date."
+    },
+    {
+      "rank": 69,
+      "qualification_id": "P:2017-001364",
+      "status": "no_public_issuer_site_or_exact_future_calendar",
+      "source_names": [],
+      "finding": "PQI exact-registration detail has no issuer site; no current issuer-operated calendar for this wine sommelier registration was located."
+    },
+    {
+      "rank": 82,
+      "qualification_id": "P:2023-006090",
+      "status": "official_exam_api_requires_authentication",
+      "source_names": [
+        "kutest_auth_api"
+      ],
+      "finding": "The issuer-linked exam API returns HTTP 401 without an account, so its dates cannot be publicly verified."
+    },
+    {
+      "rank": 93,
+      "qualification_id": "P:2023-001378",
+      "status": "issuer_site_not_verified_for_exact_registration",
+      "source_names": [
+        "krsa_conference_site"
+      ],
+      "finding": "A KRSA conference domain uses a different association name and has no exact registration number or qualification exam calendar; no date was attributed."
+    },
+    {
+      "rank": 94,
+      "qualification_id": "P:2024-004478",
+      "status": "no_public_issuer_site_or_exact_future_calendar",
+      "source_names": [],
+      "finding": "PQI lists no issuer website or examination schedule for this exact registration; no official future date was verified."
+    },
+    {
+      "rank": 101,
+      "qualification_id": "P:2014-4410",
+      "status": "old_official_link_404;_current_site_no_exact_registration_exam_calendar",
+      "source_names": [
+        "kshu_old_pqi_pointer",
+        "kshu_current_home",
+        "kshu_cert_list"
+      ],
+      "finding": "The old PQI-linked path is 404. The current issuer site is reachable but did not publish a calendar tied to 2014-4410 on checked pages; other rescue-related course notices are not this qualification exam."
+    }
+  ],
+  "new_future_events": 0,
+  "limit": "The missing dates cannot be marked as no future exam. Missing official public calendars, issuer mismatch, and login access limit verification. 2025 annual acquisitions were not used as cumulative totals."
+}

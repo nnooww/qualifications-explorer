@@ -1,0 +1,36 @@
+{
+  "checked_at_kst": "2026-11-25",
+  "issuer": "한국능력개발진흥원",
+  "pqi_linked_website": "https://www.edupool.kr",
+  "current_issuer_website": "https://www.edupool.co.kr",
+  "registered_qualifications_in_local_catalog": 503,
+  "sample_qualification_id": "P:2023-003402",
+  "sample_registration_number": "2023-003402",
+  "exam_mode": "candidate-initiated online CBT after qualification selection and payment",
+  "fixed_shared_exam_calendar_published_on_checked_pages": false,
+  "inference": "The official guide and FAQ describe each applicant starting an online exam from the qualification page or My Page, and the exact-registration sample has that action. A single future calendar date would therefore be inappropriate for currently offered courses under this model. The separate education schedule is not a qualification exam date.",
+  "limit": "The catalog contains 503 registrations for this issuer; these pages do not establish that every registration is currently offered or uses identical delivery. No exam_event row was synthesized for those without an exact published date.",
+  "sources": [
+    {
+      "role": "issuer_guide",
+      "url": "https://www.edupool.co.kr/license/guide",
+      "raw_path": "raw/edupool_guide_20261125.html",
+      "sha256": "82e44fd6db3036da40115acc18519ad5e2fbe101e5c843d1aadd2adb52f437ca",
+      "evidence": "After selecting and paying for a qualification, the user clicks 시험 응시하기 on the qualification page or 시험 보기 in My Page."
+    },
+    {
+      "role": "issuer_faq",
+      "url": "https://www.edupool.co.kr/board/job_info",
+      "raw_path": "raw/edupool_faq_20261125.html",
+      "sha256": "c0367fa2831cae339d34427cfb63281deac1e7d3095147783e5a3fedb2fb563a",
+      "evidence": "FAQ: online exam on PC/mobile after choosing the qualification and payment; failed candidates may retake without another fee."
+    },
+    {
+      "role": "issuer_exact_registration_example",
+      "url": "https://www.edupool.co.kr/product/list?viewMode=view&idx=66",
+      "raw_path": "raw/edupool_parkgolf_20261125.html",
+      "sha256": "81b3320f8227141d5d6bdeca2de620e4d1d241a75a32a8a95c5cd19789566a25",
+      "evidence": "Park-golf instructor page names registration 2023-003402, the issuer, and online examination with a take-the-exam button."
+    }
+  ]
+}

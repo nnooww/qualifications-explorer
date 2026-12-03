@@ -1,0 +1,65 @@
+{
+  "checked_at_kst": "2026-11-27",
+  "scope": "Official issuer and member-school evidence for the five batch E issuers; PQI identity evidence for all 330 registrations is in audit_private_batch_e_20261127.json",
+  "interpretation": "A published education period, a recurring monthly window, a common association date, or an old guideline is not automatically a qualification-specific upcoming exam date.",
+  "sources": [
+    {
+      "issuer": "한국생산성본부",
+      "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2027",
+      "raw": "raw/kpc_exam_schedule_2027.pdf",
+      "sha256": "cb5b8a10de6a4a6b86a4df62612c06101d9b87f1b5f657047d234851bdbcc6e6",
+      "finding": "The 2027 official PDF lists dated exams for 15 exact PQI registrations. These were imported by import_kpc_2027.py before this batch; 59 other current registrations do not gain dates from that PDF."
+    },
+    {
+      "issuer": "한국전문상담학회",
+      "url": "http://www.kecaa.com/bbs/board.php?bo_table=community01&wr_id=310",
+      "raw": "raw/kecaa_branch_exam_notice_20261127.html",
+      "sha256": "413e129b7ade5dde1eca53a8a4c2d8caf820cbd0a38d7160057566cbb3514255",
+      "finding": "The official 2024 notice assigns qualification exams to branches. Its text contains no future qualification-specific exam date. The current notice list was also checked."
+    },
+    {
+      "issuer": "한국전문상담학회",
+      "url": "http://www.kecaa.com/bbs/board.php?bo_table=community01",
+      "raw": "raw/kecaa_notice_list_20261127.html",
+      "sha256": "c22f193d5126935ec59e3e9d677dc5e26674c1b88d9c46d2a37d7aefacb3b9b0",
+      "finding": "The most recent public notice list has no identified future credential-specific exam day for the batch E registrations."
+    },
+    {
+      "issuer": "사단법인한국대학평생교육원협의회",
+      "url": "https://www.kauce.or.kr/home/kor/notice/bulletin_view.aspx?BulletinUID=54575dbe-a1fb-4fbe-b044-ee5ae9f6e08e&BillboardUID=0a08c73c-0cd0-4434-8e87-bbd969098183",
+      "raw": "raw/kauce_53rd_2027_20261127.html",
+      "sha256": "a4e89500c8fff507bcaf7fd0af2511e125b3bc9b7f2f4c0cd6e1083d98a6273f",
+      "finding": "The 53rd association notice announces 2027-01-05, but the full eligible-subject PDF is login-gated. Its date was not assigned to all 67 registrations."
+    },
+    {
+      "issuer": "사단법인한국대학평생교육원협의회",
+      "url": "https://edulife.dongguk.edu/ngrade/site/article/24/detail/115403",
+      "raw": "raw/kauce_53rd_dongguk_two_20261127.html",
+      "sha256": "40140fb0a68385516df3da26ccdab093865a77d7daec21f4784e4290229abd06",
+      "finding": "The member-school notice explicitly names 명상심리지도사 (PQI 2013-2064) and 풍수인테리어지도사 (PQI 2014-5742) for 2027-01-05 19:00, subject to course eligibility. Only these two were newly imported."
+    },
+    {
+      "issuer": "(주)학지사에듀",
+      "url": "https://counpia.com/ncs/main_lecture.html?course_id=1742880408475",
+      "raw": "raw/counpia_mlst_exam_20261127.html",
+      "sha256": "68a429918859432c82ff5899281cad8d0a2113e770ea2d77d4e6887171a5b56e",
+      "finding": "MLST학습상담전문가 online assessment is advertised for the last week of each month within a seven-day window; no exact next date is given."
+    },
+    {
+      "issuer": "(주)학지사에듀",
+      "url": "https://counpia.com/ncs/main_lecture.html?course_id=1591318023628",
+      "raw": "raw/counpia_holland_exam_20261127.html",
+      "sha256": "00eb200853ddaa23f9bc711240529a6d67b509bad4cf29d4ed08b41a4b923ac1",
+      "finding": "Holland진로상담전문가 2급 online assessment is advertised for the last week of each month within a seven-day window; no exact next date is given."
+    },
+    {
+      "issuer": "(재)국제평생교육개발원",
+      "url": "https://ilec1004.co.kr/21",
+      "raw": null,
+      "sha256": null,
+      "finding": "The foundation's official community page was browsed. No future exam announcement tied to one of the 68 current registrations was identified in its public view. Direct scripted download returned HTTP 403, so no local raw copy is claimed."
+    }
+  ],
+  "future_exam_rows_newly_imported": 2,
+  "registrations_preserved": 330
+}

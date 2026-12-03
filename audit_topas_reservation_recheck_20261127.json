@@ -1,0 +1,30 @@
+{
+  "checked_at_kst": "2026-11-27T19:14:53+09:00",
+  "imported": true,
+  "qualification": {
+    "id": "P:2017-001266",
+    "name": "항공예약",
+    "grade": "1급,2급",
+    "managing_body": "토파스여행정보주식회사",
+    "status": "등록완료",
+    "registration_number": "2017-001266",
+    "family": "private"
+  },
+  "source_url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+  "snapshot": "raw/recheck_20261127_topas_reservation.html",
+  "sha256": "a937ce394c949eec00cf77d52244ad576c1f1f0aba0153fdcde58a590bb88d24",
+  "excluded_old_course_id": "B026126112302",
+  "exclusion_reason": "Official 2026-11-27 list no longer shows the old 11/29 16:30 course; the issuer has not published a reason. Cancellation is not asserted.",
+  "added_course": {
+    "course_id": "B026126112701",
+    "row_number": 12,
+    "raw_title": "[민간자격증 항공예약 2급]항공예약_코리아취업아카데미부산_11/29_15:30",
+    "center": "코리아취업아카데미부산",
+    "exam_start": "2026-11-29",
+    "exam_start_time": "15:30",
+    "registration_start": "2026-11-27",
+    "registration_end": "2026-11-29",
+    "raw_period": "26/11/29 ~ 26/11/29",
+    "raw_detail": "신청 기간 26/11/27 ~ 26/11/29 교육 정원 제한없음 과정 안내 민간자격증 항공예약 2급"
+  }
+}

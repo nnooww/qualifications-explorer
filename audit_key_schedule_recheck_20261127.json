@@ -1,0 +1,154 @@
+{
+  "checked_at_kst": "2026-11-27T19:20:38+09:00",
+  "meaning": "Changed HTML bytes alone do not establish a schedule change. The coffee annual pages were rechecked via an issuer-homepage session and referer.",
+  "pages": [
+    {
+      "name": "hanc_notice",
+      "url": "http://hanc.co.kr/service/bbs/board.php?bo_table=c_notice&wr_id=63",
+      "pinned_path": "raw/hanc_2026_q4_notice_20261125.html",
+      "pinned_sha256": "b4c1f5a7eb23751b53b3b9aff3805915046f214fcd027426269a8b0fc173ff14",
+      "http_status": 200,
+      "final_url": "http://hanc.co.kr/service/bbs/board.php?bo_table=c_notice&wr_id=63",
+      "current_sha256": "b0d1fedd2eb8365e0158e13bad36cbc149342bbe126e0d16c0aa78cc5b65f791",
+      "current_bytes": 39370,
+      "raw_bytes_equal": false,
+      "current_raw_path": "raw/recheck_20261127_hanc_notice_b0d1fedd2eb8.html",
+      "visible_text_equal": false,
+      "visible_text_similarity": 0.9905,
+      "required_markers_present": {
+        "2026년 10월, 11월, 12월 서울/경상 시험일정안내": true,
+        "thumb-c4f90bbb074df4dfc33b31f7d307e9e6_1785216593_8333_835x1181.jpg": true
+      }
+    },
+    {
+      "name": "hanc_poster",
+      "url": "http://hanc.co.kr/service/data/editor/2607/thumb-c4f90bbb074df4dfc33b31f7d307e9e6_1785216593_8333_835x1181.jpg",
+      "pinned_path": "raw/hanc_2026_q4_schedule_20261125.jpg",
+      "pinned_sha256": "791ed6b6d0cc86fd2dff7ebef1b1b434fa9a129e1a5af2c904863b401ddcd6b1",
+      "http_status": 200,
+      "final_url": "http://hanc.co.kr/service/data/editor/2607/thumb-c4f90bbb074df4dfc33b31f7d307e9e6_1785216593_8333_835x1181.jpg",
+      "current_sha256": "791ed6b6d0cc86fd2dff7ebef1b1b434fa9a129e1a5af2c904863b401ddcd6b1",
+      "current_bytes": 177873,
+      "raw_bytes_equal": true
+    },
+    {
+      "name": "mju_realestate",
+      "url": "https://gsre.mju.ac.kr/gsre/12540/subview.do",
+      "pinned_path": "raw/private_seven_mju_realestate_20261125.html",
+      "pinned_sha256": "e9cb9553c94c9615dc286eae02074d13b75bde3fde492966a546199948352407",
+      "http_status": 200,
+      "final_url": "https://gsre.mju.ac.kr/gsre/12540/subview.do",
+      "current_sha256": "235afeda7e1746ae10059133a83f3fb2981be805dc5554aa06df32a3b5874c0c",
+      "current_bytes": 72980,
+      "raw_bytes_equal": false,
+      "current_raw_path": "raw/recheck_20261127_mju_realestate_235afeda7e17.html",
+      "visible_text_equal": true,
+      "visible_text_similarity": 1.0,
+      "required_markers_present": {
+        "2026-000888": true,
+        "2027. 1. 16.": true,
+        "2026. 11. 16.": true,
+        "11. 30.": true
+      }
+    },
+    {
+      "name": "kma_climate",
+      "url": "https://www.kma.or.kr/usrs/eduRegMgnt/eduRegInfoDetailForm.do?CRSCD=&CRSSEQ_ID=129415&mkey=36333&p_crscd=&p_crsseq_id=129415&p_ctgry_id=565&p_edutype_cd=002&p_hmpgcd=30&p_view_type=S",
+      "pinned_path": "raw/kma_climate_2026_dec_20261125.html",
+      "pinned_sha256": "650c7c27542830d03ad81946ad1d2ffcd362e65ad164685165c4412c59eda7d2",
+      "http_status": 200,
+      "final_url": "https://www.kma.or.kr/usrs/eduRegMgnt/eduRegInfoDetailForm.do?CRSCD=&CRSSEQ_ID=129415&mkey=36333&p_crscd=&p_crsseq_id=129415&p_ctgry_id=565&p_edutype_cd=002&p_hmpgcd=30&p_view_type=S",
+      "current_sha256": "48c6bd464270b06b7f6eaa9c7f452e2cb6e3733df8536485f17735412a160b31",
+      "current_bytes": 403900,
+      "raw_bytes_equal": false,
+      "current_raw_path": "raw/recheck_20261127_kma_climate.html",
+      "visible_text_equal": false,
+      "visible_text_similarity": 0.99958,
+      "required_markers_present": {
+        "2026-12-10 ~ 2026-12-11": true,
+        "기후공시전문가 자격시험": true,
+        "2025-007288": true
+      }
+    },
+    {
+      "name": "topas_reservation",
+      "url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+      "pinned_path": "raw/topas_online_test_20261125.html",
+      "pinned_sha256": "63f169c1c0f20758e7067cb47a54e66e1a3fc74594fbb62e74ae4ef5f17b3488",
+      "http_status": 200,
+      "final_url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+      "current_sha256": "8a906380a688a2ecc440b5a939e56690ec6d3563cd06825947ad9f34f1f97fdd",
+      "current_bytes": 77216,
+      "raw_bytes_equal": false,
+      "current_raw_path": "raw/recheck_20261127_topas_reservation_8a906380a688.html",
+      "visible_text_equal": false,
+      "visible_text_similarity": 0.30166,
+      "required_markers_present": {
+        "Online Test 신청": true,
+        "항공예약 2급": true
+      },
+      "stored_future_sessions": 21,
+      "stored_future_ids_still_listed": 21,
+      "stored_future_ids_not_listed": []
+    },
+    {
+      "name": "coffee_grade1_annual",
+      "url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=42",
+      "pinned_path": "raw/private_next_coffee_grade1_annual_20261125.html",
+      "pinned_sha256": "74dc8511b556a3fc0b94b87d8da3b9285c431a500a8e1f85e5b9534a9db6aad6",
+      "http_status": 200,
+      "final_url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=42",
+      "current_sha256": "74dc8511b556a3fc0b94b87d8da3b9285c431a500a8e1f85e5b9534a9db6aad6",
+      "current_bytes": 78712,
+      "raw_bytes_equal": true,
+      "visible_text_equal": true,
+      "visible_text_similarity": 1.0,
+      "required_markers_present": {},
+      "schedule_available": true
+    },
+    {
+      "name": "coffee_grade2_annual",
+      "url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=52",
+      "pinned_path": "raw/private_next_coffee_grade2_annual_20261125.html",
+      "pinned_sha256": "e6e4cdfff5af071190b68c28bc8a86061694910d6b7cef4d6bab209113acd444",
+      "http_status": 200,
+      "final_url": "https://www.caea.or.kr/pc/i_html/sub3_menu_3.php?part_idx=52",
+      "current_sha256": "e6e4cdfff5af071190b68c28bc8a86061694910d6b7cef4d6bab209113acd444",
+      "current_bytes": 78719,
+      "raw_bytes_equal": true,
+      "visible_text_equal": true,
+      "visible_text_similarity": 1.0,
+      "required_markers_present": {},
+      "schedule_available": true
+    },
+    {
+      "name": "coffee_grade1_practical",
+      "url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_2.php",
+      "pinned_path": "raw/private_next_coffee_grade1_practical_20261125.html",
+      "pinned_sha256": "b8ccf21edcba67a33e6f66b34b1ce028faf03bf249722a26c102eabc4fee5a25",
+      "http_status": 200,
+      "final_url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_2.php",
+      "current_sha256": "b8ccf21edcba67a33e6f66b34b1ce028faf03bf249722a26c102eabc4fee5a25",
+      "current_bytes": 44577,
+      "raw_bytes_equal": true,
+      "visible_text_equal": true,
+      "visible_text_similarity": 1.0,
+      "required_markers_present": {}
+    },
+    {
+      "name": "coffee_grade2_practical",
+      "url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_1.php",
+      "pinned_path": "raw/private_next_coffee_grade2_practical_20261125.html",
+      "pinned_sha256": "a57e0a5be49214d36acc4005f33047c3bbf0b818481cbab2a2b80c220465ec8b",
+      "http_status": 200,
+      "final_url": "https://www.ekcba.or.kr/pc/html/sub2_menu_1_1.php",
+      "current_sha256": "df82d1fd8e00454f7ab61f9cc9afbdf198b7d07781a40c5813ca39067651be78",
+      "current_bytes": 90260,
+      "raw_bytes_equal": false,
+      "current_raw_path": "raw/recheck_20261127_coffee_grade2_practical.html",
+      "visible_text_equal": false,
+      "visible_text_similarity": 0.89248,
+      "required_markers_present": {}
+    }
+  ]
+}

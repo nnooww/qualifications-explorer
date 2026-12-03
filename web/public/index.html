@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f9f8">
+  <meta name="description" content="공식 자료로 국내 자격 정보와 확인된 시험 일정을 검색합니다.">
+  <title>자격증 탐색기</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="자격증 탐색기 홈"><span class="brand-mark" aria-hidden="true"></span>자격증 탐색기</a>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="explorer" id="explorer" aria-labelledby="explorer-title">
+      <div class="page-title"><div><span class="eyebrow">통합 검색</span><h1 id="explorer-title">자격증 찾기</h1></div><p class="catalog-total">전체 검색 대상 <strong id="stat-total">—</strong>건</p></div>
+
+      <form class="search-panel" id="search-form" role="search">
+        <input type="hidden" id="family-select" name="family" value="">
+        <div class="search-field"><label class="sr-only" for="search-input">자격증 또는 능력시험 이름</label><div class="search-input-wrap"><svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.2" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5.2 5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="search-input" name="q" type="search" placeholder="예: 정보처리기능사" autocomplete="off" maxlength="120" enterkeyhint="search"></div></div>
+        <button class="search-button" type="submit">검색</button>
+      </form>
+      <div class="quick-search" aria-label="대표 자격 바로 찾기">
+        <span>바로 찾기</span>
+        <button type="button" data-query="정보처리기능사">정보처리기능사</button>
+        <button type="button" data-query="정보처리기사">정보처리기사</button>
+        <button type="button" data-query="신용분석사">신용분석사</button>
+        <button type="button" data-query="유통관리사">유통관리사</button>
+      </div>
+      <div class="category-tabs" role="group" aria-label="자격 분류">
+        <button type="button" data-family="" aria-pressed="true">전체</button>
+        <button type="button" data-family="national_technical" aria-pressed="false">국가기술</button>
+        <button type="button" data-family="national_professional" aria-pressed="false">국가전문</button>
+        <button type="button" data-family="private" aria-pressed="false">등록 민간자격</button>
+        <button type="button" data-family="public_certification" aria-pressed="false">공공 능력시험</button>
+      </div>
+
+      <div class="content-layout" id="results-section">
+        <section class="result-panel" aria-labelledby="results-count">
+          <div class="result-toolbar"><h2 id="results-count" role="status" aria-live="polite" tabindex="-1">목록을 불러오는 중입니다.</h2></div>
+          <div id="results" class="results-list" aria-busy="true"></div>
+          <nav class="pagination" aria-label="검색 결과 페이지"><button id="page-prev" type="button" disabled>이전</button><span id="page-label">1 / 1</span><button id="page-next" type="button" disabled>다음</button></nav>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner"><strong>자격증 탐색기</strong><span>시험 접수 전에는 시행기관의 최신 공고를 확인해 주세요.</span></div>
+  </footer>
+
+  <div class="detail-backdrop" id="detail-backdrop" hidden></div>
+  <aside class="detail-panel" id="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detail-title" aria-describedby="detail-dialog-help" aria-hidden="true" tabindex="-1">
+    <p id="detail-dialog-help" class="sr-only">닫기 버튼이나 Esc 키로 상세 화면을 닫을 수 있습니다.</p>
+    <div class="detail-topbar">
+      <span>자격 상세</span>
+      <button id="detail-close" class="icon-button" type="button" aria-label="상세 닫기">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M5 5 19 19M19 5 5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div id="detail-content" class="detail-content" aria-busy="false"></div>
+  </aside>
+</body>
+</html>

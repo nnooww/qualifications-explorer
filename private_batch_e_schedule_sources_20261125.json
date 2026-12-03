@@ -1,0 +1,2353 @@
+{
+  "checked_at_kst": "2026-11-27T19:13:04+09:00",
+  "scope": "Five private issuers, 330 current exact PQI registrations. Issuer or course notices without a credential-specific dated exam are guidance, not exam events.",
+  "by_private_issuer": {
+    "한국생산성본부": {
+      "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2027",
+      "label": "한국생산성본부 2027 자격시험 일정",
+      "kind": "issuer_calendar",
+      "status_label": "종목별 일정 확인",
+      "note": "한국생산성본부의 2027년 공식 시험표는 ITQ, GTQ, ERP 등 명시된 15개 등록 자격에 한해 날짜를 제공합니다. 그 밖의 자격은 이 표의 날짜를 적용할 수 없으므로 발급기관의 해당 종목 공고를 확인해야 합니다."
+    },
+    "한국전문상담학회": {
+      "url": "http://www.kecaa.com/bbs/board.php?bo_table=community01&wr_id=310",
+      "label": "한국전문상담학회 검정 운영 공지",
+      "kind": "issuer_notice",
+      "status_label": "지부별 일정 확인",
+      "note": "학회는 자격시험을 각 지부에서 주관한다고 공지했습니다. 이 공지는 향후 종목별 시험 날짜를 제시하지 않습니다. 자격명과 등록번호를 기준으로 해당 지부의 공고를 확인해야 합니다."
+    },
+    "사단법인한국대학평생교육원협의회": {
+      "url": "https://www.kauce.or.kr/home/kor/notice/bulletin_view.aspx?BulletinUID=54575dbe-a1fb-4fbe-b044-ee5ae9f6e08e&BillboardUID=0a08c73c-0cd0-4434-8e87-bbd969098183",
+      "label": "한국대학평생교육원협의회 제53회 시험 공고",
+      "kind": "issuer_notice",
+      "status_label": "회원교별 종목 확인",
+      "note": "제53회 공고의 공통 시험일은 2027년 1월 5일이지만 이 자격의 응시 가능 여부는 회원교별 모집 종목으로 확인해야 합니다. 현재 동국대학교 공고에서 확인한 명상심리지도사와 풍수인테리어지도사 두 종목에만 날짜를 연결했습니다."
+    },
+    "(주)학지사에듀": {
+      "url": "https://counpia.com/custom/news.html",
+      "label": "학지사에듀 카운피아 공식 안내",
+      "kind": "issuer_home",
+      "status_label": "과정별 시험 확인",
+      "note": "카운피아의 자격시험 안내는 과정마다 응시 조건과 방식이 다릅니다. 일부 과정은 매월 마지막 주 시험이라고 안내하지만 이 자격의 정확한 다음 시험일로 일괄 적용할 수 없습니다. 해당 과정의 공식 안내를 확인해야 합니다."
+    },
+    "(재)국제평생교육개발원": {
+      "url": "https://ilec1004.co.kr/21",
+      "label": "국제평생교육개발원 공식 공지",
+      "kind": "issuer_home",
+      "status_label": "기관 일정 확인",
+      "note": "재단 공식 사이트의 공개 공지에서 이 등록번호의 향후 시험일을 확인하지 못했습니다. 등록번호와 자격명을 알려 발급기관에 응시 일정과 방법을 확인해야 합니다."
+    }
+  },
+  "by_qualification": {
+    "P:2012-0187": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3386",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0188": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3390",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0189": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3371",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0190": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3375",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0191": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3376",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0192": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3378",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0194": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3380",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0195": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3384",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0196": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3385",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0197": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3388",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0198": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3389",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0199": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3374",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0200": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3381",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0201": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3377",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0202": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3383",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0204": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4533",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0205": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4534",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0206": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3391",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0224": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4543",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0225": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4544",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0226": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4559",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0756": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6035",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0798": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6033",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-1121": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6030",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-1246": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6039",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0770": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8662",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5997": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20662",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-6049": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20672",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-6050": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20674",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000112": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20667",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000555": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20675",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000558": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21149",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000579": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20673",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000598": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20676",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000884": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8672",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002682": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25188",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002683": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25184",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002684": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25181",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002685": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25180",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002686": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25179",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002688": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25172",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002930": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25178",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-003855": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25185",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-003876": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25187",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-005114": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=39906",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-005179": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=39908",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-005793": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35735",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-000797": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35786",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-006267": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=69612",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-004958": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=76586",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-002705": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=83155",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-003536": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=83215",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-003537": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=83211",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-005993": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108551",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001825": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112907",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001826": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112906",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002079": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112904",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002674": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=81328",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003526": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112909",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005567": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112905",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-001680": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123063",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-002546": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=126542",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-002547": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=126541",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-002548": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=126538",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-004158": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128841",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-006084": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128848",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-000002": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128853",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-006862": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112903",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-005959": {
+      "url": "https://counpia.com/ncs/main_lecture.html?course_id=1742880408475",
+      "label": "학지사에듀 자격시험 과정 안내",
+      "kind": "issuer_course_guide",
+      "status_label": "월별 시험일 확인",
+      "note": "학지사에듀의 MLST학습상담전문가 온라인 평가 안내에는 매월 마지막 주에 7일 이내 응시한다고 적혀 있습니다. 정확한 이번 달 시험 개시일과 개인 응시 가능 기간은 공지에 없으므로 신청 후 기관 안내에서 확인해야 합니다."
+    },
+    "P:2018-004691": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57749",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-004692": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57747",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-005034": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57687",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-001505": {
+      "url": "https://counpia.com/ncs/main_lecture.html?course_id=1591318023628",
+      "label": "학지사에듀 자격시험 과정 안내",
+      "kind": "issuer_course_guide",
+      "status_label": "월별 시험일 확인",
+      "note": "학지사에듀의 Holland진로상담전문가 온라인 평가 안내에는 매월 마지막 주에 7일 이내 응시한다고 적혀 있습니다. 정확한 이번 달 시험 개시일과 개인 응시 가능 기간은 공지에 없으므로 신청 후 기관 안내에서 확인해야 합니다."
+    },
+    "P:2022-002140": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=92504",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-003420": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=105767",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-003911": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106126",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004120": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106219",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004121": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106217",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004122": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106204",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004123": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106198",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004124": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106196",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004125": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106160",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004437": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=107507",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004605": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=107209",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004798": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108004",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-005436": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106225",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-000651": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=111640",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-000845": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112236",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-000992": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=111114",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001607": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=111123",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001832": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113625",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001833": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112860",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001834": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112848",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002757": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113910",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002820": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=114922",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002960": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=114890",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003008": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115782",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003141": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113828",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003142": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113795",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003207": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115386",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003208": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=114892",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003337": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116261",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003338": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116006",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003922": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113964",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003985": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117101",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003986": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117019",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005606": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117163",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005640": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118175",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005641": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117928",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005750": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119094",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005849": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119880",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000035": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119044",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000161": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116995",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000177": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119158",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000338": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121748",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000998": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121580",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-001512": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123447",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-001646": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121889",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-002054": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=120944",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-002552": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=126225",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-004302": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125489",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-004524": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=125614",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-002511": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=138095",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-004135": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=140251",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-004136": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=140250",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-004137": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=140243",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-006084": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=140249",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0230": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1237",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0231": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1227",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0232": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1226",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0233": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1225",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0234": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1221",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0262": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1372",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0263": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1371",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0265": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1366",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0266": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1365",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0268": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1361",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0269": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1359",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0271": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1345",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0272": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1288",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0274": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1392",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0275": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1391",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0276": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1389",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0277": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1388",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0278": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1387",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0279": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1386",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0280": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1385",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0281": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1367",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0282": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1363",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0283": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1360",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0285": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1348",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0286": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1340",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0288": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1285",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2009-0291": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1362",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0029": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1557",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0030": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1453",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0031": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1452",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0037": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1442",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0040": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1437",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0042": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1435",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0043": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1433",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0044": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1432",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2010-0047": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1427",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0494": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6915",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2058": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6927",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2059": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=10734",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2064": {
+      "url": "https://edulife.dongguk.edu/ngrade/site/article/24/detail/115403",
+      "label": "동국대학교 제53회 응시 종목 안내",
+      "kind": "issuer_member_school_notice",
+      "status_label": "회원교 응시 조건 확인",
+      "note": "동국대학교 공고가 이 자격을 제53회 시험 종목으로 명시했습니다. 2027년 1월 5일 19시 시험이며, 해당 교육과정 수료 등 공고의 응시 조건을 확인해야 합니다."
+    },
+    "P:2014-0263": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=11933",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0266": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14493",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-3040": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14306",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-4667": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14533",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5742": {
+      "url": "https://edulife.dongguk.edu/ngrade/site/article/24/detail/115403",
+      "label": "동국대학교 제53회 응시 종목 안내",
+      "kind": "issuer_member_school_notice",
+      "status_label": "회원교 응시 조건 확인",
+      "note": "동국대학교 공고가 이 자격을 제53회 시험 종목으로 명시했습니다. 2027년 1월 5일 19시 시험이며, 해당 교육과정 수료 등 공고의 응시 조건을 확인해야 합니다."
+    },
+    "P:2015-002069": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=23605",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-001246": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=38896",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-002412": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42249",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-005153": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47899",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-003045": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=64788",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-004370": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=67317",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-005150": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=67323",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-006193": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=65867",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-006800": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=69579",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-002086": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=73651",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-003724": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=75112",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-004677": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=77014",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-001787": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=82818",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-000810": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=110665",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-001872": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=113513",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-004017": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117186",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-004596": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=127852",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-005673": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=130767",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-001854": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=138218",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-002015": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=131502",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-002563": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=138177",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-005385": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=142393",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0170": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=302",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0171": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=304",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0172": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=305",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0173": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=306",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0174": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=307",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0175": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=308",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0176": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=309",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0177": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=310",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0178": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=312",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0179": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=313",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0180": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=314",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0181": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=315",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0182": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=316",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0183": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=317",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0184": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=318",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0187": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=321",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0191": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=325",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0192": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=326",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0193": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=327",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 2026년 ERP 시행공고 첨부만 있어 다음 확정 시험일의 근거로 사용하지 않았습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0194": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=328",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 2026년 ERP 시행공고 첨부만 있어 다음 확정 시험일의 근거로 사용하지 않았습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0195": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=329",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 2026년 ERP 시행공고 첨부만 있어 다음 확정 시험일의 근거로 사용하지 않았습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2008-0196": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=330",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 2026년 ERP 시행공고 첨부만 있어 다음 확정 시험일의 근거로 사용하지 않았습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2011-0461": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3070",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2011-0507": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3224",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2011-0726": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4035",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0027": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4426",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2012-0697": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5177",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0384": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7385",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-1242": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8352",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-1243": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8349",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2477": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9733",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0417": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=11848",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0418": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=11712",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0419": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14101",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0420": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=16158",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-3750": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8218",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5715": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21523",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5716": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=22239",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5717": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=22133",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-6125": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20176",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002157": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=23495",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-002743": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=44757",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-005607": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=50036",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-002136": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51772",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-002587": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46355",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-004121": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=56852",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-005136": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=58442",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-000583": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59611",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-001363": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=60589",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-001649": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=60590",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-002389": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=63073",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 기관 사이트 링크만 있고 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-002261": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=71761",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-001218": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=81521",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-003379": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=84927",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-004038": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85493",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-000410": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=89660",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-000411": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86321",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-002049": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=90096",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-003915": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=95427",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-003466": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=105721",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-004417": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=106469",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-000069": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=107264",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002196": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=114266",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002650": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115184",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-002711": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=112155",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-000512": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=121240",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-001351": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123436",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-001582": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123333",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-003904": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=127235",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-006210": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=130480",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-007004": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133587",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-000715": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=135251",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-000716": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=135141",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-005857": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=143946",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0499": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7234",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0592": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7189",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-0600": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7231",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2628": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9069",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2629": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9423",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2630": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9066",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2013-2631": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9068",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-0441": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9311",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-1321": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14433",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-1322": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14561",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-1323": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9220",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-1324": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14504",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-2793": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14428",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-4999": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=19018",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5004": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=18978",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5516": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20658",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5725": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14508",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2014-5962": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=20659",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000015": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14560",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-000363": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=22134",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-001949": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=24201",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-002780": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=25075",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-003758": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=27274",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-003816": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=27273",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-004229": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=27616",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-004230": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28339",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-004620": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=29520",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2015-006091": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=30206",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-003103": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35091",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-004680": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=38875",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-004681": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=38873",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2016-006146": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41061",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-000207": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=41062",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-000962": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42309",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2017-001949": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=43222",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-000618": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=50692",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-000978": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=49833",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-003966": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=56690",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2018-005512": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=58085",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-004662": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=67361",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-004663": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=67360",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2019-005863": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68809",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-002165": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=73283",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-004299": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=75635",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2020-005231": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=76603",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2021-005155": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86063",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-002855": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=92991",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2022-003088": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=94012",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-000633": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100222",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-005305": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108063",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2023-005817": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108882",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-003613": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=114410",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2024-005548": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119758",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-004262": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128034",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-005041": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128032",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2025-005857": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=128033",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-002420": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=137473",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-002421": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=136860",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-003909": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=137056",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-003910": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=136858",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-005924": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=141183",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    },
+    "P:2026-007996": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=146497",
+      "label": "PQI 등록번호별 공식 정보",
+      "kind": "pqi_registration",
+      "status_label": "기관 공고 확인",
+      "note": "PQI에서 이 자격의 명칭, 등록번호와 발급기관을 대조했습니다. PQI 검정시행일정 칸에는 날짜가 없습니다. 발급기관의 이 자격 공고에서 응시 가능 날짜를 확인해야 합니다."
+    }
+  }
+}

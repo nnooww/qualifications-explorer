@@ -1,0 +1,79 @@
+{
+  "checked_at_kst": "2026-11-25T20:50:40+09:00",
+  "scope": "Recheck previously inaccessible issuer landing pages by following redirects/frames to content",
+  "sources": [
+    {
+      "name": "csk_identity",
+      "url": "https://csk.or.kr/businessall.do",
+      "raw_path": "raw/csk_identity_recheck_20261125.html",
+      "sha256": "33e96c721b5c2569dc0c1d8cec91f16999e5c2175db1b5c163f7660adf79b10a",
+      "bytes": 22728,
+      "registration_number_present": true
+    },
+    {
+      "name": "csk_program",
+      "url": "https://csk.or.kr/businessprogram.do",
+      "raw_path": "raw/csk_program_recheck_20261125.html",
+      "sha256": "4077b1b3cd8c64c0beed55582d5b96834f6c2e05135df48f283cd2f73061c935",
+      "bytes": 21102,
+      "registration_number_present": false
+    },
+    {
+      "name": "ncook_identity",
+      "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_1",
+      "raw_path": "raw/ncook_identity_recheck_20261125.html",
+      "sha256": "a667f4002a730ba3d0043b2311638d2d4f4e517e73ebe0f88da20c5da994d092",
+      "bytes": 47714,
+      "registration_number_present": true
+    },
+    {
+      "name": "ncook_exam",
+      "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_5",
+      "raw_path": "raw/ncook_exam_recheck_20261125.html",
+      "sha256": "ed14d0d38590ecb1345170c99cbf0d5101645764c15e2d251ada7ac17a03fbb5",
+      "bytes": 27588,
+      "registration_number_present": false
+    },
+    {
+      "name": "hbaduk_main",
+      "url": "http://www.hbaduk.com/main.html",
+      "raw_path": "raw/hbaduk_main_recheck_20261125.html",
+      "sha256": "38908a790e9bc02e93b581986cfc4aba72f4218397c5891b623defd3d00f7179",
+      "bytes": 14079,
+      "registration_number_present": false
+    }
+  ],
+  "items": [
+    {
+      "rank": 66,
+      "qualification_id": "P:2014-2181",
+      "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+      "source_names": [
+        "csk_identity",
+        "csk_program"
+      ],
+      "finding": "The official issuer lists the exact CPT registration and examination information but no future fixed exam date on these public pages."
+    },
+    {
+      "rank": 72,
+      "qualification_id": "P:2012-1118",
+      "status": "official_issuer_identity_verified_no_fixed_future_calendar_on_checked_pages",
+      "source_names": [
+        "ncook_identity",
+        "ncook_exam"
+      ],
+      "finding": "The official issuer lists the exact Cafe Barista registration. The exam-information board displays old national technical exam entries, not a current date for this private registration."
+    },
+    {
+      "rank": 85,
+      "qualification_id": "P:2010-0482",
+      "status": "official_issuer_page_unreliable_no_qualification_calendar_verified",
+      "source_names": [
+        "hbaduk_main"
+      ],
+      "finding": "The landing frame has recent unrelated spam-like posts; the exact qualification registration and any verifiable current exam calendar are absent from the public page."
+    }
+  ],
+  "future_events_imported": 0,
+  "limit": "No exact future date was inferred from application instructions or unrelated timestamps. Annual acquisition counts are priority only."
+}

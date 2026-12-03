@@ -1,0 +1,31 @@
+{
+  "checked_on_kst_date": "2026-11-25",
+  "purpose": "Assess whether official public APIs can prove current per-qualification cumulative distinct holders at or below 1,000",
+  "qnet_acquisition_related_api": {
+    "documentation": "https://www.data.go.kr/data/15039800/openapi.do",
+    "endpoint_base": "http://openapi.q-net.or.kr/api/service/rest/InquiryQualRelaPtcondSVC/",
+    "saved_2025_getMajorList_raw": "raw/qnet_getMajorList_2025.xml",
+    "saved_2025_getMajorList_sha256": "cb5f57179d3db49e8814b1748a63a2e1ad2c643b6a64c4182273761af1c23827",
+    "probes": [
+      {"method": "getMajorList", "baseYY": 2026, "resultCode": "00", "totalCount": 0},
+      {"method": "getMajorList", "baseYY": 2025, "resultCode": "00", "totalCount": 1006},
+      {"method": "getMajorList", "baseYY": 2024, "resultCode": "00", "totalCount": 1006},
+      {"method": "getQualYearCurrList", "baseYY": 2026, "resultCode": "00", "totalCount": 0},
+      {"method": "getQualYearCurrList", "baseYY": 2025, "resultCode": "00", "totalCount": 1227}
+    ],
+    "interpretation": "The documented accumAcquCnt field is available for the closed 2025 statistical year, but these sampled methods returned no 2026 rows. A 2025 cumulative value cannot verify a 2026-11-25 upper bound. The 2025 values can substantiate above-1,000 historical lower bounds for exact Q-Net code matches."
+  },
+  "hrdk_mcp_qualification_catalogue": {
+    "documentation": "https://openapi.hrdkorea.or.kr/mcp.html",
+    "endpoint": "https://openapi.hrdkorea.or.kr/mcp/qual",
+    "tool_names": ["search_qualification", "get_exam_schedule", "get_qualification_info", "get_exam_fee", "get_pass_rate", "find_test_sites", "get_disqualification_info", "get_exam_questions"],
+    "interpretation": "No per-qualification current cumulative holder-count tool was listed on the qualification endpoint. The pass-rate tool documents annual exam statistics."
+  },
+  "monthly_acquisition_api": {
+    "documentation": "https://www.data.go.kr/data/15074415/openapi.do",
+    "endpoint": "https://apis.data.go.kr/B490007/qualAcquPtcond/getQualAcquPtcond",
+    "probe_result": "SERVICE_KEY_IS_NOT_REGISTERED_ERROR (HTTP 403)",
+    "scope_limitation": "The documentation says prior-month new acquisitions are registered monthly and two-month-old acquisitions are reaggregated; it does not provide a same-day current cumulative upper bound."
+  },
+  "conclusion": "No verified at_or_below_1000 qualification can be excluded using these sources as of 2026-11-25. Missing 2026 current totals and private-issuer data remain visible pending verification. No service key is recorded in this audit."
+}

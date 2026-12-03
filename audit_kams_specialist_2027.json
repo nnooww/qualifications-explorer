@@ -1,0 +1,38 @@
+{
+  "source_id": "kams-2027-physician-specialist",
+  "official_notice": "https://exam.kams.or.kr/bbs/?code=notice_a&mode=view&number=159",
+  "pdf_sha256": "76b8e348d7529baeba64fc7bdf2addd1433ac22db8488b9522411036aa2d8369",
+  "qualification_id": "NP:전문의",
+  "scope_note": "The notice is for physician specialist exams, not dental or Korean-medicine specialist exams.",
+  "second_stage_note": "The PDF gives only the 2027-02-05 through 2027-02-16 window; specialty-specific dates and venues are to be announced separately.",
+  "events": [
+    {
+      "id": "kams-2027-physician-specialist:first-group-1",
+      "round_label": "1차 필기 1그룹",
+      "registration_start": "2026-11-12",
+      "registration_end": "2026-11-25",
+      "exam_start": "2027-01-27",
+      "exam_end": "2027-01-27",
+      "result_date": "2027-02-04"
+    },
+    {
+      "id": "kams-2027-physician-specialist:first-group-2",
+      "round_label": "1차 필기 2그룹",
+      "registration_start": "2026-11-12",
+      "registration_end": "2026-11-25",
+      "exam_start": "2027-02-01",
+      "exam_end": "2027-02-01",
+      "result_date": "2027-02-04"
+    },
+    {
+      "id": "kams-2027-physician-specialist:second",
+      "round_label": "2차 실기 및 구술",
+      "registration_start": "2026-11-12",
+      "registration_end": "2026-11-25",
+      "exam_start": "2027-02-05",
+      "exam_end": "2027-02-16",
+      "result_date": "2027-02-19"
+    }
+  ],
+  "applied": true
+}

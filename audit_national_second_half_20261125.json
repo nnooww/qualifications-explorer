@@ -1,0 +1,134 @@
+{
+  "checked_at_kst": "2026-11-25T20:42:41+09:00",
+  "scope": "National professional missing names 56-110, targeted official-source findings",
+  "sources": [
+    {
+      "id": "kshp-specialist-pharmacist-2026",
+      "source_url": "https://exam.kshp.or.kr/sub/guide/guide_02.asp",
+      "raw_path": "raw/kshp_specialist_pharmacist_2026_20261125.html",
+      "sha256": "055335bd50a70b8aedd1175bc47cdb2aedf0e6a023d53c6ff5dccf2f73a67143",
+      "rows": 1
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026",
+      "source_url": "https://www.keep.go.kr/license/cmmn/wtstPlace/practical/selectList.do?pageIndex=3",
+      "raw_path": "raw/keep_environmental_educator_practical_20261125.html",
+      "sha256": "360a257bd20d0c12a2371c68daa3c73e1e6d0bc9afc12d03f807b59cfd170092",
+      "rows": 6
+    },
+    {
+      "id": "qia-veterinary-2027",
+      "source_url": "https://qia.go.kr/bbs/openAdm/viewInfoDataWebAction.do?id=228890&type=4",
+      "raw_path": "raw/qia_vet_2027_official_screen_mirror_20261125.webp",
+      "sha256": "d14ee4f95bebc5cf598549fd2a0c2f607e5bfdac7cdae540dfbae0e70d889a99",
+      "rows": 1
+    },
+    {
+      "id": "qtest-environment-analyst-2026-24-oral",
+      "source_url": "https://qtest.mcee.go.kr/",
+      "raw_path": "raw/qtest_mcee_2026_24th_oral_search_extract_20261125.txt",
+      "sha256": "ae1fda13589fa2e0579d4e7fb9861cb632eeec07222935886ef3211c312efdbc",
+      "rows": 4
+    }
+  ],
+  "events": [
+    {
+      "id": "kshp-specialist-pharmacist-2026:4",
+      "qualification_id": "NP:전문약사",
+      "round_label": "제4회",
+      "exam_start": "2026-12-19",
+      "registration_start": "2026-10-16",
+      "registration_end": "2026-10-30"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:129",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 통영RCE세자트라숲",
+      "exam_start": "2026-12-05",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-11-26"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:133",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 원주지속가능발전협의회",
+      "exam_start": "2026-12-05",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-11-24"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:132",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 시흥에코센터",
+      "exam_start": "2026-11-28",
+      "registration_start": "2026-11-18",
+      "registration_end": "2026-11-20"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:131",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 경상남도환경재단",
+      "exam_start": "2026-11-27",
+      "registration_start": "2026-11-16",
+      "registration_end": "2026-11-17"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:121",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 인천업사이클에코센터",
+      "exam_start": "2026-11-27",
+      "registration_start": "2026-11-16",
+      "registration_end": "2026-11-18"
+    },
+    {
+      "id": "keep-environmental-educator-practical-2026:130",
+      "qualification_id": "NP:환경교육사",
+      "round_label": "3급, 부산대학교과학교육연구소",
+      "exam_start": "2026-11-28",
+      "registration_start": "2026-11-14",
+      "registration_end": "2026-11-16"
+    },
+    {
+      "id": "qia-veterinary-2027:71",
+      "qualification_id": "NP:수의사",
+      "round_label": "제71회",
+      "exam_start": "2027-01-15",
+      "registration_start": null,
+      "registration_end": null
+    },
+    {
+      "id": "qtest-environment-analyst-2026-24-oral:1",
+      "qualification_id": "NP:환경측정분석사",
+      "round_label": "제24회 대기분야 1차",
+      "exam_start": "2026-11-28",
+      "registration_start": null,
+      "registration_end": null
+    },
+    {
+      "id": "qtest-environment-analyst-2026-24-oral:2",
+      "qualification_id": "NP:환경측정분석사",
+      "round_label": "제24회 수질분야 2차",
+      "exam_start": "2026-11-29",
+      "registration_start": null,
+      "registration_end": null
+    },
+    {
+      "id": "qtest-environment-analyst-2026-24-oral:3",
+      "qualification_id": "NP:환경측정분석사",
+      "round_label": "제24회 대기분야 3차",
+      "exam_start": "2026-12-05",
+      "registration_start": null,
+      "registration_end": null
+    },
+    {
+      "id": "qtest-environment-analyst-2026-24-oral:4",
+      "qualification_id": "NP:환경측정분석사",
+      "round_label": "제24회 수질분야 4차",
+      "exam_start": "2026-12-06",
+      "registration_start": null,
+      "registration_end": null
+    }
+  ],
+  "limitation": "Environmental educator practical exams require prior practical-course completion; this is not an open exam for every applicant. Specialist pharmacist also has statutory eligibility requirements. The QIA official notice page returned HTTP 403, so its exam date was manually verified from a pinned screenshot of the official notice; registration and result dates were left blank. The environmental analyst government host returned HTTP 400, so four exact dates were verified from a pinned search-index extract of the official notice. Those oral dates are only for existing practical-work candidates.",
+  "applied": true
+}

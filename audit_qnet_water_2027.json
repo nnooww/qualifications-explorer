@@ -1,0 +1,101 @@
+{
+  "source_id": "qnet-2027-water-41-43",
+  "source_url": "https://www.q-net.or.kr/crf002.do?gId=54&gSite=L&id=crf00201",
+  "retrieved_at_kst": "2026-11-24T22:55:56+09:00",
+  "source_modified_at": "2026-11-20",
+  "hwp_sha256": "1b1f1b0b10915fd66e5b02a75200e388b66293460bf793c9355ff9071bac4899",
+  "html_sha256": "23bda1bfe4ff1f0061f9060d707f05f6ce5742989c7c84c1aa8e0d47d2695ee4",
+  "general_rounds": [
+    {
+      "round": "제41회",
+      "registration_start": "2027-01-18",
+      "registration_end": "2027-01-22",
+      "extra_registration_start": "2027-02-11",
+      "extra_registration_end": "2027-02-12",
+      "exam_date": "2027-02-20",
+      "preliminary_result_date": "2027-03-24",
+      "document_submission_start": "2027-03-24",
+      "document_submission_end": "2027-03-31",
+      "result_date": "2027-04-28",
+      "raw_cells": [
+        "제41회",
+        "1. 18.(월) 09:00 ～1. 22.( 금) 18:00",
+        "2. 11.(목) 09:00 ～2. 12.( 금) 18:00",
+        "2. 20.(토)",
+        "3. 24.(수)",
+        "3. 24.(수) 09:00 ～3. 31.( 수) 18:00",
+        "4. 28.(수)"
+      ]
+    },
+    {
+      "round": "제42회",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "extra_registration_start": "2027-06-03",
+      "extra_registration_end": "2027-06-04",
+      "exam_date": "2027-06-12",
+      "preliminary_result_date": "2027-07-14",
+      "document_submission_start": "2027-07-14",
+      "document_submission_end": "2027-07-22",
+      "result_date": "2027-08-18",
+      "raw_cells": [
+        "제42회",
+        "5. 10.(월) 09:00 ～5. 14.( 금) 18:00",
+        "6. 3.(목) 09:00 ~6. 4.( 금) 18:00",
+        "6. 12.(토)",
+        "7. 14.(수)",
+        "7. 14.(수) 09:00 ～7. 22.( 목) 18:00",
+        "8. 18.(수)"
+      ]
+    },
+    {
+      "round": "제43회",
+      "registration_start": "2027-08-30",
+      "registration_end": "2027-09-03",
+      "extra_registration_start": "2027-09-23",
+      "extra_registration_end": "2027-09-24",
+      "exam_date": "2027-10-02",
+      "preliminary_result_date": "2027-11-03",
+      "document_submission_start": "2027-11-03",
+      "document_submission_end": "2027-11-10",
+      "result_date": "2027-12-08",
+      "raw_cells": [
+        "제43회",
+        "8. 30.(월) 09:00 ～9. 3.( 금) 18:00",
+        "9. 23.(목) 09:00 ~9. 24.( 금) 18:00",
+        "10. 2.(토)",
+        "11. 3.(수)",
+        "11. 3.(수) 09:00 ～11. 10.( 수) 18:00",
+        "12. 8.(수)"
+      ]
+    }
+  ],
+  "restricted_special_round": {
+    "round": "제42회",
+    "registration_start": "2027-05-10",
+    "registration_end": "2027-05-14",
+    "extra_registration_start": "2027-06-03",
+    "extra_registration_end": "2027-06-04",
+    "exam_date": "2027-06-12",
+    "result_date": "2027-08-18",
+    "location": "서울, 부산, 광주, 대전",
+    "eligibility": "제37회부터 제40회까지 정수시설운영관리사 3급 1차 시험 합격자만 응시 가능",
+    "raw_cells": [
+      "제42회",
+      "‘27. 5. 10.( 월) 09:00 ～5. 14.( 금) 18:00",
+      "6. 3.(목) 09:00 ～6. 4.( 금) 18:00",
+      "서울, 부산, 광주, 대전",
+      "6. 12.(토)",
+      "8. 18.(수)"
+    ]
+  },
+  "third_grade_exam_route": "검정형 폐지, 양성과정 이수형만 운영",
+  "third_grade_search_visibility": "미운영",
+  "qualification_ids": [
+    "NP:정수시설운영관리사",
+    "QN:S:9739",
+    "QN:S:9740"
+  ],
+  "events": 18,
+  "applied": true
+}

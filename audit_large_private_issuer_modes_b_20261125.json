@@ -1,0 +1,169 @@
+{
+  "checked_at_kst": "2026-11-25T20:07:47+09:00",
+  "scope": "Four issuers in the 2026-11-25 current PQI registration catalog; provider-level public examination procedures",
+  "total_current_registered_qualifications_in_scope": 1131,
+  "verified_exact_course_identity_example": {
+    "qualification_id": "P:2026-003897",
+    "name": "ai활용전문가",
+    "issuer": "한국자격검정진흥원",
+    "official_source_id": "ksap_ai_course"
+  },
+  "sources": {
+    "ncs_my_class": {
+      "url": "https://www.ncs.or.kr/sub2/myClass/myClass01.asp",
+      "final_url": "https://www.ncs.or.kr/sub2/myClass/myClass01.asp",
+      "raw_path": "raw/large_private_b_ncs_my_class_20261125.html",
+      "sha256": "31090677832176db7b1f4562927d8ec459a34f2b9f6eb7d94b1e6ee2e6cee255",
+      "bytes": 70736,
+      "verified_phrases": [
+        "수강률이 60% 이상 되시면 시험응시 버튼을 클릭",
+        "시험 점수 60점 이상"
+      ]
+    },
+    "kca_faq": {
+      "url": "https://korea-kca.com/home/customer/faq.php",
+      "final_url": "https://korea-kca.com/home/customer/faq.php",
+      "raw_path": "raw/large_private_b_kca_faq_20261125.html",
+      "sha256": "17d58b93822f18a8f85a5197f661cabc72c850060bf3fa2397d4204dc5196a18",
+      "bytes": 97087,
+      "verified_phrases": [
+        "언제든지 온라인에서 바로 시험응시가 가능",
+        "출석률 60% 이상"
+      ]
+    },
+    "nile_faq": {
+      "url": "https://nile-edu.net/home/customer/faq.php",
+      "final_url": "https://nile-edu.net/home/customer/faq.php",
+      "raw_path": "raw/large_private_b_nile_faq_20261125.html",
+      "sha256": "553da61401d488005db3e4ee6fe80397c3bf729fafc1c3b74e818e3ae137a010",
+      "bytes": 63258,
+      "verified_phrases": [
+        "언제든지 온라인에서 바로 시험응시가 가능",
+        "출석률 60% 이상"
+      ]
+    },
+    "ksap_ai_course": {
+      "url": "https://ksap.kr/courses/ai-utilization-specialist/",
+      "final_url": "https://ksap.kr/courses/ai-utilization-specialist/",
+      "raw_path": "raw/large_private_b_ksap_ai_course_20261125.html",
+      "sha256": "0cdedbc92d2e975b4cc9873e9b0f7c19f2e24825ea4c77b807f266ac24729c7b",
+      "bytes": 145594,
+      "verified_phrases": [
+        "이론 시험 40분 제한시간내 20문항",
+        "실기 과제 제출",
+        "2026-003897",
+        "발급기관 한국자격검정진흥원"
+      ]
+    },
+    "nllc_faq": {
+      "url": "https://nllc-edu.com/web/147?bcode=faq2&idx=406&page=2",
+      "final_url": "https://nllc-edu.com/web/147?bcode=faq2&idx=406&page=2",
+      "raw_path": "raw/large_private_b_nllc_faq_20261125.html",
+      "sha256": "de759c4576ac2a492378f5ac02d133ed7eba03ac9cc685eee2453e9b3a95a944",
+      "bytes": 59189,
+      "verified_phrases": [
+        "진도율과 관계없이",
+        "시험 응시가 가능",
+        "일부 과목의 경우 이론 시험 없이 실습 과제 제출"
+      ]
+    }
+  },
+  "providers": [
+    {
+      "issuer": "한국엔씨에스자격개발원(주)",
+      "current_registered_qualification_count": 299,
+      "issuer_websites_in_pqi": {
+        "https://ncs.or.kr": 299
+      },
+      "registration_number_list_sha256": "a94d2be4750445243883675e76794f01ab1273c23f35112d3564cdf0a93694d9",
+      "registration_number_examples": [
+        "2021-005844",
+        "2021-005845",
+        "2021-005846",
+        "2021-005847",
+        "2021-005848"
+      ],
+      "saved_future_qualification_count": 0,
+      "official_source_ids": [
+        "ncs_my_class"
+      ],
+      "observed_mode": "learner_initiated_after_progress",
+      "scope_note": "수강률 60% 달성 후 개인 강의실의 시험응시 버튼으로 응시",
+      "published_shared_fixed_date_found_on_checked_sources": false,
+      "limitations": "기관의 공통 운영 안내를 확인한 결과이며 모든 개별 과정의 예외를 전수 검사한 것은 아님. 날짜가 기재된 별도 회차 공고는 정확한 등록번호를 대조해 별도 수집해야 함."
+    },
+    {
+      "issuer": "(주)한국자격증협회",
+      "current_registered_qualification_count": 294,
+      "issuer_websites_in_pqi": {
+        "https://korea-kca.com": 294
+      },
+      "registration_number_list_sha256": "a5853dba32f3ef97a0a21d6dc8e80173bd51f974dc28bd7fb7e51f68a0c0bc9c",
+      "registration_number_examples": [
+        "2025-003219",
+        "2025-003220",
+        "2025-003221",
+        "2025-003222",
+        "2025-003223"
+      ],
+      "saved_future_qualification_count": 0,
+      "official_source_ids": [
+        "kca_faq"
+      ],
+      "observed_mode": "learner_initiated_online",
+      "scope_note": "출석률 60% 달성 후 수강자별 온라인 시험",
+      "published_shared_fixed_date_found_on_checked_sources": false,
+      "limitations": "기관의 공통 운영 안내를 확인한 결과이며 모든 개별 과정의 예외를 전수 검사한 것은 아님. 날짜가 기재된 별도 회차 공고는 정확한 등록번호를 대조해 별도 수집해야 함."
+    },
+    {
+      "issuer": "한국자격검정진흥원",
+      "current_registered_qualification_count": 273,
+      "issuer_websites_in_pqi": {
+        "https://nile-edu.net/": 27,
+        "https://ksap.kr": 246
+      },
+      "registration_number_list_sha256": "56b751cd0ff5bf50bbe6088db5194006b6dcaa6efef9764d41a03a6d0247bd23",
+      "registration_number_examples": [
+        "2016-002551",
+        "2016-002635",
+        "2016-002636",
+        "2016-002714",
+        "2016-002982"
+      ],
+      "saved_future_qualification_count": 0,
+      "official_source_ids": [
+        "nile_faq",
+        "ksap_ai_course"
+      ],
+      "observed_mode": "learner_initiated_online_or_assignment",
+      "scope_note": "nile 사이트는 수강자별 온라인 응시, ksap 사이트는 과정별 온라인 이론시험과 실기 영상 과제 제출",
+      "published_shared_fixed_date_found_on_checked_sources": false,
+      "limitations": "기관의 공통 운영 안내를 확인한 결과이며 모든 개별 과정의 예외를 전수 검사한 것은 아님. 날짜가 기재된 별도 회차 공고는 정확한 등록번호를 대조해 별도 수집해야 함."
+    },
+    {
+      "issuer": "주식회사 국민평생교육원",
+      "current_registered_qualification_count": 265,
+      "issuer_websites_in_pqi": {
+        "https://nllc-edu.com": 265
+      },
+      "registration_number_list_sha256": "81311a357c6790f17bf4dc7b29240fc061807c3fec3f73fd90ceace9265277b4",
+      "registration_number_examples": [
+        "2024-003829",
+        "2024-003830",
+        "2024-003831",
+        "2024-003832",
+        "2024-003833"
+      ],
+      "saved_future_qualification_count": 0,
+      "official_source_ids": [
+        "nllc_faq"
+      ],
+      "observed_mode": "learner_initiated_online_or_assignment",
+      "scope_note": "수강자별 온라인 응시, 일부 과정은 실습 과제 제출",
+      "published_shared_fixed_date_found_on_checked_sources": false,
+      "limitations": "기관의 공통 운영 안내를 확인한 결과이며 모든 개별 과정의 예외를 전수 검사한 것은 아님. 날짜가 기재된 별도 회차 공고는 정확한 등록번호를 대조해 별도 수집해야 함."
+    }
+  ],
+  "new_future_exam_events_imported": 0,
+  "reason_no_import": "확인한 공식 안내는 개인별 응시 또는 과제 제출 방식이며 공통으로 공지된 실제 미래 시험일이 없음."
+}

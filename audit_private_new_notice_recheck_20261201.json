@@ -1,0 +1,66 @@
+{
+  "checked_at_kst": "2026-12-01",
+  "scope": "Focused search for newly published, exact private-qualification examination dates after the November 28 issuer-source audit; this is not an exhaustive 65,000-qualification recrawl.",
+  "confirmed_and_imported": [
+    {
+      "qualification_id": "P:2010-0438",
+      "name": "원산지관리사",
+      "exam_date": "2027-08-07",
+      "source_id": "fta-origin-exams-2027",
+      "audit_path": "audit_fta_origin_2027.json"
+    },
+    {
+      "qualification_id": "P:2015-004250",
+      "name": "원산지실무사",
+      "exam_date": "2027-08-07",
+      "source_id": "fta-origin-exams-2027",
+      "audit_path": "audit_fta_origin_2027.json"
+    }
+  ],
+  "rechecked_without_new_exact_qualification_date": [
+    {
+      "ids": ["P:2014-1112", "P:2011-0771", "P:2008-0307"],
+      "issuer": "한국데이터산업진흥원",
+      "official_url": "https://www.dataq.or.kr/www/accept/schedule.do",
+      "finding": "No newly published 2027 exam dates were found for the three registered credentials. A public-dataset update date is not an exam date."
+    },
+    {
+      "ids": ["P:2013-2421", "P:2013-2420"],
+      "issuer": "한국금융투자협회",
+      "official_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "finding": "No newly published 2027 credential-specific exam dates were found; third-party dates marked as expected were not imported."
+    },
+    {
+      "ids": ["P:2008-0436", "P:2008-0438", "P:2008-0441", "P:2023-004792", "P:2010-0118"],
+      "issuer": "한국금융연수원",
+      "official_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "finding": "No newly published 2027 annual exam plan was found for these qualifications."
+    },
+    {
+      "ids": ["P:2008-0118"],
+      "issuer": "한자교육진흥회",
+      "official_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "finding": "No newly published 2027 한자실력급수 exam round was found."
+    },
+    {
+      "ids": ["P:2020-005716", "P:2018-005392", "P:2014-6226"],
+      "issuer": "한국커피협회",
+      "official_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "finding": "The issuer publishes 2027 schedules for other barista qualifications, but no matching 2027 exact date was found for these three registrations."
+    },
+    {
+      "ids": ["P:2008-0221"],
+      "issuer": "대한상공회의소",
+      "official_url": "https://license.korcham.net/customer/popupView.do?num=20543",
+      "finding": "The November 25 notice gives a common first day for rolling exams, January 8, 2027, but local center and subject bookings vary. It is not an exact scheduled 상공회의소한자 exam. The notice was already handled by import_korcham_2027_notice.py."
+    },
+    {
+      "ids": ["P:2025-004146", "P:2022-000239", "P:2022-005366"],
+      "issuer": "한국지식자원개발원 주식회사",
+      "official_registry_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=127142",
+      "registry_listed_homepage": "https://band.us/band/48661291",
+      "finding": "Direct public HTTP still displays Loading... only. A rendered public first page is titled 강사플랫폼 and carries general course news, with no registration-number-specific exam date for the sampled 병원동행매니저, 디지털튜터, or ESG경영컨설턴트. Provider-access-limited qualification notes were retained."
+    }
+  ],
+  "method_limit": "Search discovery and sampled public pages cannot establish that an issuer has no exam anywhere. No unverified or expected date was inserted."
+}
