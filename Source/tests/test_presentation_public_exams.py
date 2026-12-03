@@ -1,4 +1,4 @@
-"""Check the ten public exams against the published dates saved for the demo."""
+"""Check the public exams against the published dates saved for the demo."""
 
 from __future__ import annotations
 
@@ -18,19 +18,22 @@ EXPECTED_PUBLIC_IDS = {
     "PUBLIC:psat", "PUBLIC:history-exam", "PUBLIC:topik",
     "PUBLIC:kiip-midterm", "PUBLIC:kiip-permanent", "PUBLIC:kiip-naturalization",
     "PUBLIC:ged-elementary", "PUBLIC:ged-middle", "PUBLIC:ged-high", "PUBLIC:csat",
+    "PUBLIC:civil-service-7", "PUBLIC:civil-service-9",
+    "PUBLIC:civil-service-5-admin", "PUBLIC:civil-service-5-tech",
+    "PUBLIC:diplomat-candidate",
 }
 GED_IDS = {identifier for identifier in EXPECTED_PUBLIC_IDS if identifier.startswith("PUBLIC:ged-")}
 
 
 class PresentationPublicExamTests(unittest.TestCase):
-    def test_public_exam_first_ten_have_honest_dates_and_sources(self) -> None:
+    def test_public_exams_have_honest_dates_and_sources(self) -> None:
         with patch.object(server, "date_today", return_value="2026-12-03"), \
                 patch.object(server.LIVE_SCHEDULES, "lookup", return_value=None), \
                 closing(server.connect()) as connection:
             page = server.qualifications(
                 connection, {"family": ["public_certification"], "limit": ["15"]}
             )
-            self.assertEqual(page["total"], 10)
+            self.assertEqual(page["total"], 15)
             self.assertEqual({item["id"] for item in page["items"]}, EXPECTED_PUBLIC_IDS)
             for item in page["items"]:
                 with self.subTest(name=item["name"]):

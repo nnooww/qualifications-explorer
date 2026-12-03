@@ -192,6 +192,17 @@ def numeric_grade(value: str | None) -> int | None:
     return int(match.group(1)) if match else None
 
 
+def aice_requested_grade(identifier: str, query: str) -> str | None:
+    """AICE shares one registration ID across four separately dated grades."""
+    if identifier != "P:2022-004642":
+        return None
+    match = re.search(
+        r"(?<![a-z])(?:aice\s*)?(basic|associate|professional|junior)(?![a-z])",
+        query, re.IGNORECASE,
+    )
+    return match.group(1).casefold() if match else None
+
+
 def event_grades(event: dict) -> set[int]:
     text = " ".join(str(event.get(field) or "")
                     for field in ("exam_title", "round_label"))
@@ -248,7 +259,8 @@ def same_exam_sitting(saved: dict, live: dict) -> bool:
 
 def next_saved_event(connection: sqlite3.Connection, identifier: str,
                      live_events: list[dict] | None = None,
-                     requested_grade: int | None = None) -> dict | None:
+                     requested_grade: int | None = None,
+                     requested_aice_grade: str | None = None) -> dict | None:
     today = date_today()
     event_columns = {column[1] for column in connection.execute("PRAGMA table_info(exam_event)")}
     phase_raw_value = "e.phase_raw" if "phase_raw" in event_columns else "NULL"
@@ -278,6 +290,9 @@ def next_saved_event(connection: sqlite3.Connection, identifier: str,
         labelled = [(row, event_grades(row)) for row in rows]
         if any(grades for _, grades in labelled):
             rows = [row for row, grades in labelled if requested_grade in grades]
+    if requested_aice_grade is not None:
+        title = re.compile(rf"\bAICE\s+{re.escape(requested_aice_grade)}\b", re.IGNORECASE)
+        rows = [row for row in rows if title.search(row.get("exam_title") or "")]
     return rows[0] if rows else None
 
 
@@ -336,12 +351,14 @@ def schedule_date_state(status: str, has_next_exam: bool,
 def apply_schedule_lookup(connection: sqlite3.Connection, item: dict,
                           identity: tuple[str, str] | None,
                           result: LookupResult | None,
-                          requested_grade: int | None = None) -> None:
+                          requested_grade: int | None = None,
+                          requested_aice_grade: str | None = None) -> None:
     """Use official live dates only when a complete API response was validated."""
     today = date_today()
     live_events = list(result.events) if result and result.status == "live" else []
     live_years = live_event_years(result)
-    saved = next_saved_event(connection, item["id"], live_events, requested_grade)
+    saved = next_saved_event(connection, item["id"], live_events,
+                            requested_grade, requested_aice_grade)
     future_live = [event for event in live_events
                    if event["exam_start"] and (event["exam_end"] or event["exam_start"]) >= today]
     candidates = [(event, "live") for event in future_live]
@@ -569,7 +586,8 @@ def enrich_qualification_items(connection: sqlite3.Connection, items: list[dict]
         result = live_results.get(identity) if identity else None
         grade = (numeric_grade(search_query)
                  if item["family"] in {"private", "national_professional"} else None)
-        apply_schedule_lookup(connection, item, identity, result, grade)
+        apply_schedule_lookup(connection, item, identity, result, grade,
+                              aice_requested_grade(item["id"], search_query))
     return items
 
 
@@ -744,6 +762,11 @@ def event_dict(row: sqlite3.Row) -> dict:
             "이 날짜와 시각은 제3회 필답형 실기 구성요소입니다. "
             "작업형 등 다른 구성요소의 응시일은 별도로 확인해 주세요."
         )
+    elif item["source_id"] == "kywa-2027-youth-worker-grade2-review":
+        item["schedule_note"] = (
+            "2027년 청소년지도사 2급은 필기·면접시험 대신 서류심사로 검정합니다. "
+            "3월 3일~12일은 서류 제출 및 심사 기간이며, 서류는 등기우편으로 제출합니다."
+        )
     item.pop("raw_payload_json", None)
     issue = quality_issue(item)
     item["quality_issue"] = issue
@@ -816,7 +839,8 @@ def qualification_detail(connection: sqlite3.Connection, identifier: str,
     events.sort(key=detail_event_order)
     grade = (numeric_grade(search_query)
              if qualification["family"] in {"private", "national_professional"} else None)
-    apply_schedule_lookup(connection, qualification, identity, live_result, grade)
+    apply_schedule_lookup(connection, qualification, identity, live_result, grade,
+                          aice_requested_grade(identifier, search_query))
     details = [dict(item) for item in connection.execute(
         "SELECT label, content FROM qualification_detail WHERE qualification_id=? ORDER BY source_row",
         (identifier,),

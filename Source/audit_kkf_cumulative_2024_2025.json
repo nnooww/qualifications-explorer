@@ -1,0 +1,48 @@
+{
+  "checked_at_kst": "2026-12-03T15:42:11+09:00",
+  "source_id": "kkf-official-acquisitions-2024-2025-20261203",
+  "method": "Sum only issuer-published 2024 and 2025 successful acquisitions; actual cumulative total can be higher.",
+  "verdict": "over_1000_verified",
+  "rows": [
+    {
+      "qualification_id": "P:2008-0203",
+      "name": "핸들러",
+      "source_url": "https://www.thekkf.or.kr/new_home/05_license/02.dog_handler.php",
+      "raw_path": "raw/kkf_handler_statistics_proxy_20261203.txt",
+      "sha256": "c2b85ba633b8a5acb07baad39337201a4ab8c436dfebed3e065956161487ad09",
+      "annual_counts": {
+        "2025": 839,
+        "2024": 972
+      },
+      "lower_bound_count": 1811,
+      "caveat": "Issuer introduction has a registration-number typo (2014-1578 is Handler Judge); PQI identity is P:2008-0203 and its 2025 acquisitions match 839."
+    },
+    {
+      "qualification_id": "P:2008-0202",
+      "name": "훈련사",
+      "source_url": "https://www.thekkf.or.kr/new_home/05_license/03.dog_trainer.php",
+      "raw_path": "raw/kkf_trainer_statistics_proxy_20261203.txt",
+      "sha256": "d1b3eb1526d39d64b02e7a65e7ac4f7ed48f13d9e587c8cf6a149d6c5e8b8a04",
+      "annual_counts": {
+        "2025": 636,
+        "2024": 583
+      },
+      "lower_bound_count": 1219,
+      "caveat": null
+    },
+    {
+      "qualification_id": "P:2017-004402",
+      "name": "반려동물종합관리사",
+      "source_url": "https://www.thekkf.or.kr/m/05_license/guide_license.php",
+      "raw_path": "raw/kkf_companion_statistics_proxy_20261203.txt",
+      "sha256": "83a3bab5466075b13e9644e5d1a93223081dd072e43a176cbc374f4291b35d74",
+      "annual_counts": {
+        "2025": 668,
+        "2024": 732
+      },
+      "lower_bound_count": 1400,
+      "caveat": null
+    }
+  ],
+  "applied": true
+}

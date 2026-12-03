@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 import sqlite3
 import sys
@@ -165,6 +166,13 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_aide_2026_2027.json",
         ROOT / "audit_kkf_other_dec2026.json",
         ROOT / "audit_kie_cs_december_2026.json",
+        ROOT / "audit_kpc_2026_december_remaining.json",
+        ROOT / "audit_aice_2027_announcement.json",
+        ROOT / "audit_teps_2027_20261203.json",
+        ROOT / "audit_mpm_civil_service_2027.json",
+        ROOT / "audit_youth_worker_grade2_2027.json",
+        ROOT / "audit_kkf_cumulative_2024_2025.json",
+        ROOT / "audit_kyopyeong_hospital_dec2026.json",
         ROOT / "raw" / "kdima_dental_2027_notice.html",
         ROOT / "raw" / "kdima_dental_2027_schedule.jpg",
         ROOT / "raw" / "origami_master_81_20261203.html",
@@ -185,6 +193,22 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "koraia_aide_schedule_20261203.html",
         ROOT / "raw" / "pqi_aide_acquisition_20261203.html",
         ROOT / "raw" / "kie_cs_leaders_2027_page.html",
+        ROOT / "raw" / "kpc_exam_schedule_2026_live_20261203.html",
+        ROOT / "raw" / "aice_2027_notice_17952.json",
+        ROOT / "raw" / "aice_2027_notice_17952.jpg",
+        ROOT / "raw" / "mpm_2027_civil_service_plan_20261105.pdf",
+        ROOT / "raw" / "youth_worker_2027_grade2_notice_20261109.pdf",
+        *(ROOT / "raw" / f"kkf_{name}_statistics_proxy_20261203.txt"
+          for name in ("handler", "trainer", "companion")),
+        ROOT / "raw" / "kyopyeong_hospital_accompany_dec2026_20261203.html",
+        *(ROOT / "raw" / filename for filename in (
+            "teps_teps_identity_proxy_20261203.txt",
+            "teps_speaking_identity_proxy_20261203.txt",
+            "teps_snult_identity_proxy_20261203.txt",
+            "teps_mobile_schedule_proxy_20261203.txt",
+            "teps_current_registration_proxy_20261203.txt",
+            "teps_2027_schedule_proxy_20261203.txt",
+        )),
         *(ROOT / "raw" / f"kkf_test_apply_t{tab}_20261203.txt" for tab in range(2, 7)),
         ROOT / "quality_issues.json",
     }
@@ -225,10 +249,35 @@ def validate_audits(catalog_counts: dict) -> None:
         raise ValueError("PQI direct-link audit no longer matches the catalog or link map")
 
 
+def validate_presentation(catalog: Path, catalog_counts: dict) -> None:
+    """Keep the spoken demo numbers aligned with the packaged database."""
+    notes = (ROOT / "PRESENTATION.md").read_text(encoding="utf-8")
+    with closing(sqlite3.connect(f"file:{catalog.as_posix()}?mode=ro", uri=True)) as connection:
+        exact_2027 = connection.execute(
+            "SELECT COUNT(*) FROM exam_event WHERE exam_start>='2027-01-01' "
+            "AND exam_start<'2028-01-01' "
+            "AND COALESCE(schedule_year_basis,'')!='official_preannouncement_window'"
+        ).fetchone()[0]
+        public_count = connection.execute(
+            "SELECT COUNT(*) FROM qualification WHERE family='public_certification'"
+        ).fetchone()[0]
+    expected = {
+        r"현재 검색 대상은 \*\*([\d,]+)건\*\*": catalog_counts["searchable_qualification_rows"],
+        r"시험 단계 기록은 \*\*([\d,]+)건\*\*": catalog_counts["exam_event_rows"],
+        r"2027년 확정 시험 날짜 기록은 \*\*([\d,]+)건\*\*": exact_2027,
+        r"공공 시험 ([\d,]+)건": public_count,
+    }
+    for pattern, actual in expected.items():
+        found = re.search(pattern, notes)
+        if not found or int(found.group(1).replace(",", "")) != actual:
+            raise ValueError(f"Presentation count is stale: {pattern}, actual={actual}")
+
+
 def build() -> tuple[Path, Path]:
     catalog = ROOT / "catalog.sqlite3"
     counts = validate_catalog(catalog)
     validate_audits(counts)
+    validate_presentation(catalog, counts)
     mapping = required_files()
     DIST.mkdir(exist_ok=True)
     label = datetime.now(KST).strftime("%Y%m%d-%H%M%S")

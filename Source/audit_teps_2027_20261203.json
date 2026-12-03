@@ -1,0 +1,295 @@
+{
+  "checked_at_kst": "2026-12-03T15:44:02+09:00",
+  "imported": true,
+  "source_urls": [
+    "https://www.teps.or.kr/receiption/examschedule",
+    "https://www.teps.or.kr/Receiption/Examination",
+    "https://www.teps.or.kr/Info/Teps",
+    "https://www.teps.or.kr/Info/TepsSpeaking",
+    "https://www.teps.or.kr/Info/Snult"
+  ],
+  "raw_sha256": {
+    "teps_2027_schedule_proxy_20261203.txt": "1876dd54eded4c632a2a0292b35b72f30fbb904a63cc3c1c774d330ba4ca842e",
+    "teps_current_registration_proxy_20261203.txt": "2918aadb304a4a74c5ed575ee821a9376512d2c645b3e1eaf1c92cf93349bacf",
+    "teps_teps_identity_proxy_20261203.txt": "12ce62b96e30a7be32fc5df57c1333b37748dd591fe2273954dc7f6012c1dca3",
+    "teps_speaking_identity_proxy_20261203.txt": "cf6ca01aab024c75ceeeed85d603a718f8505eb8fca5e47e2ca666a813e72738",
+    "teps_snult_identity_proxy_20261203.txt": "a219f5cbf4488c5a3241ba073e8f2c3303cf1d47d56f1412333a85a8a93ede2a"
+  },
+  "events_count": 29,
+  "mapped_qualifications": [
+    "P:2008-0167",
+    "P:2009-0184",
+    "P:2009-0185",
+    "P:2020-002041",
+    "P:2020-002042",
+    "P:2020-002043",
+    "P:2020-002044",
+    "P:2020-002045",
+    "P:2020-002047"
+  ],
+  "events": [
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제414회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2026-12-20",
+      "exam_start": "2027-01-09",
+      "result_date": "2027-01-15"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제415회",
+      "registration_start": "2026-12-14",
+      "registration_end": "2027-01-10",
+      "exam_start": "2027-01-30",
+      "result_date": "2027-02-05"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제416회",
+      "registration_start": "2026-12-28",
+      "registration_end": "2027-01-24",
+      "exam_start": "2027-02-13",
+      "result_date": "2027-02-19"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제417회",
+      "registration_start": "2027-01-11",
+      "registration_end": "2027-02-07",
+      "exam_start": "2027-02-27",
+      "result_date": "2027-03-08"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제418회",
+      "registration_start": "2027-01-18",
+      "registration_end": "2027-02-14",
+      "exam_start": "2027-03-06",
+      "result_date": "2027-03-12"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제419회",
+      "registration_start": "2027-02-01",
+      "registration_end": "2027-02-28",
+      "exam_start": "2027-03-20",
+      "result_date": "2027-03-26"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제420회",
+      "registration_start": "2027-02-08",
+      "registration_end": "2027-03-07",
+      "exam_start": "2027-03-27",
+      "result_date": "2027-04-02"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제421회",
+      "registration_start": "2027-02-22",
+      "registration_end": "2027-03-21",
+      "exam_start": "2027-04-10",
+      "result_date": "2027-04-16"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제422회",
+      "registration_start": "2027-03-29",
+      "registration_end": "2027-04-25",
+      "exam_start": "2027-05-16",
+      "result_date": "2027-05-21"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제423회",
+      "registration_start": "2027-04-26",
+      "registration_end": "2027-05-23",
+      "exam_start": "2027-06-05",
+      "result_date": "2027-06-11"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제424회",
+      "registration_start": "2027-05-17",
+      "registration_end": "2027-06-13",
+      "exam_start": "2027-07-03",
+      "result_date": "2027-07-09"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제425회",
+      "registration_start": "2027-05-31",
+      "registration_end": "2027-06-27",
+      "exam_start": "2027-07-17",
+      "result_date": "2027-07-26"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제426회",
+      "registration_start": "2027-06-14",
+      "registration_end": "2027-07-11",
+      "exam_start": "2027-07-31",
+      "result_date": "2027-08-06"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제427회",
+      "registration_start": "2027-06-21",
+      "registration_end": "2027-07-18",
+      "exam_start": "2027-08-07",
+      "result_date": "2027-08-13"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제428회",
+      "registration_start": "2027-07-05",
+      "registration_end": "2027-08-01",
+      "exam_start": "2027-08-21",
+      "result_date": "2027-08-27"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제429회",
+      "registration_start": "2027-07-19",
+      "registration_end": "2027-08-15",
+      "exam_start": "2027-09-04",
+      "result_date": "2027-09-10"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제430회",
+      "registration_start": "2027-07-26",
+      "registration_end": "2027-08-22",
+      "exam_start": "2027-09-11",
+      "result_date": "2027-09-22"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제431회",
+      "registration_start": "2027-08-09",
+      "registration_end": "2027-09-05",
+      "exam_start": "2027-09-25",
+      "result_date": "2027-10-01"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제432회",
+      "registration_start": "2027-09-06",
+      "registration_end": "2027-10-03",
+      "exam_start": "2027-10-23",
+      "result_date": "2027-10-29"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제433회",
+      "registration_start": "2027-09-27",
+      "registration_end": "2027-10-24",
+      "exam_start": "2027-11-13",
+      "result_date": "2027-11-19"
+    },
+    {
+      "qualification_id": "P:2008-0167",
+      "qualification_name": "TEPS영어능력검정",
+      "round_label": "제434회",
+      "registration_start": "2027-10-18",
+      "registration_end": "2027-11-14",
+      "exam_start": "2027-12-04",
+      "result_date": "2027-12-10"
+    },
+    {
+      "qualification_id": "P:2009-0184",
+      "qualification_name": "TEPS-Speaking & Writing",
+      "round_label": "제214회",
+      "registration_start": "2026-12-28",
+      "registration_end": "2027-01-31",
+      "exam_start": "2027-02-21",
+      "result_date": "2027-03-11"
+    },
+    {
+      "qualification_id": "P:2009-0185",
+      "qualification_name": "TEPS-Speaking",
+      "round_label": "제214회",
+      "registration_start": "2026-12-28",
+      "registration_end": "2027-01-31",
+      "exam_start": "2027-02-21",
+      "result_date": "2027-03-11"
+    },
+    {
+      "qualification_id": "P:2020-002047",
+      "qualification_name": "SNULT일본어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    },
+    {
+      "qualification_id": "P:2020-002045",
+      "qualification_name": "SNULT중국어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    },
+    {
+      "qualification_id": "P:2020-002044",
+      "qualification_name": "SNULT프랑스어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    },
+    {
+      "qualification_id": "P:2020-002043",
+      "qualification_name": "SNULT독일어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    },
+    {
+      "qualification_id": "P:2020-002042",
+      "qualification_name": "SNULT스페인어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    },
+    {
+      "qualification_id": "P:2020-002041",
+      "qualification_name": "SNULT러시아어",
+      "round_label": "제76회",
+      "registration_start": "2026-11-23",
+      "registration_end": "2027-01-03",
+      "exam_start": "2027-01-23",
+      "result_date": "2027-02-02"
+    }
+  ],
+  "mapping_note": "SNULT only current issuer-listed 2020 registrations for six tested languages; English and older 2009 IDs excluded.",
+  "source_conflict": "TEPS round 423 extra-registration end is 2027-06-01 in pinned Jina proxy but 2027-06-08 in the currently indexed official schedule. Its extra-registration range is omitted from display until the issuer's live page can be read directly; regular registration, exam, and result dates agree."
+}

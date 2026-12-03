@@ -277,6 +277,7 @@ function resultMarkup(item) {
     ? '<span class="result-sub">상세에서 Q-Net 최신 일정 조회</span>' : '';
   const hasNextExam = lookupStatus !== 'empty' && Boolean(item.next_exam_start || item.next_exam_end);
   const preliminaryWindow = hasNextExam && Boolean(item.next_exam_is_preliminary_window);
+  const documentReview = hasNextExam && String(item.next_exam_title || '').includes('청소년지도사 2급 서류심사');
   const nonDateLabels = {
     on_demand_exam: '시험 방식',
     issuer_exam_guide: '시험 안내',
@@ -297,7 +298,8 @@ function resultMarkup(item) {
     rolling_exam: '상시검정',
   };
   const requestedGrade = item.next_exam_requested_grade ? `${item.next_exam_requested_grade}급 ` : '';
-  const nextLabel = preliminaryWindow ? '사전공고 시험 기간'
+  const nextLabel = documentReview ? '다음 서류심사 기간'
+    : preliminaryWindow ? '사전공고 시험 기간'
     : !hasNextExam
     ? `${requestedGrade}${nonDateLabels[item.schedule_lookup?.source_kind] || '시험일정'}`
     : item.next_exam_status === 'ongoing' ? '진행 중인 시험 기간' : '다음 시험 기간';
@@ -433,9 +435,16 @@ function eventMarkup(event) {
   const invalidResult = event.result_date && event.exam_start && event.result_date < event.exam_start;
   const past = eventIsPast(event);
   const publicExam = String(event.qualification_id || '').startsWith('PUBLIC:');
+  const documentReview = event.source_id === 'kywa-2027-youth-worker-grade2-review'
+    && event.exam_kind === '서류심사';
+  const civilServicePsa = event.source_id === 'mpm-2027-civil-service-plan'
+    && String(event.exam_kind || '').startsWith('공직적격성평가');
+  const civilServiceExam = event.source_id === 'mpm-2027-civil-service-plan';
   const missingDate = publicExam || event.source_id === 'qnet-2027-third-written-practical'
     || event.source_id === 'kdima-dental-2027-annual'
     || event.source_id === 'kstqb-2026-2027-annual'
+    || event.source_id === 'aice-2027-official-notice'
+    || event.source_id === 'kyopyeong-hospital-accompany-2026-december'
     || String(event.source_id || '').startsWith('kkf-')
     || String(event.source_id || '').startsWith('kcg-lifeguard-live-')
     || String(event.source_id || '').startsWith('kotsa-air-2026-')
@@ -443,7 +452,8 @@ function eventMarkup(event) {
   const preliminaryWindow = event.schedule_year_basis === 'official_preannouncement_window'
     || (event.source_id === 'qnet-2027-professional-preannouncement'
       && event.phase_raw === '종목별 분산 시행기간');
-  const phase = preliminaryWindow ? '예정 기간'
+  const phase = documentReview ? '서류심사'
+    : preliminaryWindow ? '예정 기간'
     : (event.source_id === 'qnet-integrated-live' || publicExam) && event.phase_raw
     ? event.phase_raw : phaseLabel(event.phase);
   const title = event.exam_title || event.round_label || `${event.schedule_year || ''} ${phase === '시험' ? '' : `${phase} `}시험`;
@@ -464,9 +474,9 @@ function eventMarkup(event) {
   return `<article class="event-card${review ? ' review' : ''}${past ? ' past' : ''}">
     <div class="event-head"><div><strong>${escapeHtml(title)}</strong><small>${escapeHtml(event.schedule_year || event.exam_start?.slice(0, 4) || '연도 정보 없음')}, ${escapeHtml(event.qualification_name || '')}</small>${past ? '<small class="event-past-label">지난 일정</small>' : eventIsOngoing(event) ? '<small class="event-ongoing-label">진행 중</small>' : ''}</div><span class="tag ${review ? 'review' : publicExam ? 'certification' : 'technical'}">${review ? '확인 필요' : escapeHtml(phase)}</span></div>
     <dl class="event-dates">
-      ${courseWindow && !event.registration_start ? '' : `<div><dt>원서접수</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : twoInterviewRegistrationWindows ? onlineRegistration : dateRange(event.registration_start, event.registration_end, missingDate))}</dd></div>`}
-      <div><dt>${preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingDate))}</dd></div>
-      ${courseWindow && !event.result_date ? '' : `<div><dt>${publicExam ? '성적 발표' : '합격 발표'}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>`}
+      ${courseWindow && !event.registration_start ? '' : `<div><dt>${civilServicePsa ? 'PSAT 별도 접수' : '원서접수'}</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : twoInterviewRegistrationWindows ? onlineRegistration : dateRange(event.registration_start, event.registration_end, missingDate))}</dd></div>`}
+      <div><dt>${documentReview ? '서류심사' : preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingDate))}</dd></div>
+      ${courseWindow && !event.result_date ? '' : `<div><dt>${publicExam && (!civilServiceExam || civilServicePsa) ? '성적 발표' : '합격 발표'}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>`}
       ${event.round_label ? `<div><dt>회차, 지역</dt><dd>${escapeHtml(event.round_label)}</dd></div>` : ''}
       ${event.exam_start_time ? `<div><dt>시험 시각</dt><dd>${escapeHtml(event.exam_start_time)}</dd></div>` : ''}
       ${event.exam_location ? `<div><dt>시험장</dt><dd>${escapeHtml(event.exam_location)}</dd></div>` : ''}

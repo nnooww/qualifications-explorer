@@ -1,9 +1,9 @@
 {
-  "as_of_kst": "2026-12-03T15:24:03+09:00",
+  "as_of_kst": "2026-12-03T15:44:48+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
   "visible_qualifications": 68854,
-  "visible_certification_exams": 10,
-  "visible_items": 68864,
+  "visible_certification_exams": 15,
+  "visible_items": 68869,
   "by_source_scope": {
     "national_non_qnet": {
       "visible": 232,
@@ -14,13 +14,13 @@
     },
     "private": {
       "visible": 68032,
-      "without_saved_future_exam": 67703,
-      "without_future_exam_or_window": 67703,
-      "saved_future_exam": 329
+      "without_saved_future_exam": 67692,
+      "without_future_exam_or_window": 67692,
+      "saved_future_exam": 340
     },
     "public_certification": {
-      "visible": 10,
-      "saved_future_exam": 7,
+      "visible": 15,
+      "saved_future_exam": 12,
       "without_saved_future_exam": 3,
       "without_future_exam_or_window": 3
     },
