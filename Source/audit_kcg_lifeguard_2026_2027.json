@@ -3,21 +3,38 @@
   "source_url": "https://imsm.kcg.go.kr/CLMS/main/emg/ExamScheYearList.do",
   "notice_url": "https://imsm.kcg.go.kr/CLMS/main/cen/selectBoardArticle.do?bbsId=BBS_0000000000007&nttId=609",
   "schedule_change_notice": "The Coast Guard's 2026-11-23 notice says announced 2027 sittings may change with venue/operator plans and instructs applicants to reconfirm each sitting two months before the exam. The center plans to announce 2027 first-half and second-half calendars in batches.",
-  "retrieved_at_kst": "2026-11-25T19:55:16+09:00",
-  "raw_sha256": "89e4af43018da182a2cbb6dc5678baa0c513e292d101113b2fa8bbfa4bd9a297",
-  "page_count": 14,
-  "raw_rows": 199,
-  "valid_rows": 191,
-  "grouped_events": 110,
-  "cancelled_or_past_rows": 8,
-  "suspicious_rows": [],
+  "retrieved_at_kst": "2026-12-03T14:17:08+09:00",
+  "raw_sha256": "4ef5b736c060d554f3a6e2c67fdf9afb5d2774a7469815f9b86c4ec2f695b267",
+  "page_count": 15,
+  "raw_rows": 206,
+  "valid_rows": 193,
+  "grouped_events": 111,
+  "cancelled_or_past_rows": 12,
+  "suspicious_rows": [
+    {
+      "grade": "2급",
+      "stage": "필기",
+      "location": "(경기)시험결제 시스템 테스트용 시험장 / 일반인 x",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-02",
+      "exam_date": "2026-11-30",
+      "exam_raw": "2026-11-30 (1교시)",
+      "hours": "10:00 AM~ 11:00 AM",
+      "capacity": "1",
+      "operator": "유지보수교육원 /",
+      "source_page": 2,
+      "source_year": 2026,
+      "source_row_on_page": 13,
+      "reason": "chronologically_suspicious"
+    }
+  ],
   "date_range": [
     "2026-11-28",
     "2027-11-28"
   ],
   "event_count_by_year": {
-    "2026": 15,
-    "2027": 95
+    "2026": 14,
+    "2027": 97
   },
   "applied": true
 }

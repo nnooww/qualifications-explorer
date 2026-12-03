@@ -292,9 +292,7 @@ def live_event_years(result: LookupResult | None) -> set[str]:
 
 CHECKED_NO_DATE_SOURCE_KINDS = frozenset({
     "official_notice", "official_exact_exam", "issuer_schedule_page",
-    "issuer_exam_guide", "issuer_course_guide", "issuer_notice",
-    "issuer_calendar", "issuer_recurring_exam_guide",
-    "issuer_member_school_notice", "preliminary_window",
+    "issuer_calendar", "preliminary_window",
 })
 PERSONAL_EXAM_SOURCE_KINDS = frozenset({
     "on_demand_exam", "official_course_online_exam", "course_schedule",

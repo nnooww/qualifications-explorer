@@ -3,6 +3,8 @@
 These are the 필답형 component days for the 120 explicitly named subjects.
 The broader practical-exam windows remain separate: a subject may also have a
 작업형 component on another day, and the notice says this list can be adjusted.
+Application dates come from the matching third-round MOEL annual plan, not
+from the subject-specific Q-Net component table.
 """
 
 from __future__ import annotations
@@ -96,15 +98,19 @@ def build_events(connection: sqlite3.Connection) -> list[dict]:
             raise ValueError(f"산업기사 grade mismatch: {item}: {identifier}")
         if item["grade"] == "서비스" and not identifier.startswith(("QN:T:", "NT:전문사무:")):
             raise ValueError(f"서비스 grade mismatch: {item}: {identifier}")
-        broad = connection.execute(
-            "SELECT id,source_id,exam_start,exam_end FROM exam_event "
-            "WHERE qualification_id=? AND schedule_year='2027' AND phase='practical' "
-            "AND round_label LIKE '%3회%' AND exam_start<=? AND exam_end>=? "
-            "ORDER BY exam_start LIMIT 1",
+        broad_matches = connection.execute(
+            "SELECT id,source_id,exam_start,exam_end,registration_start,registration_end "
+            "FROM exam_event WHERE qualification_id=? "
+            "AND source_id='moel-2027-other-grades-plan' "
+            "AND schedule_year='2027' AND phase='practical' "
+            "AND round_label LIKE '%3회%' AND exam_start<=? AND exam_end>=?",
             (identifier, item["day"], item["day"]),
-        ).fetchone()
-        if not broad:
-            raise ValueError(f"Q-Net exact sitting is outside the saved practical window: {item}")
+        ).fetchall()
+        if len(broad_matches) != 1:
+            raise ValueError(f"Q-Net sitting needs one matching MOEL third-round plan: {item}")
+        broad = broad_matches[0]
+        if not broad[4] or not broad[5] or broad[4] > broad[5]:
+            raise ValueError(f"MOEL third-round registration is missing or reversed: {item}")
         qnet = connection.execute(
             "SELECT qnet_code FROM qnet_catalog_map WHERE qualification_id=? "
             "ORDER BY qnet_code LIMIT 1", (identifier,),
@@ -117,6 +123,7 @@ def build_events(connection: sqlite3.Connection) -> list[dict]:
                                 "source_row": item,
                                 "broad_practical_event_id": broad[0],
                                 "broad_practical_source_id": broad[1],
+                                "registration_source_event_id": broad[0],
                                 "component_only": True,
                                 "warning": "The written practical day may be adjusted; any work-based component can have another date.",
                             })
@@ -134,6 +141,8 @@ def build_events(connection: sqlite3.Connection) -> list[dict]:
             phase_raw="필답형 실기",
             schedule_year="2027",
             schedule_year_basis="official_announcement",
+            registration_start=broad[4],
+            registration_end=broad[5],
             exam_date_raw=item["day"],
             exam_start=item["day"],
             exam_end=item["day"],

@@ -38,6 +38,19 @@ class ScheduleDateStateTests(unittest.TestCase):
         self.assertEqual(item["schedule_lookup"]["source_kind"], "issuer_exam_guide")
         self.assertEqual(item["schedule_lookup"]["date_state"], "unverified")
 
+    def test_exam_guides_and_old_notices_do_not_prove_new_date_is_unpublished(self):
+        source = {"url": "https://example.org/qualification", "note": "공식 안내 확인"}
+        for kind in ("issuer_exam_guide", "issuer_course_guide", "issuer_notice",
+                     "issuer_recurring_exam_guide", "issuer_member_school_notice"):
+            with self.subTest(kind=kind):
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, {**source, "kind": kind}), "unverified")
+        for kind in ("official_notice", "official_exact_exam",
+                     "issuer_schedule_page", "issuer_calendar", "preliminary_window"):
+            with self.subTest(kind=kind):
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, {**source, "kind": kind}), "checked_no_date")
+
     def test_computer_qualifications_use_rolling_exam_state(self):
         cases = (("LAW2026:14", "워드프로세서"),
                  ("LAW2026:15", "컴퓨터활용능력1급"),

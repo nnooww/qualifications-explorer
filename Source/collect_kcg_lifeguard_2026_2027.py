@@ -62,9 +62,10 @@ def fetch_page(year: int, page: int) -> dict:
 
 
 def collect() -> None:
-    # The public listing has ten pages for 2027 and four for the rest of 2026
-    # today.  Probe one page past the populated range to catch an added page.
-    pages = [(2026, n) for n in range(1, 6)] + [(2027, n) for n in range(1, 12)]
+    # The public listing changes as new venues and sessions are added.  As of
+    # 2026-12-03 it has four 2026 pages and eleven 2027 pages.  Fetch several
+    # empty pages beyond each year; fail if the last probed page becomes full.
+    pages = [(2026, n) for n in range(1, 7)] + [(2027, n) for n in range(1, 16)]
     with ThreadPoolExecutor(max_workers=4) as pool:
         fetched = list(pool.map(lambda pair: fetch_page(*pair), pages))
     by_year = defaultdict(list)
