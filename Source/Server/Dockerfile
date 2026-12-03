@@ -3,7 +3,7 @@ FROM python:3.13-slim
 WORKDIR /app
 
 # The published release contains the reviewed SQLite catalog and web runtime.
-COPY Server/fetch_release.py /tmp/fetch_release.py
+COPY Source/Server/fetch_release.py /tmp/fetch_release.py
 RUN python /tmp/fetch_release.py \
     && python -m pip install --no-cache-dir -r requirements-runtime.txt \
     && rm /tmp/fetch_release.py
