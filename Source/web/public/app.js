@@ -459,6 +459,8 @@ function eventMarkup(event) {
     ? `1차 ${dateText(event.result_date)}, 2차 ${dateText(event.result_date_end)}`
     : dateRange(event.result_date, event.result_date_end,
       missingEventDateLabel(event, 'result_date'));
+  const resultLabel = event.source_id === 'tesat-general-2026-round110' ? '성적표 출력'
+    : publicExam && (!civilServiceExam || civilServicePsa) ? '성적 발표' : '합격 발표';
   const onlineRegistration = registrationRawText(event.online_registration_raw);
   const inPersonRegistration = registrationRawText(event.in_person_registration_raw);
   const twoInterviewRegistrationWindows = event.source_id === 'moel-2027-other-grades-plan'
@@ -473,7 +475,7 @@ function eventMarkup(event) {
     <dl class="event-dates">
       ${courseWindow && !event.registration_start ? '' : `<div><dt>${civilServicePsa ? 'PSAT 별도 접수' : '원서접수'}</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : twoInterviewRegistrationWindows ? onlineRegistration : dateRange(event.registration_start, event.registration_end, missingEventDateLabel(event, 'registration_start')))}</dd></div>`}
       <div><dt>${documentReview ? '서류심사' : preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingEventDateLabel(event, 'exam_start')))}</dd></div>
-      ${courseWindow && !event.result_date ? '' : `<div><dt>${publicExam && (!civilServiceExam || civilServicePsa) ? '성적 발표' : '합격 발표'}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>`}
+      ${courseWindow && !event.result_date ? '' : `<div><dt>${resultLabel}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>`}
       ${event.round_label ? `<div><dt>회차, 지역</dt><dd>${escapeHtml(event.round_label)}</dd></div>` : ''}
       ${event.exam_start_time ? `<div><dt>시험 시각</dt><dd>${escapeHtml(event.exam_start_time)}</dd></div>` : ''}
       ${event.exam_location ? `<div><dt>시험장</dt><dd>${escapeHtml(event.exam_location)}</dd></div>` : ''}

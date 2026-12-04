@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>국가공인 한경 TESAT</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=euc-kr">
+    <meta name="viewport" content="width=device-width, initial-scale=0.6">
+	  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	  <meta http-equiv="cache-control" content="max-age=0" />
+	  <meta http-equiv="cache-control" content="no-cache" />
+    <meta name="naver-site-verification" content="a9883a99c2031f310c5639ca40f4043f6e9e208f"/>
+    <meta name="description" content="한경 테샛, 국가공인 한경 TESAT,  테샛, 주니어 테샛, 한국경제신문, 경제이해력검증시험, 문제유형, 평가방법, 신청방법 등 제공" />
+	  
+	  <meta property="og:type" content="website" />
+    <meta property="og:title" content="국가공인 한경 TESAT" />
+    <meta property="og:description" content="한경 테샛, 국가공인 한경 TESAT,  테샛, 주니어 테샛, 한국경제신문, 경제이해력검증시험, 문제유형, 평가방법, 신청방법 등 제공" />
+    <meta property="og:image" content="https://img.hankyung.com/img/hk_news.png" />
+    <meta property="og:site_name" content="국가공인 한경 TESAT"/>
+    <meta property="og:url" content="/img/tesat.png"/>
+
+	<script src="https://hkstatic.hankyung.com/plugin/jquery-1.12.4.min.js"></script>
+	<script src="https://hkstatic.hankyung.com/plugin/domain-replace/www.tesat.or.kr.js"></script>
+	
+    <script src="https://hkstatic.hankyung.com/plugin/jquery.cookie.js"></script>
+    <script src="https://hkstatic.hankyung.com/resource/common/library/jquery/jquery-ui-1.10.2.widget.js" type="text/javascript"></script>
+    <script src="https://hkstatic.hankyung.com/resource/common/library/momentjs/moment-ko-euc-kr.js" type="text/javascript"></script>
+
+	<link rel="shortcut icon" href="https://www.hankyung.com/favicon.ico">
+
+    <link rel="stylesheet" href="/css/common.css?v=202612041529" type="text/css">
+    <link rel="stylesheet" href="/css/sub.css?v=202612041529" type="text/css">
+
+    <script src="https://hkstatic.hankyung.com/resource/tesat/SimpleModal/jquery.simplemodal.js" type="text/javascript"></script>
+
+    <script src="https://hkstatic.hankyung.com/resource/tesat/Simple-Ajax-Uploader/SimpleAjaxUploader.min.js"></script>
+
+    <script type="text/javascript" src="https://member.hankyung.com/js/postcode.js?v=20241024_2"></script>
+
+    <script src="/js/common.js?ver=20231207"></script>
+
+	
+</head>
+<body>
+
+    <div id="wrap">
+        <!-- header -->
+        <div id="header">
+            <!-- hrd_link -->
+            <div class="bg_link">
+                <div class="hrd_link">
+                    <h1>
+                        <a href="/" class="logo" target="_top"><img src="/img/logo-tasat-pc.png" alt="한경 TESAT - 재정경제부 소관 경제·경영이해력시험" height="30"></a>
+                    </h1>
+
+                    <!-- 2023.03.23 소셜로그인 도입 by jun-->
+                    <ul hk-id="ul_login">
+                        <li>
+                            <a hk-href="goLogin()">로그인</a>
+                        </li>
+                    </ul>
+                    <ul hk-id="ul_logout">
+                        <li>
+                            <a role="button" onclick="activeMyInfoLayer();" class="user-name"><span class="user-id"></span>님</a>
+                            <div class="layer-my"> <!-- [D] 활성 : .active -->
+                                <!-- <div class="user-info">
+                                    <div class="account-info">
+                                        <p class="email">
+                                            <span class="txt"></span>
+                                        </p>
+                                    </div>
+                                    <div class="btns">
+                                        <a hk-validate="checkLogin()" hk-href="/app.frm.user/member.edit" class="btn-account">계정관리</a>
+                                        <a hk-href="forceLogout()" class="btn-logout">로그아웃</a>
+                                    </div>
+                                </div> -->
+
+                                <div class="hk-user__layer">
+                                    <div class="layer-inner">
+                                        <div class="hk-user__info after">
+                                            <div class="info__mypages">
+                                                <div class="my-item my-item-account">
+                                                    <a hk-validate="checkLogin()" hk-href="/app.frm.user/member.edit" class="my-item__link">
+                                                        <div class="my-item__icon account-email-icon">
+                                                        </div>
+                                                        <div class="my-item__txt">
+                                                            <p class="tit account-email"></p>
+                                                            <p class="desc">계정관리</p>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                            <div class="hk-user__links">
+                                                <div class="item">
+                                                    <a hk-href="forceLogout()">로그아웃</a>
+                                                </div>
+                                                <div class="item">
+                                                    <a href="https://www.hankyung.com/help" class="item" target="_blank" rel="nofollow">고객센터</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn-close-layer" onclick="activeMyInfoLayer();">
+                                        <span class="blind">회원 메뉴 닫기</span>
+                                    </button>  
+                                </div>
+
+                                <div class="mypages-info">
+
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- //hrd_link -->
+
+            <!-- gnb -->
+            <div hk-id="top_gnb" class="top_gnb">
+    <div class="bg_gnb">
+        <ul id="gnb">
+            <li hk-gnb-id="1:2" class="tm01"><a hk-href="/html.frm.intro/greeting">TESAT소개</a></li>
+            <li hk-gnb-id="1:3" class="tm02"><a hk-href="/app.frm.general.exam/receipt.regular.step01">TESAT신청</a></li>
+            <li hk-gnb-id="1:4" class="tm03"><a hk-href="/html.frm.junior.intro/outline.regular">주니어TESAT소개</a></li>
+            <li hk-gnb-id="1:5" class="tm04"><a hk-href="/app.frm.junior.exam/receipt.regular.step01">주니어TESAT신청</a></li>
+            <li hk-gnb-id="1:6" class="tm05"><a hk-href="/app.frm.record/search.general">성적조회</a></li>
+            <li hk-gnb-id="1:7" class="tm06"><a hk-href="/html.frm.award/intro">시상제도</a></li>
+            <li hk-gnb-id="1:8" class="tm07"><a hk-href="/html.frm.demand/supply">성적활용</a></li>
+        </ul>
+    </div>
+    <div hk-id="sub_gnb" class="bg_snb disNone"><!-- disNone -->
+        <ul id="snb">
+            <li class="m01"><span class="disNone">TESAT소개</span>
+                <ul>
+                    <li hk-gnb-id="1:2|2:1"><a hk-href="/html.frm.intro/greeting">위원장인사말</a></li>
+                    <li hk-gnb-id="1:2|2:2"><a hk-href="/html.frm.general.intro/outline.regular">개요</a></li>
+                    <li hk-gnb-id="1:2|2:3"><a hk-href="/app.frm.general.exam/schedule.regular">시험일정</a></li>
+                    <li hk-gnb-id="1:2|2:4"><a hk-href="/html.frm.general.intro/rule.regular">시험규정</a></li>
+                    <li hk-gnb-id="1:2|2:5"><a hk-href="/html.frm.general.intro/receipt.cancel.regular">접수 및 취소방법</a></li>
+                    <li hk-gnb-id="1:2|2:6"><a hk-href="/app.frm.general.exam/group.enter.regular">단체&amp;동아리<br />응시안내</a></li>
+                    <li hk-gnb-id="1:2|2:7"><a hk-href="/html.frm.special/outline">수시시험 안내</a></li>
+                </ul>
+            </li>
+            <li class="m02"><span class="disNone">TESAT신청</span>
+                <ul>
+                    <li hk-gnb-id="1:3|2:1"><a hk-href="/app.frm.general.exam/receipt.regular.step01">시험접수</a></li>
+                    <li hk-gnb-id="1:3|2:2"><a hk-href="/app.frm.general.competition/receipt.regular.step01">동아리대항전신청</a></li>
+                    <li hk-gnb-id="1:3|2:3"><a hk-href="/app.frm.general.organization/receipt.regular.step00">단체응시 신청</a></li>
+                    <li hk-gnb-id="1:3|2:4"><a hk-href="/app.frm.user/settle.list.tesat">접수확인</a></li>
+                    <li hk-gnb-id="1:3|2:5"><a hk-href="/app.frm.user/settle.list.tesat">수험표출력</a></li>
+                    <li hk-gnb-id="1:3|2:6"><a hk-href="/app.frm.general.exam/hall.info">고사장 안내</a></li>
+                    <li hk-gnb-id="1:3|2:7"><a hk-href="/app.frm.user/settle.list.tesat">접수취소</a></li>
+                </ul>
+            </li>
+            <li class="m03"><span class="disNone">주니어TESAT소개</span>
+                <ul>
+                    <li hk-gnb-id="1:4|2:1"><a hk-href="/html.frm.junior.intro/outline.regular">개요</a></li>
+                    <li hk-gnb-id="1:4|2:2"><a hk-href="/app.frm.junior.exam/schedule.regular">시험일정</a></li>
+                    <li hk-gnb-id="1:4|2:3"><a hk-href="/html.frm.junior.intro/rule.regular">시험규정</a></li>
+                    <li hk-gnb-id="1:4|2:4"><a hk-href="/html.frm.junior.intro/receipt.cancel.regular">접수 및 취소방법</a></li>
+                    <li hk-gnb-id="1:4|2:5"><a hk-href="/app.frm.junior.exam/group.enter.regular">단체 응시안내</a></li>
+                    <li hk-gnb-id="1:4|2:6"><a hk-href="/html.frm.special/outline">수시시험 안내</a></li>
+                </ul>
+            </li>
+            <li class="m04"><span class="disNone">주니어TESAT신청</span>
+                <ul>
+                    <li hk-gnb-id="1:5|2:1"><a hk-href="/app.frm.junior.exam/receipt.regular.step01">시험접수</a></li>
+                    <li hk-gnb-id="1:5|2:3"><a hk-href="/app.frm.junior.organization/receipt.regular.step00">단체응시 신청</a></li>
+                    <li hk-gnb-id="1:5|2:4"><a hk-href="/app.frm.user/settle.list.tesat">접수확인</a></li>
+                    <li hk-gnb-id="1:5|2:5"><a hk-href="/app.frm.user/settle.list.tesat">수험표출력</a></li>
+                    <li hk-gnb-id="1:5|2:6"><a hk-href="/app.frm.junior.exam/hall.info">고사장 안내</a></li>
+                    <li hk-gnb-id="1:5|2:7"><a hk-href="/app.frm.user/settle.list.tesat">접수취소</a></li>
+                </ul>
+            </li>
+            <li class="m05"><span class="disNone">성적조회</span>
+                <ul>
+                    <li hk-gnb-id="1:6|2:1"><a hk-href="/app.frm.record/search.general">TESAT</a></li>
+                    <li hk-gnb-id="1:6|2:2"><a hk-href="/app.frm.record/search.junior">주니어TESAT</a></li>
+                </ul>
+            </li>
+            <li class="m06"><span class="disNone">시상제도</span>
+                <ul>
+                    <li hk-gnb-id="1:7|2:1"><a hk-href="/html.frm.award/intro">시상제도</a></li>
+                    <li hk-gnb-id="1:7|2:2"><a hk-href="/bbs.frm.list/tesat_HallOfFame">명예의 전당</a></li>
+                    <li hk-gnb-id="1:7|2:3"><a hk-href="/bbs.frm.list/tesat_awardgal">시상식 갤러리</a></li>
+                </ul>
+            </li>
+            <li class="m07"><span class="disNone">성적활용</span>
+                <ul>
+                    <li hk-gnb-id="1:8|2:1"><a hk-href="/html.frm.demand/supply">성적반영기업</a></li>
+                    <li hk-gnb-id="1:8|2:2"><a hk-href="/html.frm.demand/credit.bank.request.info">학점은행제<br />신청방법</a></li>
+                    <li hk-gnb-id="1:8|2:3"><a hk-href="/html.frm.demand/high.school.record.info">고교학생부<br />기재방법</a></li>
+                    <li hk-gnb-id="1:8|2:4"><a hk-href="/html.frm.demand/record.use.case">성적활용사례</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>            <!-- //gnb -->
+        </div>
+        <!-- //header -->
+
+        <!-- container -->
+<div id="container" hk-gnb-active-id="1:3,2:1">
+            <!-- nav_history -->
+            <div class="bg_history">
+                <div class="nav_history">
+                    <div class="history_list">
+                        <span hk-nav-history-id="1:3"></span>
+                        <span>시험접수</span>
+                    </div>
+                </div>
+            </div>
+            <!-- //nav_history -->
+            <div class="con_list">
+                <!-- sidebar -->
+                <div id="sidebar">
+    <!-- snb -->
+    <div id="Asnb">
+        <div>
+            <h2><a href="/app.frm.general.exam/receipt.regular.step01">TESAT신청 <span>한국경제신문 경제교육연구소</span></a></h2>
+            <ul>
+                <li hk-gnb-id="2:1"><a hk-href="/app.frm.general.exam/receipt.regular.step01">시험접수</a></li>
+                <li hk-gnb-id="2:3"><a hk-validate="checkLogin()" hk-href="/app.frm.general.organization/receipt.regular.step00">단체응시 신청</a></li>
+                <li hk-gnb-id="2:4"><a hk-validate="checkLogin()" hk-href="/app.frm.user/settle.list.tesat">접수확인</a></li>
+                <li hk-gnb-id="2:5"><a hk-validate="checkLogin()" hk-href="/app.frm.user/settle.list.tesat">수험표출력</a></li>
+                <li hk-gnb-id="2:6"><a hk-href="/app.frm.general.exam/hall.info">고사장 안내</a></li>
+                <li hk-gnb-id="2:7"><a hk-validate="checkLogin()" hk-href="/app.frm.user/settle.list.tesat">접수취소</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- //snb -->
+
+    <!-- 공지사항 & TESAT 문의 -->
+    
+
+                    <!-- 로그인 수단 표기를 위한 처리 by jun from bong on 2023-03-21 -->
+                    <div class="sb_bann">
+                        <a href="https://www.hankyung.com/help/faq/tesat?category_id=8" target="_blank">
+                            <img src="/img/banner-faq.jpg" alt="한경 통합회원 자주하는 질문">
+                        </a>
+                    </div>
+
+                    <!-- sb_qna -->
+                    <div class="sb_qna">
+                        <h3><a href="/bbs.frm.list/tesat_notice">공지사항</a></h3>
+                        <ul>
+                            <li><a href="/bbs.frm.view/tesat_notice?no=25627">2026년 12월 TESAT 정기시험 안내</a></li>
+<li><a href="/bbs.frm.view/tesat_notice?no=25586">(최종 업데이트) 2027년 TESAT 정기시험 일정 알림 </a></li>
+<li><a href="/bbs.frm.view/tesat_notice?no=25149">성적 조회 및 상장 출력 오류 시 안내</a></li>
+<li><a href="/bbs.frm.view/tesat_notice?no=25121">응시확인서 발급 관련 안내드립니다.</a></li>
+
+                        </ul>
+                    </div>
+                    <!-- //sb_qna -->
+
+                    <!-- inquire -->
+                    <div class="inquire">
+                        <h3>TESAT 문의</h3>
+                        <ul>
+                            <li><img src="/img/txt_inquire01.gif" alt="전화 02) 360-4055" /></li>
+                            <li><img src="/img/txt_inquire02.gif" alt="팩스 02) 360-4064" /></li>
+                        </ul>
+                        <p>
+                            <a href="mailto:tesat@hankyung.com"><img src="/img/txt_inquire03.gif" alt="tesat@hankyung.com" /></a>
+                            <img src="/img/txt_inquire05.gif" alt="(월~금 9시 ~ 18시) (점심시간 12시~13시 제외)" />
+                        </p>
+                    </div>
+                    <!-- //inquire -->
+    <!-- //공지사항 & TESAT 문의 -->
+</div>                <!-- //sidebar -->
+
+                <!-- contents -->
+                <div id="contents">
+                    <h2>시험접수</h2>
+                    <!-- 수시시험 안내영역 -->
+                    <!-- // 수시시험 안내영역 -->
+
+                    <h3 class="txt_18px">제110회 TESAT 시험 안내</h3>
+                    <!-- table_style01 -->
+                    <div class="table_style01 table_style04">
+                        <table>
+                            <colgroup>
+                                <col style="width:134px;" />
+                                <col style="width:546px;" />
+                            </colgroup>
+                            <tbody>
+                                <tr>
+                                    <th>시험일</th>
+                                    <td>2026년 12월 19일(토) 오전 10시 00분</td>
+                                </tr>
+                                <tr>
+                                    <th>접수기간</th>
+                                    <td>2026년 11월 10일(00시) ~ 12월 07일(24시)</td>
+                                </tr>
+                                <tr>
+                                    <th>수험표 출력기간</th>
+                                    <td>2026년 12월 15일(10시) ~ 12월 19일(10시)</td>
+                                </tr>
+                                <tr>
+                                    <th>성적표 출력</th>
+                                    <td>2026년 12월 24일(15시)</td>
+                                </tr>
+                                <tr>
+                                    <th>시험 장소</th>
+                                    <td>
+                                        서울(2~3곳) 인천, 수원, 부산, 대구, 대전, 광주<br>※대관 사정에 의하여 고사장 지역은 변경될 수 있습니다.
+                                        <div class="btn_style01"><a class="btn_styleGS03" href="/app.frm.general.exam/hall.info">고사장안내 바로가기 </a></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <th>응시료</th>
+                                    <td>
+                                    30,000원 (50명 이상 단체로 지원할 경우 27,000원)
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <!--// table_style01 -->
+                    <h4 class="bg_Lbull">TESAT 접수취소 및 환불규정</h4>
+                    <ul class="regulation_list mb40">
+                        <li>- 정규접수기간 중 100% 환불가능</li>
+						<li>- 추가접수기간 중 50% 환불가능</li>
+						<li>- 추가접수기간 종료 이후는 환불불가</li>
+                        <li>
+                            <span>다만</span>
+                            <ol style="padding-left:10px">
+                                <li>1. 직계가족이 사망한 경우</li>
+                                <li>2. 사고 또는 질병으로 입원을 한 경우</li>
+                                <li>3. 신종인플루엔자처럼 사회적 파장이 큰 전염병에 걸려 시험을 치르지 못했을 경우</li>
+                            </ol>
+                            <p style="padding-left:10px">시험 종료 1주일 이내 관련 증빙자료를 제출하면 확인 후 응시료를 환불한다.</p>
+                        </li>
+                    </ul>
+                    <h3 class="txt_18px">접수방법</h3>
+                    <p class="txt_Tnotify">먼저 회원가입을 하고 결제까지 마친후 별도 정한 기간에 수험표를 출력합니다.</p>
+                    <ol class="txt_receive01">
+                        <li class="list01">회원가입 로그인</li>
+                        <li class="list02">접수신청</li>
+                        <li class="list03">결제하기</li>
+                        <li class="list04">접수기간 종료</li>
+                        <li class="list05">수험표 출력</li>
+                    </ol>
+                    <ul class="txt_receive02">
+                        <li>시험</li>
+                        <li>성적표 조회(시험 10일쯤 후)</li>
+                    </ul>
+                    <div class="btn_list_style01 txtC">
+                        <a hk-validate="checkLogin() -> confirm('신청하시겠습니까?')" hk-href="/app.frm.general.exam/receipt.regular.step02?INNING=110" class="btn_styleOrang01">다음</a>
+                    </div>
+                </div>
+                <!-- //contents -->
+
+                <!-- quickMenu -->
+                <div id="quickMenu">
+    <ul>
+        <li><a hk-href="/app.frm.general.exam/schedule.regular"><img src="/img/quickMenu01.gif" alt="TESAT 시험일정"></a></li>
+        <li><a hk-href="/app.frm.general.exam/group.enter.regular"><img src="/img/quickMenu02.gif" alt="단체응시 안내"></a></li>
+        <li><a hk-validate="checkLogin()" hk-href="/app.frm.user/settle.list.tesat"><img src="/img/quickMenu03.gif" alt="접수확인 및 수정"></a></li>
+        <li><a hk-href="/bbs.frm.list/tesat_data"><img src="/img/quickMenu04.gif" alt="TESAT 통계자료"></a></li>
+        <li><a hk-href="/bbs.frm.list/tesat_study"><img src="/img/quickMenu05.gif" alt="TESAT 공부방"></a></li>
+        <li><a hk-href="/bbs.frm.list/tesat_faq"><img src="/img/quickMenu06.gif" alt="FAQ"></a></li>
+        <li><a hk-href="/bbs.frm.list/tesat_qna"><img src="/img/quickMenu07.gif" alt="Q&amp;A"></a></li>
+    </ul>
+</div>                <!-- //quickMenu -->
+            </div>
+        </div>
+
+        <!-- 2023.07.05 팝업 -->
+        <script>
+    /*
+    var specs = 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbas=no,resizable=no,left=10,top=10';
+    if(!$.cookie('apply_popup')) {
+        window.open('https://www.tesat.or.kr/htmls/popup/apply.html','apply_popup', specs);
+    }
+    */
+</script>
+        <!-- //container -->
+
+        <!-- footer -->
+        <div class="bg_footer">
+    <div id="footer">
+        <!-- btn_gotoTop -->
+        <div class="btn_gotoTop"><a href="javascript:void(0)" hk-click="{
+            $('html,body').scrollTop(0);
+        }"><img src="/img/btn_top.png" alt="top" /></a></div>
+        <!-- btn_gotoTop -->
+        <div class="ft_logo ft_logo_01"><img src="/img/footer_logo01_01.gif?v=20240523" alt="tesat 한국경제신문 경제교육연구소" /></div>
+        <div class="ft_add">
+            <ul class="ft_list">
+                <!--
+                <li><a hk-href="/html.frm.user/privacy">개인정보취급방침</a></li>
+                <li><a hk-href="/html.frm.user/legal">이용약관</a></li>
+                -->
+                <li><a href="https://www.hankyung.com/help/policy?category=%EC%9D%B4%EC%9A%A9%EC%95%BD%EA%B4%80" target="_blank">개인정보처리방침</a></li>
+                <li><a href="https://www.hankyung.com/help/policy?category=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EB%B0%A9%EC%B9%A8" target="_blank">이용약관</a></li>
+                <li><a href="/html.frm.general.intro/rule.regular">시험일반규정</a></li>
+                <li><a href="/html.frm.general.intro/rule.regular">신분증규정</a></li>
+                <li><a href="/html.frm.general.intro/rule.regular">부정행위 처리규정</a></li>
+                <li><a href="/html.frm.general.intro/rule.regular">접수취소 및 환불규정</a></li>
+                <li><a href="/bbs.frm.list/tesat_notice">고객센터</a></li>
+                <!-- <li><a href="https://www.hankyung.com/help/qna" target="_blank" rel="nofollow">1:1 문의</a></li> -->
+                <li><a href="/html.frm/sitemap">사이트맵</a></li>
+            </ul>
+            <div class="adress">
+                04505 서울시 중구 청파로 463 한국경제신문사  TEL: 02-360-4055  FAX: 02-360-4064  E-Mail: <a href="mailto:tesat@hankyung.com">tesat@hankyung.com</a> <br />
+                대표이사: 조일훈  사업자등록번호: 110-81-07390  통신판매업신고: 중구02559호<br />
+                COPYRIGHT (C) 2009 한국경제신문 경제교육연구소. ALL RIGHTS RESERVED.
+            </div>
+            <div class="select_style01">
+                <select id="hankyung_family" class="select_box02" style="width:158px;">
+                    <option value="">한국경제 Family Site</option>
+                    <option value="https://www.hankyung.com">한국경제신문</option>
+                    <option value="https://www.wowtv.co.kr/">한국경제 TV</option>
+                    <option value="https://magazine.hankyung.com">한국경제매거진</option>
+                    <option value="http://bp.hankyung.com">Book</option>
+                    <option value="https://tenasia.hankyung.com">텐아시아</option>
+                    <option value="https://www.kedglobal.com">KED Global</option>
+                </select>
+                <a href="javascript:familysite($('#hankyung_family').val());" class="btn_styleGS02">이동</a>
+            </div>
+        </div>
+    </div>
+</div>        <!-- //footer -->
+    </div>
+</body>
+</html>

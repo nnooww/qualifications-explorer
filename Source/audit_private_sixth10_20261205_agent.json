@@ -1,0 +1,549 @@
+{
+  "checked_at_kst": "2026-12-05T00:52:52+09:00",
+  "scope": "Sixth cohort of ten distinct current PQI private qualifications, 2025 acquisitions >1000, no saved event on/after 2026-12-05.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "shared_issuer_sources": [
+    {
+      "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+      "raw_path": "raw/private_fourth10_nile_notice_20261205_agent.html",
+      "sha256": "00c11706f6fb5518afe6e056c555ac3d17385e97031045138d7432d92b7c905a",
+      "bytes": 49830,
+      "future_calendar_notice_found": false
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2026&com_schedule_month=12",
+      "raw_path": "raw/private_sixth10_icba_2026_12_20261205_agent.html",
+      "sha256": "15d87c5cfb8eabb95d872049109da3dfe405913f7abf9bb0074abd75190ee2b0",
+      "bytes": 20211,
+      "calendar_month": "2026-12",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=1",
+      "raw_path": "raw/private_sixth10_icba_2027_01_20261205_agent.html",
+      "sha256": "18a8f4208cfcd30b17f94468f31c90e8486312b1fd51a8c7cc0444fe098e13b2",
+      "bytes": 20860,
+      "calendar_month": "2027-01",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=2",
+      "raw_path": "raw/private_sixth10_icba_2027_02_20261205_agent.html",
+      "sha256": "e0f4ba67058e71843b0350173a4335e560747cf8564581397269c1e52b0e411b",
+      "bytes": 20125,
+      "calendar_month": "2027-02",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=3",
+      "raw_path": "raw/private_sixth10_icba_2027_03_20261205_agent.html",
+      "sha256": "9262f9692bac8435d6502336930714fae0afe99160b248575b40198fd8d3ac25",
+      "bytes": 20131,
+      "calendar_month": "2027-03",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=4",
+      "raw_path": "raw/private_sixth10_icba_2027_04_20261205_agent.html",
+      "sha256": "5d12fa9d87774f477648e956d91df2bbaadcea1f90ede9a6ac2aabe8779ec57b",
+      "bytes": 20129,
+      "calendar_month": "2027-04",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=5",
+      "raw_path": "raw/private_sixth10_icba_2027_05_20261205_agent.html",
+      "sha256": "6f857ace5c89de3f0121bc77eaaebe3079362d8be9a8ece15cc1bdc445f5eeeb",
+      "bytes": 20859,
+      "calendar_month": "2027-05",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=6",
+      "raw_path": "raw/private_sixth10_icba_2027_06_20261205_agent.html",
+      "sha256": "e9e1bdeafd2484d09b13be49829c8279bdb5bc6bc7e2af403c515a505cfd5cf8",
+      "bytes": 20129,
+      "calendar_month": "2027-06",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=7",
+      "raw_path": "raw/private_sixth10_icba_2027_07_20261205_agent.html",
+      "sha256": "080ca2ab6c3d78843221c31ee257594bb5b42e99587e01474ba28abbe24ba13a",
+      "bytes": 20131,
+      "calendar_month": "2027-07",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=8",
+      "raw_path": "raw/private_sixth10_icba_2027_08_20261205_agent.html",
+      "sha256": "fdf1158588a1237b08e56c3e9a03605d4b8741b2ce61c11eb4e084fe95b9b8f7",
+      "bytes": 20131,
+      "calendar_month": "2027-08",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=9",
+      "raw_path": "raw/private_sixth10_icba_2027_09_20261205_agent.html",
+      "sha256": "dcb6f3c052efdc0b4f58ad20c4c2638a15babb7bfa6c435573b96ff68b61b47e",
+      "bytes": 20130,
+      "calendar_month": "2027-09",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=10",
+      "raw_path": "raw/private_sixth10_icba_2027_10_20261205_agent.html",
+      "sha256": "8d124bb46cf1a706156b55c67eff84a91d8a2ddea4720e97d5ddd925d6b312e3",
+      "bytes": 20861,
+      "calendar_month": "2027-10",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=11",
+      "raw_path": "raw/private_sixth10_icba_2027_11_20261205_agent.html",
+      "sha256": "5d3360c898ce5eeab18a18e8d964f4f8635c71190a473c011bcf469a80e30f0f",
+      "bytes": 20132,
+      "calendar_month": "2027-11",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2027&com_schedule_month=12",
+      "raw_path": "raw/private_sixth10_icba_2027_12_20261205_agent.html",
+      "sha256": "770005d04c4cc1b21de29bce545cbd0e2b911dda14e9753468ad0d30f0c040b3",
+      "bytes": 20133,
+      "calendar_month": "2027-12",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=1",
+      "raw_path": "raw/private_sixth10_icba_2028_01_20261205_agent.html",
+      "sha256": "8d0ac328ce39232049c382f41f9464c7756b2233285ea008f7fe7ff92d822aaf",
+      "bytes": 20860,
+      "calendar_month": "2028-01",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=2",
+      "raw_path": "raw/private_sixth10_icba_2028_02_20261205_agent.html",
+      "sha256": "3d38f44f76bb135ac3886cab33dba614f974e9b982f349e9f664736c5d724daf",
+      "bytes": 20127,
+      "calendar_month": "2028-02",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=3",
+      "raw_path": "raw/private_sixth10_icba_2028_03_20261205_agent.html",
+      "sha256": "673abd8533ea22c3b706df5a85a3334d7a7b33b64a5dfcb5efee44f0f8c82add",
+      "bytes": 20131,
+      "calendar_month": "2028-03",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=4",
+      "raw_path": "raw/private_sixth10_icba_2028_04_20261205_agent.html",
+      "sha256": "31062f2fc44b45bca148f09959fff03d291d67fa932613a5308af6cea1acec12",
+      "bytes": 20857,
+      "calendar_month": "2028-04",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=5",
+      "raw_path": "raw/private_sixth10_icba_2028_05_20261205_agent.html",
+      "sha256": "2af14619264f656fd2fa905ead729488a5fd07a7d5b6d2b91035036ed5135c82",
+      "bytes": 20131,
+      "calendar_month": "2028-05",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=6",
+      "raw_path": "raw/private_sixth10_icba_2028_06_20261205_agent.html",
+      "sha256": "f5ba4bc6971eeb26ef9b85a20c7cd99c2c555229a92170b22915fae47aae64f8",
+      "bytes": 20129,
+      "calendar_month": "2028-06",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=7",
+      "raw_path": "raw/private_sixth10_icba_2028_07_20261205_agent.html",
+      "sha256": "8f9fa6924628a5863f7a384f4f63247d9cc271661985ff3b284086db050c8573",
+      "bytes": 20859,
+      "calendar_month": "2028-07",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=8",
+      "raw_path": "raw/private_sixth10_icba_2028_08_20261205_agent.html",
+      "sha256": "a23e3e9ccc05e508045e4dbcf136ffc30d7ac6fa0f6c0d7166d55f445f334f24",
+      "bytes": 20131,
+      "calendar_month": "2028-08",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=9",
+      "raw_path": "raw/private_sixth10_icba_2028_09_20261205_agent.html",
+      "sha256": "db06b6f6b7a1eac97e3a5bd3a701c3c55f57a06e79a4bb65aeada197cd51d877",
+      "bytes": 20130,
+      "calendar_month": "2028-09",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=10",
+      "raw_path": "raw/private_sixth10_icba_2028_10_20261205_agent.html",
+      "sha256": "e25c8384b5ce0dba98665018e858183a2502511e753890ff7be274cf64646020",
+      "bytes": 20133,
+      "calendar_month": "2028-10",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=11",
+      "raw_path": "raw/private_sixth10_icba_2028_11_20261205_agent.html",
+      "sha256": "ac3464a39591ee5de9f64491350e18b86eba27e30764023c9006ec169c7aedb1",
+      "bytes": 20132,
+      "calendar_month": "2028-11",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "http://icba.co.kr/default/mp3/mp3_sub2.php?sub=02&com_schedule_year=2028&com_schedule_month=12",
+      "raw_path": "raw/private_sixth10_icba_2028_12_20261205_agent.html",
+      "sha256": "2ea27aba1184649b26a87adc302046eb14ecf1827ccfed53b443ec795432fef0",
+      "bytes": 20861,
+      "calendar_month": "2028-12",
+      "visible_exam_entries": 0,
+      "page_encoding": "cp949"
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=400",
+      "raw_path": "raw/private_sixth10_kca_qualification_list_20261205_agent.html",
+      "sha256": "883d325172c83545dac87e5cd316493b19aeb2ef9b70da4e2b7bb1143dc3da71",
+      "bytes": 115835
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "raw_path": "raw/private_sixth10_kca_course_guide_20261205_agent.html",
+      "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+      "bytes": 105307
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "raw_path": "raw/private_sixth10_kca_homecafe_guide_20261205_agent.html",
+      "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+      "bytes": 104308
+    },
+    {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=160",
+      "raw_path": "raw/private_sixth10_kca_notices_20261205_agent.html",
+      "sha256": "4381e8ae995ddee9ba1176f8e2064ac97395a202936a12afe67c8a2083c011d7",
+      "bytes": 104646
+    },
+    {
+      "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_1",
+      "raw_path": "raw/private_sixth10_ncook_qualification_list_20261205_agent.html",
+      "sha256": "ee71c5f31e904542dfebb87a5bdcbbbe8692a375624c1606de542c33b901667b",
+      "bytes": 47714
+    },
+    {
+      "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_5",
+      "raw_path": "raw/private_sixth10_ncook_exam_information_20261205_agent.html",
+      "sha256": "ed14d0d38590ecb1345170c99cbf0d5101645764c15e2d251ada7ac17a03fbb5",
+      "bytes": 27588
+    },
+    {
+      "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_7",
+      "raw_path": "raw/private_sixth10_ncook_notices_20261205_agent.html",
+      "sha256": "d1dbb9315f06fef8392a738d0f69ca02d074018437f81c01a479c19729b48c15",
+      "bytes": 25780
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2021-004248",
+      "name": "커피바리스타",
+      "issuer": "주식회사 국제커피바리스타협회",
+      "acquisitions_2025": 4856,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+        "raw_path": "raw/private_sixth10_pqi_2021_004248_20261205_agent.html",
+        "sha256": "0eb03d7f879893c7c9b52e30bd7313a0616505588d98b8027ea412856f9f13ea",
+        "bytes": 61775,
+        "registration_matched": true,
+        "issuer_name": "주식회사 국제커피바리스타협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "issuer_calendar_empty_exact_exam_unverified",
+      "finding": "PQI calendar is blank. The same-named issuing company's public calendar shows no event in December 2026 or any month of 2027-2028. Its calendar does not label this PQI registration, so the qualification's exam mode is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003237",
+      "name": "병원코디네이터",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 4321,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35883",
+        "raw_path": "raw/private_sixth10_pqi_2016_003237_20261205_agent.html",
+        "sha256": "249d017f1967406e5eb47362d3d6f0241a73627caece4b93bc34968c784e5db7",
+        "bytes": 57379,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. The PQI-listed issuer's public notice board has no exact-registration future exam notice. No current exact course page was confirmed; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2016-003210",
+      "name": "심리분석사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 4230,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35879",
+        "raw_path": "raw/private_sixth10_pqi_2016_003210_20261205_agent.html",
+        "sha256": "b224f1621c335e6dfb1dbb90e18325cae762c508989363944bea179a1128fb22",
+        "bytes": 63309,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. The PQI-listed issuer's public notice board has no exact-registration future exam notice. No current exact course page was confirmed; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2016-002635",
+      "name": "아동요리지도사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 3698,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35899",
+        "raw_path": "raw/private_sixth10_pqi_2016_002635_20261205_agent.html",
+        "sha256": "cb417bf983a1103ccfb26a6a15cb1eab8b2422999786ec4304b76ad02830c3ef",
+        "bytes": 63745,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. The PQI-listed issuer's public notice board has no exact-registration future exam notice. No current exact course page was confirmed; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2016-003236",
+      "name": "병원서비스매니저",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 2698,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35884",
+        "raw_path": "raw/private_sixth10_pqi_2016_003236_20261205_agent.html",
+        "sha256": "d2219107e79865fd432a92984dcf129936be56819b653b5218244cc4a5b755b8",
+        "bytes": 57417,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. The PQI-listed issuer's public notice board has no exact-registration future exam notice. No current exact course page was confirmed; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2016-002714",
+      "name": "심리복지상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 2504,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35912",
+        "raw_path": "raw/private_sixth10_pqi_2016_002714_20261205_agent.html",
+        "sha256": "2b4f986096bf539a4f5eb93a1bfc77cb7e28df717d22ff638090a8fdd2994f1d",
+        "bytes": 63701,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. The PQI-listed issuer's public notice board has no exact-registration future exam notice. No current exact course page was confirmed; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2017-001364",
+      "name": "와인소믈리에",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 2036,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42641",
+        "raw_path": "raw/private_sixth10_pqi_2017_001364_20261205_agent.html",
+        "sha256": "9910eba66989094a96392f06eb0c3385a4d239fafdf2a49d7e28eabb02dd9736",
+        "bytes": 56561,
+        "registration_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "issuer_calendar_unavailable",
+      "finding": "PQI calendar is blank and lists no issuer website. No issuing-body official future exam or result notice for this registration was found; exam mode remains unverified."
+    },
+    {
+      "qualification_id": "P:2012-1118",
+      "name": "카페바리스타",
+      "issuer": "(사)한국식음료외식조리교육협회",
+      "acquisitions_2025": 1780,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5790",
+        "raw_path": "raw/private_sixth10_pqi_2012_1118_20261205_agent.html",
+        "sha256": "542385956c44639f9b1ec95e3e038c45aea008740c0011db3bb63e3aad5bf405",
+        "bytes": 67832,
+        "registration_matched": true,
+        "issuer_name": "(사)한국식음료외식조리교육협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.ncook.or.kr"
+      },
+      "issuer_sources": [
+        {
+          "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_1",
+          "raw_path": "raw/private_sixth10_ncook_qualification_list_20261205_agent.html",
+          "sha256": "ee71c5f31e904542dfebb87a5bdcbbbe8692a375624c1606de542c33b901667b",
+          "bytes": 47714
+        },
+        {
+          "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_5",
+          "raw_path": "raw/private_sixth10_ncook_exam_information_20261205_agent.html",
+          "sha256": "ed14d0d38590ecb1345170c99cbf0d5101645764c15e2d251ada7ac17a03fbb5",
+          "bytes": 27588
+        },
+        {
+          "url": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_7",
+          "raw_path": "raw/private_sixth10_ncook_notices_20261205_agent.html",
+          "sha256": "d1dbb9315f06fef8392a738d0f69ca02d074018437f81c01a479c19729b48c15",
+          "bytes": 25780
+        }
+      ],
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "Issuer's current qualification list identifies registration 2012-1118. Its exam information board contains old national exam information, not a dated 2026-12/2027/2028 카페바리스타 sitting; notices do not publish an exact future date."
+    },
+    {
+      "qualification_id": "P:2018-005392",
+      "name": "홈카페마스터",
+      "issuer": "사단법인한국커피협회",
+      "acquisitions_2025": 1580,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59074",
+        "raw_path": "raw/private_sixth10_pqi_2018_005392_20261205_agent.html",
+        "sha256": "73b167f8503740c1deb3727ea0722396bb6c1ea4c33462e531b7d1b42fac7092",
+        "bytes": 56536,
+        "registration_matched": true,
+        "issuer_name": "사단법인한국커피협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.kca-coffee.org"
+      },
+      "issuer_sources": [
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=400",
+          "raw_path": "raw/private_sixth10_kca_qualification_list_20261205_agent.html",
+          "sha256": "883d325172c83545dac87e5cd316493b19aeb2ef9b70da4e2b7bb1143dc3da71",
+          "bytes": 115835
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+          "raw_path": "raw/private_sixth10_kca_course_guide_20261205_agent.html",
+          "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+          "bytes": 105307
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+          "raw_path": "raw/private_sixth10_kca_homecafe_guide_20261205_agent.html",
+          "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+          "bytes": 104308
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=160",
+          "raw_path": "raw/private_sixth10_kca_notices_20261205_agent.html",
+          "sha256": "4381e8ae995ddee9ba1176f8e2064ac97395a202936a12afe67c8a2083c011d7",
+          "bytes": 104646
+        }
+      ],
+      "status": "issuer_course_or_assessment_no_future_date",
+      "finding": "PQI calendar is blank. Issuer's qualification and course/assessment pages do not publish a 2026-12 or 2027/2028 exam or result day for this exact credential."
+    },
+    {
+      "qualification_id": "P:2014-6226",
+      "name": "커피지도사",
+      "issuer": "사단법인한국커피협회",
+      "acquisitions_2025": 1219,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21630",
+        "raw_path": "raw/private_sixth10_pqi_2014_6226_20261205_agent.html",
+        "sha256": "59c91757a5bed47291e658f83f2828844b505611624d748f3f586341a6ff02fc",
+        "bytes": 58455,
+        "registration_matched": true,
+        "issuer_name": "사단법인한국커피협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.kca-coffee.org"
+      },
+      "issuer_sources": [
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=400",
+          "raw_path": "raw/private_sixth10_kca_qualification_list_20261205_agent.html",
+          "sha256": "883d325172c83545dac87e5cd316493b19aeb2ef9b70da4e2b7bb1143dc3da71",
+          "bytes": 115835
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+          "raw_path": "raw/private_sixth10_kca_course_guide_20261205_agent.html",
+          "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+          "bytes": 105307
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+          "raw_path": "raw/private_sixth10_kca_homecafe_guide_20261205_agent.html",
+          "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+          "bytes": 104308
+        },
+        {
+          "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=160",
+          "raw_path": "raw/private_sixth10_kca_notices_20261205_agent.html",
+          "sha256": "4381e8ae995ddee9ba1176f8e2064ac97395a202936a12afe67c8a2083c011d7",
+          "bytes": 104646
+        }
+      ],
+      "status": "issuer_course_or_assessment_no_future_date",
+      "finding": "PQI calendar is blank. Issuer's qualification and course/assessment pages do not publish a 2026-12 or 2027/2028 exam or result day for this exact credential.",
+      "registration_discrepancy": "The issuer's qualification table says 2014-6225 for 커피지도사2급, while its page footer says 2014-6226 and PQI registers 2014-6226. Neither was used to infer an exam date."
+    }
+  ],
+  "method_limit": "PQI and issuer calendar blanks do not prove no exam exists. A training date or unrelated barista grade cannot be used for a different registration. Annual issuer-reported acquisitions are not all-time distinct holders; 2025 count >1000 implies cumulative >1000 if accurate."
+}

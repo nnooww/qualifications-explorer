@@ -1,0 +1,68 @@
+{
+  "checked_at_kst": "2026-12-05T00:54:50+09:00",
+  "official_sources": {
+    "plan": {
+      "url": "https://www.pwc.com/kr/ko/event/samilpwc_academy2026.pdf",
+      "raw": "raw/samil_2026_round8_schedule_pdf_20261205.pdf",
+      "sha256": "cd008f22896ef5a47ed2f7c2eb7bb872d7e0b74428e8ef08b5555588a2c94b44"
+    },
+    "finance_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=192",
+      "raw": "raw/samil_2026_round8_pqi_finance_20261205.html",
+      "sha256": "1f58c5c19f1323f3c4f90489cc8e4dccb768aeaad14c9d8b3fa8af610fdd4f09"
+    },
+    "accounting_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=191",
+      "raw": "raw/samil_2026_round8_pqi_accounting_20261205.html",
+      "sha256": "27ac42c005aa6aa5a602f569bc8391bfc1fbe2740a3511cc943e7542f4f45979"
+    }
+  },
+  "pqi_acquisition_evidence": {
+    "finance_2025": {
+      "없음(공인)": 6117
+    },
+    "accounting_2025": {
+      "1급(공인)": 1809,
+      "2급(공인)": 3516
+    }
+  },
+  "events": [
+    {
+      "id": "samil-2026-round8:2008-0106:all",
+      "qualification_id": "P:2008-0106",
+      "round_label": "제8회",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-12-01",
+      "exam_start": "2026-12-19",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://www.pwc.com/kr/ko/event/samilpwc_academy2026.pdf#page=45"
+    },
+    {
+      "id": "samil-2026-round8:2008-0105:1급",
+      "qualification_id": "P:2008-0105",
+      "round_label": "제8회 1급",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-12-01",
+      "exam_start": "2026-12-19",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://www.pwc.com/kr/ko/event/samilpwc_academy2026.pdf#page=45"
+    },
+    {
+      "id": "samil-2026-round8:2008-0105:2급",
+      "qualification_id": "P:2008-0105",
+      "round_label": "제8회 2급",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-12-01",
+      "exam_start": "2026-12-19",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://www.pwc.com/kr/ko/event/samilpwc_academy2026.pdf#page=45"
+    }
+  ],
+  "existing_2027_samil_source_not_modified": "samil-2027-announcement",
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10516,
+    "events_after": 10519,
+    "replaced_source_events": 0
+  }
+}
