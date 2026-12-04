@@ -1,10 +1,10 @@
 {
-  "checked_at_kst": "2026-12-03T13:46:55+09:00",
-  "snapshot_path": "raw/pqi_current_20261203.json",
-  "snapshot_sha256": "bfea24dfcd6c608fd371b0c5b99d19256c991d5e13dad3484baf981c3d0a28d1",
-  "snapshot_retrieved_at_kst": "2026-12-03T13:46:34+09:00",
-  "current_registrations": 68032,
-  "unique_detail_ids": 68032,
+  "checked_at_kst": "2026-12-04T22:03:34+09:00",
+  "snapshot_path": "raw/pqi_current_20261204.json",
+  "snapshot_sha256": "da080d5dd60956f1a7397b2b91a100a479f691d3c23eedb510f287b5ce1806d6",
+  "snapshot_retrieved_at_kst": "2026-12-04T22:02:54+09:00",
+  "current_registrations": 68349,
+  "unique_detail_ids": 68349,
   "database_identity_mismatches": 0,
   "sample_count": 5,
   "live_samples": [
@@ -14,45 +14,45 @@
       "detail_id": "1",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1",
       "http_status": 200,
-      "response_sha256": "16017479ba490579b5daa5b966ee4ca4627d4290acc8070664bb99b582cbf540",
+      "response_sha256": "c8895012a834f20ea2420f0acfd8643cc5a33213949cfaf17a28a0935904a985",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2017-004538",
-      "name": "멘사게임지도사",
-      "detail_id": "48530",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48530",
+      "registration_number": "2017-004646",
+      "name": "줄넘기주니어",
+      "detail_id": "48063",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48063",
       "http_status": 200,
-      "response_sha256": "34260c3042c1ad06c1bb5bd94d79adbda8c06256f27276d8bea4771337f32140",
+      "response_sha256": "e218608fd818f6372d3145d9eb07af8f66436840461973cc054d7cbc9a89475a",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2021-003621",
-      "name": "소프트웨어교육지도사",
-      "detail_id": "85633",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85633",
+      "registration_number": "2021-003813",
+      "name": "커핑",
+      "detail_id": "85947",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85947",
       "http_status": 200,
-      "response_sha256": "2e7b79e1e1258f7dd88222b41c34f979c6d2db0a6eee72aa9572f613ef87bd1b",
+      "response_sha256": "45b65d5d4a42f9b0c0d0f4f509df5eb74ab8021b0700b70c3e48ec0bfe1846a8",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2024-005352",
-      "name": "디지털튜터",
-      "detail_id": "119089",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119089",
+      "registration_number": "2024-005597",
+      "name": "방과후돌봄지도사",
+      "detail_id": "115777",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115777",
       "http_status": 200,
-      "response_sha256": "cdd11c01a9cf763dc690832245ae8621878abd98f6e43568923d037589e691fc",
+      "response_sha256": "1ea63b66dcf97449597cae22fa9d59227fa01f8d788202215fbce5a9e2c64126",
       "registration_and_name_visible": true
     },
     {
-      "registration_number": "2026-008910",
-      "name": "컬러타로심리상담사",
-      "detail_id": "147429",
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147429",
+      "registration_number": "2026-009227",
+      "name": "ESG활용실천가",
+      "detail_id": "147802",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147802",
       "http_status": 200,
-      "response_sha256": "cd050517b67c1cdb5b9cd378270921e65a93c135cb35b00d523b351afc2464d5",
+      "response_sha256": "8cf86ecabb2ac6ee99c5afcb10757e736202fef9b1c59d8862ce6562f10d8fb8",
       "registration_and_name_visible": true
     }
   ],
-  "output_sha256": "824b49f7822ad1334a4ca08d2875efbc36fa627daad14fe5dd7f875e28eb42ea"
+  "output_sha256": "79457784cfcdde233a8e61d80d7f7e1d5e87734920f005dc16142d901e3fa1c4"
 }

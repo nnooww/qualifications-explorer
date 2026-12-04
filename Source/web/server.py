@@ -309,6 +309,27 @@ CHECKED_NO_DATE_SOURCE_KINDS = frozenset({
     "official_notice", "official_exact_exam", "issuer_schedule_page",
     "issuer_calendar", "preliminary_window",
 })
+# An older notice or a current registration page does not establish that the
+# next schedule is unpublished. These exact qualifications have a checked
+# official notice or exam page explicitly covering the missing future date.
+CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
+    "NT:기사:프레스금형기사",
+    "NT:산업기사:궤도장비정비산업기사",
+    "NT:산업기사:제품디자인산업기사",
+    "NT:산업기사:광학기기산업기사",
+    "QN:T:9537",
+    "NT:기능사:궤도장비정비기능사",
+    "NT:기능사:제품응용모델링기능사",
+    "NT:기능사:신발제조기능사",
+    "NT:산업기사:포장산업기사",
+    "NT:기능사:석공예기능사",
+    "LAW2026:49",
+    "NP:응급구조사",
+    "NP:치과기공사",
+    "NP:소방안전교육사",
+    "NP:호텔경영사",
+    "P:2008-0118",
+})
 PERSONAL_EXAM_SOURCE_KINDS = frozenset({
     "on_demand_exam", "official_course_online_exam", "course_schedule",
     "issuer_course_exam_schedule", "academic_assessment",
@@ -325,14 +346,21 @@ def is_preliminary_window(event: dict | None) -> bool:
 
 def schedule_date_state(status: str, has_next_exam: bool,
                         exact_source: dict,
-                        preliminary_window: bool = False) -> str:
+                        preliminary_window: bool = False,
+                        qualification_id: str | None = None) -> str:
     """Distinguish an unverified date from a checked notice with no fixed date."""
     if has_next_exam and preliminary_window:
         return "preliminary_window"
     if has_next_exam:
         return "dated"
+    if (qualification_id in CONFIRMED_NO_DATE_QUALIFICATIONS
+            and exact_source.get("url") and exact_source.get("note")
+            and exact_source.get("kind") in CHECKED_NO_DATE_SOURCE_KINDS):
+        return "checked_no_date"
+    # An empty Q-Net API response only proves the API has no date. Another
+    # official notice may still exist, so it cannot mean publication is absent.
     if status in {"empty", "partial"}:
-        return "checked_no_date"  # A complete Q-Net API response was validated.
+        return "unverified"
     if status not in {"unsupported", "unavailable"}:
         return "unverified"
     if not (exact_source.get("url") and exact_source.get("note")):
@@ -342,8 +370,6 @@ def schedule_date_state(status: str, has_next_exam: bool,
         return "rolling"
     if kind in PERSONAL_EXAM_SOURCE_KINDS:
         return "individual"
-    if kind in CHECKED_NO_DATE_SOURCE_KINDS:
-        return "checked_no_date"
     # A PQI registration page or an issuer homepage is not a checked exam notice.
     return "unverified"
 
@@ -453,7 +479,7 @@ def apply_schedule_lookup(connection: sqlite3.Connection, item: dict,
         "status": status,
         "date_state": schedule_date_state(
             status, bool(chosen), qualification_source,
-            item["next_exam_is_preliminary_window"],
+            item["next_exam_is_preliminary_window"], item["id"],
         ),
         "checked_at_kst": result.checked_at_kst if result else None,
         "source_url": source.get("url"),
@@ -737,6 +763,14 @@ def quality_issue(event: dict) -> str | None:
 
 def event_dict(row: sqlite3.Row) -> dict:
     item = dict(row)
+    # These two reviewed annual notices list exam dates but explicitly omit
+    # result dates (see audit_aice_2027_announcement.json and
+    # audit_kstqb_2027.json). Other missing fields remain unverified.
+    item["unpublished_date_fields"] = (
+        ["result_date"] if item["source_id"] in {
+            "aice-2027-official-notice", "kstqb-2026-2027-annual",
+        } else []
+    )
     if item["source_id"] == "history-exam-2027-notice":
         raw = json.loads(item["raw_payload_json"])
         if raw.get("registration_weekday_conflict"):

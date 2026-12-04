@@ -46,8 +46,7 @@ class PresentationPublicExamTests(unittest.TestCase):
                                         for source in detail["sources"]))
                     if item["id"] in GED_IDS:
                         self.assertFalse(item["next_exam_start"])
-                        self.assertEqual(item["schedule_lookup"]["date_state"], "checked_no_date")
-                        self.assertEqual(item["schedule_lookup"]["status_label"], "아직 일정 공개 안됨")
+                        self.assertEqual(item["schedule_lookup"]["date_state"], "unverified")
                         self.assertFalse(detail["exam_events"])
                         self.assertTrue(item["schedule_lookup"]["source_url"])
                     else:

@@ -1,21 +1,21 @@
 {
-  "as_of_kst": "2026-12-03T15:53:19+09:00",
+  "as_of_kst": "2026-12-04T22:03:47+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
-  "visible_qualifications": 68854,
+  "visible_qualifications": 69171,
   "visible_certification_exams": 15,
-  "visible_items": 68869,
+  "visible_items": 69186,
   "by_source_scope": {
     "national_non_qnet": {
       "visible": 232,
-      "saved_future_exam": 117,
-      "without_saved_future_exam": 115,
-      "without_future_exam_or_window": 114,
+      "saved_future_exam": 118,
+      "without_saved_future_exam": 114,
+      "without_future_exam_or_window": 113,
       "preliminary_window_only": 1
     },
     "private": {
-      "visible": 68032,
-      "without_saved_future_exam": 67690,
-      "without_future_exam_or_window": 67690,
+      "visible": 68349,
+      "without_saved_future_exam": 68007,
+      "without_future_exam_or_window": 68007,
       "saved_future_exam": 342
     },
     "public_certification": {
@@ -276,13 +276,6 @@
       "name": "건축물에너지평가사",
       "family": "national_professional",
       "managing_body": "한국에너지공단",
-      "preliminary_window_only": false
-    },
-    {
-      "id": "NP:건축사",
-      "name": "건축사",
-      "family": "national_professional",
-      "managing_body": "대한건축사협회",
       "preliminary_window_only": false
     },
     {

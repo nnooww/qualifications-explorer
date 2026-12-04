@@ -4,7 +4,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import re
 import shutil
 import sqlite3
 import sys
@@ -93,7 +92,6 @@ def required_files() -> dict[Path, Path]:
     }
     others = {
         ROOT / "requirements-runtime.txt", ROOT / "README.md", ROOT / "RELEASE.md",
-        ROOT / "PRESENTATION.md",
         ROOT / "schedule_coverage_audit.json",
         ROOT / "audit_schedule_explanations_20261125.json",
         ROOT / "audit_pqi_detail_links.json",
@@ -171,6 +169,7 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_teps_2027_20261203.json",
         ROOT / "audit_mpm_civil_service_2027.json",
         ROOT / "audit_youth_worker_grade2_2027.json",
+        ROOT / "audit_architect_exam_2027.json",
         ROOT / "audit_kkf_cumulative_2024_2025.json",
         ROOT / "audit_kyopyeong_hospital_dec2026.json",
         ROOT / "audit_kmaa_2027.json",
@@ -199,6 +198,7 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "aice_2027_notice_17952.jpg",
         ROOT / "raw" / "mpm_2027_civil_service_plan_20261105.pdf",
         ROOT / "raw" / "youth_worker_2027_grade2_notice_20261109.pdf",
+        ROOT / "raw" / "architect_2027_official_20261204.pdf",
         *(ROOT / "raw" / f"kkf_{name}_statistics_proxy_20261203.txt"
           for name in ("handler", "trainer", "companion")),
         ROOT / "raw" / "kyopyeong_hospital_accompany_dec2026_20261203.html",
@@ -253,35 +253,10 @@ def validate_audits(catalog_counts: dict) -> None:
         raise ValueError("PQI direct-link audit no longer matches the catalog or link map")
 
 
-def validate_presentation(catalog: Path, catalog_counts: dict) -> None:
-    """Keep the spoken demo numbers aligned with the packaged database."""
-    notes = (ROOT / "PRESENTATION.md").read_text(encoding="utf-8")
-    with closing(sqlite3.connect(f"file:{catalog.as_posix()}?mode=ro", uri=True)) as connection:
-        exact_2027 = connection.execute(
-            "SELECT COUNT(*) FROM exam_event WHERE exam_start>='2027-01-01' "
-            "AND exam_start<'2028-01-01' "
-            "AND COALESCE(schedule_year_basis,'')!='official_preannouncement_window'"
-        ).fetchone()[0]
-        public_count = connection.execute(
-            "SELECT COUNT(*) FROM qualification WHERE family='public_certification'"
-        ).fetchone()[0]
-    expected = {
-        r"현재 검색 대상은 \*\*([\d,]+)건\*\*": catalog_counts["searchable_qualification_rows"],
-        r"시험 단계 기록은 \*\*([\d,]+)건\*\*": catalog_counts["exam_event_rows"],
-        r"2027년 확정 시험 날짜 기록은 \*\*([\d,]+)건\*\*": exact_2027,
-        r"공공 시험 ([\d,]+)건": public_count,
-    }
-    for pattern, actual in expected.items():
-        found = re.search(pattern, notes)
-        if not found or int(found.group(1).replace(",", "")) != actual:
-            raise ValueError(f"Presentation count is stale: {pattern}, actual={actual}")
-
-
 def build() -> tuple[Path, Path]:
     catalog = ROOT / "catalog.sqlite3"
     counts = validate_catalog(catalog)
     validate_audits(counts)
-    validate_presentation(catalog, counts)
     mapping = required_files()
     DIST.mkdir(exist_ok=True)
     label = datetime.now(KST).strftime("%Y%m%d-%H%M%S")

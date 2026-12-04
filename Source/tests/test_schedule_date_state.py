@@ -38,18 +38,37 @@ class ScheduleDateStateTests(unittest.TestCase):
         self.assertEqual(item["schedule_lookup"]["source_kind"], "issuer_exam_guide")
         self.assertEqual(item["schedule_lookup"]["date_state"], "unverified")
 
-    def test_exam_guides_and_old_notices_do_not_prove_new_date_is_unpublished(self):
+    def test_source_kind_alone_does_not_prove_new_date_is_unpublished(self):
         source = {"url": "https://example.org/qualification", "note": "공식 안내 확인"}
         for kind in ("issuer_exam_guide", "issuer_course_guide", "issuer_notice",
-                     "issuer_recurring_exam_guide", "issuer_member_school_notice"):
-            with self.subTest(kind=kind):
-                self.assertEqual(server.schedule_date_state(
-                    "unsupported", False, {**source, "kind": kind}), "unverified")
-        for kind in ("official_notice", "official_exact_exam",
+                     "issuer_recurring_exam_guide", "issuer_member_school_notice",
+                     "official_notice", "official_exact_exam",
                      "issuer_schedule_page", "issuer_calendar", "preliminary_window"):
             with self.subTest(kind=kind):
                 self.assertEqual(server.schedule_date_state(
-                    "unsupported", False, {**source, "kind": kind}), "checked_no_date")
+                    "unsupported", False, {**source, "kind": kind}), "unverified")
+
+    def test_only_exact_reviewed_qualification_can_be_unpublished(self):
+        checked = server.QUALIFICATION_SCHEDULE_SOURCES["NP:응급구조사"]
+        self.assertEqual(server.schedule_date_state(
+            "unsupported", False, checked,
+            qualification_id="NP:응급구조사"), "checked_no_date")
+        older_notice = server.QUALIFICATION_SCHEDULE_SOURCES["NP:가맹거래사"]
+        self.assertEqual(server.schedule_date_state(
+            "unsupported", False, older_notice,
+            qualification_id="NP:가맹거래사"), "unverified")
+
+    def test_insufficient_publication_evidence_stays_unverified(self):
+        identifiers = (
+            "P:2008-0280", "P:2020-004060", "P:2008-0506",
+            "PUBLIC:ged-elementary", "PUBLIC:ged-middle", "PUBLIC:ged-high",
+        )
+        for identifier in identifiers:
+            with self.subTest(qualification=identifier):
+                source = server.QUALIFICATION_SCHEDULE_SOURCES[identifier]
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, source,
+                    qualification_id=identifier), "unverified")
 
     def test_computer_qualifications_use_rolling_exam_state(self):
         cases = (("LAW2026:14", "워드프로세서"),
@@ -83,7 +102,7 @@ class ScheduleDateStateTests(unittest.TestCase):
                     server.apply_schedule_lookup(connection, item, None, None)
                     self.assertEqual(item["schedule_lookup"]["date_state"], expected)
 
-    def test_validated_empty_qnet_response_is_checked(self):
+    def test_empty_qnet_response_does_not_prove_no_other_official_notice(self):
         item = {"id": "QN:T:unlisted", "name": "표본",
                 "family": "national_technical", "has_schedule": False}
         result = LookupResult("live", (), "2026-12-01T10:00:00+09:00", None,
@@ -91,7 +110,16 @@ class ScheduleDateStateTests(unittest.TestCase):
         with closing(server.connect()) as connection:
             server.apply_schedule_lookup(connection, item, ("9999", "T"), result)
         self.assertEqual(item["schedule_lookup"]["status"], "empty")
-        self.assertEqual(item["schedule_lookup"]["date_state"], "checked_no_date")
+        self.assertEqual(item["schedule_lookup"]["date_state"], "unverified")
+
+    def test_only_reviewed_annual_tables_mark_result_date_unpublished(self):
+        for source_id in ("aice-2027-official-notice", "kstqb-2026-2027-annual"):
+            with self.subTest(source_id=source_id):
+                event = server.event_dict({"source_id": source_id, "exam_start": "2027-01-30"})
+                self.assertEqual(event["unpublished_date_fields"], ["result_date"])
+        other = server.event_dict({"source_id": "kcg-lifeguard-live-20261125",
+                                   "exam_start": "2027-01-30"})
+        self.assertEqual(other["unpublished_date_fields"], [])
 
 
 if __name__ == "__main__":

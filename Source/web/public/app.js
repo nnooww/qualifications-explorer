@@ -118,13 +118,13 @@ function phaseLabel(phase) {
 }
 
 function dateText(value) {
-  if (!value) return '공식 날짜 확인 필요';
+  if (!value) return '아직 확인 못함';
   const text = String(value).trim();
   if (/^\d{4}-\d{2}-\d{2}$/.test(text)) return text.replaceAll('-', '.');
   return text;
 }
 
-function dateRange(start, end, missing = '공식 날짜 확인 필요') {
+function dateRange(start, end, missing = '아직 확인 못함') {
   if (!start && !end) return missing;
   if (!start) return dateText(end);
   if (!end || start === end) return dateText(start);
@@ -165,8 +165,14 @@ function checkedAtText(value) {
 function publishedNoDateStatus(lookup) {
   if (lookup?.date_state !== 'checked_no_date') return '';
   const label = lookup.status_label || '';
+  if (label === '아직 일정 공개 안됨') return '일정 공개 안됨';
   return lookup.related_qualification_id || /미시행|별도 시험 없음|폐지 예정/.test(label)
     ? label : '';
+}
+
+function missingEventDateLabel(event, field) {
+  return event.unpublished_date_fields?.includes(field)
+    ? '일정 공개 안됨' : '아직 확인 못함';
 }
 
 function scheduleLookupMarkup(qualification) {
@@ -177,8 +183,8 @@ function scheduleLookupMarkup(qualification) {
     stored: ['저장된 일정', '공식 자료에서 가져온 일정입니다.'],
     unavailable: ['공식 API 조회 불가', '지금 공식 일정 API에서 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.'],
     unsupported: ['기관별 공고 확인 필요', '이 자격은 Q-Net 통합 일정 API 제공 범위 밖입니다.'],
-    empty: ['아직 일정 공개 안됨', '공식 일정 API에 현재 등록된 일정이 없습니다. 시험 미시행을 뜻하지 않습니다.'],
-    partial: ['아직 일정 공개 안됨', '공식 일정 API에 일부 정보만 있고 시험 날짜는 아직 공개되지 않았습니다.'],
+    empty: ['아직 확인 못함', '공식 API에는 일정이 없고 다른 공식 공고는 추가 확인이 필요합니다.'],
+    partial: ['아직 확인 못함', '공식 API에 일부 정보만 있어 시험 날짜는 추가 확인이 필요합니다.'],
   };
   const sourceDetails = {
     on_demand_exam: ['개인별 시험 안내', '기관의 공식 안내에서 응시 방식을 확인해 주세요.'],
@@ -205,18 +211,20 @@ function scheduleLookupMarkup(qualification) {
   const specialStatus = publishedNoDateStatus(lookup);
   const title = qualification.next_exam_is_preliminary_window
     ? '사전공고 시험 기간'
-    : specialStatus || (lookup.date_state === 'checked_no_date' ? '아직 일정 공개 안됨'
+    : specialStatus || (lookup.date_state === 'checked_no_date' ? '일정 공개 안됨'
+      : lookup.date_state === 'unverified' ? '아직 확인 못함'
       : lookup.status !== 'live' && lookup.status_label
         ? lookup.status_label.replaceAll('미확인', '확인 필요') : details[0]);
   const rawExplanation = lookup.status === 'stored' && qualification.next_exam_start
     ? '공식 공고에 저장된 일정입니다. 최신 변경은 공식 출처에서 확인해 주세요.'
     : lookup.status !== 'live' && typeof lookup.reason === 'string' && lookup.reason.trim()
       ? lookup.reason : details[1];
-  const explanation = rawExplanation.includes('미확인')
-    ? lookup.date_state === 'checked_no_date'
+  const explanation = lookup.date_state === 'unverified'
+    ? lookup.status === 'empty' || lookup.status === 'partial' ? labels[lookup.status][1]
+      : '다음 시험 날짜를 공식 공고에서 아직 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.'
+    : rawExplanation.includes('미확인')
       ? '확인한 공식 자료에 다음 시험 날짜가 아직 공개되지 않았습니다. 새 공고는 공식 출처에서 확인해 주세요.'
-      : '다음 시험 날짜는 시행기관의 공식 공고에서 확인해 주세요.'
-    : rawExplanation;
+      : rawExplanation;
   const checked = checkedAtText(lookup.checked_at_kst);
   const sourceLabel = lookup.source_label || (lookup.source_kind === 'issuer_home'
     ? '시행기관 홈페이지' : lookup.status === 'unsupported' ? '시행기관 공식 안내' : '공식 일정 API');
@@ -229,7 +237,9 @@ function scheduleLookupMarkup(qualification) {
   const related = lookup.related_qualification_id
     ? `<button type="button" class="related-detail-button" data-related-qualification="${escapeMarkup(lookup.related_qualification_id)}">${escapeHtml(lookup.related_qualification_label || '관련 시험 일정 보기')}</button>` : '';
   const links = [source, registration, issuer, related].filter(Boolean).join(' ');
-  return `<div class="schedule-status ${escapeMarkup(lookup.status)}"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(explanation)}</span>${checked ? `<small>${lookup.status === 'stored' && qualification.qnet_live_lookup_attempted ? 'Q-Net 확인' : '확인'} ${escapeHtml(checked)}</small>` : ''}${links ? `<span class="schedule-status-links">${links}</span>` : ''}</div>`;
+  const checkedLabel = ['empty', 'partial'].includes(lookup.status) ? 'Q-Net API 확인'
+    : lookup.status === 'stored' && qualification.qnet_live_lookup_attempted ? 'Q-Net 확인' : '확인';
+  return `<div class="schedule-status ${escapeMarkup(lookup.status)}"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(explanation)}</span>${checked ? `<small>${checkedLabel} ${escapeHtml(checked)}</small>` : ''}${links ? `<span class="schedule-status-links">${links}</span>` : ''}</div>`;
 }
 
 async function getJson(url, signal) {
@@ -306,31 +316,26 @@ function resultMarkup(item) {
   const nextPhase = hasNextExam && item.next_exam_phase && item.next_exam_phase !== 'unspecified'
     ? `, ${phaseLabel(item.next_exam_phase)}` : '';
   const statusLabel = dateState === 'checked_no_date'
-    ? (publishedNoDateStatus(item.schedule_lookup) || '아직 일정 공개 안됨')
-    : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요');
+    ? (publishedNoDateStatus(item.schedule_lookup) || '일정 공개 안됨')
+    : dateState === 'unverified' ? '아직 확인 못함'
+      : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요');
   const nextDate = hasNextExam
     ? compactCardDateRange(item.next_exam_start, item.next_exam_end)
     : dateState === 'rolling' ? (statusLabel || '지역별 상시검정')
       : dateState === 'individual' ? (statusLabel || '개인별 응시')
-        : dateState === 'checked_no_date' ? statusLabel : '공식 일정 확인 필요';
+        : dateState === 'checked_no_date' ? statusLabel : '아직 확인 못함';
   const noDateNote = preliminaryWindow ? '종목별 정확한 시험일 미공개, 최종 공고 확인'
     : hasNextExam ? ''
     : dateState === 'rolling' ? '공식 접수 화면에서 시험장별 날짜 확인'
     : dateState === 'individual' ? '기관 안내에서 응시 시점 확인'
     : dateState === 'checked_no_date' ? (publishedNoDateStatus(item.schedule_lookup)
       ? '공식 출처에서 시행 방식 확인' : '새 공고는 공식 출처에서 확인')
-    : lookupStatus === 'unavailable' ? '공식 API 조회 불가, 공개 여부 확인 필요'
-    : item.next_exam_requested_grade ? `${requestedGrade}공식 시험 날짜 확인 필요`
-    : statusLabel || (lookupStatus === 'empty' ? '공식 API에 현재 등록된 일정 없음'
-      : lookupStatus === 'partial' ? '공식 API 시험 날짜 미공개'
-        : lookupStatus === 'unsupported' ? (item.schedule_lookup?.source_kind === 'on_demand_exam'
-          ? '개인별 응시 안내' : item.schedule_lookup?.source_kind === 'issuer_exam_guide'
-            ? '과정별 시험 안내' : item.schedule_lookup?.source_kind === 'issuer_course_guide'
-              ? '수강 과정 확인' : item.schedule_lookup?.source_kind === 'academic_assessment'
-                ? '과정별 평가 확인' : item.schedule_lookup?.source_kind === 'course_schedule'
-              ? '수강반별 일정 확인' : item.schedule_lookup?.source_kind === 'preliminary_window'
-                ? '예정 시기만 발표, 확정 날짜 미공개' : '기관별 일정 확인 필요')
-          : item.has_schedule ? '다음 일정은 공식 공고에서 확인' : '공식 시험 날짜 확인 필요');
+    : dateState === 'unverified' ? (lookupStatus === 'empty'
+      ? '공식 API에 일정 없음, 다른 공고 추가 확인 필요'
+      : lookupStatus === 'partial' ? '공식 API의 시험 날짜 추가 확인 필요'
+        : lookupStatus === 'unavailable' ? '공식 API 조회 불가, 공식 공고 확인 필요'
+          : '공식 시험 일정 추가 확인 필요')
+    : '공식 공고 추가 확인 필요';
   const nextExamTitle = hasNextExam && !preliminaryWindow && item.next_exam_title
     ? `<span class="result-date-scope">${escapeHtml(item.next_exam_title)}</span>` : '';
   return `<button type="button" class="result-card" data-id="${escapeMarkup(item.id)}">
@@ -440,15 +445,6 @@ function eventMarkup(event) {
   const civilServicePsa = event.source_id === 'mpm-2027-civil-service-plan'
     && String(event.exam_kind || '').startsWith('공직적격성평가');
   const civilServiceExam = event.source_id === 'mpm-2027-civil-service-plan';
-  const missingDate = publicExam || event.source_id === 'qnet-2027-third-written-practical'
-    || event.source_id === 'kdima-dental-2027-annual'
-    || event.source_id === 'kstqb-2026-2027-annual'
-    || event.source_id === 'aice-2027-official-notice'
-    || event.source_id === 'kyopyeong-hospital-accompany-2026-december'
-    || String(event.source_id || '').startsWith('kkf-')
-    || String(event.source_id || '').startsWith('kcg-lifeguard-live-')
-    || String(event.source_id || '').startsWith('kotsa-air-2026-')
-    ? '아직 일정 공개 안됨' : '공식 날짜 확인 필요';
   const preliminaryWindow = event.schedule_year_basis === 'official_preannouncement_window'
     || (event.source_id === 'qnet-2027-professional-preannouncement'
       && event.phase_raw === '종목별 분산 시행기간');
@@ -461,7 +457,8 @@ function eventMarkup(event) {
   const resultDates = invalidResult ? '원본 날짜 확인 필요' : String(event.source_id || '').startsWith('moel-2027-')
     && event.result_date && event.result_date_end && event.result_date !== event.result_date_end
     ? `1차 ${dateText(event.result_date)}, 2차 ${dateText(event.result_date_end)}`
-    : dateRange(event.result_date, event.result_date_end, missingDate);
+    : dateRange(event.result_date, event.result_date_end,
+      missingEventDateLabel(event, 'result_date'));
   const onlineRegistration = registrationRawText(event.online_registration_raw);
   const inPersonRegistration = registrationRawText(event.in_person_registration_raw);
   const twoInterviewRegistrationWindows = event.source_id === 'moel-2027-other-grades-plan'
@@ -474,8 +471,8 @@ function eventMarkup(event) {
   return `<article class="event-card${review ? ' review' : ''}${past ? ' past' : ''}">
     <div class="event-head"><div><strong>${escapeHtml(title)}</strong><small>${escapeHtml(event.schedule_year || event.exam_start?.slice(0, 4) || '연도 정보 없음')}, ${escapeHtml(event.qualification_name || '')}</small>${past ? '<small class="event-past-label">지난 일정</small>' : eventIsOngoing(event) ? '<small class="event-ongoing-label">진행 중</small>' : ''}</div><span class="tag ${review ? 'review' : publicExam ? 'certification' : 'technical'}">${review ? '확인 필요' : escapeHtml(phase)}</span></div>
     <dl class="event-dates">
-      ${courseWindow && !event.registration_start ? '' : `<div><dt>${civilServicePsa ? 'PSAT 별도 접수' : '원서접수'}</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : twoInterviewRegistrationWindows ? onlineRegistration : dateRange(event.registration_start, event.registration_end, missingDate))}</dd></div>`}
-      <div><dt>${documentReview ? '서류심사' : preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingDate))}</dd></div>
+      ${courseWindow && !event.registration_start ? '' : `<div><dt>${civilServicePsa ? 'PSAT 별도 접수' : '원서접수'}</dt><dd class="${event.registration_start && !invalidRegistration ? '' : 'unknown'}">${escapeHtml(invalidRegistration ? '원본 날짜 확인 필요' : twoInterviewRegistrationWindows ? onlineRegistration : dateRange(event.registration_start, event.registration_end, missingEventDateLabel(event, 'registration_start')))}</dd></div>`}
+      <div><dt>${documentReview ? '서류심사' : preliminaryWindow ? '사전공고 시험 기간' : '시험'}</dt><dd class="${event.exam_start && !invalidExam ? '' : 'unknown'}">${escapeHtml(invalidExam ? '원본 날짜 확인 필요' : dateRange(event.exam_start, event.exam_end, missingEventDateLabel(event, 'exam_start')))}</dd></div>
       ${courseWindow && !event.result_date ? '' : `<div><dt>${publicExam && (!civilServiceExam || civilServicePsa) ? '성적 발표' : '합격 발표'}</dt><dd class="${event.result_date && !invalidResult ? '' : 'unknown'}">${escapeHtml(resultDates)}</dd></div>`}
       ${event.round_label ? `<div><dt>회차, 지역</dt><dd>${escapeHtml(event.round_label)}</dd></div>` : ''}
       ${event.exam_start_time ? `<div><dt>시험 시각</dt><dd>${escapeHtml(event.exam_start_time)}</dd></div>` : ''}
@@ -527,19 +524,19 @@ function detailMarkup(data) {
   const dateScope = q.next_exam_requested_grade ? `요청한 ${q.next_exam_requested_grade}급의` : '이 자격의';
   const noNextTitle = dateState === 'rolling' ? (q.schedule_lookup?.status_label || '상시검정')
     : dateState === 'individual' ? (q.schedule_lookup?.status_label || '개인별 응시')
-      : dateState === 'checked_no_date' ? (publishedNoDateStatus(q.schedule_lookup) || '아직 일정 공개 안됨') : '공식 일정 확인 필요';
+      : dateState === 'checked_no_date' ? (publishedNoDateStatus(q.schedule_lookup) || '일정 공개 안됨') : '아직 확인 못함';
   const noNextExplanation = dateState === 'rolling'
     ? '시험일은 지역과 시험장별로 다릅니다. 공식 접수 화면에서 예약 가능한 날짜를 확인해 주세요.'
     : dateState === 'individual'
       ? '공통 시험일 대신 과정 또는 개인별 응시 시점을 발급기관 안내에서 확인해 주세요.'
       : dateState === 'checked_no_date'
         ? `현재 확인한 공식 자료에 ${dateScope} 다음 확정 시험 날짜가 공개되지 않았습니다. 시험이 열리지 않는다는 뜻은 아닙니다.`
-        : `${dateScope} 다음 시험 날짜는 시행기관의 공식 공고에서 확인해 주세요.`;
+        : `${dateScope} 다음 시험 날짜를 공식 공고에서 아직 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.`;
   const noNextNotice = noNextExam && (!lookup || q.schedule_lookup?.status === 'stored')
     ? `<div class="notice-card"><p><strong>${escapeHtml(noNextTitle)}</strong></p><p>${escapeHtml(noNextExplanation)}</p></div>` : '';
   const eventSection = events.length
     ? `${shown.length ? `<div class="event-list">${shown.map(eventMarkup).join('')}</div>` : ''}${state.showAllEvents || events.length > shown.length ? `<button type="button" class="more-button" data-show-events>${state.showAllEvents ? '주요 일정만 보기' : `전체 일정 ${countFormat.format(events.length)}건 보기`}</button>` : ''}`
-    : lookup || noNextNotice ? '' : '<div class="notice-card"><p>현재 표시할 시험 날짜가 없습니다. 시행기관의 공식 공고도 확인해 주세요.</p></div>';
+    : lookup || noNextNotice ? '' : '<div class="notice-card"><p>아직 확인 못함. 시행기관의 공식 공고를 확인해 주세요.</p></div>';
 
   const sources = Array.isArray(data.sources) ? data.sources : [];
   const sourceList = sources.map(sourceMarkup).filter(Boolean).join('');
