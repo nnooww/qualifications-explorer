@@ -1,0 +1,65 @@
+{
+  "checked_at_kst": "2026-12-04T23:34:28+09:00",
+  "sources": [
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "official_url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
+      "raw_path": "raw/national_professional_results_2026_energy.html",
+      "sha256": "1d938fbf9350dbcf6e6a424c58d8920c4cfe43ac3a1b4fcb548fe23d30493d30"
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "official_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=HEXM",
+      "raw_path": "raw/national_professional_results_2026_kspo.html",
+      "sha256": "c18767a695dd6fb1a5765547eacf8706e57b9f97eac5ae412e142f2feedab217"
+    }
+  ],
+  "events": [
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "phase": "written",
+      "registration_start": "2026-04-20",
+      "registration_end": "2026-04-28",
+      "exam_start": "2026-07-11",
+      "exam_end": "2026-07-11",
+      "result_date": "2026-08-18",
+      "result_time": null
+    },
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "phase": "practical",
+      "registration_start": "2026-08-18",
+      "registration_end": "2026-08-26",
+      "exam_start": "2026-10-24",
+      "exam_end": "2026-10-24",
+      "result_date": "2026-12-11",
+      "result_time": "10:00"
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "phase": "written",
+      "registration_start": "2026-05-07",
+      "registration_end": "2026-05-11",
+      "exam_start": "2026-06-13",
+      "exam_end": "2026-06-13",
+      "result_date": "2026-06-29",
+      "result_time": "16:00"
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "phase": "practical_or_oral",
+      "registration_start": "2026-07-01",
+      "registration_end": "2026-07-06",
+      "exam_start": "2026-07-11",
+      "exam_end": "2026-07-12",
+      "result_date": "2026-12-18",
+      "result_time": "14:00"
+    }
+  ],
+  "kspo_practical_result_date": "2026-07-24",
+  "kspo_final_result_is_after_training": true,
+  "database_writes_this_run": 0,
+  "database_source_events_before_run": 4,
+  "imported_this_run": false,
+  "outcome": null
+}

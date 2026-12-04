@@ -176,6 +176,9 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_ma_music_dec2026_20261204.json",
         ROOT / "audit_ged_2027_unpublished_20261204.json",
         ROOT / "audit_seaman_safety_manager_2026_round3.json",
+        ROOT / "audit_knou_konula_2027.json",
+        ROOT / "audit_energy_kspo_results_2026.json",
+        ROOT / "audit_btf_edujikim_2026_dec12_agent.json",
         ROOT / "audit_kkf_cumulative_2024_2025.json",
         ROOT / "audit_kyopyeong_hospital_dec2026.json",
         ROOT / "audit_kmaa_2027.json",
@@ -212,6 +215,15 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "seaman_gangneung_2026_dec_31_32_changed.pdf",
         ROOT / "raw" / "seaman_safety_manager_2026_round3_notice.pdf",
         ROOT / "raw" / "seaman_safety_manager_2026_round3_notice.html",
+        ROOT / "raw" / "knou_konula_2027.html",
+        ROOT / "raw" / "knou_konula_2027_calendar.pdf",
+        ROOT / "raw" / "national_professional_results_2026_energy.html",
+        ROOT / "raw" / "national_professional_results_2026_kspo.html",
+        ROOT / "raw" / "btf_issuer_home_20261204_agent.html",
+        ROOT / "raw" / "btf_edujikim_summary_20261204_agent.html",
+        ROOT / "raw" / "btf_edujikim_schedule_20261204_agent.html",
+        *(ROOT / "raw" / f"btf_edujikim_course_search_12th_page{page}_20261204_agent.html"
+          for page in range(1, 5)),
         *(ROOT / "raw" / "nonit_public_gap_batch1_20261204" / name
           for name in (
               "ged_incheon_notices.html",

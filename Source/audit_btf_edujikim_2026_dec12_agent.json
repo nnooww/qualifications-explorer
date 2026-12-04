@@ -1,0 +1,83 @@
+{
+  "checked_at_kst": "2026-12-04T23:33:36+09:00",
+  "status": "imported",
+  "issuer": "비티에프푸른나무재단",
+  "issuer_link_url": "https://www.btf.or.kr/",
+  "registration_url": "https://www.edujikim.com/license/summary.asp",
+  "schedule_url": "https://www.edujikim.com/license/schedule.asp",
+  "snapshots": [
+    {
+      "path": "raw/btf_issuer_home_20261204_agent.html",
+      "sha256": "1a32c912a2d163d2cad4d2a79888d5ef226c89535bfd0cd6c2da302de84090d4"
+    },
+    {
+      "path": "raw/btf_edujikim_summary_20261204_agent.html",
+      "sha256": "d099baf66ee745ed58e0386c0c5ab406e3cfb3454d449aafeedd89d6f9c035d3"
+    },
+    {
+      "path": "raw/btf_edujikim_schedule_20261204_agent.html",
+      "sha256": "ed25627e5acca3ac0739802dccec5798629d80499041e4492bbbd536ebc7c283"
+    },
+    {
+      "path": "raw/btf_edujikim_course_search_12th_page1_20261204_agent.html",
+      "sha256": "a0896d17cb7559d30f9bb1550fbbc54a0c66730b15cb5dcce77883fb4e81d953"
+    },
+    {
+      "path": "raw/btf_edujikim_course_search_12th_page2_20261204_agent.html",
+      "sha256": "44d4d10f16cf703322077e4691e8b236ab753e18e74c40bf48501c591236383d"
+    },
+    {
+      "path": "raw/btf_edujikim_course_search_12th_page3_20261204_agent.html",
+      "sha256": "f94826c57eb3016e00fd8d7ab1a285af1651afb5a767118faf5420e636b4e5e5"
+    },
+    {
+      "path": "raw/btf_edujikim_course_search_12th_page4_20261204_agent.html",
+      "sha256": "db8b033da84a7e924904e2afd75bfc1cd60f50688b323fe4365a313724b5f121"
+    }
+  ],
+  "round": "2026년 12기",
+  "online_evaluation_start": "2026-12-15",
+  "online_evaluation_end": "2026-12-31",
+  "events": [
+    {
+      "qualification_id": "P:2010-0266",
+      "qualification_name": "학교폭력상담사",
+      "grade": "3급",
+      "official_course_group_id": "1169",
+      "official_course_search_url": "https://www.edujikim.com/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12%EA%B8%B0&txtCurPage=1",
+      "exam_start": "2026-12-15",
+      "exam_end": "2026-12-31"
+    },
+    {
+      "qualification_id": "P:2010-0265",
+      "qualification_name": "학교폭력예방교육사",
+      "grade": "1급",
+      "official_course_group_id": "1167",
+      "official_course_search_url": "https://www.edujikim.com/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12%EA%B8%B0&txtCurPage=1",
+      "exam_start": "2026-12-15",
+      "exam_end": "2026-12-31"
+    },
+    {
+      "qualification_id": "P:2010-0265",
+      "qualification_name": "학교폭력예방교육사",
+      "grade": "3급",
+      "official_course_group_id": "1166",
+      "official_course_search_url": "https://www.edujikim.com/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12%EA%B8%B0&txtCurPage=1",
+      "exam_start": "2026-12-15",
+      "exam_end": "2026-12-31"
+    }
+  ],
+  "excluded_registration_without_schedule_scope": "2017-001784",
+  "annual_table_only_without_open_2026_round12_course": [
+    "P:2012-0918",
+    "P:2012-1215",
+    "P:2015-004490",
+    "P:2015-003279"
+  ],
+  "limits": [
+    "The issuer labels 12/15-12/31 an online evaluation window, not one fixed exam day.",
+    "Course application 12/1-12/15 and study 12/1-12/31 are not exam or exam-registration dates.",
+    "Only grades in the current 2026 round-12 course search are imported.",
+    "The 2027 first round is not published on this 2026 annual schedule."
+  ]
+}

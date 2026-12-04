@@ -22,10 +22,13 @@ from build_exam_events import INSERT_EVENT, empty_event, upsert_source
 
 ROOT = Path(__file__).resolve().parent
 HTML = ROOT / "raw" / "knou_konula_2027.html"
+CALENDAR_PDF = ROOT / "raw" / "knou_konula_2027_calendar.pdf"
 AUDIT = ROOT / "audit_knou_konula_2027.json"
 SOURCE_ID = "knou-konula-2027-plan"
 SOURCE_URL = "https://biz.knou.ac.kr/bbs/prime/2075/823295/artclView.do"
 EXPECTED_SHA256 = "eab2ea920eb88346a7101422b7014a21ee460d84d53faaf6e4a36500dab93f4d"
+CALENDAR_PDF_URL = "https://prime.knou.ac.kr/bbs/prime/2075/283842/download.do"
+EXPECTED_CALENDAR_PDF_SHA256 = "d2f2afa805542c49f02d9d641f91da658999189dcc537fca865563dd03ae8cfd"
 ISSUER = "(사)한국국공립대학평생교육원협의회"
 QUALIFICATIONS = {
     "P:2012-0271": ("영어독서지도사", "2012-0271"),
@@ -203,19 +206,31 @@ def main() -> None:
         events = build_events(rows, identities)
         if args.do_import:
             import_events(connection, events)
+        stored_events = connection.execute(
+            "SELECT COUNT(*) FROM exam_event WHERE source_id=?", (SOURCE_ID,)
+        ).fetchone()[0]
     args.audit_output.write_text(json.dumps({
         "source_url": SOURCE_URL,
         "source_sha256": EXPECTED_SHA256,
+        "calendar_pdf_url": CALENDAR_PDF_URL,
+        "calendar_pdf_path": str(CALENDAR_PDF.relative_to(ROOT)).replace("\\", "/"),
+        "calendar_pdf_sha256": EXPECTED_CALENDAR_PDF_SHA256,
+        "calendar_scope": "협의회 공통 시험일 4회는 회원교 신청이 전제이며, 아래 8건은 방송대 프라임칼리지가 종목별로 명시한 시행 예정 회차만 연결했습니다.",
         "source_modified_at": "2026-11-24",
         "tentative": True,
+        "database_event_count_after_run": stored_events,
+        "database_writes_this_run": len(events) if args.do_import else 0,
         "qualifications": list(identities),
         "events": [{key: event[key] for key in (
             "qualification_id", "exam_title", "registration_start",
             "registration_end", "exam_start", "result_date",
         )} for event in events],
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"imported": args.do_import, "qualifications": len(identities),
-                      "events": len(events), "tentative": True}))
+    print(json.dumps({"imported_this_run": args.do_import,
+                      "database_event_count_after_run": stored_events,
+                      "database_writes_this_run": len(events) if args.do_import else 0,
+                      "qualifications": len(identities), "events": len(events),
+                      "tentative": True}))
 
 
 if __name__ == "__main__":

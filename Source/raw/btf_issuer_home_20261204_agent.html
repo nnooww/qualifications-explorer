@@ -1,0 +1,2307 @@
+
+<!DOCTYPE>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+<!--meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, target-densitydpi=medium-dpi"/-->
+<meta name="format-detection" content="telephone=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+<meta name="author" content="LCDNS">
+<meta name="subject" content="">
+<meta name="keywords" content="BTF 푸른나무재단">
+<meta name="description" content="비폭력 세상을 만드는 푸른나무. 학교폭력 도움이 필요할 때, 1588-9128(구원의팔)">
+<meta name="classification" content="청소년폭력예방재단 Website">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BTF 푸른나무재단 (청소년폭력예방재단)">
+<meta property="og:description" content="비폭력 세상을 만드는 푸른나무. 학교폭력 도움이 필요할 때, 1588-9128(구원의팔)">
+<meta property="og:image" content="/og.jpg">
+<meta property="og:url" content="https://btf.or.kr/">
+<meta name="robots" content="all" />
+<title>BTF 푸른나무재단 (청소년폭력예방재단)</title>
+<!-- Google tag (gtag.js) --> 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QHW4WKHZCS"></script> 
+<script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-QHW4WKHZCS'); </script>  
+<!--네이버 연관채널 microdata-->
+<span itemscope="" itemtype="http://schema.org/Organization">
+ <link itemprop="url" href="http://www.jikim.net/">
+ <a itemprop="sameAs" href="https://www.facebook.com/jikimnet"></a>
+ <a itemprop="sameAs" href="https://blog.naver.com/bakbht"></a>
+ <a itemprop="sameAs" href="https://www.instagram.com/jikim0098/"></a>
+ <a itemprop="sameAs" href="https://twitter.com/jikimnet"></a>
+ <a itemprop="sameAs" href="https://www.youtube.com/channel/UCB13wAvuC6yFpRt5BE9aQNg"></a>
+</span>
+<link href="/css/master.css?ver=1202" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="/js/jquery.min.js"></script>
+<script type="text/javascript" src="/js/jquery.flexisel.js"></script>
+<script type="text/javascript" src="/js/jquery.easing.1.3.js?ver=20261204232255"></script>
+<script type="text/javascript" src="/js/function.js?ver=20261204232255"></script>
+<script type="text/javascript" src="/js/calendar_fix.js"></script>
+<script type="text/javascript" src="/js/imagesloaded.pkgd.js"></script>
+
+<script src="/js/slick/slick.js"></script>
+<link href="/js/slick/slick.css" rel="stylesheet" type="text/css" />
+
+<script type="text/javascript">
+function goBoard()
+{
+	var obj = document.actForm;
+	obj.action = "/board/board_bagic/"+arguments[0];
+
+	if(arguments[0].indexOf("/")>-1)
+		obj.action = arguments[0];
+
+	for(var i=1; i<arguments.length; i++)
+		obj[arguments[i++]].value = arguments[i];
+
+	obj.submit();
+}
+</script>
+
+<script src="/js/bootstrap.min.js"></script> 
+<!-- <script src="/js/bootstrap-theme.min.js"></script>  -->
+<link href="/js/bootstrap.min.css" rel="stylesheet">
+
+<!-- 메인비주얼 롤링 슬라이드 -->
+<script type="text/javascript">
+var vInterval = "";
+var vDuration = 8000;									//메인비쥬얼 롤링 인터벌
+
+$(document).ready(function() {
+	
+
+	motionReset();
+	motionPlay(0);
+	vInterval = setInterval("mainVisual()", vDuration);	//메인비쥬얼 인터벌
+	var isVPause = false;									//메인비쥬얼 정지상태 체크
+	var rollTime = 700;										//메인비쥬얼롤링 시간
+	
+	vMaxNum = jQuery(".mainVisualDiv").find(".bt").size()-1;
+	vCurNum = 0;
+
+	jQuery(".mainVisualDiv").find(".bt").each(function(q){
+		jQuery(this).hover(function(){
+			clearInterval(vInterval);
+		}, function(){
+			clearInterval(vInterval);
+			if(!isVPause) vInterval = setInterval("mainVisual()", vDuration);
+		}).click(function(){
+			if(vCurNum != q) {
+				jQuery(".visualMotion>div").css("display", "none");
+				motionReset();
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).removeClass("on");
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_on.png", "_off.png"));
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"-100%"}, rollTime, "easeOutCubic");
+				
+
+				vCurNum = q;
+
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).addClass("on");
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_off.png", "_on.png"));
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"100%"}, 0, "easeOutCubic");
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"0%"}, rollTime, "easeOutCubic", function(){
+					motionPlay(vCurNum);
+					if(vCurNum == 0) {
+						//firstMotion();
+					}
+				});
+			}
+		}).focus(function(){
+			if(vCurNum != q) {
+				clearInterval(vInterval);
+				
+				jQuery(".visualMotion>div").css("display", "none");
+				motionReset();
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).removeClass("on");
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_on.png", "_off.png"));
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"-100%"}, rollTime, "easeOutCubic");
+
+				vCurNum = q;
+				
+				clearInterval(vInterval);
+				if(!isVPause) vInterval = setInterval("mainVisual()", vDuration);
+
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).addClass("on");
+				jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_off.png", "_on.png"));
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"100%"}, 0, "easeOutCubic");
+				jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"0%"}, rollTime, "easeOutCubic", function(){
+					motionPlay(vCurNum);
+					if(vCurNum == 0) {
+						firstMotion();
+					}
+				});
+			}
+		})
+	})
+	
+	//메인비쥬얼 정지,재생 버튼
+	jQuery(".playBt").hover(function(){
+		clearInterval(vInterval);
+	}, function(){
+		clearInterval(vInterval);
+		if(!isVPause) vInterval = setInterval("mainVisual()", vDuration);
+	}).click(function(){
+		if(jQuery(this).find("img").attr("src").indexOf("_play") > 0) {
+			jQuery(this).find("img").attr("src", jQuery(this).find("img").attr("src").replace("_play.png", "_stop.png"));
+			isVPause = false;
+		} else {
+			jQuery(this).find("img").attr("src", jQuery(this).find("img").attr("src").replace("_stop.png", "_play.png"));
+			isVPause = true;
+		}
+	})
+
+})
+
+
+var vMaxNum;	//메인 비쥬얼 최대개수
+var vCurNum;	//현재 비쥬얼 넘버
+
+var bMaxNum;	//배너 최대개수
+var bCurNum;	//현재 배너 넘버
+
+var dir1 = "-100%";
+var dir2 = "100%";
+
+function mainVisual()
+{
+	if(vMaxNum > 0) {
+		jQuery(".visualMotion>div").css("display", "none");
+		motionReset();
+		jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).removeClass("on");
+		jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_on.png", "_off.png"));
+		jQuery(".visualDiv").eq(vCurNum).stop().animate({left:dir1}, 500, "easeOutCubic");
+
+		if(dir1=="-100%")
+		{
+			vCurNum++;
+			if(vCurNum > vMaxNum) vCurNum = 0;
+		}else
+		{
+			vCurNum--;
+			if(vCurNum < 0) vCurNum = vMaxNum;
+		}
+		
+		jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).addClass("on");
+		jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src", jQuery(".mainVisualDiv").find(".bt").eq(vCurNum).find("img").attr("src").replace("_off.png", "_on.png"));
+		jQuery(".visualDiv").eq(vCurNum).stop().animate({left:dir2}, 0, "easeOutCubic");
+		jQuery(".visualDiv").eq(vCurNum).stop().animate({left:"0%"}, 500, "easeOutCubic", function(){
+			motionPlay(vCurNum);
+			if(vCurNum == 0) {
+				//firstMotion();
+			}
+		});
+	}
+}
+
+
+function motionPlay(num)
+{
+	jQuery(".btnZone").eq(num).find("li").each(function(q){
+		if(num == 0) {
+			jQuery(".btnZone").eq(num).find("li").eq(q).stop().delay(q*100+(200)).animate({opacity:1, top:262}, 400, "easeOutCubic");
+		} else if(num == 1) {
+			jQuery(".btnZone").eq(num).find("li").eq(q).stop().delay(q*100+(200)).animate({opacity:1, top:262}, 400, "easeOutCubic");
+		} else {
+			jQuery(".btnZone").eq(num).find("li").eq(q).stop().delay(q*100+(200)).animate({opacity:1, top:262}, 400, "easeOutCubic");
+		}
+	})
+}
+
+function motionReset()
+{
+	jQuery(".visual").siblings(".visualCon").find(".btnZone").find("li").animate({opacity:0, top:262}, 0);
+}
+
+function chDirection(n)
+{
+	if(n == -1)
+	{
+		dir1 = "-100%";
+		dir2 = "100%";
+	}else
+	{
+		dir1 = "100%";
+		dir2 = "-100%";
+	}
+	clearInterval(vInterval);
+	mainVisual();
+	vInterval = setInterval("mainVisual()", vDuration);
+}
+</script>
+
+<!-- ... -->
+<script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jQuery.dotdotdot/1.7.2/jquery.dotdotdot.min.js"></script>
+<script type="text/javascript">
+$(document).ready(function() {
+	$(".mcon_notice .board_list ul li a, .bd_title, .bd_txt").dotdotdot({
+		/*	The text to add as ellipsis. */
+		ellipsis	: '...',
+ 
+		/*	How to cut off the text/html: 'word'/'letter'/'children' */
+		wrap		: 'letter',
+
+ 
+		/*	Wrap-option fallback to 'letter' for long words */
+		fallbackToLetter: 'letter',
+ 
+		/*	jQuery-selector for the element to keep and put after the ellipsis. */
+		after		: null,
+ 
+		/*	Whether to update the ellipsis: true/'window' */
+		watch		: true,
+	
+		/*	Optionally set a max-height, if null, the height will be measured. */
+		height		: null,
+ 
+		/*	Deviation for the height-option. */
+		tolerance	: 0
+
+	});
+});
+</script>
+
+<script type="text/javascript">
+$(document).ready(function(){
+	$(".form_select select").change(function(){
+		$(".form_select label").text($(this).find(":selected").text());
+	}).change();
+	
+	$(".form_select2 select").change(function(){
+		$(".form_select2 label").text($(this).find(":selected").text());
+	}).change();
+	
+	$(".f_menu_select select").change(function(){
+		$(".f_menu_select label").text($(this).find(":selected").text());
+	}).change();
+	
+	$(".f_menu_select2 select").change(function(){
+		$(".f_menu_select2 label").text($(this).find(":selected").text());
+	}).change();
+	
+
+	$(".visual").each(function(){
+		var d = new Date();
+		$(this).css("background-image", $(this).css("background-image").replace(".png", ".png?ver="+d.getTime()));
+	});	
+	
+});
+</script>
+
+<script>
+	$(document).ready(function() {
+		$(document).bind("contextmenu", function(e){
+			alert("저작권보호 및 무단도용방지를 위하여 마우스 오른쪽버튼을 이용할 수 없습니다!");
+			return false;
+		});
+	 
+		$('.con_img').bind("contextmenu",function(e){ 
+			alert("저작권보호 및 무단도용방지를 위하여 마우스 오른쪽버튼을 이용할 수 없습니다!"); 
+			return false; 
+		}); 
+	 
+		$('.con_img').bind("selectstart",function(e){ 
+			alert("저작권보호 및 무단도용방지를 위하여 마우스 오른쪽버튼을 이용할 수 없습니다!"); 
+			return false;  
+		}); 
+	}); 
+	 
+	document.oncontextmenu=function(){return false;} // 우클릭 방지
+	document.onselectstart=function(){return false;} // 드래그 방지
+	document.ondragstart=function(){return false;} // 선택 방지
+//	document.onmousedown=function(){return false;}
+</script>
+
+
+
+
+<!-- 배너슬라이드 -->
+<!--script type="text/javascript">
+var banDir = -1;
+var banTerm = 20;
+var banGap = 1;
+var banTick;
+
+$(document).ready(function(){
+	$("#idBanner").css("transition", "");
+
+	$("#idBanner").prepend($(".banner_set").clone());
+
+	$(".banner_set:first").css({
+		"left" : 0
+	});
+
+	$(".banner_set:last").css({
+		"left" : $(".banner_set:first").width()
+	});
+
+	$(".banner_bt_set .prev").bind("mouseover", function(){
+		banDir = -1;
+	});
+	$(".banner_bt_set .next").bind("mouseover", function(){
+		banDir = 1;
+	});
+	$("#idBanner").hover(function(){
+		clearTimeout(banTick);
+	}, function(){
+		moveBanner()
+	});
+
+
+	moveBanner();
+});
+var dbg = true;
+function moveBanner()
+{
+	clearTimeout(banTick);
+
+	var ban1 = $(".banner_set:first");
+	var ban2 = $(".banner_set:last");
+
+	ban1.css("left", parseInt(ban1.css("left"))+(banGap*banDir));
+	ban2.css("left", parseInt(ban1.css("left"))+ban1.width()+(banGap*banDir));
+
+	if(parseInt(ban2.css("left")) < 1 && banDir<0)
+	{
+		ban1.css("left", ban2.css("left"));
+		ban2.css("left", parseInt(ban1.css("left"))+ban1.width());
+	}else if(parseInt(ban1.css("left")) > -1 && banDir>0)
+	{
+		ban2.css("left", parseInt(ban1.css("left")));
+		ban1.css("left", parseInt(ban2.css("left"))-ban2.width());
+	}
+
+	banTick = setTimeout("moveBanner()", banTerm);
+	
+}
+</script-->
+
+
+
+
+</head>
+
+<body>
+<!-- 개발팀에서 사용하는 부분 -->
+<form name="actForm">
+	<input type="hidden" name="act" value="">
+	<input type="hidden" name="bd_num" value="">
+	<input type="hidden" name="scrID" value="">
+	<input type="hidden" name="pageNum" value="">
+	<input type="hidden" name="subNum" value="">
+</form>
+<!-- * -->
+
+
+<div id="inner_wrap">
+<!-- 사이드 퀵메뉴 -->
+<script src="/js/scroll_oldie.js"></script>
+<!-- 라이트 퀵메뉴 -->
+<div id="qmenu">
+    <aside id="stv">
+        <div id="stv_list">
+            <ul>
+				<li><a href="/board/board_counsel/board_list.asp?scrID=0000000166"><img src="/images/common/qmenu_04.png" alt="온라인 상담" /></a></li>
+                <li><a href="https://mrmweb.hsit.co.kr/v2/default.aspx?Server=8A0qKbUTSxXKiaFQCm7xBw==&action=join" target="_blank"><img src="/images/common/qmenu_01.png" alt="정기기부" /></a></li>
+                <li><a href="https://mrmweb.hsit.co.kr/v2/default.aspx?Server=8A0qKbUTSxXKiaFQCm7xBw==&action=once2" target="_blank"><img src="/images/common/qmenu_02.png" alt="일시기부" /></a></li>
+				<li><a href="https://mrmweb.hsit.co.kr/v2/default.aspx?Server=8A0qKbUTSxXKiaFQCm7xBw==&action=info" target="_blank"><img src="/images/common/qmenu_05.png" alt="기부자로그인" /></a></li>
+                <li><a href="https://www.bepuco.or.kr/" target="_blank"><img src="/images/common/qmenu_03.png" alt="푸른코끼리" /></a></li>
+            </ul>
+        </div>
+    </aside>        
+</div>
+
+
+<!-- 라이트 햄버거메뉴 -->       
+<nav id="menu" style="display:none;">
+    <div class="cate_content">
+        <div class="cate_all">
+            <ul class="nav_list">
+                <li class="nav_depth1 lcd_category" id="lcd_category1"><span>BTF 푸른나무재단</span></li>
+					<li class="nav_depth2 lcd_category1 depth2_first" style="display:none;" link="/company/com01.asp?scrID=0000000098&pageNum=1&subNum=1&ssubNum=1"><span>재단소개</span></li>
+                    <li class="nav_depth2 lcd_category1" style="display:none;" link="/company/com02_01.asp?scrID=0000000099&pageNum=1&subNum=2&ssubNum=1"><span>인사말</span></li>
+                    <li class="nav_depth2 lcd_category1" style="display:none;" link="/company/com03_03.asp?scrID=0000000100&pageNum=1&subNum=3&ssubNum=1"><span>연혁</span></li>
+                    <li class="nav_depth2 lcd_category1" style="display:none;" link="/company/com04.asp?scrID=0000000101&pageNum=1&subNum=4&ssubNum=1"><span>CI</span></li>
+                    <li class="nav_depth2 lcd_category1" style="display:none;" link="/company/com05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1"><span>조직현황</span></li>
+                    <li class="nav_depth2 lcd_category1" style="display:none;" link="/company/com06.asp?scrID=0000000103&pageNum=1&subNum=6&ssubNum=1"><span>홍보대사</span></li>
+                    <li class="nav_depth2 lcd_category1 depth2_last" style="display:none;" link="/company/com07.asp?scrID=0000000104&pageNum=1&subNum=7&ssubNum=1"><span>찾아오시는길</span></li>
+					<!--li class="nav_depth2 lcd_category1" style="display:none;" ><span>인사말</span></li>
+						<li class="nav_depth3 lcd_category1" style="display:none;" link="/company/com02_02.asp?scrID=0000000124&pageNum=1&subNum=2&ssubNum=1">설립자인사말</li>
+						<li class="nav_depth3 lcd_category1 depth3_last" style="display:none;" link="/company/com02_01.asp?scrID=0000000125&pageNum=1&subNum=2&ssubNum=2">이사장인사말</li--> 
+                
+                <li class="nav_depth1 lcd_category" id="lcd_category2" ><span>재단소식</span></li>
+					<li class="nav_depth2 lcd_category2 depth2_last" style="display:none;" link="/board/board_bagic/board_list.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1">공지사항</li>
+					<li class="nav_depth2 lcd_category2" style="display:none;" link="/board/board_photo_new/board_list.asp?scrID=0000000207&pageNum=2&subNum=2&ssubNum=1">언론보도</li>
+                    <!-- <li class="nav_depth2 lcd_category2" style="display:none;" link="">기관방문</li> -->
+                    <li class="nav_depth2 lcd_category2 depth2_last" style="display:none;" link="/board/board_recruit/board_list.asp?scrID=0000000154&pageNum=2&subNum=3&ssubNum=1">채용안내</li>
+                
+                <li class="nav_depth1 lcd_category" id="lcd_category3" ><span>사업소개</span></li>
+					<li class="nav_depth2 lcd_category3 depth2_first" style="display:none;" link="/business/bus01_01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" >상담치유</li> 
+					<li class="nav_depth2 lcd_category3" style="display:none;" link="/business/bus02.asp?scrID=0000000109&pageNum=3&subNum=2&ssubNum=1" >예방교육</li>
+					<li class="nav_depth2 lcd_category3" style="display:none;" link="/business/bus03.asp?scrID=0000000110&pageNum=3&subNum=3&ssubNum=1" >사회변화</li>
+					<!-- <li class="nav_depth2 lcd_category3 depth2_last" style="display:none;" link="">대현장학사업</li> -->
+                
+                <li class="nav_depth1 lcd_category" id="lcd_category4" ><span>기부하기</span></li>
+					<li class="nav_depth2 lcd_category4 depth2_first" style="display:none;" link="/support/sub05.asp?scrID=0000000113&pageNum=4&subNum=1&ssubNum=1">정기·일시기부</li>
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/board/board_heritage/board_list.asp?scrID=0000000212&pageNum=4&subNum=2&ssubNum=1">유산기부</li>
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/board/board_land/board_form.asp?scrID=0000000213&pageNum=4&subNum=3&ssubNum=1">부동산기부</li>
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/board/board_coin/board_form.asp?scrID=0000000214&pageNum=4&subNum=4&ssubNum=1">가상자산기부</li>
+					<!--li class="nav_depth2 lcd_category4" style="display:none;" link="">일시후원</li-->
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/board/board_online_blue/board_form.asp?scrID=0000000202&pageNum=4&subNum=5&ssubNum=1">고액기부</li>
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/support/sub03.asp?scrID=0000000144&pageNum=4&subNum=6&ssubNum=1">재능·물품기부</li>
+					<li class="nav_depth2 lcd_category4" style="display:none;" link="/board/board_banner/board_list.asp?scrID=0000000148&pageNum=4&subNum=7&ssubNum=2">기업기부</li>
+					<li class="nav_depth2 lcd_category4 depth2_last" style="display:none;" link="/board/board_honor/board_list.asp?scrID=0000000203&pageNum=4&subNum=8&ssubNum=1">명예의 전당</li>
+                
+                <li class="nav_depth1 lcd_category" id="lcd_category5" ><span>캠페인</span></li>
+ 					<li class="nav_depth2 lcd_category5 depth2_first" style="display:none;" link="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1">비폭력 지지 서명</li>
+ 					<li class="nav_depth2 lcd_category5 depth2_first" style="display:none;" link="/btf_star/btf_star.asp?scrID=0000000201&pageNum=5&subNum=2&ssubNum=1">비 더 블루스타</li>
+					<li class="nav_depth2 lcd_category5" style="display:none;" link="/campaign/camp02.asp?scrID=0000000205&pageNum=5&subNum=3&ssubNum=1">비긴어게인</li>
+					<li class="nav_depth2 lcd_category5" style="display:none;" link="/campaign/camp03.asp?scrID=0000000209&pageNum=5&subNum=4&ssubNum=1">학교폭력제로@광운</li>
+					<li class="nav_depth2 lcd_category5" style="display:none;" link="/board/board_photo_campaign1/board_list.asp?scrID=0000000117&pageNum=5&subNum=5&ssubNum=1">소셜 펀딩</li>
+					<li class="nav_depth2 lcd_category5 depth2_last" style="display:none;" link="/board/board_photo_campaign2/board_list.asp?scrID=0000000118&pageNum=5&subNum=6&ssubNum=1">펀딩 후기</li>
+                
+                <li class="nav_depth1 lcd_category" id="lcd_category6" ><span>자료실</span></li>
+					<li class="nav_depth2 lcd_category6 depth2_first" style="display:none;" link="/board/board_photo/board_list.asp?scrID=0000000119&pageNum=6&subNum=1&ssubNum=1">뉴스레터</li>
+					<li class="nav_depth2 lcd_category6" style="display:none;" link="/board/board_bagic/board_list.asp?scrID=0000000206&pageNum=6&subNum=2&ssubNum=1">언론동향</li>
+					<li class="nav_depth2 lcd_category6" style="display:none;" link="/board/board_report/board_list.asp?scrID=0000000120&pageNum=6&subNum=3&ssubNum=1">연차보고서</li>
+					<li class="nav_depth2 lcd_category6 depth2_last" style="display:none;" link="/board/board_pdf/board_list.asp?scrID=0000000160&pageNum=6&subNum=4&ssubNum=1">투명경영</li>
+                    <!--li class="nav_depth2 lcd_category6" style="display:none;" link="">연구자료</li>
+                    <li class="nav_depth2 lcd_category6 depth2_last" style="display:none;" link="">발간물</li-->
+                    
+                <li class="nav_depth1 lcd_category" id="lcd_category7" ><span>SNS</span></li>
+					<li class="nav_depth2 lcd_category7 depth2_first" style="display:none;" link="https://blog.naver.com/bakbht" target="_blank">블로그</li>
+					<li class="nav_depth2 lcd_category7" style="display:none;" link="http://happylog.naver.com/jikim.do" target="_blank">해피빈</li>
+                    <li class="nav_depth2 lcd_category7" style="display:none;" link="https://pf.kakao.com/_xexeFxeV" target="_blank">카카오</li>
+                    <li class="nav_depth2 lcd_category7" style="display:none;" link="https://www.facebook.com/btf.bluetree" target="_blank">페이스북</li>
+                    <li class="nav_depth2 lcd_category7" style="display:none;" link="https://twitter.com/btf_bluetree " target="_blank">트위터</li>
+					<li class="nav_depth2 lcd_category7 depth2_last" style="display:none;" link="https://www.instagram.com/btf_bluetree/" target="_blank">인스타그램</li>
+            </ul>
+        </div>
+    </div>  
+</nav>
+
+<!--wrap_header S-->
+<header id="wrap_header">
+	<!-- PC header -->
+	<div class="header">
+    	<div class="snb_bg" style="display:none;"></div>
+    	<div class="header_logo">
+        	<div class="h_wrap">            	
+            	<div class="h_left">청소년이 희망을 꿈꾸는 행복하고 평화로운 세상 만들기</div>
+                <div class="h_left2">전국학교폭력상담전화 1588-9128 / ARS후원 060-700-1479</div>
+                <h1 class="logo02"><a href="/index.asp"><img src="/images/common/logo_new.svg" /></a></h1>
+                <ul class="hnb">
+                    <li><a href="https://blog.naver.com/bakbht" target="_blank" class="hnb01">블로그</a></li>
+                    <li><a href="http://happylog.naver.com/jikim.do" target="_blank" class="hnb02">해피빈</a></li>
+                    <li><a href="https://pf.kakao.com/_xexeFxeV" target="_blank" class="hnb03">카카오</a></li>
+                    <li><a href="https://www.facebook.com/btf.bluetree" target="_blank" class="hnb04">페이스북</a></li>
+                    <li><a href="https://twitter.com/btf_bluetree" target="_blank" class="hnb05">트위터</a></li>
+                    <li><a href="https://www.instagram.com/btf_bluetree/" target="_blank" class="hnb06">인스타그램</a></li>
+                    <li><a href="https://www.youtube.com/channel/UCB13wAvuC6yFpRt5BE9aQNg?view_as=subscriber" target="_blank" class="hnb07">유튜브</a></li>
+					<li><a href="http://www.linkedin.com/company/bluetreefoundation" target="_blank" class="hnb08">링크드인</a></li>
+					<li><a href="https://www.tiktok.com/@btf_bluetree" target="_blank" class="hnb09">틱톡</a></li>
+					<li class="hnb_lang" style=""><a href="http://eng.btf.or.kr/"  target="_blank"><img src="/images/common/hnb_lang_eng.png" alt="English" /></a></li>
+                </ul>
+            </div>
+        </div>
+		<nav class="gnb">
+        	<div class="g_wrap">
+                <ul>
+                    <li class="gnb_list">
+                        <a href="/company/com01.asp?scrID=0000000098&pageNum=1&subNum=1&ssubNum=1" class="gnb_tit">BTF 푸른나무재단</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb1">
+                                <li><a href="/company/com01.asp?scrID=0000000098&pageNum=1&subNum=1&ssubNum=1" class="hvr-underline-from-center">재단소개</a></li>
+                                <li><a href="/company/com02_01.asp?scrID=0000000099&pageNum=1&subNum=2&ssubNum=1" class="hvr-underline-from-center">인사말</a></li>
+                                <li><a href="/company/com03_03.asp?scrID=0000000100&pageNum=1&subNum=3&ssubNum=1" class="hvr-underline-from-center">연혁</a></li>
+                                <li><a href="/company/com04.asp?scrID=0000000101&pageNum=1&subNum=4&ssubNum=1" class="hvr-underline-from-center">CI</a></li>
+                                <li><a href="/company/com05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1" class="hvr-underline-from-center">조직현황</a></li>
+                                <li><a href="/company/com06.asp?scrID=0000000103&pageNum=1&subNum=6&ssubNum=1" class="hvr-underline-from-center">홍보대사</a></li>
+                                <li><a href="/company/com07.asp?scrID=0000000104&pageNum=1&subNum=7&ssubNum=1" class="hvr-underline-from-center">오시는길</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                                        
+                    <li class="gnb_list">
+                        <a href="/board/board_bagic/board_list.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1" class="gnb_tit">재단소식</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb2">
+                                <li><a href="/board/board_bagic/board_list.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1" class="hvr-underline-from-center">공지사항</a></li>
+                                <li><a href="/board/board_photo_new/board_list.asp?scrID=0000000207&pageNum=2&subNum=2&ssubNum=1" class="hvr-underline-from-center">언론보도</a></li>
+                                <!-- <li><a href="" class="hvr-underline-from-center">기관방문</a></li> -->
+                                <li><a href="/board/board_recruit/board_list.asp?scrID=0000000154&pageNum=2&subNum=3&ssubNum=1" class="hvr-underline-from-center">채용안내</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    
+                    <li class="gnb_list">
+                        <a href="/business/bus01_01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" class="gnb_tit">사업소개</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb3">
+                                <li><a href="/business/bus01_01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" class="hvr-underline-from-center">상담치유</a></li>
+                                <li><a href="/business/bus02.asp?scrID=0000000109&pageNum=3&subNum=2&ssubNum=1" class="hvr-underline-from-center">예방교육</a></li>
+                                <li><a href="/business/bus03.asp?scrID=0000000110&pageNum=3&subNum=3&ssubNum=1" class="hvr-underline-from-center">사회변화</a></li>
+                                <!-- <li><a href="" class="hvr-underline-from-center">대현장학사업</a></li>       -->
+                                <!--li><a href="/business/bus05.asp?scrID=0000000143&pageNum=3&subNum=5&ssubNum=1" class="hvr-underline-from-center">국제</a></li-->                                
+                                    <!--li class="snb_list"><a href="/business/bus01.asp?scrID=0000000104&pageNum=3#bus01_a" class="hvr-underline-from-center snb_sub">- MSF(Multi-Stage Flash)</a></li>
+                                    <li class="snb_list"><a href="/business/bus01.asp?scrID=0000000104&pageNum=3#bus01_b" class="hvr-underline-from-center snb_sub">- MED(Multi-Effect Distillation)</a></li>
+                                    <li class="snb_list"><a href="/business/bus01.asp?scrID=0000000104&pageNum=3#bus01_c" class="hvr-underline-from-center snb_sub">- RO(Reverse Osmosis)</a></li-->
+                            </ul>
+                        </div>
+                    </li>
+                    
+                    <li class="gnb_list">
+                        <a href="/support/sub05.asp?scrID=0000000113&pageNum=4&subNum=1&ssubNum=1" class="gnb_tit">기부하기</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb4">
+                                <li><a href="/support/sub05.asp?scrID=0000000113&pageNum=4&subNum=1&ssubNum=1" class="hvr-underline-from-center">정기·일시기부</a></li>
+								<li><a href="/board/board_heritage/board_list.asp?scrID=0000000212&pageNum=4&subNum=2&ssubNum=1" class="hvr-underline-from-center">유산기부</a>
+								<li><a href="/board/board_land/board_form.asp?scrID=0000000213&pageNum=4&subNum=3&ssubNum=1" class="hvr-underline-from-center">부동산기부</a>
+								<li><a href="/board/board_coin/board_form.asp?scrID=0000000214&pageNum=4&subNum=4&ssubNum=1" class="hvr-underline-from-center">가상자산기부</a>	
+                                <!--li><a href="" class="hvr-underline-from-center">일시후원</a></li-->
+                                <li><a href="/board/board_online_blue/board_form.asp?scrID=0000000202&pageNum=4&subNum=5&ssubNum=1" class="hvr-underline-from-center">고액기부</a></li>
+                                <li><a href="/support/sub03.asp?scrID=0000000144&pageNum=4&subNum=6&ssubNum=1" class="hvr-underline-from-center">재능·물품기부</a></li>
+                                <li><a href="/board/board_banner/board_list.asp?scrID=0000000148&pageNum=4&subNum=7&ssubNum=2" class="hvr-underline-from-center">기업기부</a></li>
+                                <li><a href="/board/board_honor/board_list.asp?scrID=0000000203&pageNum=4&subNum=8&ssubNum=1" class="hvr-underline-from-center">명예의 전당</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    
+                    <li class="gnb_list">
+                        <a href="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1" class="gnb_tit">캠페인</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb5">
+                                <!--li><a href="/board/board_photo/board_list.asp?scrID=0000000117&pageNum=5&subNum=1&ssubNum=1" class="hvr-underline-from-center">진행중인 캠페인</a></li-->
+                                 <li><a href="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1" class="hvr-underline-from-center">비폭력 지지 서명</a></li>
+                                 <li><a href="/btf_star/btf_star.asp?scrID=0000000201&pageNum=5&subNum=2&ssubNum=1" class="hvr-underline-from-center">비 더 블루스타</a></li>
+								 <li><a href="/campaign/camp02.asp?scrID=0000000205&pageNum=5&subNum=3&ssubNum=1" class="hvr-underline-from-center">비긴어게인</a></li>
+								 <li><a href="/campaign/camp03.asp?scrID=0000000209&pageNum=5&subNum=4&ssubNum=1" class="hvr-underline-from-center">학교폭력제로@광운</a></li>
+                                <li><a href="/board/board_photo_campaign1/board_list.asp?scrID=0000000117&pageNum=5&subNum=5&ssubNum=1" class="hvr-underline-from-center">소셜 펀딩</a></li>
+                                <li><a href="/board/board_photo_campaign2/board_list.asp?scrID=0000000118&pageNum=5&subNum=6&ssubNum=1" class="hvr-underline-from-center">펀딩 후기</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    
+                    <li class="gnb_list">
+                        <a href="/board/board_photo/board_list.asp?scrID=0000000119&pageNum=6&subNum=1&ssubNum=1" class="gnb_tit">자료실</a>
+                        <div class="gnb_bg">
+                            <ul class="menu snb6">
+                                <li><a href="/board/board_photo/board_list.asp?scrID=0000000119&pageNum=6&subNum=1&ssubNum=1" class="hvr-underline-from-center">뉴스레터</a></li>
+								<li><a href="/board/board_bagic/board_list.asp?scrID=0000000206&pageNum=6&subNum=2&ssubNum=1" class="hvr-underline-from-center">언론동향</a></li>
+                                <li><a href="/board/board_report/board_list.asp?scrID=0000000120&pageNum=6&subNum=3&ssubNum=1" class="hvr-underline-from-center">연차보고서</a></li>
+                                <li><a href="/board/board_pdf/board_list.asp?scrID=0000000160&pageNum=6&subNum=4&ssubNum=1" class="hvr-underline-from-center">투명경영</a></li>
+                                <!--li><a href="" class="hvr-underline-from-center">연구자료</a></li>
+                                <li><a href="" class="hvr-underline-from-center">발간물</a></li-->
+                            </ul>
+                        </div>
+                    </li>
+                </ul>
+                
+                <div class="tnb">
+                    <ul>
+						
+                        <li><a href="javascript:goMemLink(1);">로그인</a></li>
+                        <li><a href="javascript:goMemLink(4);">회원가입</a></li>
+						
+                    </ul>
+                </div>
+            </div>
+        </nav>        
+	</div>
+    
+    <!-- Mobile header -->
+    <div class="header_top">
+        <h1 class="logo02">
+            <a href="/index.asp"><img src="/images/common/logo_new.svg" /></a>
+        </h1>
+        <div class="left_menu">
+            <a href="javascript:togLeftMenu();" class="menu-left">
+            	<ul>
+                    <li>menubar</li>
+                    <li>menubar</li>
+                    <li>menubar</li>
+                </ul>
+            </a>
+        </div>
+        <div class="m_tnb">
+            <ul>
+				<li style=""><a href="http://eng.btf.or.kr/" class="lang_bt"  target="_blank">ENG</a></li>
+                
+                <li><a href="javascript:goMemLink(1);" class="login">로그인</a></li>
+                <li><a href="javascript:goMemLink(4);" class="join">회원가입</a></li>
+                
+            </ul>
+        </div>
+    </div>
+    
+    <div id="qmenu" style="display:none;">
+        <!-- 오늘 본 상품 시작 { -->
+        <aside id="stv">
+            <div id="stv_list" style="position: absolute; top: 0px;">
+                <ul>
+                	<li><img src="/images/common/qmenu_01.png" alt="전화상담" /></li>
+                    <li><a href="/board/board_online/board_form.asp?scrID=0000000101&pageNum=5"><img src="/images/common/qmenu_02.png" alt="온라인상담" /></a></li>
+<!--                     <li><a href="/company/com01.asp?pageNum=1#location"><img src="/images/common/qmenu_03.png" alt="오시는길" /></a></li> -->
+                </ul>
+            </div>
+        </aside>
+        <script src="/js/scroll_oldie.js"></script>
+        <!-- } 오늘 본 상품 끝 -->
+    </div>
+</header>
+<!--wrap_header E-->
+
+
+<!-- 탑버튼 -->
+<a id="top_btn" href="#" style="display: none;">TOP</a>
+
+<script type="text/javascript">	
+	// 파트너사 더보기 클릭
+	$(function(){
+		$(".partner_more").click(function(){
+			$(".partner_view").slideDown("swing");
+			$(this).css("display","none");
+			$(".partner_close").css("display","block");
+		});
+		
+		$(".partner_close").click(function(){
+			$(".partner_view").slideUp("swing");
+			$(this).css("display","none");
+			$(".partner_more").css("display","block");
+		});		
+	});
+
+	// 검색 리사이즈 숨김
+	$(window).resize(function(){
+		if($(this).width()>992)
+		{
+			//$('#search_wrap').slideUp(0);
+			//$(".top_close").css('display','none');
+			//$('.search_btn').css('display','block');
+			//$(".m_top_close").css('display','none');
+			//$('.m_search_btn').css('display','block');
+			$(".partner_view").slideUp(0);
+			$(".partner_close").css('display','none');
+			$('.partner_more').css('display','block');
+		}
+	});
+</script>
+    
+<!-- 메뉴드롭 -->
+<script type="text/javascript">
+
+$(function(){	
+	// 하나씩 나올때
+	//$(".gnb_list").hover(function(){
+	//	$(this).find(".menu").show();
+	//}, function(){
+	//	$(this).find(".menu").hide();
+	//});
+	
+	// 전체 나올때
+	$(".gnb_list").hover(function(){
+		$(".menu").show();
+		$(".snb_bg").show();
+	}, function(){
+		$(".menu").hide();
+		$(".snb_bg").hide();
+	});
+});
+
+</script>
+
+<script type="text/javascript">
+//모바일
+// 레프트 햄버거메뉴
+$(function() {
+	$('.menu-left').click(function(){
+		var obj = $('#menu');	
+		obj.slideToggle(200);	
+		$('#menu').not(obj).slideUp();
+	});
+});
+
+// 햄버거메뉴 리사이즈 숨김
+$(window).resize(function(){
+	if($(this).width()>992)
+	{
+		$('#menu').slideUp(0);
+		$(".menu-close").css('display','none');
+		$('.menu-right').css('display','block');
+	}
+});
+
+// 햄버거막대 애니메이션
+var bLeftMenu = false;
+function togLeftMenu()
+{
+	if(!bLeftMenu)
+	{
+		$(".left_menu li").addClass("on");
+		bLeftMenu = true;
+	}else
+	{
+		$(".left_menu li").removeClass("on");
+		bLeftMenu = false;
+	}
+
+};
+	
+// 햄버거메뉴 카테고리 메뉴항목 클릭시 하위메뉴 토글	
+$(function(){
+	var show_cate = "";
+	var toggle_val = 0;
+	
+
+	$(".nav_depth1").on("click", function(){
+		$(this).nextUntil(".nav_depth1", ".nav_depth2").slideToggle();
+	});
+	$(".nav_depth2").on("click", function(){
+		if(typeof($(this).attr("link")) == "undefined")
+			$(this).nextUntil(".nav_depth2", ".nav_depth3").slideToggle();
+		else
+		{
+			if($(this).attr("target") == "_blank")
+				window.open($(this).attr("link"));
+			else
+				location.href = $(this).attr("link");
+		}
+	});
+	$(".nav_depth3").on("click", function(){
+		location.href = $(this).attr("link");
+	});
+});
+</script>
+
+<script type="text/javascript">
+// 탑버튼
+$(function(){	
+	$(window).scroll(function(){
+		// 스크롤 높이값에 실행 
+		if ($(this).scrollTop() > 400) { 
+			$('#top_btn').fadeIn();
+		} else {
+			$('#top_btn').fadeOut();
+		}
+		
+		// 헤더 라인
+		if ($(this).scrollTop() > 200) { 
+			$('#wrap_header').css('border-bottom','1px solid #e60013');
+		} else {
+			$('#wrap_header').css('border-bottom','none');
+		}
+	});
+	
+	$("#top_btn").click(function(){
+		$('html, body').animate({
+			scrollTop : 0
+		}, 600);
+		return false;
+	});
+});
+
+</script>
+                
+<!--wrap_mcon S-->
+<div id="wrap_mcon">
+	<div id="mcon">        
+    	<!--wrap_mvisual S-->
+        <section class="wrap_mvisual">
+            
+            <!--main visual S-->
+            <div class="mainVisualDiv"> <!--// 롤링비주얼 영역-->
+                <ul class="visual_btn">
+                    <li><a href="javascript:chDirection(-1);" class="next_btn"></a></li>
+                    <li><a href="javascript:chDirection(1);" class="prev_btn"></a></li>
+                </ul>
+                <!--a class="disB playBt" href="javascript:"><img alt="메인 비주얼 정지/재생버튼" src="/images/visual/mvisual_bt_stop.png"/></a--> <!--_on붙으면 play-->
+                <div style="margin-left:0;">
+					<a class="disB bt" href="javascript:"><img alt="" src="/images/visual/mvisual_bt_on.png"/></a>
+					<a class="disB bt" href="javascript:"><img alt="" src="/images/visual/mvisual_bt_off.png"/></a> 
+                    <a class="disB bt" href="javascript:"><img alt="" src="/images/visual/mvisual_bt_off.png"/></a> 
+					<a class="disB bt" href="javascript:"><img alt="" src="/images/visual/mvisual_bt_off.png"/></a>
+					<a class="disB bt" href="javascript:"><img alt="" src="/images/visual/mvisual_bt_off.png"/></a>
+                </div>
+
+				<!-- BTF 푸른나무재단 30주년 기념식 -->             
+				<!-- <div style="left: 0%; z-index:50;" class="visualDiv">
+				                    <div class="visual visual_251020">
+				                        <a href="https://m.site.naver.com/1To2a" target="_blank" title="BTF 푸른나무재단 30주년 기념식"></a>
+				                    </div>
+				                </div> -->
+
+				<!-- 학교폭력, 사이버폭력 실태조사 -->             
+				<!-- <div style="left: 0%; z-index:50;" class="visualDiv hide1-1">
+				                    <div class="visual visual_251106">
+				                        <a href="/board/board_bagic/board_detail.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1&act=view&bd_num=00000001052025000037" target="_blank" title="학교폭력, 사이버폭력 실태조사"></a>
+				                    </div>
+				                </div> -->
+
+				<!-- 마인드런 페스티벌 -->             
+				<!-- <div style="left: -100%; z-index:50;" class="visualDiv">
+				                    <div class="visual visual_251022">
+				                        <a href="https://www.mindrun.co.kr/" target="_blank" title="마인드런 페스티벌"></a>
+				                    </div>
+				                </div> -->
+
+				<!--학교폭력(*첫번째 고정으로 유지)-->
+       			<div style="left: 0%; z-index:50;" class="visualDiv">  <!--//롤링-->
+                	<a href="/company/com01.asp?scrID=0000000098&pageNum=1&subNum=1&ssubNum=1" title="푸른나무재단 소개">
+            			<div class="visual visual1">
+                            <div class="txt_wrap" style="display: none;">
+                                <h1>푸른나무재단은<!--span>(청소년폭력예방재단)은</span--></h1>
+                                <h3>학교폭력의 심각성을 시민사회에 알리고</h3>
+                                <h3>학교폭력의 예방과 치료를 위한 활동을</h3>
+                                <h3>목적으로 설립된 NGO입니다.</h3>
+                                <div class="txt_box">
+                                    <dl>
+                                        <dt>전국학교폭력상담전화</dt>
+                                        <dd>1588-9128</dd>
+                                    </dl>
+                                    <dl>
+                                        <dt>ARS 후원전화</dt>
+                                        <dd>060-700-1479</dd>
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+				<!-- 학교폭력 실태조사 -->             
+				<div style="left: -100%; z-index:50;" class="visualDiv">
+					<div class="visual visual_261113">
+						<a href="/board/board_bagic/board_detail.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1&act=view&bd_num=00000001052026000015" target="_blank" title="학교폭력 실태조사"></a>
+					</div>
+				</div>
+
+				<!-- 학교폭력제로@광운 -->             
+				<div style="left: -100%; z-index:50;" class="visualDiv">  <!--//롤링-->
+                    <div class="visual visual_240516">
+                        <a href="https://btf.or.kr/board/board_bagic/board_detail.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1&page=1&bd_num=00000001052024000025&act=view&s_string=" target="" title="학교폭력제로@광운"></a>
+                    </div>
+                </div>
+               
+				<!--푸른별-->             
+				<div style="left: -100%; z-index:50;" class="visualDiv">  <!--//롤링-->
+                    <div class="visual visual29">
+                        <a href="http://www.btf.or.kr/btf_star/btf_star.asp?scrID=0000000201&pageNum=4&subNum=2&ssubNum=1#btf_star_v01" target="_blank" title="푸른빛"></a>
+                    </div>
+                </div>
+
+				<!--아버지의 이름으로-->
+				<div style="left: -100%; z-index:50;" class="visualDiv">  <!--//롤링-->
+                    <div class="visual visual31">
+                        <a href="http://btf.or.kr/board/board_bagic/board_detail.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1&act=view&bd_num=00000001052022000039" target="_blank" title="아버지의 이름으로"></a>
+                    </div>
+                </div>
+            </div>
+            <!--main visual E-->
+        </section>
+        <!--wrap_mvisual E-->
+        
+        
+        <section class="section_mcon">
+        	<article class="mcon_quick">
+                <div class="container">
+					<div class="ico_count">
+						<a href="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1" class="m_quick quick_07"><p>비폭력문화운동 지지서명</p><span>564,833명</span></a>
+					</div>
+                    <div class="row">
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="/business/bus01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" class="m_quick quick_01">상담이<br>필요하세요?</a>
+                        </div>
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="https://www.edujikim.com/" target="_blank" class="m_quick quick_02">자격증<br>원격교육연수원</a>
+                        </div>
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="https://www.edujikim.com/prevent/prevent_intro.asp" target="_blank" class="m_quick quick_03">학교폭력<br>예방교육 신청</a>
+                        </div>
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="/business/bus01_03.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" class="m_quick quick_04">화해분쟁<br>조정센터</a>
+                        </div>
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="/business/bus01_02.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1" class="m_quick quick_05" target="_blank">청소년폭력<br>전문 상담치료</a>
+                        </div>
+                        <div class="col-md-27 col-sm-4 col-xs-4">
+                        	<a href="/support/sub05.asp?scrID=0000000113&pageNum=4&subNum=1&ssubNum=1" class="m_quick quick_06">후원이<br>처음이세요?</a>
+                        </div>
+						<div class="col-md-27 col-sm-4 col-xs-4 wrap_quick_07">
+                        	<a href="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1" class="m_quick quick_07"><span>564,833명</span>비폭력문화운동<br/>지지서명</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+
+
+            <article class="mcon_bn">
+        		<ul>
+					<li><a href='https://blog.naver.com/bakbht/223715950328' target='_blank' ><img src='/board_data/main_banner/main_banner01.jpg' class='pc_bn' alt='배너' /><img src='/board_data/main_banner/mobile_main_banner01.jpg' class='mob_bn' alt='배너' /></a></li>
+					<li><a href='https://blog.naver.com/bakbht/224305848591' target='_blank' ><img src='/board_data/main_banner/main_banner02_new.jpg' class='pc_bn' alt='배너' /><img src='/board_data/main_banner/main_banner02_new.jpg' class='mob_bn' alt='배너' /></a></li>
+					<li><a href='https://blog.naver.com/bakbht/224290443392' target='_blank' ><img src='/board_data/main_banner/main_banner03_new.jpg' class='pc_bn' alt='배너' /><img src='/board_data/main_banner/main_banner03_new.jpg' class='mob_bn' alt='배너' /></a></li>
+                </ul>
+            </article>
+            
+            <article class="mcon_board">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4 col-sm-4 col-xs-12">
+							<!-- 센터소식 -->
+
+
+							<div class="mcon_notice">
+                                <div class="board_title">
+                                    <h1 class="mcon_tit2">공지사항</h1>
+                                    <a href="javascript:goBoard('board_list.asp', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">더보기 +</a>
+                                </div>
+                                <div class="board_list">
+                                    <ul>
+
+                                        <li><a href="javascript:goBoard('board_detail.asp', 'bd_num', '00000001052026000017', 'act', 'view', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">[공지] 기부금품 사용명세 보고 (서울특별시 제2024-87호)</a><span class="date">2026-11-25</span></li>
+
+
+                                        <li><a href="javascript:goBoard('board_detail.asp', 'bd_num', '00000001052026000016', 'act', 'view', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">[모집] 2026 디지털·AI 시민성 역량 강화 교사연수 참여자 모집(11/17~12/14)</a><span class="date">2026-11-17</span></li>
+
+
+                                        <li><a href="javascript:goBoard('board_detail.asp', 'bd_num', '00000001052026000015', 'act', 'view', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">[공지] 2026년 전국 학교폭력 실태조사 안내</a><span class="date">2026-11-02</span></li>
+
+
+                                        <li><a href="javascript:goBoard('board_detail.asp', 'bd_num', '00000001052026000014', 'act', 'view', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">[모집] <2027년도 UN 청소년 대표단> 뉴욕 UN본부 제64차 본회의 참여자 모집(~11/30 16:00)</a><span class="date">2026-10-22</span></li>
+
+
+                                        <li><a href="javascript:goBoard('board_detail.asp', 'bd_num', '00000001052026000013', 'act', 'view', 'scrID', '0000000105', 'pageNum', '2', 'subNum', '1');">[마감] 2027 UN 청소년 대표단 선발 스피치 대회 ‘로드 투 UN’ 참가 접수(~10/12)</a><span class="date">2026-09-09</span></li>
+
+
+                                    </ul>
+                                </div>
+                            </div>
+
+
+						</div>
+                        <div class="col-md-4 col-sm-4 col-xs-12">
+							<!-- 센터소식 -->
+
+
+							<div class="mcon_notice">
+                                <div class="board_title">
+                                    <h1 class="mcon_tit2">주요기사</h1>
+                                    <a href="javascript:goBoard('/board/board_photo_new/board_list.asp', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">더보기 +</a>
+                                </div>
+                                <div class="board_list">
+                                    <ul>
+
+
+                                        <li><a href="javascript:goBoard('/board/board_photo_new/board_detail.asp', 'bd_num', '00000002072026000005', 'act', 'view', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">학교폭력 상담 825건 분석 … 신고부터 입증·보호까지 ‘첩첩산중’</a><span class="date">2026-10-28</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo_new/board_detail.asp', 'bd_num', '00000002072026000004', 'act', 'view', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">사이버폭력 겉으론 괜찮아 보여도 마음엔 피멍, 침묵 속에 곪아가는 외상</a><span class="date">2026-06-23</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo_new/board_detail.asp', 'bd_num', '00000002072026000002', 'act', 'view', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">BTF푸른나무재단, 학교폭력 예방 ‘초등 저학년 관계회복 프로그램 실습 연수’ 실시</a><span class="date">2026-06-16</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo_new/board_detail.asp', 'bd_num', '00000002072026000003', 'act', 'view', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">2026년 전국 학교폭력 실태조사 발표 및 전국동시지방선거 정책 제안</a><span class="date">2026-06-01</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo_new/board_detail.asp', 'bd_num', '00000002072026000001', 'act', 'view', 'scrID', '0000000207', 'pageNum', '2', 'subNum', '2');">BTF 김종기 명예이사장 인터뷰 조선일보 보도</a><span class="date">2026-01-24</span></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="col-md-4 col-sm-4 col-xs-12">
+							<!-- 센터소식 -->
+
+
+							<div class="mcon_notice">
+                                <div class="board_title">
+                                    <h1 class="mcon_tit2">뉴스레터</h1>
+                                    <a href="javascript:goBoard('/board/board_photo/board_list.asp', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">더보기 +</a>
+                                </div>
+                                <div class="board_list2">
+                                    <ul>
+
+
+                                        <li><a href="javascript:goBoard('/board/board_photo/board_detail.asp', 'bd_num', '00000001192026000055', 'act', 'view', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">[BTF Weekly] 좋은 마음이 또 다른 좋은 마음을 부릅니다.</a><span class="date">2026-11-30</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo/board_detail.asp', 'bd_num', '00000001192026000054', 'act', 'view', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">[BTF Weekly] BTF 사이좋은 디지털 세상, ‘디지털·AI 시민성 교육’ 역량강화 교사연수 모집</a><span class="date">2026-11-20</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo/board_detail.asp', 'bd_num', '00000001192026000053', 'act', 'view', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">[BTF Weekly] 창립 31주년, 청소년과 함께 그리는 내일</a><span class="date">2026-11-13</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo/board_detail.asp', 'bd_num', '00000001192026000052', 'act', 'view', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">[2026년 11월호] 푸른코끼리를 '사회공헌 맛집'으로 뽑아주세요 !</a><span class="date">2026-11-03</span></li>
+
+                                        <li><a href="javascript:goBoard('/board/board_photo/board_detail.asp', 'bd_num', '00000001192026000051', 'act', 'view', 'scrID', '0000000119', 'pageNum', '6', 'subNum', '1');">[BTF Weekly] 푸른코끼리, 사회적 가치를 인정받아 '시슐랭스타' 본선에 진출했습니다!</a><span class="date">2026-11-03</span></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </article>
+           
+
+			
+<article class="mcon_letter">
+    <div class="mcon_letter_wrap">
+        <div class="mcon_letter_box">
+            <h3><b>뉴스레터 신청</b></h3>
+            <div class="letter_input"><input type="text" id="main_nl_email" / placeholder="Email"></div>
+            <a href="javascript:sendNewsletterRequest()" class="mcon_letter_btn" value="구독 신청">구독하기</a>
+        </div>
+    </div>
+    <div class="mcon_letter_pop" style="display:none;">
+    	<div class="letter_check"><input type="checkbox" id="main_nl_check"></div>
+        <p>개인정보 수집 및 이용에 동의합니다.<br>개인정보 취급방침 <a href="">[자세히보기]</a></p>
+    </div>
+    <div class="letter_dim" style="display:none;"></div>
+</article>
+
+<!--article class="mcon_partner"> 
+	<div style="display:block; width:100%; height:100px; border:1px solid #000;">
+		이메일 : <input type="text" id="main_nl_email" />
+		<input type="button" onclick="sendNewsletterRequest()" value="구독 신청" />
+	</div>
+</article-->
+
+<script type="text/javascript">
+$(document).ready(function(){
+	$("#main_nl_check").click(function(){
+		if($(this).prop("checked"))
+		{
+			$(".mcon_letter_pop, .letter_dim").hide();
+			sendNewsletterRequest();
+		}
+	});
+});
+
+function isEmailValid(email)
+{
+	var exptext = /^[A-Za-z0-9_\.\-]+@[A-Za-z0-9\-]+\.[A-Za-z0-9\-]+/;
+	return exptext.test(email);
+}
+
+function sendNewsletterRequest()
+{
+	if($("#main_nl_email").val()=="" || !isEmailValid($("#main_nl_email").val()))
+	{
+		alert("올바른 이메일 주소를 입력하시기 바랍니다.");
+		$("#main_nl_email").focus();
+
+		return ;
+	}
+
+	if(!$("#main_nl_check").prop("checked"))
+	{
+		$(".mcon_letter_pop, .letter_dim").show();
+		return ;
+	}
+ 
+	$.ajax({
+		type : "POST",
+		url  : "/include/sendNewsletterRequest.asp",
+		async : false,
+		dataType : "json",
+		data:{
+			"main_nl_email" : $("#main_nl_email").val()
+		},
+		error  : function(jqXHR, textStatus, errorThrown){
+			console.log(jqXHR);
+		},
+		success  : function(msg){
+			console.log(msg);
+			if(msg.result == 1)
+			{
+				alert("신청 되었습니다.");
+				$("#main_nl_email").val("");
+				$("#main_nl_check").prop("checked", false);
+			}else
+			{
+				alert("신청 도중 오류가 발생하였습니다.");
+			}
+		}
+	});
+
+}
+</script>
+
+            
+
+            <article class="mcon_partner"> 
+				<!-- 기업후원 -->
+<script type="text/javascript">
+$(document).ready(function(){
+	$(".partner_box .row").slick({
+		slidesToShow: 6,
+		slidesToScroll: 6,
+		infinite: true,
+//		autoplay: true,
+		arrows: true,
+		prevArrow: $(".slick-prev"),
+		nextArrow: $(".slick-next"),
+		responsive:[
+			{
+				breakpoint: 992,
+				settings:{
+					slidesToShow: 3,
+					slidesToScroll: 3
+				}
+			},
+			{
+				breakpoint: 768,
+				settings:{
+					slidesToShow: 2,
+					slidesToScroll: 2
+				}
+			}
+		]
+	});
+});
+</script>
+
+
+            	<div class="partner_box">    
+                	<h3>기업후원</h3>
+                    <div class="partner_con">       	
+                        <div class="container">
+                            <div class="row">
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.s1.co.kr/index.do' target='_blank'><img src='/board_data/0000000148/00000001482020000011_file1.png' alt='에스원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://avaent.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000012_file1.png' alt='아바엔터테인먼트' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://pizzabrothers.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000005_file1.png' alt='피자브라더스' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://tenspoon.org/' target='_blank'><img src='/board_data/0000000148/00000001482020000004_file1.png' alt='십시일밥' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.uway.com/' target='_blank'><img src='/board_data/0000000148/00000001482020000003_file1.png' alt='유웨이' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.youtube.com/channel/UCiULanlNBXuMkaP9OiZWgYQ' target='_blank'><img src='/board_data/0000000148/00000001482021000001_file1.png' alt='율리하루' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.noodlelovers.com/_kor/index.asp' target='_blank'><img src='/board_data/0000000148/00000001482020000001_file1.jpg' alt='면사랑' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.liveen.com' target='_blank'><img src='/board_data/0000000148/00000001482019000065_file1.png' alt='리빈' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://mall.hiliving.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000064_file1.png' alt='하이리빙' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kahd.or.kr/' target='_blank'><img src='/board_data/0000000148/00000001482021000004_file1.png' alt='한국인간발달학회' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.goodhabit.care/index.html' target='_blank'><img src='/board_data/0000000148/00000001482021000002_file1.jpg' alt='착한습관' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.hyundai.com/kr/ko' target='_blank'><img src='/board_data/0000000148/00000001482019000061_file1.png' alt='현대자동차' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://asan-nanum.org' target='_blank'><img src='/board_data/0000000148/00000001482019000060_file1.png' alt='아산나눔재단' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kakaocorp.com' target='_blank'><img src='/board_data/0000000148/00000001482019000054_file1.png' alt='카카오' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kolmar.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000053_file1.png' alt='한국콜마' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.seinchemicals.com' target='_blank'><img src='/board_data/0000000148/00000001482019000049_file1.png' alt='세인상사' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://ajnetworks.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000047_file1.jpg' alt='AJ네트웍스(주)' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.dcp.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000051_file1.png' alt='대림 C&S' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://pr.kebhana.com/contents/kor/index.jsp' target='_blank'><img src='/board_data/0000000148/00000001482019000046_file1.png' alt='KEB하나은행' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.shinhan.com' target='_blank'><img src='/board_data/0000000148/00000001482019000045_file1.png' alt='신한은행' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.koreanre.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000044_file1.png' alt='코리안리재보험' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.mujuyg.org' target='_blank'><img src='/board_data/0000000148/00000001482019000042_file1.png' alt='무주와이지재단' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.ncyok.or.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000040_file1.png' alt='한국청소년단체협의회' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://company.daekyo.com/Kr/main.aspx' target='_blank'><img src='/board_data/0000000148/00000001482019000039_file1.png' alt='대교' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kyowon.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000038_file1.png' alt='교원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://ehbook.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000037_file1.png' alt='은행나무' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.ajoudesign.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000034_file1.png' alt='아주디자인그룹' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://company.evezary.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000036_file1.png' alt='이브자리' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.unideco.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000033_file1.png' alt='유니데코' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.hansu.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000032_file1.png' alt='주식회사 한수' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.happymaeum.com' target='_blank'><img src='/board_data/0000000148/00000001482019000030_file1.png' alt='마음이음' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kccworld.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000029_file1.png' alt='KCC' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.elcomtec.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000028_file1.png' alt='엘컴텍' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.partron.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000026_file1.png' alt='파트론' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.optimech.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000027_file1.png' alt='옵티맥' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.stechr.com/main.php' target='_blank'><img src='/board_data/0000000148/00000001482019000025_file1.jpg' alt='(주)에스텍플러스' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.s-tec.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000024_file1.jpg' alt='(주)에스텍퍼스트' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.s-tec.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000023_file1.png' alt='(주)에스텍에이스' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsung.com/sec/' target='_blank'><img src='/board_data/0000000148/00000001482020000006_file1.jpg' alt='삼성전자' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www2.deloitte.com/kr/ko.html' target='_blank'><img src='/board_data/0000000148/00000001482019000020_file1.png' alt='딜로이트안진회계법인' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungsem.com/kr/index.do' target='_blank'><img src='/board_data/0000000148/00000001482020000008_file1.png' alt='삼성전기' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.jaeinlaw.com' target='_blank'><img src='/board_data/0000000148/00000001482019000019_file1.jpg' alt='법률사무소 재인' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.hi.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000062_file1.png' alt='현대해상' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://hana-nanum.com/' target='_blank'><img src='/board_data/0000000148/00000001482022000001_file1.png' alt='하나금융나눔재단' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000017_file1.png' alt='안지현법률사무소' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://corp.megastudy.net/main.php' target='_blank'><img src='/board_data/0000000148/00000001482021000003_file1.png' alt='메가스터디교육(주)' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://oddm.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000016_file1.png' alt='오드엠' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://sonyunara.com' target='_blank'><img src='/board_data/0000000148/00000001482019000015_file1.png' alt='소녀나라' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://mutnam.com' target='_blank'><img src='/board_data/0000000148/00000001482019000014_file1.jpg' alt='멋남' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000010_file1.png' alt='인천탁주 제조 제1공장' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.dhk.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000066_file1.jpg' alt='DHK' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.saewoon.com/' target='_blank'><img src='/board_data/0000000148/00000001482019000007_file1.jpg' alt='(주)세운인더스트리' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000003_file1.png' alt='진성금속' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000004_file1.png' alt='㈜블루밍투어' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000002_file1.png' alt='여나유치원 어머니회' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000083_file1.png' alt='린' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000082_file1.png' alt='더블유비알(w.b.r)' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/jejutrans24' target='_blank'><img src='/board_data/0000000148/00000001482025000081_file1.jpg' alt='제주트랜스(삼다점)' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000080_file1.jpg' alt='램커피' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000079_file1.jpg' alt='우소아청소년의원' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000078_file1.jpg' alt='광교세무법인논현지점' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/lr1cr' target='_blank'><img src='/board_data/0000000148/00000001482025000077_file1.png' alt='셰르파수학학원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000076_file1.png' alt='엔제이 솔루션' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000075_file1.jpg' alt='부영조경' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000074_file1.jpg' alt='그림책방 지음' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.jungsoft.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000073_file1.png' alt='정소프트' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://seoulease.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000072_file1.jpg' alt='서울이즈정형외과의원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/chezgoeun' target='_blank'><img src='/board_data/0000000148/00000001482025000071_file1.jpg' alt='세상의모든레시피' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000070_file1.jpg' alt='하이썬텍' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000069_file1.jpg' alt='선도소바' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000068_file1.jpg' alt='학이락영어' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000067_file1.jpg' alt='미홍실' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000066_file1.jpg' alt='하늘치과' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000065_file1.jpg' alt='미라클퍼니처' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000064_file1.png' alt='다담에스한의원' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000063_file1.jpg' alt='승평건설(주)' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://smartstore.naver.com/duckshopping/' target='_blank'><img src='/board_data/0000000148/00000001482025000062_file1.jpg' alt='덕샵' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000061_file1.png' alt='(주)어나더레벨' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000060_file1.jpg' alt='운수개발' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000059_file1.jpg' alt='국어논술이안학원' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000058_file1.jpg' alt='(주)와와식품' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/ilta6255111' target='_blank'><img src='/board_data/0000000148/00000001482025000057_file1.jpg' alt='일타수학영어학원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000056_file1.jpg' alt='제나아트컨서베이션' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000055_file1.jpg' alt='세무법인 송정티앤씨' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000054_file1.jpg' alt='조아설비' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000053_file1.jpg' alt='새봄약국' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://f-actorylab.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000052_file1.jpg' alt='(주)에프엑토리랩' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://kikium.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000051_file1.png' alt='키움성장의원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://kindmarket.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000050_file1.jpg' alt='카인드랩' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000049_file1.jpg' alt='케이매쓰수학학원' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/banpo__1325' target='_blank'><img src='/board_data/0000000148/00000001482025000048_file1.png' alt='반포서래학원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000047_file1.jpg' alt='차지영영어교습소' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000046_file1.jpg' alt='세주세무회계사무소' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/jykymy' target='_blank'><img src='/board_data/0000000148/00000001482025000045_file1.png' alt='현대L&C 현대벽지 가온상사' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000044_file1.jpg' alt='바리스타폴커피칸타타' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000043_file1.jpg' alt='신용지게차' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000042_file1.jpg' alt='명이비인후과' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000041_file1.jpg' alt='에이치디컨설팅' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000039_file1.jpg' alt='주식회사우경레이블' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000038_file1.png' alt='비자요가' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/onlandflower' target='_blank'><img src='/board_data/0000000148/00000001482025000037_file1.jpg' alt='오늘그리고꽃' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000036_file1.jpg' alt='아키캣츠플러스주식회사' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000035_file1.jpg' alt='(주)에스앤에스' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.wavelord.co.kr/bbs/board.php?bo_table=wavelord' target='_blank'><img src='/board_data/0000000148/00000001482025000034_file1.jpg' alt='웨이브로드 주식회사' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000033_file1.jpg' alt='에프에프스튜디오' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://songheon.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000032_file1.png' alt='법률사무소 송헌' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.polymer.co.kr/main.do' target='_blank'><img src='/board_data/0000000148/00000001482025000031_file1.jpg' alt='한국고분자시험연구소 주식회사' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/sejoongclinic' target='_blank'><img src='/board_data/0000000148/00000001482025000030_file1.jpg' alt='세중한의원청라점' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000029_file1.jpg' alt='(주)준엔지니어링' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000028_file1.jpg' alt='(유)그린에너지매니지먼트아시아' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://granhand.com/?NaPm=ct%3Dmh2u3v27%7Cci%3Dcheckout%7Ctr%3Dds%7Ctrx%3Dnull%7Chk%3Dc9194babad72f13eef9' target='_blank'><img src='/board_data/0000000148/00000001482025000027_file1.png' alt='그랑핸드' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.dgtoktalk.com/main/index.php' target='_blank'><img src='/board_data/0000000148/00000001482025000026_file1.jpg' alt='톡톡구강내과치과의원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/bphansoa' target='_blank'><img src='/board_data/0000000148/00000001482025000025_file1.jpg' alt='우리소아청소년과' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/geept' target='_blank'><img src='/board_data/0000000148/00000001482025000024_file1.jpg' alt='우리가정의원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.sejeonyegun.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000023_file1.jpg' alt='(주)세전예건' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000022_file1.jpg' alt='주식회사 인터테크코리아' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000021_file1.png' alt='두부삼촌네방앗간' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000020_file1.jpg' alt='호자인터내셔널' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://https://beatkor.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000019_file1.png' alt='주식회사비트인터렉티브' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000018_file1.jpg' alt='조인선클레이' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000017_file1.jpg' alt='마스디자인' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000016_file1.jpg' alt='애자일스튜디오' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000015_file1.jpg' alt='신방주유소' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000014_file1.jpg' alt='리버빌공인중개사사무소' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000013_file1.jpg' alt='호안영어전문학원' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://https://www.youtube.com/channel/UCredhkRGPF1Xx_Sxn66kDrw' target='_blank'><img src='/board_data/0000000148/00000001482025000012_file1.jpg' alt='구슬쥬' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000011_file1.png' alt='한우플러스' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000010_file1.jpg' alt='수내통닭' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000009_file1.jpg' alt='B&B미용재료상사' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000008_file1.png' alt='주식회사 아마존탁송' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000007_file1.png' alt='에스제이솔루텍' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000006_file1.jpg' alt='산마태오 주식회사' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000005_file1.jpg' alt='주식회사다우리' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://blog.naver.com/happyartclass' target='_blank'><img src='/board_data/0000000148/00000001482025000004_file1.jpg' alt='즐거운 미술교습소' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.fursyskorea.com/main#' target='_blank'><img src='/board_data/0000000148/00000001482025000002_file1.jpg' alt='퍼시스코리아' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482025000001_file1.jpg' alt='에스에이엠티' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.smpa.go.kr/home/homeIndex.do?menuCode=ga' target='_blank'><img src='/board_data/0000000148/00000001482021000005_file1.png' alt='관악경찰서' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungsds.com/kr/index.html' target='_blank'><img src='/board_data/0000000148/00000001482020000010_file1.png' alt='삼성SDS' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungsdi.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000009_file1.png' alt='삼성SDI' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungdisplay.com/kor/index.jsp' target='_blank'><img src='/board_data/0000000148/00000001482020000007_file1.jpg' alt='삼성디스플레이' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://i-aurora.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000002_file1.jpg' alt='아이오로라' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.snue.ac.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000063_file1.png' alt='서울교육대학교' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungshi.com' target='_blank'><img src='/board_data/0000000148/00000001482019000058_file1.png' alt='삼성중공업' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungcnt.com' target='_blank'><img src='/board_data/0000000148/00000001482019000057_file1.png' alt='삼성물산' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kbsmc.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000056_file1.png' alt='강북삼성병원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.samsungbs.com' target='_blank'><img src='/board_data/0000000148/00000001482019000055_file1.png' alt='삼성비지니스솔루션' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.lottebp.com' target='_blank'><img src='/board_data/0000000148/00000001482019000052_file1.png' alt='롯데이네오스화학' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.korins.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000050_file1.png' alt='㈜코린스' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.sunmyung.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000048_file1.png' alt='선명C&P' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.brandnewmusic.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000043_file1.png' alt='브랜뉴뮤직' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://happybean.naver.com' target='_blank'><img src='/board_data/0000000148/00000001482019000041_file1.png' alt='네이버 해피빈' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.sjet.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000031_file1.png' alt='(주)세진이앤드티' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.buljaba.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000022_file1.png' alt='유일티엔에스(주)' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.kia.com/kr/main.html' target='_blank'><img src='/board_data/0000000148/00000001482019000021_file1.png' alt='기아 주식회사' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.gaul-acc.com' target='_blank'><img src='/board_data/0000000148/00000001482019000018_file1.png' alt='가율회계법인' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.as-sang.com' target='_blank'><img src='/board_data/0000000148/00000001482019000013_file1.png' alt='안성서울방향휴게소' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.borimlogis.com' target='_blank'><img src='/board_data/0000000148/00000001482019000012_file1.jpg' alt='㈜보림로지스틱스 천안삼거리휴게소' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.dkelevator.com' target='_blank'><img src='/board_data/0000000148/00000001482019000011_file1.png' alt='대광엘리베이터' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.hdsteel.co.kr/index.htm' target='_blank'><img src='/board_data/0000000148/00000001482019000009_file1.jpg' alt='현대스텐레스㈜' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000008_file1.png' alt='(주)이엔지세기시설' />
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <a href='http://www.songrim1.com' target='_blank'><img src='/board_data/0000000148/00000001482019000006_file1.png' alt='(주)송림원' /></a>
+                                </div>
+
+
+                                <div class="col-md-2 col-sm-4 col-xs-6">
+                                    <img src='/board_data/0000000148/00000001482019000005_file1.png' alt='(주)제이앤피' />
+                                </div>
+
+
+                            </div>
+                        </div>
+                	</div>
+                    <div class="partner_arrow">
+                        <ul>
+                            <li><a href="javascript:;" class="slick-prev">prev</a></li>
+                            <li><a href="javascript:;" class="slick-next">next</a></li>
+                            <li><a href="javascript:;" class="partner_more">more</a></li>
+                            <li><a href="javascript:;" class="partner_close">more</a></li>
+                        </ul>
+                    </div>   
+                    
+                    <div class="partner_view">
+                        <ul>
+                            <li><a href='http://www.s1.co.kr/index.do' target='_blank'><img src='/board_data/0000000148/00000001482020000011_file1.png' alt='에스원' /></a></li><li><a href='http://avaent.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000012_file1.png' alt='아바엔터테인먼트' /></a></li><li><a href='http://pizzabrothers.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000005_file1.png' alt='피자브라더스' /></a></li><li><a href='http://tenspoon.org/' target='_blank'><img src='/board_data/0000000148/00000001482020000004_file1.png' alt='십시일밥' /></a></li><li><a href='http://www.uway.com/' target='_blank'><img src='/board_data/0000000148/00000001482020000003_file1.png' alt='유웨이' /></a></li><li><a href='http://www.youtube.com/channel/UCiULanlNBXuMkaP9OiZWgYQ' target='_blank'><img src='/board_data/0000000148/00000001482021000001_file1.png' alt='율리하루' /></a></li><li><a href='http://www.noodlelovers.com/_kor/index.asp' target='_blank'><img src='/board_data/0000000148/00000001482020000001_file1.jpg' alt='면사랑' /></a></li><li><a href='http://www.liveen.com' target='_blank'><img src='/board_data/0000000148/00000001482019000065_file1.png' alt='리빈' /></a></li><li><a href='http://mall.hiliving.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000064_file1.png' alt='하이리빙' /></a></li><li><a href='http://www.kahd.or.kr/' target='_blank'><img src='/board_data/0000000148/00000001482021000004_file1.png' alt='한국인간발달학회' /></a></li><li><a href='http://www.goodhabit.care/index.html' target='_blank'><img src='/board_data/0000000148/00000001482021000002_file1.jpg' alt='착한습관' /></a></li><li><a href='http://www.hyundai.com/kr/ko' target='_blank'><img src='/board_data/0000000148/00000001482019000061_file1.png' alt='현대자동차' /></a></li><li><a href='http://asan-nanum.org' target='_blank'><img src='/board_data/0000000148/00000001482019000060_file1.png' alt='아산나눔재단' /></a></li><li><a href='http://www.kakaocorp.com' target='_blank'><img src='/board_data/0000000148/00000001482019000054_file1.png' alt='카카오' /></a></li><li><a href='http://www.kolmar.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000053_file1.png' alt='한국콜마' /></a></li><li><a href='http://www.seinchemicals.com' target='_blank'><img src='/board_data/0000000148/00000001482019000049_file1.png' alt='세인상사' /></a></li><li><a href='http://ajnetworks.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000047_file1.jpg' alt='AJ네트웍스(주)' /></a></li><li><a href='http://www.dcp.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000051_file1.png' alt='대림 C&S' /></a></li><li><a href='http://pr.kebhana.com/contents/kor/index.jsp' target='_blank'><img src='/board_data/0000000148/00000001482019000046_file1.png' alt='KEB하나은행' /></a></li><li><a href='http://www.shinhan.com' target='_blank'><img src='/board_data/0000000148/00000001482019000045_file1.png' alt='신한은행' /></a></li><li><a href='http://www.koreanre.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000044_file1.png' alt='코리안리재보험' /></a></li><li><a href='http://www.mujuyg.org' target='_blank'><img src='/board_data/0000000148/00000001482019000042_file1.png' alt='무주와이지재단' /></a></li><li><a href='http://www.ncyok.or.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000040_file1.png' alt='한국청소년단체협의회' /></a></li><li><a href='http://company.daekyo.com/Kr/main.aspx' target='_blank'><img src='/board_data/0000000148/00000001482019000039_file1.png' alt='대교' /></a></li><li><a href='http://www.kyowon.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000038_file1.png' alt='교원' /></a></li><li><a href='http://ehbook.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000037_file1.png' alt='은행나무' /></a></li><li><a href='http://www.ajoudesign.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000034_file1.png' alt='아주디자인그룹' /></a></li><li><a href='http://company.evezary.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000036_file1.png' alt='이브자리' /></a></li><li><a href='http://www.unideco.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000033_file1.png' alt='유니데코' /></a></li><li><a href='http://www.hansu.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000032_file1.png' alt='주식회사 한수' /></a></li><li><a href='http://www.happymaeum.com' target='_blank'><img src='/board_data/0000000148/00000001482019000030_file1.png' alt='마음이음' /></a></li><li><a href='http://www.kccworld.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000029_file1.png' alt='KCC' /></a></li><li><a href='http://www.elcomtec.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000028_file1.png' alt='엘컴텍' /></a></li><li><a href='http://www.partron.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000026_file1.png' alt='파트론' /></a></li><li><a href='http://www.optimech.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000027_file1.png' alt='옵티맥' /></a></li><li><a href='http://www.stechr.com/main.php' target='_blank'><img src='/board_data/0000000148/00000001482019000025_file1.jpg' alt='(주)에스텍플러스' /></a></li><li><a href='http://www.s-tec.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000024_file1.jpg' alt='(주)에스텍퍼스트' /></a></li><li><a href='http://www.s-tec.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000023_file1.png' alt='(주)에스텍에이스' /></a></li><li><a href='http://www.samsung.com/sec/' target='_blank'><img src='/board_data/0000000148/00000001482020000006_file1.jpg' alt='삼성전자' /></a></li><li><a href='http://www2.deloitte.com/kr/ko.html' target='_blank'><img src='/board_data/0000000148/00000001482019000020_file1.png' alt='딜로이트안진회계법인' /></a></li><li><a href='http://www.samsungsem.com/kr/index.do' target='_blank'><img src='/board_data/0000000148/00000001482020000008_file1.png' alt='삼성전기' /></a></li><li><a href='http://www.jaeinlaw.com' target='_blank'><img src='/board_data/0000000148/00000001482019000019_file1.jpg' alt='법률사무소 재인' /></a></li><li><a href='http://www.hi.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000062_file1.png' alt='현대해상' /></a></li><li><a href='http://hana-nanum.com/' target='_blank'><img src='/board_data/0000000148/00000001482022000001_file1.png' alt='하나금융나눔재단' /></a></li><li><img src='/board_data/0000000148/00000001482019000017_file1.png' alt='안지현법률사무소' /></li><li><a href='http://corp.megastudy.net/main.php' target='_blank'><img src='/board_data/0000000148/00000001482021000003_file1.png' alt='메가스터디교육(주)' /></a></li><li><a href='http://oddm.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000016_file1.png' alt='오드엠' /></a></li><li><a href='http://sonyunara.com' target='_blank'><img src='/board_data/0000000148/00000001482019000015_file1.png' alt='소녀나라' /></a></li><li><a href='http://mutnam.com' target='_blank'><img src='/board_data/0000000148/00000001482019000014_file1.jpg' alt='멋남' /></a></li><li><img src='/board_data/0000000148/00000001482019000010_file1.png' alt='인천탁주 제조 제1공장' /></li><li><a href='http://www.dhk.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000066_file1.jpg' alt='DHK' /></a></li><li><a href='http://www.saewoon.com/' target='_blank'><img src='/board_data/0000000148/00000001482019000007_file1.jpg' alt='(주)세운인더스트리' /></a></li><li><img src='/board_data/0000000148/00000001482019000003_file1.png' alt='진성금속' /></li><li><img src='/board_data/0000000148/00000001482019000004_file1.png' alt='㈜블루밍투어' /></li><li><img src='/board_data/0000000148/00000001482019000002_file1.png' alt='여나유치원 어머니회' /></li><li><img src='/board_data/0000000148/00000001482025000083_file1.png' alt='린' /></li><li><img src='/board_data/0000000148/00000001482025000082_file1.png' alt='더블유비알(w.b.r)' /></li><li><a href='http://blog.naver.com/jejutrans24' target='_blank'><img src='/board_data/0000000148/00000001482025000081_file1.jpg' alt='제주트랜스(삼다점)' /></a></li><li><img src='/board_data/0000000148/00000001482025000080_file1.jpg' alt='램커피' /></li><li><img src='/board_data/0000000148/00000001482025000079_file1.jpg' alt='우소아청소년의원' /></li><li><img src='/board_data/0000000148/00000001482025000078_file1.jpg' alt='광교세무법인논현지점' /></li><li><a href='http://blog.naver.com/lr1cr' target='_blank'><img src='/board_data/0000000148/00000001482025000077_file1.png' alt='셰르파수학학원' /></a></li><li><img src='/board_data/0000000148/00000001482025000076_file1.png' alt='엔제이 솔루션' /></li><li><img src='/board_data/0000000148/00000001482025000075_file1.jpg' alt='부영조경' /></li><li><img src='/board_data/0000000148/00000001482025000074_file1.jpg' alt='그림책방 지음' /></li><li><a href='http://www.jungsoft.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000073_file1.png' alt='정소프트' /></a></li><li><a href='http://seoulease.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000072_file1.jpg' alt='서울이즈정형외과의원' /></a></li><li><a href='http://blog.naver.com/chezgoeun' target='_blank'><img src='/board_data/0000000148/00000001482025000071_file1.jpg' alt='세상의모든레시피' /></a></li><li><img src='/board_data/0000000148/00000001482025000070_file1.jpg' alt='하이썬텍' /></li><li><img src='/board_data/0000000148/00000001482025000069_file1.jpg' alt='선도소바' /></li><li><img src='/board_data/0000000148/00000001482025000068_file1.jpg' alt='학이락영어' /></li><li><img src='/board_data/0000000148/00000001482025000067_file1.jpg' alt='미홍실' /></li><li><img src='/board_data/0000000148/00000001482025000066_file1.jpg' alt='하늘치과' /></li><li><img src='/board_data/0000000148/00000001482025000065_file1.jpg' alt='미라클퍼니처' /></li><li><img src='/board_data/0000000148/00000001482025000064_file1.png' alt='다담에스한의원' /></li><li><img src='/board_data/0000000148/00000001482025000063_file1.jpg' alt='승평건설(주)' /></li><li><a href='http://smartstore.naver.com/duckshopping/' target='_blank'><img src='/board_data/0000000148/00000001482025000062_file1.jpg' alt='덕샵' /></a></li><li><img src='/board_data/0000000148/00000001482025000061_file1.png' alt='(주)어나더레벨' /></li><li><img src='/board_data/0000000148/00000001482025000060_file1.jpg' alt='운수개발' /></li><li><img src='/board_data/0000000148/00000001482025000059_file1.jpg' alt='국어논술이안학원' /></li><li><img src='/board_data/0000000148/00000001482025000058_file1.jpg' alt='(주)와와식품' /></li><li><a href='http://blog.naver.com/ilta6255111' target='_blank'><img src='/board_data/0000000148/00000001482025000057_file1.jpg' alt='일타수학영어학원' /></a></li><li><img src='/board_data/0000000148/00000001482025000056_file1.jpg' alt='제나아트컨서베이션' /></li><li><img src='/board_data/0000000148/00000001482025000055_file1.jpg' alt='세무법인 송정티앤씨' /></li><li><img src='/board_data/0000000148/00000001482025000054_file1.jpg' alt='조아설비' /></li><li><img src='/board_data/0000000148/00000001482025000053_file1.jpg' alt='새봄약국' /></li><li><a href='http://f-actorylab.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000052_file1.jpg' alt='(주)에프엑토리랩' /></a></li><li><a href='http://kikium.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000051_file1.png' alt='키움성장의원' /></a></li><li><a href='http://kindmarket.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482025000050_file1.jpg' alt='카인드랩' /></a></li><li><img src='/board_data/0000000148/00000001482025000049_file1.jpg' alt='케이매쓰수학학원' /></li><li><a href='http://blog.naver.com/banpo__1325' target='_blank'><img src='/board_data/0000000148/00000001482025000048_file1.png' alt='반포서래학원' /></a></li><li><img src='/board_data/0000000148/00000001482025000047_file1.jpg' alt='차지영영어교습소' /></li><li><img src='/board_data/0000000148/00000001482025000046_file1.jpg' alt='세주세무회계사무소' /></li><li><a href='http://blog.naver.com/jykymy' target='_blank'><img src='/board_data/0000000148/00000001482025000045_file1.png' alt='현대L&C 현대벽지 가온상사' /></a></li><li><img src='/board_data/0000000148/00000001482025000044_file1.jpg' alt='바리스타폴커피칸타타' /></li><li><img src='/board_data/0000000148/00000001482025000043_file1.jpg' alt='신용지게차' /></li><li><img src='/board_data/0000000148/00000001482025000042_file1.jpg' alt='명이비인후과' /></li><li><img src='/board_data/0000000148/00000001482025000041_file1.jpg' alt='에이치디컨설팅' /></li><li><img src='/board_data/0000000148/00000001482025000039_file1.jpg' alt='주식회사우경레이블' /></li><li><img src='/board_data/0000000148/00000001482025000038_file1.png' alt='비자요가' /></li><li><a href='http://blog.naver.com/onlandflower' target='_blank'><img src='/board_data/0000000148/00000001482025000037_file1.jpg' alt='오늘그리고꽃' /></a></li><li><img src='/board_data/0000000148/00000001482025000036_file1.jpg' alt='아키캣츠플러스주식회사' /></li><li><img src='/board_data/0000000148/00000001482025000035_file1.jpg' alt='(주)에스앤에스' /></li><li><a href='http://www.wavelord.co.kr/bbs/board.php?bo_table=wavelord' target='_blank'><img src='/board_data/0000000148/00000001482025000034_file1.jpg' alt='웨이브로드 주식회사' /></a></li><li><img src='/board_data/0000000148/00000001482025000033_file1.jpg' alt='에프에프스튜디오' /></li><li><a href='http://songheon.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000032_file1.png' alt='법률사무소 송헌' /></a></li><li><a href='http://www.polymer.co.kr/main.do' target='_blank'><img src='/board_data/0000000148/00000001482025000031_file1.jpg' alt='한국고분자시험연구소 주식회사' /></a></li><li><a href='http://blog.naver.com/sejoongclinic' target='_blank'><img src='/board_data/0000000148/00000001482025000030_file1.jpg' alt='세중한의원청라점' /></a></li><li><img src='/board_data/0000000148/00000001482025000029_file1.jpg' alt='(주)준엔지니어링' /></li><li><img src='/board_data/0000000148/00000001482025000028_file1.jpg' alt='(유)그린에너지매니지먼트아시아' /></li><li><a href='http://granhand.com/?NaPm=ct%3Dmh2u3v27%7Cci%3Dcheckout%7Ctr%3Dds%7Ctrx%3Dnull%7Chk%3Dc9194babad72f13eef9' target='_blank'><img src='/board_data/0000000148/00000001482025000027_file1.png' alt='그랑핸드' /></a></li><li><a href='http://www.dgtoktalk.com/main/index.php' target='_blank'><img src='/board_data/0000000148/00000001482025000026_file1.jpg' alt='톡톡구강내과치과의원' /></a></li><li><a href='http://blog.naver.com/bphansoa' target='_blank'><img src='/board_data/0000000148/00000001482025000025_file1.jpg' alt='우리소아청소년과' /></a></li><li><a href='http://blog.naver.com/geept' target='_blank'><img src='/board_data/0000000148/00000001482025000024_file1.jpg' alt='우리가정의원' /></a></li><li><a href='http://www.sejeonyegun.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000023_file1.jpg' alt='(주)세전예건' /></a></li><li><img src='/board_data/0000000148/00000001482025000022_file1.jpg' alt='주식회사 인터테크코리아' /></li><li><img src='/board_data/0000000148/00000001482025000021_file1.png' alt='두부삼촌네방앗간' /></li><li><img src='/board_data/0000000148/00000001482025000020_file1.jpg' alt='호자인터내셔널' /></li><li><a href='http://https://beatkor.com/' target='_blank'><img src='/board_data/0000000148/00000001482025000019_file1.png' alt='주식회사비트인터렉티브' /></a></li><li><img src='/board_data/0000000148/00000001482025000018_file1.jpg' alt='조인선클레이' /></li><li><img src='/board_data/0000000148/00000001482025000017_file1.jpg' alt='마스디자인' /></li><li><img src='/board_data/0000000148/00000001482025000016_file1.jpg' alt='애자일스튜디오' /></li><li><img src='/board_data/0000000148/00000001482025000015_file1.jpg' alt='신방주유소' /></li><li><img src='/board_data/0000000148/00000001482025000014_file1.jpg' alt='리버빌공인중개사사무소' /></li><li><img src='/board_data/0000000148/00000001482025000013_file1.jpg' alt='호안영어전문학원' /></li><li><a href='http://https://www.youtube.com/channel/UCredhkRGPF1Xx_Sxn66kDrw' target='_blank'><img src='/board_data/0000000148/00000001482025000012_file1.jpg' alt='구슬쥬' /></a></li><li><img src='/board_data/0000000148/00000001482025000011_file1.png' alt='한우플러스' /></li><li><img src='/board_data/0000000148/00000001482025000010_file1.jpg' alt='수내통닭' /></li><li><img src='/board_data/0000000148/00000001482025000009_file1.jpg' alt='B&B미용재료상사' /></li><li><img src='/board_data/0000000148/00000001482025000008_file1.png' alt='주식회사 아마존탁송' /></li><li><img src='/board_data/0000000148/00000001482025000007_file1.png' alt='에스제이솔루텍' /></li><li><img src='/board_data/0000000148/00000001482025000006_file1.jpg' alt='산마태오 주식회사' /></li><li><img src='/board_data/0000000148/00000001482025000005_file1.jpg' alt='주식회사다우리' /></li><li><a href='http://blog.naver.com/happyartclass' target='_blank'><img src='/board_data/0000000148/00000001482025000004_file1.jpg' alt='즐거운 미술교습소' /></a></li><li><a href='http://www.fursyskorea.com/main#' target='_blank'><img src='/board_data/0000000148/00000001482025000002_file1.jpg' alt='퍼시스코리아' /></a></li><li><img src='/board_data/0000000148/00000001482025000001_file1.jpg' alt='에스에이엠티' /></li><li><a href='http://www.smpa.go.kr/home/homeIndex.do?menuCode=ga' target='_blank'><img src='/board_data/0000000148/00000001482021000005_file1.png' alt='관악경찰서' /></a></li><li><a href='http://www.samsungsds.com/kr/index.html' target='_blank'><img src='/board_data/0000000148/00000001482020000010_file1.png' alt='삼성SDS' /></a></li><li><a href='http://www.samsungsdi.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000009_file1.png' alt='삼성SDI' /></a></li><li><a href='http://www.samsungdisplay.com/kor/index.jsp' target='_blank'><img src='/board_data/0000000148/00000001482020000007_file1.jpg' alt='삼성디스플레이' /></a></li><li><a href='http://i-aurora.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482020000002_file1.jpg' alt='아이오로라' /></a></li><li><a href='http://www.snue.ac.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000063_file1.png' alt='서울교육대학교' /></a></li><li><a href='http://www.samsungshi.com' target='_blank'><img src='/board_data/0000000148/00000001482019000058_file1.png' alt='삼성중공업' /></a></li><li><a href='http://www.samsungcnt.com' target='_blank'><img src='/board_data/0000000148/00000001482019000057_file1.png' alt='삼성물산' /></a></li><li><a href='http://www.kbsmc.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000056_file1.png' alt='강북삼성병원' /></a></li><li><a href='http://www.samsungbs.com' target='_blank'><img src='/board_data/0000000148/00000001482019000055_file1.png' alt='삼성비지니스솔루션' /></a></li><li><a href='http://www.lottebp.com' target='_blank'><img src='/board_data/0000000148/00000001482019000052_file1.png' alt='롯데이네오스화학' /></a></li><li><a href='http://www.korins.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000050_file1.png' alt='㈜코린스' /></a></li><li><a href='http://www.sunmyung.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000048_file1.png' alt='선명C&P' /></a></li><li><a href='http://www.brandnewmusic.co.kr/' target='_blank'><img src='/board_data/0000000148/00000001482019000043_file1.png' alt='브랜뉴뮤직' /></a></li><li><a href='http://happybean.naver.com' target='_blank'><img src='/board_data/0000000148/00000001482019000041_file1.png' alt='네이버 해피빈' /></a></li><li><a href='http://www.sjet.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000031_file1.png' alt='(주)세진이앤드티' /></a></li><li><a href='http://www.buljaba.co.kr' target='_blank'><img src='/board_data/0000000148/00000001482019000022_file1.png' alt='유일티엔에스(주)' /></a></li><li><a href='http://www.kia.com/kr/main.html' target='_blank'><img src='/board_data/0000000148/00000001482019000021_file1.png' alt='기아 주식회사' /></a></li><li><a href='http://www.gaul-acc.com' target='_blank'><img src='/board_data/0000000148/00000001482019000018_file1.png' alt='가율회계법인' /></a></li><li><a href='http://www.as-sang.com' target='_blank'><img src='/board_data/0000000148/00000001482019000013_file1.png' alt='안성서울방향휴게소' /></a></li><li><a href='http://www.borimlogis.com' target='_blank'><img src='/board_data/0000000148/00000001482019000012_file1.jpg' alt='㈜보림로지스틱스 천안삼거리휴게소' /></a></li><li><a href='http://www.dkelevator.com' target='_blank'><img src='/board_data/0000000148/00000001482019000011_file1.png' alt='대광엘리베이터' /></a></li><li><a href='http://www.hdsteel.co.kr/index.htm' target='_blank'><img src='/board_data/0000000148/00000001482019000009_file1.jpg' alt='현대스텐레스㈜' /></a></li><li><img src='/board_data/0000000148/00000001482019000008_file1.png' alt='(주)이엔지세기시설' /></li><li><a href='http://www.songrim1.com' target='_blank'><img src='/board_data/0000000148/00000001482019000006_file1.png' alt='(주)송림원' /></a></li><li><img src='/board_data/0000000148/00000001482019000005_file1.png' alt='(주)제이앤피' /></li>
+                        </ul>
+                    </div>                 
+                </div>                
+
+            </article>
+        </section>
+    </div>
+</div>
+<!--scontainer E-->
+
+<!--footer S-->
+<footer id="wrap_footer">
+	<script>
+
+ $(document).ready(function(){
+			$(".bt").click(function(){
+				$(".footer_menu").slideToggle("slow");
+			});
+			
+			$(".footer_open_bt").click(function(){
+			$(".footer_close_bt").show();
+				$(".footer_open_bt").hide();
+			});
+			$(".footer_close_bt").click(function(){
+			$(".footer_open_bt").show();
+				$(".footer_close_bt").hide();
+			});
+			
+		});
+
+</script>
+
+<p class="bt footer_open_bt">SITE MAP</p>
+<p class="bt footer_close_bt">SITE MAP</p>
+<div class="footer_menu footer_menu_slide">
+    <div class="f_wrap">
+        <ul class="f_menu">
+        	<li><b>BTF 푸른나무재단</b></li>
+            <li><a href="/company/com01.asp?scrID=0000000098&pageNum=1&subNum=1&ssubNum=1">재단소개</a></li>
+            <li><a href="/company/com02_01.asp?scrID=0000000099&pageNum=1&subNum=2&ssubNum=1">인사말</a></li>
+            <li><a href="/company/com03_03.asp?scrID=0000000100&pageNum=1&subNum=3&ssubNum=1">연혁</a></li>
+            <li><a href="/company/com04.asp?scrID=0000000101&pageNum=1&subNum=4&ssubNum=1">CI</a></li>
+            <li><a href="/company/com05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1">조직현황</a></li>
+            <li><a href="/company/com06.asp?scrID=0000000103&pageNum=1&subNum=6&ssubNum=1">홍보대사</a></li>
+            <li><a href="/company/com07.asp?scrID=0000000104&pageNum=1&subNum=7&ssubNum=1">오시는길</a></li>
+        </ul>
+        <ul class="f_menu">
+        	<li><b>재단소식</b></li>
+            <li><a href="/board/board_bagic/board_list.asp?scrID=0000000105&pageNum=2&subNum=1&ssubNum=1">공지사항</a></li>
+            <li><a href="/board/board_photo_new/board_list.asp?scrID=0000000207&pageNum=2&subNum=2&ssubNum=1">언론보도</a></li>
+			<!-- <li><a href="/board/board_online_tour/board_list.asp?scrID=0000000168&pageNum=2&subNum=3&ssubNum=1">기관방문</a></li> -->
+            <li><a href="/board/board_recruit/board_list.asp?scrID=0000000154&pageNum=2&subNum=3&ssubNum=1">채용안내</a></li>
+        </ul>
+        <ul class="f_menu">
+        	<li><b>사업소개</b></li>
+            <li><a href="/business/bus01_01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1">상담 · 사업</a></li>
+            <li><a href="/business/bus02.asp?scrID=0000000109&pageNum=3&subNum=2&ssubNum=1">교육</a></li>
+            <li><a href="/business/bus03.asp?scrID=0000000110&pageNum=3&subNum=3&ssubNum=1">인식개선활동</a></li>
+            <li><a href="">대현장학사업</a></li>     
+        </ul>
+        <ul class="f_menu">
+        	<li><b>기부하기</b></li>
+            <li><a href="/support/sub05.asp?scrID=0000000113&pageNum=4&subNum=1&ssubNum=1">정기·일시기부</a></li>
+            <li><a href="/board/board_heritage/board_list.asp?scrID=0000000212&pageNum=4&subNum=2&ssubNum=1">유산기부</a></li>
+            <li><a href="/board/board_land/board_form.asp?scrID=0000000213&pageNum=4&subNum=3&ssubNum=1">부동산기부</a></li>
+            <li><a href="/board/board_coin/board_form.asp?scrID=0000000214&pageNum=4&subNum=4&ssubNum=1">가상자산기부</a></li>
+			<li><a href="/board/board_online_blue/board_form.asp?scrID=0000000202&pageNum=4&subNum=3&ssubNum=1">고액기부</a></li>
+            <li><a href="/support/sub03.asp?scrID=0000000144&pageNum=4&subNum=6&ssubNum=1">재능·물품기부</a></li>
+            <li><a href="/support/sub04.asp?scrID=0000000147&pageNum=4&subNum=7&ssubNum=1">기업기부</a></li>
+			<li><a href="/board/board_honor/board_list.asp?scrID=0000000203&pageNum=4&subNum=6&ssubNum=1">명예의 전당</a></li>
+        </ul>
+        <ul class="f_menu">
+        	<li><b>캠페인</b></li>
+            <li><a href="/board/board_online_survey/board_form.asp?scrID=0000000169&pageNum=5&subNum=1&ssubNum=1">비폭력 지지 서명</a></li>
+            <li><a href="/btf_star/btf_star.asp?scrID=0000000201&pageNum=5&subNum=2&ssubNum=1">비 더 블루스타</a></li>
+			<li><a href="/campaign/camp02.asp?scrID=0000000205&pageNum=5&subNum=3&ssubNum=1">비긴어게인</a></li>
+			<li><a href="/campaign/camp03.asp?scrID=0000000209&pageNum=5&subNum=4&ssubNum=1">학교폭력제로@광운</a></li>
+            <li><a href="/board/board_photo_campaign1/board_list.asp?scrID=0000000117&pageNum=5&subNum=5&ssubNum=1">소셜 펀딩</a></li>
+            <li><a href="/board/board_photo_campaign2/board_list.asp?scrID=0000000118&pageNum=5&subNum=6&ssubNum=1">펀딩 후기</a></li>
+        </ul>
+        <ul class="f_menu">
+        	<li><b>자료실</b></li>
+            <li><a href="/board/board_photo/board_list.asp?scrID=0000000119&pageNum=6&subNum=1&ssubNum=1">뉴스레터</a></li>
+            <li><a href="/board/board_report/board_list.asp?scrID=0000000120&pageNum=6&subNum=3&ssubNum=1">연차보고서</a></li>
+            <li><a href="/board/board_pdf/board_list.asp?scrID=0000000160&pageNum=6&subNum=4&ssubNum=1">투명경영</a></li>
+            <!--li><a href="">연구자료</a></li>
+            <li><a href="">발간물</a></li-->
+        </ul>
+    </div>
+</div>
+
+<div class="footer_menu2">
+    <div class="f_wrap f_wrap_re">  
+        <ul>
+            <li><a href="/board/board_recruit/board_list.asp?scrID=0000000154&pageNum=2&subNum=3&ssubNum=1">인재채용</a></li>
+            <!-- <li><a href="https://bit.ly/2SM4U60" target="_blank">후원·제휴문의</a></li> -->
+            <li><a href="#" onClick="agree=window.open('/agree/agree1.asp','이용약관','width=600,height=800,scrollbars=1'); return false;">이용약관</a></li>
+            <li><a href="#" onClick="agree=window.open('/agree/agree2.asp','개인정보취급방침','width=600,height=800,scrollbars=1'); return false;">개인정보취급방침</a></li>  
+            <li class="padding0 margin0 bg0"><a href="#" onClick="agree=window.open('/agree/agree3.asp','이메일무단수집거부','width=600,height=200,scrollbars=1'); return false;">이메일무단수집거부</a></li>
+        </ul>        
+        <div class="f_select">
+            <div class="f_menu_select">
+                <label>직영·운영시설 바로가기</label>
+                <select id="select_list">
+                    <option selected="selected">직영·운영시설 바로가기</option>
+                </select>
+            </div>
+            <div class="f_menu_select2">
+                <label>전국 지부 바로가기</label>
+                <select id="select_list2">
+                    <option selected="selected">전국 지부 바로가기</option>
+                </select>
+            </div>
+            <div class="f_menu_select3">
+                <label>기업사회공헌 바로가기</label>
+                <select id="select_list3">
+                    <option selected="selected">기업사회공헌 바로가기</option>
+                </select>
+            </div>
+
+			<div class="f_menu_select4">
+                <label>공익위반사항 신고</label>
+                <select id="select_list4">
+                    <option selected="selected">공익위반사항 신고</option>
+                </select>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+$(document).ready(function(){
+	//사이트 이름
+	var siteName = ["에듀지킴", "학교폭력SOS지원단","학교폭력화해분쟁조정센터", "서울시립청소년미디어센터", "서울시립노원청소년수련관", "서울시립금천청소년수련관", "방배유스센터", "서초구청소년상담복지센터", "금천구청소년상담복지센터", "노원구립상계청소년문화의집", "연수구립연수청소년문화의집", "서울남부교육지원청 꿈세움Wee센터", "서초교육복지센터"];
+	//사이트 주소
+	var siteLink = ["https://www.edujikim.com/", "/business/bus01.asp?scrID=0000000108&pageNum=3&subNum=1&ssubNum=1", "http://schooljikim.net","http://www.ssro.net/main/index.jsp", "http://youthcenter.makeapp24.com/", "http://www.cyc.or.kr/", "http://www.bb1318.com/", "http://www.bb1318.com/counseling-for-youth/cys-net/", "http://www.gc1388.or.kr/", "http://www.madiyc.or.kr/sub/committee.asp", "http://www.ysycc.kr/html/", "http://nbedu.sen.go.kr/CMS/support/support04/support0401/support040106/index.html", "http://www.damdamcenter.org/html/"];
+
+	var html = "";
+
+	for(var i=0; i<siteName.length; i++)
+		html += "<option value='"+ siteLink[i] +"'>"+ siteName[i] +"</option>";
+
+	$("#select_list").append(html).change(function(){
+		if($(this).val().length>3)
+			window.open($(this).val());
+	});
+	
+	//사이트 이름
+	var siteName2 = ["본부", "서울북부지부", "경기지부", "충북지부", "광주지부", "전남동부지부", "진주사천지부", "강원지부", "경북지부", "대구지부", "부산지부"];
+	//사이트 주소
+	var siteLink2 = ["/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1", "/company/com05_05.asp?scrID=0000000102&pageNum=1&subNum=5&ssubNum=1"];
+
+	var html = "";
+
+	for(var i=0; i<siteName2.length; i++)
+		html += "<option value='"+ siteLink2[i] +"'>"+ siteName2[i] +"</option>";
+
+	$("#select_list2").append(html).change(function(){
+		if($(this).val().length>3)
+			window.open($(this).val());
+	});
+	
+	//사이트 이름
+	var siteName3 = ["푸른코끼리(PUCO)", "아주사소한고백", "사이좋은 디지털 세상", "사이좋은 디지털 프렌즈", "KYMF 대한민국청소년미디어대전"];
+	//사이트 주소
+	var siteLink3 = ["https://www.bepuco.or.kr", "http://asagopost.com", "https://www.digital7942.org", "https://gooddigital79.org/", "http://kymf.ssro.net/mth/main"];
+
+	var html = "";
+
+	for(var i=0; i<siteName3.length; i++)
+		html += "<option value='"+ siteLink3[i] +"'>"+ siteName3[i] +"</option>";
+
+	$("#select_list3").append(html).change(function(){
+		if($(this).val().length>3)
+			window.open($(this).val());
+	});
+
+
+
+
+	//사이트 이름
+	var siteName4 = ["여성가족부", "국세청"];
+	//사이트 주소
+	var siteLink4 = ["http://www.mogef.go.kr", "http://www.nts.go.kr"];
+
+	var html = "";
+
+	for(var i=0; i<siteName4.length; i++)
+		html += "<option value='"+ siteLink4[i] +"'>"+ siteName4[i] +"</option>";
+
+	$("#select_list4").append(html).change(function(){
+		if($(this).val().length>3)
+			window.open($(this).val());
+	});
+});
+</script>
+
+<div class="footer_info">
+    <div class="f_wrap">
+        <img src="/images/common/logo_gray_new.svg" />
+        <ul>
+            <li>BTF 푸른나무재단</li>
+            <li>사업자등록번호 105-82-10003</li>
+			<li>대표자 이종익</li>
+            <li style="background:none">개인정보책임자 최선희</li>
+        </ul>
+        <ul>
+            <li>06650 서울특별시 서초구 서초대로 46길 88 청예단빌딩</li>
+            <li>대표전화 02-585-0098</li>
+            <li>팩스 02-585-0038</li>   
+            <li style="background:none">대표메일 <a href="mailto:jikim0098@btf.or.kr">jikim0098@btf.or.kr</a></li>       
+        </ul>
+		<ul>        
+            <li style="background:none">Copyright &copy; <b>BTF 푸른나무재단</b> All Right Reserved.</li>
+        </ul>
+    </div>
+</div>
+
+
+</footer>
+<!--footer E-->
+
+
+
+<!-- 팝업 -->
+<div id="modal" style="display: none;"></div>
+<!--
+<div class="pop" id="pop1">
+	<div class="img-wrap">
+		<a href="https://www.mindrun.co.kr/" target="_blank">
+			<img src="/images/popup/mindrun_before.jpg" class="before">
+			<img src="/images/popup/mindrun_after.jpg" class="after">
+		</a>
+	</div>
+	<div class="pop-btn-wrap">
+		<label class="today">
+			<input type="checkbox" style="display: none;">
+			<i class="chk"></i>
+			오늘 하루 보지 않을래요
+		</label>
+
+		<a href="javascript:;" class="pop-close">닫기</a>
+	</div>
+</div>
+-->
+
+<script>
+	function getCookie(cname) {
+		var name = cname + '=';
+		var ca = document.cookie.split(';');
+		for(var i=0; i<ca.length; i++) {
+			var c = ca[i];
+			while (c.charAt(0)==' ') c = c.substring(1);
+			if (c.indexOf(name) != -1) return c.substring(name.length,c.length);
+		}
+		return '';
+	}
+
+	function setCookie(cname, cvalue, exdays) {
+		var d = new Date();
+		d.setTime(d.getTime() + (exdays*24*60*60*1000));
+		var expires = 'expires='+d.toUTCString();
+		document.cookie = cname + '=' + cvalue + '; ' + expires;
+	}
+
+	$('.pop').each(function(){
+		var n = $(this).attr('id')
+
+		$(this).find('.today').click(function(){
+			if($(this).find('input:checkbox').is(':checked')) {
+				setCookie(n, 'Y', 1); 
+			}
+			else {
+				setCookie(n, '', -1);
+			}
+			//$(this).closest('#modal').hide();
+		})
+	})
+
+	$('.pop-close').click(function(){
+		$(this).closest('.pop').hide();
+
+		if ($('.pop:visible').length === 0) {
+			$('#modal').hide();
+		}
+	})
+
+	$(document).ready(function(){
+		cookiedata = document.cookie;
+
+		$('.pop').each(function(){
+			var n = $(this).attr('id')
+
+			if (cookiedata.indexOf(n+'=Y') < 0) {$(this).show();} 
+			else {$(this).hide();}
+		})
+
+		if ($('.pop:visible').length !== 0) {
+			$('#modal').show();
+		}
+
+		var today = new Date();
+		var hideDate = new Date('2026-01-01T00:00:00'); // 10월 12일 기준
+
+		// 날짜가 hideDate 이상이면 무조건 숨김
+		if (today >= hideDate) {
+			$('.hide1-1').remove()
+		}
+	});
+</script>
+
+</div>
+</body>
+</html>

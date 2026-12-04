@@ -2,14 +2,22 @@
 
 from __future__ import annotations
 
+import hashlib
 import unittest
 
 from import_knou_konula_2027 import (
-    QUALIFICATIONS, ROUND_QUALIFICATIONS, build_events, official_rows,
+    CALENDAR_PDF, EXPECTED_CALENDAR_PDF_SHA256, QUALIFICATIONS,
+    ROUND_QUALIFICATIONS, build_events, official_rows,
 )
 
 
 class KnouKonula2027Tests(unittest.TestCase):
+    def test_annual_calendar_pdf_is_preserved_as_evidence(self) -> None:
+        original = CALENDAR_PDF.read_bytes()
+        self.assertTrue(original.startswith(b"%PDF-"))
+        self.assertEqual(hashlib.sha256(original).hexdigest(),
+                         EXPECTED_CALENDAR_PDF_SHA256)
+
     def test_official_notice_has_three_planned_dates_for_five_qualifications(self) -> None:
         rows = official_rows()
         self.assertEqual(len(rows), 8)

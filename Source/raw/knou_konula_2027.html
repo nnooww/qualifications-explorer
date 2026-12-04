@@ -1,0 +1,750 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+    
+<!DOCTYPE HTML>
+<!--[if lt IE 7 ]><html dir="ltr" lang="ko" class="no-js ie ie6 lte7 lte8 lte9"><![endif]-->
+<!--[if IE 7 ]><html dir="ltr" lang="ko" class="no-js ie ie7 lte7 lte8 lte9"><![endif]--> 
+<!--[if IE 8 ]><html dir="ltr" lang="ko" class="no-js ie ie8 lte8 lte9"><![endif]-->
+<!--[if IE 9 ]><html dir="ltr" lang="ko" class="no-js ie ie9 lte9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!--><html dir="ltr" lang="ko" class="no-js"><!--<![endif]-->
+	<head>
+		<meta charset="UTF-8">
+		<title>
+			K2Web Wizard
+			
+		</title>
+		<meta property="og:url" content="http://www.k2web.co.kr/">
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="K2WebWizard">
+		<meta property="og:description" content="누구나 인터넷으로부터 자유롭기를 희망하며">
+		<meta name="generator" content="K2Web Wizard"> 
+
+ 
+		
+		
+			 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+	
+	
+
+
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta id="resResponsiveViewport" name="viewport" content="width=device-width, initial-scale=1, minimum-scale=0.5, maximum-scale=1, user-scalable=yes">
+	
+	<meta name="apple-mobile-web-app-title" content="">
+
+	<meta name="description" content=""/>
+	<meta name="keywords" content=""/>
+	<meta property="og:title" content=""/>
+	<meta property="og:site_name" content=""/>
+	
+	
+	
+	
+	<meta property="og:url" content="null?"/>
+	<meta property="og:image" content=""/>
+		
+	<meta property="og:description" content=""/>
+	
+	
+
+	<meta name="twitter:card" content="summary"/>
+	<meta name="twitter:title" content=""/>
+	
+	
+	
+	
+	<meta name="twitter:url" content="null?"/>
+	<meta name="twitter:image" content=""/>
+	
+	<meta name="twitter:description" content=""/>
+	
+		
+	
+	<meta name="generator" content="K2Web Wizard">
+	
+	
+	
+	
+	
+
+	<link rel="shortcut icon" href="/favicon_new.ico">
+	<link rel="stylesheet" href="/Web-home/_UI/css/common/mCustomScrollbar.css">
+	<link rel="stylesheet" href="/Web-home/_UI/css/common/blockUI.css">
+	<link rel="stylesheet" href="/Web-home/_SITES/css/content/content.css">
+
+	
+
+	
+	
+	
+	
+		
+	
+	
+
+	
+	<link rel="stylesheet" href="/Web-home/_UI/css/guide/responsive.css">
+	
+		
+		
+		
+		
+			<!-- ONLY PC -->
+			<link href="/Web-home/_UI/css/guide/responsiveDesktop.css" rel="stylesheet">
+		
+	
+
+	
+	
+		
+		
+		
+		
+			<!-- ONLY PC -->
+			<link href="/sites/prime/style/css/site_contents_Desktop.css" rel="stylesheet">
+		
+	
+	
+
+	<link rel="stylesheet" href="/Web-home/_SITES/css/fnct/fnct.css">
+	
+		
+		
+		
+		
+			<!-- ONLY PC -->
+			<link href="/Web-home/_SITES/css/fnct/fnctDesktop.css" rel="stylesheet">
+		
+	
+	
+	<!-- 통계로그 start -->
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+ 	
+		
+				
+		
+			 
+		
+			
+		
+	
+	<!-- 통계로그  -->
+	
+
+	<script src="/Web-home/js/jquery-1.9.1.min.js"></script>
+	<script src="/Web-home/js/jquery-ui-1.12.1.min.js"></script>
+	<script src="/Web-home/js/jquery-migrate-1.4.1.min.js"></script>
+	<script src="/Web-home/js/jquery-mCustomScrollbar.3.0.3.min.js"></script>
+	<script src="/Web-home/js/common.js"></script>
+	
+	<!-- [SITES:S] -->
+	<script>
+		var urlPattern = ".do";
+		var defaultTextSiteId = "prime";
+		var ctxPath = "";
+		var masterSkinIdData = "";
+		var menuSeqData = "";
+		var menuNmData = "";
+		var isLogCheckJS = "false";
+
+		
+		
+		//통계로그
+		$(document).ready(function(){
+			
+			var hostUrlCheck = document.location.hostname;
+	  		var hostCheck = hostUrlCheck.indexOf("homecms");
+	  	
+	  		if(hostCheck == -1){
+	  			if(isLogCheckJS == "true"){
+	  				
+					var hostUrlDevCheck = hostUrlCheck.indexOf("dev");
+					var devUrl = '';
+					var hostUrlData = defaultTextSiteId + '.knou.ac.kr';
+					var regionalOnlySiteId = '';
+					
+					if('regional' == defaultTextSiteId){
+						var regionalSeq = ['2376', '2382', '2388', '2394', '2400', '2408', '2415', '2421', '2427', '2433', '2439', '2445', '2453'];
+						var siteId = ['wseoul', 'wbusan', 'wdaegu', 'wincheon', 'wgwangju', 'wdaejeon', 'wulsan', 'wgyeonggi', 'wgangwon', 'wchungbuk', 'wjeonbuk', 'wgyeongnam', 'wjeju'];
+						
+						for(var i=0; i<siteId.length; i++ ){
+							if(menuSeqData == regionalSeq[i]){
+								regionalOnlySiteId = siteId[i];
+								hostUrlData = regionalOnlySiteId + '.knou.ac.kr';
+								break;
+							}
+						}
+					}
+					
+					if('knou' == defaultTextSiteId){
+						hostUrlData = 'www.knou.ac.kr';
+					}
+
+					var encodeMenuNm = encodeURI(menuNmData);
+					
+					if(hostUrlDevCheck != -1){
+						devUrl = "ndev";
+					}
+					
+					$('#logFrame').attr('src',"https://"+devUrl+"portal.knou.ac.kr/portal/common/HCDMakeHomepageLog.do?hostUrlData="+hostUrlData+"&menuNmData="+encodeMenuNm+"&hostUrlCheck="+hostUrlCheck);
+	  			}
+		  	}
+		});
+		
+	</script>
+	
+	
+
+	<!-- Slider -->
+	
+		
+		
+			<script src="/sites/prime/style/js/vendor/slick.min.js"></script>		
+		
+	
+	
+	
+		
+		
+			<!-- sub,popup,etc -->
+			<!-- Table Scroll -->
+			<script src="/sites/prime/style/js/vendor/niceScroll.min.js"></script>
+			<!-- Favorite 
+			<script src="/sites/prime/style/js/favorite.js"></script>
+			-->
+		
+	
+
+	<!-- [M/S RESOURCE] -->
+	
+	<!-- [FNCT RESOURCE STYLE] -->
+	
+	<!-- [END] -->
+
+	
+		
+		
+			
+		
+	
+	
+	
+	<link href="/sites/prime/style_edit/css/style.css" rel="stylesheet">
+	
+	
+	
+	<script src="/sites/prime/style_edit/js/script.js"></script>
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+<!--[if lt IE 9]>
+
+	<script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+	<script src="//ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script>
+	<script src="//oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+
+<![endif]-->
+	
+		
+		<style>
+		._fnctWrap{
+			overflow: hidden;
+			/*margin: 50px;*/
+		}
+		#divLoadBody {
+			display: none; 
+		}
+		</style>
+		
+
+
+<link rel="stylesheet" href="/Web-home/_UI/css/common/jquery-ui.css">
+<link rel="stylesheet" href="/Web-home/fnct/bbs/board_only_notice/css/style.css">
+
+
+    		<!--<script>
+    		/*function loaded(){  
+    			var element = document.getElementById('loading'); // 로딩 요소 
+    			element.parentNode.removeChild(element); // 요소 제거 
+   			} 
+   			// 로딩 이벤트에 등록 
+   			if(window.addEventListener){  
+   			      window.addEventListener('load', loaded, false);      
+   			    }else{
+   			      window.attachEvent('onload', loaded); 
+   			}
+   			 $(window).load(function(){
+   				  $('#loading').fadeOut(2000);
+			}); */
+			</script>
+			 <style>
+				#loading {
+					background: url("/Web-home/_UI/images/guide/loading.gif") no-repeat 50% 50% #fff;
+					position: fixed;
+					top: 0;
+					left: 0;
+					width: 100%;
+					height: 100%;
+					z-index: 9999;
+					text-indent: -5000px;
+				}
+			</style> -->
+ </head>
+<body class="_responsiveObj _langko">
+
+<!-- <div id="loading">
+L o a d i n g . . .    
+</div> -->
+
+	
+
+
+<div class="_fnctWrap">
+	
+
+	<div class="board-view-info">
+		
+		<div class="view-info">
+			<dl class="view-num">
+				<dt>글번호</dt>
+				<dd>823295</dd>
+            </dl>
+            <h2 class="view-title">
+                
+                2027. 민간자격시험 일정 안내(한국국공립대학평생교육원협의회)
+            </h2>
+        </div>
+        <div class="view-detail">
+            <div class="view-util">
+                
+				<dl class="writer">
+                    <dt>작성자</dt>
+                    <dd>
+						
+							
+								운영지원실
+							
+							
+							
+							
+						
+					</dd>
+				</dl>
+				<dl class="count">
+                    <dt>조회수</dt>
+                    <dd>79</dd>
+                </dl>
+				<dl class="write">
+                    <dt>등록일<!--작성일--></dt>
+                    <dd>2026.11.24</dd>
+                </dl>
+                <dl class="modify">
+                    <dt>수정일</dt>
+                    <dd>2026.11.24</dd>
+				</dl>
+                
+                <dl>
+					<dt class="ml10">
+						<input type="button" value="link복사" class="tiny-btn deco color1 " onclick="copyUrl('/bbs/prime/2075/823295/artclView.do?layout=unknown');">
+					</dt>
+                </dl>
+            </div>
+
+            <div class="view-share">
+                <div class="sns">
+                    
+                </div>
+                <div class="util">
+                    
+
+                    
+
+                    
+
+                    
+                </div>
+            </div>
+        </div>
+	</div>
+    <div class="view-con">
+		
+			
+				<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 13pt; line-height: 1.7; letter-spacing: 0px; margin: 0px;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 17px; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 28pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 255, 255); background-color: rgb(238, 93, 28);">㈔한국국공립대학평생교육원협의회</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 28pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 255, 255); background-color: rgb(238, 93, 28);"> 주</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 28pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 255, 255); background-color: rgb(238, 93, 28);">관:</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 28pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 255, 255); background-color: rgb(238, 93, 28);"> 2027년도 민간자격시험 일정</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 28pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 255, 255); background-color: rgb(238, 93, 28);"> 안내</span></span><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 13pt; line-height: 1.7; letter-spacing: 0px; margin: 0px;"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);">1. 자격증 및 교과목 안내</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 13pt; line-height: 1.7; letter-spacing: 0px; margin: 0px;"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6; color: rgb(102, 102, 102); font-family: 'Noto Light'; font-size: 18px;">
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6;">
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6;">
+<table cellspacing="0" cellpadding="0" border="1" summary="2024. 민간자격시험" data-namo-fixed="true" style="text-size-adjust: 100%; -webkit-font-smoothing: antialiased; width: 1208px; border-collapse: collapse; border-spacing: 0px; table-layout: fixed; text-align: center; position: relative; height: 409px; font-size: 13pt; border-width: 0px; border-color: rgb(0, 0, 0); border-style: solid; background-color: rgb(255, 255, 255);">
+<tbody style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 275px; height: 38px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">자격명</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 423px; height: 38px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">운영 교과목명</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 120px; height: 38px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">자격종류</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 300px; height: 38px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">자격발급기관</p></th>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 36px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;꽃&middot;나무놀이인성교육사2급<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 36px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;꽃&middot;나무놀이 인성교육사 취득준비과정 ⑴ ~ ⑵</p></td>
+<td colspan="1" rowspan="6" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 98px; height: 354px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">등록민간자격</p></td>
+<td colspan="1" rowspan="6" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 292px; height: 354px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">㈔한국국공립대학평생교육원협의회</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">(www.konula.or.kr)</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">062-530-0425</span></p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 147px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;다문화학생상담사2급<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 147px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화가족상담</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화청소년 상담이론</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화청소년 상담실제</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화청소년의 이해</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화청소년 이해를 위한 심리검사</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;다문화청소년 진로상담</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 44px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;어린이중국어한자지도사1급<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 44px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;어린이중국어지도사1급A, B*</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;* 2024년까지 운영한 '어린이 중국어/한자 지도사 1급&nbsp;</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp; &nbsp;취득준비과정 ⑴ ~ ⑵' 과목과 동일과목</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 38px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;어린이중국어한자지도사2급<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 38px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px;">&nbsp;어린이중국어지도사2급A~F*</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">* 2024년까지 운영한 '어린이 중국어/한자 지도사 2급&nbsp;</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp; &nbsp;취득준비과정 ⑴ ~ ⑹' 과목과 동일과목</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 42px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;영어독서지도사</span></p></td>
+<td rowspan="1" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 42px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;영미드라마 읽기</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;영어독서와 문화 이해</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;챕터북 읽기</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td colspan="1" rowspan="1" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 265px; height: 42px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">&nbsp;스피치지도사2급<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p></td>
+<td rowspan="1" colspan="1" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 425px; height: 42px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;오수향의 스피치지도사과정 총 3회 수료</p></td>
+</tr>
+</tbody>
+</table></div></div></div>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);">2. 자격시험 일정</span> ※상세일정은 붙임파일 참조</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></p>
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6; color: rgb(102, 102, 102); font-family: 'Noto Light'; font-size: 18px;">
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6;">
+<div class="con-table" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; position: relative; line-height: 1.6;">
+<table cellspacing="0" cellpadding="0" border="1" summary="2024. 민간자격시험일정" data-namo-fixed="true" style="text-size-adjust: 100%; -webkit-font-smoothing: antialiased; width: 1064px; border-collapse: collapse; border-spacing: 0px; table-layout: fixed; text-align: center; position: relative; height: 256px; font-size: 13pt; border-width: 0px; border-color: rgb(0, 0, 0); border-style: solid; background-color: rgb(255, 255, 255);">
+<tbody style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;" data-pp_r-s="">
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 232px; height: 30px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">구분</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 243px; height: 30px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">2분기(3월)</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 249px; height: 30px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">3분기(7월)</p></th>
+<th scope="col" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; text-align: center; font-family: 'Noto DemiLight'; font-weight: normal; background: rgb(238, 238, 238); padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; width: 250px; height: 30px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">4분기(9월)</p></th>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;" data-pp_r-s="">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;응시원서 접수 및 응시료 납부</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="text-align: left;"><span style="text-align: left;">&nbsp;2027. 2. 8. ~ 2. 19.<br></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;" data-pp_r-s="">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="color: rgb(102, 102, 102);"></span>2027. 6. 7. ~ 6. 11.</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 8. 17. ~ 8. 24.</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;응시취소 및 환불</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 3. 2.&nbsp; ~ 3.&nbsp; 5. 18시까지</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 7. 5. ~ 7. 9. 18시까지</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 9.&nbsp; 6. ~ 9. 10. 18시까지</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;응시표 출력</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 3. 8. ~ 시험 당일까지</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 7. 13. ~ 시험 당일까지</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 9. 20. ~ 시험 당일까지</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;<span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(255, 0, 0);">시험일</span></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;2027. 3. 13. (토)<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 10pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 9pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">*시험시간 추후 공지</span></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;2027. 7. 24. (토)&nbsp;<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 10pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 9pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold;">*시험시간 추후 공지</span></span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;2027. 9. 25. (토)<br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp;</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 13pt; line-height: 1.7; letter-spacing: 0px; margin: 0px;"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 9pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(102, 102, 102);">*시험시간 추후 공지</span></span></p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;합격자 발표(변동 가능)</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 4. 6.(화) 예정</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 8. 10. (화) 예정</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 32px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;2027. 10. 12.(화) 예정</p></td>
+</tr>
+<tr style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;">
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background: rgb(255, 242, 204); width: 221px; height: 66px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;프라임칼리지</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;자격시험 실시 예정 종목</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 233px; height: 66px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;<span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px;">- 영어독서지도사</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;- 다문화학생상담사2급</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;<span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px;">- 어린이중국어한자지도사1급</span></p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 240px; height: 66px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;- 어린이중국어한자지도사2급</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;- 꽃&middot;나무놀이인성교육사2급</p></td>
+<td style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-family: 'Noto DemiLight'; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; width: 241px; height: 66px; padding: 13px 15px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); font-size: 17px; border-image: initial !important;">
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;- 영어독서지도사</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;- 스피치지도사2급</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; line-height: 1.7; letter-spacing: 0px; text-align: left;">&nbsp;<span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px;">- 다문화학생상</span><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px;">담사2급</span></p></td>
+</tr>
+</tbody>
+</table></div></div></div>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp; * 교과목 운영 조정 등에 따라 시기별 응시 가능 자격종목이 달라질 수 있습니다.</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;** 상기 일정은 협의회 운영 상황에 따라 달라질 수 있습니다.</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">*** <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">본 민간자격은 자격기본법 규정에 따라 등록한 민간자격으로, 국가로부터 인정받은 공인자격이 아닙니다.</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);">3. 참고사항</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;(1) 해당 자격증에 포함된 교과목을 <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">모두 이수하면, 자격증 시험 응시 기회</span>가 주어집니다.</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;(2) 1급 자격증의 경우, <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">2급 자격시험에 합격하고 자격취득이 완료되어야 응시가 가능</span>합니다.</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp; &nbsp; &nbsp;단, 해당 자격종목의 등급 과정을 모두 수료하였을 경우 동시에 응시 가능하며, 상위등급만 합격 시 하위등급 합격 시까지 상위등급 자격증 발급이 보류됩니다.</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;(3) <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(255, 0, 0);">시험형식:</span> <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; color: rgb(0, 0, 255); font-weight: bold;">출석시험</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;(4) <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(255, 0, 0);">응시장소:</span> <span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">방송대 대학로 본부 열린관(서울시 종로구 소재)</span> ※ 타 지역에서 동시에 진행되지 않습니다</p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);"><br style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased;"></span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; font-size: 16pt; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; background-color: rgb(238, 238, 238);">☎ 문의처</span></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);"><span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(0, 0, 255);">&nbsp; (1) 자격시험 신청 및 발급 등 문의:</span> ㈔한국국공립대학평생교육원협의회 062-531-6770 /&nbsp;&nbsp;<a href="http://www.konula.or.kr/" target="_blank" style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; border: 0px; text-decoration: none; color: rgb(0, 0, 0);">www.konula.or.kr</a></p>
+<p style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; margin: 0px; padding: 0px; font-family: 'Noto DemiLight'; font-size: 17px; line-height: 1.7; color: rgb(102, 102, 102);">&nbsp;&nbsp;<span style="box-sizing: border-box; text-size-adjust: 100%; -webkit-font-smoothing: antialiased; line-height: 1.7; letter-spacing: 0px; margin: 0px; font-weight: bold; color: rgb(255, 0, 0);">(2) 교과목 운영 및 응시 등 문의:</span>&nbsp; &nbsp;프라임칼리지 운영지원실 비학위과정운영팀 02-3668-4433~4</p>
+			
+			
+		
+	</div>
+
+    <div class="view-file">
+		
+			
+		
+			
+		
+			
+		
+
+		
+			
+			<dl class="row">
+				<dt class="title">첨부파일</dt>
+				<dd class="insert">
+					
+						
+							<ul>
+								
+									<li>
+										
+											<a href="/bbs/prime/2075/283842/download.do">
+										
+										2027년도 민간자격시험 일정 안내.pdf.pdf
+										
+											</a>
+										
+										
+											<a href="/bbs/prime/2075/283842/synapView.do" target="_blank" class="prev" >미리보기</a>
+										
+									</li>
+								
+							</ul>
+						
+						
+					
+				</dd>
+			</dl>
+		
+    </div>
+
+    
+
+	<div class="board-button view">
+		<form name="listForm" method="post" action="/bbs/prime/2075/artclList.do">
+			<input type="hidden" name="layout" value="" />
+			<input type="hidden" id="page" name="page" value="1">
+			<input type="hidden" name="srchColumn" value="">
+			<input type="hidden" name="srchWrd" value="">
+			<input type="hidden" name="bbsClSeq" value=""/>
+			<input type="hidden" name="bbsOpenWrdSeq" value="" />
+			<input type="hidden" name="rgsBgndeStr" value="">
+			<input type="hidden" name="rgsEnddeStr" value="">
+			<input type="hidden" name="isViewMine" value="false">
+			<input type="hidden" name="password" value="">
+
+
+			<div class="btn-control">
+				
+				
+                    
+                    
+                        
+                            
+                            
+                        
+                    
+                
+                
+                    
+                    
+                        
+                            
+                            
+                        
+                    
+				
+				<input type="submit" value="목록" class="btn-deco color3">
+			</div>
+		</form>
+	</div>
+
+    
+
+    
+</div>
+
+
+
+
+	
+
+<script defer src="/Web-home/fnct/bbs/board_only_notice/js/artclView.js"></script>
+
+	
+
+
+
+</body>
+</html>
+
+

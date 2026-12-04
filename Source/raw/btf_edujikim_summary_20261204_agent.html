@@ -1,0 +1,632 @@
+
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<title>BTF 푸른나무재단 교육센터(에듀지킴)</title>
+		<!--0-->    
+		<meta name="naver-site-verification" content="391a3798027c51f55749a869a17310dc1df67a7a" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+		<meta name="description" content="찾아가는 학교폭력 예방교육, 민간자격증, 전문가 연수">
+		<meta name="author" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<meta name="keywords" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<meta name="copyright" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<!--0-->
+		<meta property="og:type" content="website"> 
+		<meta property="og:title" content="BTF 푸른나무재단 교육센터(에듀지킴)">
+		<meta property="og:description" content="찾아가는 학교폭력 예방교육, 민간자격증, 전문가 연수">
+		<meta property="og:image" content="https://www.edujikim.com/images/edujikim.jpg">
+		<meta property="og:url" content="https://www.edujikim.com/">
+		<link rel="shortcut icon" href="https://www.edujikim.com/images/favicon.ico">
+		<link rel="stylesheet" href="/css/style.css" />
+		<link rel="stylesheet" href="/css/edu.css?v=250522" />
+		<link rel="stylesheet" href="/css/CommonUnitCss.css" />
+		<!-- Include a Sidr bundled CSS theme -->
+		<!-- <link rel="stylesheet" href="/css/jquery.sidr.dark.min.css"> -->
+
+		<!-- Include jQuery -->
+		<script src="/js/jquery.min.js"></script>
+		<!-- Include the Sidr JS -->
+		<!-- <script src="/js/jquery.sidr.min.js"></script> -->
+		<!-- 합쳐지고 최소화된 최신 자바스크립트 -->
+		<script src="/js/bootstrap.min.js"></script>
+		<script src="/js/jquery-latest.js"></script>
+		<script src="/inc/ie.js"></script>
+		<script src="/inc/common.js"></script>
+		<script src="/inc/js/flash.js"></script>
+		<script src="/js/https.js"></script>
+		<script type="text/javascript">
+		 /*전체메뉴*/
+		$(document).ready(function() {
+			$(".wrap_gnb").mouseover(function(e){
+				e.preventDefault();
+				$(".wrap_smenu").slideDown("fast");
+			});
+
+			$(".wrap_smenu a").click(function(e){
+				e.stopPropagation();
+				$(".wrap_smenu").slideUp("fast",function(){
+				})
+			});
+
+			$(".wrap_gnb ").mouseleave(function(e){
+				$(".wrap_smenu").slideUp("fast",function(){
+				})
+			});
+		});
+		</script>
+		<link rel="stylesheet" href="/css/skillBar.css" />
+		<link rel="stylesheet" href="/js/asPieProgress/css/asPieProgress.css">
+	</head><body class="sub">
+
+
+<script>
+$(function(){
+	$("#allmenu").hide();
+	$(".gnb a").mouseover(function(){
+		$("#allmenu").slideDown("fast");
+		//return false;
+	});
+		$("#allmenu").mouseleave(function(){
+		closeMenu();
+	});
+});
+function closeMenu()
+{
+	$("#allmenu").slideUp("fast");
+}
+
+
+function show_gnb(no) {
+	$(".snb").each( function() {
+		$(this).css("display", "none");
+	});
+	var obj = ".snb0" + no;
+	if (no > "00")	{
+		$(obj).css("display", "");
+	}
+}
+
+function hide_gnb(no) {
+//		for (var i = 1; i<=6; i++) {
+//			if (i != no){
+//				//$("#snb00" + i).css("display", "none");
+//			}
+//		}
+
+	$(".snb").each( function() {
+		$(this).css("display", "none");
+	});
+}
+
+var favoriteurl = '';
+var favoritetitle = '';
+
+</script>
+	<!--[s] header -->
+	<div id="header" class="navbar-fixed-top">
+		<!--[s] wrap_header-->
+		<div class="wrap_header">
+			<div class="logo lft">
+				
+					<a href="http://www.btf.or.kr/" target="_blank">
+						<img src="/images/logo2.png" width="126" onerror="this.src='/images/logo2.png'" alt="로고 클릭시 홈으로 이동"/>
+					</a>
+					<a  href="https://www.edujikim.com/index.asp">
+						<img src="/images/logo1.png" onerror="this.src='/images/logo1.png'" alt="로고 클릭시 홈으로 이동"/>
+					</a>
+				
+			</div>
+			
+		<script>
+			function login() {
+				var f = document.frm_Login;
+				//saveId(f);
+				if (f.txtUserid.value == "") {
+					alert("아이디를 입력해주세요");
+					f.txtUserid.focus();
+					return;
+				}
+				if (f.txtPassword.value == "") {
+					alert("비밀번호를 입력해주세요");
+					f.txtPassword.focus();
+					return;
+				}
+
+				f.submit();
+			}
+
+			function getid(form) {
+				if (document.getElementById("saveid")) {
+					if (getCookie("saveid") != undefined) {
+						form.saveid.checked = ((form.txtUserid.value = getCookie("saveid")) != "");
+						//if(form.saveid.checked) document.getElementById("txtUserid").style.background = "";
+					}
+					key_bg_check(form.txtUserid);
+				}
+			}
+
+			function getCookie(uName) {
+
+				var flag = document.cookie.indexOf(uName + '=');
+
+				if (flag != -1) {
+					flag += uName.length + 1
+					end = document.cookie.indexOf(';', flag)
+
+					if (end == -1) end = document.cookie.length
+					return unescape(document.cookie.substring(flag, end))
+				}
+			}
+
+			function setCookie(name, value, expiredays) {
+				//alert('aaa');
+				var todayDate = new Date();
+				todayDate.setDate(todayDate.getDate() + expiredays);
+				document.cookie　 = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+			}
+
+			function saveId(form) {
+				var expdate = 0;
+				// 기본적으로 30일동안 기억하게 함. 일수를 조절하려면 * 30에서 숫자를 조절하면 됨
+				if (form.saveid.checked) {
+					expdate = 30;
+				} else {
+					expdate = 0;
+				}
+				setCookie("saveid", form.txtUserid.value, expdate);
+			}
+
+			function go_findid() {
+				location.href = "/Member/Member_FindId_n.asp";
+			}
+
+			function groupCheck() {
+				location.href = "/Member/Member_Join_Intro.asp";
+				return;
+			}
+
+			function addfavoritesMain() {
+				try
+				{
+					window.external.AddFavorite(favoriteurl, favoritetitle)		
+				}
+				catch (e)
+				{
+					alert('이 브라우저에서는 즐겨찾기 기능을 사용할 수 없습니다.\n크롬/파이어폭스에서는 Ctrl 키와 D 키를 동시에 눌러서 즐겨찾기에 추가할 수 있습니다.'); 
+					return false;
+				}
+
+			}
+
+		</script>
+
+		<!--로그인-->
+		
+		<form name="frm_Login" action="https://www.edujikim.com/inc/inner_login_result.asp" method="post">
+		<input type="hidden" name="tReturnURL" value="/license/summary.asp">
+		<input type="hidden" name="tServerName" value="www.edujikim.com">
+		<div class="rgt">
+			<div class="topmenu_01">
+				<ul class="tmenu_01">
+					<li><a href="/Member/Member_FindId_n.asp">아이디 / 비밀번호찾기</a></li>
+					<li><a href="/Member/Member_Join_Intro.asp"><font color=blue>회원가입</font></a></li>
+				</ul>
+				<ul class="tmenu_02">
+					<li><a href="/index.asp">Home</a></li>
+					<li><a href="javascript:addfavoritesMain();">즐겨찾기추가</a></li>
+					<li class="end"><a href="/help/help_sitemap.asp">사이트맵</a></li>
+				</ul>
+			</div>
+			<div class="topmenu_02">
+				<label for="txtUserid" id="idlb"> 아이디 </label><input type="text" id="txtUserid" name="txtUserid" value="" tabindex="1" onkeyup="key_bg_check(this);" title="아이디"/>&nbsp;&nbsp;&nbsp;&nbsp;
+				<label for="txtPassword" id="passlb"> 비밀번호 </label><input type="password" id="txtPassword" name="txtPassword" value="" tabindex="2" onkeyup="key_bg_check(this);" onkeydown="javascript: if (event.keyCode == 13) {login();}" title="비밀번호" autocomplete="off"/>
+				<span class="top_btn btn_01" onClick="javascript:login();"> 로그인</span>
+				<!--<div class="popup" onclick="myFunction()"><i class="fa fa-question-circle"></i>최초로그인
+					<span class="popuptext" id="myPopup">최초 로그인 시 아이디/비밀번호는 사원번호를 입력하세요</span>-->
+				</div>
+			</div>
+		</div>
+		</form>
+		<!--//로그인-->
+
+		<script>
+		// When the user clicks on div, open the popup
+		function myFunction() {
+		  var popup = document.getElementById("myPopup");
+		  popup.classList.toggle("show");
+		}
+		</script>
+
+
+		<script>
+			getid(document.frm_Login);
+		</script>
+
+
+		</div>
+		<!--[e] wrap_header-->
+
+		<!--[s] back_gnb -->
+		<div class="back_gnb"><span class="info_img">매뉴바탕 이미지</span>
+			<!--[s] wrap_gnb -->
+			<div id="menu" class="wrap_gnb">
+				<ul class="gnb">
+					<li><a href="/license/summary.asp">민간자격증</a></li>
+					<li><a href="/prevent/prevent_intro.asp">찾아가는 예방교육</a></li>
+					<li><a href="/Apply/Apply_List.asp">교육신청</a></li>
+					<li><a href="/Studyroom/Studyroom_Study_List.asp?mcode=4">마이페이지</a></li>
+					<li><a href="/Consult/Consult_Inform_List.asp?mcode=51">학습지원</a></li>					
+				</ul>
+				<!--[s] allmenu-->
+				<div id="allmenu" style="display:none;">
+					<ul class="allmenu_ul">
+						<li class="smenu">
+							<div id="menu_0" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/license/summary.asp">자격증 개요</a></li>
+									<li><a href="/license/schedule.asp">연간 일정</a></li>
+									<li><a href="/license/license_list.asp">자격증 소개</a></li>
+								</ul>
+							</div>
+						</li>
+
+						<li class="smenu">
+							<div id="menu_2" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/prevent/prevent_intro.asp">사업 소개</a></li>
+									<li><a href="/prevent/prevent_apply.asp">교육 신청</a></li>
+									<li><a href="/prevent/prevent_List.asp">신청 확인</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_1" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Apply/Apply_List.asp">전체교육</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1001">민간자격증</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1002">전문가연수</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1003">강사양성</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1004">직무역량 강화과정</a></li>
+									
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_4" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Studyroom/Studyroom_Study_List.asp?mcode=4">학습중인 과정</a></li>
+									<li><a href="/Studyroom/studyroom_history_List.asp">학습완료 과정</a></li>
+									<li><a href="/Apply/Apply_Cancel.asp">교육신청확인/취소</a></li>
+									<li><a href="/Apply/Apply_Payment.asp">나의 결제정보</a></li>
+									<li><a href="/Member/Member_Edit.asp">개인정보수정</a></li>
+									<li><a href="/Studyroom/Studyroom_License_List.asp">자격증 취득 확인</a></li>
+									<li><a href="/license/license_apply_gate.asp">자격증 재발급</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_3" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Consult/Consult_Inform_List.asp">공지사항</a></li>
+									<li><a href="/Consult/Consult_Faq.asp">자주하는 질문</a></li>
+									<li><a href="/Consult/Consult_Qna_list.asp">물어보세요</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</div>
+				<!--[e] allmenu-->
+			</div>
+			<!--[e] wrap_gnb -->
+		</div>
+		<!--[e] back_gnb -->
+	</div>
+	<!--[e] header -->
+	
+	<div id="sub_container">
+		<div class="sub_content">
+
+			<!--[s] wrap_leftmenu-->
+			
+		<div class="wrap_leftmenu">
+			<ul class="leftmenu">
+				<li class="tit">License<span>민간자격증</span></li>
+				<li class="smenu active"><a href="/license/summary.asp">자격증 개요</a></li>
+				<li class="smenu"><a href="/license/schedule.asp">연간 일정</a></li>
+				<li class="smenu"><a href="/license/license_list.asp">자격증 소개</a></li>
+			</ul>
+		</div>
+		
+			<!--[e] wrap_leftmenu-->
+
+			<!--[s] wrap_contents-->
+			<div class="wrap_contents">
+				<!--[s] location-->
+				<ul class="nav">
+					<li>민간자격증</li>
+					<li>자격증 개요</li>
+				</ul>
+				<!--[e] location-->
+
+				<div class="content">
+					
+					
+					<div class="tabs_div">
+						<h3 class="tit1"><img src="/images/sub/bullet_big.gif" alt=""> 자격증 소개</h3>
+						
+						<table class="tb_03 center" title="자격증 소개">
+							<caption>자격증 소개</caption>
+							<colgroup>
+								<col style="width:30%;" />
+								<col style="width:15%;" />
+								<col style="width:15%;" />
+								<col style="width:20%;" />
+								<col style="width:20%;" />
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">자격명</th>
+									<th scope="col">등급</th>
+									<th scope="col">자격의 종류</th>
+									<th scope="col">등록번호</th>
+									<th scope="col">자격발급기관</th>
+								</tr>
+							</thead>
+							<tbody>									
+								<tr>
+									<td class="first_left">학교폭력상담사</td>
+									<td>1/2/3급</td>
+									<td rowspan="7">등록 민간자격</td>
+									<td>제2010-0266호</td>
+									<td rowspan="7">BTF 푸른나무재단</td>
+								</tr>
+								<tr>
+									<td class="first_left">학교폭력예방교육사</td>
+									<td>1/2/3급</td>
+									<td class="brr">제2010-0265호</td>
+								</tr>
+								<tr>
+									<td class="first_left">미디어중독상담사</td>
+									<td>단일등급</td>
+									<td class="brr">제2012-0918호</td>
+								</tr>
+								<tr>
+									<td class="first_left">미디어중독예방교육사</td>
+									<td>단일등급</td>
+									<td class="brr">제2012-1215호</td>
+								</tr>
+								<tr>
+									<td class="first_left">분노조절상담지도사</td>
+									<td>2/3급</td>
+									<td class="brr">제2015-003279호</td>
+								</tr>
+								<tr>
+									<td class="first_left">현장체험학습안전지도사</td>
+									<td>2급</td>
+									<td class="brr">제2015-004490호</td>
+								</tr>
+								<tr>
+									<td class="first_left">학교폭력갈등분쟁조정전문가</td>
+									<td>단일등급</td>
+									<td class="brr">제2017-001784호</td>
+								</tr>
+							</tbody>
+						</table>
+						
+
+
+						<h3 class="tit1"><img src="/images/sub/bullet_big.gif" alt=""> 자격증 취득 절차</h3>
+						
+						<div class="mgt_50 mgb_50 txt_cen"><img src="/images/sub/process01.gif" alt="자격증 취득 절차"></div>
+
+
+
+						<h3 class="tit1"><img src="/images/sub/bullet_big.gif" alt=""> 자격증 비용 안내 및 환불 규정</h3>
+						<h4 class="tit2"><img src="/images/sub/bullet_small.gif" alt=""> 비용 안내</h4>
+						
+						<table class="tb_03 center" title="비용 안내">
+							<caption>비용 안내</caption>
+							<colgroup>
+								<col style="width:35%;" />
+								<col style="width:20%;" />
+								<col style="width:20%;" />
+								<col style="width:25%;" />
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">자격명</th>
+									<th scope="col">세부내용</th>
+									<th scope="col">금액</th>
+									<th scope="col">총 비용</th>
+								</tr>
+							</thead>
+							<tbody>									
+								<tr>
+									<td class="first_left" rowspan="3">학교폭력상담사 1/2급<br>학교폭력예방교육사 1/2급</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="3"><strong>300,000원</strong></td>
+								</tr>
+								<tr>
+									<td>오프라인 교육비</td>
+									<td class="brr">100,000원</td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">학교폭력상담사 3급<br>학교폭력예방교육사 3급</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="2"><strong>200,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">미디어중독상담사<br>미디어중독예방교육사</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="2"><strong>200,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">분노조절상담지도사 2급</td>
+									<td>온라인 교육비</td>
+									<td>350,000원</td>
+									<td rowspan="2"><strong>400,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">분노조절상담지도사 3급</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="2"><strong>200,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">현장체험학습안전지도사 2급</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="2"><strong>200,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>
+								<tr>
+									<td class="first_left" rowspan="2">학교폭력갈등분쟁조정전문가</td>
+									<td>온라인 교육비</td>
+									<td>150,000원</td>
+									<td rowspan="2"><strong>200,000원</strong></td>
+								</tr>
+								<tr>
+									<td>자격 검정 수수료</td>
+									<td class="brr">50,000원</td>
+								</tr>								
+							</tbody>
+						</table>
+						<div class="font_color_orange mgt_10">※ 학교폭력갈등분쟁조정전문가 과정은 비상시과정으로 기관 사정에 의해 변경될 수 있습니다.</div><br>
+
+						<h4 class="tit2"><img src="/images/sub/bullet_small.gif" alt=""> 환불 규정</h4>						
+						<table class="tb_03" title="환불 규정">
+							<caption>환불 규정</caption>
+							<colgroup>
+								<col style="width:30%;" />
+								<col style="width:70%;" />
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">구분</th>
+									<th scope="col">내용</th>
+								</tr>
+							</thead>
+							<tbody>	
+								<tr>
+									<td>온라인</td>
+									<td>
+										- 개강일 이전 : 수강료 전액을 환불합니다.<br>
+										- 개강일 이후 수강기간의 7일 이내 : 납입한 수수료의 80%<br>
+										- 개강일 이후 수강기간의 15일 이내 : 납입한 수수료의 50%<br>
+										- 개강일 이후 수강기간의 15일이 지난 이후에는 환불이 불가합니다.<br>  
+										<span class="font_color_blue">※ 모든 강의는 개강일 이후 온라인 수강을 하지 않았을 경우에만 기간 내 환불 가능합니다.</span>
+									</td>									
+								</tr>								
+								<tr>
+									<td>오프라인</td>
+									<td>- 신청결제 완료된 이후 환불이 불가합니다.</td>
+								</tr>
+							</tbody>
+						</table>
+						<br>
+						<h4 class="tit2"><img src="/images/sub/bullet_small.gif" alt=""> 수강연기</h4>						
+						<table class="tb_03" title="수강연기">
+							<caption>수강연기</caption>
+							<colgroup>
+								<col style="width:30%;" />
+								<col style="width:70%;" />
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col">구분</th>
+									<th scope="col">내용</th>
+								</tr>
+							</thead>
+							<tbody>	
+								<tr>
+									<td>온라인</td>
+									<td>
+										- 수강 연기는 1회만 가능합니다.(1회 연기 후 재 연기 및 환불불가)<br>
+										- 수강 연기 처리 후에는 학습하신 내역이 모두 초기화됩니다. <br>
+										- 수강 연기 신청은 수강시작 7일 이내까지 가능합니다. <br>
+									</td>									
+								</tr>								
+								<tr>
+									<td>오프라인</td>
+									<td>- 신청결제 완료된 이후 수강연기는 담당자와 통화 후 가능합니다. (1회만 가능함)</td>
+								</tr>
+							</tbody>
+						</table>
+						<br>
+						<div class="font_color_orange mgt_10">※ 환불 및 수강 연기 유의사항</div>
+						<div class="box_br_gray mgt_10">
+							- 온라인 수강진행 후에는 환불신청이 불가능함<br>
+							- 오프라인 자격수강 미신청 시 연기 신청서 제출할 경우 1년 연장 가능<br>
+							- 온라인 이수기준 일로부터 1년 이상 오프라인 자격수강 미신청 시 연기 신청서 제출 후 2년 이내 1회만 연장 가능<br>
+							- 오프라인과정 결제 후 환불 불가 단, 천재지변 및 불가피한 사유(입원 등)로 인한 수강 미참석 시 증빙서류 제출 후 1회만 연기신청 가능
+						</div>
+					</div>
+					
+											
+
+				</div><!--[e] wrap_contents-->
+			</div><!-- /.wrap_contents -->
+		</div><!-- /.sub_content -->
+	</div><!-- /.sub_container -->
+
+
+		<div class="footer">
+			<div class="footer-inner">
+
+				<!-- #section:basics/footer -->
+				<div class="footer-content">
+
+					<div class="footer_menu"><span class="info_img"></span>
+						<ul>
+							<!-- <li onclick="location.href='/help/help_agreement.asp'">이용약관</li> -->
+							<li onclick="location.href='/help/help_intro.asp'">기관소개</li>
+							<li onclick="location.href='/help/help_policy.asp'">개인정보처리방침</li>
+							<li onclick="location.href='/help/help_noemail.asp'">이메일주소무단수집거부</li>							 
+						</ul>
+					</div>
+					<div class="d_row"><span class="info_img">로고 이미지</span>
+						<div>BTF 푸른나무재단 교육센터(에듀지킴) | 서울시 서초구 서초대로46길 88, 1층(서초동, 청예단빌딩)</div>
+						<div>고객센터 : 02-522-7198 | FAX : 02-522-7195 | E-mail : edujikim@btf.or.kr</div>
+						<div>사업자 등록번호 : 214-82-14211 | 통신판매업신고 제2017-서울서초-1329호</div>
+						<div>대표자 : 이종익 | 개인정보 책임자 : 유범열</div>
+					</div>
+				</div>
+				<!-- /section:basics/footer -->
+			</div>
+		</div>
+		<!--[e] footer -->
+
+	</body>
+</html>

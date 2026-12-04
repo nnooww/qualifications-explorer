@@ -1,0 +1,533 @@
+
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<title>BTF 푸른나무재단 교육센터(에듀지킴)</title>
+		<!--0-->    
+		<meta name="naver-site-verification" content="391a3798027c51f55749a869a17310dc1df67a7a" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+		<meta name="description" content="찾아가는 학교폭력 예방교육, 민간자격증, 전문가 연수">
+		<meta name="author" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<meta name="keywords" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<meta name="copyright" content="BTF 푸른나무재단 교육센터(에듀지킴)" />
+		<!--0-->
+		<meta property="og:type" content="website"> 
+		<meta property="og:title" content="BTF 푸른나무재단 교육센터(에듀지킴)">
+		<meta property="og:description" content="찾아가는 학교폭력 예방교육, 민간자격증, 전문가 연수">
+		<meta property="og:image" content="https://www.edujikim.com/images/edujikim.jpg">
+		<meta property="og:url" content="https://www.edujikim.com/">
+		<link rel="shortcut icon" href="https://www.edujikim.com/images/favicon.ico">
+		<link rel="stylesheet" href="/css/style.css" />
+		<link rel="stylesheet" href="/css/edu.css?v=250522" />
+		<link rel="stylesheet" href="/css/CommonUnitCss.css" />
+		<!-- Include a Sidr bundled CSS theme -->
+		<!-- <link rel="stylesheet" href="/css/jquery.sidr.dark.min.css"> -->
+
+		<!-- Include jQuery -->
+		<script src="/js/jquery.min.js"></script>
+		<!-- Include the Sidr JS -->
+		<!-- <script src="/js/jquery.sidr.min.js"></script> -->
+		<!-- 합쳐지고 최소화된 최신 자바스크립트 -->
+		<script src="/js/bootstrap.min.js"></script>
+		<script src="/js/jquery-latest.js"></script>
+		<script src="/inc/ie.js"></script>
+		<script src="/inc/common.js"></script>
+		<script src="/inc/js/flash.js"></script>
+		<script src="/js/https.js"></script>
+		<script type="text/javascript">
+		 /*전체메뉴*/
+		$(document).ready(function() {
+			$(".wrap_gnb").mouseover(function(e){
+				e.preventDefault();
+				$(".wrap_smenu").slideDown("fast");
+			});
+
+			$(".wrap_smenu a").click(function(e){
+				e.stopPropagation();
+				$(".wrap_smenu").slideUp("fast",function(){
+				})
+			});
+
+			$(".wrap_gnb ").mouseleave(function(e){
+				$(".wrap_smenu").slideUp("fast",function(){
+				})
+			});
+		});
+		</script>
+		<link rel="stylesheet" href="/css/skillBar.css" />
+		<link rel="stylesheet" href="/js/asPieProgress/css/asPieProgress.css">
+	</head><body class="sub">
+
+
+<script>
+$(function(){
+	$("#allmenu").hide();
+	$(".gnb a").mouseover(function(){
+		$("#allmenu").slideDown("fast");
+		//return false;
+	});
+		$("#allmenu").mouseleave(function(){
+		closeMenu();
+	});
+});
+function closeMenu()
+{
+	$("#allmenu").slideUp("fast");
+}
+
+
+function show_gnb(no) {
+	$(".snb").each( function() {
+		$(this).css("display", "none");
+	});
+	var obj = ".snb0" + no;
+	if (no > "00")	{
+		$(obj).css("display", "");
+	}
+}
+
+function hide_gnb(no) {
+//		for (var i = 1; i<=6; i++) {
+//			if (i != no){
+//				//$("#snb00" + i).css("display", "none");
+//			}
+//		}
+
+	$(".snb").each( function() {
+		$(this).css("display", "none");
+	});
+}
+
+var favoriteurl = '';
+var favoritetitle = '';
+
+</script>
+	<!--[s] header -->
+	<div id="header" class="navbar-fixed-top">
+		<!--[s] wrap_header-->
+		<div class="wrap_header">
+			<div class="logo lft">
+				
+					<a href="http://www.btf.or.kr/" target="_blank">
+						<img src="/images/logo2.png" width="126" onerror="this.src='/images/logo2.png'" alt="로고 클릭시 홈으로 이동"/>
+					</a>
+					<a  href="https://www.edujikim.com/index.asp">
+						<img src="/images/logo1.png" onerror="this.src='/images/logo1.png'" alt="로고 클릭시 홈으로 이동"/>
+					</a>
+				
+			</div>
+			
+		<script>
+			function login() {
+				var f = document.frm_Login;
+				//saveId(f);
+				if (f.txtUserid.value == "") {
+					alert("아이디를 입력해주세요");
+					f.txtUserid.focus();
+					return;
+				}
+				if (f.txtPassword.value == "") {
+					alert("비밀번호를 입력해주세요");
+					f.txtPassword.focus();
+					return;
+				}
+
+				f.submit();
+			}
+
+			function getid(form) {
+				if (document.getElementById("saveid")) {
+					if (getCookie("saveid") != undefined) {
+						form.saveid.checked = ((form.txtUserid.value = getCookie("saveid")) != "");
+						//if(form.saveid.checked) document.getElementById("txtUserid").style.background = "";
+					}
+					key_bg_check(form.txtUserid);
+				}
+			}
+
+			function getCookie(uName) {
+
+				var flag = document.cookie.indexOf(uName + '=');
+
+				if (flag != -1) {
+					flag += uName.length + 1
+					end = document.cookie.indexOf(';', flag)
+
+					if (end == -1) end = document.cookie.length
+					return unescape(document.cookie.substring(flag, end))
+				}
+			}
+
+			function setCookie(name, value, expiredays) {
+				//alert('aaa');
+				var todayDate = new Date();
+				todayDate.setDate(todayDate.getDate() + expiredays);
+				document.cookie　 = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";"
+			}
+
+			function saveId(form) {
+				var expdate = 0;
+				// 기본적으로 30일동안 기억하게 함. 일수를 조절하려면 * 30에서 숫자를 조절하면 됨
+				if (form.saveid.checked) {
+					expdate = 30;
+				} else {
+					expdate = 0;
+				}
+				setCookie("saveid", form.txtUserid.value, expdate);
+			}
+
+			function go_findid() {
+				location.href = "/Member/Member_FindId_n.asp";
+			}
+
+			function groupCheck() {
+				location.href = "/Member/Member_Join_Intro.asp";
+				return;
+			}
+
+			function addfavoritesMain() {
+				try
+				{
+					window.external.AddFavorite(favoriteurl, favoritetitle)		
+				}
+				catch (e)
+				{
+					alert('이 브라우저에서는 즐겨찾기 기능을 사용할 수 없습니다.\n크롬/파이어폭스에서는 Ctrl 키와 D 키를 동시에 눌러서 즐겨찾기에 추가할 수 있습니다.'); 
+					return false;
+				}
+
+			}
+
+		</script>
+
+		<!--로그인-->
+		
+		<form name="frm_Login" action="https://www.edujikim.com/inc/inner_login_result.asp" method="post">
+		<input type="hidden" name="tReturnURL" value="/Intro/Intro_schedule.asp">
+		<input type="hidden" name="tServerName" value="www.edujikim.com">
+		<div class="rgt">
+			<div class="topmenu_01">
+				<ul class="tmenu_01">
+					<li><a href="/Member/Member_FindId_n.asp">아이디 / 비밀번호찾기</a></li>
+					<li><a href="/Member/Member_Join_Intro.asp"><font color=blue>회원가입</font></a></li>
+				</ul>
+				<ul class="tmenu_02">
+					<li><a href="/index.asp">Home</a></li>
+					<li><a href="javascript:addfavoritesMain();">즐겨찾기추가</a></li>
+					<li class="end"><a href="/help/help_sitemap.asp">사이트맵</a></li>
+				</ul>
+			</div>
+			<div class="topmenu_02">
+				<label for="txtUserid" id="idlb"> 아이디 </label><input type="text" id="txtUserid" name="txtUserid" value="" tabindex="1" onkeyup="key_bg_check(this);" title="아이디"/>&nbsp;&nbsp;&nbsp;&nbsp;
+				<label for="txtPassword" id="passlb"> 비밀번호 </label><input type="password" id="txtPassword" name="txtPassword" value="" tabindex="2" onkeyup="key_bg_check(this);" onkeydown="javascript: if (event.keyCode == 13) {login();}" title="비밀번호" autocomplete="off"/>
+				<span class="top_btn btn_01" onClick="javascript:login();"> 로그인</span>
+				<!--<div class="popup" onclick="myFunction()"><i class="fa fa-question-circle"></i>최초로그인
+					<span class="popuptext" id="myPopup">최초 로그인 시 아이디/비밀번호는 사원번호를 입력하세요</span>-->
+				</div>
+			</div>
+		</div>
+		</form>
+		<!--//로그인-->
+
+		<script>
+		// When the user clicks on div, open the popup
+		function myFunction() {
+		  var popup = document.getElementById("myPopup");
+		  popup.classList.toggle("show");
+		}
+		</script>
+
+
+		<script>
+			getid(document.frm_Login);
+		</script>
+
+
+		</div>
+		<!--[e] wrap_header-->
+
+		<!--[s] back_gnb -->
+		<div class="back_gnb"><span class="info_img">매뉴바탕 이미지</span>
+			<!--[s] wrap_gnb -->
+			<div id="menu" class="wrap_gnb">
+				<ul class="gnb">
+					<li><a href="/license/summary.asp">민간자격증</a></li>
+					<li><a href="/prevent/prevent_intro.asp">찾아가는 예방교육</a></li>
+					<li><a href="/Apply/Apply_List.asp">교육신청</a></li>
+					<li><a href="/Studyroom/Studyroom_Study_List.asp?mcode=4">마이페이지</a></li>
+					<li><a href="/Consult/Consult_Inform_List.asp?mcode=51">학습지원</a></li>					
+				</ul>
+				<!--[s] allmenu-->
+				<div id="allmenu" style="display:none;">
+					<ul class="allmenu_ul">
+						<li class="smenu">
+							<div id="menu_0" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/license/summary.asp">자격증 개요</a></li>
+									<li><a href="/license/schedule.asp">연간 일정</a></li>
+									<li><a href="/license/license_list.asp">자격증 소개</a></li>
+								</ul>
+							</div>
+						</li>
+
+						<li class="smenu">
+							<div id="menu_2" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/prevent/prevent_intro.asp">사업 소개</a></li>
+									<li><a href="/prevent/prevent_apply.asp">교육 신청</a></li>
+									<li><a href="/prevent/prevent_List.asp">신청 확인</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_1" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Apply/Apply_List.asp">전체교육</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1001">민간자격증</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1002">전문가연수</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1003">강사양성</a></li>
+									
+										<li><a href="/Apply/Apply_List.asp?rCate1=1004">직무역량 강화과정</a></li>
+									
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_4" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Studyroom/Studyroom_Study_List.asp?mcode=4">학습중인 과정</a></li>
+									<li><a href="/Studyroom/studyroom_history_List.asp">학습완료 과정</a></li>
+									<li><a href="/Apply/Apply_Cancel.asp">교육신청확인/취소</a></li>
+									<li><a href="/Apply/Apply_Payment.asp">나의 결제정보</a></li>
+									<li><a href="/Member/Member_Edit.asp">개인정보수정</a></li>
+									<li><a href="/Studyroom/Studyroom_License_List.asp">자격증 취득 확인</a></li>
+									<li><a href="/license/license_apply_gate.asp">자격증 재발급</a></li>
+								</ul>
+							</div>
+						</li>
+						<li class="smenu">
+							<div id="menu_3" class="menu_open">
+								<ul class="sub_menu">
+									<li><a href="/Consult/Consult_Inform_List.asp">공지사항</a></li>
+									<li><a href="/Consult/Consult_Faq.asp">자주하는 질문</a></li>
+									<li><a href="/Consult/Consult_Qna_list.asp">물어보세요</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</div>
+				<!--[e] allmenu-->
+			</div>
+			<!--[e] wrap_gnb -->
+		</div>
+		<!--[e] back_gnb -->
+	</div>
+	<!--[e] header -->
+
+<script>
+	<!--
+
+	function FormSubmit(){
+		document.frmSearch.submit();
+	}
+
+	//-->
+</script>
+
+<div id="sub_container">
+	<div class="sub_content">
+	
+        <!--[s] wrap_leftmenu-->
+        
+		<div class="wrap_leftmenu">
+			<ul class="leftmenu">
+				<li class="tit">License<span>민간자격증</span></li>
+				<li class="smenu"><a href="/license/summary.asp">자격증 개요</a></li>
+				<li class="smenu"><a href="/license/schedule.asp">연간 일정</a></li>
+				<li class="smenu active"><a href="/license/license_list.asp">자격증 소개</a></li>
+			</ul>
+		</div>
+		
+        <!--[e] wrap_leftmenu-->
+
+        <!--[s] wrap_contents-->
+        <div class="wrap_contents">
+            <!--[s] location-->
+            <ul class="nav">
+                <li>교육소개</li>
+                <li>교육일정</li>
+            </ul>
+            <!--[e] location-->
+
+            <!--[s] content-->
+            <div class="content">
+				
+				<form name="frmSearch" >
+				<input type="hidden" name="cfCodeHidden" value="/Aco4AcNxGfFI2zymKr/8CnWaZkFtUDHfuxD1ySvU6zOd2g2wTxsEzojs/JDict3tGH29OT+xGyTS0zun1+eqw==">
+                <ul class="form_tit">
+                    <li class="lft">
+						<!--
+                        <select name="rSearchGubun" onchange="FormSubmit();" title="교육방식 선택">
+                            <option value="0"  selected >전체</option>
+                            <option value="1" >온라인 교육</option>
+                            <option value="2" >오프라인 교육</option>
+                        </select>
+						-->
+                    </li>
+                    <li class="rgt">
+                        과정명
+                        <input type="text" name="rSearchWord" value="12기" onkeyDown="javascript:if(event.keyCode == 13){FormSubmit();}" title="과정명 입력" />
+                        <span class="btn_search" onclick="FormSubmit();">검색</span>
+                    </li> 
+                </ul>
+				</form>
+
+                
+                <table class="tb_01 txt_cen mgt_10">
+				<caption>올해 운영되는 교육일정 표</caption>
+                <colgroup>
+                    <col style="width:5%" />
+                    <col style="width:10%" />
+                    <col style="width:25%" />
+                    <col style="width:5%" />
+                    <col style="width:20%" />
+                    <col style="width:20%" />
+                    <col style="width:7%" />
+                    <col style="width:8%" />
+                </colgroup>
+                    <thead>
+                        <tr>
+                            <th scope="col">번호</th> 
+                            <th scope="col">교육방식</th> 
+                            <th scope="col">과정명</th> 
+                            <th scope="col">회차</th> 
+                            <th scope="col">신청기간</th> 
+                            <th scope="col">교육기간</th> 
+							
+							<th scope="col"><a href="/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12기&orderby=1&txtCurPage=4">진행</a></th> 
+							
+                            <th>바로가기</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+						
+                        <tr>
+                            <td>4</td>
+                            <td>온라인</td>
+                            <td class="txt_lft">2025 [정규과정] 학교폭력예방교육사 3급 (12기)</td>
+                            <td>293<!--924--></td>
+                            <td>2025-12-01 ~ 2026-12-16</td>
+                            <td>2025-12-01 ~ 2025-12-31</td>
+                            <td>
+								
+								완료
+								
+							</td>
+                            <td>
+								
+							</td>
+                        </tr>
+						
+                        <tr>
+                            <td>3</td>
+                            <td>온라인</td>
+                            <td class="txt_lft">2025 [정규과정] 학교폭력예방교육사 1급 (12기)_두 과목 이상</td>
+                            <td>293<!--925--></td>
+                            <td>2025-12-01 ~ 2026-12-16</td>
+                            <td>2025-12-01 ~ 2025-12-31</td>
+                            <td>
+								
+								완료
+								
+							</td>
+                            <td>
+								
+							</td>
+                        </tr>
+						
+                        <tr>
+                            <td>2</td>
+                            <td>온라인</td>
+                            <td class="txt_lft">2025 [정규과정] 학교폭력상담사 1급 (12기)</td>
+                            <td>293<!--926--></td>
+                            <td>2025-12-01 ~ 2026-12-16</td>
+                            <td>2025-12-01 ~ 2026-01-02</td>
+                            <td>
+								
+								완료
+								
+							</td>
+                            <td>
+								
+							</td>
+                        </tr>
+						
+                        <tr>
+                            <td>1</td>
+                            <td>온라인</td>
+                            <td class="txt_lft">2025 [정규과정] 학교폭력예방교육사 1급 (12기)</td>
+                            <td>293<!--927--></td>
+                            <td>2025-12-08 ~ 2026-12-16</td>
+                            <td>2025-12-08 ~ 2025-12-31</td>
+                            <td>
+								
+								완료
+								
+							</td>
+                            <td>
+								
+							</td>
+                        </tr>
+						
+                    </tbody>
+                </table>
+
+				<!--[s] wrap_pagenum-->
+				<div class="wrap_pagenum">
+					<ul class="pagenum">
+									<li class='disabled'><a href='#'><i class='ace-icon fa fa-angle-double-left'></i></a></li><li><a href='/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12기&orderby=&txtCurPage=1'>1</a></li><li><a href='/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12기&orderby=&txtCurPage=2'>2</a></li><li><a href='/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12기&orderby=&txtCurPage=3'>3</a></li><li class='active'><a href='/Intro/Intro_schedule.asp?rSearchGubun=0&rSearchWord=12기&orderby=&txtCurPage=4'>4</a></li><li class='disabled'><a href='#'><i class='ace-icon fa fa-angle-double-right'></i></a></li>
+					</ul>
+				</div>
+				<!--[e] wrap_pagenum-->
+
+            </div>
+            <!--[e] content-->
+
+        </div>
+        <!--[e] wrap_contents-->
+
+	</div><!-- /.sub_content -->
+</div><!-- /.sub_container -->
+		<div class="footer">
+			<div class="footer-inner">
+
+				<!-- #section:basics/footer -->
+				<div class="footer-content">
+
+					<div class="footer_menu"><span class="info_img"></span>
+						<ul>
+							<!-- <li onclick="location.href='/help/help_agreement.asp'">이용약관</li> -->
+							<li onclick="location.href='/help/help_intro.asp'">기관소개</li>
+							<li onclick="location.href='/help/help_policy.asp'">개인정보처리방침</li>
+							<li onclick="location.href='/help/help_noemail.asp'">이메일주소무단수집거부</li>							 
+						</ul>
+					</div>
+					<div class="d_row"><span class="info_img">로고 이미지</span>
+						<div>BTF 푸른나무재단 교육센터(에듀지킴) | 서울시 서초구 서초대로46길 88, 1층(서초동, 청예단빌딩)</div>
+						<div>고객센터 : 02-522-7198 | FAX : 02-522-7195 | E-mail : edujikim@btf.or.kr</div>
+						<div>사업자 등록번호 : 214-82-14211 | 통신판매업신고 제2017-서울서초-1329호</div>
+						<div>대표자 : 이종익 | 개인정보 책임자 : 유범열</div>
+					</div>
+				</div>
+				<!-- /section:basics/footer -->
+			</div>
+		</div>
+		<!--[e] footer -->
+
+	</body>
+</html>
