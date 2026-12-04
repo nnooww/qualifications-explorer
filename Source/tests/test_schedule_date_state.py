@@ -61,7 +61,6 @@ class ScheduleDateStateTests(unittest.TestCase):
     def test_insufficient_publication_evidence_stays_unverified(self):
         identifiers = (
             "P:2008-0280", "P:2020-004060", "P:2008-0506",
-            "PUBLIC:ged-elementary", "PUBLIC:ged-middle", "PUBLIC:ged-high",
         )
         for identifier in identifiers:
             with self.subTest(qualification=identifier):
@@ -69,6 +68,15 @@ class ScheduleDateStateTests(unittest.TestCase):
                 self.assertEqual(server.schedule_date_state(
                     "unsupported", False, source,
                     qualification_id=identifier), "unverified")
+
+    def test_ged_official_2027_announcement_lists_have_no_exam_date(self):
+        for identifier in ("PUBLIC:ged-elementary", "PUBLIC:ged-middle", "PUBLIC:ged-high"):
+            with self.subTest(qualification=identifier):
+                source = server.QUALIFICATION_SCHEDULE_SOURCES[identifier]
+                self.assertEqual(source["status_label"], "일정 공개 안됨")
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, source,
+                    qualification_id=identifier), "checked_no_date")
 
     def test_computer_qualifications_use_rolling_exam_state(self):
         cases = (("LAW2026:14", "워드프로세서"),

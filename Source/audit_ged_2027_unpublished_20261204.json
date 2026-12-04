@@ -1,0 +1,33 @@
+{
+  "checked_at_kst": "2026-12-04T22:44:26+09:00",
+  "qualification_ids": [
+    "PUBLIC:ged-elementary",
+    "PUBLIC:ged-middle",
+    "PUBLIC:ged-high"
+  ],
+  "decision": "checked_no_date",
+  "basis": "인천광역시교육청과 충청북도교육청의 공식 검정고시 공고 목록에는 2027년 출제 계획만 있으며 2027년 시행일과 접수일 공고는 확인되지 않았다. 출제 계획은 시험 일정이 아니다.",
+  "limitation": "2026년 12월 4일 확인한 공식 공고의 상태이며 이후 시행계획이 발표되면 다시 확인해야 한다.",
+  "sources": [
+    {
+      "url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_incheon_notices.html",
+      "sha256": "2bc30098b84f2c4e212ad78eba69fffacb96e280c352ed92cf753c174092a687"
+    },
+    {
+      "url": "https://news.cbe.go.kr/cbe/na/ntt/selectNttList.do?bbsId=1800&mi=11704",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_chungbuk_notices.html",
+      "sha256": "bed10c466216a58119ab67f92562402187bd59d5243cffac4831b447f8bfca1f"
+    },
+    {
+      "url": "https://www.ice.go.kr/iss/na/ntt/selectNttInfo.do?mi=12237&nttSn=3386088",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_incheon_2027_content_plan.html",
+      "sha256": "c0cff52c9c3c65bd83407e90f5e70493d472eb1da31a5d7bbd7a5933909775c4"
+    },
+    {
+      "url": "https://news.cbe.go.kr/upload/cbe/na/bbs_1800/2026/10/34FE0DB3-279B-D4AC-6B35-3450ED849BF3.pdf",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_chungbuk_2027_content_pdf.pdf",
+      "sha256": "d7d672dec7ef2cc65fe45957ac7fde8d3ebf33629641fa7ecbdf0339e41f833e"
+    }
+  ]
+}

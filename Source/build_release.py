@@ -174,6 +174,8 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_fda_unpublished_2027_20261204.json",
         ROOT / "audit_seaman_gangneung_2026_dec.json",
         ROOT / "audit_ma_music_dec2026_20261204.json",
+        ROOT / "audit_ged_2027_unpublished_20261204.json",
+        ROOT / "audit_seaman_safety_manager_2026_round3.json",
         ROOT / "audit_kkf_cumulative_2024_2025.json",
         ROOT / "audit_kyopyeong_hospital_dec2026.json",
         ROOT / "audit_kmaa_2027.json",
@@ -208,6 +210,15 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "kicpa_fda_home_20261204.html",
         ROOT / "raw" / "kicpa_fda_schedule_20261204.html",
         ROOT / "raw" / "seaman_gangneung_2026_dec_31_32_changed.pdf",
+        ROOT / "raw" / "seaman_safety_manager_2026_round3_notice.pdf",
+        ROOT / "raw" / "seaman_safety_manager_2026_round3_notice.html",
+        *(ROOT / "raw" / "nonit_public_gap_batch1_20261204" / name
+          for name in (
+              "ged_incheon_notices.html",
+              "ged_chungbuk_notices.html",
+              "ged_incheon_2027_content_plan.html",
+              "ged_chungbuk_2027_content_pdf.pdf",
+          )),
         *(ROOT / "raw" / "nonit_private_gap_batch2_20261204" / name
           for name in (
               "piano_dec2026_notice.html",

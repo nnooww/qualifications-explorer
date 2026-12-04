@@ -331,6 +331,9 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:호텔경영사",
     "P:2008-0118",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
+    "PUBLIC:ged-elementary",
+    "PUBLIC:ged-middle",
+    "PUBLIC:ged-high",  # Checked current education-office announcement lists on 2026-12-04.
 })
 PERSONAL_EXAM_SOURCE_KINDS = frozenset({
     "on_demand_exam", "official_course_online_exam", "course_schedule",

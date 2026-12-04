@@ -27,7 +27,7 @@ GED_IDS = {identifier for identifier in EXPECTED_PUBLIC_IDS if identifier.starts
 
 class PresentationPublicExamTests(unittest.TestCase):
     def test_public_exams_have_honest_dates_and_sources(self) -> None:
-        with patch.object(server, "date_today", return_value="2026-12-03"), \
+        with patch.object(server, "date_today", return_value="2026-12-04"), \
                 patch.object(server.LIVE_SCHEDULES, "lookup", return_value=None), \
                 closing(server.connect()) as connection:
             page = server.qualifications(
@@ -46,7 +46,7 @@ class PresentationPublicExamTests(unittest.TestCase):
                                         for source in detail["sources"]))
                     if item["id"] in GED_IDS:
                         self.assertFalse(item["next_exam_start"])
-                        self.assertEqual(item["schedule_lookup"]["date_state"], "unverified")
+                        self.assertEqual(item["schedule_lookup"]["date_state"], "checked_no_date")
                         self.assertFalse(detail["exam_events"])
                         self.assertTrue(item["schedule_lookup"]["source_url"])
                     else:
