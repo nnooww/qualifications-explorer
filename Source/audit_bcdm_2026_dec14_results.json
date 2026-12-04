@@ -1,0 +1,44 @@
+{
+  "checked_at_kst": "2026-12-04T23:42:44+09:00",
+  "qualification_id": "NP:기업재난관리사",
+  "official_exam_listing_url": "https://www.bcdm.or.kr/examinfo/edmApplication.asp",
+  "raw_listing_path": "raw/bcdm_2026_dec14_listing.html",
+  "listing_sha256": "9c3f07996a644cf54f031457ca878bfc7f8c7ac125c28b52bc67b10613ae5046",
+  "events": [
+    {
+      "round_label": "제51회, 실무분야",
+      "notice_url": "https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124616",
+      "notice_number": "행정안전부 공고 제2026-1334호",
+      "raw_notice_path": "raw/bcdm_2026_dec14_practice.html",
+      "notice_sha256": "226aedc9dd4f1599b0e5233058bcf98362c8406e8eb76efc02ef7b89065e6bcb",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-16",
+      "exam_start": "2026-11-21",
+      "exam_time": "10:00~11:40",
+      "result_date": "2026-12-14",
+      "result_time": "10:00 이후"
+    },
+    {
+      "round_label": "제19회, 우수기업 인증평가분야",
+      "notice_url": "https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124752",
+      "notice_number": "행정안전부 공고 제2026-1335호",
+      "raw_notice_path": "raw/bcdm_2026_dec14_accreditation.html",
+      "notice_sha256": "bbb923b171efb1c2e53dafb8dbf1eddbd094a7d587a8835530639838493badf5",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-16",
+      "exam_start": "2026-11-21",
+      "exam_time": "10:00~12:00",
+      "result_date": "2026-12-14",
+      "result_time": "10:00 이후"
+    }
+  ],
+  "database_writes_this_run": 2,
+  "database_source_events_before_run": 0,
+  "imported_this_run": true,
+  "outcome": {
+    "events_before": 10488,
+    "events_after": 10490,
+    "replaced_source_events": 0,
+    "unrelated_events_unchanged": true
+  }
+}

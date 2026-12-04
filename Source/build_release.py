@@ -179,6 +179,7 @@ def required_files() -> dict[Path, Path]:
         ROOT / "audit_knou_konula_2027.json",
         ROOT / "audit_energy_kspo_results_2026.json",
         ROOT / "audit_btf_edujikim_2026_dec12_agent.json",
+        ROOT / "audit_bcdm_2026_dec14_results.json",
         ROOT / "audit_kkf_cumulative_2024_2025.json",
         ROOT / "audit_kyopyeong_hospital_dec2026.json",
         ROOT / "audit_kmaa_2027.json",
@@ -224,6 +225,9 @@ def required_files() -> dict[Path, Path]:
         ROOT / "raw" / "btf_edujikim_schedule_20261204_agent.html",
         *(ROOT / "raw" / f"btf_edujikim_course_search_12th_page{page}_20261204_agent.html"
           for page in range(1, 5)),
+        ROOT / "raw" / "bcdm_2026_dec14_listing.html",
+        ROOT / "raw" / "bcdm_2026_dec14_practice.html",
+        ROOT / "raw" / "bcdm_2026_dec14_accreditation.html",
         *(ROOT / "raw" / "nonit_public_gap_batch1_20261204" / name
           for name in (
               "ged_incheon_notices.html",

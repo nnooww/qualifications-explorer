@@ -30,6 +30,7 @@ Docker를 쓴다면 배포 폴더에서 `docker build -t qualifications-web .`�
 - [한국에너지공단 건축물에너지평가사 일정](https://min24.energy.or.kr/nbea/front/conts/103003000.do)과 [국민체육진흥공단 건강운동관리사 일정](https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=HEXM)의 2026년 시험 단계를 저장했습니다. 시험일은 이미 지났으며, 남은 최종 발표일은 각각 12월 11일과 18일입니다. 2027년 시험일로 표시하지 않습니다.
 - [푸른나무재단 교육센터의 연간 온라인평가 표](https://www.edujikim.com/license/schedule.asp)와 현재 개설된 12기 강좌를 대조했습니다. 학교폭력상담사 3급, 학교폭력예방교육사 1급과 3급의 2026년 12월 15일부터 31일까지 평가 기간만 저장했습니다. 연간표에 있지만 12기 개설을 확인하지 못한 다른 자격에는 날짜를 붙이지 않았습니다.
 - [한국도로교통공단 운전면허 시험장별 일정](https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131)은 시험장과 면허 종류를 골라 예약하는 방식으로 표시합니다. 전국 공통 시험일을 만들지 않습니다.
+- [기업재난관리사 실무 제51회](https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124616)와 [인증평가 제19회](https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124752)의 2026년 11월 21일 시험과 12월 14일 결과 발표를 저장했습니다. 시험일은 지났으므로 다음 시험으로 표시하지 않습니다.
 - [대한상공회의소 2027년 상시 자격시험 안내](https://license.korcham.net/customer/popupView.do?num=20543)를 확인해 무역영어와 상공회의소한자의 지역별 상시검정 경로를 표시합니다. 시험장마다 개설일이 달라 전국 공통 날짜를 만들지 않습니다.
 - 한국공인회계사회 재무빅데이터분석사는 공식 사이트가 다음 연도 일정을 추후 공지한다고 밝혀 `일정 공개 안됨`으로 표시합니다. 검증한 홈과 연간 시험표 원본을 ZIP에 포함합니다.
 - 기본 목록은 대표 종목 다음에 접수, 시험, 발표일이 모두 공개된 종목을 우선 표시합니다. 검색어를 입력하면 이름과 줄임말의 검색 관련도 순서를 따릅니다. 정렬은 공고에 없는 날짜를 만들어 넣지 않습니다.

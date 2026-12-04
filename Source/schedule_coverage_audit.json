@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-04T23:34:22+09:00",
+  "as_of_kst": "2026-12-04T23:43:06+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
   "visible_qualifications": 69171,
   "visible_certification_exams": 15,
