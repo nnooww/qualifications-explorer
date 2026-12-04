@@ -538,6 +538,12 @@ function detailMarkup(data) {
     ? `${shown.length ? `<div class="event-list">${shown.map(eventMarkup).join('')}</div>` : ''}${state.showAllEvents || events.length > shown.length ? `<button type="button" class="more-button" data-show-events>${state.showAllEvents ? '주요 일정만 보기' : `전체 일정 ${countFormat.format(events.length)}건 보기`}</button>` : ''}`
     : lookup || noNextNotice ? '' : '<div class="notice-card"><p>아직 확인 못함. 시행기관의 공식 공고를 확인해 주세요.</p></div>';
 
+  const issuance = Array.isArray(data.certificate_issuance) ? data.certificate_issuance : [];
+  const issuanceSection = issuance.length
+    ? `<section class="detail-section"><h3>자격증 발급</h3>${issuance.map((item) =>
+      `<div class="detail-card"><p><strong>${escapeHtml(String(item.exam_year))}년 시험 자격증 발급 시작일</strong> ${escapeHtml(dateText(item.issue_start))}</p><p class="source-note">개인별 실제 발급일은 신청 절차에 따라 달라질 수 있습니다. ${link(item.source_record_url, '공식 공지')}</p></div>`
+    ).join('')}</section>` : '';
+
   const sources = Array.isArray(data.sources) ? data.sources : [];
   const sourceList = sources.map(sourceMarkup).filter(Boolean).join('');
   const directSource = !sourceList && q.source_url ? `<li>${link(q.source_url, q.source_title || '공식 원본')}<small>${escapeHtml(q.source_provider || '')}</small></li>` : '';
@@ -550,6 +556,7 @@ function detailMarkup(data) {
     ? `<section class="detail-section"><h3>${q.family === 'public_certification' ? '시험 소개' : '자격 소개'}</h3>${formerNotice}${q.overview ? `<div class="detail-card"><p class="multiline">${escapeHtml(q.overview)}</p></div>` : ''}</section>` : '';
   return `<header class="detail-header"><span class="tag ${familyClass}">${familyName}</span><h2 id="detail-title">${escapeHtml(q.name || '자격 정보')}</h2>${q.managing_body ? `<p>${escapeHtml(q.managing_body)}</p>` : ''}<div class="detail-meta">${meta}</div></header>
     <section class="detail-section"><h3>시험일정 <span class="section-count">${countFormat.format(events.length)}건</span></h3>${lookup}${noNextNotice}${eventSection}${events.some((event) => String(event.source_record_id || '').startsWith('KFSI:fire-safety:')) ? '<p class="source-note">같은 날짜와 시험장이어도 공식 접수 ID가 다르면 별도 접수 회차입니다.</p>' : ''}<p class="source-note">시험 기간은 개별 시험장의 예약 가능 날짜와 다를 수 있습니다.</p></section>
+    ${issuanceSection}
     ${introSection}
     <section class="detail-section"><h3>공식 출처</h3>${privateStatusNotice}<ul class="source-list">${sourceList || directSource || '<li>공식 출처 링크 확인 필요</li>'}</ul></section>`;
 }

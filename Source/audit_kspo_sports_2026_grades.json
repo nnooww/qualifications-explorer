@@ -1,0 +1,77 @@
+{
+  "checked_at_kst": "2026-12-05T00:17:27+09:00",
+  "qualification_id": "NP:스포츠지도사",
+  "official_sources": {
+    "PSC1": {
+      "grade": "1급 전문스포츠지도사",
+      "source_id": "kspo-sports-2026-psc1",
+      "url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=PSC1",
+      "raw": "raw/kspo_sports_psc1_2026_20261205.html",
+      "sha256": "9086048edab7809a10a0a1999d3aee7c51573dd02a1e6bee092a4fba7d108872"
+    },
+    "DSC1": {
+      "grade": "1급 장애인스포츠지도사",
+      "source_id": "kspo-sports-2026-dsc1",
+      "url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=DSC1",
+      "raw": "raw/kspo_sports_dsc1_2026_20261205.html",
+      "sha256": "8d17887e7a48ab3c03d50336f52d146d1ae2e14f6c2bca7e329de7916660ed7c"
+    }
+  },
+  "exam_stages": [
+    {
+      "id": "kspo-sports-2026-psc1:written",
+      "exam_title": "2026년 1급 전문스포츠지도사 필기시험",
+      "registration_start": "2026-03-12",
+      "registration_end": "2026-03-16",
+      "exam_start": "2026-04-18",
+      "exam_end": "2026-04-18",
+      "result_date": "2026-05-08",
+      "source_record_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=PSC1"
+    },
+    {
+      "id": "kspo-sports-2026-dsc1:written",
+      "exam_title": "2026년 1급 장애인스포츠지도사 필기시험",
+      "registration_start": "2026-03-12",
+      "registration_end": "2026-03-16",
+      "exam_start": "2026-04-18",
+      "exam_end": "2026-04-18",
+      "result_date": "2026-05-08",
+      "source_record_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=DSC1"
+    },
+    {
+      "id": "kspo-sports-2026-dsc1:winter_practical",
+      "exam_title": "2026년 1급 장애인스포츠지도사 동계 실기·구술시험",
+      "registration_start": "2026-01-26",
+      "registration_end": "2026-01-29",
+      "exam_start": "2026-02-02",
+      "exam_end": "2026-03-01",
+      "result_date": "2026-03-06",
+      "source_record_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=DSC1"
+    },
+    {
+      "id": "kspo-sports-2026-dsc1:summer_practical",
+      "exam_title": "2026년 1급 장애인스포츠지도사 하계·빙상 실기·구술시험",
+      "registration_start": "2026-05-18",
+      "registration_end": "2026-05-21",
+      "exam_start": "2026-05-26",
+      "exam_end": "2026-07-10",
+      "result_date": "2026-07-15",
+      "source_record_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=DSC1"
+    }
+  ],
+  "future_final_result_date": "2026-12-18",
+  "final_result_time": "14:00",
+  "final_result_after_training": true,
+  "training_window": [
+    "2026-08-01",
+    "2026-12-05"
+  ],
+  "final_result_not_a_stage_exam_result": true,
+  "future_exam_date_found": false,
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10500,
+    "events_after": 10504,
+    "replaced_source_events": 0
+  }
+}

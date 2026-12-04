@@ -1,0 +1,47 @@
+{
+  "checked_at_kst": "2026-12-05T00:07:37+09:00",
+  "source_notice_url": "http://www.kcha.or.kr/center/board/notice/view?idx=44674",
+  "source_image_url": "http://www.kcha.or.kr/download/14522",
+  "source_snapshot_hashes": {
+    "raw/kcha_2026_results_notice_20261205_agent.html": "c42bf9b39a77d68508cb17c7fb02ddbb6e17bceb933c14d6acb799b6dbc351fc",
+    "raw/kcha_2026_results_notice_image_20261204_agent.jpg": "d4218f472bfff6e297c3f8de6de9e6884cf682ecd186aef23aa7dc9bbefb282a",
+    "raw/private_b_pqi_2008-0033_20261125.html": "59da66aaecf5e3e398ec533812d09af46e7507b83fbea279d23802bd7924107f",
+    "raw/private_b_pqi_2008-0389_20261125.html": "e98b0542605ddc1054f6d1f67a37fb7d7f1eeff2087a128f2b008a37cf80ab72",
+    "raw/kcha_2026_exam_issuer_direct_20261205_agent.pdf": "9ca4594e8fcd713bd327f1703e723659e6b6edfc63430428a3877abea65573c4",
+    "raw/kcha_2026_health_insurance_issuer_direct_20261205_agent.pdf": "1b3451a2d68339c1352e18397356cdeaee2ba797bb21428e6c884509502a3d63",
+    "raw/kcha_2026_exam_issuer_notice_university_mirror_20261125.pdf": "19290b2c6b9c41ceb1a7fc6b00cfe52b24cdd1cffc65acfacb6ba78610317727"
+  },
+  "issuer_notice_published_kst": "2026-11-26 13:58",
+  "exam_year": "2026",
+  "certificate_issue_start": "2027-03-03",
+  "image_scope": "Notice heading names both hospital administration and health insurance certificates; one issuance start line applies to both.",
+  "qualification_ids": [
+    "P:2008-0033",
+    "P:2008-0389"
+  ],
+  "pqi_acquisitions_2025": {
+    "P:2008-0033": 1689,
+    "P:2008-0389": 1040
+  },
+  "older_exam_notice_limit": "The earlier university mirror planned a 2026-12-08 result, while direct issuer PDFs planned 2026-11-30. The issuer's 2026-11-26 actual result notice supersedes both plans.",
+  "source_direct_exam_pdfs": [
+    {
+      "url": "http://www.kcha.or.kr/download/14454",
+      "raw_path": "raw/kcha_2026_exam_issuer_direct_20261205_agent.pdf",
+      "sha256": "9ca4594e8fcd713bd327f1703e723659e6b6edfc63430428a3877abea65573c4"
+    },
+    {
+      "url": "http://www.kcha.or.kr/download/14455",
+      "raw_path": "raw/kcha_2026_health_insurance_issuer_direct_20261205_agent.pdf",
+      "sha256": "1b3451a2d68339c1352e18397356cdeaee2ba797bb21428e6c884509502a3d63"
+    }
+  ],
+  "older_university_mirror": {
+    "url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do",
+    "raw_path": "raw/kcha_2026_exam_issuer_notice_university_mirror_20261125.pdf",
+    "sha256": "19290b2c6b9c41ceb1a7fc6b00cfe52b24cdd1cffc65acfacb6ba78610317727",
+    "identical_to_current_issuer_pdf": false
+  },
+  "database_applied": true,
+  "exam_events_added": 0
+}

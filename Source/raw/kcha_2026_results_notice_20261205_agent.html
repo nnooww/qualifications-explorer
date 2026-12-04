@@ -1,0 +1,799 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta charset="utf-8">
+    <meta name="description" content="병원행정관리자협회">
+    <meta name="keyword" content="">
+
+    <meta name="msapplication-TileImage" content="/images/favicon/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--파비콘-->
+    <meta name="msapplication-TileImage" content="/common/images/favicon/favicon.ico">
+    <link rel="shortcut icon" href="/common/images/favicon/favicon.ico">
+
+    <link rel="stylesheet" type="text/css" href="/resources/center/css/style.css">
+
+    <!--Jquery UI-->
+    <script src="/resources/js/jquery/jquery-3.2.1.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="/resources/js/jquery-ui-1.12.1/jquery-ui.css">
+    <script src="/resources/js/jquery-ui-1.12.1/jquery-ui.js"></script>
+
+    <!--js-->
+    <script src="/resources/center/js/front_common.js"></script>
+    <script src="/resources/js/common.js?20261205000230"></script>
+
+    <script src="http://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+    <script src="//dapi.kakao.com/v2/maps/sdk.js?appkey=50490bb2032379663197b157d9aca597&libraries=services"></script>
+
+    <title>병원행정관리자협회</title>
+</head>
+<body>
+<div class="l-container">
+
+    <div class="l-layer-mask dis-n"></div>
+    <div class="l-layer-mask l-layer-mask__tab dis-n"></div>
+    <div style="position: fixed; right: 20px; bottom: 20px;">
+        <a href="#"><img src="/resources/images/top.png"></a>
+    </div>
+    <header class="b-header">
+
+        <h1 class="offscreen">병원행정관리자협회</h1>
+
+        <div class="b-header-top dis-n-t">
+            <div class="l-maxwrap">
+
+                
+
+                
+                    <ul class="b-header-userNav">
+                        <li class="b-header-userNav__item"><a href="/center" class="b-header-userNav__link bar-right bar-right--white">HOME</a></li>
+                        <li class="b-header-userNav__item"><a href="/center/login/form" class="b-header-userNav__link bar-right bar-right--white">로그인</a></li>
+                        <li class="b-header-userNav__item"><a href="/center/user/join/joinStep1" class="b-header-userNav__link">회원가입</a></li>
+                    </ul>
+                
+
+            </div>
+        </div><!--header-top-->
+
+        <div class="b-header-btm">
+
+            <div class="l-maxwrap">
+
+                <div class="b-header-logo">
+                    <a href="/center" class="b-header__logo" title="메인페이지로이동">
+                        <img src="/resources/common/images/img_logo.png" alt="로고">
+                    </a>
+                </div>
+
+                <button class="b-header-btn b-bar-btn" onclick="toggleLeftMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span class="offscreen">네비게이션열기</span>
+                </button>
+
+                <nav class="b-header-nav">
+                    <h1 class="offscreen">메인네비게이션</h1>
+                    <ul class="b-header-mainNav">
+                        <li class="b-header-mainNav__item"><a href="/center/intro/greet" class="b-header-mainNav__btn" data-child="menu01">협회소개</a></li>
+                        <li class="b-header-mainNav__item"><a href="/center/quali/info" class="b-header-mainNav__btn" data-child="menu02">자격정보 소개</a></li>
+                        <li class="b-header-mainNav__item"><a href="/center/edu/haksul/list" class="fc-light-green b-header-mainNav__btn" data-child="menu03" >교육센터</a></li>
+                        <li class="b-header-mainNav__item"><a href="/center/sidoAndProfessor" class="b-header-mainNav__btn" data-child="menu04">시도회/교수회</a></li>
+                        <li class="b-header-mainNav__item"><a href="/center/board/contest/list" class="b-header-mainNav__btn" data-child="menu05">정보프라자</a></li>
+                        <li class="b-header-mainNav__item">
+                            <a href="/center/siteMap" class="b-header-mainNav__btn b-bar-btn">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div><!--b-header-btm-->
+
+        
+<div class="b-header-allNav dis-n">
+    <div class="b-header-allNav__inner l-maxwrap">
+
+        <div class="b-header-allNav__left dis-ib">
+            <p class="title">협회소개</p>
+            <p class="desc">
+                <span class="dis-b">병원행정혁신을 통해</span>
+                <span class="dis-b">보건의료발전과 국민보건향상을</span>
+                <span class="dis-b">실현하는 대한병원행정관리자협회가</span>
+                <span class="dis-b">되겠습니다.</span>
+            </p>
+        </div>
+
+        <nav class="b-header-allNav__nav">
+            <h1 class="offscreen">상세네비게이션</h1>
+
+            <ul class="b-header-allNav-list dis-n" data-parent="menu01">
+
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/intro/greet" class="b-header-allNav-list__title">KCHA소개</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/center/intro/greet" class="b-header-allNav-subList__link">인사말</a></li>
+                        <li><a href="/center/intro/history" class="b-header-allNav-subList__link">연혁</a></li>
+                        <li><a href="/center/intro/association" class="b-header-allNav-subList__link">역대 협회장</a></li>
+                        <li><a href="/center/intro/corporation" class="b-header-allNav-subList__link">정관</a></li>
+                        <li><a href="/center/intro/vision" class="b-header-allNav-subList__link">사명 및 비전</a></li>
+                        <li><a href="/center/intro/mind" class="b-header-allNav-subList__link">우리의 다짐</a></li>
+                        <li><a href="/center/intro/summary" class="b-header-allNav-subList__link">설립목적(근거)<br> 및 주요업무</a></li>
+                        <li><a href="/center/intro/org" class="b-header-allNav-subList__link">기구</a></li>
+                        <li><a href="/center/intro/map" class="b-header-allNav-subList__link">약도</a></li>
+                        <li><a href="/center/intro/tel" class="b-header-allNav-subList__link">전화번호 안내</a></li>
+                        <li><a href="/center/intro/support" class="b-header-allNav-subList__link">발전기금 후원 안내</a></li>
+                        <li><a href="/center/intro/status" class="b-header-allNav-subList__link">발전기금 납부현황</a></li>
+                        
+                    </ul>
+                </li>
+
+                
+            </ul>
+
+            <ul class="b-header-allNav-list dis-n" data-parent="menu02">
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/quali/info" class="b-header-allNav-list__title">자격정보 소개</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/center/quali/info" class="b-header-allNav-subList__link">자격정보 소개</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <ul class="b-header-allNav-list dis-n" data-parent="menu03">
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/edu/newedu/online/view" class="b-header-allNav-list__title">연수과정</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+
+                        <li><a href="/center/edu/newedu/online/view" class="b-header-allNav-subList__link">병원행정연수과정</a></li>
+                        <li><a href="/center/edu/newedu/ceo/view" class="b-header-allNav-subList__link">병원경영 CEO 아카데미</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/edu/field/online/view" class="b-header-allNav-list__title fs15">온라인현장실습과정</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/center/edu/field/online/view" class="b-header-allNav-subList__link">온라인현장실습과정</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/edu/haksul/list" class="b-header-allNav-list__title">학술대회/단기연수교육</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/center/edu/haksul/list" class="b-header-allNav-subList__link">학술대회/단기연수교육</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/edu/manage/list" class="b-header-allNav-list__title">보수교육</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/center/edu/manage/list" class="b-header-allNav-subList__link">보수교육</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <ul class="b-header-allNav-list dis-n" data-parent="menu04">
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/sidoAndProfessor" class="b-header-allNav-list__title">시도회/교수회</a>
+                    <ul class="b-header-allNav-subList b-header-allNav-subList--over5 default-ul default-ul--bulCircle">
+                        <li><a href="/center/sidoAndProfessor" class="b-header-allNav-subList__link">시도회/교수회</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <ul class="b-header-allNav-list dis-n" data-parent="menu05">
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/board/contest/list" class="b-header-allNav-list__title">병원경영정보</a>
+                    <ul class="b-header-allNav-subList b-header-allNav-subList--over5 default-ul default-ul--bulCircle">
+                        <li><a href="/center/board/contest/list" class="b-header-allNav-subList__link">학술대회</a></li>
+                        <li><a href="/center/board/training/list" class="b-header-allNav-subList__link">단기연수</a></li>
+                        <li><a href="/center/board/thesis/list" class="b-header-allNav-subList__link">학술논문</a></li>
+
+                        <li><a href="/center/board/column/list" class="b-header-allNav-subList__link">칼럼</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/board/notice/list" class="b-header-allNav-list__title">알림마당</a>
+                    <ul class="b-header-allNav-subList b-header-allNav-subList--over5 default-ul default-ul--bulCircle">
+                        <li><a href="/center/board/notice/list" class="b-header-allNav-subList__link">공지사항</a></li>
+                        <li><a href="/center/board/calendar/list" class="b-header-allNav-subList__link">회무일정</a></li>
+
+                        <li><a href="/center/board/photo/list" class="b-header-allNav-subList__link">포토뉴스</a></li>
+                        <li><a href="/center/board/webzine/list" class="b-header-allNav-subList__link">웹진</a></li>
+                        <li><a href="/center/sitelink" class="b-header-allNav-subList__link">SiteLink</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/board/qna/list" class="b-header-allNav-list__title">고객지원</a>
+                    <ul class="b-header-allNav-subList b-header-allNav-subList--over5 default-ul default-ul--bulCircle">
+                        <li><a href="/center/board/qna/list" class="b-header-allNav-subList__link">Q&A문의</a></li>
+                        <li><a href="/center/board/faq/list" class="b-header-allNav-subList__link">자주하는질문</a></li>
+                        <li><a href="/center/board/formula/list" class="b-header-allNav-subList__link">양식 다운로드</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/center/board/occasion/list" class="b-header-allNav-list__title">회원게시판</a>
+                    <ul class="b-header-allNav-subList b-header-allNav-subList--over5 default-ul default-ul--bulCircle">
+                        <li><a href="/center/board/occasion/list" class="b-header-allNav-subList__link">경조사 알림판</a></li>
+                        <li><a href="/center/board/celebrate/list" class="b-header-allNav-subList__link">자격취득자 <br/>취업 축하코너</a></li>
+                    </ul>
+                </li>
+                <li class="b-header-allNav-list__item">
+                    <a href="/jobCenter/offer/list" class="b-header-allNav-list__title">취업센터</a>
+                    <ul class="b-header-allNav-subList default-ul default-ul--bulCircle">
+                        <li><a href="/jobCenter/offer/list" class="b-header-allNav-subList__link">취업센터</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+
+    </header>
+
+    <nav class="b-mobileNav">
+        <h1 class="offscreen">모바일네비게이션</h1>
+
+        <div class="b-mobileNav-top">
+            <button class="b-mobileNav-top__closeBtn" title="메뉴창 닫기 버튼" onclick="toggleLeftMenu()">
+                <i class="icosp icosp-close"></i>
+            </button>
+        </div>
+
+        
+            
+                <div class="b-mobileNav-btn">
+                    <a href="/center/login/form" class="b-mobileNav-btn__item b-mobileNav-btn__item--green">로그인</a>
+                    <a href="/center/user/join/joinStep1" class="b-mobileNav-btn__item b-mobileNav-btn__item--black">회원가입</a>
+                </div>
+            
+            
+        
+
+
+        <ul class="b-mobileNav-list">
+
+            <li class="b-mobileNav-list__item">
+                <a href="javascript:void(0)" class="b-mobileNav-list__btn b-mobileNav-list__btn--parents"
+                   onclick="toggleChildMenu(this)" title="클릭시 하위메뉴 열림">협회소개</a>
+
+                <ul class="b-mobileNav-list-dp2 b-mobileNav-list-dp2--isslide dis-n">
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/greet" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">인사말</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/history" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">연혁</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/association" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">역대 협회장</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/corporation" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">정관</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/vision" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">사명 및 비전</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/mind" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">우리의 다짐</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/summary" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">설립목적(근거) 및 주요업무</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/org" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">기구</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/map" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">약도</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/tel" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">전화번호 안내</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/support" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">발전기금 후원 안내</a>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/intro/status" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">발전기금 * 광고납부현황</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="b-mobileNav-list__item">
+                <a href="/center/quali/info" class="b-mobileNav-list__btn">자격정보 소개</a>
+                
+            </li>
+
+            <li class="b-mobileNav-list__item">
+                <a href="javascript:void(0)" class="b-mobileNav-list__btn b-mobileNav-list__btn--parents"
+                   onclick="toggleChildMenu(this)" title="클릭시 하위메뉴 열림">교육센터</a>
+
+                <ul class="b-mobileNav-list-dp2 b-mobileNav-list-dp2--isslide dis-n">
+
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/edu/newedu/online/view" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">연수과정</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/edu/newedu/online/view" class="b-mobileNav-list-dp3__btn">병원행정연수과정</a></li>
+
+                            <li><a href="/center/edu/newedu/ceo/view" class="b-mobileNav-list-dp3__btn">병원경영 CEO 아카데미</a></li>
+                        </ul>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">온라인현장실습과정</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/edu/field/online/view" class="b-mobileNav-list-dp3__btn">온라인현장실습과정</a></li>
+                        </ul>
+                    </li>
+                    <li class="b-mobileNav-list-dp2__item">
+                        <a href="/center/edu/haksul/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">학술대회/단기연수교육</a>
+                    </li>
+                    <li>
+                        <a href="/center/edu/manage/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">보수교육</a>
+                    </li>
+
+                </ul>
+            </li>
+
+            <li class="b-mobileNav-list__item">
+                <a href="/center/sidoAndProfessor" class="b-mobileNav-list__btn">시도회/교수회</a>
+            </li>
+
+            <li class="b-mobileNav-list__item" data-top-code-m="infoPlaza">
+                <a href="javascript:void(0)" class="b-mobileNav-list__btn b-mobileNav-list__btn--parents"
+                   onclick="toggleChildMenu(this)" title="클릭시 하위메뉴 열림">정보프라자</a>
+
+                <ul class="b-mobileNav-list-dp2 b-mobileNav-list-dp2--isslide dis-n">
+
+                    <li class="b-mobileNav-list-dp2__item" data-dp2-code-m="hospital">
+                        <a href="/center/board/contest/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">병원경영정보</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/board/contest/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="confer">학술대회</a></li>
+                            <li><a href="/center/board/training/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="short">단기연수</a></li>
+                            <li><a href="/center/board/thesis/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="paper">학술논문</a></li>
+
+                            <li><a href="/center/board/column/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="column">칼럼</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="b-mobileNav-list-dp2__item" data-dp2-code-m="notice">
+                        <a href="/center/board/notice/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">알림마당</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/board/notice/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="notice">공지사항</a></li>
+                            <li><a href="/center/board/calendar/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="schedule">회무일정</a></li>
+
+                            <li><a href="/center/board/photo/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="photonews">포토뉴스</a></li>
+                            <li><a href="/center/board/webzine/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="webzine">웹진</a></li>
+                            <li><a href="/center/sitelink" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="sitelink">Sitelink</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="b-mobileNav-list-dp2__item" data-dp2-code-m="customer">
+                        <a href="/center/board/qna/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">고객지원</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/board/qna/form" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="qna">Q&A문의하기</a></li>
+                            <li><a href="/center/board/faq/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="faq">자주하는질문</a></li>
+                            <li><a href="/center/board/formula/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="down">양식다운로드</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="b-mobileNav-list-dp2__item" data-dp2-code-m="userboard">
+                        <a href="/center/board/occasion/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">회원 게시판</a>
+                        <ul class="b-mobileNav-list-dp3">
+                            <li><a href="/center/board/occasion/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="event">경조사 알림판</a></li>
+                            <li><a href="/center/board/celebrate/list" class="b-mobileNav-list-dp3__btn" data-dp3-code-m="celebrate">자격취득자 취업 축하코너</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="/jobCenter/offer/list" class="b-mobileNav-list__btn b-mobileNav-list-dp2__btn">취업센터</a>
+                    </li>
+                </ul>
+            </li>
+
+            
+        </ul>
+    </nav>
+
+<script src="/resources/js/board/view.js"></script>
+<script src="/resources/js/rwdImageMaps/jquery.rwdImageMaps.min.js"></script>
+<script>
+    $(document).ready(function(e) {
+        $('img[usemap]').rwdImageMaps();
+    });
+</script>
+<section class="b-sub-container">
+    <div class="l-maxwrap">
+        
+<div class="b-pcLeftmenu dis-n-t">
+
+    <h1 class="b-pcLeftmenu-title b-pcLeftmenu-title--isChg"></h1>
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="회원서비스">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/login/form" class="b-pcLeftmenu-listDp1__link">
+                로그인
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/user/join/joinStep1" class="b-pcLeftmenu-listDp1__link">
+                회원가입
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/user/search/idFind" class="b-pcLeftmenu-listDp1__link">
+                아이디/비밀번호 찾기
+            </a>
+        </li>
+    </ul>
+
+
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="협회소개">
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="login">
+            <a href="/center/intro/greet" class="b-pcLeftmenu-listDp1__link">
+                인사말
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="join">
+            <a href="/center/intro/history" class="b-pcLeftmenu-listDp1__link">
+                연혁
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="join">
+            <a href="/center/intro/association" class="b-pcLeftmenu-listDp1__link">
+                역대 협회장
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/corporation" class="b-pcLeftmenu-listDp1__link">
+                정관
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/vision" class="b-pcLeftmenu-listDp1__link">
+                사명 및 비전
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/mind" class="b-pcLeftmenu-listDp1__link">
+                우리의 다짐
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/summary" class="b-pcLeftmenu-listDp1__link">
+                설립목적(근거) 및 주요업무
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/org" class="b-pcLeftmenu-listDp1__link">
+                기구
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/map" class="b-pcLeftmenu-listDp1__link">
+                약도
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/tel" class="b-pcLeftmenu-listDp1__link">
+                전화번호 안내
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/support" class="b-pcLeftmenu-listDp1__link">
+                발전기금 후원 안내
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="search">
+            <a href="/center/intro/status" class="b-pcLeftmenu-listDp1__link">
+                발전기금 납부현황
+            </a>
+        </li>
+    </ul>
+    <ul class="b-pcLeftmenu-listDp1" data-title="자격정보 소개">
+        <li class="b-pcLeftmenu-listDp1__item" data-dp2-code="login">
+            <a href="/center/quali/info" class="b-pcLeftmenu-listDp1__link">
+                자격정보 소개
+            </a>
+        </li>
+    </ul>
+    <ul class="b-pcLeftmenu-listDp1" data-title="교육센터">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">
+                연수과정
+            </a>
+            <ul class="b-pcLeftmenu-listDp2">
+
+                <li><a href="/center/edu/newedu/online/view" class="b-pcLeftmenu-listDp2__link">병원행정연수과정</a></li>
+                <li><a href="/center/edu/newedu/ceo/view" class="b-pcLeftmenu-listDp2__link">병원경영 CEO 아카데미</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">
+                온라인현장실습과정
+            </a>
+            <ul class="b-pcLeftmenu-listDp2">
+                <li><a href="/center/edu/field/online/view" class="b-pcLeftmenu-listDp2__link">온라인현장실습과정</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/edu/haksul/list" class="b-pcLeftmenu-listDp1__link">
+                학술대회/단기연수교육
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/edu/manage/list" class="b-pcLeftmenu-listDp1__link">
+                보수교육
+            </a>
+        </li>
+    </ul>
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="마이페이지">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/user/view" class="b-pcLeftmenu-listDp1__link">
+                회원정보
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/edu/list" class="b-pcLeftmenu-listDp1__link">
+                교육현황
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/year/list" class="b-pcLeftmenu-listDp1__link">
+                 회비 및 교육비 납부현황
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/payment/list" class="b-pcLeftmenu-listDp1__link">
+                결제현황
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/certi/list" class="b-pcLeftmenu-listDp1__link">
+                자격관리
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/qna/list" class="b-pcLeftmenu-listDp1__link">
+                나의 Q&A
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/mypage/myboard/list" class="b-pcLeftmenu-listDp1__link">
+                나의 게시글
+            </a>
+        </li>
+    </ul>
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="시도회/교수회">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/sidoAndProfessor" class="b-pcLeftmenu-listDp1__link">
+                시도회/교수회
+            </a>
+        </li>
+    </ul>
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="정보프라자">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">
+                병원경영정보
+            </a>
+
+            <ul class="b-pcLeftmenu-listDp2">
+                <li><a href="/center/board/contest/list" class="b-pcLeftmenu-listDp2__link">학술대회</a></li>
+                <li><a href="/center/board/training/list" class="b-pcLeftmenu-listDp2__link">단기연수</a></li>
+                <li><a href="/center/board/thesis/list" class="b-pcLeftmenu-listDp2__link">학술논문</a></li>
+
+                <li><a href="/center/board/column/list" class="b-pcLeftmenu-listDp2__link">칼럼</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">알림마당</a>
+
+            <ul class="b-pcLeftmenu-listDp2" style="display:none">
+                <li><a href="/center/board/notice/list" class="b-pcLeftmenu-listDp2__link">공지사항</a></li>
+                <li><a href="/center/board/calendar/list" class="b-pcLeftmenu-listDp2__link">회무일정</a></li>
+
+                <li><a href="/center/board/photo/list" class="b-pcLeftmenu-listDp2__link">포토뉴스</a></li>
+                <li><a href="/center/board/webzine/list" class="b-pcLeftmenu-listDp2__link">웹진</a></li>
+                <li><a href="/center/sitelink" class="b-pcLeftmenu-listDp2__link">SiteLink</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">고객지원</a>
+
+            <ul class="b-pcLeftmenu-listDp2" style="display:none">
+                <li><a href="/center/board/qna/list" class="b-pcLeftmenu-listDp2__link">Q&A문의</a></li>
+                <li><a href="/center/board/faq/list" class="b-pcLeftmenu-listDp2__link">자주하는 질문</a></li>
+                <li><a href="/center/board/formula/list" class="b-pcLeftmenu-listDp2__link">양식 다운로드</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="javascript:void(0)" class="b-pcLeftmenu-listDp1__link b-pcLeftmenu-listDp1__link--isparent" title="하위메뉴열림">회원게시판</a>
+
+            <ul class="b-pcLeftmenu-listDp2" style="display:none">
+                <li><a href="/center/board/occasion/list" class="b-pcLeftmenu-listDp2__link">경조사 알림판</a></li>
+                <li><a href="/center/board/celebrate/list" class="b-pcLeftmenu-listDp2__link">자격취득자 취업 축하코너</a></li>
+            </ul>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/jobCenter/offer/list" class="b-pcLeftmenu-listDp1__link">취업센터</a>
+        </li>
+    </ul>
+
+    
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="기타">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/siteMap" class="b-pcLeftmenu-listDp1__link">
+                사이트맵
+            </a>
+        </li>
+    </ul>
+
+    <ul class="b-pcLeftmenu-listDp1" data-title="약관 및 정책">
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/policy/use_policy" class="b-pcLeftmenu-listDp1__link">
+                이용약관
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/policy/privacy_policy" class="b-pcLeftmenu-listDp1__link">
+                개인정보처리방침
+            </a>
+        </li>
+        <li class="b-pcLeftmenu-listDp1__item">
+            <a href="/center/policy/email_policy" class="b-pcLeftmenu-listDp1__link">
+                이메일무단수집거부
+            </a>
+        </li>
+    </ul>
+</div>
+
+        <article class="b-sub-content">
+            
+<div class="b-sub-top">
+
+    <h1 class="offscreen b-pcLeftmenu-title-dp2--isChg"></h1>
+    <h2 class="b-sub-top-heading b-sub-top-heading--isChg"></h2>
+
+    <ul class="b-location-list location__ul">
+        <li class="b-location-list__item"><i class="icosp icosp-home"></i></li>
+    </ul>
+</div>
+
+
+            <div class="b-board-view">
+                <div class="b-boardview-top">
+                    <h1 class="b-boardview-top__title">2026년 국가공인 병원행정사 및 건강보험사 자격시험 결과발표</h1>
+
+                    <ul class="b-boardview-top-desc">
+                        <li class="b-boardview-top-desc__item bar-right bar-right--m bar-right--gray">등록자 : 관리자</li>
+                        <li class="b-boardview-top-desc__item bar-right bar-right--m bar-right--gray">조회 : 3262</li>
+                        <li class="b-boardview-top-desc__item">등록일 : 2026-11-26 13:58</li>
+                    </ul>
+                </div>
+
+                
+
+                <div class="b-boardview-content">
+                    
+                        
+                        
+                            <p><img usemap="#14522" src="/download/14522" title="image.jpg" style="max-width: 100%; height: auto;"><br style="clear:both;">&nbsp;
+
+<map name="14522" id="14522">
+  <area href="http://edu.kcha.or.kr/iplustv/exam/result/2026%5Fk11/r_search.asp" shape="rect" coords="27,434,243,479" target="_blank">
+  <area href="http://edu.kcha.or.kr/iplustv/exam/result/2026%5Fk11/result.asp" shape="rect" coords="257,434,473,479" target="_blank">
+  <area href="http://edu.kcha.or.kr/iplustv/exam/result/2026%5Fk11/license_request.asp" shape="rect" coords="27,492,245,537" target="_blank">
+  <area href="http://edu.kcha.or.kr/iplustv/exam/result/2026%5Fk11/license_check.asp" shape="rect" coords="257,491,474,536" target="_blank">
+</map>
+</p>
+                        
+                    
+                </div>
+            </div>
+
+
+            <div class="btn-area btn-area--form">
+                
+                <a href="javascript:void(0)" data-type="notice_board" class="btn-form btn-form--black common_move_list_btn">목록</a>
+            </div>
+
+            <input type="hidden" id="idx" value="44674">
+            <table class="b-boardNext-table">
+                <caption class="offscreen-caption">이전글 다음글 이동</caption>
+                <colgroup class="dis-n-m">
+                    <col style="width:15%">
+                    <col>
+                </colgroup>
+
+                <tbody>
+                <tr>
+                    <th class="b-boardNext-table__th b-boardNext-table__th--next">다음글</th>
+                    <td class="b-boardNext-table__td">
+                        
+                            
+                                <a href="/center/board/notice/view?idx=44749" class="b-boardNext-table__link hoverline">12월 4일(금) 오전 9시부터 6시까지 사무처 전화연결 일시중지 안내</a>
+                            
+                            
+                        
+                    </td>
+                </tr>
+                <tr>
+                    <th class="b-boardNext-table__th b-boardNext-table__th--prev">이전글</th>
+                    <td class="b-boardNext-table__td">
+                        
+                            
+                                <a href="/center/board/notice/view?idx=44648" class="b-boardNext-table__link hoverline"><b><font color=black>입찰 공고(협회 소유 건축물 해체 및 부지 정비공사)</font></b></a>
+                            
+                            
+                        
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+        </article>
+    </div>
+</section>
+
+<style>
+    @media screen and (max-width: 420px) {
+        .b-footer-addr { text-align: left;}
+    }
+</style>
+    <footer class="b-footer">
+        <div class="l-maxwrap">
+            <span class="b-footer__logo"><img src="/resources/common/images/img_logo_gray.png" alt="로고"></span>
+
+            <div class="b-footer__info">
+                <ul class="b-footer-link">
+                    <li class="b-footer-link__item">
+                        <a href="/center/policy/use_policy" class="b-footer-link__link b-footer-link__link--fst bar-right bar-right--gray8">이용약관</a>
+                    </li>
+                    <li class="b-footer-link__item">
+                        <a href="/center/policy/privacy_policy" class="b-footer-link__link bar-right bar-right--gray8">개인정보처리방침</a>
+                    </li>
+                    <li class="b-footer-link__item">
+                        <a href="/center/policy/email_policy" class="b-footer-link__link bar-right bar-right--gray8">이메일무단수집거부</a>
+                    </li>
+                    <li class="b-footer-link__item">
+                        <a href="http://kchaadmin.kiwontech.com" class="b-footer-link__link" target="_blank">ADMIN</a>
+                    </li>
+                </ul>
+
+                <address class="b-footer-addr">
+                    <span class="dis-b">
+                        <span class="dis-b-mm">(07229) 서울특별시 영등포구 국회대로 651-2</span>
+                        <span class="dis-b-mm">병원행정회관 4층 (영등포동 8가 13-10 4F)</span>
+                    </span>
+                    <span class="dis-b">
+                        <span class="dis-b-mm">(사)대한병원행정관리자협회 대표자 : 권영식</span>
+                        <span class="dis-b-mm">사업자번호 : 211-82-08705</span>
+                        <span class="dis-b-mm">통신판매신고번호 : 제2020-서울영등포-0874호</span>
+                    </span>
+                    <a href="tel:02-2677-0823">TEL : 02-2677-0823~4</a>
+                    <span class="dis-b-mm">FAX : 02-2677-0820</span>
+                    <span class="dis-b-mm">이메일 : kcha3@naver.com</span>
+                </address>
+
+                <select class="b-footer__select b-footer-select relatedSiteSelect">
+                    <option value="" selected>관련사이트</option>
+                    <option value="/jobCenter/offer/list">취업센터</option>
+                </select>
+
+                <p class="b-footer__copyright">COPYRIGHT ⓒ 2019 BY KOREAN COLLEGE OF HOSPITAL ADMINISTRATORS. ALL RIGHTS RESERVED.</p>
+            </div>
+        </div>
+    </footer>
+</div><!--container-->
+
+</body>
+</html>

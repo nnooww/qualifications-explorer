@@ -884,6 +884,16 @@ def qualification_detail(connection: sqlite3.Connection, identifier: str,
         "SELECT label, content FROM qualification_detail WHERE qualification_id=? ORDER BY source_row",
         (identifier,),
     )]
+    certificate_issuance = []
+    if connection.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='certificate_issuance'"
+    ).fetchone():
+        certificate_issuance = [dict(item) for item in connection.execute(
+            "SELECT exam_year, issue_start, source_id, source_record_url "
+            "FROM certificate_issuance WHERE qualification_id=? "
+            "ORDER BY issue_start DESC",
+            (identifier,),
+        )]
     acquisition_method = next(
         (detail["content"] for detail in details if detail["label"] == "취득방법"), None
     )
@@ -920,6 +930,7 @@ def qualification_detail(connection: sqlite3.Connection, identifier: str,
     )]
     source_ids = {qualification["source_id"]}
     source_ids.update(event["source_id"] for event in events)
+    source_ids.update(item["source_id"] for item in certificate_issuance)
     if training:
         source_ids.add("15137956")
     if ncs:
@@ -973,6 +984,7 @@ def qualification_detail(connection: sqlite3.Connection, identifier: str,
         "qualification": qualification,
         "former_names": name_history,
         "exam_events": events,
+        "certificate_issuance": certificate_issuance,
         "qualification_details": details,
         "study_summary": {
             "acquisition_method": acquisition_method,

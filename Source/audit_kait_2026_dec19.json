@@ -1,0 +1,164 @@
+{
+  "checked_at_kst": "2026-12-05T00:15:32+09:00",
+  "official_sources": [
+    {
+      "url": "https://www.ihd.or.kr/guidecert11.do",
+      "raw_path": "raw/kait_2026_dec19_ai.html",
+      "sha256": "31c0942a0b1b65683a50a429ff32a15b2df347bbf24ce6558f4049f993693063"
+    },
+    {
+      "url": "https://www.ihd.or.kr/guidecert8.do",
+      "raw_path": "raw/kait_2026_dec19_coding.html",
+      "sha256": "28bb9603a81f51f8e3fd4fcb3c4340396c014b08fb4e3d5ff8b22e8bb95f98f1"
+    },
+    {
+      "url": "https://www.ihd.or.kr/guidecert.do",
+      "raw_path": "raw/kait_2026_dec19_diat.html",
+      "sha256": "164d9c3c252513ec91d01f3d8579997b5a72834d4feef72a1afa715c79eb8d90"
+    },
+    {
+      "url": "https://www.ihd.or.kr/guidecert5.do",
+      "raw_path": "raw/kait_2026_dec19_search_ads.html",
+      "sha256": "5aab437448e62011c267a3ab4ed3111a02b523dd07365e8ff92290578b5b293c"
+    },
+    {
+      "url": "https://www.ihd.or.kr/guidecert1.do",
+      "raw_path": "raw/kait_2026_dec12_linux.html",
+      "sha256": "8c9656cd5511464eef035ab71e4026c0a9f29bdb01b663a206f909c1fe930efb"
+    }
+  ],
+  "pqi_registration_ids": [
+    "P:2024-001939",
+    "P:2008-0265",
+    "P:2012-1136",
+    "P:2008-0268"
+  ],
+  "acquisition_note": "2025 PQI reported acquisitions prove over 1,000 cumulative for P:2024-001939 (3,615), P:2008-0265 (74,594), and P:2012-1136 (1,673), and P:2008-0268 (5,520). The four AI qualification cumulative totals remain unverified. Their 2024-2025 reported totals are below 1,000, so their verified dates are deferred rather than imported.",
+  "deferred_ai_candidates": [
+    {
+      "qualification_id": "P:2024-002660",
+      "qualification_name": "AI활용능력/AI상식",
+      "grade": "단일등급",
+      "registration_start": "2026-11-09",
+      "registration_end": "2026-11-18",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_exam_url": "https://www.ihd.or.kr/guidecert11.do",
+      "pqi_acquisition_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115533",
+      "pqi_raw_path": "raw/pqi_kait_2026_dec19_ai_common.html",
+      "pqi_sha256": "eb744196d9e8ed7c27043efd118e72d997750eb74641d9abc66dd7114062d237",
+      "reported_acquisitions_by_year": {
+        "2024": 222,
+        "2025": 382
+      },
+      "known_2024_2025_total": 604,
+      "decision": "defer_cumulative_1000_not_proven"
+    },
+    {
+      "qualification_id": "P:2024-003054",
+      "qualification_name": "AI활용능력/프롬프트엔지니어",
+      "grade": "1급",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-13",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_exam_url": "https://www.ihd.or.kr/guidecert11.do",
+      "pqi_acquisition_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116476",
+      "pqi_raw_path": "raw/pqi_kait_2026_dec19_ai_prompt.html",
+      "pqi_sha256": "efc97d8fd0184c7170ca4d44fc3ef44a33e6e37fc47a1a6eacc6755b00d64ec5",
+      "reported_acquisitions_by_year": {
+        "2024": 110,
+        "2025": 249
+      },
+      "known_2024_2025_total": 359,
+      "decision": "defer_cumulative_1000_not_proven"
+    },
+    {
+      "qualification_id": "P:2024-003053",
+      "qualification_name": "AI활용능력/프로그래밍",
+      "grade": "1급",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-13",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_exam_url": "https://www.ihd.or.kr/guidecert11.do",
+      "pqi_acquisition_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116481",
+      "pqi_raw_path": "raw/pqi_kait_2026_dec19_ai_programming.html",
+      "pqi_sha256": "6e764b306909cab002b4d29a452dd7dc5ef067a816115a5437da2c54b8fd0dde",
+      "reported_acquisitions_by_year": {
+        "2025": 11
+      },
+      "known_2024_2025_total": 11,
+      "decision": "defer_cumulative_1000_not_proven"
+    },
+    {
+      "qualification_id": "P:2024-003052",
+      "qualification_name": "AI활용능력/서비스기획",
+      "grade": "전문가",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-13",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_exam_url": "https://www.ihd.or.kr/guidecert11.do",
+      "pqi_acquisition_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=116484",
+      "pqi_raw_path": "raw/pqi_kait_2026_dec19_ai_service.html",
+      "pqi_sha256": "36af1a5494fd49e98ed84ce93733ec6704ab3607b0668c3689b281e1973f4936",
+      "reported_acquisitions_by_year": {
+        "2025": 16
+      },
+      "known_2024_2025_total": 16,
+      "decision": "defer_cumulative_1000_not_proven"
+    }
+  ],
+  "events": [
+    {
+      "qualification_id": "P:2024-001939",
+      "qualification_type": "등록민간자격",
+      "exam_title": "2026년 2612회 코딩활용능력 2급 시험",
+      "registration_start": "2026-11-09",
+      "registration_end": "2026-11-18",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_url": "https://www.ihd.or.kr/guidecert8.do"
+    },
+    {
+      "qualification_id": "P:2008-0265",
+      "qualification_type": "공인민간자격",
+      "exam_title": "2026년 2612회 디지털정보활용능력(DIAT) 초급/중급/고급 시험",
+      "registration_start": "2026-11-09",
+      "registration_end": "2026-11-18",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_url": "https://www.ihd.or.kr/guidecert.do"
+    },
+    {
+      "qualification_id": "P:2012-1136",
+      "qualification_type": "등록민간자격",
+      "exam_title": "2026년 2604회 검색광고마케터 1급 시험",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-11-13",
+      "exam_start": "2026-12-19",
+      "result_date": "2027-01-08",
+      "official_url": "https://www.ihd.or.kr/guidecert5.do"
+    },
+    {
+      "qualification_id": "P:2008-0268",
+      "qualification_type": "공인민간자격",
+      "exam_title": "2026년 2604회 리눅스마스터 2급 2차 시험",
+      "registration_start": "2026-10-27",
+      "registration_end": "2026-11-06",
+      "exam_start": "2026-12-12",
+      "result_date": "2026-12-31",
+      "official_url": "https://www.ihd.or.kr/guidecert1.do"
+    }
+  ],
+  "database_source_events_before_run": 4,
+  "database_writes_this_run": 4,
+  "imported_this_run": true,
+  "outcome": {
+    "events_before": 10500,
+    "events_after": 10500,
+    "replaced_source_events": 4,
+    "unrelated_events_unchanged": true
+  }
+}

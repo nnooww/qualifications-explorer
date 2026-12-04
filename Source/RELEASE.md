@@ -31,6 +31,14 @@ Docker를 쓴다면 배포 폴더에서 `docker build -t qualifications-web .`�
 - [푸른나무재단 교육센터의 연간 온라인평가 표](https://www.edujikim.com/license/schedule.asp)와 현재 개설된 12기 강좌를 대조했습니다. 학교폭력상담사 3급, 학교폭력예방교육사 1급과 3급의 2026년 12월 15일부터 31일까지 평가 기간만 저장했습니다. 연간표에 있지만 12기 개설을 확인하지 못한 다른 자격에는 날짜를 붙이지 않았습니다.
 - [한국도로교통공단 운전면허 시험장별 일정](https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131)은 시험장과 면허 종류를 골라 예약하는 방식으로 표시합니다. 전국 공통 시험일을 만들지 않습니다.
 - [기업재난관리사 실무 제51회](https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124616)와 [인증평가 제19회](https://www.bcdm.or.kr/examinfo/announce.asp?Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20261021124752)의 2026년 11월 21일 시험과 12월 14일 결과 발표를 저장했습니다. 시험일은 지났으므로 다음 시험으로 표시하지 않습니다.
+- [한국정보관리협회 한자어능력 제4차 공고](https://www.kaim.co.kr/type6/board/board_view.php?1=1&code=78&num=33&view_no=3509)에 적힌 2026년 11월 21일 시험과 12월 11일 합격 발표를 저장했습니다. 2025년 공식 취득자 2,986명으로 누적 1,000명 초과 기준을 충족합니다.
+- [한국정보통신진흥협회 코딩활용능력](https://www.ihd.or.kr/guidecert8.do), [DIAT](https://www.ihd.or.kr/guidecert.do), [검색광고마케터](https://www.ihd.or.kr/guidecert5.do)의 2026년 12월 19일 시험과 2027년 1월 8일 발표를 추가했습니다. AI활용능력 네 종목은 누적 취득 1,000명 초과 근거가 없어 보류했습니다.
+- [한국정보통신진흥협회 리눅스마스터 2급](https://www.ihd.or.kr/guidecert1.do)의 2026년 12월 12일 2차 시험과 12월 31일 발표도 추가했습니다.
+- [법원행정처 제32회 법무사 2차 시행계획](https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3416&root=103123&parent=0&depth=0&counter=5608&allRow=3293)에 따라 2026년 10월 30~31일 시험과 2027년 2월 3일 최종 합격 발표를 저장했습니다. 원서접수 기간은 공식 변경 공고를 적용했습니다.
+- [대한병원행정관리자협회 결과 공지](http://www.kcha.or.kr/center/board/notice/view?idx=44674)에 적힌 병원행정사와 건강보험사의 2027년 3월 3일 자격증 발급 시작일은 시험일정과 분리해 상세 화면에 표시합니다. 앞선 계획의 12월 8일 발표일은 실제 11월 26일 발표 공지로 대체돼 시험 이벤트에 넣지 않았습니다.
+- [한국AI사물인터넷협회 시험 일정](https://cp.kiot.or.kr/cms/html?CM_CODE=j11gu0)에 발표된 IoT지식능력검정과 RFID기술자격검정 두 등급의 2026년 12월 13일 시험, 12월 25일 발표를 저장했습니다.
+- [한자교육진흥회 한자실력급수 일정](https://www.hanja114.org/common/intro/examInfoList.do)의 제126회 2026년 11월 21일 시험과 12월 17일 합격 발표를 저장했습니다. 2027년 시험일은 아직 공식 공고에 없습니다.
+- [1급 전문스포츠지도사](https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=PSC1)와 [1급 장애인스포츠지도사](https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=DSC1)의 2026년 필기·실기·구술 단계 4건을 공식 발표일과 함께 저장했습니다. 12월 18일 최종 자격취득 발표는 단계별 합격일과 구분해 감사에 기록했습니다.
 - [대한상공회의소 2027년 상시 자격시험 안내](https://license.korcham.net/customer/popupView.do?num=20543)를 확인해 무역영어와 상공회의소한자의 지역별 상시검정 경로를 표시합니다. 시험장마다 개설일이 달라 전국 공통 날짜를 만들지 않습니다.
 - 한국공인회계사회 재무빅데이터분석사는 공식 사이트가 다음 연도 일정을 추후 공지한다고 밝혀 `일정 공개 안됨`으로 표시합니다. 검증한 홈과 연간 시험표 원본을 ZIP에 포함합니다.
 - 기본 목록은 대표 종목 다음에 접수, 시험, 발표일이 모두 공개된 종목을 우선 표시합니다. 검색어를 입력하면 이름과 줄임말의 검색 관련도 순서를 따릅니다. 정렬은 공고에 없는 날짜를 만들어 넣지 않습니다.

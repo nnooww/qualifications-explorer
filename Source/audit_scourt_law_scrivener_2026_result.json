@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-12-05T00:04:40+09:00",
+  "qualification_id": "NP:법무사",
+  "source_id": "scourt-law-scrivener-2026-round32-second",
+  "official_source_url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3416&root=103123&parent=0&depth=0&counter=5608&allRow=3293",
+  "official_archive": {
+    "initial": {
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3309&root=103016&parent=0&depth=0&counter=16458&allRow=3293",
+      "html": [
+        "raw/scourt_law_scrivener_2026_32_plan.html",
+        "8e3b1bca551a1464d2396ff73e1f17f4af4c69ddb94d307d2021284c0ec6fa13"
+      ],
+      "hwp": [
+        "raw/scourt_law_scrivener_2026_32_plan.hwp",
+        "373c92a773f9705a0a9f0fed8ebb420d870a8f0d8d57f832b93e930449007c52"
+      ]
+    },
+    "amendment": {
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3415&root=103122&parent=0&depth=0&counter=3341&allRow=3293",
+      "html": [
+        "raw/scourt_law_scrivener_2026_32_amendment.html",
+        "9993cab5616067003f6820384945ee111ab90b744a4bdcac63ba4a6cf6aa585b"
+      ],
+      "hwp": [
+        "raw/scourt_law_scrivener_2026_32_amendment.hwp",
+        "f6fe487ede8b8fbc388aa27fab9bbebc06668771949a4cf28384f7aad52f748d"
+      ]
+    },
+    "second": {
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3416&root=103123&parent=0&depth=0&counter=5608&allRow=3293",
+      "html": [
+        "raw/scourt_law_scrivener_2026_32_second.html",
+        "f6230d194bdc9c29742f5f6e572280620cee2ac56ba6e466f69e1b774c868cea"
+      ],
+      "hwp": [
+        "raw/scourt_law_scrivener_2026_32_second.hwp",
+        "16251345b3dbcf605afaa4604d51748620b9ac1c2b4c51fe7091fb2cf13a4f7e"
+      ]
+    }
+  },
+  "derived_hwp_html": {
+    "path": "raw/scourt_law_scrivener_2026_32_second_parsed.html",
+    "sha256": "8fb2fd82cabf56b741a43c1d477bc1ec3cd7fd7b25a08680e92fa4aa805ad2dc"
+  },
+  "events": [
+    {
+      "id": "scourt-law-scrivener-2026-round32-second:written",
+      "phase": "written",
+      "registration_start": "2026-09-23",
+      "registration_end": "2026-10-01",
+      "exam_start": "2026-10-30",
+      "exam_end": "2026-10-31",
+      "result_date": "2027-02-03",
+      "source_record_url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3416&root=103123&parent=0&depth=0&counter=5608&allRow=3293"
+    }
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10495,
+    "events_after": 10496,
+    "replaced_source_events": 0
+  },
+  "note": "제32회 제2차 시험은 이미 종료되었고, 2027-02-03 최종 합격 발표만 남아 있습니다."
+}

@@ -1,0 +1,29 @@
+{
+  "checked_at_kst": "2026-12-05T00:12:29+09:00",
+  "qualification_id": "P:2008-0118",
+  "source_id": "hanja114-2026-round126-result",
+  "official_source_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+  "official_archive": {
+    "path": "raw/hanja114_exam_calendar_20261205.html",
+    "sha256": "e7b3d077a892b3fec7ca8c49b9d4fd60e40b014c38696001cdca9f611be5d01a"
+  },
+  "events": [
+    {
+      "id": "hanja114-2026-round126-result:1",
+      "phase": "written",
+      "registration_start": "2026-10-13",
+      "registration_end": "2026-10-22",
+      "exam_start": "2026-11-21",
+      "exam_end": "2026-11-21",
+      "result_date": "2026-12-17",
+      "source_record_url": "https://www.hanja114.org/common/intro/examInfoList.do"
+    }
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10499,
+    "events_after": 10500,
+    "replaced_source_events": 0
+  },
+  "note": "시험은 2026-11-21 종료, 합격자 발표는 2026-12-17 예정. 공식 페이지에 2027 시험일은 아직 없습니다."
+}
