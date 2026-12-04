@@ -1,0 +1,449 @@
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+	<title>한국정보통신능력개발원</title>
+	
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<!-- taglib -->
+
+
+
+
+
+  
+
+  
+ <!-- 공용 클래스 -->
+
+
+
+
+ 
+<!-- js -->
+<script type="text/javascript" src="/common/js/jquery/jquery-1.9.1.min.js"></script>  
+<script type="text/javascript" src="/common/js/jquery/jquery-ui-1.10.3.custom.min.js"></script>  
+<script type="text/javascript" src="/common/js/jquery/jquery.pager.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.validate.js"></script>
+<script type="text/javascript" src="/common/js/jquery/common.js"></script> 
+<script type="text/javascript" src="/common/js/jquery/jquery.autocomplete.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.form.js"></script>
+<script type="text/javascript" src="/common/examHome/js/bxslider.js"></script> 
+<script type="text/javascript" src="/common/examHome/js/familly.js"></script>
+<script type="text/javascript" src="/common/examHome/js/main.js"></script>
+<script type="text/javascript" src="/common/examHome/js/listtab.js"></script>
+<script type="text/javascript" src="/common/js/jquery/zipcode.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.cookie.js"></script>
+
+<!-- 달력 -->
+<script type="text/javascript" src="/common/js/jquery/jquery.treeview.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.ui.datepicker-ko.js"></script>
+<!-- 달력  -->
+<link type="text/css" rel="stylesheet" href="/common/css/jquery-ui-1.10.3.custom.css" />
+<link type="text/css" rel="stylesheet" href="/common/css/common.css" charset="utf-8" />
+
+<script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+ 
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/reset.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/layout.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/common.css" />
+	<link rel="stylesheet" type="text/css" href="/common/css/Pager.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/new2.css" />
+	<script type="text/javascript" src="/common/js/jquery/security.js"></script>
+	<script type="text/javascript">
+		 $(document).ready(function() {
+			$("#menu").hover(function(){
+		           $("#sub_menu_wrap").css("display", "block");
+		    })
+		    $("#sub_menu").mouseleave(function() {
+		    	$("#sub_menu_wrap").css("display", "none");
+		    })
+		    $(".title").hover(function() {
+		    	$("#sub_menu_wrap").css("display", "none");
+		    })
+		});
+</script>
+</head>
+
+
+<body>
+	<!--전체div-->
+	<div id="wrap">
+		<!--헤더전체div-->
+	    <div id="headerWrap">
+	    	<div id="loadingWrap" style="display:none;">
+				<div class="loading">
+
+				</div>
+			</div>
+	        <!--헤더-->
+       		<div id="header">
+	       		<!--로고-->
+	       		<div class="title">
+	            <h1><a href="main.do"><img src="/common/examHome/image/top/main_logo.png" alt="CSK한국창의소프트웨어센터" /></a></h1>
+	      	 	
+		            <ul id="gnbmenu">
+		                <li><a href="main.do">홈</a></li>
+
+		                
+
+	                    
+		                	<li><a href="examlogin.do">로그인</a></li>
+		                
+
+		                
+		                <li><a href="usrjoin.do">회원가입</a></li>
+		                
+		                
+
+
+		                <li><a href="greeting.do" target="_blank">한국정보통신능력개발원</a></li>
+		            </ul>
+		            </div>
+		            <!--//로고-->
+		            <!--메뉴-->
+		            <ul id="menu" class="menu clear">
+		                <li class="m1" id="menuLicense">
+		                    <a href="greeting.do" class="menu_navigation">기관소개</a>
+
+		                </li>
+		                <li class="m4 m1" id="menuApplication">
+		                    <a href="businessprogram.do" class="menu_navigation">자격안내</a>
+		                </li>
+		                
+ 		                
+		                <li class="m15 m1" id="menuTextbook">
+		                    <a href="guidetextbook.do" class="menu_navigation">표준교재</a>
+		                </li>
+		                <li class="m6 m1" id="menuCustomer">
+		                    <a href="questionlist.do" class="menu_navigation">고객센터</a>
+
+		                </li>
+		                <li class="m7 m1" id="menuMypage">
+		                    <a href="exameditmyinfo.do" class="menu_navigation">마이페이지</a>
+
+		                </li>
+		            </ul>
+
+		        </div>
+		        <div id="sub_menu_wrap">
+		        <div id="sub_menu">
+			            <ul class="sub">
+	                        <li><a href="greeting.do"><span>인사말</span></a></li>
+	                        <li><a href="groupguide.do"><span>조직안내</span></a></li>
+	                        <li><a href="direction.do"><span>오시는 길</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                    	<li><a href="businessall.do"><span>자격운영현황</span></a></li>
+	                        <li><a href="businessprogram.do"><span>창의프로그래밍능력평가</span></a></li>
+	                        <li><a href="mobileweb.do"><span>소셜미디어크리에이터</span></a></li>
+	                        <li><a href="cadspecialist.do"><span>캐드운용전문가</span></a></li>
+	                        <li><a href="threefirm.do"><span>3차원형상설계사</span></a></li>
+	                        
+	                        <li><a href="maker.do"><span>3D메이커</span></a></li>
+	                        <li><a href="digital.do"><span>디지털마케팅전문가</span></a></li>
+	                        
+	                    </ul>
+                    
+	                    
+	                    <ul class="sub">
+	                        <li><a href="guidetextbook.do"><span>표준교재</span></a></li>
+	                        <li><a href="guideform.do"><span>자료실</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                        <li><a href="questionlist.do"><span>FAQ</span></a></li>
+	                        <li><a href="counselingcenterlist.do"><span>Q&amp;A</span></a></li>
+	                        <li><a href="guidepersionalinfomation.do"><span>개인정보취급방침</span></a></li>
+	                        <li><a href="guideservice.do"><span>서비스이용약관</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                        <li><a href="exameditmyinfo.do"><span>회원정보수정</span></a></li>
+	                        <li><a href="usrwithdraw.do"><span>회원탈퇴</span></a></li>
+	                        
+	                        <li><a href="usrgetcertificatelist.do"><span>취득내역</span></a></li>
+	                        <li><a href="usrapplycertificatestatus.do"><span>자격증신청현황</span></a></li>
+	                    </ul>
+	                    </div>
+                    </div>
+		    </div>
+		    <div id="container">
+	        <div id="content">
+
+
+                <div id="subWrap" class="clear">
+                    
+
+<script type="text/javascript">
+</script>
+<!-- menuWrap -->
+<div id="menuWrap">
+	<div id="left">
+			
+				
+
+				
+				   	<h2><img src="/common/examHome/image/application/sub_lf_application_tit2.png" alt="자격안내" /></h2>
+				   	<ul>
+				   		<li group="U04" id="U0490"><a href="businessall.do" class="sub02_m1"><span>자격운영현황</span></a></li>
+						<li group="U04" id="U0410"><a href="businessprogram.do" class="sub02_m1"><span>창의프로그래밍능력평가</span></a></li>
+						<li group="U04" id="U0420"><a href="mobileweb.do" class="sub02_m2"><span>소셜미디어크리에이터</span></a></li>
+						<li group="U04" id="U0430"><a href="cadspecialist.do" class="sub02_m3"><span>캐드운용전문가</span></a></li>
+						<li group="U04" id="U0440"><a href="threefirm.do" class="sub02_m4"><span>3차원형상설계사</span></a></li>
+						<!--<li group="U04" id="U0450"><a href="design.do" class="sub02_m5"><span>3차원디자인전문가</span></a></li>-->
+						<li group="U04" id="U0460"><a href="maker.do" class="sub02_m6"><span>3D메이커</span></a></li>
+						<li group="U04" id="U0491"><a href="digital.do" class="sub02_m6"><span>디지털마케팅전문가</span></a></li>
+						
+
+					</ul>
+				
+
+				
+				
+				
+				
+				
+				
+				
+
+
+				
+
+				
+				
+				
+				
+				
+
+
+
+				
+			
+       </div>
+</div>
+
+
+
+                    <div id="subContent">
+                        <h3 class="sub-title">자격운영현황</h3> 
+                        <div id="sub_tab">
+                            <div class="creative">
+                                <p class="sub_text01">한국창의소프트웨어센터 자격운영현황</p>
+                                <div style="margin:25px 0 5px 0;">
+                                <p class="sub_text02">▣ 자격관리기관 정보</p>
+                                </div>
+                                <table class="sub_table">
+                                    <colgroup>
+                                        <col width="15%">
+                                        <col width="50%">
+                                        <col width="25%">
+                                        <col width="10%">
+                                    </colgroup>
+                                    <tbody>
+                                        <tr>
+                                            <td class="center01">기 관 명</td>
+                                            <td style="text-align:left; padding-left:5px;">(사)한국정보통신능력개발원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center01">대 표 자</td>
+                                            <td style="text-align:left; padding-left:5px;">최 병 렬</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center01">연 락 처</td>
+                                            <td style="text-align:left; padding-left:5px;">02-588-1511(csk1511@nate.com)</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center01">소 재 지</td>
+                                            <td style="text-align:left; padding-left:5px;">서울시 서초구 방배로 107-2 2층</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center01">홈페이지</td>
+                                            <td style="text-align:left; padding-left:5px;">csk.or.kr</td>
+                                       </tr>
+                                    </tbody>
+                                </table>
+                                <div style="margin:25px 0 5px 0;">
+                                	<div style="float:left; width:600px;">
+                                		<p class="sub_text02">▣ 자격정보</p>
+                                 		<p>자격발급기관 : (사)한국정보통신능력개발원</p>
+                                	</div>
+                                 	<div>                                		
+                                 		민간자격조회 바로가기
+										<br />▶민간자격정보서비스
+										<br /><a href="https://www.pqi.or.kr" target="_blank">(https://www.pqi.or.kr)</a>                                	
+                                	</div>
+                                 	
+                                 
+                                </div>
+                                <table class="sub_table">
+                                    <colgroup>
+                                        <col width="25%">
+                                        <col width="10%">
+                                        <col width="15%">
+                                        <col width="15%">
+                                        <col width="20%">
+                                        <col width="20%">
+                                    </colgroup>
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">자격명</th>
+                                            <th scope="col">등급</th>
+                                            <th scope="col">자격종류</th>
+                                            <th scope="col">등록번호</th>
+                                            <th scope="col">검정료</th>
+                                            <th scope="col">자격증발급비</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td rowspan="3" class="center01">창의프로그래밍능력평가<br>(CPT)</td>
+                                            <td class="center">1급</td>
+                                            <td rowspan="3" class="center">등록 민간자격<br>(비공인)</td>
+                                            <td rowspan="3" class="center">2014-2181</td>
+                                            <td class="center">45,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">2급</td>
+                                            <td class="center">25,000원</td>
+                                            <td class="center">7,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">3급</td>
+                                            <td class="center">20,000원</td>
+                                            <td class="center">7,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td rowspan="3" class="center01">소셜미디어크리에이터</td>
+                                            <td class="center">1급</td>
+                                            <td rowspan="3" class="center">등록 민간자격<br>(비공인)</td>
+                                            <td rowspan="3" class="center">2020-002768</td>
+                                            <td class="center">35,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">2급</td>
+                                            <td class="center">30,000원</td>
+                                            <td class="center">7,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">3급</td>
+                                            <td class="center">25,000원</td>
+                                            <td class="center">7,000원</td>
+                                       <tr>
+                                            <td rowspan="3" class="center01">3D메이커(3DM)</td>
+                                            <td class="center">1급</td>
+                                            <td rowspan="3" class="center">〃</td>
+                                            <td rowspan="3" class="center">2015-000441</td>
+                                            <td class="center">50,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">2급</td>
+                                            <td class="center">30,000원</td>
+                                            <td class="center">7,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">3급</td>
+                                            <td class="center">25,000원</td>
+                                            <td class="center">7,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td rowspan="2" class="center01">디지털마케팅전문가(DMP)</td>
+                                            <td class="center">1급</td>
+                                            <td rowspan="2" class="center">〃</td>
+                                            <td rowspan="2" class="center">2017-002715</td>
+                                            <td class="center">100,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">2급</td>
+                                            <td class="center">45,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       
+                                       <tr>
+                                            <td rowspan="2" class="center01">캐드운용전문가(COS)</td>
+                                            <td class="center">1급</td>
+                                            <td rowspan="2" class="center">〃</td>
+                                            <td rowspan="2" class="center">2014-3278</td>
+                                            <td class="center">50,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                       <tr>
+                                            <td class="center">2급</td>
+                                            <td class="center">50,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                        <tr>
+                                            <td class="center01">3차원형상설계사(TFD)</td>
+                                            <td class="center">단일</td>
+                                            <td class="center">〃</td>
+                                            <td class="center">2014-3277</td>
+                                            <td class="center">60,000원</td>
+                                            <td class="center">14,000원</td>
+                                       </tr>
+                                    </tbody>
+                                </table>
+                                <div style="margin:25px 0 5px 0;">
+                                <p class="sub_text02">▣ 환불 및 규정</p>
+                                </div>
+                                <table class="sub_table">
+                                    <colgroup>
+                                        <col width="100%">
+                                    </colgroup>
+                                    <!--<thead>
+                                        <tr>
+                                            <th scope="col">응시일 기준 7일전 취소수수료를 제외한 100% 환불</th>
+                                        </tr>
+                                    </thead>-->
+                                    <tbody>
+                                        <tr>
+                                            <td style="text-align:left; padding:14px; line-height:22px;">- &nbsp;&nbsp;응시자가 불가항력적인 사유로 응시하지 못할 경우 시험을 연기하거나 취소 수수료를 제외한 응시료를 전액 환불해 드립니다.<br>
+																- &nbsp;&nbsp;응시자가 시험일 기준 5일전까지 1회에 한하여 시험을 연기할 수 있습니다.<br>
+																&nbsp;&nbsp;&nbsp;&nbsp;단 1회 연기하였을 경우 환불이나 재연기를 할 수 없습니다.
+											</td>
+                                       </tr>
+                                       <!--<tr>
+                                            <td class="center01">응시일 기준 5일전까지 1회 연기 가능(1회 연기 시 환불이나 재연기 불가)</td>
+                                       </tr>-->
+                                    </tbody>
+                                </table>
+                               
+
+                            </div>
+
+						</div>	
+							
+                    </div>
+                </div>
+  
+</div>
+</div>
+</div>
+
+<div id="footerWrap">
+     <div id="footer">
+            <h1 class="bottom_logo"><a href="https://csk.or.kr" target="_blank"><img src="/common/examHome/image/bottom/bottom_logo.gif" alt="한국창의소프트웨어센터" /></a></h1>
+            <div class="adr">
+
+
+                 <div style="padding-bottom:5px;">
+                    <a href="guidepersionalinfomation.do"><p>개인정보취급방침</p></a>
+                    <a href="guideservice.do"><p>서비스이용약관</p></a></div>
+	            <p>서울특별시 서초구 동광로 67 3층 / 대표전화 : 02-588-1511 / 고유번호 : 114-82-10934 / 대표 : 최병렬</p>
+	            <p>COPYRIGHT(c) 2015 BY CSK. ALL RIGHTS RESERVED</p>
+
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+          

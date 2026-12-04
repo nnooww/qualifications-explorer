@@ -1,0 +1,49 @@
+{
+  "official_notice_url": "https://lems.seaman.or.kr/CInformation/Notice/selectNoticeDetail.do?bbsSubSeq=BSUB_0000002933",
+  "official_pdf_url": "https://lems.seaman.or.kr/koexam/cmm/file/download/FILE_NO000000031710820261202032918039.do",
+  "raw_path": "raw/seaman_gangneung_2026_dec_31_32_changed.pdf",
+  "sha256": "dce6c7a99413cff48fa80bc7c4678b4dacd65bc59ab292d7af33840ea1251852",
+  "notice_number": "한국해양수산연수원 공고 제2026-227호",
+  "published_on": "2026-12-02",
+  "supersedes_notice_on": "2026-11-26",
+  "registration_start": "2026-12-01",
+  "registration_end": "2026-12-03",
+  "exam_location": "강원도립대학교 평생교육원 1층 104호 (강릉시 주문진읍 연주로 270)",
+  "event_count": 3,
+  "events": [
+    {
+      "qualification_id": "NP:항해사",
+      "round": "임시 제31회",
+      "grade": "3급, 6급 (상선, 어선, 교류)",
+      "exam_date": "2026-12-08",
+      "result_date": "2026-12-08",
+      "result_time": "17:00",
+      "admission_time": "09:30"
+    },
+    {
+      "qualification_id": "NP:기관사",
+      "round": "임시 제31회",
+      "grade": "3급, 6급",
+      "exam_date": "2026-12-08",
+      "result_date": "2026-12-08",
+      "result_time": "17:00",
+      "admission_time": "13:30"
+    },
+    {
+      "qualification_id": "NP:소형선박조종사",
+      "round": "임시 제32회",
+      "grade": "단일종목",
+      "exam_date": "2026-12-09",
+      "result_date": "2026-12-09",
+      "result_time": "17:00",
+      "admission_time": "09:30"
+    }
+  ],
+  "imported": true,
+  "outcome": {
+    "events_before": 10472,
+    "events_after": 10475,
+    "replaced_source_events": 0,
+    "unrelated_events_unchanged": true
+  }
+}

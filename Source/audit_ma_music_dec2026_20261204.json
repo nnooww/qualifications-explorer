@@ -1,0 +1,83 @@
+{
+  "checked_at_kst": "2026-12-04T23:00:08+09:00",
+  "qualification_ids": [
+    "P:2013-1581",
+    "P:2013-2672",
+    "P:2013-2671",
+    "P:2013-2673"
+  ],
+  "official_notice_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1&wr_id=19",
+  "official_timetable_image_url": "http://www.ma.or.kr/data/editor/2612/52567bb430acaff6872997016c243a4c_1796099251_8446.jpg",
+  "official_qualification_information_url": "http://www.ma.or.kr/bbs/board.php?bo_table=c1&wr_id=2",
+  "official_application_notice_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1&wr_id=19",
+  "application_attachment_position": "notice attachment no=0; signed download URL may expire",
+  "sources": [
+    {
+      "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1&wr_id=19",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/piano_dec2026_notice.html",
+      "sha256": "2ef9196f1efbacc334d4f95be62389f9d97567f6448964f9a2d0976bd031c061"
+    },
+    {
+      "url": "http://www.ma.or.kr/data/editor/2612/52567bb430acaff6872997016c243a4c_1796099251_8446.jpg",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/piano_dec2026_1.jpg",
+      "sha256": "5ef698fc38adfa4153c63b8db55be7b0649981f0d72062b639839e3182ebe472"
+    },
+    {
+      "url": "http://www.ma.or.kr/data/editor/2612/52567bb430acaff6872997016c243a4c_1796099371_2585.jpg",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/piano_dec2026_2.jpg",
+      "sha256": "2b670747785c193d7552d4cbef357e5b898f1cd4aa625a70cfcc66ebde2f874a"
+    },
+    {
+      "url": "http://www.ma.or.kr/bbs/board.php?bo_table=c1&wr_id=2",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/piano_qualification_info.html",
+      "sha256": "e0038cf10538a52f06887e223a2be7eee7cccb32282b7dab96db6a26500adac6"
+    },
+    {
+      "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1&wr_id=19",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/piano_dec2026_application.hwp",
+      "sha256": "1e533477fa9bfcf0d68b8bd9501a60943f52519451d2c7e695e2e02d4f97ff1b"
+    }
+  ],
+  "application_extraction": {
+    "method": "hwp5html --html --output piano_dec2026_application.html piano_dec2026_application.hwp; parse tr containing 응시구분 with BeautifulSoup; remove whitespace",
+    "derived_html_path": "raw/nonit_private_gap_batch2_20261204/piano_dec2026_application.html",
+    "derived_html_sha256": "1a1f47c946c7f055cf6f04f9d0077bd69827be0dd47b0cdab1dc6321d93549f9",
+    "instruments_in_application": [
+      "피아노",
+      "실용피아노",
+      "바이올린",
+      "플루트"
+    ],
+    "registration_numbers_from_issuer_page": {
+      "피아노": "2013-1581",
+      "실용피아노": "2013-2672",
+      "바이올린": "2013-2671",
+      "플루트": "2013-2673"
+    }
+  },
+  "reviewed_notice": {
+    "registration_start": "2026-12-14",
+    "registration_end": "2026-12-18",
+    "exam_date": "2026-12-26",
+    "performance_time_notification_date": "2026-12-24",
+    "result_date": null,
+    "exam_location": "서울 성북구 보문로 51 한국학원총연합회관 7층 강당",
+    "location_scope": "서울 공고에 한정",
+    "qualification_scope": "공고 첨부 응시원서의 응시구분에 피아노, 실용피아노, 바이올린, 플루트가 명시되고, 발급기관 자격정보에 네 등록번호가 명시됨",
+    "application_instruments": [
+      "피아노",
+      "실용피아노",
+      "바이올린",
+      "플루트"
+    ]
+  },
+  "event_ids": [
+    "ma-music-grade-2026-dec-seoul:2013-1581:2026-12-26",
+    "ma-music-grade-2026-dec-seoul:2013-2672:2026-12-26",
+    "ma-music-grade-2026-dec-seoul:2013-2671:2026-12-26",
+    "ma-music-grade-2026-dec-seoul:2013-2673:2026-12-26"
+  ],
+  "imported": true,
+  "catalog_writes": 4,
+  "limitation": "The official notice is for the Seoul exam. No 2027/2028 exam date or result announcement date is published in this notice; 2026-12-24 is only performance time notification."
+}

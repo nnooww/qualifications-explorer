@@ -1,0 +1,345 @@
+<!doctype html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko-KR">
+<head>
+    <meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="requiresActiveX=true">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta http-equiv="Content-Script-Type" content="text/javascript">
+<meta http-equiv="Content-Style-Type" content="text/css">
+<meta http-equiv="Cache-Control" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta http-equiv="Pragma" content="no-cache">
+<meta name="build" content="">
+<meta name="robots" content="ALL">
+<meta name="naver-site-verification" content="">
+<meta name="copyright" content="">
+<meta name="author" content="">
+<meta name="title" content="">
+<meta name="Subject" content="">
+<meta name="keywords" content="">
+
+<meta property="og:title" content=" ">
+<meta property="og:description" content="">
+<meta property="og:type" content="website">
+<meta property="og:image" content="">
+<meta property="og:url" content="">
+
+<link rel="icon" href="/img/favicon.ico" type="image/x-icon">
+<title>재무빅데이터분석사</title>
+    
+    <link rel="stylesheet" type="text/css" href="/css/common.css" />
+<link rel="stylesheet" type="text/css" href="/css/style.css" />
+<link rel="stylesheet" type="text/css" href="/css/slick.css" />
+<link rel="stylesheet" type="text/css" href="/css/animate.min.css" />
+<link rel="stylesheet" type="text/css" href="/css/dev.css" />
+    
+    <script type="text/javascript" src="/js/jquery-1.8.3.min.js"></script>
+<script type="text/javascript" src="/js/placeholders.min.js"></script>
+<script type="text/javascript" src="/js/slick.min.js"></script>
+<script type="text/javascript" src="/js/site.js?v=200220"></script>
+<script type="text/javascript" src="/js/master.js"></script>
+
+<!--[if lt IE 9]>
+<script src="/common/js/selectivizr-min.js"></script>
+<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js"></script>
+<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js">IE7_PNG_SUFFIX=".png";</script>
+<script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+<style>
+article, aside, canvas, details, figcaption, figure, footer, header, hgroup, nav, menu, nav, section {display: block;}
+</style>
+<![endif]-->
+<!--[if lte IE 8]>
+<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE8.js"></script>
+<![endif]-->
+<!--[if lt IE 7]>
+<script src="http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE7.js"></script>
+<![endif]-->
+
+    
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+</head>
+<body id="mainbody">
+    <div id="wrap">
+        <div id="gnbFix">
+    <div id="gnbTop">
+        <div class="container">
+            <ul class="gpLgn">
+                    <li><a href="/Account/Index">로그인</a></li>
+                    <li><a href="/Account/Join">회원가입</a></li>
+            </ul>
+        </div>
+    </div>
+    <div id="gnbBot">
+        <div class="container">
+            <h1 id="gnbLogo"><a href="/">재무빅데이터분석사</a></h1>
+            <div id="gnbBtn">
+                <span class="slice1"></span>
+                <span class="slice2"></span>
+                <span class="slice3"></span>
+            </div><!-- gnbBtn -->
+            <a href="#" id="gnbMpg">마이페이지</a>
+
+            <div id="gnbPc">
+                <ul class="gpList"><li><a href="#" onclick="gomenu(8,1, '', this)" data-refcode="">자격시험소개</a><ul class="topsubmenuul"><li class="topsubmenu8"><a href="#" onclick="gomenu(8, 1, '', this)">FDA자격 소개</a></li><li class="topsubmenu29"><a href="#" onclick="gomenu(29, 1, '', this)">자격종류 검정기준</a></li><li class="topsubmenu30"><a href="#" onclick="gomenu(30, 1, '', this)">자격취득자 지원</a></li><li class="topsubmenu31"><a href="#" onclick="gomenu(31, 1, '', this)">실무검정프로그램 및 응시료</a></li></ul></li><li><a href="#" onclick="gomenu(33,1, '', this)" data-refcode="">수험정보</a><ul class="topsubmenuul"><li class="topsubmenu33"><a href="#" onclick="gomenu(33, 1, '', this)">등급안내</a></li><li class="topsubmenu26"><a href="#" onclick="gomenu(26, 2, '/Exam/Schedule', this)">연간 수험일정</a></li><li class="topsubmenu43"><a href="#" onclick="gomenu(43, 2, '/Exam/Place', this)">시험장소안내</a></li><li class="topsubmenu37"><a href="#" onclick="gomenu(37, 3, '', this)">교재 안내</a></li><li class="topsubmenu38"><a href="#" onclick="gomenu(38, 3, '', this)">동영상 강의</a></li></ul></li><li><a href="#" onclick="gomenu(34,1, '', this)" data-refcode="">접수·신청안내</a><ul class="topsubmenuul"><li class="topsubmenu34"><a href="#" onclick="gomenu(34, 1, '', this)">접수 유의사항</a></li><li class="topsubmenu74"><a href="#" onclick="gomenu(74, 1, '', this)">개인원서접수안내</a></li><li class="topsubmenu75"><a href="#" onclick="gomenu(75, 1, '', this)">단체원서접수안내</a></li><li class="topsubmenu35"><a href="#" onclick="gomenu(35, 1, '', this)">사진 등록 유의사항</a></li><li class="topsubmenu41"><a href="#" onclick="gomenu(41, 1, '', this)">자격증 신청 및 (재)발급안내</a></li></ul></li><li><a href="#" onclick="gomenu(57,3, '', this)" data-refcode="">구인·구직정보</a><ul class="topsubmenuul"><li class="topsubmenu57"><a href="#" onclick="gomenu(57, 3, '', this)">구인/구직안내</a></li><li class="topsubmenu62"><a href="#" onclick="gomenu(62, 2, '/Recruit/List', this)">구인정보 등록</a></li></ul></li><li><a href="#" onclick="gomenu(44,3, '', this)" data-refcode="">고객센터</a><ul class="topsubmenuul"><li class="topsubmenu44"><a href="#" onclick="gomenu(44, 3, '', this)">공지사항</a></li><li class="topsubmenu46"><a href="#" onclick="gomenu(46, 3, '', this)">FAQ</a></li><li class="topsubmenu48"><a href="#" onclick="gomenu(48, 3, '', this)">자료실</a></li><li class="topsubmenu42"><a href="#" onclick="gomenu(42, 1, '', this)">문의처</a></li></ul></li><li><a href="#" onclick="gomenu(25,2, '/My/Application', this)" data-refcode="mypage">마이페이지</a><ul class="topsubmenuul"></ul></li></ul>
+                <div id="gpBg"></div>
+            </div><!-- gnbPc -->
+        </div><!-- container -->
+    </div>
+</div>
+        
+        <div class="bodybox">
+
+<div id="mainBanner">
+    <div class="mbCont">
+        <div class="container">
+            <img src="./img/main/main_banner01.png" alt="">
+        </div>
+    </div>
+</div>
+<div id="mainTop">
+    <div class="container">
+        <div class="mainHalf">
+            <div class="mhCell">
+                <div id="mainSch">
+                    <div class="mainTitle">
+                        <h5>자격시험일정</h5>
+                        <a href="/Exam/Schedule">더보기</a>
+                    </div>
+                        <p style="text-align: center; display: flex; align-items: center; justify-content: center; color: white; margin-top: 70px;">
+                            올해 시험 일정이 모두 종료되었습니다.<br />
+                            내년 시험 일정은 추후 공지하도록 하겠습니다.
+                        </p>
+                </div>
+            </div>
+            <div class="mhCell">
+                <div id="mainNoti">
+                    <div class="mainTitle">
+                        <h5>공지사항</h5>
+                        <a href="#" onclick="gomenu(44, 3, '', this);">더보기</a>
+                    </div>
+                    <ul>
+                            <li><a href="#" onclick="gomenu(44, 3, '', this, 1317);"><p>재무빅데이터분석사 자격시험 교육용 프로그램 변경 안내(*제13회 시험부터 적용)</p><span>2026-11-24</span></a></li>
+                            <li><a href="#" onclick="gomenu(44, 3, '', this, 1313);"><p>재무빅데이터분석사(FDA) 2급 (하) - Alphalyzer 실습 파트 배포</p><span>2026-10-19</span></a></li>
+                            <li><a href="#" onclick="gomenu(44, 3, '', this, 1308);"><p>제12회 FDA자격시험 확정답안 발표</p><span>2026-10-01</span></a></li>
+                            <li><a href="#" onclick="gomenu(44, 3, '', this, 1302);"><p>제12회 FDA자격시험 가답안공개/문제에 대한 이의신청 안내</p><span>2026-09-19</span></a></li>
+                            <li><a href="#" onclick="gomenu(44, 3, '', this, 1259);"><p>[수험자 필독] 제12회 재무빅데이터분석사 자격시험 수험자 공지사항</p><span>2026-08-27</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            <ul id="mainBtn">
+                <li><a href="#" onclick="goeloc()">시험장소안내<span style="background:url('./img/main/main_btn01.png')no-repeat center center;"></span></a></li>
+                <li><a href="/My/Application">원서접수<span style="background:url('./img/main/main_btn02.png')no-repeat center center;"></span></a></li>
+                <li><a href="/My/Exams">합격자발표<span style="background:url('./img/main/main_btn03.png')no-repeat center center;"></span></a></li>
+                <li><a href="#" onclick="gomenu(46, 3, '', this);">FAQ<span style="background:url('./img/main/main_btn04.png')no-repeat center center;"></span></a></li>
+                <li><a href="/focommon/downstatic?id=14545">브로슈어<span style="background:url('./img/main/main_btn05.png')no-repeat center center;"></span></a></li>
+                <li><a href="#" onclick="gomenu(37, 3, '', this);">교재안내<span style="background:url('./img/main/main_btn06.png')no-repeat center center;"></span></a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div id="mainBot">
+    <div class="container">
+        <div class="mainHalf">
+            <div class="mhCell">
+                <div id="mainCs">
+                    <div class="mainTitle">
+                        <h5><span>고객센터 이용안내</span></h5>
+                    </div>
+                    <ul>
+                        <li style="width:100%;"><div style="height:100px; font-size:28pt;"><span style="line-height:95px;">02-3149-0236~1</span></div></li>
+                        
+                    </ul>
+                    <dl>
+                        <dd><b>운영시간 : </b>AM9 ~ PM6</dd>
+                        <dd><b>점심시간 : </b>PM12 ~ PM1 (주말 및 공휴일 휴무)</dd>
+                    </dl>
+                </div>
+            </div>
+            <div class="mhCell">
+                <div id="mainLevel">
+                    <div class="mainTitle">
+                        <h5>자격시험 등급안내</h5>
+                    </div>
+                    <dl>
+                        <dd class="left"><a href="#" onclick="gomenu(33, 1, '', this, null, null, 10002);">FDA 2급 바로가기</a></dd>
+                        <dt>Financial big-Data Analyst</dt>
+                        <dd class="right"><a href="#" onclick="gomenu(33, 1, '', this, null, null, 10001);">FDA 1급 바로가기</a></dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+        <div id="mainPtnr">
+            <div><a href="#" onclick="window.open('http://www.raonbit.com');"><img src="./img/main/main_partner01.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.catholic.ac.kr');"><img src="./img/main/main_partner02.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.swu.ac.kr');"><img src="./img/main/main_partner03.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.jejunu.ac.kr');"><img src="./img/main/main_partner04.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.sunmoon.ac.kr');"><img src="./img/main/main_partner05.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://at.kicpa.or.kr/');"><img src="./img/main/main_partner06.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('http://www.raonbit.com');"><img src="./img/main/main_partner01.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.catholic.ac.kr');"><img src="./img/main/main_partner02.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.swu.ac.kr');"><img src="./img/main/main_partner03.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.jejunu.ac.kr');"><img src="./img/main/main_partner04.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://www.sunmoon.ac.kr');"><img src="./img/main/main_partner05.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://at.kicpa.or.kr/');"><img src="./img/main/main_partner06.jpg" alt=""></a></div>
+            <div><a href="#" onclick="window.open('https://kicpa-alldemy.com/');"><img src="./img/main/main_partner07.jpg" alt=""></a></div>
+        </div>
+    </div>
+</div>
+<textarea style="display: none;" id="texthide01">33nptechpopupseparatorAlphalyzer 실기 프로그램 단독 사용(*13회 시험부터)nptechpopupseparatornptechpopupseparator15nptechpopupseparator800nptechpopupseparator500nptechpopupseparator737nptechpopupseparatorhttps://fda.kicpa.or.kr/Board/List?menupageno=44&amp;menupagedatakey=0&amp;menupagedatakey2=&amp;fnkey=0nptechpopupseparator105</textarea>
+</div>
+        <div class="mainpopwrap popWrap" id="privacy">
+            <div>
+                <div class="popTitle">
+                    <h5 id="mainpoptitle">이용약관</h5>
+                    <span class="popClose" onclick="$('#mainpopcont').html(''); $('.mainpopwrap').hide();">닫기</span>
+                </div>
+                <div class="popCont" id="mainpopcont"></div>
+            </div>
+        </div>
+        
+<div id="footer">
+    <div class="ftMenu">
+        <div class="container">
+            <ul>
+                <li><a href="https://113366.com/cpaline" target="_blank">원격지원</a></li>
+                <li><a href="#" onclick="gomenu(42, 1, '', this);">찾아오시는 길</a></li>
+                <li><a href="#" onclick="viewlayer(19, this, '개인정보처리방침');" style="color:#C8111A;">개인정보처리방침</a></li>
+                <li><a href="#" onclick="viewlayer(20, this, '이용약관');">이용약관</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="ftAddr">
+        <div class="container">
+            <p>
+                <span>대표자 : 최운열</span>
+                <span>사업소재지 : 서울특별시 서대문구 충정로 <br />7길 12(충정로 2가) 한국공인회계사회</span>
+                <span>개인정보책임자 : 이재환(fda@kicpa.or.kr)</span>
+            </p>
+            <p>
+                <span>사업자등록번호 : 102-82-02601</span>
+                <span>TEL : 02-3149-0236~2</span>
+            </p>
+            <p class="ftCopy">COPYRIGHT KICPA. ALL RIGHTS RESERVED. </p>
+            <a href="https://www.kicpa.or.kr/">
+                <img id="footimg" src="../../img/common/footer_iso.jpg?ver=221212" style="float: right; margin-top: -81px; margin-right: 0;">
+            </a>
+        </div>
+    </div>
+</div>
+<script>
+    $(function () {
+        $(window).scroll(function () {
+            if ($(this).scrollTop() > 500) {
+                $('#mbbTop').fadeIn();
+            } else {
+                $('#mbbTop').fadeOut();
+            }
+        });
+
+        $("#mbbTop").click(function () {
+            $('html, body').animate({
+                scrollTop: 0
+            }, 400);
+            return false;
+        });
+    });
+</script>
+    </div>
+    
+    <script>
+        $(document).ready(function () {
+            if (!ismobile()) {
+                if ($("#texthide01").val() != '') {
+                    $.each($($("#texthide01").val().split('nptechpopuplistseparator')), function (i, p) {
+                        var p = p.split('nptechpopupseparator');
+                        if ('pp'.indexOf('p' + p[0] + 'p') < 0) {
+                            $("body").append("<div data-zindex=\"" + p[8] + "\" style=\""+(p[7] != null  ? "cursor:pointer;" : "")+"z-index: " + p[8] + "; left: " + p[4] + "px; top: " + p[3] + "px; width: " + (getint(p[5]) + 45) + "px; height: " + (getint(p[6]) + 105) + "px;\" class=\"draggablethis ui-widget-content popupitem\" id=\"popbox" + p[0] + "\">" +
+                                "<div class=\"inner\"><div class=\"poptitlebox\"><span style=\"color:white;\">" + p[1] + "</span>" +
+                                "<a class=\"closepopa\" href=\"#\" onclick=\"hidepop();$('#popbox" + p[0] + "').remove();\">x</a></div>" +
+                                "<div class=\"iframebox\"><iframe id=\"ifrpop" + p[0] + "\" style=\"border: 0 none; height: " + p[6] + "px; width: " + (getint(p[5])) + "px;\"></iframe></div>" +
+                                "<div class=\"iframeclosebox\"><a class=\"\" style=\"border: 1px solid #ddd; padding: 5px 15px;\" onclick=\"hide7('popbox" + p[0] + "', " + p[0] + ")\"> 1일간 숨기기</a></div></div></div>");
+                            $("#ifrpop" + p[0]).attr("src", "/Home/Popup?pno=" + p[0]);
+                            $("#popbox" + p[0]).show();
+                        }
+                    });
+                    $(".poptitlebox").on("click", function () {
+                        $.each($(".popupitem"), function (i, d) {
+                            $(d).css("z-index", $(d).attr("data-zindex"));
+                        });
+                        $(this).closest(".popupitem").css("z-index", 130);
+                    });
+                }
+                $(".draggablethis").draggable();
+            }
+        });
+        function hppopclick(url) {
+                url = url.toLowerCase().replace('http//', 'http://').replace('https//', 'https://');
+                if (url.toLowerCase().indexOf("http://") == 0 || url.toLowerCase().indexOf("http://") == 0) {
+                    window.open(url);
+                }
+                else if (url != "") {
+                    location.href = url;
+                }
+        }
+        var _hide7;
+        function hide7(id, pno) {
+            _hide7 = id;
+            capp("/focommon/hidepop", { pno: pno }, "cbhide7");
+        }
+        function cbhide7() {
+            hidepop();
+            $("#" + _hide7).remove();
+        }
+        function hidepop() {
+            if ($(".popupitem").length == 1) {
+                $("html").css("overflow", "auto");
+            }
+        }
+        function gocm(view, cmno) {
+            setv("cmno", cmno);
+            $("#thisform").attr("action", "/Course/"+view+"Detail");
+            submit("thisform");
+    }
+    function goeloc() {
+        capp("/focommon/isetime", {}, "cbisetime");
+    }
+    function cbisetime() {
+        if (capResult.code == 1000) {
+            location.href = "/Exam/Place";
+        } else {
+            msg("시험장소 안내기간이 아닙니다.");
+        }
+    }
+    $('#mainPtnr').slick({
+        swipe: false,
+        slidesToShow: 5,
+        slidesToScroll: 1,
+        pauseOnHover: true,
+        arrows: true,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        speed: 600,
+        fade: false,
+        dots: false,
+        pauseOnHover: true
+    });
+    </script>
+
+    <form id="menuform" action="" method="get">
+        <input type="hidden" name="menupageno" id="menupageno" value="0" />
+        <input type="hidden" name="menupagedatakey" id="menupagedatakey" value="0" />
+        <input type="hidden" name="menupagedatakey2" id="menupagedatakey2" value="0" />
+        <input type="hidden" name="fnkey" id="fnkey" value="0" />
+    </form>
+    <div id="bglayer" style="display:none;"></div>
+    <div id="layermessage"><div></div><a href="#" class="mainokbutton" onclick="javascript:hidelayermsg();">확인</a></div>
+    <div id="confirmbox"><div id="confirmboxmsg">dddd</div><div class="confirmbtnbox"><a href="#" class="btn btn1 confirmokbutton" onclick="confirmok();">예</a><a href="#" class="btn btn0 confirmokbutton" onclick="confirmtoggle();">아니오</a></div></div>
+    <script>
+        var _ismain = 1;
+        $("li.topsubmenu0").addClass("current");
+        $("li.topmenu1").addClass("current");
+    </script>
+</body>
+</html>

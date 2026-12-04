@@ -1,0 +1,375 @@
+
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+	<title>한국정보통신능력개발원</title>
+	
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+<!-- taglib -->
+
+
+
+
+
+  
+
+  
+ <!-- 공용 클래스 -->
+
+
+
+
+ 
+<!-- js -->
+<script type="text/javascript" src="/common/js/jquery/jquery-1.9.1.min.js"></script>  
+<script type="text/javascript" src="/common/js/jquery/jquery-ui-1.10.3.custom.min.js"></script>  
+<script type="text/javascript" src="/common/js/jquery/jquery.pager.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.validate.js"></script>
+<script type="text/javascript" src="/common/js/jquery/common.js"></script> 
+<script type="text/javascript" src="/common/js/jquery/jquery.autocomplete.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.form.js"></script>
+<script type="text/javascript" src="/common/examHome/js/bxslider.js"></script> 
+<script type="text/javascript" src="/common/examHome/js/familly.js"></script>
+<script type="text/javascript" src="/common/examHome/js/main.js"></script>
+<script type="text/javascript" src="/common/examHome/js/listtab.js"></script>
+<script type="text/javascript" src="/common/js/jquery/zipcode.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.cookie.js"></script>
+
+<!-- 달력 -->
+<script type="text/javascript" src="/common/js/jquery/jquery.treeview.js"></script>
+<script type="text/javascript" src="/common/js/jquery/jquery.ui.datepicker-ko.js"></script>
+<!-- 달력  -->
+<link type="text/css" rel="stylesheet" href="/common/css/jquery-ui-1.10.3.custom.css" />
+<link type="text/css" rel="stylesheet" href="/common/css/common.css" charset="utf-8" />
+
+<script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+ 
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/reset.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/layout.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/common.css" />
+	<link rel="stylesheet" type="text/css" href="/common/css/Pager.css" />
+	<link rel="stylesheet" type="text/css" href="/common/examHome/css/new2.css" />
+	<script type="text/javascript" src="/common/js/jquery/security.js"></script>
+	<script type="text/javascript">
+		 $(document).ready(function() {
+			$("#menu").hover(function(){
+		           $("#sub_menu_wrap").css("display", "block");
+		    })
+		    $("#sub_menu").mouseleave(function() {
+		    	$("#sub_menu_wrap").css("display", "none");
+		    })
+		    $(".title").hover(function() {
+		    	$("#sub_menu_wrap").css("display", "none");
+		    })
+		});
+</script>
+</head>
+
+
+<body>
+	<!--전체div-->
+	<div id="wrap">
+		<!--헤더전체div-->
+	    <div id="headerWrap">
+	    	<div id="loadingWrap" style="display:none;">
+				<div class="loading">
+
+				</div>
+			</div>
+	        <!--헤더-->
+       		<div id="header">
+	       		<!--로고-->
+	       		<div class="title">
+	            <h1><a href="main.do"><img src="/common/examHome/image/top/main_logo.png" alt="CSK한국창의소프트웨어센터" /></a></h1>
+	      	 	
+		            <ul id="gnbmenu">
+		                <li><a href="main.do">홈</a></li>
+
+		                
+
+	                    
+		                	<li><a href="examlogin.do">로그인</a></li>
+		                
+
+		                
+		                <li><a href="usrjoin.do">회원가입</a></li>
+		                
+		                
+
+
+		                <li><a href="greeting.do" target="_blank">한국정보통신능력개발원</a></li>
+		            </ul>
+		            </div>
+		            <!--//로고-->
+		            <!--메뉴-->
+		            <ul id="menu" class="menu clear">
+		                <li class="m1" id="menuLicense">
+		                    <a href="greeting.do" class="menu_navigation">기관소개</a>
+
+		                </li>
+		                <li class="m4 m1" id="menuApplication">
+		                    <a href="businessprogram.do" class="menu_navigation">자격안내</a>
+		                </li>
+		                
+ 		                
+		                <li class="m15 m1" id="menuTextbook">
+		                    <a href="guidetextbook.do" class="menu_navigation">표준교재</a>
+		                </li>
+		                <li class="m6 m1" id="menuCustomer">
+		                    <a href="questionlist.do" class="menu_navigation">고객센터</a>
+
+		                </li>
+		                <li class="m7 m1" id="menuMypage">
+		                    <a href="exameditmyinfo.do" class="menu_navigation">마이페이지</a>
+
+		                </li>
+		            </ul>
+
+		        </div>
+		        <div id="sub_menu_wrap">
+		        <div id="sub_menu">
+			            <ul class="sub">
+	                        <li><a href="greeting.do"><span>인사말</span></a></li>
+	                        <li><a href="groupguide.do"><span>조직안내</span></a></li>
+	                        <li><a href="direction.do"><span>오시는 길</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                    	<li><a href="businessall.do"><span>자격운영현황</span></a></li>
+	                        <li><a href="businessprogram.do"><span>창의프로그래밍능력평가</span></a></li>
+	                        <li><a href="mobileweb.do"><span>소셜미디어크리에이터</span></a></li>
+	                        <li><a href="cadspecialist.do"><span>캐드운용전문가</span></a></li>
+	                        <li><a href="threefirm.do"><span>3차원형상설계사</span></a></li>
+	                        
+	                        <li><a href="maker.do"><span>3D메이커</span></a></li>
+	                        <li><a href="digital.do"><span>디지털마케팅전문가</span></a></li>
+	                        
+	                    </ul>
+                    
+	                    
+	                    <ul class="sub">
+	                        <li><a href="guidetextbook.do"><span>표준교재</span></a></li>
+	                        <li><a href="guideform.do"><span>자료실</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                        <li><a href="questionlist.do"><span>FAQ</span></a></li>
+	                        <li><a href="counselingcenterlist.do"><span>Q&amp;A</span></a></li>
+	                        <li><a href="guidepersionalinfomation.do"><span>개인정보취급방침</span></a></li>
+	                        <li><a href="guideservice.do"><span>서비스이용약관</span></a></li>
+	                    </ul>
+	                    <ul class="sub">
+	                        <li><a href="exameditmyinfo.do"><span>회원정보수정</span></a></li>
+	                        <li><a href="usrwithdraw.do"><span>회원탈퇴</span></a></li>
+	                        
+	                        <li><a href="usrgetcertificatelist.do"><span>취득내역</span></a></li>
+	                        <li><a href="usrapplycertificatestatus.do"><span>자격증신청현황</span></a></li>
+	                    </ul>
+	                    </div>
+                    </div>
+		    </div>
+		    <div id="container">
+	        <div id="content">
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+  
+      function goPage(repre_code,exam_rec,exam_div,exam_try,exam_date,repre_name){ 
+    	  var url ;
+    	   
+	    	  alert("사용자 로그인후 접수가 가능합니다.");
+	          url = "examlogin.do" ; 
+    	  
+    	  
+       	  
+    	  
+         $("#repre_code").val(repre_code);
+         $("#exam_rec").val(exam_rec);
+         $("#exam_div").val(exam_div);
+         $("#exam_try").val(exam_try);
+         $("#exam_date").val(exam_date);
+         $("#repre_name").val(repre_name);
+    	  
+         var frm = $('#frm');
+         frm.attr("target", "_self");
+         frm.attr('action', url);
+         frm.attr('method', 'post');
+         frm.submit();
+      }
+
+   
+      
+//]]>           
+</script> 
+                <div id="subWrap" class="clear">
+                   
+
+<script type="text/javascript">
+</script>
+<!-- menuWrap -->
+<div id="menuWrap">
+	<div id="left">
+			
+				
+
+				
+
+				
+				
+				
+				
+				
+				
+				
+
+
+				
+
+				
+				   	<h2><img src="/common/examHome/image/mypage/sub_lf_exam.png" alt="검정접수안내" /></h2>
+                    <ul>
+						<li group="U10" id="U1010"><a href="usraccept1.do" class="sub04_m1"><span>접수하기</span></a></li>
+						<li group="U10" id="U1020"><a href="usracceptlist.do" class="sub04_m2"><span>접수수정/취소</span></a></li>
+
+						<li group="U10" id="U1030"><a href="usraccount1.do" class="sub04_m3"><span>입금하기</span></a></li>
+						<li group="U10" id="U1040"><a href="usrconfirm.do" class="sub04_m4"><span>접수/입금확인</span></a></li>
+
+						<li group="U10" id="U1095"><a href="usrrefund.do" class="sub04_m10"><span>연기/환불신청</span></a></li>
+
+
+
+
+					</ul>
+				
+				
+				
+				
+				
+
+
+
+				
+			
+       </div>
+</div>
+
+
+   
+                    <div id="subContent">
+                        <h3 class="sub-title">접수하기</h3> 
+                        <div id="sub_tab">
+                        <p class="sub_text">접수하기 안내</p>
+                        <div class="sub_form">
+                        
+                           <dl>
+                              <dt><span class="submit_info">1. 개인 : 본인이 직접 접수</span></dt>
+                              <dd>&nbsp;1) 이름, 생년월일, 이메일, 연락처 등 기본 정보 입력 후 회원  가입 후 로그인 진행(자격증 수령지는 자격증 신청 시 입력)<br></dd>
+                              <dd>&nbsp;2) 시험 자격/프로그램명과 시험장소를  정확히 선택 후 접수(사진이 업로드 되지 않을 시, 수험표 출력 불가능)<br></dd>
+                              <p class="submit_s_info"><span class="photo_info">등록하실 사진의 규격</span><br>
+                              - 6개월이내에 촬영한 천연색 상반신 정면 탈모사진(300*400)<br>
+                              - 형식 : 확장자가 jpg 혹은 gif - 용량 : 500kb 이하</p>
+                              <dd>&nbsp;3) 응시료 입금 - 신용카드, 무통장입금, 계좌이체 중 선택하여 입금</dd>
+                           </dl>
+                           <dl>
+                              <dt><span class="submit_info">2. 단체 : 담당자가 일괄 접수 가능</span></dt>
+                              <dd>&nbsp;1) 단체아이디(해당 기관의 아이디)로 로그인 후 신청한 시험일에 맞추어 접수 진행(필요시 단체회원 가입 선진행)<br></dd>
+                              <dd>&nbsp;2) 교육강사가 담당자인 경우는 해당 기관의 단체아이디로 로그인  후 강사아이디 업데이트 (포인트 적립)<br></dd>
+                              <dd>&nbsp;3) 응시자 이름, 생년월일, 이메일, 자격/프로그램명으로 일괄 접수(사진이 업로드 되지 않을 시, 수험표 출력 불가능)<br></dd> 
+                              <dd>&nbsp;4) 응시료 입금 - 무통장입금과 계좌이체만 가능<br></dd>
+                           </dl>
+                        </div>
+                  	<form action="post" id="frm">
+	                     <input type="hidden" id="accept_type"  name="accept_type" value="1" />
+	                     <input type="hidden" id="repre_code"  name="repre_code" />
+	                     <input type="hidden" id="repre_name"  name="repre_name" />
+	                     <input type="hidden" id="exam_rec" name="exam_rec" />
+	                     <input type="hidden" id="exam_div" name="exam_div" />
+	                     <input type="hidden" id="exam_try" name="exam_try" />
+	                     <input type="hidden" id="exam_date" name="exam_date" />
+                     
+                     		<dl id="license_info03">
+								 <dt class="ptno"><span class="sub_text">시험선택</span></dt>
+								<dd class="clear"> 
+								</dd>   
+								<table id="div_tbl" class="appli_table"> 
+									<col width="15%" />
+									<col width="12%" />
+									<col width="7%" />
+									<col width="21%" />
+									<col width="20%" />
+									<col width="12%" />
+									<thead>
+										<tr>
+											<th>시험날짜</th>
+											<th>시험시간</th>
+											<th>회차</th>
+											<th>자격명</th>
+											<th>접수기간</th>
+											<th></tr>
+										</tr> 
+									</thead>
+								
+								<tbody class="alignC">
+								
+									
+									<tr>
+										<td>2026년 12월 18일</td>
+										<td>13:50 ~ 15:50</td>
+										<td>2612</td>
+										<td style="color:#1e66c9; font-weight:bold;">창의프로그래밍능력평가</td>
+										<td>2026-12-04
+											 ~ 2026-12-08</td>
+										<td><a href="#" id="exam_accept" onclick="javascript:goPage('CPT','2612','04','1' ,'20261218','창의프로그래밍능력평가');"><img src="/common/examHome/image/application/accept_bt.gif" style="border:0;" alt="접수하기" /></a></td> 
+									 
+										</tr> 
+									
+									<tr>
+										<td>2026년 12월 22일</td>
+										<td>08:00 ~ 08:40</td>
+										<td>2612</td>
+										<td style="color:#1e66c9; font-weight:bold;">창의프로그래밍능력평가</td>
+										<td>2026-12-04
+											 ~ 2026-12-10</td>
+										<td><a href="#" id="exam_accept" onclick="javascript:goPage('CPT','2612','05','1' ,'20261222','창의프로그래밍능력평가');"><img src="/common/examHome/image/application/accept_bt.gif" style="border:0;" alt="접수하기" /></a></td> 
+									 
+										</tr> 
+									 
+								</tbody> 
+								</table> 
+							</dl>
+                  </form>
+                  
+                        </div>
+                    </div>
+                </div>
+ 
+</div>
+</div>
+</div>
+
+<div id="footerWrap">
+     <div id="footer">
+            <h1 class="bottom_logo"><a href="https://csk.or.kr" target="_blank"><img src="/common/examHome/image/bottom/bottom_logo.gif" alt="한국창의소프트웨어센터" /></a></h1>
+            <div class="adr">
+
+
+                 <div style="padding-bottom:5px;">
+                    <a href="guidepersionalinfomation.do"><p>개인정보취급방침</p></a>
+                    <a href="guideservice.do"><p>서비스이용약관</p></a></div>
+	            <p>서울특별시 서초구 동광로 67 3층 / 대표전화 : 02-588-1511 / 고유번호 : 114-82-10934 / 대표 : 최병렬</p>
+	            <p>COPYRIGHT(c) 2015 BY CSK. ALL RIGHTS RESERVED</p>
+
+
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+           

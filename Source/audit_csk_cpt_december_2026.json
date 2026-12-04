@@ -1,0 +1,30 @@
+{
+  "schedule_url": "https://csk.or.kr/usraccept1.do",
+  "schedule_sha256": "35ee5b4823a917468dad901cc6154ad3c4b70b477fe25ea7aa4dc1e8fb2dacf4",
+  "identity_url": "https://csk.or.kr/businessall.do",
+  "identity_sha256": "33e96c721b5c2569dc0c1d8cec91f16999e5c2175db1b5c163f7660adf79b10a",
+  "qualification_id": "P:2014-2181",
+  "2025_acquisitions": 2092,
+  "result_date_note": "The registration list does not publish result dates.",
+  "events": [
+    {
+      "round": "2612",
+      "session_code": "04",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-08",
+      "exam_date": "2026-12-18",
+      "exam_start_time": "13:50",
+      "exam_end_time": "15:50"
+    },
+    {
+      "round": "2612",
+      "session_code": "05",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-10",
+      "exam_date": "2026-12-22",
+      "exam_start_time": "08:00",
+      "exam_end_time": "08:40"
+    }
+  ],
+  "imported": true
+}

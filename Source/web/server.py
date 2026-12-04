@@ -71,6 +71,7 @@ QUALIFICATION_SOURCE_FILES = (
     ROOT / "national_secondhalf_display_notes_20261125.json",
     ROOT / "private_seven_display_notes_20261125.json",
     ROOT / "private_high_annual_schedule_sources_20261128.json",
+    ROOT / "private_fda_schedule_note_20261204.json",
     *PRIVATE_SOURCE_FILES[1:],
 )
 
@@ -329,6 +330,7 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:소방안전교육사",
     "NP:호텔경영사",
     "P:2008-0118",
+    "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
 })
 PERSONAL_EXAM_SOURCE_KINDS = frozenset({
     "on_demand_exam", "official_course_online_exam", "course_schedule",
