@@ -1,0 +1,232 @@
+{
+  "checked_at_kst": "2026-12-05T00:43:03+09:00",
+  "scope": "Fifth cohort of ten distinct current PQI private qualifications, 2025 acquisitions >1000, no saved event on/after 2026-12-05.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "shared_issuer_sources": [
+    {
+      "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+      "raw_path": "raw/private_fourth10_nile_notice_20261205_agent.html",
+      "sha256": "00c11706f6fb5518afe6e056c555ac3d17385e97031045138d7432d92b7c905a",
+      "bytes": 49830,
+      "future_calendar_notice_found": false
+    },
+    {
+      "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "raw_path": "raw/private_fifth10_nano_1_20261205_agent.html",
+      "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+      "bytes": 34812,
+      "visible_posts": 0
+    },
+    {
+      "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=notice",
+      "raw_path": "raw/private_fifth10_nano_2_20261205_agent.html",
+      "sha256": "9773f5d94728bb3bc621175e2ad16d5c7d5ac36053130580b5447d18d38ff4d6",
+      "bytes": 34784,
+      "visible_posts": 0
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2018-001149",
+      "name": "실버두뇌활동주산교육지도사",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "acquisitions_2025": 7660,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=53071",
+        "raw_path": "raw/private_fifth10_pqi_2018_001149_20261205_agent.html",
+        "sha256": "e2de98434b62da7e3a79b28570ed4799d65d4c23bafc3fce7a69e191ba9eeed2",
+        "bytes": 114852,
+        "registration_matched": true,
+        "issuer_name": "사단법인한국나노주산암산교육협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "listed_issuer_site_zero_exam_posts",
+      "finding": "PQI calendar is blank. The PQI-listed nanoedu.kr site has no posts in its exam-information or notice boards as of this snapshot. HTTPS certificate validation fails, but HTTP is accessible. The site's exact relationship to this registration is not otherwise shown, so no exam mode or date is inferred."
+    },
+    {
+      "qualification_id": "P:2016-002636",
+      "name": "커피바리스타",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6583,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35886",
+        "raw_path": "raw/private_fifth10_pqi_2016_002636_20261205_agent.html",
+        "sha256": "f8098a7916486c280df250159ab55a14d8a87a302542b112e8a5f332a2869a24",
+        "bytes": 64252,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-002984",
+      "name": "캘리그라피지도사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6583,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35918",
+        "raw_path": "raw/private_fifth10_pqi_2016_002984_20261205_agent.html",
+        "sha256": "5c209275e25327d751d9dbccbb36424d535ad26463b7e2f9e8b01cc1f73444be",
+        "bytes": 64074,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2017-001915",
+      "name": "퍼스널컬러컨설턴트",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6523,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42085",
+        "raw_path": "raw/private_fifth10_pqi_2017_001915_20261205_agent.html",
+        "sha256": "1c3acde66f1c4be90df3627b843231fee9ab7c63af44f9bfbdf03e5dd9a88f9f",
+        "bytes": 57116,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003209",
+      "name": "미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5771,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35887",
+        "raw_path": "raw/private_fifth10_pqi_2016_003209_20261205_agent.html",
+        "sha256": "9debc74b7d1df3b972382faa3f9ef4c8e382eb73acefc4c305f6e64db499a9de",
+        "bytes": 64461,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003206",
+      "name": "아동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5698,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35898",
+        "raw_path": "raw/private_fifth10_pqi_2016_003206_20261205_agent.html",
+        "sha256": "e95c51506174e416b1546c2a57a34796ca360122bbbaa76f6a9fe86ecc25b82d",
+        "bytes": 64466,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003204",
+      "name": "아동청소년심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5369,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35914",
+        "raw_path": "raw/private_fifth10_pqi_2016_003204_20261205_agent.html",
+        "sha256": "5bdc28138ac2ea30f393046fd494148d4d00140b1dcbef4aba12ea3a5c2141a6",
+        "bytes": 63665,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=670",
+        "raw_path": "raw/private_fifth10_issuer_2016_003204_20261205_agent.html",
+        "sha256": "ec9b19bc00b2d529900b4b7054cc460430e55cf6bbc675733fe2a91ec62e9f74",
+        "bytes": 97246,
+        "registration_matched": true,
+        "issuer_name_matched": true,
+        "online_exam_stated": true
+      },
+      "status": "individual_online_exam_no_common_day",
+      "finding": "Exact-registration issuing-body course states an online examination after individual course attendance. No common future exam or remaining result day is published."
+    },
+    {
+      "qualification_id": "P:2016-003234",
+      "name": "병원진료접수매니저",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5363,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35924",
+        "raw_path": "raw/private_fifth10_pqi_2016_003234_20261205_agent.html",
+        "sha256": "9ed7f401472fe3d305a6b7999dca470815ab462da609ba288068387b51301aea",
+        "bytes": 57398,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003207",
+      "name": "아동미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5298,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35897",
+        "raw_path": "raw/private_fifth10_pqi_2016_003207_20261205_agent.html",
+        "sha256": "06fd37a1728d30aae79f41bbe37fea0e3f4844faf4be3f1587654f1104335c92",
+        "bytes": 64406,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003208",
+      "name": "노인심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 5239,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35890",
+        "raw_path": "raw/private_fifth10_pqi_2016_003208_20261205_agent.html",
+        "sha256": "dfea104f00409fa46d686aade37fd9aabcfca63559ab9b4d1bf61359c39e73da",
+        "bytes": 64457,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI calendar is blank. PQI-listed issuer notice board contains no exact-registration future exam notice. Same-name qualifications with different registration numbers are not substituted; exam mode for this registration is unverified."
+    }
+  ],
+  "method_limit": "Blank PQI schedules and empty public notice lists do not prove an exam does not exist. Annual issuer-reported acquisitions are not all-time distinct holders; 2025 count >1000 implies cumulative >1000 if accurate."
+}

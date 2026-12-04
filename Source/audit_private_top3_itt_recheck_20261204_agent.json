@@ -1,0 +1,134 @@
+{
+  "as_of_kst": "2026-12-04",
+  "purpose": "Recheck three high-2025-acquisition PQI private qualifications plus newly published 2027 ITT issuer calendar. No catalog writes.",
+  "source_snapshots": {
+    "itt_notice": {
+      "url": "https://itt.or.kr/sbMn.php?brdActDrct=v&brdMssngr=d2xicmQ9d2F5bGFrZV9pZCZpZHdsX2JvYXJkU2V0X2RhdGE9MTgyODQmbGlzdE5vPTYzNSZ0YWJsZT13bF9ib2FyZFNldF9kYXRhJmNvZGU9bmV3czAmc3RhcnRQYWdlPTAmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0%3D%5E%7C%5E&idwl_menu_sub=441&pgNm=&wlbrdSrch=d2xicmQ9d2F5bGFrZV9pZCZjb2RlPW5ld3MwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9JmNhdGU9JnB3ZD0%3D%5E%7C%5E",
+      "raw_path": "raw/private_top3_itt_itt_notice_20261204_agent.html",
+      "sha256": "709ed834b9da9d81a111e957935d23fb3d49b8e2587aed4559bf2f865e74adf8",
+      "http_status": 200,
+      "bytes": 90305
+    },
+    "pqi_itt_english_translation": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6602",
+      "raw_path": "raw/private_top3_itt_pqi_itt_english_translation_20261204_agent.html",
+      "sha256": "a2c480c1b91ec64e38fe1581965b5547e91265cb0998754997f47f4b8c544fcd",
+      "http_status": 200,
+      "bytes": 62866
+    },
+    "hanja_calendar": {
+      "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "raw_path": "raw/private_top3_itt_hanja_calendar_20261204_agent.html",
+      "sha256": "a20439721b54bbec1b7aa571ead6728b31620c2d93c50695515d28194d94f36d",
+      "http_status": 200,
+      "bytes": 26932
+    },
+    "kca_coffee_management": {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "raw_path": "raw/private_top3_itt_kca_coffee_management_20261204_agent.html",
+      "sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+      "http_status": 200,
+      "bytes": 104454
+    },
+    "park_golf_certification": {
+      "url": "https://www.kpga7330.com/park-golf/certification",
+      "raw_path": "raw/private_top3_itt_park_golf_certification_20261204_agent.html",
+      "sha256": "9e9ea9f994582a6b1691955fcf5eadc223f69d7f336278719aa5273193537082",
+      "http_status": 200,
+      "bytes": 47980
+    },
+    "itt_schedule_image": {
+      "url": "https://mail.timesmedia.co.kr/userfiles/%7Bs_img%7Dmail_compose_::__::_5086475740eecdb8996437540e7264991796367086.78232774.png%7Be_img%7D",
+      "raw_path": "raw/itt_2027_20261204_agent.png",
+      "sha256": "2de6b23fe63ddff5e00e030c5dcfc15a23df15c3bd57fa25fe49b13dfc2fcc9e",
+      "bytes": 1448230
+    },
+    "park_golf_announcements_rendered": {
+      "url": "https://www.kpga7330.com/news-library/announcements",
+      "raw_path": "raw/private_top3_itt_park_golf_announcements_rendered_20261204_agent.html",
+      "sha256": "b9c269328f064e6f06578aa39ba2bb70fdfcdb99906d13b069c0b16e24241e34",
+      "bytes": 50739,
+      "rendered_with": "Playwright Chromium"
+    }
+  },
+  "qualifications": [
+    {
+      "id": "P:2008-0118",
+      "acquisitions_2025": 47264,
+      "finding": "The issuer calendar ends at round 126 on 2026-11-21. No later exam date shown.",
+      "status": "future_exam_unpublished",
+      "source_key": "hanja_calendar"
+    },
+    {
+      "id": "P:2020-005716",
+      "acquisitions_2025": 15176,
+      "finding": "This exact qualification is assessed through accredited training institutions. The national barista grade-1/2 calendar is a different registration.",
+      "status": "institution_course_assessment_no_common_date",
+      "source_key": "kca_coffee_management"
+    },
+    {
+      "id": "P:2018-004718",
+      "acquisitions_2025": 10190,
+      "finding": "Official credential page directs candidates to examination-specific notices for dates. Rendered public notice listing latest regular post is 2026-12-03, with no 2027 grade-1/2 instructor exam announcement visible. Previous 2026 instructor training dates are not an exam.",
+      "status": "future_exam_unpublished_on_checked_pages",
+      "source_keys": [
+        "park_golf_certification",
+        "park_golf_announcements_rendered"
+      ]
+    }
+  ],
+  "itt_hold": {
+    "issuer": "IITA, ITT examination committee",
+    "new_notice_published_kst": "2026-12-04 15:51",
+    "image_title": "2027 ITT interpretation and translation examination calendar",
+    "rounds": [
+      {
+        "round": "85",
+        "registration_start": "2026-12-21",
+        "registration_end": "2027-01-15",
+        "exam_date": "2027-01-30",
+        "result_date": "2027-02-19"
+      },
+      {
+        "round": "86",
+        "registration_start": "2027-02-22",
+        "registration_end": "2027-03-12",
+        "exam_date": "2027-03-27",
+        "result_date": "2027-04-14"
+      },
+      {
+        "round": "87",
+        "registration_start": "2027-04-19",
+        "registration_end": "2027-05-14",
+        "exam_date": "2027-05-29",
+        "result_date": "2027-06-16"
+      },
+      {
+        "round": "88",
+        "registration_start": "2027-06-21",
+        "registration_end": "2027-07-16",
+        "exam_date": "2027-07-31",
+        "result_date": "2027-08-04"
+      },
+      {
+        "round": "89",
+        "registration_start": "2027-08-09",
+        "registration_end": "2027-09-10",
+        "exam_date": "2027-09-25",
+        "result_date": "2027-10-15"
+      },
+      {
+        "round": "90",
+        "registration_start": "2027-10-18",
+        "registration_end": "2027-11-12",
+        "exam_date": "2027-11-27",
+        "result_date": "2027-12-15"
+      }
+    ],
+    "pqi_registration_example": "P:2012-0821",
+    "pqi_visible_years": "2014-2016",
+    "pqi_visible_acquisitions_sum": 430,
+    "reason_no_import": "None of 33 issuer registrations is on the PQI 2025 annual >1000 list. PQI detail for largest visible example shows only 430 acquisitions in 2014-2016 and no recent/cumulative total. Exact current cumulative >1000 and calendar applicability per registration are not proven; hold rather than treating missing years as zero."
+  },
+  "new_importable_exam_events": 0
+}

@@ -1,0 +1,769 @@
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+<!DOCTYPE html>
+<html lang="ko">
+<HEAD>
+  <TITLE>사단법인 한국정보평가협회</TITLE>
+  <!-- <link href="/kiehomepage/ko/style/common.css" rel="stylesheet" type="text/css"> -->
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script language="javascript" src="/kiehomepage/ko/js/main.js"></script>
+<script language="javascript" src="/kiehomepage/ko/js/messages.js">
+</script>
+<script language="javascript" src="/kiehomepage/ko/js/util.js">
+</script>
+<link href="/kiehomepage/ko/style/common.css" rel="stylesheet" type="text/css">
+<style>
+/* 모바일 GNB 토글버튼 (top.jsp 헤더 전용, common.css는 건드리지 않음) */
+.gnb-toggle { display:none; position:absolute; top:14px; right:10px; width:30px; height:22px; background:none; border:0; padding:0; cursor:pointer; z-index:1001; }
+.gnb-toggle span { display:block; width:100%; height:2px; background:#333; margin:6px 0; transition:all .3s;}
+.gnb-toggle.active span:nth-child(1){ transform:translateY(8px) rotate(45deg);}
+.gnb-toggle.active span:nth-child(2){ opacity:0;}
+.gnb-toggle.active span:nth-child(3){ transform:translateY(-8px) rotate(-45deg);}
+
+@media (max-width: 991px) {
+	/* #siteHeader 안의 테이블만 블록으로 풀어서 세로로 쌓음 (본문 콘텐츠 테이블은 영향 없음) */
+	#siteHeader table,
+	#siteHeader table tbody,
+	#siteHeader table tr,
+	#siteHeader table td { display:block; width:100% !important; height:auto !important; box-sizing:border-box; }
+	#siteHeader table td { padding:6px 10px; background-image:none !important; }
+
+	#headerNavWrap { position:relative; padding-right:50px; }
+	#headerNavWrap td:first-child img { max-width:160px; height:auto; }
+
+	.gnb-toggle { display:block; }
+
+	#nav { display:none; width:100%; height:auto; border-radius:0; padding:0; background:#1a1a1a; margin-top:10px; }
+	#nav.mobile-active { display:block; }
+	#nav li { float:none; width:100%; background:none; border-bottom:1px solid rgba(255,255,255,.15);}
+	#nav li a { color:#fff; border-radius:0;}
+	#nav li a:hover { color:#00aaec;}
+	#nav li ul { position:static; visibility:visible !important; display:none;}
+	#nav li.mobile-open > ul { display:block;}
+	#nav ul li { float:none; background:#262626;}
+	#nav ul li a { color:#ccc;}
+}
+</style>
+<script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
+<script src="/kiehomepage/ko/scripts/common.js"></script>
+<script type="text/javascript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+
+<!-- 메인비쥬얼 -->
+<script type="text/javascript">
+function play(){ 
+	var imgNum = 3;//배너이미지갯수, 변경시 위 btn1~4 위치 수정으로 적용 가능
+	var currentCName = $("#rollingBanner ul li dl dt").has(".iconOn").attr("class");
+
+	if(currentCName!=null){ 
+		var cImg = $("."+currentCName).attr("class").slice(3,4);
+		var fImg = 1+Number(cImg);
+	}
+
+	if(cImg<imgNum){
+		$("#rollingBanner ul li dl dd#banner0"+cImg).fadeOut(1000);
+		$("#rollingBanner ul li dl dd#banner0"+fImg).fadeIn(1000);
+		$("#rollingBanner ul li dl dt.btn"+cImg+" a").removeAttr("class"); 
+		$("#rollingBanner ul li dl dt.btn"+fImg+" a").attr("class","iconOn");
+	}
+
+	if(cImg==imgNum){
+	$("#rollingBanner ul li dl dd#banner0"+cImg).fadeOut(1000);
+	$("#rollingBanner ul li dl dd#banner01").fadeIn(1000);
+	$("#rollingBanner ul li dl dt.btn"+cImg+" a").removeAttr("class"); 
+	$("#rollingBanner ul li dl dt.btn1 a").attr("class","iconOn");
+	}
+}  
+
+$(document).ready(function(){  
+
+	$("a").each(function(){ this.hideFocus=true; });
+
+	$("#rollingBanner ul li dl dd").hide();
+	$("#rollingBanner ul li dl dd").css({position:"absolute",left:"0",top:"0"});
+	$("#rollingBanner ul li dl dd#banner01 ").show();
+	$("#rollingBanner ul li dl dt.btn1 a").attr("class","iconOn");  
+	playImg = setInterval(play, 3000);
+
+	// 클릭 이벤트
+	$("#rollingBanner ul li dl dt a").click(function(){
+		if($(this).attr("class") != "iconOn"){
+			var fRollBanner = $(this).parent().attr("class").slice(3,4);
+			$("#rollingBanner ul li dl dd").fadeOut(1000);
+			$("#rollingBanner ul li dl dd#banner0"+fRollBanner).fadeIn(1000);
+			$("#rollingBanner ul li dl dt a").removeAttr("class");
+			$("#rollingBanner ul li dl dt.btn"+fRollBanner+" a").attr("class","iconOn");
+			return false;
+		}
+	});
+
+	// 마우스 이벤트
+	$("#rollingBanner ul li dl dt a").hover(function(){ 
+		clearInterval(playImg);
+		},function(){ 
+		playImg = setInterval(play, 2000);
+	});
+});
+</script>
+</HEAD>
+<body oncontextmenu="return false">
+<!-- <BODY> -->
+<!--상단 메뉴-->
+<div id="siteHeader">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="background:url('/kiehomepage/ko/images/comm/head_bg.gif') no-repeat top;">
+  <tr>
+    <td align="center">
+		<table width="960" border="0" cellspacing="0" cellpadding="0">
+		  <tr>
+			<td width="660" height="30" align="left"><a href="javascript:window.external.AddFavorite('http://www.kie.or.kr', '한국정보평가협회');"><img src="/kiehomepage/ko/images/comm/btn_favorite.gif" alt="즐겨찾기" width="81" height="14"></a></td>
+            
+
+            
+			<td width="65" style="background:url('/kiehomepage/ko/images/comm/line.gif') no-repeat right;" align="center"><a href="/kiehomepage/fc/hPupilModify?initmenu=''"><img src="/kiehomepage/ko/images/comm/btn_login.gif" alt="로그인" width="34" height="14"></a></td>
+			<td width="15"></td>
+			<td width="75"><a href="/kiehomepage/fc/join" target="_top"><img src="/kiehomepage/ko/images/comm/btn_join.gif" alt="회원가입" width="45" height="14"></a></td>
+
+            
+            
+            
+		  </tr>
+		</table>
+		<div id="headerNavWrap">
+		<button type="button" id="gnbToggleBtn" class="gnb-toggle" aria-expanded="false" aria-controls="nav" aria-label="전체메뉴 열기">
+			<span></span><span></span><span></span>
+		</button>
+		<table width="960" border="0" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="290" height="100" align="left"><a href="/kiehomepage/fc/main" target="_top"><img src="/kiehomepage/ko/images/comm/logo.jpg" alt="한국정보평가협회" width="266" height="44"></a></td>
+				<td>
+					<div>
+						<ul id="nav">
+						 <li><a href="/kiehomepage/fc/licenceCSLeadersG1?licence=" target="_top">자격종목</a>
+						  <ul>
+						   <!-- <li><a href="/kiehomepage/fc/licenceSummary?licence=" target="_top">협회자격소개</a></li> -->
+						   <li><a href="/kiehomepage/fc/licenceCSLeadersG1?licence=" target="_top">CS Leaders(관리사)</a></li>
+						   <li><a href="/kiehomepage/fc/licencePCMasterG1?licence=" target="_top">PC Master(정비사)</a></li>
+						   <li><a href="/kiehomepage/fc/licenceISMG1?licence=" target="_top">개인정보보호사</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/licenceNetworkMasterG1?licence=" target="_top">Network Master</a></li> -->
+						   <li><a href="/kiehomepage/fc/licenceCSLeaders2G1?licence=" target="_top">CS 설계사</a></li>
+						   <li><a href="/kiehomepage/fc/licenceAIG1?licence=" target="_top">AImaster(프롬프트)</a></li>
+						  </ul>
+						 </li>
+						 <li><a href="/kiehomepage/fc/licenceSchedule?licence=" target="_top">시험안내</a>
+						  <ul>
+						   <li><a href="/kiehomepage/fc/licenceSchedule?licence=" target="_top">시험일정</a></li>
+						   <li><a href="/kiehomepage/fc/licencePlace?licence=" target="_top">시험장안내</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/dailyExam?licence=" target="_top">상설검정</a></li> -->
+						  </ul>
+						 </li>
+						 <li><a href="/kiehomepage/fc/licenceApply?licence=apply" target="_top">원서접수</a>
+						  <ul>
+						   <li><a href="/kiehomepage/fc/licenceApply?licence=apply" target="_top">온라인원서접수</a></li>
+						  </ul> 
+						 </li>
+						 <li><a href="/kiehomepage/fc/mypageExaminee" target="_top">마이페이지</a>
+						  <ul>
+						   <li><a href="/kiehomepage/fc/mypageExaminee" target="_top">수험자기본정보</a></li>
+						   <li><a href="/kiehomepage/fc/mypageLicenseHistoryList?qnACode=4" target="_top">개명신청</a></li>
+						   <li><a href="/kiehomepage/fc/mypageExamHistoryList" target="_top">검정진행내역(수험표출력)</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/mypageExamExamption" target="_top">응시자격확인</a></li> -->
+						   <li><a href="/kiehomepage/fc/mypagePass" target="_top">합격조회</a></li>
+						   <li><a href="/kiehomepage/fc/objectionRequestList?qnACode=6" target="_top">시험이의신청</a></li>
+						   <li><a href="/kiehomepage/fc/boardQnaList" target="_top">Q & A</a></li>
+						  </ul>
+						 </li>
+						 <li><a href="/kiehomepage/fc/mypageLicenseInfo" target="_top">자격증/확인서</a>
+						  <ul>
+						   <!-- <li><a href="/kiehomepage/fc/certificateGuide" target="_top">자격증 발급안내</a></li> -->
+						   <li><a href="/kiehomepage/fc/mypageLicenseInfo" target="_top">자격증 발급/재발급</a></li>
+						   <li><a href="/kiehomepage/fc/certificateOfPass">합격확인서출력</a></li>
+						   <li><a href="/kiehomepage/fc/receiptConfirm">접수확인서</a></li>
+						   <li><a href="/kiehomepage/fc/admissionConfirm">응시확인서</a></li>
+						   <li><a href="/kiehomepage/fc/authenticate">자격증진위확인</a></li>
+						   <li><a href="/kiehomepage/fc/bosuInfo" target="_blank">보수교육</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/mypagePassSusi" target="_blank">상설시험합격조회</a></li> -->
+						  </ul>
+						 </li>
+						 <li><a href="/kiehomepage/fc/boardNoticeList?noticeCode=1&noticeFlag=3&initmenu=''" target="_top" style="padding-right:0 !important; background:none !important;">고객센터</a>
+						  <ul>
+						   <!--<li><a href="/kiehomepage/ko/contents/6/page1.html" target="_top">고객센터</a></li>-->
+						   <li><a href="/kiehomepage/fc/boardNoticeList?noticeCode=1&noticeFlag=3&initmenu=''" target="_top">공지사항</a></li>
+						   <li><a href="/kiehomepage/fc/boardMediaList?initmenu=''" target="_top">보도자료</a></li>
+						   <li><a href="/kiehomepage/fc/boardFaqList?noticeCode=2&noticeFlag=3&initmenu=''" target="_top">FAQ</a></li>
+						   <li><a href="/kiehomepage/fc/boardMaterialList?materialCode=1&initmenu=''" target="_top">자료실</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/previousExamList?initmenu=''" target="_top">기출문제다운로드</a></li> -->
+						  </ul>					 
+						 </li>
+						 <li><a href="/kiehomepage/fc/kieGreeting" target="_top">협회소개</a>
+						  <ul>
+						   <li><a href="/kiehomepage/fc/kieGreeting" target="_top">인사말</a></li>
+						   <li><a href="/kiehomepage/fc/kiePurpose" target="_top">설립목적/배경</a></li>
+						   <li><a href="/kiehomepage/fc/kieHistory" target="_top">주요연혁</a></li>
+						   <li><a href="/kiehomepage/fc/kieTask" target="_top">주요업무</a></li>
+						   <li><a href="/kiehomepage/fc/kieVision" target="_top">비전/상징</a></li>
+						   <li><a href="/kiehomepage/fc/kieOrganization" target="_top">조직도</a></li>
+						   <!-- <li><a href="/kiehomepage/fc/kieCooperation" target="_top">협력기관</a></li>
+						   <li><a href="/kiehomepage/fc/kieWay" target="_top">찾아오시는길</a></li> -->
+						  </ul>					 
+						 </li>
+						</ul>
+					</div>
+				</td>
+		  </table>
+		</div>
+		<script>
+		(function($){
+			var $toggle = $('#gnbToggleBtn');
+			var $nav = $('#nav');
+
+			$toggle.on('click', function(){
+				var isActive = $nav.toggleClass('mobile-active').hasClass('mobile-active');
+				$toggle.toggleClass('active', isActive);
+				$toggle.attr('aria-expanded', isActive);
+			});
+
+			// 모바일에서는 1뎁스 탭 시 이동 대신 서브메뉴 펼치기
+			$('#nav > li > a').on('click', function(e){
+				if ($(window).width() <= 991) {
+					e.preventDefault();
+					var $li = $(this).parent();
+					var wasOpen = $li.hasClass('mobile-open');
+					$('#nav > li').removeClass('mobile-open');
+					if (!wasOpen) { $li.addClass('mobile-open'); }
+				}
+			});
+		})(jQuery);
+		</script>
+		</td>
+	  </tr>
+</table>
+</div>
+
+			<!--본문-->
+			<div class="contents_title">
+			</div>
+
+			<div class="contents">
+<table width="100%" style="border-top:2px solid #eee;" cellspacing="0" cellpadding="0">
+	<tr>
+		<td align="center">
+
+			<table width="960" align="center" cellspacing="0" cellpadding="0">
+				<tr>
+					<td width="200" valign="top" style="padding-top:75px;">
+<!--왼쪽메뉴-->
+
+<div class="kie-left-nav">
+<table width="100%">
+    <tr>
+        <td class="leftTitle">자격종목</td>
+    </tr>
+    <!-- <tr>
+        <td class="leftMenu"><a href="/kiehomepage/fc/licenceSummary?licence=">협회자격소개</a></td>
+    </tr> -->
+    <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licenceCSLeadersG1?licence=CSLeaders" style="font-size:small; "><div style="font-size:12px">&nbsp;</div> CS Leaders(관리사)</a></td>
+    </tr>
+    <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licencePCMasterG1?licence=PCMaster" style="font-size:small; "><div style="font-size:12px">&nbsp;</div> PC Master(정비사)</a></td>
+    </tr>
+    <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licenceISMG1?licence=ISM"><div style="font-size:12px">&nbsp;</div> 개인정보보호사</a></td>
+    </tr>
+    <!-- <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licenceNetworkMasterG1?licence=">Network Master(관리사)</a></td>
+    </tr> -->
+    <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licenceCSLeaders2G1?licence="><div style="font-size:12px">&nbsp;</div> CS설계사</a></td>
+    </tr>
+    <tr>
+        <td class="leftMenu3"><a href="/kiehomepage/fc/licenceAIG1?licence="><div style="font-size:12px">&nbsp;</div> AImaster(프롬프트)</a></td>
+    </tr>
+</table>
+<table class="leftBn">
+    <tr>
+        <td height="90"><a href="/kiehomepage/fc/licenceSchedule?licence="><img src="/kiehomepage/ko/images/main/btn_icon1.gif"></a></td><td><a href="/kiehomepage/fc/licencePlace?licence="><img src="/kiehomepage/ko/images/main/btn_icon2.gif"></a></td>
+    </tr>
+    <tr>
+        <td height="90"><a href="/kiehomepage/fc/licenceApply?licence=apply"><img src="/kiehomepage/ko/images/main/btn_icon3.gif"></a></td><td><a href="/kiehomepage/fc/boardFaqList?noticeCode=2&noticeFlag=3&initmenu=''"><img src="/kiehomepage/ko/images/main/btn_icon4.gif"></a></td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <td colspan="2" style="padding-top:10px;"><img src="/kiehomepage/ko/images/comm/customer_sub.jpg"></td>
+    </tr>
+</table>
+</div>
+				
+<!--왼쪽메뉴끝-->					
+					
+					</td>
+					<td valign="top"align="right" style="background:url('/kiehomepage/ko/images/comm/subVisual1.jpg') no-repeat top left; height:200px; width:760px;">
+						<table width="710" cellspacing="0" cellpadding="0" style="margin-top:125px;">
+							<tr>
+							  <td style="font-size:25px; font-weight:bold; line-height:25px; " align="left" valign="top" height="22">국가공인 CS Leaders(관리사)</td></tr>
+							<tr>
+							  <td style="padding:12px 0;border-bottom:2px solid #707070;" align="left"><img src="/kiehomepage/ko/images/comm/homeIcon.gif" style="padding-right:5px;"><img src="/kiehomepage/ko/images/comm/navi_arrow.gif" style="padding:0 5px;">자격종목<img src="/kiehomepage/ko/images/comm/navi_arrow.gif" style="padding:0 5px;">국가공인 CS Leaders(관리사)</td></tr>
+							<tr>
+							  <td class="content" align="left">
+
+<!--헤더끝-->
+
+<!--컨텐츠-->
+
+<span class="colorO font22">국가공인 CS Leaders(관리사)</span><br><br>
+고객의 입장에서 고품질의 서비스의 필요성과 역할에 부합되도록 직무를 정의하고 비즈니스 경쟁력 향상을 위한<br>
+서비스체계 기반 마련에 기여할 수 있는 인재를 위한 자격증입니다.
+
+<table class="mart40">
+	<tr>
+		<td width="120px"><a href="/kiehomepage/fc/licenceCSLeadersG1?licence="><img src="/kiehomepage/ko/images/contents/tab1.gif"></a></td>
+		<td width="120px"><a href="/kiehomepage/fc/licenceCSLeadersG2?licence="><img src="/kiehomepage/ko/images/contents/tab2_over.gif"></a></td>
+		<td width="120px"><a href="/kiehomepage/fc/licenceApply?licence=CSLeaders"><img src="/kiehomepage/ko/images/contents/tab3.gif"></a></td>
+		<td class="bb2" width="330px">&nbsp;</td>
+	</tr>
+</table>
+<br>
+<span class="headIcon">응시접수 및 검정일정</span><br><br>
+<table cellpadding="0" cellspacing="0" width="100%" class="table1">
+	<tr>
+		<th>회차</th>
+		<th>응시자 접수기간</th>
+		<th>시험일</th>
+		<th class="linenone">합격자발표</th>
+	</tr>
+
+	<tr>
+		<td>제26-1회</td>
+		<td>2025년 12월 22일 ~ 2025년 12월 31일</td>
+		<td>01월 11일</td>
+		<td class="linenone">01월 16일</td>
+	</tr>
+
+	<tr>
+		<td>제26-2회</td>
+		<td>2026년 01월 19일 ~ 2026년 01월 27일</td>
+		<td>02월 08일</td>
+		<td class="linenone">02월 13일</td>
+	</tr>
+
+	<tr>
+		<td>제26-3회</td>
+		<td>2026년 02월 09일 ~ 2026년 02월 22일</td>
+		<td>03월 15일</td>
+		<td class="linenone">03월 20일</td>
+	</tr>
+
+	<tr>
+		<td>제26-4회</td>
+		<td>2026년 03월 23일 ~ 2026년 04월 01일</td>
+		<td>04월 12일</td>
+		<td class="linenone">04월 17일</td>
+	</tr>
+
+	<tr>
+		<td>제26-5회</td>
+		<td>2026년 04월 20일 ~ 2026년 04월 28일</td>
+		<td>05월 10일</td>
+		<td class="linenone">05월 15일</td>
+	</tr>
+
+	<tr>
+		<td>제26-6회</td>
+		<td>2026년 05월 18일 ~ 2026년 05월 31일</td>
+		<td>06월 14일</td>
+		<td class="linenone">06월 19일</td>
+	</tr>
+
+	<tr>
+		<td>제26-7회</td>
+		<td>2026년 06월 22일 ~ 2026년 07월 05일</td>
+		<td>07월 11일</td>
+		<td class="linenone">07월 16일</td>
+	</tr>
+
+	<tr>
+		<td>제26-8회</td>
+		<td>2026년 07월 20일 ~ 2026년 08월 02일</td>
+		<td>08월 09일</td>
+		<td class="linenone">08월 14일</td>
+	</tr>
+
+	<tr>
+		<td>제26-9회</td>
+		<td>2026년 08월 17일 ~ 2026년 08월 30일</td>
+		<td>09월 13일</td>
+		<td class="linenone">09월 18일</td>
+	</tr>
+
+	<tr>
+		<td>제26-10회</td>
+		<td>2026년 09월 14일 ~ 2026년 09월 27일</td>
+		<td>10월 11일</td>
+		<td class="linenone">10월 16일</td>
+	</tr>
+
+	<tr>
+		<td>제26-11회</td>
+		<td>2026년 10월 19일 ~ 2026년 11월 01일</td>
+		<td>11월 15일</td>
+		<td class="linenone">11월 20일</td>
+	</tr>
+
+	<tr>
+		<td>제26-12회</td>
+		<td>2026년 11월 23일 ~ 2026년 12월 06일</td>
+		<td>12월 13일</td>
+		<td class="linenone">12월 18일</td>
+	</tr>
+
+	<tr>
+		<td>제27-1회</td>
+		<td>2026년 12월 21일 ~ 2026년 12월 29일</td>
+		<td>01월 10일</td>
+		<td class="linenone">01월 15일</td>
+	</tr>
+   
+</table>
+<br>
+<span class="headIcon2">자격 검정 일정 및 시험 장소는 협회의 사정에 따라 변경될 수 있습니다.</span>
+
+<p class="dotLine"></p>
+
+
+<span class="headIcon">접수방법</span><br><br>
+온라인 접수만 가능합니다 (방문접수 불가)<br><br>
+<img src="/kiehomepage/ko/images/contents/content2_1.gif"><br><br>
+<span class="headIcon2">가상계좌 입금 시에는 반드시 입금자 성명이 응시자 성명과 동일해야 합니다.</span>
+<p class="dotLine"></p>
+
+
+<span class="headIcon">개인정보 수정 및 사진 파일 변경</span><br><br>
+<p>협회 홈페이지 <span class="colorB">[마이 페이지]</span> - <span class="colorG">[수험자 기본정보관리]</span> 메뉴에서 개인정보 및 사진 변경 가능 </p>
+<p class="dotLine"></p>
+
+
+<span class="headIcon">응시료(검정수수료)</span><br><br>
+<table cellpadding="0" cellspacing="0" width="100%" class="table1">
+	<tr>
+		<th>자격종목명</th>
+		<th class="linenone">응시료</th>
+	</tr>
+	<tr>
+		<td>국가공인 CS Leaders (관리사)</td>
+		<td class="linenone">70,000원</td>
+	</tr>
+</table>
+<p class="dotLine"></p>
+
+
+<span class="headIcon">응시료 입금 기한</span><br><br>
+<p class="headIcon3"><span class="colorO">접수마감일 17:59:59까지 응시료를 결제해야하며, 그렇지 아니한 경우에는 응시 접수가 자동 취소</span>됩니다.</p>
+<!-- <p class="headIcon3">접수기간 중 <span class="colorO">가상계좌(무통장입금)의 경우 접수마감일 17시 59분 59초까지 응시료를 기한 내에 입금하지 않으면 응시 접수가 자동 취소</span>됩니다.</p> -->
+<p class="dotLine"></p> <span class="headIcon">가상계좌 입금 기한 변경</span><br/>
+										
+										<table cellpadding="0" cellspacing="0" width="100%" class="table1 mart20">
+											<tr>
+												<th>변경 전</th>
+												<th class="linenone">변경 후</th>
+											</tr>
+											<tr>
+												<td>접수종료 일 17:59:59 까지</td>
+												<td class="linenone colorO">접수 후 48시간 이내</td>
+											</tr>
+										</table>
+										<p class="headIcon3 mart10">											
+											<span class="colorR">※ 주의 입금 기한이 48시간 이라도 접수 종료일 17:59:59를 넘길 수 없음</span>	
+										</p>										
+										<p class="headIcon3 mart10">예) 접수종료가 10월 30일 17:59:59 일때</p>
+										<table cellpadding="0" cellspacing="0" width="100%" class="table1 mart20">
+											<tr>
+												<th>항목</th>
+												<th>접수일시</th>
+												<th>입금기한</th>
+												<th class="linenone">비고</th>
+											</tr>
+											<tr>
+												<td>A 접수자</td>
+												<td>10월 28일 14:20:25</td>
+												<td>10월 30일 14:20:24</td>
+												<td class="linenone">48시간부여</td>
+											</tr>
+											<tr>
+												<td>B 접수자</td>
+												<td>10월 30일 11:40:10</td>
+												<td class="colorO">10월 30일 17:59:59</td>
+												<td class="linenone colorO">접수종료일까지</td>
+											</tr>
+										</table>
+										<p class="headIcon3 mart10">접수기간 중 가상계좌(무통장입금)의 경우 입금 기한까지 입금하지 않을 시 응시 접수가 미접수로 변경되며, 시험응시를 원하실 경우 온라인 원서접수기간 내에 재접수하셔야 됩니다</p>
+										
+<p class="headIcon3">가상계좌 입금 시 수험자의 주거래은행 신용도 및 창구이용입금, 자동화기기 이용 입금 시 각각의 금융기관별로 정해진 입금수수료가 별도로 부과될 수 있습니다. </p>
+<p class="dotLine"></p>
+
+
+<span class="headIcon">온라인 응시접수 취소 및 환불 안내</span><br><br>
+<p class="headIcon3">홈페이지 로그인 후 <span class="colorB">[마이페이지] - [검정진행내역] - [응시 취소]</span> 버튼을 클릭하신 후 최종 확인하시면 자동 취소됩니다.</p>
+<p class="headIcon3">접수 기간 중에는 접수를 취소한 이후에도 당 회차 재접수가 가능합니다.</p>
+
+<br>
+<span class="headIcon2">시험 취소가 불가능 할 경우 <b>협회 본부 (042)525-2920</b> 으로 문의 주시기 바랍니다. </span>
+<table cellpadding="0" cellspacing="0" width="100%" class="table1 mart20">
+	<tr>
+		<th>구분</th>
+		<th class="linenone" colspan="7">자격검정 접수취소 및 응시료 환불 적용기간 (환불처리 유효기간 : 시험시행일로부터 5일 전까지)</th>
+	</tr>
+	<tr>
+		<td rowspan="2">적용기간</td>
+		<td rowspan="2">접수기간 중</td>
+		<td rowspan="2" class="colorB"><접수기간 후></td>
+		<td colspan="4" class="colorO"><시험시행 4일전></td>
+		<td class="linenone colorO" rowspan="2">시험시행일</td>
+	</tr>
+	<tr>
+		<td class="colorG">4일</td>
+		<td class="colorG">3일</td>
+		<td class="colorG">2일</td>
+		<td class="colorG">1일</td>
+	</tr>
+	<tr>
+		<td>환불적용율</td>
+		<td>100% 환불</td>
+		<td>50% 환불</td>
+		<td colspan="5" class="linenone colorO">환불불가</td>
+	</tr>
+</table>
+
+<!-- <p class="headIcon3 mart30">접수 취소 후 환불 절차</p> -->
+<br/>
+<table cellpadding="0" cellspacing="0" width="100%" class="table1">
+	<tr>
+		<th rowspan="2">결제수단</th>
+		<th colspan="2" style="border-bottom:1px solid #c1c1c1 !important">전액 환불 (100%)</th>
+		<th class="linenone" colspan="2" style="border-bottom:1px solid #c1c1c1 !important">반액 환불 (50%)</th>
+	</tr>
+	<tr>
+		<td style="border-bottom:1px solid #005fbe !important"><b>개인</b></td>
+		<td style="border-bottom:1px solid #005fbe !important"><b>단체</b></td>
+		<td style="border-bottom:1px solid #005fbe !important"><b>개인</b></td>
+		<td class="linenone" style="border-bottom:1px solid #005fbe !important">단체</td>
+	</tr>
+	<tr>
+		<td>신용카드</td>
+		<td>결제취소 (승인/매입취소)</td>
+		<td>-</td>
+		<td>결제취소 (승인/매입취소)</td>
+		<td  class="linenone">-</td>
+	</tr>
+	<tr>
+		<td>계좌이체</td>
+		<td  class="linenone" colspan="4">접수 시 사용한 계좌로 입금</td>
+	</tr>
+	<tr>
+		<td>가상계좌</td>
+		<td  class="linenone" colspan="4">접수 취소한 응시자의 환불받을 계좌로 입금</td>
+	</tr>
+</table>
+
+<p class="headIcon3 mart10">접수 취소(환불 신청) 후 <span class="colorO">환불되기까지 약 2~15일</span> 정도 소요됩니다.</p>
+<p class="headIcon3 marb20"><b>환불 결과는 협회에서 별도로 통보되지 않습니다. 승인 취소 내역 또는 잔액을 확인하시기 바랍니다.</b></p>
+
+
+<span class="headIcon2">시험 종료 이후 환불</span>
+<p class="headIcon3 mart10">신청 기간 : 시험일 기준 30일 이내</p>
+<p class="headIcon3 mart10">제출 방법 : E-mail(master@kie.or.kr) 또는 팩스 (042-523-0029) 신청</p>
+
+
+<table cellpadding="0" cellspacing="0" width="100%" class="table1 mart20">
+	<colgroup>
+	<col style="width:45%">
+	<col style="width:45%">
+	<col style="width:10%">
+	</colgroup>
+	<tr>
+		<th>사유</th>
+		<th>제출서류</th>
+		<th class="linenone">환불요율</th>
+	</tr>
+	<tr>
+		<td class="text-left">수험자의 배우자, 수험자 본인 또는 배우자의 부모, (외)조부모, 형제, 자매, 자녀가 시험일로부터 7일 전까지 사망</td>
+		<td class="text-left">가족관계증명서 또는 주민등록등본 사망 입증 서류(사망진단서 등)</td>
+		<td class="linenone text-left">100%</td>
+	</tr>
+	<tr>
+		<td class="text-left">본인의 사고 및 질병으로 입원(시험일이 입원 기간에 포함)</td>
+		<td class="text-left">입원을 입증하는 서류(입원확인서 또는 진단서 등)</td>
+		<td class="linenone text-left">100%</td>
+	</tr>
+	<tr>
+		<td class="text-left">국가가 인정하는 격리가 필요한 전염병 발생 시 국가(공공기관 포함) 및 의료기관으로부터 감염 확정 판정을 받거나, 격리대상자로 판정(격리기간에 시험일이 포함되어야 함)</td>
+		<td class="text-left">국가(공공기관 포함) 및 의료기관으로부터 확진·격리대상자임을 증빙하는 서류(문자)<br><br>
+※ 진단서, 격리통지서 등
+주민등록등본(동거가족(동거인)이 확진·격리인 경우)
+</td>
+		<td class="linenone text-left">100%</td>
+	</tr>
+	<tr>
+		<td class="text-left">북한의 포격 도발 등 심각한 국가 위기 단계로 휴가, 외출 등이 금지(금지 기간에 시험일이 포함되어야 함)된 군인 및 군무원<br>
+		 - 군 방어준비태세(Defcon) 3단계 이상 발령</td>
+		<td class="text-left">- 중대장 이상이 발급한 확인서
+</td>
+		<td class="linenone text-left">100%</td>
+	</tr>
+	<tr>
+		<td class="text-left">예견할 수 없는 기후 상황으로 본인의 거주지에서 시험장까지의 대중교통 수단이 두절</td>
+		<td class="text-left">기상청 예보, 경찰서 확인서, 선사운항확인서, 운항정보확인서, 기타 증빙서류 등<br>주민등록등본(수험자 거주지 증빙)</td>
+		<td class="linenone text-left">100%</td>
+	</tr>
+</table>
+
+<!--컨텐츠끝-->
+
+
+<!--푸터-->
+</td>
+	</tr>
+</table>
+
+</td></tr>
+			</table>
+		</td>
+	</tr>
+</table>
+			</div>
+
+
+	</div>
+</div>
+
+
+
+
+<!--하단-->
+
+<div class="clear"></div>
+
+<style>
+@media (max-width: 991px) {
+	/* 바깥 감싸는 테이블들은 그냥 블록으로 풀어서 쌓음 */
+	#bottom > table,
+	#bottom > table > tbody,
+	#bottom > table > tbody > tr,
+	#bottom > table > tbody > tr > td { display:block; width:100% !important; height:auto !important; box-sizing:border-box; }
+
+	/* 자격종목 아이콘 5개 - 2열 그리드 */
+	#footerIconTable { width:100% !important; }
+	#footerIconTable tr { display:flex; flex-wrap:wrap; }
+	#footerIconTable td { display:block; width:50% !important; box-sizing:border-box; padding:4px; text-align:center; }
+	#footerIconTable img { width:100%; height:auto; max-width:180px; }
+
+	/* 하단 링크메뉴 3개 - 가운데 정렬 + 줄바꿈 허용 */
+	#footerLinkTable { width:100% !important; }
+	#footerLinkTable tr { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; }
+	#footerLinkTable td { display:block; width:auto !important; padding:8px; }
+
+	/* 저작권 텍스트 */
+	#footerCopyTable { width:100% !important; }
+	#footerCopyTable td { display:block; width:100% !important; padding:4px 20px; box-sizing:border-box; }
+	#footerCopyTable .copyright { font-size:.85em; line-height:1.6; }
+}
+</style>
+
+<div id="bottom_box">
+	<div id="bottom">
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:40px; background:#f7f7f7; height:192px;">
+  <tr>
+    <td align="center"><table id="footerIconTable" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><a href="/kiehomepage/fc/licenceCSLeadersG1?licence=" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image1','','/kiehomepage/ko/images/main/mainItem1_over.gif',1)"><img src="/kiehomepage/ko/images/main/mainItem1.gif" name="Image1" width="192" height="192" border="0"></a>
+		</td>
+        <td><a href="/kiehomepage/fc/licencePCMasterG1?licence=" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','/kiehomepage/ko/images/main/mainItem2_over.gif',1)"><img src="/kiehomepage/ko/images/main/mainItem2.gif" name="Image2" width="192" height="192" border="0"></a>
+		</td>
+        <td><a href="/kiehomepage/fc/licenceISMG1?licence=" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image3','','/kiehomepage/ko/images/main/mainItem3_over.gif',1)"><img src="/kiehomepage/ko/images/main/mainItem3.gif" name="Image3" width="192" height="192" border="0"></a>
+		</td>
+        <td><a href="/kiehomepage/fc/licenceCSLeaders2G1?licence=" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','/kiehomepage/ko/images/main/mainItem5_over.gif',1)"><img src="/kiehomepage/ko/images/main/mainItem5.gif" name="Image5" width="192" height="192" border="0"></a>
+		</td>
+        <td><a href="/kiehomepage/fc/dailyExam?licence=" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','/kiehomepage/ko/images/main/mainItem6_over.gif',1)"><img src="/kiehomepage/ko/images/main/mainItem6.gif" name="Image6" width="192" height="192" border="0"></a>
+		</td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+
+<script>
+function wp12(){
+	window.open("/kiehomepage/fc/privacy","","width=600px,height=500px, scrollbars=yes");
+}
+</script>
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="margin-top:30px; border-top:1px solid #eeeeee;">
+  <tr>
+    <td align="center" bgcolor="f5f7f7"><table id="footerLinkTable" width="365px;" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td height="35" align="center"><a href="javascript:wp12();"><img src="/kiehomepage/ko/images/comm/bottom_menu1.gif"></a></td>
+        <td height="35" align="center"><img src="/kiehomepage/ko/images/comm/line2.gif"></td>
+        <td height="35" align="center"><img src="/kiehomepage/ko/images/comm/bottom_menu2.gif"></td>
+        <td height="35" align="center"><img src="/kiehomepage/ko/images/comm/line2.gif"></td>
+        <td height="35" align="center"><img src="/kiehomepage/ko/images/comm/bottom_menu3.gif"></td>
+      </tr>
+    </table></td>
+  </tr>
+</table>
+
+<table id="footerCopyTable" width="960px" border="0" cellspacing="0" cellpadding="0" style="margin:0 auto;">
+  <tr><td height="20px"></td></tr>
+  <tr>
+    <td class="copyright"><b>사단법인 한국정보평가협회</b>&nbsp; l &nbsp;사업자등록번호 : 101-82-07530&nbsp; l &nbsp;통신판매신고번호  :  제 2001-대전서구-0148호&nbsp; l &nbsp;대표자 : 최수명 </br>
+주소 : 대전시 서구 대덕대로223, 201호 (사)한국정보평가협회(둔산동,대우토피아)</br>
+TEL. 02-3676-0600 / 042-525-2920&nbsp; l &nbsp;FAX. 042-523-0029</td>
+  </tr>
+  <tr><td height="20px"></td></tr>	
+</table>
+
+	</div>
+</div>
+</BODY>
+<iframe id="iframe_home" name="iframe_home" frameborder="0" width="0" height="0"></iframe>
+<script type="text/javascript" src="https://wcs.naver.net/wcslog.js"></script> 
+<script type="text/javascript"> if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "7176190db79b20"; wcs_do(); </script>
+ 
+
+
+
+
+

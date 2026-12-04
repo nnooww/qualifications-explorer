@@ -1,0 +1,30 @@
+{
+  "as_of_kst": "2026-12-04",
+  "scope": "Official-issuer recheck for three PQI private qualifications with 2025 acquisitions above 1,000 and no saved future exam; no catalog write",
+  "new_importable_exam_events": 0,
+  "findings": [
+    {
+      "qualification_id": "P:2012-1381",
+      "acquisitions_2025": 6146,
+      "official_source_url": "https://www.kapo100.org/page/?M2_IDX=19371&SCL_CODE=8dxb955b",
+      "official_course_url": "https://www.kapo100.org/board/list.php?BCL_IDX=1044&M2_IDX=19469",
+      "state": "education_center_assessment_without_common_future_exam_day",
+      "evidence": "The issuer identifies registration 2012-1381 on its grade-2 course page. It states that training institutions operate courses and a written assessment is required. Course announcements identify class openings, not a qualification-specific common examination day. No confirmed date after 2026-12-04 was located."
+    },
+    {
+      "qualification_id": "P:2018-001151",
+      "acquisitions_2025": 10509,
+      "pqi_source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=53063",
+      "linked_site_exam_board_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "state": "linked_exam_information_board_empty",
+      "evidence": "PQI names the association as issuer and Nano Education Co. as joint issuer. The PQI-linked nanoedu site is branded Nano Mental Arithmetic Co.; its public grade-exam-information board has zero posts. No exact future exam day for this registration was established."
+    },
+    {
+      "qualification_id": "P:2020-004171",
+      "acquisitions_2025": 2325,
+      "official_source_url": "https://test.fpkorea.com/schedule/?ct=arps",
+      "state": "future_exam_unpublished",
+      "evidence": "The KFPA ARPS schedule lists only 2026 rounds 1-3. Round 3 exam was 2026-11-21 10:00-11:00 and result announcement was 2026-12-03 10:00, both past by 2026-12-04. No official 2027 date is listed."
+    }
+  ]
+}

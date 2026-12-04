@@ -1,0 +1,115 @@
+{
+  "checked_at_kst": "2026-12-04",
+  "scope": "Additional high-2025-acquisition PQI registrations without a stored future exam, excluding KBI, finance, and the preceding private-exam batch",
+  "newly_verified_exam_window": {
+    "source": "audit_btf_edujikim_2026_dec12_agent.json",
+    "qualification_ids": ["P:2010-0266", "P:2010-0265"],
+    "open_grade_course_count": 3,
+    "evaluation_window": "2026-12-15~2026-12-31"
+  },
+  "checked_without_importable_future_exam_date": [
+    {
+      "id": "P:2018-001151",
+      "name": "주산암산검정자격증",
+      "reported_acquisitions_2025": 10509,
+      "official_page": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "finding": "The PQI-linked public test-information board has no listed notice. Its visible site operator name also differs from the PQI issuer, so exact identity and a future date remain unverified."
+    },
+    {
+      "id": "P:2018-004718",
+      "name": "파크골프지도자",
+      "reported_acquisitions_2025": 10190,
+      "official_page": "https://www.kpga7330.com/park-golf/certification",
+      "notice_page": "https://www.kpga7330.com/news-library/announcements",
+      "finding": "The issuer says qualification-specific examination details are announced separately; no exact future 지도자 exam date was found in its checked public announcements. Tournament and referee-training dates are different."
+    },
+    {
+      "id": "P:2025-001566",
+      "name": "프리다이빙",
+      "reported_acquisitions_2025": 7947,
+      "official_page": "https://www.psaifreediving.com/",
+      "finding": "The PQI-linked issuer site lists courses and certificates but did not publish a dated 2026-12 or 2027 qualification examination."
+    },
+    {
+      "id": "P:2012-1381",
+      "name": "정리수납전문가",
+      "reported_acquisitions_2025": 6146,
+      "official_page": "https://www.kapo100.org/page/?M2_IDX=19371&SCL_CODE=8dxb955b",
+      "finding": "The association describes course-based assessment and education sessions, not a common future exam date."
+    },
+    {
+      "id": "P:2014-0915",
+      "name": "암산급수",
+      "reported_acquisitions_2025": 3904,
+      "official_page": "https://www.magicsem.co.kr/main/main.html",
+      "finding": "The latest displayed 84th 암산급수 evaluation date is 2026-11-21, already past; no later exact date is published there. The general quarterly-month rule cannot establish a day."
+    },
+    {
+      "id": "P:2020-004060",
+      "name": "매직셈뉴암산급수",
+      "reported_acquisitions_2025": 1218,
+      "official_page": "https://www.magicsem.co.kr/main/main.html",
+      "finding": "The latest displayed 84th 뉴암산급수 evaluation date is 2026-11-21, already past; no later exact date is published there."
+    },
+    {
+      "id": "P:2021-005939",
+      "name": "알파인스키지도자",
+      "reported_acquisitions_2025": 2637,
+      "official_page": "https://ski.sports.or.kr/",
+      "other_qualification_page": "https://ski.sports.or.kr/%EC%B2%B4%EC%9C%A1%EC%A7%80%EB%8F%84%EC%9E%90/",
+      "finding": "The site's 체육지도자 notices are for sports-leader qualifications, not an identified 2027 round of PQI P:2021-005939. No date was mapped across these identities."
+    },
+    {
+      "id": "P:2019-000525",
+      "name": "책놀이지도사",
+      "reported_acquisitions_2025": 2258,
+      "official_page": "http://www.bookplays.com/main/?skin=22.html",
+      "notice_page": "http://www.bookplays.com/modules/board/bd_list.html?id=wt_notice",
+      "finding": "Issuer pages list 2026 class periods and announcements, but no future exact exam or evaluation date. Class start and end are not exam dates."
+    },
+    {
+      "id": "P:2018-005340",
+      "name": "초등책놀이지도사",
+      "reported_acquisitions_2025": 1700,
+      "official_page": "http://www.bookplays.com/main/?skin=22.html",
+      "finding": "The issuer's current course list provides 2026 training dates, not a published 2027 examination date."
+    },
+    {
+      "id": "P:2012-1118",
+      "name": "카페바리스타",
+      "reported_acquisitions_2025": 1780,
+      "official_page": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_5",
+      "notice_page": "http://www.ncook.or.kr/bbs/board.php?bo_table=bbs_7",
+      "finding": "The public exam-information board shows 2020 and 2018 notices; no exact 2026-12 or 2027 date for this issuer's PQI registration. Other organizations' barista dates are not interchangeable."
+    },
+    {
+      "id": "P:2018-005392",
+      "name": "홈카페마스터",
+      "reported_acquisitions_2025": 1580,
+      "official_page": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "finding": "The issuer page names the exact registration 2018-005392 and assesses certified educational courses by written/practical tests, but gives no common 2027 test day. The barista 1급/2급 calendar is a different PQI qualification."
+    },
+    {
+      "id": "P:2019-003839",
+      "name": "임산부운동처방사",
+      "reported_acquisitions_2025": 2226,
+      "official_page": "https://momsbodycare.com/bbs/board.php?bo_table=notice",
+      "finding": "The checked issuer notices and program information did not identify an exact future examination date; course opening dates are insufficient."
+    },
+    {
+      "id": "P:2021-004929",
+      "name": "줄넘기지도자",
+      "reported_acquisitions_2025": 1151,
+      "official_page": "http://skiprope.co.kr/index.php?menu=training&sub=1",
+      "finding": "The issuer home points to 2026 training announcements through October; a future qualification examination day was not established."
+    },
+    {
+      "id": "P:2015-001256",
+      "name": "안전요원",
+      "reported_acquisitions_2025": 1613,
+      "official_page": "https://www.kshu.or.kr/bbs/board.php?bo_table=education_02",
+      "finding": "The issuer explains qualifications and education but the checked public page did not give a future examination date for this exact registration."
+    }
+  ],
+  "interpretation_limit": "Absence on these checked issuer pages does not prove there is no other current announcement. No guessed dates or training dates were imported."
+}

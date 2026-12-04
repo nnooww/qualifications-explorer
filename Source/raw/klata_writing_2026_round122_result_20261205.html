@@ -1,0 +1,595 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>국가공인 한국실용글쓰기시험</title>
+		<!-- 카카오톡/페이스북 등 링크 미리보기 (Open Graph) -->
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="한국실용글쓰기검정">
+		<meta property="og:title" content="국가공인 한국실용글쓰기시험">
+		<meta property="og:description" content="한국실용글쓰기검정 공식 홈페이지 - 시험 접수, 성적 조회, 자격증 발급 안내">
+		<meta property="og:image" content="https://www.klata.or.kr/image/og.jpg?v=1">
+		<meta property="og:image:secure_url" content="https://www.klata.or.kr/image/og.jpg?v=1">
+		<meta property="og:image:type" content="image/jpeg">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
+		<meta property="og:url" content="https://www.klata.or.kr/board/view?board_article_id=12601">
+		<meta name="twitter:card" content="summary_large_image">
+		<meta name="twitter:title" content="국가공인 한국실용글쓰기시험">
+		<meta name="twitter:description" content="한국실용글쓰기검정 공식 홈페이지 - 시험 접수, 성적 조회, 자격증 발급 안내">
+		<meta name="twitter:image" content="https://www.klata.or.kr/image/og.jpg?v=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+				<link rel="stylesheet" type="text/css" href="/css/www/default.css?ver=20261205003216"/>
+				<link rel="stylesheet" type="text/css" href="/css/www/global.css?ver=20261205003216"/>
+		<link rel="stylesheet" type="text/css" href="/css/www/button.css?ver=20261205003216"/>
+		<link rel="stylesheet" type="text/css" href="/css/iconfonts.css?ver=20261205003216"/>
+		<link href="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-lite.min.css" rel="stylesheet">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Icons">
+		<link rel="preconnect" href="https://fonts.gstatic.com">
+		<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+		<!--link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"/-->
+		<!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/bxslider/4.2.15/jquery.bxslider.min.css" rel="stylesheet" /> -->
+		<link rel="icon" href="/image/favicon.png" sizes="32x32">
+		<!-- <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap&libraries=&v=weekly" async></script> -->
+		<!-- AIzaSyBqMduhf4_o8Zs3ntK_Lk1Vo80G_5ud8YI -->
+    <script type="text/javascript" src="/js/jquery-3.3.1.min.js"></script>
+		<script type="text/javascript" src="/js/jquery.bxslider.js"></script>
+    <script type="text/javascript" src="/js/jquery-ui-1.12.1.min.js"></script>
+		<script type="text/javascript" src="/js/jquery.ui.datepicker.ko.js"></script>
+		<script type="text/javascript" src="/js/jquery.form.js"></script>
+		<script type="text/javascript" src="/js/jquery.elc.js?ver=20261205003216"></script>
+		<script type="text/javascript" src="/js/jquery.elc.list.js?ver=20261205003216"></script>
+		<script type="text/javascript" src="/js/jquery.elc.dialog.js?ver=20261205003216"></script>
+		<script type="text/javascript" src="/js/jquery.elc.webpage.last.js?ver=20261205003216"></script>
+		<script type="text/javascript" src="/js/jquery.elc.tab.js"></script>
+		<script src="https://cdn.jsdelivr.net/npm/summernote@0.8.18/dist/summernote-lite.min.js"></script>
+		<script src="/js/jquery.elc.summernote.js"></script>	
+		<script src="/js/signature_pad.umd.js"></script>	
+		<script>
+			if(isMobile()) location.href='https://m.klata.or.kr/board/view?board_article_id=12601';
+						
+			var menuTimer = null;
+
+			$(document).ready(function() {
+								// 기본 위치(top)값
+				var floatPosition = parseInt($("#floatingBanner").css('top'))
+
+				// scroll 인식
+				$(window).scroll(function() {
+
+					// 현재 스크롤 위치
+					var currentTop = $(window).scrollTop();
+					var bannerTop = currentTop < 130 ? 150 + "px" : currentTop + "px";
+					console.log(currentTop + ":" + bannerTop);
+
+					//이동 애니메이션
+					$("#floatingBanner").stop().animate({
+						"top" : bannerTop
+					}, 500);
+				}).scroll();
+			});
+
+			$(document).on('mouseover', '#topMenu > li > a', function() {
+				clearTimeout(menuTimer);
+				$('#header > div:nth-child(2) > div').stop().slideDown();
+			});		
+			
+			$(document).mousemove(function(e) {
+				if($('#header > div:nth-child(2) > div').css('display') != 'none') {
+					//탑메뉴 영역
+					var o = $('#topMenu').offset();
+					var x1 = o.left;
+					var y1 = o.top;
+					var x2 = x1 + $('#topMenu').outerWidth();
+					var y2 = y1 + $('#topMenu').outerHeight();
+
+					//console.log("x:" + x1 + ":" + event.pageX + ":" + x2);
+					//console.log("y:" + y1 + ":" + event.pageY + ":" + y2);
+
+					var isFlag = false;
+					if(x1 <= event.pageX && event.pageX <= x2 && y1 <= event.pageY && event.pageY <= y2) isFlag = true;
+
+					//탑메뉴 영역
+					var o = $('#header > div:nth-child(2) > div').offset();
+					var x1 = o.left;
+					var y1 = o.top;
+					var x2 = x1 + $('#header > div:nth-child(2) > div').outerWidth();
+					var y2 = y1 + $('#header > div:nth-child(2) > div').outerHeight();
+
+					//console.log("x:" + x1 + ":" + event.pageX + ":" + x2);
+					//console.log("y:" + y1 + ":" + event.pageY + ":" + y2);
+
+					if(x1 <= event.pageX && event.pageX <= x2 && y1 <= event.pageY && event.pageY <= y2) isFlag = true;
+
+					if(!isFlag) $('#header > div:nth-child(2) > div').stop().slideUp();
+				}
+			});
+
+			// $(document).ready(function(){
+			// 	$('#leftMenu235 > div > a').click(function(){
+			// 		$('#leftMenu235 > div > div').hide();
+			// 		$(this).parent('div').children('div').siblings('div').show();
+					
+			// 	});
+			// });
+
+		</script>
+	</head>
+	<body>
+		<div id="wrap">
+			<div id="header">
+				<div>
+										<h4 style="display: none;">제 <b>23</b>회 한국실용글쓰기 정기시험 <b>D - <span class="dday_day">43</span></b></h4>
+										<ul>				
+										
+						<li><a href="/user/login_page?returnUrl=%2Fboard%2Fview%3Fboard_article_id%3D12601" target="dialog">로그인</a></li>
+						<li><a href="/user/agree?type=1" target="dialog">회원가입</a></li>
+											
+					</ul>
+				</div>
+				<div>
+					<a href="/">한국실용글쓰기검정</a>																
+					<ul id="topMenu">
+	<li id="topMenu129"><a href="/test/index" target="">시험안내</a></li>
+	<li id="topMenu48"><a href="/test/schedule" target="">응시가이드</a></li>
+	<li id="topMenu49"><a href="/testing_license_renewal/" target="">보수교육/모의고사</a></li>
+	<li id="topMenu50"><a href="/company/greeting" target="">협회안내</a></li>
+	<li id="topMenu51"><a href="/cs/notice" target="">고객센터</a></li>
+	<li id="topMenu235"><a href="/testing_accept/" target="">온라인시험센터</a></li>
+</ul>
+<div><div id="menu129" class="topMenu">
+	<h1>시험안내</h1>
+	<div id="menu134" class="subMenu" topMenu="129">
+		<a href="/test/index" target="">자격소개</a>
+	</div>
+	<div id="menu136" class="subMenu" topMenu="129">
+		<a href="/test/usage" target="">채택기관</a>
+	</div>
+	<div id="menu137" class="subMenu" topMenu="129">
+		<a href="/test/standard" target="">검정기준</a>
+	</div>
+	<div id="menu140" class="subMenu" topMenu="129">
+		<a href="/test/pass" target="">시험개요</a>
+	</div>
+	<div id="menu659" class="subMenu" topMenu="129">
+		<a href="/test/application" target="">자격활용</a>
+	</div>
+	<div id="menu188" class="subMenu" topMenu="129">
+		<a href="/test/pds" target="">시험대비자료실</a>
+	</div>
+</div>
+<div id="menu48" class="topMenu">
+	<h1>응시가이드</h1>
+	<div id="menu61" class="subMenu" topMenu="48">
+		<a href="/test/schedule" target="">시험일정안내</a>
+	</div>
+	<div id="menu62" class="subMenu" topMenu="48">
+		<a href="/test/guide" target="">접수안내</a>
+	</div>
+	<div id="menu63" class="subMenu" topMenu="48">
+		<a href="/test/area" target="">고사장안내</a>
+	</div>
+	<div id="menu358" class="subMenu" topMenu="48">
+		<a href="/test/process" target="">시험안내</a>
+	</div>
+	<div id="menu64" class="subMenu" topMenu="48">
+		<a href="/test/applicants" target="">합격자발표안내</a>
+	</div>
+	<div id="menu65" class="subMenu" topMenu="48">
+		<a href="/test/refund" target="">환불안내</a>
+	</div>
+	<div id="menu66" class="subMenu" topMenu="48">
+		<a href="/test/idcard" target="">신분증규정</a>
+	</div>
+	<div id="menu67" class="subMenu" topMenu="48">
+		<a href="/test/convenience" target="">장애인 편의 제공 내용</a>
+	</div>
+	<div id="menu81" class="subMenu" topMenu="48">
+		<a href="/test/price" target="">자격과 응시료</a>
+	</div>
+</div>
+<div id="menu49" class="topMenu">
+	<h1>보수교육/모의고사</h1>
+	<div id="menu68" class="subMenu" topMenu="49">
+		<a href="/testing_license_renewal/" target="">보수교육 안내 및 신청</a>
+	</div>
+	<div id="menu69" class="subMenu" topMenu="49">
+		<a href="/testing_license_renewal/list" target="">보수교육 신청내역</a>
+	</div>
+	<div id="menu657" class="subMenu" topMenu="49">
+		<a href="/testing_accept/moktest" target="">모의고사 안내 및 신청</a>
+	</div>
+	<div id="menu658" class="subMenu" topMenu="49">
+		<a href="/testing_accept/moktest_list" target="">모의고사 신청내역</a>
+	</div>
+</div>
+<div id="menu50" class="topMenu">
+	<h1>협회안내</h1>
+	<div id="menu70" class="subMenu" topMenu="50">
+		<a href="/company/greeting" target="">인사말</a>
+	</div>
+	<div id="menu71" class="subMenu" topMenu="50">
+		<a href="/company/intro" target="">협회소개</a>
+	</div>
+	<div id="menu74" class="subMenu" topMenu="50">
+		<a href="/company/ci" target="">CI/BI소개</a>
+	</div>
+	<div id="menu75" class="subMenu" topMenu="50">
+		<a href="/company/agent" target="">지역본부</a>
+	</div>
+	<div id="menu76" class="subMenu" topMenu="50">
+		<a href="/test/news" target="">협회소식</a>
+	</div>
+	<div id="menu80" class="subMenu" topMenu="50">
+		<a href="/company/map" target="">찾아오시는길</a>
+	</div>
+</div>
+<div id="menu51" class="topMenu">
+	<h1>고객센터</h1>
+	<div id="menu82" class="subMenu" topMenu="51">
+		<a href="/cs/notice" target="">공지사항</a>
+	</div>
+	<div id="menu83" class="subMenu" topMenu="51">
+		<a href="/cs/faq" target="">FAQ</a>
+	</div>
+	<div id="menu426" class="subMenu" topMenu="51">
+		<a href="/person_consulting/list" target="">일반민원</a>
+	</div>
+	<div id="menu86" class="subMenu" topMenu="51">
+		<a href="/testing_result_qna/list" target="">점수민원</a>
+	</div>
+</div>
+<div id="menu235" class="topMenu">
+	<h1>온라인시험센터</h1>
+	<div id="menu236" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">원서접수</a>
+		<div id="menu239" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/" target="">접수신청</a>
+		</div>
+		<div id="menu240" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/list" target="">접수내역</a>
+		</div>
+		<div id="menu481" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/confirm" target="">수험표출력</a>
+		</div>
+		<div id="menu634" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/mypage" target="">영수증출력</a>
+		</div>
+		<div id="menu243" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/picture" target="">사진관리</a>
+		</div>
+	</div>
+	<div id="menu237" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">성적조회</a>
+		<div id="menu351" class="detailMenu" topMenu="235" subMenu="237">
+			<a href="/testing_license/" target="">성적조회</a>
+		</div>
+	</div>
+	<div id="menu267" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">자격증발급</a>
+		<div id="menu544" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_issue/" target="">자격증 발급 신청</a>
+		</div>
+		<div id="menu273" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_issue/list" target="">자격증 발급 내역</a>
+		</div>
+		<div id="menu680" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license/expired" target="">만료 자격 정보 조회</a>
+		</div>
+		<div id="menu546" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_confirm/join" target="">자격증 진위 확인</a>
+		</div>
+		<div id="menu647" class="detailMenu blind" topMenu="235" subMenu="267">
+			<a href="/license/" target="">자격정보 제출동의</a>
+		</div>
+		<div id="menu648" class="detailMenu blind" topMenu="235" subMenu="267">
+			<a href="/license/list" target="">자격정보 제출 동의목록</a>
+		</div>
+	</div>
+	<div id="menu525" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">확인서</a>
+		<div id="menu527" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc/" target="">확인서 발급신청</a>
+		</div>
+		<div id="menu528" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc/list" target="">확인서 발급 내역</a>
+		</div>
+		<div id="menu529" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc_confirm/join" target="">확인서 진위확인</a>
+		</div>
+	</div>
+</div>
+</div>				</div>
+				<div id="banner_testing"><a href="/testing_accept/moktest" target="_self"><img src="/image/banner/html/testing.png?ver=4" alt="모의고사"/></a></div>
+			</div>
+			<div id="body">
+				<div id="body-left">
+					<div id="leftMenu129" class="topMenu">
+	<h1>시험안내</h1>
+	<div id="leftMenu134" class="subMenu" topMenu="129">
+		<a href="/test/index" target="">자격소개</a>
+	</div>
+	<div id="leftMenu136" class="subMenu" topMenu="129">
+		<a href="/test/usage" target="">채택기관</a>
+	</div>
+	<div id="leftMenu137" class="subMenu" topMenu="129">
+		<a href="/test/standard" target="">검정기준</a>
+	</div>
+	<div id="leftMenu140" class="subMenu" topMenu="129">
+		<a href="/test/pass" target="">시험개요</a>
+	</div>
+	<div id="leftMenu659" class="subMenu" topMenu="129">
+		<a href="/test/application" target="">자격활용</a>
+	</div>
+	<div id="leftMenu188" class="subMenu" topMenu="129">
+		<a href="/test/pds" target="">시험대비자료실</a>
+	</div>
+</div>
+<div id="leftMenu48" class="topMenu">
+	<h1>응시가이드</h1>
+	<div id="leftMenu61" class="subMenu" topMenu="48">
+		<a href="/test/schedule" target="">시험일정안내</a>
+	</div>
+	<div id="leftMenu62" class="subMenu" topMenu="48">
+		<a href="/test/guide" target="">접수안내</a>
+	</div>
+	<div id="leftMenu63" class="subMenu" topMenu="48">
+		<a href="/test/area" target="">고사장안내</a>
+	</div>
+	<div id="leftMenu358" class="subMenu" topMenu="48">
+		<a href="/test/process" target="">시험안내</a>
+	</div>
+	<div id="leftMenu64" class="subMenu" topMenu="48">
+		<a href="/test/applicants" target="">합격자발표안내</a>
+	</div>
+	<div id="leftMenu65" class="subMenu" topMenu="48">
+		<a href="/test/refund" target="">환불안내</a>
+	</div>
+	<div id="leftMenu66" class="subMenu" topMenu="48">
+		<a href="/test/idcard" target="">신분증규정</a>
+	</div>
+	<div id="leftMenu67" class="subMenu" topMenu="48">
+		<a href="/test/convenience" target="">장애인 편의 제공 내용</a>
+	</div>
+	<div id="leftMenu81" class="subMenu" topMenu="48">
+		<a href="/test/price" target="">자격과 응시료</a>
+	</div>
+</div>
+<div id="leftMenu49" class="topMenu">
+	<h1>보수교육/모의고사</h1>
+	<div id="leftMenu68" class="subMenu" topMenu="49">
+		<a href="/testing_license_renewal/" target="">보수교육 안내 및 신청</a>
+	</div>
+	<div id="leftMenu69" class="subMenu" topMenu="49">
+		<a href="/testing_license_renewal/list" target="">보수교육 신청내역</a>
+	</div>
+	<div id="leftMenu657" class="subMenu" topMenu="49">
+		<a href="/testing_accept/moktest" target="">모의고사 안내 및 신청</a>
+	</div>
+	<div id="leftMenu658" class="subMenu" topMenu="49">
+		<a href="/testing_accept/moktest_list" target="">모의고사 신청내역</a>
+	</div>
+</div>
+<div id="leftMenu50" class="topMenu">
+	<h1>협회안내</h1>
+	<div id="leftMenu70" class="subMenu" topMenu="50">
+		<a href="/company/greeting" target="">인사말</a>
+	</div>
+	<div id="leftMenu71" class="subMenu" topMenu="50">
+		<a href="/company/intro" target="">협회소개</a>
+	</div>
+	<div id="leftMenu74" class="subMenu" topMenu="50">
+		<a href="/company/ci" target="">CI/BI소개</a>
+	</div>
+	<div id="leftMenu75" class="subMenu" topMenu="50">
+		<a href="/company/agent" target="">지역본부</a>
+	</div>
+	<div id="leftMenu76" class="subMenu" topMenu="50">
+		<a href="/test/news" target="">협회소식</a>
+	</div>
+	<div id="leftMenu80" class="subMenu" topMenu="50">
+		<a href="/company/map" target="">찾아오시는길</a>
+	</div>
+</div>
+<div id="leftMenu51" class="topMenu">
+	<h1>고객센터</h1>
+	<div id="leftMenu82" class="subMenu" topMenu="51">
+		<a href="/cs/notice" target="">공지사항</a>
+	</div>
+	<div id="leftMenu83" class="subMenu" topMenu="51">
+		<a href="/cs/faq" target="">FAQ</a>
+	</div>
+	<div id="leftMenu426" class="subMenu" topMenu="51">
+		<a href="/person_consulting/list" target="">일반민원</a>
+	</div>
+	<div id="leftMenu86" class="subMenu" topMenu="51">
+		<a href="/testing_result_qna/list" target="">점수민원</a>
+	</div>
+</div>
+<div id="leftMenu235" class="topMenu">
+	<h1>온라인시험센터</h1>
+	<div id="leftMenu236" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">원서접수</a>
+		<div id="leftMenu239" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/" target="">접수신청</a>
+		</div>
+		<div id="leftMenu240" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/list" target="">접수내역</a>
+		</div>
+		<div id="leftMenu481" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/confirm" target="">수험표출력</a>
+		</div>
+		<div id="leftMenu634" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/mypage" target="">영수증출력</a>
+		</div>
+		<div id="leftMenu243" class="detailMenu" topMenu="235" subMenu="236">
+			<a href="/testing_accept/picture" target="">사진관리</a>
+		</div>
+	</div>
+	<div id="leftMenu237" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">성적조회</a>
+		<div id="leftMenu351" class="detailMenu" topMenu="235" subMenu="237">
+			<a href="/testing_license/" target="">성적조회</a>
+		</div>
+	</div>
+	<div id="leftMenu267" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">자격증발급</a>
+		<div id="leftMenu544" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_issue/" target="">자격증 발급 신청</a>
+		</div>
+		<div id="leftMenu273" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_issue/list" target="">자격증 발급 내역</a>
+		</div>
+		<div id="leftMenu680" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license/expired" target="">만료 자격 정보 조회</a>
+		</div>
+		<div id="leftMenu546" class="detailMenu" topMenu="235" subMenu="267">
+			<a href="/testing_license_confirm/join" target="">자격증 진위 확인</a>
+		</div>
+		<div id="leftMenu647" class="detailMenu blind" topMenu="235" subMenu="267">
+			<a href="/license/" target="">자격정보 제출동의</a>
+		</div>
+		<div id="leftMenu648" class="detailMenu blind" topMenu="235" subMenu="267">
+			<a href="/license/list" target="">자격정보 제출 동의목록</a>
+		</div>
+	</div>
+	<div id="leftMenu525" class="subMenu sub" topMenu="235">
+		<a href="" onclick="$(this).ELCDisplayDetailMenu();return false;">확인서</a>
+		<div id="leftMenu527" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc/" target="">확인서 발급신청</a>
+		</div>
+		<div id="leftMenu528" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc/list" target="">확인서 발급 내역</a>
+		</div>
+		<div id="leftMenu529" class="detailMenu" topMenu="235" subMenu="525">
+			<a href="/testing_accept_doc_confirm/join" target="">확인서 진위확인</a>
+		</div>
+	</div>
+</div>
+				</div>
+				<div id="body-content">
+<div id="board_view" class="board">
+	<style>
+	#board_view {min-width:800px; width: 1100px !important;}
+	#board_view > div.head {background:#0F4C81;text-align:center;padding:7px 10px 7px 10px;clear:both;overflow:hidden;display:flex;align-items:center;justify-content:end;}
+	#board_view > div.head > h1 {float:none;display:inline-block;color:#FFF;font-size:20px;line-height:30px;margin:0 auto !important;}
+	#board_view > div.head > span > a {background:url(//cdn.elcsoft.com/image/button/btn_close_white19x19.png) no-repeat center;font-size:0;width:20px;height:20px;display:block;}
+	#board_view .top {clear:both;overflow:hidden;text-align:right;padding:20px 10px 5px 10px;}
+	#board_view .top .name {float:left;display:inline-block;color:#888;font-size:9pt;}
+	#board_view .top .hit {display:inline-block;color:#888;font-size:9pt;}
+	#board_view .top .hit:before {content:'조회수';margin-right:5px;}
+	#board_view .top .vote {display:inline-block;color:#888;font-size:9pt;}
+	#board_view .top .vote:before {content:'추천수';margin-right:5px;}
+	#board_view .middle {clear:both;overflow:hidden;border:1px solid #ddd;padding:14px;margin:0 10px;}
+	#board_view .middle .comment {clear:both;overflow:auto;height:46vh;font-size:9pt;line-height:20px;}
+    #board_view .middle .comment * {line-height: 1.8;}
+	#board_view .bottom {clear:both;overflow:hidden;padding:5px 15px 15px 15px;}
+	#board_view .bottom .files {clear:both;overflow:hidden;}
+	#board_view .bottom .files li {clear:both;overflow:hidden;}
+	#board_view .bottom .files li .file_name {float:left;margin-right:10px;}
+	#board_view .bottom .files li .file_name a {color:#666;font-size:9pt;margin-right:10px;line-height:20px;}
+	#board_view .bottom .files li .file_size {float:left;color:#999;font-size:9pt;line-height:20px;padding-top:5px;}
+	#board_view .bottom .regDate {float:right;color:#888;font-size:9pt;}
+	#board_view > div.body > div.middle > div > p {line-height: 3;}
+	@media screen and (max-width:980px) {
+	#board_view {min-width:0; width:100% !important;}
+	#board_view > div.head {padding:13px 10px 7px 10px;}
+	#board_view > div.head > h1 {font-size:16px;}
+	}
+	</style>
+    <div class="head">
+    	<h1>제122회 한국실용글쓰기검정 성적 발표 일정 안내</h1>
+    </div>
+    <div class="body">
+    	<div class="top">
+    		<div class="name">관리자</div>
+    		<div class="hit">1,467</div>
+    		<div class="vote">0</div>
+    	</div>
+    	<div class="middle">
+	    	<div class="comment"><p>안녕하세요.</p><p>한국국어능력평가협회 입니다.</p><p>2026년 11월 21일(토) 시행된 '122회 한국실용글쓰기검정' 성적 발표 일정 안내 드립니다.</p><p><br></p><p>122회 한국실용글쓰기 검정 성적 발표일 : 2026년 12월 22일(화) 자정 이후 확인 가능</p><p>홈페이지 로그인 후, '온라인시험센터' - '성적조회' 메뉴에서 확인 가능합니다.</p><p><br></p><p>&lt;점수(채점) 문의사항&gt;</p><p>점수(채점) 민원은 성적 발표 후 3일간만 신청 가능합니다.</p><p>홈페이지 '고객센터' - '점수민원' 메뉴에 궁금하신 사항 올려주시면 확인 후 순차적으로 답변 드릴 예정입니다.</p><p><br></p><p>&lt;자격증 발급&gt;</p><p>자격증은 성적 발표 후 홈페이지 '온라인시험센터' - '자격증 발급신청' 메뉴에서 신청 가능하며,</p><p>신청하신 메일 주소로 전자자격증(PDF파일)이 발급 됩니다.</p><p><br></p><p>감사합니다.</p></div>
+    	</div>
+    	<div class="bottom">
+    		<ul class="files"></ul>    		<div class="regDate">2026-11-23 00:00:00</div>
+    	</div>
+    </div>
+    <div class="foot">
+    </div>
+</div>
+
+</div>
+<div id="floatingBanner">
+	<!--div><a href="https://dhncs.watchbook.tv" target="_blank"><img src="/image/banner/html/0.png?ver=1" alt="모의고사"/></a></div-->
+	<!--div>
+						<img src="/image/banner/html/2.png?ver=5" alt="" usemap="#cbtBanner"/>
+						<map name="cbtBanner">
+							<!-- <area shape="rect" coords="15,55,145,95" href="#" onclick="dialog('/board/view?board_article_id=12498');"> -->
+	<area shape="rect" coords="15,100,145,138" href="#"
+		onclick="dialog('/player/?title=CBT안내동영상&url=/cdn/klata/vod/sample.mp4');return false;">
+	<area shape="rect" coords="15,150,145,190" href="/cdn/klata/cbt/CBTDemo.zip" target="_blank">
+	</map>
+	</div-->
+	<!--div><a href="/board/view?board_article_id=125" target="dialog"><img src="/image/banner/html/6.png?ver=2"
+				alt="" /></a></div-->
+	<div><a href="/board/view?board_article_id=12481" target="dialog"><img src="/image/banner/html/1.png?ver=4"
+				alt="" /></a></div>
+	<!--div><a href="https://sobang.conects.com/lecture/staca/product_detail/view/372566" target="_blank"><img src="/image/banner/html/4.png?ver=2" alt=""/></a></div-->
+	<!--div><a href=" https://sobang.conects.com/customer/board/academy_notice/main?category_srl=17074244&bmode=view&document_srl=29281139" target="_blank"><img src="/image/banner/html/5.png?ver=2" alt=""/></a></div-->
+	<div><a href="https://sobangcampus.megagong.net/megagong.asp" target="_blank"><img src="/image/banner/html/mega.png?ver=1"
+				alt="" /></a></div>
+	<div><a href="https://www.instagram.com/klata_koreawriting/" target="_blank" rel="noreferrer"><img src="/image/banner/html/insta.png?ver=1" alt="공식 인스타그램 @klata_koreawriting" /></a></div>
+</div>
+</div>
+<div id="footer">
+	<div>
+		<ul>
+						<li><a href="/membership/agree">이용약관</a></li>
+			<li><a href="/membership/privacy">개인정보처리방침</a></li>
+			<!-- <li><a href="/cs/notice">고객센터</a></li> -->
+			<li><a href="/email/reject">이메일무단수집거부</a></li>
+			<li><a href="/company/intro">협회소개센터</a></li>
+			<li><a href="https://www.instagram.com/klata_koreawriting/" target="_blank" rel="noreferrer" title="인스타그램" style="display:block;"><svg width="26" height="26" viewBox="0 0 26 26" style="display:block;position:relative;top:-6px;" aria-label="인스타그램"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FDC468"/><stop offset=".35" stop-color="#F0583E"/><stop offset=".7" stop-color="#D6249F"/><stop offset="1" stop-color="#5B51D8"/></linearGradient></defs><rect width="26" height="26" rx="7" fill="url(#igg)"/><rect x="6" y="6" width="14" height="14" rx="4" fill="none" stroke="#FFF" stroke-width="1.8"/><circle cx="13" cy="13" r="3.3" fill="none" stroke="#FFF" stroke-width="1.8"/><circle cx="17.2" cy="8.8" r="1" fill="#FFF"/></svg></a></li>
+		</ul>
+	</div>
+	<div><img src="/image/nav/2.png" alt="국가공인 자격시험 한국실용글쓰기검정"><a href="http://www.rctpl.co.kr/" target="_blank"><img
+				src="/image/nav/banner3.png" alt=""></a></div>
+	<div>
+		<div><span>08510 서울특별시 금천구 벚꽃로 298, 1901호 (가산동, 대륭포스트타워6차)</span></div>
+		<div>
+			<label>대표자</label><span>박귀수</span>
+			<label>통신판매업신고번호</label><span>제2026-서울금천-2333호</span>
+		</div>
+		<div>
+			<label>시험안내</label><span>02-2064-0306</span>
+			<label>FAX</label><span>02-2064-0560</span>
+			<label>이메일</label><span>lee@klata.or.kr</span>
+		</div>
+		<div>Copyright 2008 ⓒ klata.or.kr All Rights Reserved.</div>
+	</div>
+</div>
+<div id="loading" isShow="1"><img src="//cdn.elcsoft.com/image/icon/loading.gif" alt=""> 처리중입니다. 잠시만 기다려주세요.</div>
+</div>
+</body>
+
+</html><div id="popup21" class="dialog popup" style="position:absolute;z-index:999999021;"><div class="head"><h1>한국실용글쓰기검정 운영 시간 변경 및 시스템 점검안내</h1><span><a href="" onclick="$('#popup21').hide();return false;">X</a></span></div><div class="body"><a href="/board/view?board_article_id=12591" target="dialog" onclick="$(this).parents('.dialog').hide();return false;"><img src="/cdn/klata/file/358876.png" style="width: 100%;max-width:600px;height:auto;display:block;margin:0 auto;"></a></div><div class="foot"><a href="" onclick="setCookie('popup21', '1', '86400');$('#popup21').hide();return false;" style="text-decoration:underline;">오늘 하루 열지 않음</a>&nbsp;&nbsp;<a href="" onclick="$('#popup21').hide();return false;" class="button">닫기</a></div></div><script>$("#popup21").show();setTimeout(function() { $("#popup21").ELCDialogResize(); }, 100);</script><!-- 1단계 : 0.04 --><!-- 2단계 : 0.01 --><!-- 3단계 : 0.01 --><!-- 4단계 : 0.04 --><!-- 5단계 : 0.01 -->

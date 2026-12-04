@@ -1,0 +1,55 @@
+{
+  "checked_at_kst": "2026-12-05T00:45:50+09:00",
+  "official_source": {
+    "publisher": "한국산업인력공단",
+    "notice_number": "2026-187",
+    "notice_date": "2026-11-20",
+    "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282727&BOARD_ID=Q001&gId=54&gSite=L&id=man00402",
+    "pdf_attachment_id": "2271841",
+    "raw_path": "raw/qnet_2027_water_manager_official_2026_187.pdf",
+    "sha256": "ff27afebcd6a1281a90b8e78b2d4544d15e487e3c76b174bc8086626f074d2ef",
+    "evidence": {
+      "official_row": "‘27. 5. 10.(월) 09:00～5. 14.(금) 18:006. 3.(목) 09:00～6. 4.(금) 18:00서울, 부산, 광주, 대전6. 12.(토)8. 18.(수) ",
+      "pdf_page": 2,
+      "eligible_from_rounds": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "one_special_exam_in_2027": true
+    }
+  },
+  "qualification_id": "NP:정수시설운영관리사",
+  "hidden_grade_record_id": "QN:S:9741",
+  "visible_parent_record_reason": "3급 개별 자격 레코드는 미운영 상태로 검색에서 숨김. 1·2급 일반 시험과 다른 3급 제한 특별시험을 현재 검색 가능한 공통 자격 레코드에 명시적으로 연결함.",
+  "qualification_not_abolished": "3급 자격은 양성과정 이수형으로 존속. 일반 검정형 1차는 폐지됐지만 기존 1차 합격자 대상 2차 특별시험은 2027년에 1회 시행.",
+  "eligibility_limit": "제37~40회 3급 1차 합격자 중 면제기간이 남은 사람만 응시",
+  "vacant_seat_registration": {
+    "start": "2027-06-03",
+    "end": "2027-06-04"
+  },
+  "events": [
+    {
+      "qualification_id": "NP:정수시설운영관리사",
+      "exam_title": "2027년 제42회 정수시설운영관리사3급 2차 특별시험 (제37~40회 3급 1차 합격자 중 면제기간이 남은 사람만 응시)",
+      "exam_kind": "기존 1차 합격자 한정 특별시험",
+      "round_label": "제42회 3급 2차 특별시험, 제37~40회 3급 1차 합격자 중 면제기간이 남은 사람만 응시",
+      "phase_raw": "2차 특별시험 (주관식)",
+      "registration_start": "2027-05-10",
+      "registration_end": "2027-05-14",
+      "exam_start": "2027-06-12",
+      "exam_location": "서울, 부산, 광주, 대전",
+      "result_date": "2027-08-18"
+    }
+  ],
+  "database_source_events_before_run": 0,
+  "database_writes_this_run": 1,
+  "imported_this_run": true,
+  "outcome": {
+    "events_before": 10512,
+    "events_after": 10513,
+    "replaced_source_events": 0,
+    "unrelated_events_unchanged": true
+  }
+}

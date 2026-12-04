@@ -1,0 +1,262 @@
+{
+  "checked_at_kst": "2026-12-04T22:44:26+09:00",
+  "purpose": "Batch 1: verify official future dates for GED and popular non-IT private qualifications",
+  "catalog_writes": 0,
+  "new_exam_events": 0,
+  "source_pages": {
+    "ged_incheon_notices": {
+      "url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+      "final_url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_incheon_notices.html",
+      "sha256": "2bc30098b84f2c4e212ad78eba69fffacb96e280c352ed92cf753c174092a687",
+      "bytes": 197104,
+      "http_status": 200
+    },
+    "ged_chungbuk_notices": {
+      "url": "https://news.cbe.go.kr/cbe/na/ntt/selectNttList.do?bbsId=1800&mi=11704",
+      "final_url": "https://news.cbe.go.kr/cbe/na/ntt/selectNttList.do?bbsId=1800&mi=11704",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_chungbuk_notices.html",
+      "sha256": "bed10c466216a58119ab67f92562402187bd59d5243cffac4831b447f8bfca1f",
+      "bytes": 115561,
+      "http_status": 200
+    },
+    "ged_incheon_2027_content_plan": {
+      "url": "https://www.ice.go.kr/iss/na/ntt/selectNttInfo.do?mi=12237&nttSn=3386088",
+      "final_url": "https://www.ice.go.kr/iss/na/ntt/selectNttInfo.do?mi=12237&nttSn=3386088",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_incheon_2027_content_plan.html",
+      "sha256": "c0cff52c9c3c65bd83407e90f5e70493d472eb1da31a5d7bbd7a5933909775c4",
+      "bytes": 115559,
+      "http_status": 200
+    },
+    "ged_chungbuk_2027_content_pdf": {
+      "url": "https://news.cbe.go.kr/upload/cbe/na/bbs_1800/2026/10/34FE0DB3-279B-D4AC-6B35-3450ED849BF3.pdf",
+      "final_url": "https://news.cbe.go.kr/upload/cbe/na/bbs_1800/2026/10/34FE0DB3-279B-D4AC-6B35-3450ED849BF3.pdf",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_chungbuk_2027_content_pdf.pdf",
+      "sha256": "d7d672dec7ef2cc65fe45957ac7fde8d3ebf33629641fa7ecbdf0339e41f833e",
+      "bytes": 103424,
+      "http_status": 200
+    },
+    "ged_incheon_guide": {
+      "url": "https://hbm.ice.go.kr/ice/cm/cntnts/cntntsView.do?cntntsId=909&mi=11661",
+      "final_url": "https://hbm.ice.go.kr/ice/cm/cntnts/cntntsView.do?cntntsId=909&mi=11661",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/ged_incheon_guide.html",
+      "sha256": "3e887f523617108451bb477862815054f03f2991802282db11356c83991d7335",
+      "bytes": 188854,
+      "http_status": 200
+    },
+    "kca_coffee_management_3": {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/kca_coffee_management_3.html",
+      "sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+      "bytes": 104454,
+      "http_status": 200
+    },
+    "kca_coffee_center_courses": {
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "final_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/kca_coffee_center_courses.html",
+      "sha256": "febb9a9bdaadf0dccd4b6a394db261e7bc028dbd973307d1ddc9e0518f11f7d3",
+      "bytes": 105307,
+      "http_status": 200
+    },
+    "miraepass_hospital_companion": {
+      "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/miraepass_hospital_companion.html",
+      "sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+      "bytes": 58081,
+      "http_status": 200
+    },
+    "miraepass_integrated_living": {
+      "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "final_url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/miraepass_integrated_living.html",
+      "sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+      "bytes": 59287,
+      "http_status": 200
+    },
+    "nile_current_courses": {
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "final_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/nile_current_courses.html",
+      "sha256": "348a553c33e86b3c3b9ebd417b24cf1a5a3821b438203a97267143c8146615a8",
+      "bytes": 1003791,
+      "http_status": 200
+    },
+    "korea_edu_current_courses": {
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "final_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/korea_edu_current_courses.html",
+      "sha256": "204467926fd6b809c4ef0fd3e1bef23bfce699bf4c25936c6b2154c051a2f831",
+      "bytes": 620051,
+      "http_status": 200
+    },
+    "hospital_coordinator_course": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/hospital_coordinator_course.html",
+      "sha256": "140dffbdc94a667196981d61c8ebbe619bda12c93b368d16d67623916f49cf59",
+      "bytes": 140618,
+      "http_status": 200
+    },
+    "coffee_council_course": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=390",
+      "final_url": "https://www.korea-edu.net/home/curriculum/info.php?item=390",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/coffee_council_course.html",
+      "sha256": "a5631dc942806383a5fcc5499a758281bac7fcb6ff239a19d00cd5115d12f7d1",
+      "bytes": 140042,
+      "http_status": 200
+    },
+    "piano_issuer_notices": {
+      "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "final_url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/piano_issuer_notices.html",
+      "sha256": "6cabc5228fd2e92ca3a30c0d60062cc41a2739a6bf7a88ec9bfcef65c8a167bd",
+      "bytes": 36613,
+      "http_status": 200
+    },
+    "nano_abacus_testinfo": {
+      "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "final_url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/nano_abacus_testinfo.html",
+      "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+      "bytes": 34812,
+      "http_status": 200
+    },
+    "parkgolf_issuer_notices": {
+      "url": "https://www.kpga7330.com/news-library/announcements",
+      "final_url": "https://www.kpga7330.com/news-library/announcements",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/parkgolf_issuer_notices.html",
+      "sha256": "acddcf58ef136f240a4e4fad30859e9ed1aa086520213ed142c82e0afad2729d",
+      "bytes": 30949,
+      "http_status": 200
+    },
+    "hanja114_exam_calendar": {
+      "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "final_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "raw_path": "raw/nonit_public_gap_batch1_20261204/hanja114_exam_calendar.html",
+      "sha256": "e3c3c1d525641145600c2caea8b4bd28a7ce4c6b55e44c089db263ac7d58990b",
+      "bytes": 26932,
+      "http_status": 200
+    }
+  },
+  "findings": [
+    {
+      "qualification_ids": [
+        "PUBLIC:ged-elementary",
+        "PUBLIC:ged-middle",
+        "PUBLIC:ged-high"
+      ],
+      "state": "2027_exam_day_not_found_on_checked_official_regional_notices",
+      "year": 2027,
+      "region": "인천광역시교육청, 충청북도교육청",
+      "source_keys": [
+        "ged_incheon_notices",
+        "ged_chungbuk_notices",
+        "ged_incheon_2027_content_plan",
+        "ged_chungbuk_2027_content_pdf",
+        "ged_incheon_guide"
+      ],
+      "evidence": "The 2027 notice is a content plan, not an administration schedule. Incheon Education Office says exact dates require a later education-office notice. No national date is inferred from 2026."
+    },
+    {
+      "qualification_ids": [
+        "PUBLIC:ged-elementary",
+        "PUBLIC:ged-middle",
+        "PUBLIC:ged-high"
+      ],
+      "state": "2028_exam_day_not_found_on_checked_official_regional_notices",
+      "year": 2028,
+      "region": "인천광역시교육청, 충청북도교육청",
+      "source_keys": [
+        "ged_incheon_notices",
+        "ged_chungbuk_notices"
+      ],
+      "evidence": "No 2028 exam-day announcement was located in these checked regional notice lists as of the snapshot. This is not proof that no other region has published one."
+    },
+    {
+      "qualification_ids": [
+        "P:2022-005386",
+        "P:2024-005509"
+      ],
+      "state": "issuer_self_paced_online_exam_no_common_exam_day",
+      "source_keys": [
+        "miraepass_hospital_companion",
+        "miraepass_integrated_living"
+      ],
+      "evidence": "The issuer lists continuous enrollment, a 60-day study period from enrollment, and an online exam for the exact registration numbers. A candidate's date is not a shared future event."
+    },
+    {
+      "qualification_ids": [
+        "P:2020-005716",
+        "P:2018-005392",
+        "P:2014-6226"
+      ],
+      "state": "issuer_center_course_assessment_no_common_exam_day_on_checked_pages",
+      "source_keys": [
+        "kca_coffee_management_3",
+        "kca_coffee_center_courses"
+      ],
+      "evidence": "The issuer describes course completion and an assessment in accredited education centers. The association's Barista 1/2 calendar is a different registered qualification and must not be copied."
+    },
+    {
+      "qualification_ids_source": "audit_nile_24_highannual_20261125.json",
+      "state": "exact_registration_and_future_exam_dates_not_located_in_checked_public_catalog",
+      "source_keys": [
+        "nile_current_courses"
+      ],
+      "evidence": "The current course catalog is a training enrollment page, not an issuer-wide fixed exam timetable. The 24 exact IDs in the previous audit remain unresolved."
+    },
+    {
+      "qualification_ids_source": "audit_hospitalcoordinator_10_highannual_20261125.json",
+      "state": "provider_online_exam_without_common_calendar_on_checked_pages",
+      "source_keys": [
+        "korea_edu_current_courses",
+        "hospital_coordinator_course"
+      ],
+      "evidence": "A course provider advertises individual online tests. Provider course availability is not an issuer-wide examination date; some exact registrations are not found on this provider."
+    },
+    {
+      "qualification_ids_source": "audit_coffee_council_three_highannual_20261125.json",
+      "state": "provider_online_exam_without_common_calendar_on_checked_pages",
+      "source_keys": [
+        "coffee_council_course",
+        "korea_edu_current_courses"
+      ],
+      "evidence": "The checked provider's online course does not provide a fixed exam date for the exact coffee-council registration."
+    },
+    {
+      "qualification_ids": [
+        "P:2013-1581",
+        "P:2018-004718"
+      ],
+      "state": "future_issuer_date_not_machine_visible_on_checked_pages",
+      "source_keys": [
+        "piano_issuer_notices",
+        "parkgolf_issuer_notices"
+      ],
+      "evidence": "The music notice listing has no 2027/2028 day. The park-golf listing initially renders only a loading placeholder, so absence cannot be claimed; separate official post searches did not locate a future date. Do not extrapolate 2026 rounds."
+    },
+    {
+      "qualification_ids": [
+        "P:2008-0118"
+      ],
+      "state": "2027_2028_not_on_checked_issuer_exam_calendar",
+      "source_keys": [
+        "hanja114_exam_calendar"
+      ],
+      "evidence": "The official calendar's listed rounds end in 2026; it shows no confirmed 2027/2028 exam day in this snapshot."
+    },
+    {
+      "qualification_ids": [
+        "P:2018-001151"
+      ],
+      "state": "issuer_identity_unresolved_do_not_assign_dates",
+      "source_keys": [
+        "nano_abacus_testinfo"
+      ],
+      "evidence": "The linked nanoedu page is branded (주)나노암산, whereas the PQI registration names 사단법인한국나노주산암산교육협회. The page cannot safely establish a date for this registration."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "as_of_kst": "2026-12-04",
+  "scope": "High-annual-acquisition PQI private qualifications without a stored future date; exact official issuer dates only. This audit did not modify the catalog.",
+  "new_importable_events": 0,
+  "checked": [
+    {
+      "qualification_id": "P:2008-0118",
+      "qualification_name": "한자실력급수",
+      "reported_acquisitions_2025": 47264,
+      "official_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "raw_path": "raw/private_priority_hanja114_20261204.html",
+      "sha256": "e8807eeb5bc81718040cc3661a0ec003277d0cb6719c7ab29bc2749da8c21236",
+      "finding": "Latest published round is 126 on 2026-11-21; no 2027 round or future exam date appears on the issuer schedule as of this check."
+    },
+    {
+      "qualification_id": "P:2008-0221",
+      "qualification_name": "상공회의소한자",
+      "reported_acquisitions_2025": 5207,
+      "official_url": "https://license.korcham.net/customer/noticeview.do?num=268906&pg=1",
+      "raw_path": "raw/private_priority_korcham_2027_notice_20261204.html",
+      "sha256": "bf47d307fb15a0bca7871c5f950c0ee19b94ef28bd2d71ca566b35944c8eea41",
+      "official_image_url": "https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg",
+      "image_raw_path": "raw/korcham_2027_annual_schedule_notice_20261204.jpg",
+      "image_sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469",
+      "finding": "The 2027 annual schedule lists this qualification as an on-demand test; opening depends on each test center. It gives no center-specific exact date."
+    },
+    {
+      "qualification_id": "P:2008-0218",
+      "qualification_name": "무역영어",
+      "reported_acquisitions_2025": 3678,
+      "official_url": "https://license.korcham.net/customer/noticeview.do?num=268906&pg=1",
+      "image_sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469",
+      "finding": "The annual notice says Sundays in May, August and November 2027, but does not specify an individual opened test date or center. No date was inferred from the month and weekday rule."
+    },
+    {
+      "qualification_id": "P:2020-005716",
+      "qualification_name": "커피관리바리스타",
+      "reported_acquisitions_2025": 15176,
+      "official_url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+      "finding": "Issuer describes testing through accredited education institutions. Its separately published Barista 1st/2nd-grade calendars do not apply to this PQI registration."
+    },
+    {
+      "qualification_id": "P:2008-0280",
+      "qualification_name": "한자어능력",
+      "reported_acquisitions_2025": 2986,
+      "official_url": "https://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "finding": "Official year table still ends at the fourth 2026 test on 2026-11-21; no 2027 date published on the schedule page."
+    },
+    {
+      "qualification_id": "P:2008-0212",
+      "qualification_name": "네트워크관리사",
+      "official_url": "https://exam.icqa.or.kr/cn/page/network",
+      "finding": "Official schedule currently ends with the 2026-12-06 grade-2 practical test, already stored; no 2027 test published on this page."
+    },
+    {
+      "qualification_id": "P:2008-0013",
+      "qualification_name": "국제무역사",
+      "reported_acquisitions_2025": 3144,
+      "official_url": "https://newtradecampus.kita.net/page/user_certificate_exam1",
+      "finding": "Issuer exam page still shows the 67th test on 2026-11-28; no subsequent dated exam published."
+    }
+  ],
+  "existing_schedule_reconciled": {
+    "issuer": "한국금융연수원",
+    "notice_url": "https://www.kbi.or.kr/platformWeb/Customer.do?cmd=openPage&pageName=customerNoticeView&seq=82379",
+    "existing_audit": "audit_kbi_2027_20261201.json",
+    "audited_2027_events": 33,
+    "missing_from_catalog_by_qualification_and_exam_date": 0
+  }
+}

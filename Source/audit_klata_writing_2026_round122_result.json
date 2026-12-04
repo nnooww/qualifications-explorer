@@ -1,0 +1,43 @@
+{
+  "checked_at_kst": "2026-12-05T00:36:45+09:00",
+  "qualification_id": "P:2008-0123",
+  "registration_number": "2008-0123",
+  "managing_body": "(사)한국국어능력평가협회",
+  "pqi_2024_acquisitions": 19782,
+  "official_sources": {
+    "result": {
+      "url": "https://www.klata.or.kr/board/view?board_article_id=12601",
+      "raw": "raw/klata_writing_2026_round122_result_20261205.html",
+      "sha256": "d95c8e580fcb2f9087aab93ff22c38565e40740c8f4298514dd50242a0842813"
+    },
+    "exam": {
+      "url": "https://www.klata.or.kr/board/view?board_article_id=12594",
+      "raw": "raw/klata_writing_2026_round122_exam_20261205.html",
+      "sha256": "6394eb206a220b551d39c6cab41abf486950c0621e78096703fb069bd324a327"
+    },
+    "pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=224",
+      "raw": "raw/pqi_klata_writing_20261205.html",
+      "sha256": "5d2bd9041f4a540c6f1851b92833f9ffabd2dcf0eb296bdeb92aeb5c7f3a6a73"
+    }
+  },
+  "events": [
+    {
+      "id": "klata-writing-2026-round122-result:122",
+      "phase": "written",
+      "registration_start": "2026-10-19",
+      "registration_end": "2026-11-09",
+      "exam_start": "2026-11-21",
+      "exam_end": "2026-11-21",
+      "result_date": "2026-12-22",
+      "source_record_url": "https://www.klata.or.kr/board/view?board_article_id=12601"
+    }
+  ],
+  "existing_2027_rounds_not_modified": "제123회~제129회",
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10510,
+    "events_after": 10511,
+    "replaced_source_events": 0
+  }
+}

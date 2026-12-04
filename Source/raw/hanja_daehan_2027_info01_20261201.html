@@ -1,0 +1,1056 @@
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<title>:::::대한검정회:::::</title>
+<script language="javascript" src="/ActiveX_path.js"></script> 
+<script language="JavaScript" SRC="/script/cookie.js"></script>
+<script language="JavaScript" SRC="/script/string.js"></script>
+<script language="JavaScript" SRC="/script/document.js"></script>
+<script language="JavaScript" SRC="/script/window.js"></script>
+<META NAME="Description" CONTENT="대한민국 한자급수 자격 검정회,www.hanja.ne.kr">
+<META NAME="Keyword" CONTENT="대한민국,한자급수,자격,검정회">
+<Meta name="Author" content=""> 
+<Meta name="Email" content="">
+
+<link href="input.css" rel="stylesheet" type="text/css">
+<link href="../input.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body>
+<!-- 페이지 시작 -->
+<div id="wrap">
+
+	<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+<link href="/input.css" rel="stylesheet" type="text/css" />
+
+
+<script>
+<!-- ####### 엘리베이터베너 시작 ####### -->
+
+self.onError=null;
+currentX = currentY = 0; 
+whichIt = null; 
+lastScrollX = 0; lastScrollY = 0;
+NS = (document.layers) ? 1 : 0;
+IE = (document.all) ? 1: 0;
+
+function heartBeat(elid,twidth) {
+	var diffY;
+	var diffX;
+	
+	elidobj = document.getElementById(elid);
+	
+	// 만일 twidth 이 0 이 아니면 중앙 정렬을 해준다.
+	if(twidth) {
+		docWidth = document.body.clientWidth; // Update document width
+		xpos = (docWidth / 2) + (twidth/2); // 중앙정렬일경우. " + twidth 은 테이블 크기 / 2 "
+		elidobj.style.pixelLeft = xpos;
+	}
+	
+	if(IE) { 
+		diffY = document.body.scrollTop; 
+		diffX = 0; 
+	}
+	if(NS) { diffY = self.pageYOffset; diffX = self.pageXOffset; }
+	if(diffY != lastScrollY) {
+		percent = .1 * (diffY - lastScrollY);
+		if(percent > 0) percent = Math.ceil(percent);
+		else percent = Math.floor(percent);
+		if(IE) elidobj.style.pixelTop += percent;
+		if(NS) elidobj.top += percent; 
+		lastScrollY = lastScrollY + percent;
+	}
+	if(diffX != lastScrollX) {
+		percent = .1 * (diffX - lastScrollX);
+		if(percent > 0) percent = Math.ceil(percent);
+		else percent = Math.floor(percent);
+		if(IE) elidobj.style.pixelLeft += percent;
+		if(NS) elidobj.top += percent;
+		lastScrollY = lastScrollY + percent;
+	} 
+} 
+
+function elbanner(elid,twidth) {
+	window.setInterval("heartBeat('"+elid+"',"+twidth+")",1);
+}
+
+
+// if(NS || IE) action = window.setInterval("heartBeat()",1);	// 스크롤베너시작
+
+<!-- ####### 엘리베이터베너 끝 ####### -->
+</script>
+<link href="/css/nanumsquare.css" rel="stylesheet" type="text/css" /> <!-- 폰트 -->
+<link href="/css/common.css" rel="stylesheet" type="text/css" />
+<link href="/css/main.css" rel="stylesheet" type="text/css" />
+<link href="/css/sub.css" rel="stylesheet" type="text/css" />
+<link href="/css/contents.css?v=2" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" type="text/css" href="/css/ddsmoothmenu.css" />
+<script type="text/javascript" src="/js/jquery-1.10.2.min.js"></script>
+<script type="text/javascript" src="/js/ddsmoothmenu.js"></script> <!-- 메뉴관련-->
+<script type="text/javascript">
+ddsmoothmenu.init({
+	mainmenuid: "smoothmenu1", // 메뉴의 div 아이디값
+	orientation: 'h', // h : 세로형 v :가로형
+	classname: 'ddsmoothmenu', // 메뉴의 div 클래스값
+	//customtheme: ["#1c5a80", "#18374a"], // 다양한 색을 적용하고 싶을때 색값을 지정하세요
+	contentsource: "markup" //"markup" or ["container_id", "path_to_menu_file"]
+})
+</script>
+
+
+<script type="text/javascript">
+    var url_str = '/info/info01.asp?';
+    var subnum = '';
+    
+    $(function(){
+        
+        var i = 0;
+        $('.sub-menu ul li a').each(function(){
+            i++;
+            i_str = i - '';
+            
+            if(i_str == subnum)
+            {
+                $(this).addClass("active");
+            }
+            else if(url_str.indexOf($(this).attr("href")) != -1)
+            {
+                $(this).addClass("active");
+            }
+        });
+        
+        $(document).bind("contextmenu", function(e) {
+            //return false;
+        });
+        $(document).bind("selectstart", function(e) {
+            //return false;
+        });
+        $(document).bind("dragstart", function(e) {
+            //return false;
+        });
+    });
+</script>
+
+
+<div id="header-wrap">    
+        <!-- .header-top -->
+        <div class="header-top">
+        	<ul>
+            	<li><a href="http://hanja.net/" target="_blank"><img src="/images_2017/top_logo_1.png" alt="한자교육연구회" /></a></li>
+                <li><img src="/images_2017/top_logo_2.png" alt="대한검정회" /></li>
+                <li><a href="http://seodang.net/" target="_blank"><img src="/images_2017/top_logo_3.png" alt="중앙연수원" /></a></li>
+            </ul>                  
+        </div>
+        <!-- //.header-top -->
+        
+        <!-- #header -->
+        <div class="header">
+        	<div class="gnb-wrap">
+                <h1 class="logo"><a href="/index.asp"><img src="/images_2017/logo.png" alt="대한검정회" /></a></h1>
+                <div class="gnb">
+                    <ul>
+                        <li>
+						
+							<a href="/mypaper/mypaper01.asp" class="a1">현장시험 접수내역 확인</a>
+						</li>
+						
+						</li>
+                        <li><a href="/apply/apply03_1.asp">전국지부</a></li>
+                        <li><a href="/refund/refund01.asp">환불규정</a></li>
+                        <li><a href="/license/license01.asp">증명서안내</a></li>
+                        <li><a href="/bosu/bosu01.asp">보수교육</a></li>
+                        <li><a href="/jupsu/jupsu07.asp">기출문제</a></li>
+                    </ul>
+                </div>
+            </div>        		
+            <!-- .util -->
+            <div class="util clearfix">
+                <!-- 메인메뉴 -->
+                <div class="nav" >
+                    <h2 class="hidden">주메뉴</h2>
+                    <div id="smoothmenu1" >
+                        <ul class="navigation" id="navigation">
+                            <li class="dep_01"><a href="/kta/kta01.asp" >기관 안내</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/kta/kta01.asp">설립목적</a></li>
+									                  <li><a href="/kta/kta02.asp">인사말</a></li>
+									                  <li><a href="/kta/kta07.asp">캐릭터 소개</a></li>
+									                  <!--<li><a href="/kta/kta_movie.asp">동영상소개</a></li>-->
+									                  <li><a href="/kta/kta_news.asp">최신동정 및 보도자료</a></li>
+									                  <li><a href="/kta/kta03.asp">주요업무</a></li>
+									                  <li><a href="/kta/kta04.asp">주요기관소개</a></li>
+									                  <li><a href="/kta/kta06.asp">오시는길</a></li>
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/info/info01.asp">시험 안내</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/info/info01_1.asp" >종목별 국가공인증서</a></li>
+                                    <li><a href="/info/info01.asp" >한자급수자격검정(현장)</a></li>
+                                    <li><a href="/info/info01_online.asp" style="line-height:1">한자급수자격검정(자기주도형온라인)</a></li>
+                                    <li><a href="/info/info04.asp" >한자·한문전문지도사(현장)</a></li>
+                                    <li><a href="/kyung/kyung01.asp" >전국한문실력경시대회</a></li>
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/apply/apply_main.asp">원서 접수</a>
+                                <ul class="dep_02">                               
+                                    <!--<li><a href="/apply/apply01.asp?select_sihum=happ" >한자급수자격검정(현장)</a></li>-->
+                                    <!--li><a href="/apply/apply05_apply.asp" >구몬회원 한자급수자격검정</a></li-->
+                                    <!--<li><a href="/apply/apply_main.asp" >구몬회원 한자급수자격검정(현장)</a></li>-->
+                                    <li><a href="/apply/apply_main.asp" >한자급수자격검정(현장)</a></li>
+			<li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" style="line-height:1">한자급수자격검정(자기주도형온라인)</a></li>
+                                    <li><a href="/apply/apply01.asp?select_sihum=hpro" >한자·한문전문지도사(현장)</a></li>
+                                    <li><a href="/apply/apply01.asp?select_sihum=hgreat" >전국한문실력경시대회</a></li>
+                                    <li><a href="/info/info01.asp" >시험안내</a></li>
+                                    <li><a href="/area/area01.asp" >고사장안내</a></li>
+                                    <!--<li><a href="/apply/apply06.asp" >자격증 교부안내</a></li>-->
+                                    <!--<li><a href="/apply/jupsu07.asp" >기출문제</a></li>-->
+                                    <li><a href="/apply/apply03_2.asp" >기관단체검정접수안내</a></li>
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/mypaper/mypaper01.asp">수험표 관리 및 출력</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/mypaper/mypaper01.asp" >현장시험 접수내역 확인</a></li>
+                                    <li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" >자기주도형 온라인시험 접수내역 확인</a></li>
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/jupsu/jupsu08.asp">응시자 필독사항</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/jupsu/jupsu08.asp" >현장시험 유의사항</a></li>
+                                    <li><a href="/jupsu/jupsu08_on.asp" >자기주도형온라인시험 유의사항</a></li>
+                                    <li><a href="/jupsu/jupsu03.asp" >공지사항</a></li>
+                                    <!--<li><a href="/jupsu/jupsu02_01.asp" >현장시험 OMR 답안지<br>유형과 작성요령</a></li>-->
+                                    <!--<li><a href="/jupsu/jupsu05.asp" >현장시험 Q&amp;A</a></li>-->
+                                    <!--<li><a href="/jupsu/jupsu09.asp" >현장시험 주관식 답안지<br>작성시 유의사항</a></li>-->
+			<!--<li><a href="/jupsu/jupsu_preparation.asp" >자기주도형온라인시험 <br> 시험안내(동영상)</a></li>-->
+                                    <!--<li><a href="/jupsu/jupsu_preparation2.asp" >자기주도형온라인시험 <br> 시험안내</a></li>-->
+			 <!--<li><a href="/jupsu/jupsu_preparation0.asp" >자기주도형온라인시험 <br>스마트폰(zoom)안내</a></li>-->
+                                    <!--<li><a href="/jupsu/jupsu05_online.asp" >자기주도형온라인시험 <br>Q&amp;A</a></li>-->
+			 <!--  <li><a href="/jupsu/jupsu04.asp" >묻고답하기</a></li>-->
+				                            
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/announce/announce01.asp?select_sihum1=happ">합격자 발표</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/announce/announce01.asp?select_sihum1=happ" >한자급수자격검정(현장)</a></li>
+                                    <li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" >한자급수자격검정(자기주도형온라인)</a>
+                                    <li><a href="/announce/announce01.asp?select_sihum1=hpro" >한자·한문전문지도사(현장)</a></li> 
+                                    <!--<li><a href="/announce/announce01_online.asp?select_sihum1=happgG_online" >자기주도형 온라인 시험 발표</a></li>-->                                                 
+                                    <li><a href="/announce/announce01.asp?select_sihum2=hgreat" >전국한문실력경시대회</a></li>                                   
+                                    <!--<li><a href="/announce/jupsu07.asp" >답안발표/기출문제</a></li>-->
+                                    <li><a href="/bosu/a_bosu01.asp" >보수교육</a></li>
+                                </ul>
+                            </li>
+                            <li class="dep_01"><a href="/jupsu/jupsu07_03.asp">자료실</a>
+                                <ul class="dep_02">                               
+                                    <li><a href="/jupsu/jupsu07_03.asp" >각종문서양식</a></li>
+                                    <li><a href="/jupsu/jupsu07_02_1.asp" >답안지양식</a></li>
+                                    <li><a href="/jupsu/jupsu07.asp" >기출문제</a></li>
+                                    <li><a href="/jupsu/jupsu07_01.asp" >등급별 선정한자</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>    
+                </div>
+                <!-- //메인메뉴 -->
+            </div>
+            <!--// .util --> 
+            <script>
+            $(function(){                            
+                $('.close-btn').click(function(){
+                    $('.all-menu-wrap').fadeOut("fast");						
+                });			
+                $('.sitemap-open-btn').click(function(){
+                    $('.all-menu-wrap').show();					
+                    return false;
+                });					
+            });
+			</script>
+            <!-- 전체메뉴 -->
+            <div class="sitemap-open-btn"><a href=""><span>전체메뉴</span></a></div>
+            <div class="all-menu-wrap" style="display:none;">
+            	<div class="all-menu">                	
+                    <div class="sitemap-wrap">
+                        <div class="close-btn"><img src="/images_2017/close_allmenu.png" alt="사이트맵 닫기"/></div>
+                        <div class="sitemap">
+                            <h2 class="hidden">전체메뉴</h2>
+                            <div class="menu menu_01">
+                                <h3>기관 안내</h3>
+                                <ul class="depth_02">                               
+									                  <li><a href="/kta/kta01.asp"  class="active">설립목적</a></li>
+									                  <li><a href="/kta/kta02.asp">인사말</a></li>
+									                  <li><a href="/kta/kta07.asp">캐릭터 소개</a></li>
+									                  <li><a href="/kta/kta_movie.asp">동영상소개</a></li>
+									                  <li><a href="/kta/kta_news.asp">최신동정 및 보도자료</a></li>
+									                  <li><a href="/kta/kta03.asp">주요업무</a></li>
+									                  <li><a href="/kta/kta04.asp">주요기관소개</a></li>
+									                  <li><a href="/kta/kta06.asp">오시는길</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_02">
+                                <h3>시험 안내</h3>
+                                <ul class="depth_02">                               
+			<li><a href="/info/info01_1.asp" >종목별 국가공인증서</a></li>
+			 <li><a href="/info/info01.asp" >한자급수자격검정(현장)</a></li>
+			<li><a href="/info/info01_online.asp" style="line-height:1">한자급수자격검정(자기주도형온라인)</a></li>
+                                    <li><a href="/info/info04.asp" >한자·한문전문지도사</a></li>
+                                    <li><a href="/kyung/kyung01.asp" >전국한문실력경시대회</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_3">
+                                <h3><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4">원서 접수</a></h3>
+                                <ul class="depth_02">                               
+			 
+                                    <!--<li><a href="/apply/apply05_apply.asp" >구몬회원 한자급수자격검정(현장)</a></li>-->
+                                     <li><a href="/apply/apply05_apply.asp" >한자급수자격검정(현장)</a></li>
+			<li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" style="line-height:1">한자급수자격검정(자기주도형온라인)</a></li>
+                                    <li><a href="/apply/apply01.asp?select_sihum=hpro" >한자·한문전문지도사(현장)</a></li>
+                                    <li><a href="/apply/apply01.asp?select_sihum=hgreat" >전국한문실력경시대회</a></li>
+                                    <li><a href="/info/info01.asp" >시험안내</a></li>
+                                    <li><a href="/area/area01.asp" >고사장안내</a></li>
+                                    <!--<li><a href="/apply/apply06.asp" >자격증 교부안내</a></li>-->
+                                    <!--<li><a href="/apply/jupsu07.asp" >기출문제</a></li>-->
+                                    <li><a href="/apply/apply03_2.asp" >기관단체검정접수안내</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_04">
+                                <h3>수험표 관리 및 출력</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/mypaper/mypaper01.asp" >현장시험 접수내역 확인</a></li>
+                                    <li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" >자기주도형 온라인시험 접수내역 확인</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_5">
+                                <h3>응시자 필독사항</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/jupsu/jupsu08.asp" >현장시험 유의사항</a></li>
+                                    <li><a href="/jupsu/jupsu08_on.asp" >자기주도형온라인시험 유의사항</a></li>
+                                    <li><a href="/jupsu/jupsu03.asp" >공지사항</a></li>
+                                </ul>
+                           </div>                                                      
+                           <div class="menu menu_06">
+                                <h3>자료실</h3>
+                                <ul class="depth_02">                               
+									                  <li><a href="/jupsu/jupsu07_03.asp" >각종문서양식</a></li>
+                                    <li><a href="/jupsu/jupsu07_02_1.asp" >답안지양식</a></li>
+                                    <li><a href="/jupsu/jupsu07.asp" >기출문제</a></li>
+                                    <li><a href="/jupsu/jupsu07_01.asp" >등급별 선정한자</a></li>
+                                </ul>
+                           </div>                           
+                           <div class="menu menu_7">
+                                <h3>전국지부</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/apply/apply03_1.asp" >전국지부 안내</a></li>
+								                    <li><a href="http://www.seodang.net/sub/sub6_1.asp" target="_blank" >전국 연수원 안내</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_08">
+                                <h3>환불 규정</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/refund/refund01.asp" >환불 규정</a></li>
+								                    <li><a href="/refund/refund02.asp" >환불 방법/신청서 양식</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_09">
+                                <h3>증명서 발급</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/license/license01.asp" >증명서발급 안내/수수료</a></li>
+								                    <!--li><a href="javascript:alert('온라인 시험이 진행중인 관계로 신청이 불가하오니 양해 부탁드립니다.\n27일 00시부터 가능합니다.');" >자격증/취득확인서 신청</a></li-->
+								                    <li><a href="/license/license04.asp" >자격증/취득확인서 신청</a></li>
+                                    <!--<li><a href="/license/license05.asp" >성적확인서 신청(A4)</a></li>-->
+                                    <li><a href="/license/license02.asp" >신청확인 및 출력하기</a></li>
+                                    <li><a href="/license/license03.asp" >문서진위 확인</a></li>
+								                    <li><a href="/license/license06.asp" >자격증활용사례</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_10">
+                                <h3>보수 교육</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/bosu/bosu01.asp" >보수교육안내 및 신청</a></li>
+                                    <li><a href="/bosu/bosu02.asp" >보수교육 로그인</a></li>
+                                    <li><a href="/bosu/bosu03.asp" >모의실력 테스트</a></li>
+                                </ul>
+                           </div>
+                           <div class="menu menu_11">
+                                <h3>기출 문제</h3>
+                                <ul class="depth_02">                               
+                                    <li><a href="/jupsu/jupsu07.asp" >기출문제</a></li>
+                                    <!--<li><a href="/jupsu/info01.asp" >등급별검정과목 출제형식</a></li>-->
+                                    <!--<li><a href="/jupsu/jupsu07_01_.asp" >등급별 선정한자</a></li>-->
+                                    <!--<li><a href="/bosu/jupsu_bosu03.asp" >모의실력테스트</a></li>-->
+                                </ul>
+                           </div>
+                           <div class="menu menu_12">
+                                <h3>합격자 발표</h3>
+                                <ul class="depth_02">                               
+			  <li><a href="/announce/announce01.asp?select_sihum1=happ" >한자급수자격검정(현장)</a></li>
+			 <li><a href="https://receipt.modnexam.com/mgate.asp?mgnum=4" >한자급수자격검정(자기주도형온라인)</a></li>
+                                    <li><a href="/announce/announce01.asp?select_sihum1=hpro" >한자·한문전문지도사(현장)</a></li>    
+                                    <li><a href="/announce/announce01.asp?select_sihum2=hgreat" >전국한문실력경시대회</a></li>                                   
+                                    <!--<li><a href="/announce/jupsu07.asp" >답안발표/기출문제</a></li>-->
+                                    <li><a href="/bosu/a_bosu01.asp" >보수교육</a></li>
+                                </ul>
+                           </div>
+						            <!--  <div class="menu menu_13">
+                                <h3>감독위원채용</h3>
+                               <ul class="depth_02">                               
+			 <li><a href="/supervision/supervision01.asp" >채용공고</a></li>
+                                    <li><a href="/supervision/supervision02.asp" >감독위원 지원</a></li>
+                                </ul>
+                           </div>-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- //전체메뉴 -->           
+        </div>
+        <!--// #header -->      
+    </div>
+    
+    <!-- #contaitner -->
+    <div id="sub-container">
+    	<div class="sub-container-in">
+
+           	<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+
+			<div class="sub-left">
+				<div class="snb">
+                	<h2 class="menu-02"><img src="/images_2017/sub/menu_02.png" />시험안내</h2> 
+                    <div class="sub-menu">
+                    	<ul>                        
+							<li><a href="/info/info01_1.asp" >종목별 국가공인증서</a></li>
+                            <li><a href="/info/info01.asp" >한자급수자격검정(현장)</a></li>
+                            <li><a href= "/info/info01_online.asp" "javascript:void(0);" class="toggle-submenu" style="line-height:1;">한자급수자격검정<br>(자기주도형온라인)</a>
+								<ul class="snb3nd" style="display: none;">
+									<!--<li><a href="/info/info01_online.asp#tab01" >시행일정</a></li>
+									<li><a href="/info/info01_online_2.asp#tab02" >시험시간</a></li>
+                                                                                                            <li><a href="/info/info01_online_7.asp#tab07" >준비물</a></li>
+									<li><a href="/info/info01_online_3.asp#tab03" >참가회비</a></li>
+									<li><a href="/info/info01_online_4.asp#tab04" >검정과목 및 출제형식</a></li>
+									<li><a href="/info/info01_online_5.asp#tab05" >합격기준</a></li>
+									<li><a href="/info/info01_online_6.asp#tab06" >자격증 안내</a></li>-->
+								</ul>
+							</li>
+                            <li><a href="/info/info04.asp" >한자·한문전문지도사(현장)</a></li>
+                            <li><a href="/kyung/kyung01.asp" >전국한문실력경시대회</a></li>
+                        </ul>
+                    </div>
+                </div>
+			</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const toggleLinks = document.querySelectorAll(".toggle-submenu");
+    const submenuLinks = document.querySelectorAll(".snb3nd li a");
+
+    const currentUrl = window.location.pathname + window.location.hash;
+
+    submenuLinks.forEach(link => {
+        if (link.href.includes(currentUrl)) {
+            link.classList.add("active");
+
+            const parentMenu = link.closest(".snb3nd").previousElementSibling;
+            parentMenu.classList.add("active");
+            parentMenu.nextElementSibling.style.display = "block";
+        }
+    });
+
+    toggleLinks.forEach(link => {
+        link.addEventListener("click", function () {
+            const submenu = this.nextElementSibling;
+
+            if (submenu.style.display === "none" || submenu.style.display === "") {
+                submenu.style.display = "block";
+            } else {
+                submenu.style.display = "none";
+            }
+        });
+    });
+
+    submenuLinks.forEach(link => {
+        link.addEventListener("click", function () {
+
+            const parentMenu = this.closest(".snb3nd").previousElementSibling;
+            parentMenu.classList.add("active");
+            parentMenu.nextElementSibling.style.display = "block";
+        });
+    });
+});
+</script>				 
+            
+            <!-- sub-right-->
+            <div class="sub-right">
+            
+            	<div class="right-top">
+                	<h2 class="sub-title">한자급수자격검정</h2> <!-- 2차메뉴 제목입니다.-->
+                    <div class="location">
+                    	<ul>
+                        <li><a href="/">HOME</a></li>
+                        <li>시험 안내</li>
+                        <li>한자급수자격검정</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                 <!------------------서브 콘텐츠 영역 ---------------------------->
+                <div class="sub-contents">
+                    
+                                     
+                 	<div class="test-summary">
+                    	<ul class="blue-bullet test-sum">
+                            <li><span class="tit">기관</span><span class="cnts">사단법인 대한민국한자교육연구회·대한검정회</span></li>
+                            <li><span class="tit">소개</span><span class="cnts">한자급수자격검정은 변화의 21세기를 맞이하여 전문화된 직업 능력을 고양할 수 있는 가장 기초적인 도구과목으로
+                            자리매김하게 되었다.<br/>
+                            21세기에 <span class="chinese">世界</span>를 <span class="chinese">主導</span>할 <span class="chinese">新知識人</span>의 기본 소양을 위한 필수 자격으로 새로운 
+                            <span class="chinese">民族文化</span>의 수립과 <span class="chinese">漢字文化圈</span>에 대한 이해와 협력을 증진시키는데 이바지할 수 있을 것이다.</span></li>
+                            <li><span class="tit">자격명</span>
+                                <span class="cnts" style="width:120px;">한자급수자격검정</span>
+                                <div style="display:block; float:left;">
+                                    <p>· 등록번호: 제2008-0255호</p>
+                                    <p>· 공인번호: 교육부 제2023-5호</p>
+                                </div>
+                            </li>
+                            <li><span class="tit">공인등급</span><span class="cnts" style="font-weight:700; color:#000;background:#efefef;display:inline-block;padding-left:5px;margin-left:-5px;">
+                            준2급, 2급, 준1급, 1급, 사범
+                            <li><span class="tit">등록등급</span><span class="cnts" style="font-weight:700; color:#000;background:#efefef;display:inline-block;padding-left:5px;margin-left:-5px;">
+							8급, 7급, 6급, 준5급, 5급, 준4급, 4급, 준3급, 3급, 대사범
+                            </span></li>
+                            </span></li>
+                            </ul>
+                       
+                        <div class="btn">
+                        	<a href="/apply/apply01.asp"><img src="/images_2017/contents/btn_request.png" alt="인터넷접수 바로가기" /></a>
+                            <a href="/jupsu/jupsu08.asp"><img src="/images_2017/contents/btn_caution.png" alt="시험시 유의사항" /></a>
+							<a href="https://www.pqi.or.kr/inf/qul/infQulList.do" target="_blank" class="btn_olink">민간자격조회 바로가기▶<br/>민간자격정보서비스(www.pqi.or.kr)</a>
+                        </div>
+                    </div>
+                                    
+					<script type="text/javascript" src="/js/organictabs.jquery.js"></script>
+                    <script type='text/javascript'>
+                        $(function() {    
+                            $(".tab-wrap").organicTabs();            
+                            $(".tab-wrap").organicTabs({
+                                "speed": 200
+                            });	
+                        });		
+                    </script>
+                    <div class="tab-wrap test-summary-1">
+                        <ul class="nav">
+                            <li><a href="#tab01" class="current">시행일정</a></li>
+                            <li><a href="#tab02">시험시간</a></li>
+                            <li><a href="#tab03">참가회비</a></li>
+                            <li><a href="#tab04">검정과목 및 출제형식</a></li>
+                            <li><a href="#tab05">합격기준</a></li>
+							<li><a href="#tab06">자격증 안내</a></li>
+                        </ul>
+                        <div class="list-wrap">    		
+                            <div id="tab01">
+                            	<h2 class="title">2027년도<br/> 한자급수자격검정시험 시행일정 및 접수안내 </h2>
+								              <table width="100%" class="table-basic txt_center">
+                                    <tr>
+                                        <th rowspan="2" scope="col">회차</th>
+                                        <th rowspan="2" scope="col">시행일</th>
+                                        <th rowspan="2" scope="col">시험등급</th>
+                                        <th rowspan="2" scope="col">입실완료시간</th>
+                                        <th rowspan="2" scope="col">인터넷 접수기간</th>
+                                        <!--<th colspan="2" scope="col">접수기간</th>-->
+                                        <th rowspan="2" scope="col">합격자발표일<br />(홈페이지)</th>
+                                        <th rowspan="2" scope="col">자격증 교부방법<br/><b><font color = "red">( 직 접 출 력 )</font></b></th>
+                                    </tr>
+                                    <tr>
+                                        <!--<th scope="col">방문접수</th>
+                                        <th scope="col">인터넷접수</th>-->
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="s-tit">제113회</th>
+                                        <td>11.28(토)</td>
+                                        <td>8급 ~ 대사범</td>
+                                        <td>오후 1:40</td>
+                                        <td class="txt_right">2026.10.05(월)<br />
+                                       ~&nbsp;<b><font color = "red">10.16(금)</font></b></td>
+                                        <td>12.21(월) 오전 10시</td>
+                                        <td><mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">제114회</th>
+                                        <td>02.27(토)</td>
+                                        <td>8급 ~ 대사범</td>
+                                        <td>오후 1:40</td>
+                                        <td class="txt_right">2027.01.04(월)<br />
+                                        ~&nbsp;<b><font color = "red">01.15(금)</font></b></td>
+                                        <td>03.22(월) 오전 10시</td>
+                                        <td><mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">제115회</th>
+                                        <td>05.22(토)</td>
+                                        <td>8급 ~ 대사범</td>
+                                        <td>오후 1:40</td>
+                                        <td class="txt_right">03.29(월)<br />
+                                       ~&nbsp;<b><font color = "red">04.09(금)</font></b></td>
+                                        <td>06.14(월) 오전 10시</td>
+                                        <td><mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">제116회</th>
+                                        <td>08.28(토)</td>
+                                        <td>8급 ~ 대사범</td>
+                                        <td>오후 1:40</td>
+                                        <td class="txt_right">07.05(월)<br />
+                                       ~&nbsp;<b><font color = "red">07.16(금)</font></b></td>
+                                        <td>09.20(월) 오전 10시</td>
+                                        <td><mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">제117회</th>
+                                        <td>11.27(토)</td>
+                                        <td>8급 ~ 대사범</td>
+                                        <td>오후 1:40</td>
+                                        <td class="txt_right">10.04(월)<br />
+                                       ~&nbsp;<b><font color = "red">10.15(금)</font></b></td>
+                                        <td>12.20(월) 오전 10시</td>
+                                        <td><mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+                                    </tr>
+                                </table>
+                                <ul class="bullet-check mt20">
+                                	<li><span class="text-ltgreen bold">1) 접수시 고사장별 접수 인원에 따라 조기 마감될 수 있습니다.</span><br/>
+										                                                  2) 시행일정은 본 회 사정에 의해 변경될 수 있습니다.<br/>
+										                                                  3) 추가 접수는 받지 않으니 접수기간내 접수하시기 바랍니다. </li>
+                                   <!-- <li>각 지역별 지부 접수 가능 <a href="/apply/apply03.asp" class="btn_branch">지부 접수처 보기</a></li>  -->  
+                                </ul>
+                                <!--<div class="text-box info mt30">
+                                	<span class="bold fs16 text-blk">유의사항</span><br/>
+                                	<span>응시당일 수험표와 신분증 및 답안지 작성용 검정색 볼펜을 반드시 지참할 것.</span>
+                                </div>-->                                
+                            </div>
+                            <div id="tab02" class="hide">
+                            	<h2 class="title">2027년도<br/>
+                           	    한자급수자격검정시험 시간 안내 </h2>
+                                <table width="100%" class="table-basic txt_center">
+                                    <tr>
+                                        <th scope="col">시험시간</th>
+                                        <th scope="col">시간</th>
+                                        <th scope="col">내용</th>
+                                        <th scope="col">소요시간</th>
+                                    </tr>
+                                    <tr>
+                                        <th rowspan="5" scope="row" class="s-tit">8급 ~ 3급<br />
+                                        13:40 ~ 14:40</th>
+                                        <td>13:40~13:50</td>
+                                        <td>수험표 및 신분증 확인</td>
+                                        <td>10분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:50~13:55</td>
+                                        <td>시험시 주의사항 전달</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:55~14:00</td>
+                                        <td>봉인확인 및 답안지 주의사항</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>14:00~14:40</td>
+                                        <td>시험지 배부 및 시험실시</td>
+                                        <td>40분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>&nbsp;</td>
+                                        <td class="bold">계</td>
+                                        <td class="bold">60분</td>
+                                    </tr>
+                                    <tr>
+                                        <th rowspan="5" scope="row" class="s-tit">준2급, 2급, 대사범<br />
+                                      13:40 ~ 15:00</th>
+                                        <td>13:40~13:50</td>
+                                        <td>수험표 및 신분증 확인</td>
+                                        <td>10분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:50~13:55</td>
+                                        <td>시험시 주의사항 전달</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:55~14:00</td>
+                                        <td>봉인확인 및 답안지 주의사항</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>14:00~15:00</td>
+                                        <td>시험지 배부 및 시험실시</td>
+                                        <td>60분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>&nbsp;</td>
+                                        <td class="bold">계</td>
+                                        <td class="bold">80분</td>
+                                    </tr>
+                                    <tr>
+                                        <th rowspan="5" scope="row" class="s-tit">준1급 ~ 사범<br />13:40~15:30</th>
+                                        <td>13:40 ~ 13:50</td>
+                                        <td>수험표 및 신분증 확인</td>
+                                        <td>10분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:50~13:55</td>
+                                        <td>시험시 주의사항 전달</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>13:55~14:00</td>
+                                        <td>봉인확인 및 답안지 주의사항</td>
+                                        <td>5분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>14:00~15:30</td>
+                                        <td>시험지 배부 및 시험실시</td>
+                                        <td>90분</td>
+                                    </tr>
+                                    <tr>
+                                        <td>&nbsp;</td>
+                                        <td class="bold">계</td>
+                                        <td class="bold">110분</td>
+                                    </tr>
+                                </table>
+								<ul class="bullet-check mt20">
+                               
+                               	  <li><span class="text-ltgreen bold">오후 1시 40분 <b><font color = "red">전국동시 입실 완료.</font></b>(오후 1시 40분 이후는 입실할 수 없습니다.)</span></li>
+                               	  <li><span class="text-ltgreen bold">오후 2시 정각 <b><font color = "red">전국동시 시험문제풀이 시작.</font></b></span></li>     
+                                </ul> 
+                            </div> 
+                            <div id="tab03" class="hide">
+                            	<h2 class="title">2027년도<br/>
+                            	한자급수자격검정시험 참가회비 안내</h2>
+                                <table width="100%" class="table-basic txt_center">
+                                    <tr>
+										<th scope="col" colspan="2">등급</th>
+                                        <th scope="col">8급</th>
+										<th scope="col">7급</th>
+                                        <th scope="col">6급</th>
+										<th scope="col">준5급</th>
+                                        <th scope="col">5급</th>
+										<th scope="col">준4급</th>
+										<th scope="col">4급</th>
+										<th scope="col">준3급</th>
+                                        <th scope="col">3급</th>
+										<th scope="col">준2급</th>
+										<th scope="col">2급</th>
+                                        <th scope="col">준1급</th>
+										<th scope="col">1급</th>
+                                        <th scope="col">사범</th>
+										<th scope="col">대사범</th>
+                                    </tr>
+                                    <tr>
+										<td class="s-tit" rowspan="2">총비용</td>
+										<td class="s-tit" >참가회비<br/>(시험진행경비)</td>
+                                        <td colspan="5">20,000원</td>
+                                        <td colspan="3">22,000원</td>
+                                        <td colspan="3">25,000원</td>
+                                        <td colspan="2">40,000원</td>
+                                        <td colspan="2">58,000원</td>
+                                    </tr>
+									<tr>
+										<td class="s-tit" >자격증<br/>발급비</td>
+                                        <td colspan="15"><mark><b><font color = "red">무 료 </font>( 무제한 출력 및 영구 저장 기능 제공 )</b></mark></td>
+                                    </tr>
+                                </table>
+								<ul class="bullet-check mt20">
+                                	<li><span class="text-ltgreen bold">인터넷 및 모바일접수는 온라인수수료 1,000원이 추가됩니다.</span></li> 
+                                	<li>환불규정 : 홈페이지 환불규정 참조 <a href="/refund/refund01.asp" class="btn_branch">환불 규정 보기</a></li>   
+                                </ul>
+                            </div>
+                            
+                            <div id="tab04" class="hide">
+                            	<h2 class="title">2027년도<br/>
+                           	    한자급수자격검정시험 등급별 검정과목 및 출제형식</h2>
+                                <table width="100%" class="table-basic txt_center">
+                                    <tr>
+                                        <th scope="col">등급</th>
+                                        <th scope="col">검정과목</th>
+                                        <th scope="col">검정방법</th>
+                                        <th scope="col">문항수</th>
+                                        <th scope="col">시험시간</th>
+                                        <th scope="col">출제형식</th>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">대사범</th>
+                                        <td class="txt_left">ㆍ대학·논어·맹자·중용<br />
+                                            ㆍ고문진보·사략<br />
+                                        ㆍ고급한문Ⅱ(선정단원)<br />ㆍ기타</td>
+                                        <td>필기시험</td>
+                                        <td>10개지문 100문항</td>
+                                        <td>60분</td>
+                                        <td>국역 및 논술</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">사범</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 5,000)<br />
+                                        ㆍ고급한문(선정단원)</td>
+                                        <td>필기시험</td>
+                                        <td>150</td>
+                                        <td>90분</td>
+                                        <td>객관식(50),주관식(100)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row"  class="s-tit">1급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 3,500)<br />
+                                        ㆍ중급한문Ⅱ(선정단원)</td>
+                                        <td>필기시험</td>
+                                        <td>150</td>
+                                        <td>90분</td>
+                                        <td>객관식(50),주관식(100)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">준1급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 2,500)<br />
+                                        ㆍ중급한문Ⅰ(선정단원)</td>
+                                        <td>필기시험</td>
+                                        <td>150</td>
+                                        <td>90분</td>
+                                        <td>객관식(50),주관식(100)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">2급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 2,000)<br />
+                                        ㆍ초급한문Ⅱ(선정단원)</td>
+                                        <td>필기시험</td>
+                                        <td>100</td>
+                                        <td>60분</td>
+                                        <td>객관식(50),주관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">준2급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 1,500)<br />
+                                        ㆍ초급한문Ⅰ(선정단원)</td>
+                                        <td>필기시험</td>
+                                        <td>100</td>
+                                        <td>60분</td>
+                                        <td>객관식(50),주관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">3급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 1,000)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">준3급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 800)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">4급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 600)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">준4급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 400)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">5급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 250)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">준5급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 100)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">6급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 70)</td>
+                                        <td>필기시험</td>
+                                        <td>50</td>
+                                        <td>40분</td>
+                                        <td>객관식(50)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">7급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 50)</td>
+                                        <td>필기시험</td>
+                                        <td>25</td>
+                                        <td>40분</td>
+                                        <td>객관식(25)</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">8급</th>
+                                        <td class="txt_left">ㆍ한문지식(한자 30)</td>
+                                        <td>필기시험</td>
+                                        <td>25</td>
+                                        <td>40분</td>
+                                        <td>객관식(25)</td>
+                                    </tr>
+                                </table>
+								<ul class="bullet-check mt20">                               	
+                               	  <li><span class="text-ltgreen bold">상위 등급의 선정한자 수는 하위 등급의 선정한자수가 포함된 것임.</span></li>    
+                                </ul>
+                            </div>
+                            <div id="tab05" class="hide">
+                            	<h2 class="title">2027년도<br/>한자급수자격검정시험 합격기준</h2>
+                                <table width="100%" class="table-basic txt_center">
+                                    <tr>
+                                        <th scope="col">등급</th>
+                                        <th colspan="2" scope="col">합격기준</th>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">대사범</th>
+                                        <td>70점 이상(1문항당 1점)</td>
+                                        <td>100문항중70문항 이상</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">사범</th>
+                                        <td>70점 이상(1문항당 1/150*100점, 100점으로 환산)</td>
+                                        <td>150문항중105문항 이상</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">1급 ~ 준1급</th>
+                                        <td>70점 이상(1문항당 1/150*100점, 100점으로 환산)</td>
+                                        <td>150문항중105문항 이상</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">2급, 준2급</th>
+                                        <td>70점 이상(1문항당 1점)</td>
+                                        <td>100문항중70문항 이상</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">3급 ~ 6급</th>
+                                        <td>70점 이상(1문항당 2점)</td>
+                                        <td>50문항중35문항 이상</td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row" class="s-tit">7급, 8급</th>
+                                        <td>70점 이상(1문항당 4점)</td>
+                                        <td>25문항중18문항 이상</td>
+                                    </tr>
+                                </table>
+                            </div>
+
+						   <div id="tab06" class="hide">
+                            	<h2 class="title">2027년도<br/>한자급수자격검정시험 자격증 안내</h2>
+								<table width="100%" height="150" class="table-basic txt_center">
+									<colgroup>
+										<col width="33%" />
+										<col width="10%" />
+										<col width="*" />
+									</colgroup>
+									<tr>
+										<th width="38%">등급</th>
+										<th width="38%">한자급수자격검정 (현장시험)</th>
+									</tr>
+									<tr>
+										<td height="61">8급 ~ 대사범</td>
+										<td><b><font color = "red">직 접 출 력</font></b><br/>
+										  <mark><b>( 무제한 출력 및 영구 저장 가능 )</b></mark></td>
+									</tr>
+								</table>
+								<ul class="bullet-check mt20">                               	
+                  <li>자격증의 사진 변경을 원하시는 경우 응시자정보수정신청서를 작성하신후 사진과 함께 메일 발송해주시기 바랍니다.<br/>대한검정회 홈페이지 [자료실] - [각종문서양식] - [3. 응시원서(정보수정신청서)]</li>
+                  <li>자격증 출력은 직접 출력이지만, 사정상 실물 자격증을 원하시는 경우에는 홈페이지 우측 상단의 증명서 안내<b><font color = "red">(유료)</font></b>에서 신청 하시기 바랍니다.<mark><b>(모바일 신청 불가)</b></mark></li>
+                  <li>카드형 자격증의 경우 일반 프린터와는 출력 방식이 상이하여 <b><mark>종이형(상장형) 자격증의 사진 해상도 및 크기와 다르게 출력</mark></b>됩니다.</br>(사진은 어두운 색상의 옷을 추천함.)</li>
+                  <!--<li>자격증 발송주소지 변경은 <b><font color = "red">시험 종료 후 일주일 내로</font></b> ‘응시원서 정보수정신청서’ 한 부를 보내주셔야 변경 가능합니다.<br/>대한검정회 홈페이지 [자료실] - [각종문서양식] - [3. 응시원서(정보수정신청서)]</li>
+								  <li>합격자 발표 이후 8급~준3급 합격자의 자격증은 총국에서 관리하며, 개인정보보호법에 따라 <b><font color = "red">1개월 보관 후 폐기 처리</font></b>됩니다.<b><font color = "red">( ※ 재발급시 발급 비용발생 )</font></b></li>
+								  <li>합격자 발표 이후 3급~사범급 합격자의 자격증은 우체국에서 보관하며, 우체국 규정에 따라 <b><font color = "red">1개월 보관 후 폐기 처리</font></b>됩니다.<b><font color = "red">( ※ 재발급시 발급 비용발생 )</font></b></li>
+								  <li><b><font color = "red">합격자 발표 및 보관기간(1개월) 이후 자격증 발송을 요청하는 경우, 자격증 재발급 비용이 별도로 발생합니다.</font></b> </li>
+								  <li>매회차 주소 불분명<b><font color = "blue">(동호수 미기재)</font></b> 및 사진 미첨부<b><font color = "blue">(사진파일오류)</font></b>로 인한 <b><font color = "red">미발송 내역은 대한검정회 홈페이지 [공지사항]-[한자급수자격검정 미발송 명단]</font></b>을 통해 확인 바랍니다.</li>
+								  <li>자격증 발송은 <b><font color = "red">시험 해당 회차에 한해 </font></b><b><font color = "blue">별도의 신청없이</font></b><b><font color = "red"> 1회만 무료발송</font></b>되오니, 참고하시기 바랍니다.<b><font color = "red">( ※ 재발급시 발급 비용발생 )</font></b></li>-->
+                  </ul>
+							</div>
+
+                        </div>    
+                    </div> 
+                	 
+                
+                </div>                
+                <!------------------서브 콘텐츠 영역 end---------------------------->
+                
+            </div>
+            <!-- //sub-right-->
+        </div> 	
+    </div>
+    <!--// #contaitner -->
+
+    <div id="footer">
+    	<div class="fmenu">
+        	<ul>			
+            <li><a href="/service/service04.asp">개인정보 처리방침</a></li>
+           <!-- <li><a href="/service/service05.asp">회원약관</a></li>-->
+            <li><a href="/service/service06.asp">이메일 무단수집거부</a></li>
+			
+			<!--<li><a href="/mypage/mypage01.asp">회원가입</a></li>-->
+			<li><a href="/service/service08.asp">관리자 로그인</a></li>
+			
+
+            </ul>
+        </div>
+        <div class="footer">
+        	<div class="certi">
+            	<ul>
+                    <li class="certi-01"><span>교육부 장관표창<br/>(민간자격발전기여)</span></li>
+                    <li class="certi-02"><span>서울청소년지도상<br/>(단체부문 본상)</span></li>
+                    <li class="certi-03"><span>산업별 파워코리아<br/>(국가공인한자자격부문)</span></li>
+                    <li class="certi-04"><span>글로벌신지식경영인상<br/>(한자·한문교육연구부문)</span></li>
+                    <li class="certi-05"><span>고객감동브랜드파워대상<br/>(국가공인한자자격부문)</span></li>
+                </ul>
+            </div>
+            <div class="copyright">
+            	<p class="copy-01">
+                <span>사단법인 대한민국한자교육연구회·대한검정회</span><span>대표: 이권재</span><span>주소: 03381 서울특별시 은평구 녹번로4길 6-12</span><span>홈페이지: www.hanja.ne.kr</span><span>대표번호: 02-386-4848</span><span>FAX: 02-386-4747</span><span>※ 업무시간 9:00 ~ 17:00(점심시간 12:00 ~ 13:00)</span>
+				</p>
+				<p class="copy-01"><span>사업자등록번호 101-82-08577</span><span>개인정보보호책임자: 장미선 webmaster@hanja.net</span></p>
+                <p class="copy-02">Copyright 2003 사단법인 대한민국한자교육연구회·대한검정회. All Right Reserved.</p>
+            </div>
+        </div>        
+    </div>
+
+    	
+</div>
+<!-- //페이지 -->
+</body>
+</html>
+
+<script>
+	// 오른쪽 마우스, 드래그 소스보기 해지
+	function r(d){
+		d.oncontextmenu=null;
+		d.onselectstart=null;
+		d.ondragstart=null;
+		d.onkeydown=null;
+		d.onmousedown=null;
+		d.body.oncontextmenu=null;
+		d.body.onselectstart=null;
+		d.body.ondragstart=null;
+		d.body.onkeydown=null;
+		d.body.onmousedown=null;
+	}
+	var tb=document.all.tags('BODY');
+	if(tb.length==0) {
+		for(var i=0;i< top.frames.length;i++){
+			r(top.frames[i].document);
+		}
+	}else{
+		r(document);
+	}
+
+</script>

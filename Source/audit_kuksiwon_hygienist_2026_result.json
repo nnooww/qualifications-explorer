@@ -1,0 +1,29 @@
+{
+  "checked_at_kst": "2026-12-05T00:27:17+09:00",
+  "qualification_id": "NP:위생사",
+  "source_id": "kuksiwon-hygienist-2026-result",
+  "official_source_url": "https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?itm_seq=21&seq=7",
+  "official_archive": {
+    "path": "raw/kuksiwon_hygienist_2026_20261205.html",
+    "sha256": "6c64c83a89db8825b978772a10a5c2b79464dbe8c40318c5258325d020690613"
+  },
+  "events": [
+    {
+      "id": "kuksiwon-hygienist-2026-result:1",
+      "phase": "written",
+      "registration_start": "2026-08-25",
+      "registration_end": "2026-09-01",
+      "exam_start": "2026-11-21",
+      "exam_end": "2026-11-21",
+      "result_date": "2026-12-09",
+      "source_record_url": "https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?itm_seq=21&seq=7"
+    }
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10504,
+    "events_after": 10505,
+    "replaced_source_events": 0
+  },
+  "note": "시험은 2026-11-21 종료됐으며 국시원 직종별 공식 일정에 최종발표 2026-12-09가 남아 있습니다."
+}

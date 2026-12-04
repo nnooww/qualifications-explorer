@@ -1,0 +1,43 @@
+{
+  "checked_at_kst": "2026-12-05T00:42:40+09:00",
+  "qualification_id": "P:2008-0050",
+  "registration_number": "2008-0050",
+  "managing_body": "KBS한국방송공사",
+  "pqi_2025_acquisitions": 22305,
+  "official_sources": {
+    "round": {
+      "url": "https://www.kbskorean.org/klt/exam-apply/schedule/134",
+      "raw": "raw/kbs_korean_2026_round94_round_20261205.html",
+      "sha256": "d06ffb637a06673de2a516c1a066f5ca09a1030491e67e747a298bf3923dd2f0"
+    },
+    "notice": {
+      "url": "https://www.kbskorean.org/articles/notice/detail/552",
+      "raw": "raw/kbs_korean_2026_round94_notice_20261205.html",
+      "sha256": "ca61a04f3a9b46a1f8932d4cceedf039b2c83cb11baffcab085e792f265971f5"
+    },
+    "pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=100",
+      "raw": "raw/kbs_korean_2026_round94_pqi_20261205.html",
+      "sha256": "660581b27ba6f3244df6190202a99fbb546f7a1f559d74d790c7a695963c41d8"
+    }
+  },
+  "events": [
+    {
+      "id": "kbs-korean-2026-round94:94",
+      "round_label": "제94회",
+      "registration_start": "2026-11-02",
+      "registration_end": "2026-12-04",
+      "exam_start": "2026-12-20",
+      "exam_end": "2026-12-20",
+      "result_date": "2026-12-31",
+      "source_record_url": "https://www.kbskorean.org/klt/exam-apply/schedule/134"
+    }
+  ],
+  "existing_2027_rounds_not_modified": "제95회~제100회",
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10511,
+    "events_after": 10512,
+    "replaced_source_events": 0
+  }
+}

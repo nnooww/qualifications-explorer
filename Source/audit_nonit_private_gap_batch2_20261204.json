@@ -1,0 +1,109 @@
+{
+  "checked_at_kst": "2026-12-04T23:03:30+09:00",
+  "purpose": "Batch 2: check new official dates for high-volume non-IT private qualifications",
+  "catalog_writes": 0,
+  "new_exam_events": 0,
+  "source_pages": {
+    "kcha_notices": {
+      "url": "http://www.kcha.or.kr/center/board/notice/list",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/kcha_notices.html",
+      "sha256": "230c5ec3de6d04172085ce39b0cdff306f82cc65a529e5affda619cc19563550",
+      "bytes": 66667,
+      "http_status_at_capture": 200
+    },
+    "cica_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=584",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/cica_pqi.html",
+      "sha256": "a30291cd4102076a9b6e62bb8fc05aabdaaff7130759135e548f804f3076103f",
+      "bytes": 63706,
+      "http_status_at_capture": 200
+    },
+    "kapo_qualification": {
+      "url": "https://www.kapo100.org/page/?M2_IDX=19371&SCL_CODE=8dxb955b",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/kapo_qualification.html",
+      "sha256": "52cde6cfeea27338d17e1dd466e5ed1856371c16264d330501c946ac725c3fc8",
+      "bytes": 127765,
+      "http_status_at_capture": 200
+    },
+    "kapo_home": {
+      "url": "https://www.kapo100.org/",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/kapo_home.html",
+      "sha256": "0d4ff08f90ebf8f2e5a82a1ca96ff658f7d73be62e189416470b92f1173981b6",
+      "bytes": 111363,
+      "http_status_at_capture": 200
+    },
+    "pet_501": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=501",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/pet_501.html",
+      "sha256": "5a86335239a4cc4492b04a323c40a562ad8046aab5f3bdaf8b0446fac6d2c47b",
+      "bytes": 146390,
+      "http_status_at_capture": 200
+    },
+    "pet_502": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=502",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/pet_502.html",
+      "sha256": "499dbee992a4b8ff953ba6deb98d1e207c6133f5272485c84bc7b3486bed2b90",
+      "bytes": 144141,
+      "http_status_at_capture": 200
+    },
+    "pet_557": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=557",
+      "raw_path": "raw/nonit_private_gap_batch2_20261204/pet_557.html",
+      "sha256": "9109198ec0b4ae2903cb7f923d618cfeb38936be8376a3233456fab4296496ad",
+      "bytes": 140002,
+      "http_status_at_capture": 200
+    }
+  },
+  "findings": [
+    {
+      "qualification_ids": [
+        "P:2008-0033",
+        "P:2008-0389"
+      ],
+      "state": "2027_2028_exam_date_not_found_on_checked_issuer_notice_listing",
+      "source_keys": [
+        "kcha_notices"
+      ],
+      "evidence": "The KCHA notice listing identifies both qualifications and shows 2026 notices and results. Its captured visible notice list has no 2027 or 2028 entry. Earlier exact 2026-11-08 issuer letter is preserved in audit_kcha_hospital_admin_health_insurance_20261125.json; do not repeat its expired date.",
+      "limit": "The checked listing may not cover every issuer channel; absence from the listing is not proof no future exam will be announced."
+    },
+    {
+      "qualification_ids": [
+        "P:2008-0429"
+      ],
+      "state": "2027_2028_exam_date_not_published_on_checked_pqi_detail",
+      "source_keys": [
+        "cica_pqi"
+      ],
+      "evidence": "The current PQI detail lists registration 2008-0429 and a 2026 국가공인 신용관리사 exam PDF only. A third-party 2027-08-29 date is labelled 예상 and is not authoritative.",
+      "limit": "The issuer cica.or.kr did not respond on direct checks; this finding is limited to the current PQI detail and prior audit."
+    },
+    {
+      "qualification_ids": [
+        "P:2012-1381"
+      ],
+      "state": "issuer_course_assessment_no_public_common_future_day_on_checked_pages",
+      "source_keys": [
+        "kapo_qualification",
+        "kapo_home"
+      ],
+      "evidence": "The issuer's exact-registration page describes course work and a written assessment. The public home links to a login-only exam portal. A course opening date is not a shared examination date."
+    },
+    {
+      "qualification_ids": [
+        "P:2017-001391",
+        "P:2017-002050",
+        "P:2017-004414"
+      ],
+      "state": "checked_education_provider_individual_online_exam_no_common_future_day",
+      "source_keys": [
+        "pet_501",
+        "pet_502",
+        "pet_557"
+      ],
+      "evidence": "The education operator's pages name each exact registration and describe online study followed by an individual online exam; none supplies a shared future exam day.",
+      "limit": "This provider's process does not establish the schedules, if any, of every other issuer channel."
+    }
+  ],
+  "capture_note": "KCHA /center/calendar/list returned HTTP 404 during this batch and is not used as negative evidence."
+}

@@ -1,0 +1,239 @@
+{
+  "checked_at_kst": "2026-12-05T00:36:55+09:00",
+  "scope": "Fourth cohort of ten distinct current PQI private qualifications, 2025 acquisitions >1000, no saved event on/after 2026-12-05.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "shared_issuer_sources": [
+    {
+      "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+      "raw_path": "raw/private_fourth10_nile_notice_20261205_agent.html",
+      "sha256": "00c11706f6fb5518afe6e056c555ac3d17385e97031045138d7432d92b7c905a",
+      "bytes": 49830,
+      "future_calendar_notice_found": false
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2016-003205",
+      "name": "음악심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 7525,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35901",
+        "raw_path": "raw/private_fourth10_pqi_2016_003205_20261205_agent.html",
+        "sha256": "310247c96f6739516adcd2e5f0e72068c0f570ec043faa1fea1511c2a5690c5c",
+        "bytes": 64439,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI has a blank calendar. The PQI-listed issuer's public notice list has no exact-registration future exam notice; similarly named credentials from other issuers were not substituted. Exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2017-000681",
+      "name": "한자지도사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 7523,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42087",
+        "raw_path": "raw/private_fourth10_pqi_2017_000681_20261205_agent.html",
+        "sha256": "d55a90701bf9d21cd4c979a7210831b7311f4b42368a2f52de35fcbfb2c3356e",
+        "bytes": 56654,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI has a blank calendar. The PQI-listed issuer's public notice list has no exact-registration future exam notice; similarly named credentials from other issuers were not substituted. Exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-003203",
+      "name": "노인미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6912,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35929",
+        "raw_path": "raw/private_fourth10_pqi_2016_003203_20261205_agent.html",
+        "sha256": "e20eeddbdd07645e9d6da296fc6f37a205acad00675b248fa8a8da40e213323f",
+        "bytes": 64123,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI has a blank calendar. The PQI-listed issuer's public notice list has no exact-registration future exam notice; similarly named credentials from other issuers were not substituted. Exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2016-002983",
+      "name": "웃음건강지도사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6854,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35919",
+        "raw_path": "raw/private_fourth10_pqi_2016_002983_20261205_agent.html",
+        "sha256": "8a15fc7de5660a1118de392964d3e7c2f3a8c0c30ad67fe9344946aabfd75a6f",
+        "bytes": 63821,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "status": "exact_issuer_calendar_unpublished",
+      "finding": "PQI has a blank calendar. The PQI-listed issuer's public notice list has no exact-registration future exam notice; similarly named credentials from other issuers were not substituted. Exam mode for this registration is unverified."
+    },
+    {
+      "qualification_id": "P:2019-002049",
+      "name": "인지행동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "acquisitions_2025": 6587,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=62126",
+        "raw_path": "raw/private_fourth10_pqi_2019_002049_20261205_agent.html",
+        "sha256": "d8a5bb374e04301b5b81b26308547049bd06aaf677ce3d1c601023328b82adfc",
+        "bytes": 55726,
+        "registration_matched": true,
+        "issuer_name": "한국자격검정진흥원",
+        "published_exam_schedule": "",
+        "listed_homepage": "nile-edu.net/"
+      },
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=612",
+        "raw_path": "raw/private_fourth10_issuer_2019_002049_20261205_agent.html",
+        "sha256": "c97b5724ed8a9ea445708a09709b7815c7deb54920556fcbbd15d08d691b200e",
+        "bytes": 96965,
+        "registration_matched": true,
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "future_calendar_date_present": false
+      },
+      "status": "individual_online_exam_no_common_day",
+      "finding": "Exact-registration course page describes an online examination after individual course attendance. No common future exam or remaining result day is published."
+    },
+    {
+      "qualification_id": "P:2018-001749",
+      "name": "요양병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "acquisitions_2025": 6539,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=52920",
+        "raw_path": "raw/private_fourth10_pqi_2018_001749_20261205_agent.html",
+        "sha256": "bfe35462cfabdd8ae595cfb82b31adefb7b07970c4907af575d4ea10b7a74a40",
+        "bytes": 56049,
+        "registration_matched": true,
+        "issuer_name": "한국병원코디네이터협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "issuer_calendar_unavailable",
+      "finding": "PQI has a blank calendar and lists no issuer website. No exact-registration future exam notice was found; exam mode is unverified."
+    },
+    {
+      "qualification_id": "P:2017-001038",
+      "name": "병원CSLeaders(관리사)",
+      "issuer": "한국병원코디네이터협회",
+      "acquisitions_2025": 6452,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42083",
+        "raw_path": "raw/private_fourth10_pqi_2017_001038_20261205_agent.html",
+        "sha256": "2ba3209706a7cab6910cb201d2d82b3db15b17f86806cccb5f1f23e1df33a73d",
+        "bytes": 56484,
+        "registration_matched": true,
+        "issuer_name": "한국병원코디네이터협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "issuer_calendar_unavailable",
+      "finding": "PQI has a blank calendar and lists no issuer website. No exact-registration future exam notice was found; exam mode is unverified."
+    },
+    {
+      "qualification_id": "P:2017-004205",
+      "name": "요양병원보험심사청구사",
+      "issuer": "한국병원코디네이터협회",
+      "acquisitions_2025": 6012,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47181",
+        "raw_path": "raw/private_fourth10_pqi_2017_004205_20261205_agent.html",
+        "sha256": "1ce531069a23b419e3bebf084c7d667ef4193db271876fdbb0f53433c5acb7fd",
+        "bytes": 56771,
+        "registration_matched": true,
+        "issuer_name": "한국병원코디네이터협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "status": "issuer_calendar_unavailable",
+      "finding": "PQI has a blank calendar and lists no issuer website. No exact-registration future exam notice was found; exam mode is unverified."
+    },
+    {
+      "qualification_id": "P:2017-003360",
+      "name": "병원진료접수매니저",
+      "issuer": "한국병원코디네이터협회",
+      "acquisitions_2025": 5985,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45686",
+        "raw_path": "raw/private_fourth10_pqi_2017_003360_20261205_agent.html",
+        "sha256": "96b2a19a82aff68a6926eab3752ee0cd986895f5fd9d5dc0349e745783d22028",
+        "bytes": 56367,
+        "registration_matched": true,
+        "issuer_name": "한국병원코디네이터협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+        "raw_path": "raw/private_fourth10_operator_2017_003360_20261205_agent.html",
+        "sha256": "59994df9401d8b9e95dcde934fcaf30a6484574c022d64f70b56fa42f0a45acb",
+        "bytes": 140345,
+        "registration_matched": true,
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "future_calendar_date_present": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "Separate training operator names the exact registration and issuing body and describes an online examination after individual course attendance. PQI has no issuer homepage or dated calendar."
+    },
+    {
+      "qualification_id": "P:2017-001042",
+      "name": "병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "acquisitions_2025": 4823,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42034",
+        "raw_path": "raw/private_fourth10_pqi_2017_001042_20261205_agent.html",
+        "sha256": "16320b8904f79d5649fa262c19ec6ae70d281a5a5744ea89317337a6e799967e",
+        "bytes": 55989,
+        "registration_matched": true,
+        "issuer_name": "한국병원코디네이터협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+        "raw_path": "raw/private_fourth10_operator_2017_001042_20261205_agent.html",
+        "sha256": "3e4c57a8f4bff5fd97adb4f6816b5415e39a4ea8c2a237c0f058c6ce77a5fa66",
+        "bytes": 140618,
+        "registration_matched": true,
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "future_calendar_date_present": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "Separate training operator names the exact registration and issuing body and describes an online examination after individual course attendance. PQI has no issuer homepage or dated calendar."
+    }
+  ],
+  "method_limit": "An empty PQI schedule or absence of an exact issuer notice does not prove no exam exists. Individual online course exams do not have a universal date. Counts are issuer-reported 2025 acquisitions, not verified lifetime totals; 2025 count >1000 logically establishes lifetime count >1000 if accurate."
+}

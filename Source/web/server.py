@@ -329,6 +329,9 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:치과기공사",
     "NP:소방안전교육사",
     "NP:호텔경영사",
+    "NP:말조련사",
+    "NP:재활승마지도사",
+    "NP:장제사",
     "P:2008-0118",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
     "PUBLIC:ged-elementary",

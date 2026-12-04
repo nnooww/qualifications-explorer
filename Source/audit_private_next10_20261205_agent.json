@@ -1,0 +1,344 @@
+{
+  "checked_at_kst": "2026-12-05T00:23:03+09:00",
+  "scope": "Ten additional current PQI private qualifications with 2025 acquisitions over 1,000 and no stored event on or after 2026-12-05; exact registration and issuer matched.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "method_limit": "The issuer site is reachable by HTTP but its HTTPS certificate fails validation. Blank PQI schedules and course-linked online exams do not prove there is no future exam. Training operators are distinct from issuing bodies. Similarly named qualifications and unrelated course dates were excluded.",
+  "checked": [
+    {
+      "qualification_id": "P:2014-2881",
+      "qualification_name": "병원서비스코디네이터",
+      "issuer": "한국서비스인증협회",
+      "acquisitions_2025": 1642,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=11789",
+        "raw_path": "raw/private_next10_pqi_2014_2881_20261205_agent.html",
+        "sha256": "8bae90b120f2f99c6f2b26d8130770cc4fe3358bb466fb114fef085925aa577e",
+        "bytes": 60134,
+        "registration_number_matched": true,
+        "issuer_name": "한국서비스인증협회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": "www.kservicecs.com"
+      },
+      "status": "official_notice_no_future_round",
+      "finding": "The PQI-listed issuer site is accessible by HTTP. Its qualification guide identifies registration 2014-2881 and a 50-question written test. The latest matching public notice is round 92, with exam 2026-07-31 and result 2026-08-07; both have passed. Newer December notice concerns a different medical-device qualification, while the January 2027 notice is a speech class, so neither can be mapped here.",
+      "issuer_site_sources": [
+        {
+          "kind": "qualification_guide",
+          "url": "http://www.kservicecs.com/html/s4.html",
+          "raw_path": "raw/private_next10_kservicecs_qualification_guide_20261205_agent.html",
+          "sha256": "9ff44d3d473a72d75c9c99d301fb56a56c25b91dd835c3987b842e11ff8ce67b",
+          "bytes": 25691
+        },
+        {
+          "kind": "notice_list",
+          "url": "http://www.kservicecs.com/bbs/list.php?bbs_id=notice",
+          "raw_path": "raw/private_next10_kservicecs_notice_list_20261205_agent.html",
+          "sha256": "6fedea05fae4dfbdca29ad99cc02efaeb3931980fc82e8a3025a69dc2bc27764",
+          "bytes": 44951,
+          "latest_matching_notice_round": "제92회"
+        },
+        {
+          "kind": "last_matching_exam_notice",
+          "url": "http://www.kservicecs.com/bbs/view.php?bbs_id=notice&doc_num=557",
+          "raw_path": "raw/private_next10_kservicecs_last_matching_exam_notice_20261205_agent.html",
+          "sha256": "38a91608739b93db85ee043148dbcf1f061033a5a91edb102e71560d9b9d745c",
+          "bytes": 55153,
+          "last_exam_date": "2026-07-31",
+          "last_result_date": "2026-08-07",
+          "round": "제92회"
+        }
+      ]
+    },
+    {
+      "qualification_id": "P:2017-001363",
+      "qualification_name": "커피바리스타전문가",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 5236,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42691",
+        "raw_path": "raw/private_next10_pqi_2017_001363_20261205_agent.html",
+        "sha256": "9253806f598d5bf4fb8101ad86b0f79db4bff8e823065b48b4820d11845d7dbf",
+        "bytes": 56521,
+        "registration_number_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=390",
+        "raw_path": "raw/private_next10_operator_2017_001363_20261205_agent.html",
+        "sha256": "d5affad10c199d119304307ac83c280deb15822c24d06dca639302991646df73",
+        "bytes": 140042,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2017-002046",
+      "qualification_name": "커피품질평가사",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 3685,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=43814",
+        "raw_path": "raw/private_next10_pqi_2017_002046_20261205_agent.html",
+        "sha256": "353d3bae0403a8c0c0f2391a3e1c602957e04f9e40abaae8d6504598e8507491",
+        "bytes": 56344,
+        "registration_number_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=463",
+        "raw_path": "raw/private_next10_operator_2017_002046_20261205_agent.html",
+        "sha256": "5751ffcb390801ab0108a6f40414dd5f61f59644829e7bee2548d5ad035e3b70",
+        "bytes": 140339,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2017-002047",
+      "qualification_name": "커피핸드드립전문가",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 3652,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=43813",
+        "raw_path": "raw/private_next10_pqi_2017_002047_20261205_agent.html",
+        "sha256": "03b800f0737d335a77d6927f1ac905e9880d92b257c009be6d1364e1fc54c6f3",
+        "bytes": 56427,
+        "registration_number_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=464",
+        "raw_path": "raw/private_next10_operator_2017_002047_20261205_agent.html",
+        "sha256": "02fc18ccd896d8e5eb2fd2832331f6a933a8a41de295bf3d88156212321eb53a",
+        "bytes": 140139,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2025-006458",
+      "qualification_name": "커피감정평가사",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 1985,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=130911",
+        "raw_path": "raw/private_next10_pqi_2025_006458_20261205_agent.html",
+        "sha256": "b50f633df89bfa9200813a766a87196b82801df965937efd664abe684a2c2a3c",
+        "bytes": 51804,
+        "registration_number_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=846",
+        "raw_path": "raw/private_next10_operator_2025_006458_20261205_agent.html",
+        "sha256": "07dadaf983cfe2504fab9c0b7e0e14806aa25f3102c3456c7c5dd95e3ac72a66",
+        "bytes": 142132,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2024-005509",
+      "qualification_name": "통합생활지도사",
+      "issuer": "주식회사 미래사회교육재단",
+      "acquisitions_2025": 12000,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119811",
+        "raw_path": "raw/private_next10_pqi_2024_005509_20261205_agent.html",
+        "sha256": "9a0deb4acba6cb2cfea79c6b2fd14991cc7c12f5ceebb2cec9d195db19673918",
+        "bytes": 52919,
+        "registration_number_matched": true,
+        "issuer_name": "주식회사 미래사회교육재단",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+        "raw_path": "raw/private_next10_operator_2024_005509_20261205_agent.html",
+        "sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+        "bytes": 59287,
+        "registration_number_matched": true,
+        "role": "issuing_body",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": true,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "individual_online_exam_no_common_day",
+      "finding": "The issuing-body page names this exact registration and states continuous applications, 60-day individual enrollment, and an online exam. No common future exam day or remaining result publication day is announced. 2026-01-16 is a sample resume date, not an exam date."
+    },
+    {
+      "qualification_id": "P:2022-005386",
+      "qualification_name": "병원동행매니저",
+      "issuer": "주식회사 미래사회교육재단",
+      "acquisitions_2025": 12024,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99129",
+        "raw_path": "raw/private_next10_pqi_2022_005386_20261205_agent.html",
+        "sha256": "a8b84c1ec304dddbccddc9679561c4c933c8a3752fc436fee89fa543a857c24c",
+        "bytes": 53231,
+        "registration_number_matched": true,
+        "issuer_name": "주식회사 미래사회교육재단",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+        "raw_path": "raw/private_next10_operator_2022_005386_20261205_agent.html",
+        "sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+        "bytes": 58081,
+        "registration_number_matched": true,
+        "role": "issuing_body",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": true,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "individual_online_exam_no_common_day",
+      "finding": "The issuing-body page names this exact registration and states continuous applications, 60-day individual enrollment, and an online exam. No common future exam day or remaining result publication day is announced. 2026-01-16 is a sample resume date, not an exam date."
+    },
+    {
+      "qualification_id": "P:2017-002050",
+      "qualification_name": "반려동물행동교정사",
+      "issuer": "한국반려동물자격협회",
+      "acquisitions_2025": 1022,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=43809",
+        "raw_path": "raw/private_next10_pqi_2017_002050_20261205_agent.html",
+        "sha256": "bb107540184d4bdd7c9442720f2aa466f45e63259bd4ffe2107d391324aa2023",
+        "bytes": 51904,
+        "registration_number_matched": true,
+        "issuer_name": "한국반려동물자격협회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=502",
+        "raw_path": "raw/private_next10_operator_2017_002050_20261205_agent.html",
+        "sha256": "0617df5ecbbb73c465de01d77764e8f82d903a2e18221c1f129b430aefa01724",
+        "bytes": 144141,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2017-001391",
+      "qualification_name": "반려동물관리사",
+      "issuer": "한국반려동물자격협회",
+      "acquisitions_2025": 1021,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42692",
+        "raw_path": "raw/private_next10_pqi_2017_001391_20261205_agent.html",
+        "sha256": "6aeac48d5d726eb18b154ffbf83c9babd459e67c5fa9823bc66afe412a164660",
+        "bytes": 52048,
+        "registration_number_matched": true,
+        "issuer_name": "한국반려동물자격협회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=501",
+        "raw_path": "raw/private_next10_operator_2017_001391_20261205_agent.html",
+        "sha256": "28c87185da8808570971d40f044fe7b67939a708719c6b4f2493f0b5c909b3b4",
+        "bytes": 146390,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    },
+    {
+      "qualification_id": "P:2017-004414",
+      "qualification_name": "반려동물장례지도사",
+      "issuer": "한국반려동물자격협회",
+      "acquisitions_2025": 1002,
+      "catalog_future_event_count": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47244",
+        "raw_path": "raw/private_next10_pqi_2017_004414_20261205_agent.html",
+        "sha256": "90a32cd36bfaddaab6a2789b4bb042e5ae5d5bfe79fd11178234f3eef8522897",
+        "bytes": 51943,
+        "registration_number_matched": true,
+        "issuer_name": "한국반려동물자격협회",
+        "published_exam_schedule": "",
+        "listed_issuer_homepage": ""
+      },
+      "operator_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=557",
+        "raw_path": "raw/private_next10_operator_2017_004414_20261205_agent.html",
+        "sha256": "25a66dc4983fcc05bb5d0d21ba7ff73832792cb9b195d24960602135d2afe22e",
+        "bytes": 140002,
+        "registration_number_matched": true,
+        "role": "named_training_operator",
+        "issuer_name_matched": true,
+        "online_exam_stated": true,
+        "continuous_application_stated": false,
+        "2027_date_published": false,
+        "dated_exam_or_result_after_2026_12_04": false
+      },
+      "status": "operator_online_exam_no_issuer_calendar",
+      "finding": "PQI shows no exam calendar. An exact-registration named training operator describes an online exam after course attendance but no common future day. The operator is distinct from the PQI issuing body, so this is exam-mode evidence only."
+    }
+  ]
+}

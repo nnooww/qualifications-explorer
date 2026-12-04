@@ -1,0 +1,68 @@
+{
+  "checked_at_kst": "2026-12-05T00:31:52+09:00",
+  "qualification_id": "P:2008-0645",
+  "annual_acquisitions_2025": 41646,
+  "official_sources": {
+    "regular": {
+      "source_id": "eomun-hanja-2026-regular115-result",
+      "url": "https://www.hanja.re.kr/kccpt/apply/raMainExam.do",
+      "raw": "raw/eomun_hanja_regular_schedule_20261205.html",
+      "sha256": "b711f4593fea51fb03fd8792bfb844bcd431b462478704ff79c1d3ba2d0a4dbf",
+      "row": [
+        "115회",
+        "2026.10.19 ~ 2026.10.23",
+        "2026.11.21",
+        "11:00",
+        "15:00",
+        "2026.12.18"
+      ]
+    },
+    "occasional": {
+      "source_id": "eomun-hanja-2026-occasional20-result",
+      "url": "https://www.hanja.re.kr/kccpt/apply/eaEveryExam.do",
+      "raw": "raw/eomun_hanja_occasional_schedule_20261205.html",
+      "sha256": "d3e43358a2c91b590d441f13b895af2a32f8276515645a9149a901c4949cac38",
+      "row": [
+        "2026년",
+        "제20회",
+        "2026-10-21(Wed)~2026-10-23(Fri)",
+        "2026-11-21(Sat)",
+        "15:00",
+        "2026-12-18(Fri)",
+        "4급·4급II·5급·5급II·6급·6급II·7급·7급II·8급"
+      ]
+    }
+  },
+  "events": [
+    {
+      "id": "eomun-hanja-2026-regular115-result:1",
+      "exam_title": "2026년 제115회 정기 전국한자능력검정시험",
+      "registration_start": "2026-10-19",
+      "registration_end": "2026-10-23",
+      "exam_start": "2026-11-21",
+      "exam_start_time": null,
+      "result_date": "2026-12-18",
+      "source_record_url": "https://www.hanja.re.kr/kccpt/apply/raMainExam.do"
+    },
+    {
+      "id": "eomun-hanja-2026-occasional20-result:1",
+      "exam_title": "2026년 제20회 수시 전국한자능력검정시험",
+      "registration_start": "2026-10-21",
+      "registration_end": "2026-10-23",
+      "exam_start": "2026-11-21",
+      "exam_start_time": "15:00",
+      "result_date": "2026-12-18",
+      "source_record_url": "https://www.hanja.re.kr/kccpt/apply/eaEveryExam.do"
+    }
+  ],
+  "existing_rounds_not_modified": [
+    "제21회 수시",
+    "제22회 수시"
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10508,
+    "events_after": 10510,
+    "replaced_source_events": 0
+  }
+}

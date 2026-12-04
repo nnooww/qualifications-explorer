@@ -1,0 +1,41 @@
+{
+  "checked_at_kst": "2026-12-04",
+  "status": "exam_published_but_cumulative_threshold_unverified;_not_imported",
+  "qualification": {
+    "id": "P:2023-001704",
+    "name": "의료기기마케팅전문가",
+    "registration_number": "2023-001704",
+    "grade": "단일등급",
+    "issuer": "한국서비스인증협회",
+    "current_pqi_status": "등록완료"
+  },
+  "official_pqi_detail": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=101772",
+    "raw_path": "raw/pqi_medical_device_marketing_20261204_agent.html",
+    "sha256": "00993fba480d18dcb9c2728de4600232a253184e89bae48bc0a1070b81de3273",
+    "issuer_reported_acquisitions": {
+      "2023": 31,
+      "2024": 47,
+      "2025": 57
+    },
+    "total_through_2025": 135,
+    "2026_acquisitions": null,
+    "current_cumulative_acquisitions": null,
+    "limit": "PQI shows three annual rows and warns that issuer input can be incomplete or delayed. The 2026 total and current cumulative figure are not published on this page."
+  },
+  "issuer_exam_notice": {
+    "url": "http://www.kservicecs.com/bbs/view.php?bbs_id=notice&doc_num=564",
+    "raw_path": "raw/kservicecs_medical_marketing_2026_round7_20261204_agent.html",
+    "sha256": "864f75f32d8a50e914fd26eb7819fc20a0ea543bd2fac3ce9b2d0e15ca716289",
+    "notice_posted_at": "2026-12-01 09:45:06",
+    "round": "제7회",
+    "exam_date": "2026-12-24",
+    "exam_location": "김해대학교",
+    "result_date": "2026-12-31",
+    "exam_phase": null,
+    "registration_start": null,
+    "registration_end": null,
+    "training_lecture_date_not_exam": "2026-12-17"
+  },
+  "decision": "Keep this published future date out of the DB until an official current cumulative acquisition count over 1,000 is established. Do not treat the 2025 annual count or the 2023-2025 sum as the current cumulative total."
+}

@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-04T23:42:44+09:00",
+  "checked_at_kst": "2026-12-04T23:45:56+09:00",
   "qualification_id": "NP:기업재난관리사",
   "official_exam_listing_url": "https://www.bcdm.or.kr/examinfo/edmApplication.asp",
   "raw_listing_path": "raw/bcdm_2026_dec14_listing.html",
@@ -33,12 +33,12 @@
     }
   ],
   "database_writes_this_run": 2,
-  "database_source_events_before_run": 0,
+  "database_source_events_before_run": 2,
   "imported_this_run": true,
   "outcome": {
-    "events_before": 10488,
+    "events_before": 10490,
     "events_after": 10490,
-    "replaced_source_events": 0,
+    "replaced_source_events": 2,
     "unrelated_events_unchanged": true
   }
 }

@@ -1,0 +1,406 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html lang="ko">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=7,chrome=1">
+<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+<title>e-Test 국가공인자격</title>
+<link rel="STYLESHEET" type="text/css" href="../css/index.css">
+<link rel="STYLESHEET" type="text/css" href="../css/custom.css">
+<script language="javascript" src="/js/link_url.js"></script>
+<script language="javascript" src="/js/common.js"></script>
+<script language="JavaScript" src="/js/iosys.js"></script>
+<script src="https://code.jquery.com/jquery.min.js"></script>
+<script>
+$(function(){
+  $(".menu li").hover(function(){
+    $('ul:first',this).show();
+  }, function(){
+    $('ul:first',this).hide();
+  });
+  $(".menu>li:has(ul)>a").each( function() {
+   // $(this).html( $(this).html()+' &or;' );
+  });
+  $(".menu ul li:has(ul)")
+    .find("a:first")
+    .append("<p style='float:right;margin:-3px'>&#9656;</p>");
+});
+</script>
+<script>
+var eventHandle;
+var FlagYn = "N";
+function goLoginSubmit(){
+	var form = document.loginForm;
+
+	if( form.userId.value == "" || form.userId.value == "아이디" )
+	{
+		alert("아이디를 입력해주세요");
+		form.userId.value = "";
+		form.userId.focus();
+		return;
+	}
+
+	if( form.password.value == "" || form.password.value == "비밀번호" )
+	{
+		alert("비밀번호를 입력해주세요");
+		form.password.value = "";
+		form.password.focus();
+		return;
+	}
+
+	if(validatePWD_pre(form.password.value) == true){
+		form.FlagYn.value = "Y";
+	}else{
+		form.FlagYn.value = "N";
+	}
+
+	form.action = "https://" + form.domainName.value + "/memberLogin.do";
+	form.submit();
+}
+
+/*
+#################################
+# 기존 비밀번호 유효성 체크
+################################# */
+
+function validatePWD_pre(memPWD) {
+
+    var reg1 = /[!@$%\^&\*]+/g;					// dongjin28	pw 특수문자 유효성 규정	(!, @, $, %, ^, &, *)
+
+    
+	/*	dongjin28	특수 문자 유효성 체크 start */
+	if(reg1.test(memPWD)) {		//	특수문자 포함 시 8자리 이상
+		if( memPWD.length < 8 || memPWD.length >= 20 ) {
+			return false;
+		}	
+    } else {		//	특수문자 미포함 시 10자리 이상
+		if( memPWD.length < 10 || memPWD.length >= 20 ) {
+			return false;
+		}
+    } 
+	/*	특수 문자 유효성 체크 end */
+	
+    return true;
+}
+
+/*
+#################################
+# 아이디 및 비밀번호 입력 Check
+################################# */
+function idInputCheck( inputObj )
+{
+if( !isAlphaNum( inputObj ) )
+{
+alert("영문 또는 숫자조합으로 입력해주세요");
+inputObj.value = "";
+}
+}
+
+/*
+#############################
+# 회원정보 수정
+############################# */
+function goMemberModify()
+{
+var form = document.modifyForm;
+form.submit();
+}
+
+/*
+#############################
+# 엔터시 로그인
+############################# */
+function goEnterSubmit()
+{
+	/* event.keyCode 13은 Enter Key를 말한다. */
+	if( event.keyCode == 13 )
+	{
+		goLoginSubmit();
+	}
+}
+
+/*
+#############################
+# 엔터시 Passwd로
+############################# */
+function goEnterID()
+{
+	var form = document.loginForm;
+
+	if( event.keyCode == 13 ){
+		form.password.focus();
+	}
+}
+
+/*
+##################################
+# 메인 팝업창 표시
+################################## */
+
+
+/*
+##################################
+# 이벤트 확인
+################################## */
+function goPopup( seqNo, width, height )
+{
+eventHandle = window.open("/eventread.do?domaincode=D0600001&seqno=" + seqNo,"event","left=0, top=0, width=" + width + ", height=" + height);
+}
+
+function iframe_autoresize(arg)
+{
+arg.height = eval(arg.name+".document.body.scrollHeight");
+}
+
+/*
+##########################################
+# 고객센터
+########################################## */
+function goVoc()
+{
+window.open('/jsp/info/go_voc_etest.jsp?SERVICE_CODE=00300', '_blank', 'toolbar=no, status=no, scrollbars=yes, resizeable=no,width=810 ,height=680,screenX=100,screenY=100,left=10,top=10' ) ;
+}
+
+
+function goWindowPopup(stUrl, target, prop)
+{
+window.open( stUrl, target, prop );
+}
+
+/* 쿠키셋팅 */
+function setCookie( name, value, expiredays ) 
+{   
+var todayDate = new Date();
+todayDate.setDate( todayDate.getDate() + expiredays );    
+document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toGMTString() + ";"   
+}
+
+
+function getCookie( name ) 
+{   
+var nameOfCookie = name + "=";    
+var x = 0;    
+while ( x <= document.cookie.length )   
+{   
+var y = (x+nameOfCookie.length);  
+if ( document.cookie.substring( x, y ) == nameOfCookie ) 
+{   
+if ( (endOfCookie=document.cookie.indexOf( ";", y )) == -1 )  
+endOfCookie = document.cookie.length;         
+return unescape( document.cookie.substring( y, endOfCookie ) ); 
+
+} 
+
+x = document.cookie.indexOf( " ", x ) + 1; 
+
+if ( x == 0 ) 
+
+break; 
+
+} 
+
+return "";  
+} 
+
+function fn_it() {
+window.open("/jsp/fun/fun.jsp","","width=760, height=517");
+}
+
+function goBoard(num, seqno)
+{
+	var form = document.paramForm;
+
+	if( num == 1 )
+	{
+		form.action = "/notice.do";
+	}
+	else if( num == 2 )
+	{
+		form.action = "/news.do";
+	}
+	else if( num == 3 )
+	{
+		form.action = "/noticeread.do";
+		form.seqno.value = seqno;
+	}
+	else if( num == 4 )
+	{
+		form.action = "/newsread.do";
+		form.seqno.value = seqno;
+	}
+
+	form.submit();
+}
+
+var bstart = true;
+var step = -1, stime = 10, wtime = 1000, ep;
+var sleep = stime, cell = 230, total = 2, width = cell * total;
+
+</script>
+
+</head>
+<body>
+
+<div class="wrap">
+	<div class="container">	
+		<div class="top" >
+		
+			<img src="/images/main_201008/main_topmenu.gif" width="354" height="11"  usemap="#Map2" style="float:right;"/>
+		
+		</div>
+		<div class="left">
+			<div class="logo"><a href="/"><img src="/images/main/etest-professionals.png" width="190" /></a></div>
+			<div class="login-box">			
+				<div class="login-title"><img src="/images/main/xs-login.png" width="94" height="15" border="0" alt="e-Test"></div>
+		
+				<form action="" method="post" name="loginForm">
+					<input type="hidden" name="domainName" value="www.e-test.co.kr" >
+					<input type="hidden" name="FlagYn">			
+					<input name="userId" id="id" type="text" maxlength="20" onKeyPress="goEnterID();" value="아이디" class="login-id" placeholder="아이디" onfocus="this.value =''" >
+					<input name="password" id="id" type="password" maxlength="30" onKeyPress="goEnterSubmit();" value="패스워드" class="login-pwd" placeholder="패스워드" onfocus="this.value =''">
+					<a href="#"  onclick="goLoginSubmit();" class="login-btn btn-success">LOGIN</a>
+				</form>
+				<span class="login-txt"><a href="/jsp/main/login/member.jsp">ㆍ회원가입 </a>&nbsp;<a href="/jsp/main/login/pw_search.jsp">ㆍID/PW 찾기</a></span>
+						
+			</div>
+
+		<div class="banner">
+			<a href="http://blog.naver.com/kope_best" target="_blank"><img src="/images/banner/kope_best2.gif" width="180" height="32" border="0" alt="KOPE 블로그"></a>	
+			<a href="#" onclick="goLink(1,7);" ><img src="/images/banner/cert_org.gif" width="180" height="32" border="0"/></a>
+			<!-- <a href="https://pf.kakao.com/_RhHvxl" target="_blank"><img src="/images/banner/katalk2.gif" width="180" height="82" border="0" alt="카카오톡 플러스친구"></a> -->
+		</div>
+		</div>
+		<div class="contents">
+			<div class='menu-bar'>
+				<ul class="menu">
+					<li><a href="#" onclick="goLink(1,0);">e-Test 소개</a>
+					  <ul class="submenu">
+						<li><a href="#" onclick="goLink(1,1);">e-Test란?</a></li>
+						<li><a href="#" onclick="goLink(1,2);">출제기준안내</a></li>
+						<li><a href="#" onclick="goLink(1,3);">e-Test 연혁</a></li>
+						<li><a href="#" onclick="goLink(1,4);">e-Test 자격혜택</a></li>
+						<li><a href="#" onclick="goLink(1,5);">활용 기업 및 학교</a></li>
+						<li><a href="#" onclick="goLink(1,6);">e-Test 홍보자료</a></li>
+						<li><a href="#" onclick="goLink(1,7);">자격관리기관 소개</a></li>
+					  </ul>
+					</li>
+					<li><a href="#" onclick="goLink(2,0);">시험 신청</a></li> 
+					<li><a href="#" onclick="goLink(3,0);">성적 확인</a></li> 
+					<li><a href="#" onclick="goLink(4,0);">My e-Test</a>
+					  <ul class="submenu">
+						<li><a href="#" onclick="goLink(4,1);">시험신청현황및 변경 취소</a></li>
+						<li><a href="#" onclick="goLink(4,2);">성적확인 및 성적표 발급</a></li>
+						<li><a href="#" onclick="goLink(4,3);">자격증 현황 및 발급</a></li>
+						<!-- <li><a href="#" onclick="goLink(4,4);">보수교육 신청</a></li>
+						<li><a href="#" onclick="goLink(4,5);">진행중인 학습</a></li> -->
+						<li><a href="#" onclick="goLink(4,6);">수강 history</a></li>
+						<li><a href="#" onclick="goLink(4,7);">수강 신청 취소</a></li>
+					  </ul>
+					</li> 
+					<li><a href="#" onclick="goLink(5,0);">대비 방법</a>
+					  <ul class="submenu">
+						<li><a href="#" onclick="goLink(5,1);">온라인교육</a></li>
+						<li><a href="#" onclick="goLink(5,2);">모의고사</a></li>
+						<li><a href="#" onclick="goLink(5,3);">e-Test 교재 소개</a></li>
+						<li><a href="#" onclick="goLink(5,4);">e-Test 역량 강화 교육</a></li>
+					  </ul>
+					</li> 
+					<li><a href="#" onclick="goLink(6,0);">고객센터</a>
+					  <ul class="submenu">
+						<li><a href="#" onclick="goLink(6,1);">공지사항</a></li>
+						<li><a href="#" onclick="goLink(6,2);">1:1 문의</a></li>
+					  </ul>
+					</li> 
+				</ul>	  
+			</div>
+			<div class="main-visual"></div>
+		</div><!-- contents -->
+	</div><!-- container -->	
+
+</div><!-- wrap -->
+<div class="testimonals">
+	<div class="testimonal"><a href="#" onclick="window.open('https://files.e-test.co.kr/commonfile/pics/etest/back/202511/MjAyNrPiILssKPAz8GksPiw7V8x1764313378754.jpg', '_blank'); return false;">연간 정기시험 일정</a></div>
+	<div class="testimonal"><a href="/apply01.do">시험신청</a></div>
+	<div class="testimonal"><a href="/ticketprint01.do">수험표 출력</a></div>
+	<div class="testimonal"><a href="#" onclick="goWindowPopup('/images/L01/data.html','pop','resizable=no,width=1000,height=680,scrollbars=no')">응시자 사전안내</a></div>
+	<div class="testimonal"><a href="/certificate.do">자격증 발급</a></div>
+	<div class="testimonal"><a href="#" onclick="goLink(5,2);">모의고사</a></div>
+	<div class="testimonal"><a href="#" onclick="goLink(5,1);">온라인 강의</a></div>
+	<div class="testimonal"><a href="/help04List.do">시험장 확인</a></div>
+	<div class="testimonal"><a href="#" onclick="goLink(6,2);">1:1 문의</a></div>
+	<div class="testimonal"><a href="#" onclick="goLink(5,4);">e-Test 역량 강화 교육</a></div>
+</div><!-- testimonals -->
+
+<div class="news">
+	<div class="article"><p class="mt12">국가공인자격<br>학생기록부(NEIS)에 등재 가능<br><a href="/jsp/introduction/intro04.jsp" class="btn-primary">&nbsp;세부사항&nbsp;</a></p></div>
+	<div class="article"><p class="mt12">대학 학점인증자격<br>1급-6학점, 2급-4학점 부여<br><a href="/jsp/introduction/intro04.jsp" class="btn-primary">&nbsp;세부사항&nbsp;</a></p></div>
+	<div class="article"><p class="mt12">군 간부(장교,부사관) 선발시 가산점<br>군 특기적성 기술행정병 분류<br><a href="/jsp/utilize/noncom.jsp" class="btn-primary">&nbsp;세부사항&nbsp;</a></p></div>
+</div>
+
+<div class="partner">
+	<div class="title" >
+		<a href="/jsp/introduction/intro05.jsp"><img src="/images/main_201008/title_com.gif" alt="활용기업 및 학교" width="140" height="12" /></a>
+	</div>
+	<div class="company" >
+		<img src="/images/main/partner.cc56e966c1b1.png" usemap="#partner-logo"/>
+		<map name="partner-logo"><area shape="rect" coords="697,0,780,25" href="http://www.dkc.ac.kr/" target="_blank"/></map>
+	</div>
+</div>
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" style="background-image:url(/images/main_201008/back_com.jpg); background-repeat:repeat-x; background-position:left top;">
+  <tr>
+    <td style="padding:19px 0 20px 30px;"><img src="/images/main_201008/copyright.gif" alt="copyright" width="887" height="104" usemap="#info"/></td>
+  </tr>
+</table>
+<map name="Map" id="info">
+<area shape="rect" coords="193,0,242,15" href="/jsp/introduction/intro01.jsp" alt="사업소개" />
+<area shape="rect" coords="249,2,291,17" href="#" alt="사업제휴" />
+<area shape="rect" coords="301,1,382,17" href="/jsp/main/other001.jsp" alt="개인정보처리방침" />
+<area shape="rect" coords="390,1,440,17" href="/jsp/main/other03.jsp" alt="이용약관" />
+<area shape="rect" coords="450,2,558,18" href="/jsp/main/other02.jsp" alt="이메일주소무단수집거부" />
+<area shape="rect" coords="570,2,667,19" href="/jsp/main/inquiry.jsp" alt="시험대행서비스문의" />
+</map>
+
+<form action="" method="post" name="paramForm">
+  <input type="hidden" name="domaincode" value="D0600001">
+  <input type="hidden" name="seqno">
+</form>
+<map name="Map2">
+  <area shape="rect" coords="8,0,42,11" href="/index.jsp" alt="Home"/>
+  <area shape="rect" coords="60,0,93,11" href="/jsp/main/login/login.jsp" alt="로그인">
+  <area shape="rect" coords="108,0,147,11" href="/jsp/main/login/member.jsp" alt="회원가입">
+  <area shape="rect" coords="163,0,226,11" href="/jsp/main/help01.jsp" alt="e-Test 도우미">
+  <area shape="rect" coords="243,0,282,11" href="/qna.do" alt="고객센터">
+  <area shape="rect" coords="243,0,282,11" href="/qna.do" alt="고객센터">
+  <area shape="rect" coords="300,0,345,11" href="/jsp/sitemap/sitemap.jsp" alt="사이트맵">
+</map>
+<map name="Map1">
+  <area shape="rect" coords="7,0,42,11" href="/index.jsp" alt="Home"/>
+  <area shape="rect" coords="54,0,96,11" href="/logOut.do" alt="로그아웃">
+  <area shape="rect" coords="118,0,158,11" href="/formmodify.do" alt="정보수정">
+  <area shape="rect" coords="176,0,236,11" href="/jsp/main/help01.jsp" alt="e-Test 도우미">
+  <area shape="rect" coords="257,0,297,11" href="/qna.do" alt="고객센터">
+  <area shape="rect" coords="311,0,348,11" href="/jsp/sitemap/sitemap.jsp" alt="사이트맵">
+</map>
+</body>
+</html>

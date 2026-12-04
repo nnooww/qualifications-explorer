@@ -1,0 +1,37 @@
+{
+  "checked_at_kst": "2026-12-05",
+  "qualification_id": "P:2023-002995",
+  "qualification_name": "전력거래사",
+  "registration_number": "2023-002995",
+  "issuing_body": "한국전력거래소",
+  "family": "private",
+  "pqi": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=104999",
+    "raw_path": "raw/power_trader_20261205_pqi.html",
+    "sha256": "35d77a9212425666a5022c6ca07bd0653216eb147d97ffc06f82dd042c744069",
+    "acquisition_count_by_year": {
+      "2023": 94,
+      "2024": 126,
+      "2025": 68
+    },
+    "published_years_sum": 288,
+    "2026_acquisition_count": null,
+    "lifetime_total_confirmed_above_1000": false,
+    "note": "PQI는 최근 5년 동안 발급기관이 입력한 수치만 표시하며, 누락 가능성을 명시한다. 따라서 288명은 공개된 2023~2025년 합계이지 검증된 최종 누적치가 아니다."
+  },
+  "confirmed_schedule_not_imported": {
+    "official_announcement_url": "https://new.kpx.or.kr/board.es?act=view&bid=0042&list_no=78107&mid=a11201000000&nPage=1",
+    "official_pdf_url": "https://new.kpx.or.kr/boardDownload.es?bid=0042&list_no=78107&seq=2",
+    "raw_notice_path": "raw/power_trader_20261205_kpx_notice.html",
+    "notice_sha256": "1c38226b5e4384e2a5eb5cab3c5ea0130594eb987e216f5ced0c39d40a9ff4a4",
+    "raw_pdf_path": "raw/power_trader_20261205_kpx_plan.pdf",
+    "pdf_sha256": "0ffc1c7a5f3c91b590c01cb960204f931402c7c74740a7ee595c78bd7166501a",
+    "round": "2026년 제4회 제2차",
+    "registration_start": "2026-11-19",
+    "registration_end": "2026-11-22",
+    "exam_date": "2026-12-12",
+    "result_date": "2027-01-08",
+    "status": "deferred_acquisition_threshold_unverified"
+  },
+  "database_modified": false
+}
