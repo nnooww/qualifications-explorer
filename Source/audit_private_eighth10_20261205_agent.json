@@ -1,0 +1,280 @@
+{
+  "checked_at_kst": "2026-12-05T23:54:44+09:00",
+  "scope": "Eighth cohort of ten distinct current PQI private qualifications, 2025 acquisitions >1000, no saved event on/after 2026-12-05.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "official_sources": {
+    "kita_exam": {
+      "url": "https://newtradecampus.kita.net/page/user_certificate_exam1",
+      "raw_path": "raw/private_eighth10_kita_exam_20261205_agent.html",
+      "sha256": "d69749ee81d079e75ca521db02c13ca64624280944b553f11888f0c094169c7c",
+      "bytes": 189546,
+      "page_encoding": "utf-8"
+    },
+    "moms_notice": {
+      "url": "https://momsbodycare.com/bbs/board.php?bo_table=notice",
+      "raw_path": "raw/private_eighth10_moms_notice_20261205_agent.html",
+      "sha256": "a805f6e7225b74f669a9873d9dfe0ee1f5b764f6a5531ea9e758e318c6b5882e",
+      "bytes": 24921,
+      "page_encoding": "utf-8"
+    },
+    "bookplays_courses": {
+      "url": "http://www.bookplays.com/main/?skin=22.html",
+      "raw_path": "raw/private_eighth10_bookplays_courses_20261205_agent.html",
+      "sha256": "8ea1748e426d5c2eba5c9e79c15433e7aeb0c027ed26294ee3f05d3ec333bafc",
+      "bytes": 13401,
+      "decoded_raw_path": "raw/private_eighth10_bookplays_courses_20261205_agent_decoded.html",
+      "decoded_sha256": "db38849ba51292bcd725a291f973cce1d0be8c8586b7e8f7183f2a706effdc61",
+      "decoded_bytes": 142760,
+      "transport_note": "gzip body without Content-Encoding response header",
+      "page_encoding": "utf-8"
+    },
+    "kshu_education": {
+      "url": "https://www.kshu.or.kr/bbs/board.php?bo_table=education_02",
+      "raw_path": "raw/private_eighth10_kshu_education_20261205_agent.html",
+      "sha256": "a8a7142a1f4f06ea89922dac92aa93edcfae26174e542245542605e75680f504",
+      "bytes": 77174,
+      "page_encoding": "utf-8"
+    },
+    "korea_edu_roasting": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=519",
+      "raw_path": "raw/private_eighth10_korea_edu_roasting_20261205_agent.html",
+      "sha256": "34e2ce3998853a6653d8ed19337faa1f7da92fac943c060ad8f43a0d1ed247ee",
+      "bytes": 139359,
+      "page_encoding": "utf-8"
+    },
+    "skiprope_training": {
+      "url": "http://skiprope.co.kr/index.php?menu=training&sub=1",
+      "raw_path": "raw/private_eighth10_skiprope_training_20261205_agent.html",
+      "sha256": "145d95227f0f3bc16c21472d00d651cedfaa2ed39eda14a46b07172bbac8602e",
+      "bytes": 31493,
+      "page_encoding": "utf-8"
+    }
+  },
+  "access_failures": [
+    {
+      "url": "https://www.pqi.or.kr/cmm/fileDownload.do",
+      "method": "POST",
+      "source": "PQI 신용관리사 2026 시행 공고 attachment",
+      "http_status": 401
+    },
+    {
+      "url": "https://www.cica.or.kr/",
+      "failure": "ConnectTimeout"
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2008-0013",
+      "name": "국제무역사",
+      "issuer": "한국무역협회",
+      "acquisitions_2025": 3144,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=24",
+        "raw_path": "raw/private_eighth10_pqi_2008_0013_20261205_agent.html",
+        "sha256": "85d40824ddfd4900a5d8715c17ccb3e6e601d01e19ff39e120f2069df2618d5b",
+        "bytes": 73566,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "한국무역협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.kita.net"
+      },
+      "issuer_source_key": "kita_exam",
+      "status": "last_round_past_next_round_unpublished",
+      "finding": "The issuing KITA exam page still shows round 67 on 2026-11-28 and its planned result announcement on 2026-12-04. Both dates are past on 2026-12-05. It contains no dated 2027/2028 round."
+    },
+    {
+      "qualification_id": "P:2019-003839",
+      "name": "임산부운동처방사",
+      "issuer": "(주)맘스",
+      "acquisitions_2025": 2226,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=65048",
+        "raw_path": "raw/private_eighth10_pqi_2019_003839_20261205_agent.html",
+        "sha256": "06421667d59f1b21c63f5bd672c6781c5be71676327adb3177eb18a985329cca",
+        "bytes": 52382,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "(주)맘스",
+        "published_exam_schedule": "",
+        "listed_homepage": "momsbodycare.com"
+      },
+      "issuer_source_key": "moms_notice",
+      "status": "issuer_notice_no_future_exam_day",
+      "finding": "The issuer's public notices do not announce a 2026-12-05-or-later exam day for this registration. Training/course openings are not certificate exam dates."
+    },
+    {
+      "qualification_id": "P:2008-0429",
+      "name": "신용관리사",
+      "issuer": "신용정보협회",
+      "acquisitions_2025": 2040,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+        "raw_path": "raw/private_eighth10_pqi_2008_0429_20261205_agent.html",
+        "sha256": "70390ce15478d6535ca1029d8361e4615aed23e578ac8786b675e60dc50ee9ea",
+        "bytes": 63700,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "신용정보협회",
+        "published_exam_schedule": "2026년도 국가공인 신용관리사 자격시험 시행 공고.pdf",
+        "listed_homepage": "www.cica.or.kr"
+      },
+      "issuer_source_key": null,
+      "status": "pqi_pdf_link_download_denied_issuer_site_timeout",
+      "finding": "PQI links only a 2026 issuer exam PDF. Its download endpoint returned HTTP 401 during this audit and the issuer's cica.or.kr site timed out. Thus the PDF's remaining result dates, if any, could not be verified; no 2027/2028 date is known from the accessible primary pages."
+    },
+    {
+      "qualification_id": "P:2018-005340",
+      "name": "초등책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "acquisitions_2025": 1700,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59363",
+        "raw_path": "raw/private_eighth10_pqi_2018_005340_20261205_agent.html",
+        "sha256": "db33bc2a78cb52c0cdbd3d4aff3d4649b374a36180a7f4874fe5d0c5599e7ab6",
+        "bytes": 71512,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 한국책놀이지도사협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.bookplays.com"
+      },
+      "issuer_source_key": "bookplays_courses",
+      "status": "issuer_course_dates_not_exam_dates",
+      "finding": "The bookplay association lists class sessions but no separately dated future examination for this exact registration. Some classes occur in December 2026; their dates were excluded."
+    },
+    {
+      "qualification_id": "P:2015-001256",
+      "name": "안전요원",
+      "issuer": "사단법인 대한안전연합",
+      "acquisitions_2025": 1613,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=23779",
+        "raw_path": "raw/private_eighth10_pqi_2015_001256_20261205_agent.html",
+        "sha256": "9f40103312af133dd5317d7d2146dd05294f3ff95efd91b1dd4feeb510968d87",
+        "bytes": 80935,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 대한안전연합",
+        "published_exam_schedule": "",
+        "listed_homepage": "kshu.or.kr"
+      },
+      "issuer_source_key": "kshu_education",
+      "status": "issuer_education_board_no_exact_exam_day",
+      "finding": "The safety alliance's education board did not publish a future sitting tied to 안전요원 registration 2015-001256. Safety training dates are not substituted for certificate exams."
+    },
+    {
+      "qualification_id": "P:2017-003336",
+      "name": "커피로스팅마스터",
+      "issuer": "한국커피바리스타협의회",
+      "acquisitions_2025": 1589,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45728",
+        "raw_path": "raw/private_eighth10_pqi_2017_003336_20261205_agent.html",
+        "sha256": "b876e0e2d750178ce2e5a7aee39420e4afdeb6dac4a97e6d3e3fbc024600facb",
+        "bytes": 56661,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "한국커피바리스타협의회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "issuer_source_key": "korea_edu_roasting",
+      "status": "individual_online_assessment_no_common_day",
+      "finding": "The training operator identifies registration 2017-003336 and issuing body. Its certificate assessment is online after individual course completion, without a shared exam day. Displayed sample dates are not a public sitting."
+    },
+    {
+      "qualification_id": "P:2023-001378",
+      "name": "영어독서문해력자격인증",
+      "issuer": "케이알에스에이(KRSA)영어독서코칭전문가협회",
+      "acquisitions_2025": 1172,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=102342",
+        "raw_path": "raw/private_eighth10_pqi_2023_001378_20261205_agent.html",
+        "sha256": "22d3c02ed5826c4a72e7e8e3975a1a648b3cee722094038886f3b2469654bfc1",
+        "bytes": 68674,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "케이알에스에이(KRSA)영어독서코칭전문가협회",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "issuer_source_key": null,
+      "status": "issuer_homepage_unlisted_no_primary_calendar_found",
+      "finding": "PQI lists no issuer homepage or exam schedule for this registration. Exact-issuer public searches found no primary 2026-12/2027/2028 calendar; similarly named English-reading products cannot establish this credential's date."
+    },
+    {
+      "qualification_id": "P:2024-004478",
+      "name": "노인돌봄생활지원사",
+      "issuer": "한국안전돌봄",
+      "acquisitions_2025": 1165,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=117575",
+        "raw_path": "raw/private_eighth10_pqi_2024_004478_20261205_agent.html",
+        "sha256": "b60388c095e5cca8a3e20677780ef4eea4a2351ff5d1579457370215b15ac354",
+        "bytes": 51979,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "한국안전돌봄",
+        "published_exam_schedule": "",
+        "listed_homepage": ""
+      },
+      "issuer_source_key": null,
+      "status": "issuer_homepage_unlisted_no_primary_calendar_found",
+      "finding": "PQI lists no homepage or exam schedule for this 한국안전돌봄 registration. The same qualification name is used by many other issuers, whose calendars cannot be mapped here."
+    },
+    {
+      "qualification_id": "P:2021-004929",
+      "name": "줄넘기지도자",
+      "issuer": "사단법인 대한민국줄넘기협회",
+      "acquisitions_2025": 1151,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85399",
+        "raw_path": "raw/private_eighth10_pqi_2021_004929_20261205_agent.html",
+        "sha256": "92a70abeeafcb162d80159d1c4c1b8fec0a0fb74b1bceac6b5225ce3ef9702d0",
+        "bytes": 73079,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 대한민국줄넘기협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "skiprope.co.kr"
+      },
+      "issuer_source_key": "skiprope_training",
+      "status": "issuer_training_dates_not_exam_dates",
+      "finding": "The skip-rope association's training page shows no future qualification exam for registration 2021-004929. Training sessions and competitions are separate events."
+    },
+    {
+      "qualification_id": "P:2014-4410",
+      "name": "인명구조",
+      "issuer": "사단법인 대한안전연합",
+      "acquisitions_2025": 1050,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=19145",
+        "raw_path": "raw/private_eighth10_pqi_2014_4410_20261205_agent.html",
+        "sha256": "f41d4b3963584d24ca4358db513af11bd4dad2e3b413bcabf67c0299072c70ce",
+        "bytes": 62797,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 대한안전연합",
+        "published_exam_schedule": "",
+        "listed_homepage": "kshu.or.kr"
+      },
+      "issuer_source_key": "kshu_education",
+      "status": "issuer_education_board_no_exact_exam_day",
+      "finding": "The safety alliance's education board did not publish a future sitting tied to 인명구조 registration 2014-4410. Dates for national 수상구조사 or other lifeguard certificates are distinct."
+    }
+  ],
+  "method_limit": "No missing date is inferred from courses, individual assessment, other issuers, a different qualification, or a 2026 file title alone. An empty page or access failure does not prove no future exam exists. 2025 acquisitions exceed 1000 and thus establish the lifetime total is above 1000, but may omit earlier years."
+}

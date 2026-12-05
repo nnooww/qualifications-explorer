@@ -1,0 +1,360 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible"  content="IE=edge"/>
+
+
+
+
+<title>한국공인회계사회 AT자격시험</title>
+<link rel="icon" href="/home/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="/home/css/bxslider.css" />
+<link rel="stylesheet" type="text/css" href="/home/css/sub.css" />
+<link rel="stylesheet" href="/webvol_com/daumeditor/css/content_view.css" type="text/css" charset="utf-8"/>
+
+
+<script type="text/javascript" src="/home/js/common.js"></script>
+<script type="text/javascript" src="/home/js/flash_menu.js"></script>
+
+
+
+
+
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.const.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/prototype-1.6.1.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.prototype.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.string.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.util.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/common.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/controls.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/ajax.js"></script>
+<!-- script language="javascript" type="text/javascript" src="/webvol_com/include/js/ajax-dynamic-content.js"></script> -->
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/calendar.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.fw.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/json2.js"></script>
+
+</head>
+
+
+
+
+<script language="javascript" type="text/javascript">
+//<![CDATA[
+    goLoginTop = function() {
+        if (document.ftop.tuser_id.value == "ID") {
+            alert("ID를 입력하여 주십시오.");
+            document.ftop.tuser_id.focus();
+            return false;
+        }
+        if (document.ftop.tpswd.value == "비밀번호") {
+            alert("비밀번호를 입력하여 주십시오.");
+            document.ftop.tpswd.focus();
+            return false;
+        }
+        if (!fv(document.ftop)) { return false; }
+        return true;
+    };
+    goLoginMain = function() {
+        if (document.fmain.user_id.value == "ID") {
+            alert("ID를 입력하여 주십시오.");
+            document.fmain.user_id.focus();
+            return false;
+        }
+        if (document.fmain.pswd.value == "비밀번호") {
+            alert("비밀번호를 입력하여 주십시오.");
+            document.fmain.pswd.focus();
+            return false;
+        }
+        if (!fv(document.fmain)) { return false; }
+        return true;
+    };
+    focusPswd = function(ctrl) {
+        if (ctrl.value=='비밀번호') {
+            ctrl.value='';
+            var input=ctrl;
+            var input2= input.cloneNode(false);
+            input2.type='password';
+            input.parentNode.replaceChild(input2,input);
+            input2.focus();
+        }
+    }
+    function noenter() {
+          return !(window.event && window.event.keyCode == 13);
+    }
+//]]>
+ 
+</script>
+
+
+<!--<img src="/home/images/h1_logo_maintop_new.png" />-->
+
+<body>
+<div id="wrap">
+
+	
+		
+	<!-- tnb start -->
+	<div class = "head">
+		<div class="in">
+		
+			<h1 class="logo"><a href="/home/main.jsp"><img src="/home/images/new_logo.png" alt="로고" /></a></h1>
+			
+		<p style="position:absolute; left:50%; margin-left:-142px; top:20px;"><img src="/home/images/h1_logo_maintop_new.png" /><p>
+			<ul>		
+				<!--li class="bg bg01"><a href="/relief/main.jsp">완화검정시험</a></li-->
+ 				<!-- 로그인안했을경우 -->
+				
+				<li class="icon icon01"><a href="/home/member/login.jsp">로그인</a></li>
+				<li class="icon icon02"><a href="/home/member/join.jsp">회원가입</a></li>
+				
+			</ul>
+		</div>
+	</div>
+	<!-- //tnb end -->
+
+	<!-- gnb start -->
+
+
+<!--<img src="/home/images/h1_logo_maintop_new.png" />-->
+	<div class="gnb">
+		<ul class="gnb_dpe1">
+
+			<li class="gnb_dpe13"><a href="/home/at/at01001l.jsp" class="">AT란?</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/at/at01001l.jsp">AT자격 소개</a></li>
+					<li><a href="/home/at/at02001l.jsp">AT자격 종류 및 검정기준</a></li>
+					<li><a href="/home/at/at03001l.jsp">자격취득자 지원</a></li>
+					<li><a href="/home/at/at04001l.jsp">실무검정프로그램 및 응시료</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe11"><a href="/home/info/info01001l.jsp" class="">수험정보</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/info/info01001l.jsp">자격시험 등급안내</a></li>
+					<li><a href="/home/info/info02001l.jsp">연간 수험일정</a></li>
+					<li><a href="/home/info/info09001l.jsp">비대면시험 안내</a></li> <!-- 2022.07.10 changed. info03001l.jsp 시험장소 안내 -->
+					<li><a href="/home/info/info04001l.jsp">교재안내</a></li>
+					<li><a href="/home/info/info05001l.jsp">학원안내</a></li>
+					<li><a href="/home/info/info06001l.jsp">합격률</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe12"><a href="/home/recp/recp01001l.jsp" class="">원서접수/자격증신청 안내</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/recp/recp01001l.jsp">접수 유의사항</a></li>
+					<li><a href="/home/recp/recp02001l.jsp">개인원서접수 안내</a></li>
+					<li><a href="/home/recp/recp03001l.jsp">단체원서접수 안내</a></li>
+					<li><a href="/home/recp/recp04001l.jsp">사진 등록 유의사항</a></li>
+					<li><a href="/home/recp/recp05001l.jsp">자격증 발급안내</a></li> <!-- 2022.07.10 changed. 자격증 신청 및 (재)발급안내 -->
+					<li><a href="/home/recp/recp06001l.jsp">합격자 발표</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe12"><a href="/home/edu/edu01001l.jsp" class="">보수교육/자격갱신</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/edu/edu01001l.jsp">보수교육 및 자격갱신 안내</a></li>
+					<li><a href="/home/edu/edu03001l.jsp">보수교육대상 조회 및 갱신신청</a></li>
+					<li><a href="/home/edu/edu02001l.jsp">자격갱신신청 처리현황</a></li>
+					<li><a href="/home/edu/edu04001l.jsp">보수교육 이수시간(수강완료)</a></li>
+					<li><a href="/home/edu/edu05001l.jsp" target="_blank">보수교육사이트 바로가기</a></li> <!-- 2025.12.18 added -->
+					<!--li><a href="http://atedu.kicpa.or.kr" target=_new>보수교육사이트 바로가기</a></li-->
+				</ul>
+			</li>
+			<li class="gnb_dpe15"><a href="/home/job/job01001l.jsp" class="">구인·구직정보</a>
+				<ul class="gnb_dpe2">
+ 					<!-- <li><a href="/home/job/job01001l.jsp">구인/구직사이트 안내</a></li> --> <!-- 2025.11.01 deleted -->
+					<li><a href="/home/job/job02001l.jsp">구인정보</a></li>
+					<!--li><a href="/home/job/job04001l.jsp">이용안내</a></li-->
+				</ul>
+			</li>
+			<li class="gnb_dpe16"><a href="/home/help/help01001l.jsp" class="on">고객센터</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/help/help01001l.jsp">공지사항</a></li>
+					<li><a href="/home/help/help02001l.jsp">FAQ</a></li>
+					<li><a href="/home/help/help03001l.jsp">Q&A</a></li>
+					<li><a href="/home/help/help06001l.jsp?bbs_man_sno=22">자료실</a></li> <!-- <li><a href="/home/help/help06002l.jsp">자료실</a></li> -->
+					<!--li><a href="/home/help/help06001l.jsp">자료실</a></li-->
+					<li><a href="/home/help/help05001l.jsp">문의처</a></li>
+				</ul>
+			</li>
+			
+			<li class="gnb_dpe17"><a href="/home/mypage/myp02002l.jsp" class="">마이페이지</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/mypage/myp01001l.jsp">나의 정보관리</a></li>
+					<li><a href="/home/mypage/myp02002l.jsp">나의 수험관리</a></li>
+					<li><a href="/home/mypage/myp04001l.jsp">나의 글관리</a></li>
+				</ul>
+			</li>
+		
+		</ul>
+	</div>
+	<!-- //gnb end -->
+
+
+
+
+
+
+
+
+
+        <!--topnav-->
+
+
+        
+         <div class = "sub_visual6"></div>
+		
+		
+
+
+
+
+
+
+
+
+
+
+<!--container-->
+		<div id="container">
+			<div class="connav_left">
+
+		<div class = "lnb">
+			<div class = "lnbin">
+				<div class = "lnbt">고객센터</div>
+				<div class = "lnbb">
+				<ul class="subnav">
+					<li><a href="/home/help/help01001l.jsp" class="on">공지사항</a></li>
+					<li><a href="/home/help/help02001l.jsp" class="">FAQ</a></li>
+					<li><a href="/home/help/help03001l.jsp" class="">Q&A</a></li>
+					<li><a href="/home/help/help06002l.jsp" class="">자료실</a></li>
+					<li><a href="/home/help/help05001l.jsp" class="">문의처</a></li>
+				</ul>
+				</div>
+			</div>
+		</div> 
+
+			</div>
+
+            <div class="connav_right">
+                <div class="sub_titlenav">
+                    <div class="ctitle">공지사항</div>
+                    <div class="location"><span class="home">HOME</span> >  고객센터 > <strong>공지사항</strong>
+                        <a href="/home/help/help01001v.jsp?1=1&amp;bbs_sno=21830&amp;page_count=&amp;print_yn=Y" target="_blank" title="새창으로 열림" onclick="window.open(this.href,'popPrint','width=800,height=600,scrollbars=yes');return false;"><img src="../images/btn_pageprint.gif" alt="화면인쇄" class="print" /></a>
+                    </div>
+                </div>
+                <table border="1" cellspacing="0" class="board_view">
+                    <colgroup>
+                         <col width="20%"  />
+                        <col width="80%"  />
+                    </colgroup>
+                    <tr>
+                         <th>제목 </th>
+                        <td>[중요] 제95회 AT비대면시험 수험자 공지사항</td>
+                    </tr>
+                    
+                                         
+                    <tr>
+                        <th>내용 </th>
+                        <td class="textarea" class="tx-content-container" style="border-left:0px none;padding:10px 10px;">
+                        <p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_13.gif?v=2" border="0" class="txc-emo" style="font-size: 9pt;"><b style="font-size: 9pt;">&nbsp;응시중 허용 계산기 : 일반 사무용 계산기, 더존프로그램 내장 계산기,&nbsp;<u>윈도우 내장 계산기(76회부터 허용)</u></b></p><p></p><p></p><p><br></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_10.gif?v=2" border="0" class="txc-emo"><span style="font-size: 9pt;">&nbsp;<span style="color: rgb(255, 0, 0);"><b>95</b></span></span><font color="#ff0000" style="font-size: 9pt;"><b>회&nbsp;AT시험은 더존교육용프로그램 2026년 8월 버전(SmartA_CPA_2026_2026082801.exe</b></font><font color="#ff0000" style="font-size: 9pt;"><b>)으로 시행되며,&nbsp;</b></font></p><p></p><p></p><p><b><span style="color: rgb(255, 0, 0);">&nbsp; &nbsp; &nbsp; &nbsp; 구버전으로 응시하여 발생하는 불이익에 대하여 본회는 책임지지 않음을 알려드립니다.</span></b></p><p><b style="font-size: 9pt;"><span style="color: rgb(255, 0, 0); font-size: 8pt;"><span style="font-size:8pt;">※</span>&nbsp;</span></b><b style="font-size: 9pt;"><span style="color: rgb(255, 0, 0); font-size: 9pt;">파로스 프로그램으로 응시하실 경우, 테스트 초대 메일 본문의 파로스 수험용프로그램을 통해 접속해 주시기 바랍니다.</span></b><b style="font-size: 9pt;"><span style="color: rgb(255, 0, 0);"><span style="font-size: 9pt; font-family: Dotum, 돋움;">&nbsp;</span></span></b></p><p></p><p></p><p><br></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_11.gif?v=2" border="0" class="txc-emo">&nbsp;<b>2개 이상의 모니터가 연결된 경우 시험이 중단되니, 주 모니터를 제외한 다른 모니터의 연결을 해제해야 합니다. 다만, 노트북 화면이 작아 보조모니터를 사용하기를 원하는 경우 수험자가이드(상세본 75p, 요약본 15p)의 설정방법을 참고하시기 바랍니다.</b><br></p><p></p><p></p><p><b><br></b></p><p></p><p></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_14.gif?v=2" border="0" class="txc-emo">&nbsp;수험자가이드(요약본, 상세본)의 "더존프로그램 관련 장애발생시 해결방법" 내용을 삭제 후<b style="font-size: 9pt; color: rgb(255, 0, 0);">「더존SmartA 교육용프로그램 사전점검 및 장애해결방법 안내」가이드로 통합하였으니&nbsp;</b><span style="font-size: 9pt;">해당 내용을 확인하여 주시기 바랍니다.</span></p><p></p><p></p><p><br></p><p></p><p></p><p><span style="color: rgb(255, 0, 0);"><b><span style="color: rgb(0, 0, 0);"><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_12.gif?v=2" border="0" class="txc-emo">&nbsp;<span style="color: rgb(255, 0, 0);">사전테스트 중 더존 프로그램 장애발생 시</span></span></b></span><b style="color: rgb(255, 0, 0); font-size: 9pt;">「더존SmartA 교육용프로그램 사전점검 및 장애해결방법 안내」가이드의 오류해결방법을&nbsp;</b><b style="font-size: 9pt; color: rgb(255, 0, 0);">확인하시기 바랍니다.</b></p><p></p><p></p><p><br></p><p></p><p></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/etc_07.gif?v=2" border="0" class="txc-emo"><b><span style="font-size: 10pt;">AT비대면시험 사전테스트 가이드 영상</span></b><span style="color: rgb(255, 255, 255);">&nbsp;</span>:&nbsp;<a href="https://vimeo.com/1194283577/0051348898" target="_blank" class="tx-link"><b><span style="font-size: 10pt;">https://vimeo.com/1194283577/0051348898</span></b></a></p><p></p><p></p><p><br></p><p></p><p></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/things_16.gif?v=2" border="0" class="txc-emo"><b><span style="font-size: 10pt;">AT비대면시험&nbsp;응시자 주변환경촬영 가이드 영상 :&nbsp;</span></b><span style="font-size: 13.3333px;"><a href="https://youtu.be/zBEaYFWZ1-s" target="_blank" class="tx-link" style=""><b>https://youtu.be/zBEaYFWZ1-s</b></a></span></p><p></p><p></p><p><br></p><p></p><p></p><p><img src="https://at.kicpa.or.kr/webvol_com/daumeditor/images/deco/contents/emoticon/etc_08.gif?v=2" border="0" class="txc-emo"><b><span style="font-size: 10pt;">AT비대면시험 돌발오류 해결안내 영상</span></b><span style="font-size: 10pt;">&nbsp;:&nbsp;<a href="https://vimeo.com/764387719" target="_blank" class="tx-link"><b>https://vimeo.com/764387719</b></a></span></p><p style="text-align: center;"><br></p><p style="text-align: left;"><img src="/webvol_com/dirFileDownload.jsp?path_key=editor&amp;sfile_nm=TMB_20261203094922739.png" class="txc-image" style="clear:none;float:none;"></p><p style="text-align: left;"><img src="/webvol_com/dirFileDownload.jsp?path_key=editor&amp;sfile_nm=TMB_20261203085838551.png" class="txc-image" style="clear:none;float:none;"></p><p style="text-align: left;"></p><p style="text-align: left;"><img src="/webvol_com/dirFileDownload.jsp?path_key=editor&amp;sfile_nm=TMB_20261203085857789.png" class="txc-image" style="clear:none;float:none;"></p><p style="text-align: left;"></p><p style="text-align: left;"><img src="/webvol_com/dirFileDownload.jsp?path_key=editor&amp;sfile_nm=TMB_20261203085908991.png" class="txc-image" style="clear:none;float:none;"></p><p style="text-align: left;"></p><p style="text-align: left;"><img src="/webvol_com/dirFileDownload.jsp?path_key=editor&amp;sfile_nm=TMB_20261203085919337.png" class="txc-image" style="clear:none;float:none;"></p><p style="text-align: left;"><br></p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>첨부파일 </th>
+                        <td> 
+                                 <a href="/webvol_com/fileDownload.jsp?tgbn=BBS&amp;bbs_man_sno=4&amp;ref_bbs_sno=21830&amp;att_seq=1" target="_blank"><img src="/home/images/icon_file.gif" alt="첨부파일" /> 비대면수험자 홈페이지 공지사항_제95회.pdf</a><br />
+                             
+                                 <a href="/webvol_com/fileDownload.jsp?tgbn=BBS&amp;bbs_man_sno=4&amp;ref_bbs_sno=21830&amp;att_seq=2" target="_blank"><img src="/home/images/icon_file.gif" alt="첨부파일" /> AT비대면(온라인) 시험 수험자 가이드 상세본_261104.pdf</a><br />
+                             
+                                 <a href="/webvol_com/fileDownload.jsp?tgbn=BBS&amp;bbs_man_sno=4&amp;ref_bbs_sno=21830&amp;att_seq=3" target="_blank"><img src="/home/images/icon_file.gif" alt="첨부파일" /> AT비대면(온라인) 시험 수험자 가이드 요약본_261104.pdf</a><br />
+                             
+                                 <a href="/webvol_com/fileDownload.jsp?tgbn=BBS&amp;bbs_man_sno=4&amp;ref_bbs_sno=21830&amp;att_seq=4" target="_blank"><img src="/home/images/icon_file.gif" alt="첨부파일" /> 더존 Smart A 교육용프로그램 사전점검 및 장애해결방법 안내_20261002.pdf</a><br />
+                             
+                             
+                         </td>
+                    </tr>
+
+                    <tr>
+                        <th>이전글 </th>
+                        <td> <a title="이전글" href="help01001v.jsp?&amp;bbs_man_sno=4&amp;search_key=&amp;search_keyword=&amp;page_count=&amp;bbs_sno=21778">2027년도 국가공인 AT자격시험 일정</a></td>
+                    </tr>
+                    <tr>
+                        <th>다음글 </th>
+                        <td>다음글이 없습니다.</td>
+                    </tr>
+                </table>
+                <p class="btn_center"><a href="/home/help/help01001l.jsp?page_count=&amp;bbs_sno=21830"><img src="../images/btn_list.gif" alt="목록" /></a></p>
+
+
+            </div>
+
+
+
+
+
+        
+        </div>
+        <!--//container-->
+        
+    
+	<!-- footer start -->
+	<div class = "foot">
+		<div class = "footin">
+			<div class="foot1">
+				<ul>
+					<li class="color"><a style="color: red !important;" href="http://113366.com/cpaline" target="_blank" title="새창열림">원격지원</a></li>
+					<!--li class="color"><a style="color: red !important;" href="http://www.kicpa.or.kr/kicpa/jsp/remote.jsp" target="_blank" title="새창열림">원격지원</a></li-->
+					<li class="color"><a href="/home/member/privacy.jsp">개인정보처리방법</a></li>
+					<li><a href="/home/member/agreement.jsp">이용약관</a></li>
+					<li><a href="/home/member/emailrej.jsp">이메일무단수집거부</a></li>
+					<li><a href="/home/help/help05001l.jsp">찾아오시는길</a></li>
+				</ul>
+			</div>
+			
+			<div class="foot2">
+				<div class="foot21">
+					<p>서울특별시 서대문구 충정로7길 12(충정로 2가) 한국공인회계사회 대표자 최운열 | TEL : 02-3149-0236~2 | 사업자등록번호 : 102-82-02601 </p>
+					<p>개인정보보호 책임자 : 이재환(at@kicpa.or.kr) : Copyright(c) KICPA All rights Reserved.</p>
+				</div>
+				<div class="foot22">
+					<p><b>뷰어다운</b></p>
+					<ul>
+						<li class="icon01"><a href="http://www.hancom.com/cs_center/csDownload.do" target=_new>한글</a></li>
+						<!--li class="icon01"><a href="javascript:viewerdownload('HwpViewer2007.exe');">한글</a></li-->
+						<li class="icon02"><a href="javascript:viewerdownload('PowerPointViewer_kor.exe');">파워포인트</a></li>
+						<li class="icon03"><a href="javascript:viewerdownload('wordview_ko-kr.exe');">워드</a></li>
+						<li class="icon04"><a href="https://get.adobe.com/reader/?loc=kr" target=_new>아크로뱃</a></li>
+						<!--li class="icon04"><a href="javascript:viewerdownload('AdbeRdr810_ko_KR.msi');">아크로뱃</a></li-->
+						<li class="icon05"><a href="javascript:viewerdownload('xlviewer.exe');">엑셀</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //footer end -->
+
+
+</div>
+
+<!--//MainBG-->
+</body>
+</html>

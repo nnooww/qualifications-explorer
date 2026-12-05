@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="ko">
+<head>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10,user-scalable=yes">
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>공지사항 1 페이지 | 맘스바디케어</title>
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/css/common.css?ver=171222">
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/skin/shop/basic/style.css?ver=171222">
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/skin/board/basic/style.css?ver=171222">
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/css/global.css?ver=171222">
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/css/default_shop.css?ver=171222">
+<link rel="stylesheet" href="https://momsbodycare.com/theme/wm-type1/css/respond.css">
+<!--[if lte IE 8]>
+<script src="https://momsbodycare.com/js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "https://momsbodycare.com";
+var g5_bbs_url   = "https://momsbodycare.com/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "notice";
+var g5_sca       = "";
+var g5_editor    = "cheditor5";
+var g5_cookie_domain = "";
+</script>
+<!--<script src="https://momsbodycare.com/js/jquery-1.8.3.min.js"></script>-->
+<script src="https://momsbodycare.com/js/wm.jquery.min.js"></script>
+<script src="https://momsbodycare.com/theme/wm-type1/js/global.js"></script>
+<script src="https://momsbodycare.com/js/common.js?ver=171222"></script>
+<script src="https://momsbodycare.com/js/wrest.js?ver=171222"></script>
+<script type="text/javascript">
+$(function(){if($('body > .new_win').length > 0){$('html').css('padding',0);}});
+</script>
+</head>
+<body>
+
+<div id="wrap">
+
+<div id="_device_pc"></div>
+<div id="_device_ta"></div>
+<div id="_device_mo"></div>
+
+<!--
+PC,Mobile 공통 header
+-->
+<header id="header">
+	<div class="inner">
+
+		<!-- logo -->
+		<h1 class="logo"><a href="https://momsbodycare.com/shop/"><img src="https://momsbodycare.com/data/common/logo_img" alt="맘스바디케어" /></a></h1>
+
+		<!-- slide button -->
+        <div id="slide-btn">
+			<button><span></span></button>
+			Open menu
+		</div>
+
+		<ul id="tnb">
+			<li><a href="https://momsbodycare.com/shop/cart.php"><i class="fa fa-shopping-cart" aria-hidden="true"></i> 장바구니</a></li>
+			<li><a href="https://momsbodycare.com/shop/orderinquiry.php">주문조회</a></li>
+			<li><a href="https://momsbodycare.com/shop/mypage.php">마이페이지</a></li>
+						<li><a href="https://momsbodycare.com/bbs/register.php">회원가입</a></li>
+			<li><a href="https://momsbodycare.com/bbs/login.php?url=%2Fbbs%2Fboard.php%3Fbo_table%3Dnotice">로그인</a></li>
+					</ul>
+
+	</div>
+
+	<!-- gnb -->
+	<ul id="gnb">
+		
+<li class="active">
+	<a href="https://momsbodycare.com/content/company/vision">맘스바디케어소개</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/content/company/vision">맘스바디케어의 비전 및 핵심가치</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/teacher">강사소개</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/partners">협력업체</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/location">오시는 길</a></li>
+		<li class="active"><a href="https://momsbodycare.com/bbs/board.php?bo_table=notice">공지사항</a></li>
+		<!--
+		<li class="">
+			<a href="https://momsbodycare.com/content/company/education">맘스바디케어 교육소개</a>
+			<ul>
+				<li class=""><a href="https://momsbodycare.com/content/company/education">PEC(임산부운동처방사)</a></li>
+				<li class=""><a href="https://momsbodycare.com/content/company/education2">PES(산후운동전문가)</a></li>
+				<li class=""><a href="https://momsbodycare.com/content/company/education3">PNP(임산부영양관리사)</a></li>
+			</ul>
+		</li>
+		-->
+		<li class=""><a href="https://momsbodycare.com/content/company/cost">가격안내</a></li>
+        <li class="">
+            <a href="https://momsbodycare.com/content/company/cntnts">시설안내</a>
+            <ul>
+                <li class=""><a href="https://momsbodycare.com/content/company/cntnts">임산부이용시설</a></li>
+                <li class=""><a href="https://momsbodycare.com/content/company/cntnts2">교육생이용시설</a></li>
+            </ul>
+        </li>
+		<!--
+        <li class=""><a href="https://momsbodycare.com/content/company/facility">KECP 협회 소개</a></li>
+		-->
+	</ul>
+</li>
+
+<li class="">
+	<a href="/shop/list.php?ca_id=30">맘스바디케어 프로그램</a>
+	<ul>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=30c0">가임기</a>
+				</li>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=30b0">산전</a>
+				</li>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=3020">산후</a>
+				</li>
+			</ul>
+</li>
+
+<li class="">
+	<a href="https://pf.kakao.com/_jgqhxj" target="_blank">임산부운동 체험수업 신청</a>
+	<!-- <a href="https://momsbodycare.com/shop/item.php?it_id=1643263031">임산부운동 체험수업 신청</a> -->
+	<ul>
+		<li class=""><a href="https://pf.kakao.com/_jgqhxj" target="_blank">체험수업 신청</a></li>
+		<!-- <li class=""><a href="/shop/item.php?it_id=1660019316">임신준비여성 운동처방</a></li> -->
+		<!-- <li class=""><a href="/shop/item.php?it_id=1660019316">임신준비여성 운동처방</a></li> -->
+			</ul>
+</li>
+
+<li class="">
+	<a href="https://momsbodycare.com/bbs/board.php?bo_table=review">사례 및 후기</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=review">사례 및 후기</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=moms">구해줘 맘즈</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=sjtv">순자티비</a></li>
+	</ul>
+</li>
+
+
+<li class="">
+	<a href="https://momsbodycare.com/content/program/program">맘스바디케어 프로그램 인증센터</a>
+</li>
+<!-- <li class="">
+	<a href="#">맘스바디케어 임산부운동 프로그램</a>
+	<ul>
+		<li class=""><a href="#">PET</a></li>
+		<li class=""><a href="#">4R SYSTEM</a></li>
+		<li class=""><a href="#">BODYSTEMO</a></li>
+		<li class=""><a href="#">PILATES</a></li>
+		<li class=""><a href="#">AGT 무중력트레드밀</a></li>
+		<li class=""><a href="#">ENDEMOLOGY</a></li>
+	</ul>
+</li> -->
+
+
+<li class="">
+	<a href="/shop/list.php?ca_id=20">교육물품&임산부 바디필로우</a>
+	<ul>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2010">고프론</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2020">기타(바디스태모, 소드)</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2030">테이핑</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2070">서적</a>
+				</li>
+					</ul>
+</li>
+
+<li class="">
+	<a href="https://momsbodycare.com/bbs/faq.php">고객센터</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/bbs/faq.php">FAQ</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/qalist.php">1:1문의</a></li>
+		<li class=""><a href="https://momsbodycare.com/shop/personalpay.php">개인결제</a></li>
+		<li class=""><a href="https://momsbodycare.com/shop/itemuselist.php">사용후기</a></li>
+		<!--<li class=""><a href="https://momsbodycare.com/shop/couponzone.php">쿠폰존</a></li> -->
+	</ul>
+</li>
+
+
+
+<!--
+서브페이지에 LNB 자동 생성을 위해 GNB 소스코드가 추가 되어야 하지만 GNB에는 노출되지 않길 원하는 경우
+li 에 'hidden-gnb' Class 추가
+-->
+<li class=" hidden-gnb">
+	<a href="https://momsbodycare.com/content/doc/policy">약관 및 정책</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/content/doc/policy">이용약관</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/doc/private">개인정보처리방침</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/doc/antiemail">이메일무단수집거부</a></li>
+	</ul>
+</li>	</ul>
+
+	<div id="drdw"><ul class="inner"></ul></div>
+
+</header>
+
+
+
+
+
+<!--
+s:Quick (Float 타입)
+사용하지 않는 경우 display:none 처리
+-->
+<div id="side_menu2">
+    <div class="side_menu">
+        <h2>QUICK MENU</h2>
+        <div class="side_menu_link">
+            <a href="https://momsbodycare.com/shop/cart.php" class="cart">장바구니<span class="count">0</span></a>
+            <a href="https://momsbodycare.com/shop/wishlist.php" class="wish">위시리스트</a>
+            <a href="https://momsbodycare.com/shop/orderinquiry.php" class="drv">주문배송조회</a>
+        </div>
+        <div class="today">
+            
+<!-- 오늘 본 상품 시작 { -->
+<div id="stv" class="op_area">
+    <h2>
+        오늘 본 상품
+    </h2>
+
+    
+        <p class="li_empty">없음</p>
+
+        
+</div>
+
+<script src="https://momsbodycare.com/js/scroll_oldie.js"></script>
+<!-- } 오늘 본 상품 끝 -->        </div>
+    </div>
+</div>
+<script type="text/javascript">
+$(document).ready(function(){
+    $('#side_menu2 #stv_ul').bxSlider({
+        'pager' : false
+    });
+    var at = $('#side_menu2').offset().top;
+    $(window).on({
+        'load resize scroll' : function(){
+            var wt = $(window).scrollTop();
+            if(wt>=at){
+                $('#side_menu2').stop().animate({
+                    'top' : wt+20
+                });
+            }else{
+                $('#side_menu2').stop().animate({
+                    'top' : at
+                });
+            }
+        }
+    });
+})
+</script>
+<!-- e:Quick (Float 타입) -->
+
+<div class="quick_1">
+	<a href="https://youtu.be/83nKcU2AZcQ" target="_blank"><img src="/theme/wm-type1/images/layout/quick_1.png" alt="유튜브"></a>
+	<a href="https://www.instagram.com/momsbodycare_official/" target="_blank"><img src="/theme/wm-type1/images/layout/quick_2.png" alt="인스타"></a>
+	<a href="https://blog.naver.com/momsbodycareceo/223200151512" target="_blank"><img src="/theme/wm-type1/images/layout/quick_3.png" alt="블로그"></a>
+</div>
+
+<div class="quick_3">
+	<a href="http://pf.kakao.com/_jgqhxj" target="_blank">
+		<strong>체험수업 신청</strong>
+		<p>빠른 상담을 도와드리겠습니다.</p>
+		<img src="/theme/wm-type1/images/layout/quick_4.png" alt="">
+	</a>
+</div>
+
+
+
+<!--
+Mobile 햄버거메뉴
+-->
+<div id="slide-menu">
+	<div class="tit">
+
+		<a href="#" id="slide-close"></a>
+
+	</div>
+
+	<!-- tnb -->
+	<ul id="tnb-mo">
+        <li><a href="https://momsbodycare.com/shop/cart.php"><i class="fa fa-shopping-cart" aria-hidden="true"></i> 장바구니</a></li>
+        <li><a href="https://momsbodycare.com/shop/orderinquiry.php">주문조회</a></li>
+        <li><a href="https://momsbodycare.com/shop/mypage.php">마이페이지</a></li>
+
+                <li><a href="https://momsbodycare.com/bbs/register.php">회원가입</a></li>
+        <li><a href="https://momsbodycare.com/bbs/login.php?url=%2Fbbs%2Fboard.php%3Fbo_table%3Dnotice">로그인</a></li>
+        	</ul>
+
+	<!-- gnb -->
+	<ul id="gnb-mo">
+		
+<li class="active">
+	<a href="https://momsbodycare.com/content/company/vision">맘스바디케어소개</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/content/company/vision">맘스바디케어의 비전 및 핵심가치</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/teacher">강사소개</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/partners">협력업체</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/company/location">오시는 길</a></li>
+		<li class="active"><a href="https://momsbodycare.com/bbs/board.php?bo_table=notice">공지사항</a></li>
+		<!--
+		<li class="">
+			<a href="https://momsbodycare.com/content/company/education">맘스바디케어 교육소개</a>
+			<ul>
+				<li class=""><a href="https://momsbodycare.com/content/company/education">PEC(임산부운동처방사)</a></li>
+				<li class=""><a href="https://momsbodycare.com/content/company/education2">PES(산후운동전문가)</a></li>
+				<li class=""><a href="https://momsbodycare.com/content/company/education3">PNP(임산부영양관리사)</a></li>
+			</ul>
+		</li>
+		-->
+		<li class=""><a href="https://momsbodycare.com/content/company/cost">가격안내</a></li>
+        <li class="">
+            <a href="https://momsbodycare.com/content/company/cntnts">시설안내</a>
+            <ul>
+                <li class=""><a href="https://momsbodycare.com/content/company/cntnts">임산부이용시설</a></li>
+                <li class=""><a href="https://momsbodycare.com/content/company/cntnts2">교육생이용시설</a></li>
+            </ul>
+        </li>
+		<!--
+        <li class=""><a href="https://momsbodycare.com/content/company/facility">KECP 협회 소개</a></li>
+		-->
+	</ul>
+</li>
+
+<li class="">
+	<a href="/shop/list.php?ca_id=30">맘스바디케어 프로그램</a>
+	<ul>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=30c0">가임기</a>
+				</li>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=30b0">산전</a>
+				</li>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=3020">산후</a>
+				</li>
+			</ul>
+</li>
+
+<li class="">
+	<a href="https://pf.kakao.com/_jgqhxj" target="_blank">임산부운동 체험수업 신청</a>
+	<!-- <a href="https://momsbodycare.com/shop/item.php?it_id=1643263031">임산부운동 체험수업 신청</a> -->
+	<ul>
+		<li class=""><a href="https://pf.kakao.com/_jgqhxj" target="_blank">체험수업 신청</a></li>
+		<!-- <li class=""><a href="/shop/item.php?it_id=1660019316">임신준비여성 운동처방</a></li> -->
+		<!-- <li class=""><a href="/shop/item.php?it_id=1660019316">임신준비여성 운동처방</a></li> -->
+			</ul>
+</li>
+
+<li class="">
+	<a href="https://momsbodycare.com/bbs/board.php?bo_table=review">사례 및 후기</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=review">사례 및 후기</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=moms">구해줘 맘즈</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/board.php?bo_table=sjtv">순자티비</a></li>
+	</ul>
+</li>
+
+
+<li class="">
+	<a href="https://momsbodycare.com/content/program/program">맘스바디케어 프로그램 인증센터</a>
+</li>
+<!-- <li class="">
+	<a href="#">맘스바디케어 임산부운동 프로그램</a>
+	<ul>
+		<li class=""><a href="#">PET</a></li>
+		<li class=""><a href="#">4R SYSTEM</a></li>
+		<li class=""><a href="#">BODYSTEMO</a></li>
+		<li class=""><a href="#">PILATES</a></li>
+		<li class=""><a href="#">AGT 무중력트레드밀</a></li>
+		<li class=""><a href="#">ENDEMOLOGY</a></li>
+	</ul>
+</li> -->
+
+
+<li class="">
+	<a href="/shop/list.php?ca_id=20">교육물품&임산부 바디필로우</a>
+	<ul>
+						<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2010">고프론</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2020">기타(바디스태모, 소드)</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2030">테이핑</a>
+				</li>
+								<li class="">
+					<a href="https://momsbodycare.com/shop/list.php?ca_id=2070">서적</a>
+				</li>
+					</ul>
+</li>
+
+<li class="">
+	<a href="https://momsbodycare.com/bbs/faq.php">고객센터</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/bbs/faq.php">FAQ</a></li>
+		<li class=""><a href="https://momsbodycare.com/bbs/qalist.php">1:1문의</a></li>
+		<li class=""><a href="https://momsbodycare.com/shop/personalpay.php">개인결제</a></li>
+		<li class=""><a href="https://momsbodycare.com/shop/itemuselist.php">사용후기</a></li>
+		<!--<li class=""><a href="https://momsbodycare.com/shop/couponzone.php">쿠폰존</a></li> -->
+	</ul>
+</li>
+
+
+
+<!--
+서브페이지에 LNB 자동 생성을 위해 GNB 소스코드가 추가 되어야 하지만 GNB에는 노출되지 않길 원하는 경우
+li 에 'hidden-gnb' Class 추가
+-->
+<li class=" hidden-gnb">
+	<a href="https://momsbodycare.com/content/doc/policy">약관 및 정책</a>
+	<ul>
+		<li class=""><a href="https://momsbodycare.com/content/doc/policy">이용약관</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/doc/private">개인정보처리방침</a></li>
+		<li class=""><a href="https://momsbodycare.com/content/doc/antiemail">이메일무단수집거부</a></li>
+	</ul>
+</li>	</ul>
+</div>
+<div id="slide-bg"></div>
+
+
+
+
+
+<!-- s:content -->
+<section id="sub">
+
+	<div class="sub-vis" style="background-image: url('/theme/wm-type1/images/layout/sub-visual.jpg');">
+		<h2>
+			맘스바디케어소개			<em></em>
+		</h2>
+	</div>
+
+
+	<!-- navigator -->
+	
+
+<div id="navigator">
+    <ul>
+    	<li><a href="/theme/wm-type1/"><i class="axi axi-home"></i></a></li>
+    	<li class="d1">
+    		<a href="#">맘스바디케어소개</a>
+    	</li>
+    	    	<li class="d2">
+    		<a href="#">공지사항</a>
+    	</li>
+				    </ul>
+</div>
+
+    <!-- start content -->
+	<div id="content" class="">
+
+
+
+
+
+
+<!-- s:게시판 검색 -->
+<div id="sb-search">
+
+    <!-- s:게시판 카테고리 -->
+        <!-- e:게시판 카테고리 -->
+
+
+    <form name="fsearch" method="get">
+        <input type="hidden" name="bo_table" value="notice">
+        <input type="hidden" name="sca" value="">
+        <input type="hidden" name="sop" value="and">
+		<fieldset>
+			<legend>게시판 검색</legend>
+
+			<!-- select 검색바 출력-->
+			<div class="where">
+                <div class="selectbox">
+                    <select name="sfl" id="sfl">
+                        <option value="wr_subject">제목</option>
+                        <option value="wr_content">내용</option>
+                        <option value="wr_subject||wr_content">제목+내용</option>
+                        <option value="mb_id,1">회원아이디</option>
+                        <option value="mb_id,0">회원아이디(코)</option>
+                        <option value="wr_name,1">글쓴이</option>
+                        <option value="wr_name,0">글쓴이(코)</option>
+                    </select>
+                </div>
+			</div>
+			<!-- select 검색바 출력-->
+
+			<div class="inp">
+				<input type="text" name="stx" value="" required id="stx" class="keyword" size="25" maxlength="20" placeholder="검색어를 입력해주세요">
+				<button type="submit" value="검색" class="sbm"></button>
+			</div>
+		</fieldset>
+	</form>
+</div>
+<!-- e:게시판 검색 -->
+
+
+
+
+
+
+
+
+
+<form name="fboardlist" id="fboardlist" action="./board_list_update.php" onsubmit="return fboardlist_submit(this);" method="post">
+    <input type="hidden" name="bo_table" value="notice">
+    <input type="hidden" name="sfl" value="">
+    <input type="hidden" name="stx" value="">
+    <input type="hidden" name="spt" value="">
+    <input type="hidden" name="sst" value="wr_num, wr_reply">
+    <input type="hidden" name="sod" value="">
+    <input type="hidden" name="page" value="1">
+    <input type="hidden" name="sw" value="">
+
+    <div id="sb-list">
+    	<table class="list_tbl">
+    		<colgroup>
+    			<col style="width: 70px;" />
+    			<col style="width: auto;" />
+    			<col style="width: 120px;" />
+    			<col style="width: 70px;" />
+    			<col style="width: 70px;" />
+    		</colgroup>
+    		<thead>
+    			<tr>
+    				<th class="no">
+                                                    번호
+                                            </th>
+    				<th class="sbj">제목</th>
+    				<th class="writer">작성자</th>
+    				<th class="date">작성일</th>
+    				<th class="view">조회</th>
+    			</tr>
+    		</thead>
+    		<tbody>
+                    		</tbody>
+    	</table>
+
+                <span class="sb-no-data">등록된 데이터가 없습니다.</span>
+            </div>
+
+
+
+
+
+    <!-- 페이지 -->
+    
+
+
+    <!-- s:foot button -->
+        <!-- e:foot button -->
+
+
+
+</form>
+
+
+
+
+
+
+<!-- } 게시판 목록 끝 -->
+
+        </div>
+    </section>
+	<!-- e:content -->
+
+
+
+    <footer id="footer">
+    	<div class="fnbWrap">
+    		<div class="inner">
+
+    			<!-- fnb -->
+    			<ul id="fnb">
+					<li><a href="/content/company/location">찾아오시는 길</a></li>
+    				<li><a href="https://momsbodycare.com/bbs/content.php?co_id=provision">이용약관</a></li>
+    				<li><a href="https://momsbodycare.com/bbs/content.php?co_id=privacy">개인정보처리방침</a></li>
+    				<li><a href="https://momsbodycare.com/bbs/content.php?co_id=entiemail">이메일무단수집거부</a></li>
+    			</ul>
+
+    			<!-- body top button -->
+    			<a href="#" id="gotop">Go Top</a>
+
+    		</div>
+    	</div>
+    	<div class="ftWrap">
+
+			<img src="/theme/wm-type1/images/footer-logo.gif" class="footerLogo" />
+
+    		<!-- address -->
+    		<address>
+				상호명 : (주)맘스<hr />
+                주소 :  강남구 삼성동 59-14 맘스바디케어<br />
+				사업자등록번호 :  220-88-24093                <a href="https://www.ftc.go.kr/bizCommPop.do?wrkr_no=2208824093" target="_blank">[사업자정보확인]</a><hr />
+                통신판매업신고번호 : 2015-서울강남-02937<hr />
+                계좌 : 588-013500-04-018 | 기업은행 | 예금주명 (주)맘스
+                <br />
+                대표번호 : 02-554-3320<hr />팩스 : 02-554-3321<hr />
+				대표자 : 김우성<hr />이메일 : momsbodycare@gmail.com
+    			<span class="copyright">COPYRIGHT(C) (주) 맘스. CO.LTD ALL RIGHT RESERVED.</span>
+    		</address>
+
+            <!-- SNS Channels (지우지 마세요. 관리페이지에서 설정한 경우에만 자동 노출)-->
+            <ul id="sns-ico" style="display: none;">
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-blog.png" alt="블로그" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-naverblog.png" alt="네이버블로그" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-navercafe.png" alt="네이버카페" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-daumcafe.png" alt="다음카페" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-kakaostory.png" alt="카카오스토리" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-plusfriend.png" alt="플러스친구" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-kakaotalk.png" alt="카카오톡" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-instagram.png" alt="인스타그램" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-facebook.png" alt="페이스북" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-twitter.png" alt="트위터" /></a></li>
+                <li><a href="#" target="_blank"><img src="/theme/wm-type1/images/layout/sns-ico-youtube.png" alt="유투브" /></a></li>
+            </ul>
+
+    	</div>
+    </footer>
+
+
+</div>
+
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script> 
+
+<script type="text/javascript"> 
+
+if(!wcs_add) var wcs_add = {};
+
+wcs_add["wa"] = "s_428891638c19";
+
+wcs.inflow("momsbodycare.com");
+
+</script>
+<script type="text/javascript"> 
+
+wcs_do();
+
+</script>
+<script src="https://momsbodycare.com/js/sns.js"></script>
+<!-- e:Footer -->
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WSFLJ4T8TY"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+
+gtag('config', 'G-WSFLJ4T8TY');
+</script>
+
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+</body>
+</html>
+
+<!-- 사용스킨 : theme/basic -->

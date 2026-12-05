@@ -1,16 +1,16 @@
 {
-  "checked_at_kst": "2026-12-05T00:34:45+09:00",
+  "checked_at_kst": "2026-12-05T01:08:54+09:00",
   "scope": "First 55 previously unchecked national-professional IDs plus 35 previously provider-checked IDs. Issuer source links and status notes, not a guarantee that all future notices have been found.",
   "counts": {
     "qualification_count": 90,
     "status_labels": {
-      "다음 시험일 미확인": 28,
+      "다음 시험일 미확인": 25,
       "공식 일정 확인": 22,
       "기관별 교육, 평가 확인": 18,
       "시험 기간 확인": 1,
       "공개 일정 확인 필요": 7,
       "시험 월만 발표": 1,
-      "일정 공개 안됨": 1,
+      "일정 공개 안됨": 4,
       "등급별 취득 경로": 1,
       "아직 확인 못함": 1,
       "시험장 예약 확인": 3,
@@ -34,25 +34,25 @@
       "status_label": "다음 시험일 미확인"
     },
     "NP:간호조무사": {
-      "url": "https://www.kuksiwon.or.kr/subcnt/c_2028/1/view.do?itm_seq=28&seq=7",
+      "url": "https://www.kuksiwon.or.kr/ss/index.do",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "국시원 2026 3월, 9월 시험은 지남. 확인한 2027 요양보호사 공고를 간호조무사 일정으로 혼용하지 않음.",
-      "status_label": "다음 시험일 미확인"
+      "note": "국시원 간호조무사 공식 일정 화면은 2026년 상, 하반기 접수와 발표만 표시하며 2027년 간호조무사 시행일은 아직 게시하지 않았습니다. 같은 화면의 2027년 요양보호사 공고는 별개 자격입니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:건강운동관리사": {
       "url": "https://sqms.kspo.or.kr/info/schedPlan.kspo",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "국민체육진흥공단의 확인한 2026 연간 자격검정 일정은 지났습니다. 2027 세부 종목과 등급별 정확한 시험일은 확인 시점에 발표되지 않았습니다.",
-      "status_label": "다음 시험일 미확인"
+      "note": "국민체육진흥공단의 현재 연간 자격검정 일정은 2026년 표입니다. 2027년 건강운동관리사 시험일은 아직 게시되지 않았습니다. 2026년 12월 18일은 연수 후 최종 발표일로 시험일과 구분합니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:건축물에너지평가사": {
       "url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "한국에너지공단의 2026 시험 일정은 10월 24일 2차 시험으로 끝났습니다. 12월 11일은 결과 발표일이며 시험일이 아닙니다. 2027 정확한 시험일은 확인되지 않았습니다.",
-      "status_label": "다음 시험일 미확인"
+      "note": "한국에너지공단의 현재 자격시험 일정표는 2026년 제12회까지만 표시하며 2027년 시험일은 아직 게시하지 않았습니다. 2026년 12월 11일은 2차 결과 발표일로 그대로 유지합니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:건축사": {
       "url": "https://www.kira.or.kr/jsp/main/01/01.jsp?ba_id=263386&mode=read",

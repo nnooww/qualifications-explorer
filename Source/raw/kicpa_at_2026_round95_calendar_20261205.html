@@ -1,0 +1,791 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible"  content="IE=edge"/>
+
+
+
+
+<title>한국공인회계사회 AT자격시험</title>
+<link rel="icon" href="/home/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="/home/css/bxslider.css" />
+<link rel="stylesheet" type="text/css" href="/home/css/sub.css" />
+<link rel="stylesheet" href="/webvol_com/daumeditor/css/content_view.css" type="text/css" charset="utf-8"/>
+
+
+<script type="text/javascript" src="/home/js/common.js"></script>
+<script type="text/javascript" src="/home/js/flash_menu.js"></script>
+
+
+
+
+
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.const.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/prototype-1.6.1.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.prototype.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.string.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.util.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/common.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/controls.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/ajax.js"></script>
+<!-- script language="javascript" type="text/javascript" src="/webvol_com/include/js/ajax-dynamic-content.js"></script> -->
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/calendar.jsp"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/mir.fw.js"></script>
+<script language="javascript" type="text/javascript" src="/webvol_com/include/js/json2.js"></script>
+
+</head>
+
+
+
+
+<script language="javascript" type="text/javascript">
+//<![CDATA[
+    goLoginTop = function() {
+        if (document.ftop.tuser_id.value == "ID") {
+            alert("ID를 입력하여 주십시오.");
+            document.ftop.tuser_id.focus();
+            return false;
+        }
+        if (document.ftop.tpswd.value == "비밀번호") {
+            alert("비밀번호를 입력하여 주십시오.");
+            document.ftop.tpswd.focus();
+            return false;
+        }
+        if (!fv(document.ftop)) { return false; }
+        return true;
+    };
+    goLoginMain = function() {
+        if (document.fmain.user_id.value == "ID") {
+            alert("ID를 입력하여 주십시오.");
+            document.fmain.user_id.focus();
+            return false;
+        }
+        if (document.fmain.pswd.value == "비밀번호") {
+            alert("비밀번호를 입력하여 주십시오.");
+            document.fmain.pswd.focus();
+            return false;
+        }
+        if (!fv(document.fmain)) { return false; }
+        return true;
+    };
+    focusPswd = function(ctrl) {
+        if (ctrl.value=='비밀번호') {
+            ctrl.value='';
+            var input=ctrl;
+            var input2= input.cloneNode(false);
+            input2.type='password';
+            input.parentNode.replaceChild(input2,input);
+            input2.focus();
+        }
+    }
+    function noenter() {
+          return !(window.event && window.event.keyCode == 13);
+    }
+//]]>
+ 
+</script>
+
+
+<!--<img src="/home/images/h1_logo_maintop_new.png" />-->
+
+<body>
+<div id="wrap">
+
+	
+		
+	<!-- tnb start -->
+	<div class = "head">
+		<div class="in">
+		
+			<h1 class="logo"><a href="/home/main.jsp"><img src="/home/images/new_logo.png" alt="로고" /></a></h1>
+			
+		<p style="position:absolute; left:50%; margin-left:-142px; top:20px;"><img src="/home/images/h1_logo_maintop_new.png" /><p>
+			<ul>		
+				<!--li class="bg bg01"><a href="/relief/main.jsp">완화검정시험</a></li-->
+ 				<!-- 로그인안했을경우 -->
+				
+				<li class="icon icon01"><a href="/home/member/login.jsp">로그인</a></li>
+				<li class="icon icon02"><a href="/home/member/join.jsp">회원가입</a></li>
+				
+			</ul>
+		</div>
+	</div>
+	<!-- //tnb end -->
+
+	<!-- gnb start -->
+
+
+<!--<img src="/home/images/h1_logo_maintop_new.png" />-->
+	<div class="gnb">
+		<ul class="gnb_dpe1">
+
+			<li class="gnb_dpe13"><a href="/home/at/at01001l.jsp" class="">AT란?</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/at/at01001l.jsp">AT자격 소개</a></li>
+					<li><a href="/home/at/at02001l.jsp">AT자격 종류 및 검정기준</a></li>
+					<li><a href="/home/at/at03001l.jsp">자격취득자 지원</a></li>
+					<li><a href="/home/at/at04001l.jsp">실무검정프로그램 및 응시료</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe11"><a href="/home/info/info01001l.jsp" class="on">수험정보</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/info/info01001l.jsp">자격시험 등급안내</a></li>
+					<li><a href="/home/info/info02001l.jsp">연간 수험일정</a></li>
+					<li><a href="/home/info/info09001l.jsp">비대면시험 안내</a></li> <!-- 2022.07.10 changed. info03001l.jsp 시험장소 안내 -->
+					<li><a href="/home/info/info04001l.jsp">교재안내</a></li>
+					<li><a href="/home/info/info05001l.jsp">학원안내</a></li>
+					<li><a href="/home/info/info06001l.jsp">합격률</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe12"><a href="/home/recp/recp01001l.jsp" class="">원서접수/자격증신청 안내</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/recp/recp01001l.jsp">접수 유의사항</a></li>
+					<li><a href="/home/recp/recp02001l.jsp">개인원서접수 안내</a></li>
+					<li><a href="/home/recp/recp03001l.jsp">단체원서접수 안내</a></li>
+					<li><a href="/home/recp/recp04001l.jsp">사진 등록 유의사항</a></li>
+					<li><a href="/home/recp/recp05001l.jsp">자격증 발급안내</a></li> <!-- 2022.07.10 changed. 자격증 신청 및 (재)발급안내 -->
+					<li><a href="/home/recp/recp06001l.jsp">합격자 발표</a></li>
+				</ul>
+			</li>
+			<li class="gnb_dpe12"><a href="/home/edu/edu01001l.jsp" class="">보수교육/자격갱신</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/edu/edu01001l.jsp">보수교육 및 자격갱신 안내</a></li>
+					<li><a href="/home/edu/edu03001l.jsp">보수교육대상 조회 및 갱신신청</a></li>
+					<li><a href="/home/edu/edu02001l.jsp">자격갱신신청 처리현황</a></li>
+					<li><a href="/home/edu/edu04001l.jsp">보수교육 이수시간(수강완료)</a></li>
+					<li><a href="/home/edu/edu05001l.jsp" target="_blank">보수교육사이트 바로가기</a></li> <!-- 2025.12.18 added -->
+					<!--li><a href="http://atedu.kicpa.or.kr" target=_new>보수교육사이트 바로가기</a></li-->
+				</ul>
+			</li>
+			<li class="gnb_dpe15"><a href="/home/job/job01001l.jsp" class="">구인·구직정보</a>
+				<ul class="gnb_dpe2">
+ 					<!-- <li><a href="/home/job/job01001l.jsp">구인/구직사이트 안내</a></li> --> <!-- 2025.11.01 deleted -->
+					<li><a href="/home/job/job02001l.jsp">구인정보</a></li>
+					<!--li><a href="/home/job/job04001l.jsp">이용안내</a></li-->
+				</ul>
+			</li>
+			<li class="gnb_dpe16"><a href="/home/help/help01001l.jsp" class="">고객센터</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/help/help01001l.jsp">공지사항</a></li>
+					<li><a href="/home/help/help02001l.jsp">FAQ</a></li>
+					<li><a href="/home/help/help03001l.jsp">Q&A</a></li>
+					<li><a href="/home/help/help06001l.jsp?bbs_man_sno=22">자료실</a></li> <!-- <li><a href="/home/help/help06002l.jsp">자료실</a></li> -->
+					<!--li><a href="/home/help/help06001l.jsp">자료실</a></li-->
+					<li><a href="/home/help/help05001l.jsp">문의처</a></li>
+				</ul>
+			</li>
+			
+			<li class="gnb_dpe17"><a href="/home/mypage/myp02002l.jsp" class="">마이페이지</a>
+				<ul class="gnb_dpe2">
+					<li><a href="/home/mypage/myp01001l.jsp">나의 정보관리</a></li>
+					<li><a href="/home/mypage/myp02002l.jsp">나의 수험관리</a></li>
+					<li><a href="/home/mypage/myp04001l.jsp">나의 글관리</a></li>
+				</ul>
+			</li>
+		
+		</ul>
+	</div>
+	<!-- //gnb end -->
+
+
+
+
+
+
+
+
+
+        <!--topnav-->
+
+
+        
+         <div class="sub_visual1"></div>
+
+		
+
+
+
+
+
+
+
+
+
+
+<!--container-->
+		<div id="container">
+			<div class="connav_left">
+
+
+		<div class = "lnb">
+			<div class = "lnbin">
+				<div class = "lnbt">수험정보</div>
+				<div class = "lnbb">
+				<ul class="subnav">
+					<li class="on"><a href="/home/info/info01001l.jsp" class="">자격시험등급안내</a>
+						<ul class ="subnav_2dep">
+							<li><a href="/home/info/info01001l.jsp">전체자격종목</a></li>
+							
+							<li><a href="/home/info/info01002l.jsp?jm_cd=D">- TAT 1급</a></li>
+								
+							<li><a href="/home/info/info01002l.jsp?jm_cd=C">- TAT 2급</a></li>
+								
+							<li><a href="/home/info/info01002l.jsp?jm_cd=B">- FAT 1급</a></li>
+								
+							<li><a href="/home/info/info01002l.jsp?jm_cd=A">- FAT 2급</a></li>
+								
+						</ul>
+					</li>
+					<li><a href="/home/info/info02001l.jsp" class="on">연간 수험일정</a></li>
+					<!-- 2022.07.10 change start -->
+ 					
+					<li><a href="/home/info/info09001l.jsp" class="">비대면시험 안내</a></li>
+					<!-- 2022.07.10 change end -->
+					<li><a href="/home/info/info04001l.jsp" class="">교재 안내</a></li>
+					<li><a href="/home/info/info05001l.jsp" class="">학원 안내</a></li>
+					<li><a href="/home/info/info06001l.jsp" class="">합격률</a></li>
+				</ul>
+				</div>
+			</div>
+		</div>
+
+			</div>
+
+
+
+            <div class="connav_right">
+                <div class="sub_titlenav">
+                    <div class="ctitle">연간 수험일정</div>
+                    <div class="location"><span class="home">HOME</span> >  수험정보 > <strong>연간 수험일정</strong>
+                        <a href="/home/info/info02001l.jsp?1=1&amp;print_yn=Y" target="_blank" title="새창으로 열림" onclick="window.open(this.href,'popPrint','width=800,height=600,scrollbars=yes');return false;"><img src="../images/btn_pageprint.gif" alt="화면인쇄" class="print" /></a>
+                    </div>
+                </div>
+                <!--Search-->
+<form name="main" method="post" action="info02001l.jsp" style="margin:0px;border:0;">
+                <div class="box_search">
+                    <fieldset>
+                        <legend></legend>
+                        <select name="jm_cd" id="jm_cd" title="시험 선택">
+                            
+                            <option value="D" selected='selected'> TAT 1급</option>
+                            
+                            <option value="C" > TAT 2급</option>
+                            
+                            <option value="B" > FAT 1급</option>
+                            
+                            <option value="A" > FAT 2급</option>
+                            
+                        </select>
+                        <select name="sch_year" id="sch_year" title="년도 선택">
+                            
+                            <option value="2027" > 2027년</option>
+                            
+                            <option value="2026" selected='selected'> 2026년</option>
+                            
+                            <option value="2025" > 2025년</option>
+                            
+                            <option value="2024" > 2024년</option>
+                            
+                            <option value="2023" > 2023년</option>
+                            
+                            <option value="2022" > 2022년</option>
+                            
+                            <option value="2021" > 2021년</option>
+                            
+                            <option value="2020" > 2020년</option>
+                            
+                            <option value="2019" > 2019년</option>
+                            
+                            <option value="2018" > 2018년</option>
+                            
+                            <option value="2017" > 2017년</option>
+                            
+                            <option value="2016" > 2016년</option>
+                            
+                            <option value="2015" > 2015년</option>
+                            
+                            <option value="2014" > 2014년</option>
+                            
+                            <option value="2013" > 2013년</option>
+                            
+                        </select>
+                        <input type='image' src="../images/btn_search.gif" alt="검색" />
+                    </fieldset>
+                </div>
+</form>
+                
+                
+<!-- DB이용없음 -->
+
+                
+                <table border="1" cellspacing="0" class="board_list">
+                    <colgroup>
+                        <col width="10%" />
+                        <col width="20%" />
+                        <col width="*" />
+                        <col width="30%" />
+                        <col width="15%" />
+                        <col width="10%" /> <!-- 2022.01.03 add start. 대면/비대면 -->
+                    </colgroup>
+                    <tr>
+                        <th>회차</th>
+                        <th>원서접수 </th>
+                        <th>사전테스트<br>(수험표확인) </th> <!-- 2022.07.10 changed. 장소공고 -->
+                        <th>시험일자 </th>
+                        <th>합격자발표 </th>
+                        <th class="last">시험방식 </th> <!-- 2022.01.03 add start. 대면/비대면 -->
+                    </tr> 
+                     
+                   <!-- 고정날짜 시작 --> 
+                     
+                     <!--
+                    
+                    <tr>
+                            <td>45회 </td>
+                            <td> 2021.1.14 ~ 2021.1.21</td>
+                            <td> 2.15 ~ 2.20 </td>
+                            <td>2월 20일(토)   </td>
+                            <td class="last">3월 10일(수)</td>
+                        </tr>
+                        <tr>
+                            <td>46회 </td>
+                            <td>2021.3.11 ~  2021.3.18</td>
+                            <td>4.12 ~ 4.17 </td>
+                            <td>4월 17일 (토)  </td>
+                            <td class="last">5월 4일(화)</td>
+                        </tr>
+                        <tr>
+                            <td>47회 </td>
+                            <td>2021.5.6 ~ 2021.5.13</td>
+                            <td> 6.7 ~ 6.13 </td>
+                            <td>6월 13일  (일) </td>
+                            <td class="last">6월 29일(화)</td>
+                        </tr>
+                        <tr>
+                            <td>48회 </td>
+                            <td>2021.7.15 ~  2021.7.22 </td>
+                            <td> 8.16 ~ 8.21 </td>
+                            <td>8월 21일   (토)   </td>
+                            <td class="last">9월 8일(수)</td>
+                        </tr>
+                        <tr>
+                            <td>49회 </td>
+                            <td>2021.9.9 ~ 2021.9.16</td>
+                            <td> 10.11 ~ 10.16 </td>
+                            <td>10월 16일 (토)  </td>
+                            <td class="last">11월 3일(수)</td>
+                        </tr>
+                        <tr>
+                            <td>50회 </td>
+                            <td> 2021.11.4 ~ 2021.11.11 </td>
+                            <td> 12.6 ~  12.12 </td>
+                            <td>12월 12일   (일) </td>
+                            <td class="last">12월 23일(목)</td>
+                        </tr>  
+                 
+                   -->
+                 
+                  <!--고정날짜 끝 -->  
+
+                  <!-- DB날짜 시작 -->
+
+                   
+                  
+
+                     
+
+                    
+                        <tr>
+                            <td>88회 </td>
+                            <td>
+                                 
+                                    
+                                        2.11
+                                        ~
+                                        2.19
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    2.25
+                                    ~
+                                    2.27
+                                
+                            </td>
+                            <td>2월 28일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>3월 6일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>89회 </td>
+                            <td>
+                                 
+                                    
+                                        4.2
+                                        ~
+                                        4.9
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    4.15
+                                    ~
+                                    4.17
+                                
+                            </td>
+                            <td>4월 18일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>4월 24일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>90회 </td>
+                            <td>
+                                 
+                                    
+                                        5.28
+                                        ~
+                                        6.4
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    6.10
+                                    ~
+                                    6.12
+                                
+                            </td>
+                            <td>6월 13일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>6월 19일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>91회 </td>
+                            <td>
+                                 
+                                    
+                                        7.2
+                                        ~
+                                        7.9
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    7.14
+                                    ~
+                                    7.16
+                                
+                            </td>
+                            <td>7월 18일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>7월 24일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>92회 </td>
+                            <td>
+                                 
+                                    
+                                        8.6
+                                        ~
+                                        8.13
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    8.19
+                                    ~
+                                    8.21
+                                
+                            </td>
+                            <td>8월 22일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>8월 28일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>93회 </td>
+                            <td>
+                                 
+                                    
+                                        10.1
+                                        ~
+                                        10.8
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    10.14
+                                    ~
+                                    10.16
+                                
+                            </td>
+                            <td>10월 17일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>10월 23일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>94회 </td>
+                            <td>
+                                 
+                                    
+                                        11.5
+                                        ~
+                                        11.12
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    11.18
+                                    ~
+                                    11.20
+                                
+                            </td>
+                            <td>11월 21일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>11월 27일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+                    
+                        <tr>
+                            <td>95회 </td>
+                            <td>
+                                 
+                                    
+                                        12.3
+                                        ~
+                                        12.10
+                                    
+                                
+                            </td>
+                            <td>
+                                 
+                                    12.16
+                                    ~
+                                    12.18
+                                
+                            </td>
+                            <td>12월 19일
+                                   (토)
+                                    14:00
+                                     ~
+                                    15:30
+                             </td>
+                            <td>12월 25일(금)</td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                            <td class="last">
+                              
+                                
+                                    비대면
+                                
+                              
+                            </td>
+                            <!-- 2022.01.03 add start. 대면/비대면 -->
+                        </tr>
+                    
+                    
+
+
+
+
+                  
+
+ 
+                   <!-- DB날짜  끝-->
+
+                </table>
+                
+            </div>
+
+
+
+
+
+        
+        </div>
+        <!--//container-->
+        
+    
+	<!-- footer start -->
+	<div class = "foot">
+		<div class = "footin">
+			<div class="foot1">
+				<ul>
+					<li class="color"><a style="color: red !important;" href="http://113366.com/cpaline" target="_blank" title="새창열림">원격지원</a></li>
+					<!--li class="color"><a style="color: red !important;" href="http://www.kicpa.or.kr/kicpa/jsp/remote.jsp" target="_blank" title="새창열림">원격지원</a></li-->
+					<li class="color"><a href="/home/member/privacy.jsp">개인정보처리방법</a></li>
+					<li><a href="/home/member/agreement.jsp">이용약관</a></li>
+					<li><a href="/home/member/emailrej.jsp">이메일무단수집거부</a></li>
+					<li><a href="/home/help/help05001l.jsp">찾아오시는길</a></li>
+				</ul>
+			</div>
+			
+			<div class="foot2">
+				<div class="foot21">
+					<p>서울특별시 서대문구 충정로7길 12(충정로 2가) 한국공인회계사회 대표자 최운열 | TEL : 02-3149-0236~2 | 사업자등록번호 : 102-82-02601 </p>
+					<p>개인정보보호 책임자 : 이재환(at@kicpa.or.kr) : Copyright(c) KICPA All rights Reserved.</p>
+				</div>
+				<div class="foot22">
+					<p><b>뷰어다운</b></p>
+					<ul>
+						<li class="icon01"><a href="http://www.hancom.com/cs_center/csDownload.do" target=_new>한글</a></li>
+						<!--li class="icon01"><a href="javascript:viewerdownload('HwpViewer2007.exe');">한글</a></li-->
+						<li class="icon02"><a href="javascript:viewerdownload('PowerPointViewer_kor.exe');">파워포인트</a></li>
+						<li class="icon03"><a href="javascript:viewerdownload('wordview_ko-kr.exe');">워드</a></li>
+						<li class="icon04"><a href="https://get.adobe.com/reader/?loc=kr" target=_new>아크로뱃</a></li>
+						<!--li class="icon04"><a href="javascript:viewerdownload('AdbeRdr810_ko_KR.msi');">아크로뱃</a></li-->
+						<li class="icon05"><a href="javascript:viewerdownload('xlviewer.exe');">엑셀</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //footer end -->
+
+
+</div>
+
+<!--//MainBG-->
+</body>
+</html>

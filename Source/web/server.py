@@ -332,6 +332,10 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:말조련사",
     "NP:재활승마지도사",
     "NP:장제사",
+    "NP:간호조무사",
+    "NP:건강운동관리사",
+    "NP:건축물에너지평가사",
+    "NP:환경영향평가사",
     "P:2008-0118",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
     "PUBLIC:ged-elementary",

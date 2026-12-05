@@ -1,0 +1,312 @@
+{
+  "checked_at_kst": "2026-12-05T00:59:19+09:00",
+  "scope": "Seventh cohort of ten distinct current PQI private qualifications, 2025 acquisitions >1000, no saved event on/after 2026-12-05.",
+  "checked_count": 10,
+  "new_confirmed_exam_or_result_events": 0,
+  "shared_db_modified": false,
+  "extra_official_sources": [
+    {
+      "kind": "korcham_annual_image",
+      "url": "https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg",
+      "raw_path": "raw/private_seventh10_korcham_annual_image_20261205_agent.jpg",
+      "sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469",
+      "bytes": 2833753,
+      "page_encoding": "utf-8"
+    },
+    {
+      "kind": "kapo_courses",
+      "url": "https://www.kapo100.org/board/list.php?BCL_IDX=1044&M2_IDX=19469",
+      "raw_path": "raw/private_seventh10_kapo_courses_20261205_agent.html",
+      "sha256": "cd266251a564f5cd31610ca9a31e5dc80faaf59fde7174c44021083a4014a591",
+      "bytes": 116567,
+      "page_encoding": "utf-8"
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2020-005716",
+      "name": "커피관리바리스타",
+      "issuer": "사단법인한국커피협회",
+      "acquisitions_2025": 15176,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=79018",
+        "raw_path": "raw/private_seventh10_pqi_2020_005716_20261205_agent.html",
+        "sha256": "898bb27838724f19927518b110c348bd6358a437bcbe36a8ce097c964973d35f",
+        "bytes": 55361,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인한국커피협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.kca-coffee.org",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+        "raw_path": "raw/private_seventh10_issuer_2020_005716_20261205_agent.html",
+        "sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+        "bytes": 104454,
+        "page_encoding": "utf-8"
+      },
+      "status": "course_assessment_no_common_exam_date",
+      "finding": "The issuing association identifies registration 2020-005716 for its coffee-management Barista 3rd grade and describes assessment through education institutions. Its separately published Barista 1st/2nd-grade examination dates do not apply to this registration. No exact future day is confirmed."
+    },
+    {
+      "qualification_id": "P:2018-001151",
+      "name": "주산암산검정자격증",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "acquisitions_2025": 10509,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=53063",
+        "raw_path": "raw/private_seventh10_pqi_2018_001151_20261205_agent.html",
+        "sha256": "40ebc5d8452354417fab71b3d40fc9af908e52e38c0c3a7d6f999f1661bfba25",
+        "bytes": 214104,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인한국나노주산암산교육협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "",
+        "joint_issuer": "주식회사나노교육 보유자격"
+      },
+      "issuer_source": {
+        "url": "http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo",
+        "raw_path": "raw/private_seventh10_issuer_2018_001151_20261205_agent.html",
+        "sha256": "ce7459f75bfe339d6e6a753a3f98a6d0b271749ccfae1770737e6792b659758b",
+        "bytes": 34812,
+        "page_encoding": "utf-8"
+      },
+      "status": "listed_joint_issuer_exam_board_empty",
+      "finding": "PQI lists Nano Mental Arithmetic Co. as a joint issuer, and its public exam-information board has zero posts. No exact future day for registration 2018-001151 is published there."
+    },
+    {
+      "qualification_id": "P:2018-004718",
+      "name": "파크골프지도자",
+      "issuer": "사단법인 대한파크골프협회",
+      "acquisitions_2025": 10190,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57748",
+        "raw_path": "raw/private_seventh10_pqi_2018_004718_20261205_agent.html",
+        "sha256": "84fc008430fe802510474ad62de784a2c61925e5bfc405c579adf843332219e6",
+        "bytes": 60784,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 대한파크골프협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "kpga7330.com",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://www.kpga7330.com/park-golf/certification",
+        "raw_path": "raw/private_seventh10_issuer_2018_004718_20261205_agent.html",
+        "sha256": "9e9ea9f994582a6b1691955fcf5eadc223f69d7f336278719aa5273193537082",
+        "bytes": 47980,
+        "page_encoding": "utf-8"
+      },
+      "status": "qualification_notice_unpublished",
+      "finding": "The issuing association's certificate guide says qualification-specific examination details are announced separately. No dated future round for this exact 지도자 registration is shown; tournament and referee-training days are different activities."
+    },
+    {
+      "qualification_id": "P:2025-001566",
+      "name": "프리다이빙",
+      "issuer": "피에스에이 코리아",
+      "acquisitions_2025": 7947,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123760",
+        "raw_path": "raw/private_seventh10_pqi_2025_001566_20261205_agent.html",
+        "sha256": "9fe53887a3ebff76b0f0faa548a672103e2c23f0dfa375c2b3b468ae2960fe2f",
+        "bytes": 65250,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "피에스에이 코리아",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.psaifreediving.com",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://www.psaifreediving.com/",
+        "raw_path": "raw/private_seventh10_issuer_2025_001566_20261205_agent.html",
+        "sha256": "dc6fc65b2c35f9b4e841ffc72366ee14651d6013ffc41ac1ad8bf0ee347d23d4",
+        "bytes": 813748,
+        "page_encoding": "utf-8"
+      },
+      "status": "issuer_course_site_no_exact_exam_day",
+      "finding": "The PQI-listed PSAI issuer site lists training courses and certificates, but no dated 2026-12 or 2027/2028 exam for this exact PQI registration is identified. Course dates cannot be substituted."
+    },
+    {
+      "qualification_id": "P:2012-1381",
+      "name": "정리수납전문가",
+      "issuer": "한국정리수납협회",
+      "acquisitions_2025": 6146,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5895",
+        "raw_path": "raw/private_seventh10_pqi_2012_1381_20261205_agent.html",
+        "sha256": "16ba850435dff05cca0d60c2ffc5d370b37df85eb4a63c3a3aaf97ed69480fe8",
+        "bytes": 88694,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "한국정리수납협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.kapo100.org",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://www.kapo100.org/page/?M2_IDX=19371&SCL_CODE=8dxb955b",
+        "raw_path": "raw/private_seventh10_issuer_2012_1381_20261205_agent.html",
+        "sha256": "5b2b13954c2164339a0babe38356ed3a336ff1622e12b157fb846dfad323bddf",
+        "bytes": 127765,
+        "page_encoding": "utf-8"
+      },
+      "status": "education_center_assessment_no_common_day",
+      "finding": "The association identifies registration 2012-1381 and describes training-center courses with a written assessment. Listed class dates do not establish a common qualification examination day."
+    },
+    {
+      "qualification_id": "P:2008-0221",
+      "name": "상공회의소한자",
+      "issuer": "대한상공회의소",
+      "acquisitions_2025": 5207,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=373",
+        "raw_path": "raw/private_seventh10_pqi_2008_0221_20261205_agent.html",
+        "sha256": "82b7ff8d8391b845b27912ec895cdab426631411ef724b9dcac139756d97ffdf",
+        "bytes": 125920,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "대한상공회의소",
+        "published_exam_schedule": "",
+        "listed_homepage": "license.korcham.net/",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://license.korcham.net/customer/noticeview.do?num=268906&pg=1",
+        "raw_path": "raw/private_seventh10_issuer_2008_0221_20261205_agent.html",
+        "sha256": "bf47d307fb15a0bca7871c5f950c0ee19b94ef28bd2d71ca566b35944c8eea41",
+        "bytes": 39432,
+        "page_encoding": "cp949"
+      },
+      "status": "on_demand_center_day_unpublished",
+      "finding": "The issuer's 2027 annual schedule marks 상공회의소한자 as on-demand. Test openings depend on the test center; the 2027-01-08 general first-test notice is not a center- and credential-specific confirmed sitting."
+    },
+    {
+      "qualification_id": "P:2008-0218",
+      "name": "무역영어",
+      "issuer": "대한상공회의소",
+      "acquisitions_2025": 3678,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=370",
+        "raw_path": "raw/private_seventh10_pqi_2008_0218_20261205_agent.html",
+        "sha256": "744f35a859d3ac1274edf4455e634e500a99ab4f3e8fc8e96a712714406d19b5",
+        "bytes": 85291,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "대한상공회의소",
+        "published_exam_schedule": "",
+        "listed_homepage": "license.korcham.net/",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://license.korcham.net/customer/popupView.do?num=20543",
+        "raw_path": "raw/private_seventh10_issuer_2008_0218_20261205_agent.html",
+        "sha256": "6e3d9f96e0a3c782144af35685f4c3c6b8b5cf33851c453840084d8f95c7f21c",
+        "bytes": 40157,
+        "page_encoding": "cp949"
+      },
+      "status": "month_weekday_rule_no_exact_day",
+      "finding": "The issuer says 무역영어 runs on Sundays in May, August and November 2027. This is a month/weekday rule, not a booked center-specific day. The general first-test date of 2027-01-08 does not apply to 무역영어."
+    },
+    {
+      "qualification_id": "P:2021-005939",
+      "name": "알파인스키지도자",
+      "issuer": "사단법인 대한스키스노보드협회",
+      "acquisitions_2025": 2637,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=88303",
+        "raw_path": "raw/private_seventh10_pqi_2021_005939_20261205_agent.html",
+        "sha256": "2d846ce9fa6490930452d9ab3edfb417c9dccd14743ae0169b348adf1ca52a46",
+        "bytes": 63133,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 대한스키스노보드협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "ski.sports.or.kr",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://ski.sports.or.kr/",
+        "raw_path": "raw/private_seventh10_issuer_2021_005939_20261205_agent.html",
+        "sha256": "42833a17b2305364ad1be5216c0e5d85ceb3ccd7c694f979eb73ac08897b50d0",
+        "bytes": 121814,
+        "page_encoding": "utf-8"
+      },
+      "status": "different_sports_exam_not_mapped",
+      "finding": "The PQI-listed ski federation site has no dated 2027 round identified for this exact private Alpine ski instructor registration. National sports-leader exams or ski competitions are different credentials."
+    },
+    {
+      "qualification_id": "P:2020-004171",
+      "name": "은퇴설계전문가(ARPS)",
+      "issuer": "사단법인한국에프피협회",
+      "acquisitions_2025": 2325,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=72120",
+        "raw_path": "raw/private_seventh10_pqi_2020_004171_20261205_agent.html",
+        "sha256": "fb0794663a2fa322425c7dab2981a2dab123e26539986692231185b961f3a1d1",
+        "bytes": 55345,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인한국에프피협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.fpkorea.com",
+        "joint_issuer": ""
+      },
+      "issuer_source": {
+        "url": "https://test.fpkorea.com/schedule/?ct=arps",
+        "raw_path": "raw/private_seventh10_issuer_2020_004171_20261205_agent.html",
+        "sha256": "3a2bc24df7acc909ae5dd8a61e7166464f882133fcc515aac4db67f0856270cd",
+        "bytes": 31347,
+        "page_encoding": "utf-8"
+      },
+      "status": "2027_exam_unpublished",
+      "finding": "The official ARPS page still lists only 2026 rounds. The last exam was 2026-11-21 and result date was 2026-12-03, both past on 2026-12-05. No 2027 exam or remaining result day is published."
+    },
+    {
+      "qualification_id": "P:2019-000525",
+      "name": "책놀이지도사",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "acquisitions_2025": 2258,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59316",
+        "raw_path": "raw/private_seventh10_pqi_2019_000525_20261205_agent.html",
+        "sha256": "06f98060729f57bbc368989b9a3a4ca85b4b27f168e36a4d0e1d377f182170a1",
+        "bytes": 71217,
+        "page_encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_name": "사단법인 한국책놀이지도사협회",
+        "published_exam_schedule": "",
+        "listed_homepage": "www.bookplays.com",
+        "joint_issuer": "동화가있는집 보유자격"
+      },
+      "issuer_source": {
+        "url": "http://www.bookplays.com/main/?skin=22.html",
+        "raw_path": "raw/private_seventh10_issuer_2019_000525_20261205_agent.html",
+        "sha256": "e3452033b1d3ce5ac089790da3c6390214cc84e0369f20a236c846db05bd20d7",
+        "bytes": 13401,
+        "decoded_raw_path": "raw/private_seventh10_issuer_2019_000525_20261205_agent_decoded.html",
+        "decoded_sha256": "0a0adbe1179b8dcff269b80bbfecfd4756ebb5640e434eaf8649c3430cb96469",
+        "decoded_bytes": 142760,
+        "transport_note": "gzip body without Content-Encoding response header",
+        "page_encoding": "utf-8"
+      },
+      "status": "training_dates_not_exam_dates",
+      "finding": "The issuing association shows future local class sessions, but no separately stated exam or assessment day for this exact PQI registration. Class start/end dates were excluded."
+    }
+  ],
+  "method_limit": "No missing date is inferred from a month/weekday rule, generic first-test day, course opening, sports event, or similarly named issuer. An empty public page does not prove no exam exists. 2025 issuer-reported acquisitions are not verified lifetime totals."
+}

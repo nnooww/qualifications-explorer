@@ -1,0 +1,39 @@
+{
+  "checked_on_kst": "2026-12-05",
+  "decision": "no_new_confirmed_exam_day",
+  "database_written": false,
+  "scope": "High-demand national professional qualifications with no saved future individual examination day",
+  "items": [
+    {
+      "qualification_id": "NP:간호조무사",
+      "official_url": "https://www.kuksiwon.or.kr/ss/index.do",
+      "observed": "The current Kuksiwon nursing assistant section displays 2026 first- and second-half registration and result dates. The 2027 caregiver announcements elsewhere on the page are for a different qualification.",
+      "verified_new_exam_day": null
+    },
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "official_url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
+      "observed": "The official schedule table is for the 2026 twelfth examination. Its second-stage result on 2026-12-11 is already saved; no 2027 exam day is shown.",
+      "verified_new_exam_day": null
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "official_url": "https://sqms.kspo.or.kr/main/main.kspo",
+      "observed": "The official annual examination and training table is labeled 2026. The remaining 2026-12-18 final result follows training and is already saved as a result date, not a future exam day.",
+      "verified_new_exam_day": null
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "official_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1364&mi=2895&nttSn=10159866",
+      "observed": "The verified Customs Service examination plan is for 2026. Search results suggesting a 2027-07-03 test label it an estimate and are not an official 2027 announcement.",
+      "verified_new_exam_day": null
+    },
+    {
+      "qualification_id": "NP:환경영향평가사",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9696&jmInfoDivCcd=B0",
+      "observed": "Q-Net's item schedule displays the 2026 twenty-fourth examination, with the second-stage examination on 2026-06-20 and result on 2026-07-15. It does not display a 2027 examination day.",
+      "verified_new_exam_day": null
+    }
+  ],
+  "limitation": "The findings reflect the official pages checked on the stated date. A missing published day is not evidence that the qualification was abolished or that a future examination will not be held. No prior-year recurrence or third-party forecast was imported."
+}

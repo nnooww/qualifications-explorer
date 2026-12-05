@@ -1,0 +1,97 @@
+{
+  "checked_at_kst": "2026-12-05T01:03:30+09:00",
+  "official_sources": {
+    "schedule": {
+      "url": "https://license.kacta.or.kr/web/info/info_diary.aspx",
+      "raw": "raw/kacta_2026_dec_schedule_20261205.html",
+      "sha256": "72ba17bb87e2e749175806f02dd4c5647c59c922415deb87c318d74161394c1d"
+    },
+    "notice": {
+      "url": "https://license.kacta.or.kr/web/notice/notice.aspx?dsp_mode=Show&sNo=2065",
+      "raw": "raw/kacta_2026_dec_notice_20261205.html",
+      "sha256": "9e66d177a5bec93d1e6b0ee4b8b03e13c99dc5e63a5f44e8e699f2e2ebe32661"
+    },
+    "notice_pdf": {
+      "url": "https://license.kacta.or.kr/pds/SemuNotice/20261104/%EC%A0%9C129%ED%9A%8C%20%EC%A0%84%EC%82%B0%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84%20%EB%93%B1%20%EC%9E%90%EA%B2%A9%EC%8B%9C%ED%97%98%20%EC%8B%9C%ED%96%89%20%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+      "raw": "raw/kacta_2026_dec_notice_pdf_20261205.pdf",
+      "sha256": "dc563179c576ee9b0241c0268408e812b0cf28daaad4dad855d8a4f14e65f324"
+    },
+    "computerized_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=421",
+      "raw": "raw/kacta_2026_dec_pqi_computerized_20261205.html",
+      "sha256": "96ec70f25878257e6655436482760e82fafb21ea1ae9cee2c5b9e83d96f2b700"
+    },
+    "tax_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=423",
+      "raw": "raw/kacta_2026_dec_pqi_tax_20261205.html",
+      "sha256": "2538a50cb3abc3eba736cd974fc0ec6ddbf2bee9d284f872c0a351fd0644b36e"
+    },
+    "corporate_pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=422",
+      "raw": "raw/kacta_2026_dec_pqi_corporate_20261205.html",
+      "sha256": "4e2b13139bb02307524e618b8598ee0b8e9a64a51ea8f733021356d9c1f30379"
+    }
+  },
+  "pqi_cumulative_threshold_evidence": {
+    "전산세무회계": {
+      "year": "2025",
+      "grade": "전산회계1급(공인)",
+      "acquisitions_in_one_year": 29823,
+      "minimum_cumulative_acquisitions": 29823,
+      "source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=421"
+    },
+    "세무회계": {
+      "year": "2008",
+      "grade": "3급",
+      "acquisitions_in_one_year": 1290,
+      "minimum_cumulative_acquisitions": 1290,
+      "source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=423"
+    },
+    "기업회계": {
+      "year": "2016",
+      "grade": "3급",
+      "acquisitions_in_one_year": 2019,
+      "minimum_cumulative_acquisitions": 2019,
+      "source_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=422"
+    }
+  },
+  "events": [
+    {
+      "id": "kacta-tax-exam-2026-december:전산세무회계:129",
+      "qualification_id": "P:2008-0259",
+      "round_label": "제129회",
+      "registration_start": "2026-11-05",
+      "registration_end": "2026-11-11",
+      "exam_start": "2026-12-05",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://license.kacta.or.kr/web/info/info_diary.aspx"
+    },
+    {
+      "id": "kacta-tax-exam-2026-december:세무회계:126",
+      "qualification_id": "P:2008-0261",
+      "round_label": "제126회",
+      "registration_start": "2026-11-05",
+      "registration_end": "2026-11-11",
+      "exam_start": "2026-12-05",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://license.kacta.or.kr/web/info/info_diary.aspx"
+    },
+    {
+      "id": "kacta-tax-exam-2026-december:기업회계:100",
+      "qualification_id": "P:2008-0260",
+      "round_label": "제100회",
+      "registration_start": "2026-11-05",
+      "registration_end": "2026-11-11",
+      "exam_start": "2026-12-05",
+      "result_date": "2026-12-24",
+      "source_record_url": "https://license.kacta.or.kr/web/info/info_diary.aspx"
+    }
+  ],
+  "existing_2027_source_not_modified": "kacpta-tax-exam-2027",
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10519,
+    "events_after": 10522,
+    "replaced_source_events": 0
+  }
+}

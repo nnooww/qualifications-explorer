@@ -1,0 +1,978 @@
+
+
+
+
+
+
+
+ <!-- tag lib -->
+
+
+
+ <!-- global value -->
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ko" xml:lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=EUC-KR" />
+<meta http-equiv="X-UA-Compatible"  content="IE=Edge" /><!-- IE=8 에서 임시 변환 2014.06.26-->
+<title>고객센터 공지사항</title>
+<link rel="stylesheet" type="text/css" href="/kor/common/css/license.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/layout.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/common.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/reset.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/board.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/popup.css" />	
+<link rel="stylesheet" type="text/css" href="/kor/common/css/addcss.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/kcci.css" />
+
+<!-- <link rel="stylesheet" type="text/css" href="/css/common_util.css" /> -->
+
+<script type="text/javascript" src="/kor/common/js/jquery/jquery-1.7.2.min.js"></script>
+<script type="text/javascript" src="/kor/common/js/common.js"></script>
+
+<script language="JavaScript" src="/js/common_util.js" charset="UTF-8"></script> 
+
+
+
+
+<link rel="stylesheet" type="text/css" href="/kor/common/css/font.css" />
+<link rel="stylesheet" type="text/css" href="/kor/common/css/main.css" />
+
+<script type="text/javascript" src="/js/netfunnel.js" charset="UTF-8"></script>
+	<script type="text/javascript">
+		
+		
+			document.addEventListener('DOMContentLoaded', function () {
+				/* GNB */
+				const gnb = document.querySelector('.gnb');
+				const depth1List = document.querySelectorAll('.depth1');
+				const subMenus = document.querySelectorAll('.sub-menu');
+				const header = document.querySelector('.header');
+		
+				// header에 mouseenter 이벤트
+				header.addEventListener('mouseenter', function () {
+					depth1List[0].classList.add('on');
+					depth1List[0].nextElementSibling.classList.add('on');
+					header.classList.add('on');
+				});
+		
+				// depth1, sub-menu에 mouseenter 이벤트
+				depth1List.forEach(function (depth1) {
+					depth1.addEventListener('mouseenter', function () {
+						removeClassAll('.depth1', 'on');
+						removeClassAll('.sub-menu', 'on');
+						depth1.classList.add('on');
+						depth1.nextElementSibling.classList.add('on');
+						header.classList.add('on');
+					});
+				});
+		
+				subMenus.forEach(function (subMenu) {
+					subMenu.addEventListener('mouseenter', function () {
+						removeClassAll('.depth1', 'on');
+						removeClassAll('.sub-menu', 'on');
+						subMenu.classList.add('on');
+						subMenu.previousElementSibling.classList.add('on');
+						header.classList.add('on');
+					});
+				});
+		
+				// depth1, sub-menu에 focus 이벤트
+				depth1List.forEach(function (depth1) {
+					depth1.addEventListener('focus', function () {
+						removeClassAll('.depth1', 'on');
+						removeClassAll('.sub-menu', 'on');
+						depth1.classList.add('on');
+						depth1.nextElementSibling.classList.add('on');
+						header.classList.add('on');
+					});
+				});
+		
+				subMenus.forEach(function (subMenu) {
+					subMenu.addEventListener('focus', function () {
+						removeClassAll('.depth1', 'on');
+						removeClassAll('.sub-menu', 'on');
+						subMenu.classList.add('on');
+						subMenu.previousElementSibling.classList.add('on');
+						header.classList.add('on');
+					});
+				});
+		
+				// header에 mouseleave 이벤트
+				header.addEventListener('mouseleave', function () {
+					removeClassAll('.depth1', 'on');
+					removeClassAll('.sub-menu', 'on');
+					header.classList.remove('on');
+				});
+		
+				// 클래스 모두 제거
+				function removeClassAll(selector, className) {
+					const elements = document.querySelectorAll(selector);
+					for (let i = 0; i < elements.length; i++) {
+						elements[i].classList.remove(className);
+					}
+				}
+		
+			});
+		
+		
+		function fnOnLoding(value) {
+			$(".loading").show();
+		}
+		
+		function fnOffLoding(value) {
+			$(".loading").hide();
+		}
+		
+		function netfunnelMypage(callLink){
+			NetFunnel_Action({action_id:"mypage_act_h1",use_mobile_ui:"true", skin_id:"default"},function(ev,ret){
+				location.href = callLink;
+			});	
+		}
+		
+		
+	</script>
+</head>
+<body>
+	<div class="loading">
+	   <div>
+	      <span></span>
+	      <span></span>
+	      <span></span>
+	    </div>
+    </div>
+	<!-- header -->
+	<header id="header" class="header">
+		<div class="gnb-util">
+			<ul class="gnb-util__list">
+				
+					
+					
+						<li><a href="/kor/member/login.jsp">로그인</a></li><li><a href="/kor/member/join.jsp">회원가입</a></li>
+						<li><a href="/kor/kcci/kcci.jsp" target="_self" class="">기관소개</a></li>
+					
+				
+				
+				<!-- <li><a href="javascript:void(0);" target="_self" class="">로그인</a></li>
+				<li><a href="javascript:void(0);" target="_self" class="">회원가입</a></li> -->
+				<!-- <li><a href="javascript:void(0);" target="_self" class="">개인정보수정</a></li> -->
+				
+			</ul>
+		</div>
+		
+			<div class="gnb-wrap">
+				<div class="logo">
+					<h1><a href="/indexLoad.html" title="홈으로 이동" role="button">대한상공회의소 자격평가사업단</a></h1>
+				</div>
+				<div class="gnb">
+					<nav>
+						<ul class="gnb-menu">
+							<li>
+								<a class="depth1" href="/co/examschedule.do" target="_self">종목소개</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/co/examschedule.do" target="_self" class="">시험일정</a>
+										</li>
+										<li>
+											<a href="/co/examguide.do?mm=21&cd=0103" target="_self">사무정보</a>
+											<ul class="sub-list">
+												<li><a href="/co/examguide.do?mm=21&cd=0103" target="_self" class="">컴퓨터활용능력</a></li>
+												<li><a href="/co/examguide.do?mm=28&cd=0108" target="_self" class="">경영정보시각화능력</a></li>
+												<li><a href="/co/examguide.do?mm=22&cd=0102" target="_self" class="">워드프로세서</a></li>
+												<li><a href="/co/examguide.do?mm=23&cd=0107" target="_self" class="">비서</a></li>
+												<!--  
+												<li><a href="/co/examguide.do?mm=24&cd=0447" target="_self" class="">엑셀플러스</a></li>
+												<li><a href="/co/examguide.do?mm=25&cd=0449" target="_self" class="">파워포인트플러스</a></li>
+												<li><a href="/co/examguide.do?mm=26&cd=0448" target="_self" class="">한글플러스</a></li>
+												<li><a href="/co/examguide.do?mm=27&cd=0440" target="_self" class="">IT Plus</a></li>-->
+											</ul>
+										</li>
+										<li>
+											<a href="/co/examguide.do?mm=31&cd=0201" target="_self">유통/화장품</a>
+											<ul class="sub-list">
+												<li><a href="/co/examguide.do?mm=31&cd=0201" target="_self" class="">유통관리사</a></li>
+												<li><a href="/co/examguide.do?mm=34&cd=0202" target="_self" class="">맞춤형화장품조제관리사</a></li>
+												<li><a href="/co/examguide.do?mm=33&cd=0101" target="_self" class="">전자상거래관리사</a></li>
+												<li><a href="/co/examguide.do?mm=32&cd=0105" target="_self" class="">전자상거래운용사</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/co/examguide.do?mm=41&cd=0104" target="_self">회계/세무</a>
+											<ul class="sub-list">
+												<li><a href="/co/examguide.do?mm=41&cd=0104" target="_self" class="">전산회계운용사</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/co/examguide.do?mm=51&cd=0301" target="_self">외국어/한자</a>
+											<ul class="sub-list">
+												<li><a href="/co/examguide.do?mm=51&cd=0301" target="_self" class="">무역영어</a></li>
+												<!--  <li><a href="/co/examguide.do?mm=52&cd=0403" target="_self" class="">FLEX</a></li>-->
+												<li><a href="/co/examguide.do?mm=53&cd=0401" target="_self" class="">상공회의소 한자</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/co/examguide.do?mm=61&cd=0106" target="_self">전문기술</a>
+											<ul class="sub-list">
+												<li><a href="/co/examguide.do?mm=61&cd=0106" target="_self" class="">한글속기</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/co/examBenefit.do" target="_self">우대법령</a>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li>
+								<a class="depth1" href="/ex/examInfo1.do" target="_self">개별접수</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/ex/examInfo1.do" target="_self">접수안내</a>
+											<ul class="sub-list">
+												<li><a href="/ex/examInfo1.do" target="_self" class="">원서접수안내</a></li>
+												<li><a href="/ex/examInfo2.do" target="_self" class="">접수유의사항</a></li>
+												<li><a href="/ex/dailyExamPlaceConf.do" target="_self" class="">시험장정보조회</a></li>
+												<li>
+												<a href="https://consumer.tosspayments.com/payment-history/card" 
+													target="_blank" class="">결제내역조회</a>
+												</li>
+											</ul>
+										</li>
+										<li>
+											<a href="/ex/dailyExam_join.do" target="_self">시험접수</a>
+										</li>
+										<li>
+											<a href="/ex/dailyExamDsbt01.do" target="_self">장애인상시시험접수</a>
+										</li>
+										<li>
+											<a href="/ex/jubsuChgApcnList.do" target="_self">접수내역변경</a>
+										</li>
+										<li>
+											<a href="/ex/jubsuRfndApcnDailyList.do?tabGubun=D" target="_self">환불신청</a>
+											<ul class="sub-list">
+												<li><a href="/ex/jubsuRfndApcnDailyList.do?tabGubun=D" target="_self" class="">수험료 환불</a></li>
+												<li><a href="/ex/jubsuRfndEtcApcnList.do" target="_self" class="">기타 100% 예외환불</a></li>
+											</ul>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li>
+								<a class="depth1" href="/gr/grpExamInfo1.do" target="_self">단체접수</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/gr/grpExamInfo1.do" target="_self">접수안내</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpExamInfo1.do" target="_self" class="">접수안내</a></li>
+												<li><a href="/gr/grpExamInfo2.do" target="_self" class="">접수유의사항</a></li>
+												<li><a href="/gr/grpDailyExamPlaceConf.do" target="_self" class="">시험장정보조회</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/gr/grpScheduleExam.do" target="_self">정기시험접수</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpScheduleExam.do" target="_self" class="">수험자용</a></li>
+												<li><a href="/gr/grpScheduleAdmin1.do" target="_self" class="">관리자용</a></li>
+												<li><a href="/mp/groupJubsuJunggiMainPrint.do" target="_self" class="">접수확인 및 수험표출력</a></li>
+												<li><a href="/mp/kumjungCert.do" target="_self" class="">개별인증</a></li>
+												<li><a href="/gr/grpPilgiSkipReg.do" target="_self" class="">필기면제대상자 명단등록</a></li>
+												<li><a href="/gr/grpPilgiSkipApcnPrnList.do" target="_self" class="">서류출력 및 조회</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/gr/grpDailyExam.do" target="_self">상시시험접수</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpDailyExam.do"" target="_self" class="">수험자용</a></li>
+												<li><a href="/gr/grpDailyAdmin1.do" target="_self" class="">관리자용</a></li>
+												<li><a href="/mp/groupJubsuDailyMainPrint.do" target="_self" class="">접수확인 및 수험표출력</a></li>
+												<li><a href="/gr/grpExamRfnd.do" target="_self" class="">수험료 환불</a></li>
+											</ul>
+										</li>
+	 									<!--<li>
+											<a href="/gr/grpSchedulePer.do" target="_self">수시개별접수(송담대)</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpSchedulePer.do" target="_self" class="">수시개별접수</a></li>
+												<li><a href="/gr/grpSchedulePerPrintList.do" target="_self" class="">수시개별접수현황(관리자)</a></li>
+												<li><a href="/gr/grpJubsuPerList.do" target="_self" class="">수시개별합격현황(관리자)</a></li>
+											</ul>
+										</li> -->
+										<li>
+											<a href="/gr/grpJubsuList.do" target="_self">합격확인</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpJubsuList.do" target="_self" class="">합격자현황 및 출력</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/gr/grpLcnsApcn01.do" target="_self">자격증신청</a>
+											<ul class="sub-list">
+												<li><a href="/gr/grpLcnsApcn01.do" target="_self" class="">단체자격증신청</a></li>
+												<li><a href="/gr/grpLcnsApcnChkList.do" target="_self" class="">자격증 신청확인</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/gr/grpLcnsTruth1.do" target="_self">자격진위 신청 및 결과</a>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li>
+								<a class="depth1" href="/mp/jubsuList.do" target="_self">마이페이지</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/mp/jubsuList.do" target="_self">접수 및 환불내역</a>
+											<ul class="sub-list">
+												<li>
+													<a href="/mp/jubsuList.do" target="_self" class="">접수내역</a>
+												</li>
+												<li>
+													<a href="/mp/refundList.do" target="_self" class="">환불내역</a>
+												</li>
+											</ul>
+										</li>
+										<li>
+											<a href="/kor/mypage/licenseinfo.jsp" target="_self">취득내역</a>
+											
+											<ul class="sub-list">
+												<li>
+													<a href="/kor/mypage/licenseinfo.jsp" target="_self" class="">취득내역</a>
+												</li>
+												<li>
+													<a href="/mp/digitalBadge.do" target="_self" class="">디지털 배지</a>
+												</li>
+											</ul>
+											
+										</li>
+										<li>
+											<a href="javascript: netfunnelMypage('/mp/moveMarkinfopilgi.do');" target="_self">시험결과</a>
+										</li>
+										<li>
+											<a href="javascript: netfunnelMypage('/mp/licenseReq.do');" target="_self">자격증신청</a>
+											<ul class="sub-list">
+											<li><a href="/mp/licenseIssueGuide.do" target="_self" class="">자격증 발급안내</a></li>
+												<li><a href="javascript: netfunnelMypage('/mp/licenseReq.do');" target="_self" class="">자격증신청</a></li>
+												<li><a href="/mp/licenseReqConfPrn.do" target="_self" class="">신청확인 및 환불</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/mp/findSilgiSkipList.do" target="_self">기타신청 및 내역</a>
+											<ul class="sub-list">
+												<li><a href="/mp/findSilgiSkipList.do" target="_self">비서실기면제신청</a></li>
+												<li><a href="/mp/lcnsTruth1.do" target="_self">진위여부 신청 및 결과</a></li>
+												<li><a href="/mp/perPilgiSkipList.do" target="_self">필기면제 신청 및 내역</a></li>
+												<li><a href="/mp/lcnsTruthCcmmList.do" target="_self">맞춤형화장품조제관리사 자격확인</a></li>
+											</ul>
+										</li>
+										<!-- <li>
+											<a href="/mp/findSilgiSkipList.do" target="_self">비서실기면제신청</a>
+										</li>
+										<li>
+											<a href="/mp/lcnsTruth1.do" target="_self">진위여부 신청 및 결과</a>
+										</li>
+										<li>
+											<a href="/mp/perPilgiSkipList.do" target="_self">필기면제 신청 및 내역</a>
+										</li>
+										 -->
+										<li>
+											<a href="/mp/modPwdcheck.do" target="_self">개인정보관리</a>
+											<ul class="sub-list">
+												<li><a href="/mp/modPwdcheck.do" target="_self" class="">개인정보수정</a>
+												</li>
+												<li><a href="/mb/out.do" target="_self" class="">회원탈퇴</a>
+												</li>
+											</ul>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li>
+								<!-- <a class="depth1" href="/customer/notice.do" target="_self">고객센터</a> -->
+								<a class="depth1" href="/customer/sangwiGuide.do" target="_self">고객센터</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/customer/notice.do" target="_self">공지사항</a>
+											<ul class="sub-list">
+												<li><a href="/customer/sangwiGuide.do" target="_self" class="">전국상의별 공지안내</a></li>
+												<li><a href="/customer/notice.do" target="_self" class="">공지사항</a></li>
+											</ul>
+										</li>
+										<li>
+											<a href="/customer/faqMain.do" target="_self">자주하는 질문</a>
+										</li>
+										<li>
+											<a href="/customer/inquiryList.do" target="_self">문의하기</a>
+										</li>
+										<li>
+											<a href="/customer/fraudReport.do" target="_self">부정신고센터</a>
+										</li>
+										
+										<li>
+											<a href="/customer/materialList.do" target="_self">자료실</a>
+										</li>
+										<li>
+											<a href="/customer/guideList.do" target="_self">수험자가이드</a>
+										</li>
+										<li>
+											<a href="/ct/remoteSupport.do" target="_self">원격지원</a>
+										</li>
+									</ul>
+								</div>
+							</li>
+							<li>
+								<a class="depth1" href="/use/benefitGuide.do" target="_self">활용현황</a>
+								<div class="sub-menu">
+									<ul class="">
+										<li>
+											<a href="/use/benefitGuide.do" target="_self">자격특전</a>
+										</li>
+										<li>
+											<a href="/kor/use/newsair.jsp" target="_self">자격활용사례</a>
+										</li>
+									</ul>
+								</div>
+							</li>
+						</ul>
+					</nav>
+					<button type="button" title="전체메뉴 열기" aria-label="전체메뉴 열기" id="btn-sitemap" class="btn-sitemap"
+						aria-haspopup="true"><i class="ico-sitemap">전체메뉴 열기</i></button>
+				</div>
+			</div>
+		
+	</header>
+	<!--// header -->
+	
+	<!-- popup -->
+	<div id="layer-popup" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+		<div class="layer-wrapper">
+			<div class="layer-contents">
+				<button type="button" class="modal-close"><span class="hidden">닫기</span></button>
+				<h2 id="dialog-title" class="hidden">사이트맵</h2>
+				<div>
+					<ul class="sitemap-menu">
+						<li>
+							<p class="depth1" href="/co/examschedule.do" target="_self">종목소개</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/co/examschedule.do" target="_self" class="">시험일정</a>
+									</li>
+									<li>
+										<a href="/co/examguide.do?mm=21&cd=0103" target="_self">사무정보</a>
+										<ul class="sub-list">
+											<li><a href="/co/examguide.do?mm=21&cd=0103" target="_self" class="">컴퓨터활용능력</a></li>
+											<li><a href="/co/examguide.do?mm=28&cd=0108" target="_self" class="">경영정보시각화능력</a></li>
+											<li><a href="/co/examguide.do?mm=22&cd=0102" target="_self" class="">워드프로세서</a></li>
+											<li><a href="/co/examguide.do?mm=23&cd=0107" target="_self" class="">비서</a></li>
+											<!--<li><a href="/co/examguide.do?mm=24&cd=0447" target="_self" class="">엑셀플러스</a></li>
+											<li><a href="/co/examguide.do?mm=25&cd=0449" target="_self" class="">파워포인트플러스</a></li>
+											<li><a href="/co/examguide.do?mm=26&cd=0448" target="_self" class="">한글플러스</a></li>
+											<li><a href="/co/examguide.do?mm=27&cd=0440" target="_self" class="">IT Plus</a></li>-->
+										</ul>
+									</li>
+									<li>
+										<a href="/co/examguide.do?mm=31&cd=0201" target="_self">유통/화장품</a>
+										<ul class="sub-list">
+											<li><a href="/co/examguide.do?mm=31&cd=0201" target="_self" class="">유통관리사</a></li>
+											<li><a href="/co/examguide.do?mm=34&cd=0202" target="_self" class="">맞춤형화장품조제관리사</a></li>
+											<li><a href="/co/examguide.do?mm=33&cd=0101" target="_self" class="">전자상거래관리사</a></li>
+											<li><a href="/co/examguide.do?mm=32&cd=0105" target="_self" class="">전자상거래운용사</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/co/examguide.do?mm=41&cd=0104" target="_self">회계/세무</a>
+										<ul class="sub-list">
+											<li><a href="/co/examguide.do?mm=41&cd=0104" target="_self" class="">전산회계운용사</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/co/examguide.do?mm=51&cd=0301" target="_self">외국어/한자</a>
+										<ul class="sub-list">
+											<li><a href="/co/examguide.do?mm=51&cd=0301" target="_self" class="">무역영어</a></li>
+											<!-- <li><a href="/co/examguide.do?mm=52&cd=0403" target="_self" class="">FLEX</a></li>-->
+											<li><a href="/co/examguide.do?mm=53&cd=0401" target="_self" class="">상공회의소 한자</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/co/examguide.do?mm=61&cd=0106" target="_self">전문기술</a>
+										<ul class="sub-list">
+											<li><a href="/co/examguide.do?mm=61&cd=0106" target="_self" class="">한글속기</a>
+											</li>
+										</ul>
+									</li>
+									
+									<li>
+										<a href="/co/examBenefit.do" target="_self">우대법령</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<p class="depth1" href="/ex/examInfo1.do" target="_self">개별접수</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/ex/examInfo1.do" target="_self">접수안내</a>
+										<ul class="sub-list">
+											<li><a href="/ex/examInfo1.do" target="_self" class="">원서접수안내</a>
+											</li>
+											<li><a href="/ex/examInfo2.do" target="_self" class="">접수유의사항</a>
+											</li>
+											<li><a href="/ex/dailyExamPlaceConf.do" target="_self" class="">시험장정보조회</a>
+											</li>
+											<li>
+												<a href="https://consumer.tosspayments.com/payment-history/card" 
+												target="_blank" class="">결제내역조회</a>
+											</li>
+										</ul>
+									</li>
+									<li>
+										<a href="/ex/dailyExam_join.do" target="_self">시험접수</a>
+									</li>
+									<li>
+										<a href="/ex/dailyExamDsbt01.do" target="_self">장애인상시시험접수</a>
+									</li>
+									<li>
+										<a href="/ex/jubsuChgApcnList.do" target="_self">접수내역변경</a>
+									</li>
+									<li>
+										<a href="/ex/jubsuRfndApcnDailyList.do?tabGubun=D" target="_self">환불신청</a>
+										<ul class="sub-list">
+											<li><a href="/ex/jubsuRfndApcnDailyList.do?tabGubun=D" target="_self" class="">수험료 환불</a></li>
+											<li><a href="/ex/jubsuRfndEtcApcnList.do" target="_self" class="">기타 100% 예외환불</a></li>
+										</ul>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<p class="depth1" href="/gr/grpExamInfo1.do" target="_self">단체접수</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/gr/grpExamInfo1.do" target="_self">접수안내</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpExamInfo1.do" target="_self" class="">접수안내</a></li>
+											<li><a href="/gr/grpExamInfo2.do" target="_self" class="">접수유의사항</a></li>
+											<li><a href="/gr/grpDailyExamPlaceConf.do" target="_self" class="">시험장정보조회</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/gr/grpScheduleExam.do" target="_self">정기시험접수</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpScheduleExam.do" target="_self" class="">수험자용</a></li>
+											<li><a href="/gr/grpScheduleAdmin1.do" target="_self" class="">관리자용</a></li>
+											<li><a href="/mp/groupJubsuJunggiMainPrint.do" target="_self" class="">접수확인 및 수험표출력</a></li>
+											<li><a href="/mp/kumjungCert.do" target="_self" class="">개별인증</a></li>
+											<li><a href="/gr/grpPilgiSkipReg.do" target="_self" class="">필기면제대상자 명단등록</a></li>
+											<li><a href="/gr/grpPilgiSkipApcnPrnList.do" target="_self" class="">서류출력 및 조회</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/gr/grpDailyExam.do" target="_self">상시시험접수</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpDailyExam.do"" target="_self" class="">수험자용</a></li>
+											<li><a href="/gr/grpDailyAdmin1.do" target="_self" class="">관리자용</a></li>
+											<li><a href="/mp/groupJubsuDailyMainPrint.do" target="_self" class="">접수확인 및 수험표출력</a></li>
+											<li><a href="/gr/grpExamRfnd.do" target="_self" class="">수험료 환불</a></li>
+										</ul>
+									</li>
+									<!-- <li>
+										<a href="/gr/grpSchedulePer.do" target="_self">수시개별접수(송담대)</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpSchedulePer.do" target="_self" class="">수시개별접수</a></li>
+											<li><a href="/gr/grpSchedulePerPrintList.do" target="_self" class="">수시개별접수현황(관리자)</a></li>
+											<li><a href="/gr/grpJubsuPerList.do" target="_self" class="">수시개별합격현황(관리자)</a></li>
+										</ul>
+									</li> -->
+									<li>
+										<a href="/gr/grpJubsuList.do" target="_self">합격확인</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpJubsuList.do" target="_self" class="">합격자현황 및 출력</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/gr/grpLcnsApcn01.do" target="_self">자격증신청</a>
+										<ul class="sub-list">
+											<li><a href="/gr/grpLcnsApcn01.do" target="_self" class="">단체자격증신청</a></li>
+											<li><a href="/gr/grpLcnsApcnChkList.do" target="_self" class="">자격증 신청확인</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/gr/grpLcnsTruth1.do" target="_self">자격진위 신청 및 결과</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<p class="depth1" href="/mp/jubsuList.do" target="_self">마이페이지</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/mp/jubsuList.do" target="_self">접수 및 환불내역</a>
+										<ul class="sub-list">
+											<li>
+												<a href="/mp/jubsuList.do" target="_self" class="">접수내역</a>
+											</li>
+											<li>
+												<a href="/mp/refundList.do" target="_self" class="">환불내역</a>
+											</li>
+										</ul>
+									</li>
+									<li>
+										<a href="/kor/mypage/licenseinfo.jsp" target="_self">취득내역</a>
+										
+										<ul class="sub-list">
+											<li>
+												<a href="/kor/mypage/licenseinfo.jsp" target="_self" class="">취득내역</a>
+											</li>
+											<li>
+												<a href="/mp/digitalBadge.do" target="_self" class="">디지털 배지</a>
+											</li>
+										</ul>
+										
+									</li>
+									<li>
+										<a href="javascript: netfunnelMypage('/mp/moveMarkinfopilgi.do');" target="_self">시험결과</a>
+									</li>
+									<li>
+										<a href="javascript: netfunnelMypage('/mp/licenseReq.do');" target="_self">자격증신청</a>
+										<ul class="sub-list">
+											<li><a href="/mp/licenseIssueGuide.do" target="_self" class="">자격증 발급안내</a></li>
+											<li><a href="javascript: netfunnelMypage('/mp/licenseReq.do');" target="_self" class="">자격증신청</a></li>
+											<li><a href="/mp/licenseReqConfPrn.do" target="_self" class="">신청확인 및 환불</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/mp/modPwdcheck.do" target="_self">개인정보관리</a>
+										<ul class="sub-list">
+											<li><a href="/mp/modPwdcheck.do" target="_self" class="">개인정보수정</a>
+											</li>
+											<li><a href="/mb/out.do" target="_self" class="">회원탈퇴</a>
+											</li>
+										</ul>
+									</li>
+									<li>
+										<a href="/mp/findSilgiSkipList.do" target="_self">비서실기면제신청</a>
+									</li>
+									<li>
+										<a href="/mp/lcnsTruth1.do" target="_self">진위여부 신청 및 결과</a>
+									</li>
+									<li>
+										<a href="/mp/perPilgiSkipList.do" target="_self">필기면제 신청 및 내역</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<!-- <p class="depth1" href="/customer/notice.do" target="_self">고객센터</p> -->
+							<p class="depth1" href="/customer/sangwiGuide.do" target="_self">고객센터</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/customer/notice.do" target="_self">공지사항</a>
+										<ul class="sub-list">
+											<li><a href="/customer/sangwiGuide.do" target="_self" class="">전국상의별 공지안내</a></li>
+											<li><a href="/customer/notice.do" target="_self" class="">공지사항</a></li>
+										</ul>
+									</li>
+									<li>
+										<a href="/customer/faqMain.do" target="_self">자주하는 질문</a>
+									</li>
+									<li>
+										<a href="/customer/inquiryList.do" target="_self">문의하기</a>
+									</li>
+									<li>
+										<a href="/customer/materialList.do" target="_self">자료실</a>
+									</li>
+									<li>
+										<a href="/customer/guideList.do" target="_self">수험자가이드</a>
+									</li>
+									<li>
+										<a href="/ct/remoteSupport.do" target="_self">원격지원</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<p class="depth1" href="/use/benefitGuide.do" target="_self">활용현황</p>
+							<div class="sitemap-list">
+								<ul class="">
+									<li>
+										<a href="/use/benefitGuide.do" target="_self">자격특전</a>
+									</li>
+									<li>
+										<a href="/kor/use/newsair.jsp" target="_self">자격활용사례</a>
+									</li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+	<!--// popup -->
+
+
+<div class="container">
+
+
+				<div class="lnb_area">
+					<h3 class="lnb_title">고객센터</h3>
+					<ul class="lnb">
+						<li class="down_on"><a href="/customer/notice.do"><span>공지사항</span></a>
+							<ul class="lnb_sub">
+								<li><a href="/customer/sangwiGuide.do"><span>전국상의별 공지안내</span></a></li>
+								<li class="last-item"><a href="/customer/notice.do"><span class="on">공지사항</span></a></li>
+							</ul>
+						</li>
+						<li class="down"><a href="/customer/faqMain.do"><span>자주하는질문</span></a>
+							<ul class="lnb_sub">
+								<li><a href="/customer/faq.do?bigCate=11"><span>시험접수</span></a></li>
+								<li><a href="/customer/faq.do?bigCate=12"><span>시험종목 및 시험문제</span></a></li>
+								<li><a href="/customer/faq.do?bigCate=13"><span>시험시행</span></a></li>
+								<li><a href="/customer/faq.do?bigCate=14"><span>자격증 및 확인서</span></a></li>
+								<li><a href="/customer/faq.do?bigCate=15"><span>필기합격 / 점수문의</span></a></li>
+								<li><a href="/customer/faq.do?bigCate=16"><span>실기합격 / 점수문의</span></a></li>
+								<li class="last-item"><a href="/customer/faq.do?bigCate=17"><span>홈페이지</span></a></li>
+							</ul>
+						</li>
+						<li><a href="/customer/inquiryList.do"><span>문의하기</span></a></li>
+						<li><a href="/customer/fraudReport.do"><span>부정신고센터</span></a></li>
+						<li class="down"><a href="/customer/materialList.do"><span>자료실</span></a>
+							<ul class="lnb_sub">
+								<li><a href="/customer/materialList.do"><span>전체자료</span></a></li>
+								<li><a href="/customer/materialList.do?cd=02"><span>모의고사</span></a></li>
+								<li><a href="/customer/qna.do"><span>문제 및 정답확인</span></a></li>
+								<li class="last-item"><a href="/customer/materialList.do?cd=04"><span>실기프로그램</span></a></li>
+							</ul>
+						</li>
+						<li><a href="/customer/guideList.do"><span>수험자가이드</span></a></li>
+						<li><a href="/ct/remoteSupport.do"><span>원격지원</span></a></li>
+					</ul><!--LNB영역-->
+				</div><!--좌측영역-->
+
+<script>
+$(document).ready(function () {
+	var urlParams = new URL(location.href).searchParams;
+	var eSite = urlParams.get("es");
+	var noticeNum = urlParams.get("num");
+	//alert("eSite" + eSite);
+	if(eSite!="" && eSite !=null) {
+		console.log("1111111111")
+		$.ajax({
+			type : "POST",
+			url : "/costomer/ajaxSaveNoticeEsLog.do",
+			data : {
+				"eSite" : eSite,
+				"noticeNum" : noticeNum
+			},
+			success : function(data) {
+				
+			},
+			error : function(request, status, msg) {
+			}
+		});
+	}
+	
+});
+</script>
+<div class="sub-title_wrap">
+		<div class="location">
+			<ul class="">
+				<li class="first-child"><img src="/kor/images/common/Ico_home.svg" alt="Home" /> HOME</li>
+				<li>고객센터</li><li>전국상의별 공지안내</li><li class="last-child">공지사항</li>
+			</ul>	
+		</div><!-- location -->	
+		<h2 class="page-title">공지사항</h2>
+	</div>
+	<div id="content_area">
+		<div class="content">
+			<div class="content_in">
+				<div class="content_right"					
+					<div class="sub_content">
+						<h3 class="sub_title">공지사항</h3><!--서브타이틀-->
+						<table class="table_view_prev_next mt15" summary="번호, 제목, 첨부, 등록일, 조회수 등의 기업 활용현황 목록입니다" cellspacing="0" cellpadding="0" style="width:100%">
+							<caption>기업 활용현황 목록</caption>
+							<colgroup>
+								<col width="*" />
+								<col width="150px" />
+							</colgroup>
+							<thead>
+								<tr>
+									<th scope="col" colspan="2">
+										<h2>2027년 대한상공회의소 자격검정 시행일정 안내</h2>
+										<span>작성일 : 2026-12-01</span>
+									</th>
+								</tr>
+							</thead>
+				
+							<tbody>
+								<tr>
+									<td colspan="2" class="txt_area_01" style="font-size: 12pt; font-family: 굴림, gulim;"><a href="https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg" target="_blank" style="margin: 0px; padding: 0px; color: rgb(102, 102, 102); text-decoration-line: none; font-family: Gulim; font-size: 12px; background-color: rgb(255, 255, 255);"><img src="https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg" 이미지="" 확대"="" title="이미지 확대" style="margin: 0px; padding: 0px; border: 0px none; vertical-align: middle; max-width: 100%; height: auto; width: auto !important;"></a></td>
+								</tr>
+								<!-- 하단 첨부파일 -->
+				             	
+				                <!-- //하단 첨부파일 -->
+								<tr>
+									<td colspan="2">
+										<span class="prev">이전글 <img src="/kor/images/common/ico_arrow_down.svg" alt="" /></span>
+										
+											
+												<a href="/customer/noticeview.do?num=268486&pg=1&search=&word= ">
+													2026년 대한상공회의소 시행 자격증 활용 우수사례 공모전 수상작 발표
+												</a>
+											
+											
+										
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<span>다음글 <img src="/kor/images/common/ico_arrow_down.svg" alt="" /></span> 
+										
+											
+											다음글이 없습니다.
+										
+									</td>
+								</tr>
+							</tbody>
+						</table>
+						
+						<div class="btn_wrap">
+								<a class="btn_list" href="/customer/notice.do?pg=1&search=&word=">목록</a>
+						</div>
+						
+					</div><!-- end of sub_contents -->
+				</div><!-- end of content_right -->
+			</div>
+		</div>
+	</div>
+</div>
+
+
+
+	<link rel="stylesheet" type="text/css" href="/kor/common/css/font.css" />
+	<link rel="stylesheet" type="text/css" href="/kor/common/css/main.css" />
+			
+	<footer id="footer" class="footer">
+		<div class="bottom">
+			<div>
+				<ul class="menu-list">
+					<li><a href="/kor/privacy/agree.jsp" target="_self">이용약관</a></li>
+					<li><a href="/kor/privacy/privacy.jsp" target="_self" class="bold">개인정보처리방침</a></li>
+					<li><a href="/kor/privacy/email.jsp" target="_self">이메일수집거부</a></li>
+					<li><a href="/kor/privacy/personPrivacy.jsp" target="_self">영상정보처리방침</a></li>
+					<li><a href="http://www.pqi.or.kr" target="_blank">민간자격정보서비스</a></li>
+				</ul>
+				<address class="footer-info">
+					<ul class="info-list">
+						<li>
+							<span>기관명</span>
+							<strong>대한상공회의소</strong>
+						</li>
+						<li>
+							<span>대표자</span>
+							<strong>최태원</strong>
+						</li>
+						<li>
+							<span>고객센터</span>
+							<strong>02.2102.3600</strong>
+						</li>
+						<li>
+							<span>04513 서울특별시 중구 세종대로 39 상공회의소회관</span>
+						</li>
+					</ul>
+				</address>
+				<div class="copyright">
+					<p>Copyright ⓒ 2023 by KCCI LICENSE, All rights reserved.</p>
+				</div>
+			</div>
+			<div>
+				<div class="family-wrap">
+					<button type="button" class="btn_family-site"><span class="text">Family site
+							바로가기</span></button>
+					<ul class="family-site_list">
+						<li><a target="_blank" href="http://www.korcham.net">대한상공회의소</a></li>
+						<li><a target="_blank" href="http://cert.korcham.net">무역인증서비스센터</a></li>
+						<li><a target="_blank" href="http://sppm.korcham.net">싱글PPM품질혁신지원본부</a></li>
+						<li><a target="_blank" href="http://www.gs1kr.org">유통물류진흥원</a></li>
+						<li><a target="_blank" href="http://www.korchamhrd.net">인력개발사업단</a></li>
+						<li><a target="_blank" href="http://pl.korcham.net">PL센터</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="floating-wrapper">
+			<a href="#header" title="최상단으로 이동" id="btnTop"><div class="btn-top"></div></a>
+		</div>
+	</footer>
+	
+	<script type="text/javascript">
+		document.addEventListener('DOMContentLoaded', function () {
+
+			/* Fmaily site */
+			const btnFamilySite = document.querySelector('.btn_family-site');
+			const familyWrap = document.querySelector('.family-wrap');
+
+			btnFamilySite.addEventListener('click', function () {
+				familyWrap.classList.toggle('active');
+			});
+
+			/* Layer popup */
+			const popup = document.getElementById('layer-popup');
+			const modalCloseBtn = document.querySelector('.modal-close');
+			const body = document.body;
+			popup.style.display = 'none';
+			
+				document.getElementById('btn-sitemap').addEventListener('click', function () {
+					if (popup.style.display === 'none') {
+						popup.style.display = 'block';
+						body.style.overflow = 'hidden';
+					} else {
+						popup.style.display = 'none';
+						body.style.overflow = 'auto';
+					}
+				});
+			
+			modalCloseBtn.addEventListener('click', function () {
+				popup.style.display = 'none';
+				body.style.overflow = 'auto';
+			});
+
+			/* Scroll Top */
+			const wing = document.querySelector('.floating-wrapper');
+			const btnTop = document.getElementById('btnTop');
+			
+
+			function toggleWing() {
+				if (window.scrollY > 0) {
+					wing.style.opacity = '1';
+    				wing.style.pointerEvents = 'auto';
+				} else {
+					wing.style.opacity = '0';
+					wing.style.pointerEvents = 'none';
+				}
+			}
+
+			function scrollToTop() {
+				window.scrollTo({
+					top: 0,
+					behavior: 'smooth'
+				});
+			}
+
+			window.addEventListener('scroll', toggleWing);
+			btnTop.addEventListener('click', scrollToTop);
+		});
+	</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-12-05T01:08:41+09:00",
+  "official_sources": {
+    "plan": {
+      "url": "https://at.kicpa.or.kr/home/main_2026.jsp",
+      "raw": "raw/kicpa_at_2026_round95_main_20261205.html",
+      "sha256": "a9eafbf91486531e2c4ce02c28cbd7beb7ac88d26da8470873910a65a10a984c"
+    },
+    "detail": {
+      "url": "https://at.kicpa.or.kr/home/info/info02001l.jsp",
+      "raw": "raw/kicpa_at_2026_round95_calendar_20261205.html",
+      "sha256": "a3ac022e66ed83c4ea810e9d5ed3529e93c2aad2bdec437fe9520f43b1c43b78"
+    },
+    "notice": {
+      "url": "https://at.kicpa.or.kr/home/help/help01001v.jsp?bbs_sno=21830&page_count=",
+      "raw": "raw/kicpa_at_2026_round95_notice_20261205.html",
+      "sha256": "623d8c95c3df33be405f4b81492a877b2afeb88ce3d4ea950a6c897eb74c8c8c"
+    },
+    "pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8589",
+      "raw": "raw/kicpa_at_2026_round95_pqi_20261205.html",
+      "sha256": "0525a02ee8ba998d6b924a05de7f67a878b85b3235ee85d8f6900680de1ad019"
+    }
+  },
+  "pqi_cumulative_threshold_evidence": {
+    "FAT 2급(공인)": {
+      "year": "2025",
+      "acquisitions_in_one_year": 1385
+    },
+    "FAT 1급(공인)": {
+      "year": "2025",
+      "acquisitions_in_one_year": 5462
+    },
+    "TAT 2급(공인)": {
+      "year": "2025",
+      "acquisitions_in_one_year": 2889
+    },
+    "TAT 1급(공인)": {
+      "year": "2021",
+      "acquisitions_in_one_year": 1288
+    }
+  },
+  "event": {
+    "id": "kicpa-at-2026-round95:95",
+    "qualification_id": "P:2013-1188",
+    "round_label": "제95회",
+    "registration_start": "2026-12-03",
+    "registration_end": "2026-12-10",
+    "exam_start": "2026-12-19",
+    "result_date": "2026-12-25",
+    "source_record_url": "https://at.kicpa.or.kr/home/main_2026.jsp"
+  },
+  "pretest": {
+    "pretest_start": "2026-12-16",
+    "pretest_end": "2026-12-18"
+  },
+  "existing_2027_source_not_modified": "kicpa-at-2027",
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10522,
+    "events_after": 10523,
+    "replaced_source_events": 0
+  }
+}
