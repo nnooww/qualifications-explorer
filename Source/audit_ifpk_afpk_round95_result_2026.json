@@ -1,0 +1,38 @@
+{
+  "checked_at_kst": "2026-12-06T00:48:16+09:00",
+  "official_issuer_notice": {
+    "url": "https://www.ifpk.org/?data_usn=192449&mnu_usn=67&mode=view&page_no=1",
+    "raw": "raw/ifpk_afpk_round95_20261206.html",
+    "sha256": "e2efbee9538f1dc6d9448c0fda231784bcae3bd47b59b5d823d952da288f953a",
+    "published_on": "2026-10-08"
+  },
+  "pqi_registration_and_acquisition": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=801",
+    "raw": "raw/ifpk_afpk_pqi_20261206.html",
+    "sha256": "45a7d55437ea0b6bb6f3c9953e644002e475ac24b715cba63598cd38861f2b4e"
+  },
+  "evidence": {
+    "qualification_id": "P:2008-0646",
+    "issuer": "사단법인한국재무설계협회",
+    "2025_single_grade_acquired": 2059,
+    "2025_single_grade_exceeds_1000": true,
+    "registration_start": "2026-10-26",
+    "registration_end": "2026-11-09",
+    "exam_start": "2026-11-21",
+    "result_date": "2026-12-11",
+    "result_time": "09:00"
+  },
+  "event": {
+    "id": "ifpk-afpk-round95-2026:95",
+    "qualification_id": "P:2008-0646",
+    "round_label": "제95회",
+    "phase": "unspecified",
+    "registration_start": "2026-10-26",
+    "registration_end": "2026-11-09",
+    "exam_start": "2026-11-21",
+    "exam_start_time": "14:00",
+    "result_date": "2026-12-11",
+    "source_record_url": "https://www.ifpk.org/?data_usn=192449&mnu_usn=67&mode=view&page_no=1"
+  },
+  "import_applied": true
+}
