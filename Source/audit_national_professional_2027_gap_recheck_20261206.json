@@ -1,0 +1,78 @@
+{
+  "checked_date_kst": "2026-12-06",
+  "scope": "미래 시험일이 없는 국가전문자격 가운데 수요가 높거나 시행기관이 공식 일정을 공개하는 11종을 표본 확인. 전체 공백 자격에 대한 완전한 조사로 해석하지 않음.",
+  "database_written": false,
+  "new_verified_dates": 0,
+  "rule": "2027년의 접수일, 시험일, 결과일과 자격 ID, 등급, 회차가 시행기관의 현행 공식 자료에서 모두 대조될 때만 새 이벤트 후보로 기록. 예상일, 교육일, 채용일은 배제.",
+  "items": [
+    {
+      "qualification_id": "NP:간호조무사",
+      "official_url": "https://www.kuksiwon.or.kr/ss/index.do?jjCode=35",
+      "observation": "국시원 간호조무사 화면에는 2026년 상반기와 하반기 일정이 표시됨. 2027년도 간호조무사 시행계획 공고는 이번 조회에서 확인되지 않음.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "official_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1364&mi=2895&nttSn=10159866&nttSnUrl=74f6f6742f6801c26f4e542e63ee976a",
+      "observation": "관세청 공식 공고는 2026년도 시행계획. 검색되는 2027-07-03은 민간 교육사의 예상일로 명시되어 공식 확정일이 아님.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "official_url": "https://sqms.kspo.or.kr/info/schedPlan.kspo",
+      "observation": "현행 공단 일정표의 2027년 시험일 미게시 상태를 기존 출처 메모와 대조. 저장된 2026-12-18은 연수 후 발표일이지 다음 시험일이 아님.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "official_url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
+      "observation": "공단 현행 자격시험 일정표는 2026년 제12회까지. 저장된 2026-12-11은 2차 결과 발표일이며 2027 시험일과 혼동하지 않음.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:보험계리사",
+      "official_url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
+      "observation": "보험개발원 공식 연간 일정표에 2026년 회차만 확인. 2027년 정확한 시험일 공고를 확인하지 못함.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:손해사정사",
+      "official_url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
+      "observation": "보험개발원 공식 연간 일정표에 2026년 회차만 확인. 2027년 정확한 시험일 공고를 확인하지 못함.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:연구실안전관리사",
+      "official_url": "https://license.kpc.or.kr/",
+      "observation": "KPC 자격 포털과 2027 검색 결과에서 이 종목의 2027년 시험일 공고를 확인하지 못함. 다른 KPC 민간자격의 2027 일정은 전용 종목 일정이 아님.",
+      "date_decision": "no_new_date",
+      "certainty_limit": "자격별 전체 공고 게시판을 완전 탐색한 결과는 아님."
+    },
+    {
+      "qualification_id": "NP:스마트농업관리사",
+      "official_url": "https://license.kpc.or.kr/",
+      "observation": "KPC 포털에 2026년 제2차 시험 발표 기록은 있으나 이 종목의 2027년 확정 시험일을 확인하지 못함. 2027년 ITQ 등 다른 종목 일정과 구분함.",
+      "date_decision": "no_new_date",
+      "certainty_limit": "공식 종목별 전체 공고를 완전 탐색한 결과는 아님."
+    },
+    {
+      "qualification_id": "NP:반려동물행동지도사",
+      "official_url": "https://mafra.go.kr/home/5109/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaG9tZSUyRjc5MiUyRjU3ODA0MyUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+      "observation": "농림축산식품부 공식 출처를 기준으로 2027년 자격별 확정일을 찾지 못함. 민간 페이지의 2027년 예측 기간은 사용하지 않음.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "official_url": "https://www.ntok.go.kr/staff/examguide/examschedule",
+      "observation": "국립극장 현행 표는 제28회 2026 일정만 게시. 원본과 해시는 audit_national_stage_healing_unpublished_20261206.json 참고.",
+      "date_decision": "no_new_date"
+    },
+    {
+      "qualification_id": "NP:치유농업사",
+      "official_url": "https://www.agrohealing.go.kr/ps/application/testPblanc.do",
+      "observation": "농촌진흥청 현행 표는 2026 1급 및 2급 시험과 발표일까지 게시. 원본과 해시는 audit_national_stage_healing_unpublished_20261206.json 참고.",
+      "date_decision": "no_new_date"
+    }
+  ],
+  "limitation": "검색에서 새 공고가 보이지 않는다는 사실만으로 모든 게시 채널에 2027 일정이 없다고 단정하지 않음. 공식 일정이 확인되면 해당 자격의 기존 메모와 이벤트를 갱신해야 함."
+}

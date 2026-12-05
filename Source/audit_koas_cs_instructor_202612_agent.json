@@ -1,0 +1,78 @@
+{
+  "checked_at_kst": "2026-12-06T00:34:14+09:00",
+  "qualification_id": "P:2013-0381",
+  "name": "CS강사",
+  "issuer": "(사)한국서비스진흥협회",
+  "registration_number": "2013-0381",
+  "issuer_round": 104,
+  "pqi_prior_single_grade_annual_over_1000": {
+    "year": 2016,
+    "grade": "2급",
+    "acquirers": 1716
+  },
+  "home_source": {
+    "url": "https://www.koas.or.kr/",
+    "raw_path": "raw/koas_cs_instructor_home_20261206_agent.html",
+    "sha256": "9d7f86c5cb49b653a011b809c9f2442558c3f50c6c347374f06f2236f0ff02da",
+    "bytes": 97903,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "calendar_source": {
+    "url": "https://www.koas.or.kr/html/exam/exam2_1.asp",
+    "raw_path": "raw/koas_cs_instructor_calendar_20261206_agent.html",
+    "sha256": "191a0ac4a141023e0375bfe0fd36109a31606222c6bd67cf9c86e513cbf771b1",
+    "bytes": 59746,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "profile_sources": {
+    "1급": {
+      "url": "https://www.koas.or.kr/html/exam/exam1_4.asp",
+      "raw_path": "raw/koas_cs_instructor_profile_1_20261206_agent.html",
+      "sha256": "23324d302c690cd4e595a9251592cb91a7c983bcfe21c34d0fd329cb1811ab09",
+      "bytes": 62675,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "2급": {
+      "url": "https://www.koas.or.kr/html/exam/exam1_3.asp",
+      "raw_path": "raw/koas_cs_instructor_profile_2_20261206_agent.html",
+      "sha256": "f1d2f12712ddaa16e04f605cfa7e8f9844eece7e3d81402e1ec7f48b128074b1",
+      "bytes": 61700,
+      "http_status": 200,
+      "encoding": "utf-8"
+    }
+  },
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7646",
+    "raw_path": "raw/koas_pqi_2013_0381_20261206_agent.html",
+    "sha256": "174adb92bf374eff895ba3fa3f1e81f792e9f69a01edfa74f19e968e10fcbcdc",
+    "bytes": 65302,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "event": {
+    "calendar_round": 12,
+    "registration_start": "2026-12-01",
+    "registration_end": "2026-12-21",
+    "nominal_exam_date": "2026-12-25",
+    "online_exam_start": "2026-12-25",
+    "online_exam_end": "2026-12-27",
+    "result_date": "2026-12-31",
+    "official_row": [
+      "12차",
+      "2026-12-01(화) ~ 2026-12-21(월)",
+      "2026-12-25(금)",
+      "2026-12-31(목)"
+    ],
+    "online_window_notice": "온라인 : 매월 25일~27일 사이 응시자 자율 응시",
+    "offline_notice": "오프라인 : 개별 공지"
+  },
+  "grades": [
+    "1급",
+    "2급"
+  ],
+  "interpretation": "Both CS-instructor grades are explicitly named in the 104th-round issuer homepage banner. The issuer's common calendar lists both grades and shows a nominal 2026-12-25 test date, with online self-scheduled assessment through 2026-12-27 and results on 2026-12-31. Offline sittings are notified individually and are not inferred.",
+  "shared_db_modified": false
+}

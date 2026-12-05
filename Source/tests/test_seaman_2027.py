@@ -33,7 +33,7 @@ class Seaman2027Tests(unittest.TestCase):
         self.assertEqual(source, (hashlib.sha256(data).hexdigest(), 1))
         self.assertEqual(rows, [("NP:수산질병관리사", NOTICE_URL,
                                  "2027-01-11", "2027-01-13",
-                                 "2027-01-30", "2027-01-30", None)])
+                                 "2027-01-30", "2027-01-30", "2027-02-04")])
 
 
 if __name__ == "__main__":

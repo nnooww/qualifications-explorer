@@ -1,0 +1,62 @@
+{
+  "checked_at_kst": "2026-12-06T00:36:28+09:00",
+  "official_registration_notice": {
+    "url": "https://www.icqa.or.kr/cn/board/notice/644",
+    "raw": "raw/icqa_2026_nov29_registration_20261206.html",
+    "sha256": "de9be9ed5d2b2c4d6ed5d4d423cdc7ae8bf738e95dd8dba628348bd5c3eee1be"
+  },
+  "official_exam_notice": {
+    "url": "https://www.icqa.or.kr/cn/board/notice/648",
+    "raw": "raw/icqa_2026_nov29_exam_notice_20261206.html",
+    "sha256": "b37de10d90f337c9d9e66d6b2f6dce8344421c99429b9c49ddd37606d89cdd9b"
+  },
+  "pqi_identity_and_acquisition": {
+    "P:2008-0212": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=351",
+      "raw": "raw/icqa_network_1_pqi_20261206.html",
+      "sha256": "7c858011478a1f634c2f37c4f415a547a7bb1e5873b48d39e3d471b9e1469610",
+      "registration_number": "2008-0212",
+      "issuer": "(사)한국정보통신자격협회",
+      "exam_grade": "1급",
+      "2025_exam_grade_acquired": 67,
+      "eligibility_note": "2025 PQI 2급(공인) 한 등급 취득자 5,376명으로 자격 단위 1,000명 초과 확인; 이 이벤트는 별도 1급(등록) 시험"
+    },
+    "P:2008-0213": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=352",
+      "raw": "raw/icqa_pc_1_pqi_20261206.html",
+      "sha256": "89aa84bde3c16e10340d7cc9d1cb8a9a8aba77a3679a56c4ff3dece4301a619e",
+      "registration_number": "2008-0213",
+      "issuer": "(사)한국정보통신자격협회",
+      "exam_grade": "1급(공인)",
+      "2025_exam_grade_acquired": 198,
+      "eligibility_note": "기존 IT 자격에만 회차 보강; PQI 2025 전체 취득 834명, 누적 고유 취득자 1,000명 초과 미확인"
+    }
+  },
+  "existing_qualification_only": true,
+  "excluded_same_notice": "P:2008-0214 인터넷보안전문가: PQI 2025 전체 취득 32명, 사용자 우선순위 외",
+  "events": [
+    {
+      "id": "icqa-2026-nov29-results:P:2008-0212",
+      "qualification_id": "P:2008-0212",
+      "round_label": "제2회 1급",
+      "phase": "practical",
+      "registration_start": "2026-10-27",
+      "registration_end": "2026-10-30",
+      "exam_start": "2026-11-29",
+      "result_date": "2026-12-08",
+      "source_record_url": "https://www.icqa.or.kr/cn/board/notice/648"
+    },
+    {
+      "id": "icqa-2026-nov29-results:P:2008-0213",
+      "qualification_id": "P:2008-0213",
+      "round_label": "제2회 1급",
+      "phase": "practical",
+      "registration_start": "2026-10-27",
+      "registration_end": "2026-10-30",
+      "exam_start": "2026-11-29",
+      "result_date": "2026-12-08",
+      "source_record_url": "https://www.icqa.or.kr/cn/board/notice/648"
+    }
+  ],
+  "import_applied": true
+}

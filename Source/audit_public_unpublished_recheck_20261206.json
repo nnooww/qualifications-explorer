@@ -1,0 +1,59 @@
+{
+  "checked_at_kst": "2026-12-06T00:26:54+09:00",
+  "database_written": false,
+  "ged": {
+    "qualification_ids": [
+      "PUBLIC:ged-elementary",
+      "PUBLIC:ged-middle",
+      "PUBLIC:ged-high"
+    ],
+    "finding": "2027년 출제 계획 공지만 확인; 조회한 공식 공고 목록 첫 화면에는 2027년 제1회 시행일·접수일 공고가 없음",
+    "limitation": "두 교육청 공고 목록의 현재 첫 화면만 확인함. 출제 계획은 시험 시행계획이 아니며 다른 지역·추후 공고까지 부정하지 않음.",
+    "official_pages": [
+      {
+        "url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+        "raw_path": "raw/public_unpublished_recheck_20261206/incheon_ged_notices.html",
+        "sha256": "66d258d49fe67e81b66311ef025ad793d1b4bec6889942826f11a2f8804f0f3f",
+        "http_status": 200,
+        "contains_2027_content_plan": true,
+        "contains_2027_exam_plan_heading": false,
+        "visible_text_extractable": true
+      },
+      {
+        "url": "https://news.cbe.go.kr/cbe/na/ntt/selectNttList.do?bbsId=1800&mi=11704",
+        "raw_path": "raw/public_unpublished_recheck_20261206/chungbuk_ged_notices.html",
+        "sha256": "4a75bab9d18eb62181b11b9d510e7b613479d6ae5093e2c452da3e79dee1744d",
+        "http_status": 200,
+        "contains_2027_content_plan": true,
+        "contains_2027_exam_plan_heading": false,
+        "visible_text_extractable": true
+      }
+    ],
+    "prior_2027_content_plan_audit": "audit_ged_2027_unpublished_20261204.json"
+  },
+  "kiip_permanent": {
+    "qualification_id": "PUBLIC:kiip-permanent",
+    "last_saved_event": {
+      "id": "public-2026-kiip-final-evaluation-notice:PUBLIC:kiip-permanent:2026-12-05",
+      "round_label": "제8차",
+      "exam_start": "2026-12-05",
+      "result_date": "2026-12-11"
+    },
+    "official_2026_annual_plan": {
+      "url": "https://www.kiiptest.org/api/file/download/e9e6de41-3db3-49a1-a962-b4ab725fb30b",
+      "raw_path": "raw/public_kiip_2026_plan.pdf",
+      "sha256": "ec43c6c024b8ce0c57dcf3ba34a3ec7d7cb624b542bb5573e832e437bbc811d4"
+    },
+    "official_notice_page": {
+      "url": "https://www.socinet.go.kr/soci/comm/board/FormatBoardList.jsp?q_global_menu_id=S_AN_FORMAT",
+      "raw_path": "raw/public_unpublished_recheck_20261206/socinet_kiip_notices.html",
+      "sha256": "56aa2ec07a17c66e3fe875c8c1f93a03c7f465f93bb1426f37d0213257e8eeec",
+      "http_status": 200,
+      "contains_2027_content_plan": false,
+      "contains_2027_exam_plan_heading": false,
+      "visible_text_extractable": true
+    },
+    "finding": "보관한 공식 연간 계획과 저장된 마지막 회차는 2026년 자료. 이번 재조회에서 검증 가능한 2027년 영주용 회차·시험일을 확보하지 못함.",
+    "limitation": "사회통합정보망의 동적 공고 목록은 이 HTML 수집만으로 최신 전체 일정을 판독할 수 없으므로 '2027 일정 미공개'라고 단정하지 않음."
+  }
+}

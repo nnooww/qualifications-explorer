@@ -1,0 +1,92 @@
+{
+  "checked_at_kst": "2026-12-06T00:25:14+09:00",
+  "qualification_id": "P:2019-001960",
+  "official_exam_list_pages_checked": [
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=1",
+      "sha256": "9300c92873bec8bd8c88dea3b4d88556e312c9975cfc534c4a19256372d98a5a",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=2",
+      "sha256": "c45c1c4a1511081e24e1d3aad463d95d955fb85e2cd990a08ba544c9edb2a6c5",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=3",
+      "sha256": "ada28188768f4d85c069b762567b84bc75734a937e6a945694ab13256ad7746f",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=4",
+      "sha256": "89558f7b4cb9547b7aec0c472daf0240899421e0aff3faca553f56cb1559c0e1",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=5",
+      "sha256": "56024444fda8056f0eb862a4c87205b2ce488d1c825ef1cac3c03d69ff52165e",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=6",
+      "sha256": "215404b3f953fec3f716ec2c5a049baf230283ceadc31b352ed1270fba2f116a",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=7",
+      "sha256": "3d65985902a248414ac2db8dc72b728636621c09e43e64f461ae4199a27dd6df",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=8",
+      "sha256": "0ac0ffb3b357ab969ae716726424f90a729178570921817a6c1620490d10c8b1",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=9",
+      "sha256": "8a7660d759d0406106533703ce1b4a49f0c04db19e3a9fa8da180989629c4a69",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=10",
+      "sha256": "90e10d1828d32f139c15492e8438f85022506b4583f30832ba9c522c131c3a26",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=11",
+      "sha256": "02554f312cf7fe3145d29f0d652eb87ced57d24e8aee8c3d7457befc7ddccea6",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=12",
+      "sha256": "1d742b93c553599df627f3084abde62062d1b5bc564b7be9f74e8c54680591c3",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=13",
+      "sha256": "e84458971499b0394997ec578e2b9d2aac91a880674e3c51245743868215e817",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=14",
+      "sha256": "9a225a2bc70bd8028fae94a6837ee3921c5fcc1a0605dde02c6a11f933832af9",
+      "rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=15",
+      "sha256": "bcc0b1fcb8fecd7a0a7da22674bb012c1ff4c84b4d35d9aeee2f87d7ecbec8e2",
+      "rows": 10
+    }
+  ],
+  "official_faq": {
+    "url": "https://www.cbaw.co.kr/page/sub5_3.php",
+    "raw_path": "raw/cbaw_faq_result_timing_20261206_agent.html",
+    "sha256": "5f50fffd9b35ecd43830b4f04140ed5c41281e802d42bb4d8605b10a1df10657",
+    "bytes": 54024,
+    "http_status": 200,
+    "result_guidance_excerpt": "합격자 발표(점수확인) 및 자격증 발급 1. 합격자 발표 - 매주 금요일 오후 2시 이후 홈페이지 마이페이지에서 응시정보에서 확인가능 - 결과 발표는 1주~3주 정도 소요 되실수 있습니다. ex) 필기시험 토요일 10월 4일(토) ----> 10월 10일(금) 2시 발표 2. 합격자 확인은 로그인 하시고, 오른쪽 상단에 마이페이지를 클릭 "
+  },
+  "per_session_result_date_found": false,
+  "interpretation": "The issuer's exam listing gives examination and application dates, but no result column. Its FAQ gives a weekly Friday-after-14:00 and one-to-three-week general estimate. This does not establish an exact result date for any of the 22 future venue sittings. Keep result_date null and the UI's unconfirmed status.",
+  "shared_db_modified": false
+}

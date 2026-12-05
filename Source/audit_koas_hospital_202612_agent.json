@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-12-06T00:31:39+09:00",
+  "qualification_id": "P:2008-0047",
+  "name": "병원서비스코디네이터",
+  "issuer": "(사)한국서비스진흥협회",
+  "registration_number": "2008-0047",
+  "issuer_round": 144,
+  "pqi_prior_single_grade_annual_over_1000": {
+    "year": 2010,
+    "grade": "등급없음",
+    "acquirers": 6601
+  },
+  "home_source": {
+    "url": "https://www.koas.or.kr/",
+    "raw_path": "raw/koas_hospital_home_20261206_agent.html",
+    "sha256": "8b44e1a03d6acbbb5854453e1b0e2fc6a4825df1003ef986da712c5574989c59",
+    "bytes": 97903,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "calendar_source": {
+    "url": "https://www.koas.or.kr/html/exam/exam2_1.asp",
+    "raw_path": "raw/koas_hospital_calendar_20261206_agent.html",
+    "sha256": "1c8929a9772c45ed08d19528d6999266776d99a1b2ca1460322ffef2a52ac245",
+    "bytes": 59746,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "profile_source": {
+    "url": "https://www.koas.or.kr/html/exam/exam1_1.asp",
+    "raw_path": "raw/koas_hospital_profile_20261206_agent.html",
+    "sha256": "32384b9ab1114abbaf20438f5236485dfa771de9b28fa7ebd80a0c0e9b72f526",
+    "bytes": 60523,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=93",
+    "raw_path": "raw/koas_pqi_2008_0047_20261206_agent.html",
+    "sha256": "45c05bf9f283cee8219ee1714ba80f41b52aa4bd053ecb765a8d6f4c6272b094",
+    "bytes": 62382,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "event": {
+    "calendar_round": 12,
+    "registration_start": "2026-12-01",
+    "registration_end": "2026-12-21",
+    "nominal_exam_date": "2026-12-25",
+    "online_exam_start": "2026-12-25",
+    "online_exam_end": "2026-12-27",
+    "result_date": "2026-12-31",
+    "official_row": [
+      "12차",
+      "2026-12-01(화) ~ 2026-12-21(월)",
+      "2026-12-25(금)",
+      "2026-12-31(목)"
+    ],
+    "online_window_notice": "온라인 : 매월 25일~27일 사이 응시자 자율 응시",
+    "offline_notice": "오프라인 : 개별 공지"
+  },
+  "interpretation": "The calendar's 2026-12-25 is the nominal test date. Its separate online instruction permits self-scheduled examination from 2026-12-25 through 2026-12-27. Offline sessions are separately notified; no offline date is inferred.",
+  "shared_db_modified": false
+}

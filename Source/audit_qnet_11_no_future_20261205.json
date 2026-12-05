@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-05T01:03:30+09:00",
+  "checked_at_kst": "2026-12-06T00:24:07+09:00",
   "scope": "11 Q-Net-mapped qualifications without a saved future exam day or preliminary window in schedule_coverage_audit.json",
   "meaning": "An official item calendar is the source for a subject's displayed round, but a multi-day practical window is not an individual appointment day. A missing 2027 row is only a checked current state, not proof the subject is retired. A complete newer Q-Net live API result with an exact date takes precedence over this snapshot.",
   "items": [
@@ -10,6 +10,12 @@
       "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9657&jmInfoDivCcd=B0",
       "state": "calendar_not_extracted",
       "http_status": 200,
+      "year_2027_status": "official_preannouncement_not_operated",
+      "professional_preannouncement_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402",
+      "professional_preannouncement_raw_path": "raw/qnet_professional_2027_preplan_20261128.html",
+      "professional_preannouncement_sha256": "4207667e3ad417cf88cf157015c709a260beb0bcd0e6f8d0883287ddf69e60af",
+      "professional_preannouncement_statement": "소방안전교육사, 호텔경영사는 격년 시행 자격으로 2027년 미시행",
+      "checked_at_kst": "2026-12-06T00:23:46+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:9657:1:written",
@@ -25,15 +31,7 @@
           "exam_end": "2026-08-15",
           "result_date": "2026-12-09"
         }
-      ],
-      "year_2027_status": "official_preannouncement_not_operated",
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "fallback_official_result_url": "https://q-net.or.kr/anc001.do?gId=33&gSite=L&id=anc00101",
-      "fallback_observation": "Q-Net confirms the 2026 twelfth examination second-stage result on 2026-12-09, already stored. The separate 2027 professional preannouncement explicitly says this qualification is not operated in 2027; the qualification itself is not abolished.",
-      "professional_preannouncement_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402",
-      "professional_preannouncement_raw_path": "raw/qnet_professional_2027_preplan_20261128.html",
-      "professional_preannouncement_sha256": "4207667e3ad417cf88cf157015c709a260beb0bcd0e6f8d0883287ddf69e60af",
-      "professional_preannouncement_statement": "소방안전교육사, 호텔경영사는 격년 시행 자격으로 2027년 미시행"
+      ]
     },
     {
       "qualification_id": "NT:기사:프레스금형기사",
@@ -47,6 +45,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:48+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:1025:1:written",
@@ -62,9 +62,7 @@
           "exam_end": "2026-08-05",
           "result_date": "2026-09-11"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:산업기사:광학기기산업기사",
@@ -78,6 +76,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:51+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:2108:1:written",
@@ -93,9 +93,7 @@
           "exam_end": "2026-08-05",
           "result_date": "2026-09-04"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:산업기사:궤도장비정비산업기사",
@@ -109,6 +107,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:53+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:2051:1:written",
@@ -124,9 +124,7 @@
           "exam_end": "2026-11-15",
           "result_date": "2026-12-18"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:산업기사:제품디자인산업기사",
@@ -140,6 +138,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:55+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:2432:1:written",
@@ -155,9 +155,7 @@
           "exam_end": "2026-05-06",
           "result_date": "2026-06-12"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:산업기사:포장산업기사",
@@ -171,6 +169,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:57+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:2431:1:written",
@@ -186,9 +186,7 @@
           "exam_end": "2026-08-05",
           "result_date": "2026-09-11"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:기능사:궤도장비정비기능사",
@@ -202,6 +200,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:23:59+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:6051:1:written",
@@ -214,12 +214,10 @@
           "id": "qnet-legacy-2026:6051:1:practical_or_oral",
           "phase": "practical_or_oral",
           "exam_start": "2026-11-14",
-          "exam_end": "2026-12-02",
+          "exam_end": "2026-12-05",
           "result_date": "2026-12-11"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:기능사:석공예기능사",
@@ -233,6 +231,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:24:01+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:6792:1:written",
@@ -248,9 +248,7 @@
           "exam_end": "2026-06-14",
           "result_date": "2026-06-26"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:기능사:신발제조기능사",
@@ -264,6 +262,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:24:03+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:7904:1:practical_or_oral",
@@ -286,9 +286,7 @@
           "exam_end": "2026-09-16",
           "result_date": "2026-10-02"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "NT:기능사:제품응용모델링기능사",
@@ -302,6 +300,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:24:05+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:6793:1:practical_or_oral",
@@ -324,9 +324,7 @@
           "exam_end": "2026-09-16",
           "result_date": "2026-10-02"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     },
     {
       "qualification_id": "QN:T:9537",
@@ -340,6 +338,8 @@
       "schedule_years": [
         "2026년"
       ],
+      "year_2027_status": "not_published_on_checked_item_calendar",
+      "checked_at_kst": "2026-12-06T00:24:07+09:00",
       "stored_events": [
         {
           "id": "qnet-legacy-2026:9537:1:written",
@@ -355,12 +355,9 @@
           "exam_end": "2026-08-05",
           "result_date": "2026-09-11"
         }
-      ],
-      "checked_at_kst": "2026-12-05T01:03:30+09:00",
-      "year_2027_status": "not_published_on_checked_item_calendar"
+      ]
     }
   ],
-  "database_written": false,
   "confirmed_2026_window_correction": {
     "qualification_id": "NT:기능사:궤도장비정비기능사",
     "qnet_code": "6051",
@@ -372,5 +369,6 @@
     "official_result_date": "2026-12-11",
     "date_role_warning": "The 2026-12-05 date ends an advertised multi-day practical window; it is not a single nationwide appointment day.",
     "prepared_importer": "import_qnet_6051_2026_window_correction.py"
-  }
+  },
+  "database_written": false
 }

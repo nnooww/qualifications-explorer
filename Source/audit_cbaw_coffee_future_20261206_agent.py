@@ -150,6 +150,8 @@ def main() -> None:
     assert pqi_acq["list_count_2025"] == 1007
     text = soup.get_text(" ", strip=True)
     assert "2025 2급 130 1,021 1,018 952" in text and "2025 1급 18 66 64 55" in text
+    threshold_row = "2021 2급 246 1,998 1,970 1,840 93.4"
+    assert any(tr.get_text(" ", strip=True) == threshold_row for tr in soup.select("tr"))
     profile, profile_html = save(PROFILE_URL, RAW / "cbaw_coffee_issuer_profile_20261206_agent.html")
     assert REG in profile_html and ISSUER in profile_html and "커피바리스타" in profile_html
 
@@ -174,7 +176,13 @@ def main() -> None:
         "acquisitions_2025_grade2": 952,
         "acquisitions_2025_grade1": 55,
         "acquisitions_2025_total": 1007,
-        "lifetime_acquisitions_lower_bound": 1007,
+        "acquisition_threshold_evidence": {
+            "year": 2021,
+            "grade": "2급",
+            "acquirers": 1840,
+            "pqi_table_row": threshold_row,
+        },
+        "lifetime_unique_acquirers_lower_bound": 1840,
         "shared_db_modified": False,
         "existing_future_events": future_count,
         "pqi_source": pqi,
