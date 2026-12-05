@@ -1,0 +1,136 @@
+{
+  "checked_at_kst": "2026-12-06T01:11:39+09:00",
+  "source_url": "https://www.data.go.kr/data/15061941/fileData.do",
+  "source_path": "raw/health_exam_schedule.csv",
+  "source_sha256": "26d6f31ca3aec42807af0e459be55ab764e6cd7d31ca82735cd45b765df65e6b",
+  "official_evidence": [
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=451",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2021_written_result.html",
+      "sha256": "2c9ad1fd9131bcb0f02221811e60a3a3e0b29c80312d0fe62fcec395b352cc70"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=490",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2022_written_result.html",
+      "sha256": "f3c92429f00bd34e36df4372f506919670e5d9224de701a5b59284f3f6310def"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=464",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2021_final_result.html",
+      "sha256": "47d45fdf33a533c2452051f9e3c77ce101a797dc9abcb12b4e4bad8cb7bf8f02"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=507",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2022_final_result.html",
+      "sha256": "062fd46e06db728068ee7a0ea01234b4f3e1c45f36c7fb02fa8b2ec874bba31b"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=545",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2023_written_result.html",
+      "sha256": "de5b3000cb9c252298121224f6869e10bd57a2d34213a7d4a908caa87d605f62"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/news/brd/m_54/view.do?seq=561",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_2023_final_result.html",
+      "sha256": "94360884848c6046dc1516e5ff0f95d2e796776435692db193a3938252398b8e"
+    },
+    {
+      "url": "https://www.kuksiwon.or.kr/peryearPass/list.do?seq=13&srchWord=27",
+      "path": "raw/health_prosthetics_result_recheck_20261206/kuksiwon_past_results.html",
+      "sha256": "fcfdf2f8a59bdfb4e7a089e94256d7458b20f2e36bc609a74b59370154c79b94"
+    }
+  ],
+  "interpretation": {
+    "15061941:174": "2007 제7회 단계별 발표일을 공식 공고로 확인하지 못함. 시험 이후 발표일을 추정하지 않음.",
+    "15061941:678": "제22회 일반 행의 2022-02-16은 최종 발표 예정일. 국시원 제22회 최종 합격 실제 발표는 2022-02-15.",
+    "15061941:692": "제22회 실기 행의 2021-12-16은 필기 합격 발표일. 2022-02-05 실기를 포함한 같은 회차 최종 합격은 2022-02-15 실제 발표.",
+    "15061941:722": "제23회 일반 행의 2023-02-22는 최종 발표 예정일. 국시원 제23회 최종 합격 실제 발표는 2023-02-21.",
+    "15061941:735": "제23회 실기 행의 2022-12-15는 필기 발표 예정일(실제 2022-12-14). 2023-02-11 실기를 포함한 같은 회차 최종 합격은 2023-02-21 실제 발표.",
+    "15061941:760": "제24회 일반 행의 2024-02-27 예정일은 국시원 실제 최종 발표일과 일치해 변경하지 않음.",
+    "15061941:773": "제24회 실기 행의 2023-12-14는 필기 발표 예정일(실제 2023-12-13). 2024-02-17 실기를 포함한 같은 회차 최종 합격은 2024-02-27 실제 발표."
+  },
+  "official_source_caveat": "2023년 필기 보도자료의 본문 후반 한 문장에는 '제23회' 오기가 있지만 제목과 첫 문장은 제24회이며, 제24회 최종 합격 보도자료가 실기 2024-02-17과 발표 2024-02-27을 직접 확인한다.",
+  "decision": "제7회는 역전된 표시 날짜만 NULL, 제22~24회 실기 행은 각 회차의 공식 실제 최종 합격 발표일로 교정. 제22~23회 일반 행의 예정일도 실제일로 교정하고 제24회 일반 행은 일치 확인만 수행. 원본 예정일은 raw_payload_json과 CSV에 보존.",
+  "database_written": true,
+  "updated_count": 6,
+  "proposed_count": 6,
+  "rows": [
+    {
+      "event_id": "15061941:174",
+      "source_row": 174,
+      "qualification_name": "의지·보조기기사",
+      "phase": "unspecified",
+      "exam_start": "2007-03-17",
+      "source_planned_result": "2007-03-03",
+      "current_result_date": "2007-03-03",
+      "verified_actual_result": null,
+      "action": "correct"
+    },
+    {
+      "event_id": "15061941:678",
+      "source_row": 678,
+      "qualification_name": "의지·보조기기사",
+      "phase": "unspecified",
+      "exam_start": "2021-11-27",
+      "source_planned_result": "2022-02-16",
+      "current_result_date": "2022-02-16",
+      "verified_actual_result": "2022-02-15",
+      "action": "correct"
+    },
+    {
+      "event_id": "15061941:692",
+      "source_row": 692,
+      "qualification_name": "의지·보조기기사(실기)",
+      "phase": "practical",
+      "exam_start": "2022-02-05",
+      "source_planned_result": "2021-12-16",
+      "current_result_date": "2021-12-16",
+      "verified_actual_result": "2022-02-15",
+      "action": "correct"
+    },
+    {
+      "event_id": "15061941:722",
+      "source_row": 722,
+      "qualification_name": "의지·보조기기사",
+      "phase": "unspecified",
+      "exam_start": "2022-11-26",
+      "source_planned_result": "2023-02-22",
+      "current_result_date": "2023-02-22",
+      "verified_actual_result": "2023-02-21",
+      "action": "correct"
+    },
+    {
+      "event_id": "15061941:735",
+      "source_row": 735,
+      "qualification_name": "의지·보조기기사(실기)",
+      "phase": "practical",
+      "exam_start": "2023-02-11",
+      "source_planned_result": "2022-12-15",
+      "current_result_date": "2022-12-15",
+      "verified_actual_result": "2023-02-21",
+      "action": "correct"
+    },
+    {
+      "event_id": "15061941:760",
+      "source_row": 760,
+      "qualification_name": "의지·보조기기사",
+      "phase": "unspecified",
+      "exam_start": "2023-11-25",
+      "source_planned_result": "2024-02-27",
+      "current_result_date": "2024-02-27",
+      "verified_actual_result": "2024-02-27",
+      "action": "already_correct"
+    },
+    {
+      "event_id": "15061941:773",
+      "source_row": 773,
+      "qualification_name": "의지·보조기기사(실기)",
+      "phase": "practical",
+      "exam_start": "2024-02-17",
+      "source_planned_result": "2023-12-14",
+      "current_result_date": "2023-12-14",
+      "verified_actual_result": "2024-02-27",
+      "action": "correct"
+    }
+  ]
+}

@@ -543,11 +543,12 @@
       "note": "등록번호 2020-005716의 3급은 인증 교육기관의 과정을 수료하고 필기 및 실기 평가를 받는 방식입니다. 교육기관별 평가일을 확인해야 합니다. 바리스타 1급 및 2급의 공개 회차는 다른 등록번호입니다."
     },
     "P:2021-004248": {
-      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
-      "label": "발급기관 공식 확인 경로",
-      "kind": "provider_access_limited",
-      "status_label": "공개 일정 접근 제한",
-      "note": "2026년 11월 25일 공식 공개 화면에서 이 등록번호의 향후 시험일을 확인하지 못했습니다. 11월 28일 페이지 접근 상태를 재확인했으나 개인별 또는 별도 접수 화면의 일정까지 검증한 것은 아닙니다. 발급기관에 확인해야 합니다."
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2026&com_schedule_month=12&sub=02",
+      "label": "발급기관 공식 검정 달력",
+      "kind": "issuer_calendar",
+      "status_label": "확인한 달력에 시험일 없음",
+      "calendar_checked_period": "2026년 12월부터 2027년 4월까지",
+      "note": "2026년 12월 6일 발급기관 공식 검정 달력에서 2026년 12월부터 2027년 4월까지 시험 항목이 표시되지 않았습니다. 별도 접수 경로 및 그 이후 일정은 확인하지 못했습니다. 시험 미시행을 뜻하지 않습니다."
     },
     "P:2021-004929": {
       "url": "https://skiprope.co.kr",

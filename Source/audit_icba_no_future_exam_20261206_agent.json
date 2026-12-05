@@ -1,0 +1,91 @@
+{
+  "checked_at_kst": "2026-12-06T00:52:39+09:00",
+  "qualification_id": "P:2021-004248",
+  "qualification_name": "커피바리스타",
+  "issuer": "주식회사 국제커피바리스타협회",
+  "pqi_threshold_evidence": {
+    "year": 2025,
+    "grade": "2급",
+    "acquirers": 4219
+  },
+  "status": "issuer_calendar_empty_stale_notices",
+  "notice_dates": {
+    "january": "2021-01-18",
+    "december": "2020-12-07"
+  },
+  "empty_issuer_calendar_months": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04"
+  ],
+  "finding": "The issuer's current and early-2027 monthly calendars have only month-navigation links. Its January and December exam notices were posted in 2021 and 2020, respectively; neither supports a future exam event.",
+  "future_exam_event_candidate_count": 0,
+  "shared_db_modified": false,
+  "sources": {
+    "pqi": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=86433",
+      "raw_path": "raw/icba_pqi_20261206_agent.html",
+      "sha256": "69345a2da05d78c00dd187174e74273f035738628aa8443269706b97446822a9",
+      "bytes": 61775,
+      "http_status": 200
+    },
+    "issuer_home": {
+      "url": "http://www.icba.co.kr/default/index.php",
+      "raw_path": "raw/icba_issuer_home_20261206_agent.html",
+      "sha256": "0f585233d16711ad200097f542748272706b9b115023bab638a867bd7c77f664",
+      "bytes": 20329,
+      "http_status": 200
+    },
+    "notice_january": {
+      "url": "http://www.icba.co.kr/default/mp5/mp5_sub1.php?sub=01&com_board_basic=read_form&com_board_idx=12&com_board_id=1",
+      "raw_path": "raw/icba_notice_january_20261206_agent.html",
+      "sha256": "2e498372675d98535b085bdfec7a6c018751d262f54230a5a3d43e7066db5bac",
+      "bytes": 23367,
+      "http_status": 200
+    },
+    "notice_december": {
+      "url": "http://www.icba.co.kr/default/mp5/mp5_sub1.php?sub=01&com_board_basic=read_form&com_board_idx=11&com_board_id=1",
+      "raw_path": "raw/icba_notice_december_20261206_agent.html",
+      "sha256": "e81482de3bfa64c572025ac3dbe880a90166f4ceb55183c84e37777a0a3e95c9",
+      "bytes": 23367,
+      "http_status": 200
+    },
+    "calendar_2026_12": {
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2026&com_schedule_month=12&sub=02",
+      "raw_path": "raw/icba_calendar_2026_12_20261206_agent.html",
+      "sha256": "b50a59862d11305704e1650486339677ef34cd9774e4a035f9c211d2e1dcbc46",
+      "bytes": 20211,
+      "http_status": 200
+    },
+    "calendar_2027_01": {
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2027&com_schedule_month=1&sub=02",
+      "raw_path": "raw/icba_calendar_2027_01_20261206_agent.html",
+      "sha256": "18a8f4208cfcd30b17f94468f31c90e8486312b1fd51a8c7cc0444fe098e13b2",
+      "bytes": 20860,
+      "http_status": 200
+    },
+    "calendar_2027_02": {
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2027&com_schedule_month=2&sub=02",
+      "raw_path": "raw/icba_calendar_2027_02_20261206_agent.html",
+      "sha256": "e0f4ba67058e71843b0350173a4335e560747cf8564581397269c1e52b0e411b",
+      "bytes": 20125,
+      "http_status": 200
+    },
+    "calendar_2027_03": {
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2027&com_schedule_month=3&sub=02",
+      "raw_path": "raw/icba_calendar_2027_03_20261206_agent.html",
+      "sha256": "9262f9692bac8435d6502336930714fae0afe99160b248575b40198fd8d3ac25",
+      "bytes": 20131,
+      "http_status": 200
+    },
+    "calendar_2027_04": {
+      "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2027&com_schedule_month=4&sub=02",
+      "raw_path": "raw/icba_calendar_2027_04_20261206_agent.html",
+      "sha256": "5d12fa9d87774f477648e956d91df2bbaadcea1f90ede9a6ac2aabe8779ec57b",
+      "bytes": 20129,
+      "http_status": 200
+    }
+  }
+}

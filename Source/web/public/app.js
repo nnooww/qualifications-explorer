@@ -170,6 +170,13 @@ function publishedNoDateStatus(lookup) {
     ? label : '';
 }
 
+function reviewedCalendarStatus(lookup) {
+  return lookup?.date_state === 'unverified'
+    && lookup.source_kind === 'issuer_calendar'
+    && lookup.calendar_checked_period
+    ? '확인한 달력에 시험일 없음' : '';
+}
+
 function missingEventDateLabel(event, field) {
   return event.unpublished_date_fields?.includes(field)
     ? '일정 공개 안됨' : '아직 확인 못함';
@@ -209,9 +216,10 @@ function scheduleLookupMarkup(qualification) {
   const details = sourceDetails[lookup.source_kind] || labels[lookup.status];
   if (!details) return '';
   const specialStatus = publishedNoDateStatus(lookup);
+  const calendarStatus = reviewedCalendarStatus(lookup);
   const title = qualification.next_exam_is_preliminary_window
     ? '사전공고 시험 기간'
-    : specialStatus || (lookup.date_state === 'checked_no_date' ? '일정 공개 안됨'
+    : specialStatus || calendarStatus || (lookup.date_state === 'checked_no_date' ? '일정 공개 안됨'
       : lookup.date_state === 'unverified' ? '아직 확인 못함'
       : lookup.status !== 'live' && lookup.status_label
         ? lookup.status_label.replaceAll('미확인', '확인 필요') : details[0]);
@@ -221,7 +229,8 @@ function scheduleLookupMarkup(qualification) {
       ? lookup.reason : details[1];
   const explanation = lookup.date_state === 'unverified'
     ? lookup.status === 'empty' || lookup.status === 'partial' ? labels[lookup.status][1]
-      : '다음 시험 날짜를 공식 공고에서 아직 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.'
+      : calendarStatus ? rawExplanation
+        : '다음 시험 날짜를 공식 공고에서 아직 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.'
     : rawExplanation.includes('미확인')
       ? '확인한 공식 자료에 다음 시험 날짜가 아직 공개되지 않았습니다. 새 공고는 공식 출처에서 확인해 주세요.'
       : rawExplanation;
@@ -283,6 +292,7 @@ function resultMarkup(item) {
     ? `<span class="result-alias">${aliasLabel}: ${escapeHtml(item.matched_alias)}</span>` : '';
   const lookupStatus = item.schedule_lookup?.status;
   const dateState = item.schedule_lookup?.date_state;
+  const calendarStatus = reviewedCalendarStatus(item.schedule_lookup);
   const liveHint = item.qnet_live_lookup_available && !item.qnet_live_lookup_attempted && refs.search.value.trim()
     ? '<span class="result-sub">상세에서 Q-Net 최신 일정 조회</span>' : '';
   const hasNextExam = lookupStatus !== 'empty' && Boolean(item.next_exam_start || item.next_exam_end);
@@ -317,19 +327,20 @@ function resultMarkup(item) {
     ? `, ${phaseLabel(item.next_exam_phase)}` : '';
   const statusLabel = dateState === 'checked_no_date'
     ? (publishedNoDateStatus(item.schedule_lookup) || '일정 공개 안됨')
-    : dateState === 'unverified' ? '아직 확인 못함'
-      : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요');
+    : calendarStatus || (dateState === 'unverified' ? '아직 확인 못함'
+      : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요'));
   const nextDate = hasNextExam
     ? compactCardDateRange(item.next_exam_start, item.next_exam_end)
     : dateState === 'rolling' ? (statusLabel || '지역별 상시검정')
       : dateState === 'individual' ? (statusLabel || '개인별 응시')
-        : dateState === 'checked_no_date' ? statusLabel : '아직 확인 못함';
+        : dateState === 'checked_no_date' || calendarStatus ? statusLabel : '아직 확인 못함';
   const noDateNote = preliminaryWindow ? '종목별 정확한 시험일 미공개, 최종 공고 확인'
     : hasNextExam ? ''
     : dateState === 'rolling' ? '공식 접수 화면에서 시험장별 날짜 확인'
     : dateState === 'individual' ? '기관 안내에서 응시 시점 확인'
     : dateState === 'checked_no_date' ? (publishedNoDateStatus(item.schedule_lookup)
       ? '공식 출처에서 시행 방식 확인' : '새 공고는 공식 출처에서 확인')
+    : calendarStatus ? `${item.schedule_lookup.calendar_checked_period} 공식 달력 확인, 별도 접수 및 새 공고 확인 필요`
     : dateState === 'unverified' ? (lookupStatus === 'empty'
       ? '공식 API에 일정 없음, 다른 공고 추가 확인 필요'
       : lookupStatus === 'partial' ? '공식 API의 시험 날짜 추가 확인 필요'
@@ -454,12 +465,17 @@ function eventMarkup(event) {
     ? event.phase_raw : phaseLabel(event.phase);
   const title = event.exam_title || event.round_label || `${event.schedule_year || ''} ${phase === '시험' ? '' : `${phase} `}시험`;
   const source = link(event.source_url, '공식 출처');
-  const resultDates = invalidResult ? '원본 날짜 확인 필요' : String(event.source_id || '').startsWith('moel-2027-')
+  const forensicResults = event.source_id === 'forensic-2026-official-api-20261206'
+    && event.result_date && event.result_date_end && event.result_date !== event.result_date_end;
+  const resultDates = invalidResult ? '원본 날짜 확인 필요' : forensicResults
+    ? `발표 ${dateText(event.result_date)}, 최종 ${dateText(event.result_date_end)}`
+    : String(event.source_id || '').startsWith('moel-2027-')
     && event.result_date && event.result_date_end && event.result_date !== event.result_date_end
     ? `1차 ${dateText(event.result_date)}, 2차 ${dateText(event.result_date_end)}`
     : dateRange(event.result_date, event.result_date_end,
       missingEventDateLabel(event, 'result_date'));
-  const resultLabel = event.source_id === 'tesat-general-2026-round110' ? '성적표 출력'
+  const resultLabel = forensicResults ? '결과'
+    : event.source_id === 'tesat-general-2026-round110' ? '성적표 출력'
     : publicExam && (!civilServiceExam || civilServicePsa) ? '성적 발표' : '합격 발표';
   const onlineRegistration = registrationRawText(event.online_registration_raw);
   const inPersonRegistration = registrationRawText(event.in_person_registration_raw);

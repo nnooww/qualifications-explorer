@@ -72,6 +72,7 @@ QUALIFICATION_SOURCE_FILES = (
     ROOT / "private_seven_display_notes_20261125.json",
     ROOT / "private_high_annual_schedule_sources_20261128.json",
     ROOT / "private_fda_schedule_note_20261204.json",
+    ROOT / "private_kait_ai_common_schedule_note_20261206_agent.json",
     *PRIVATE_SOURCE_FILES[1:],
 )
 
@@ -500,6 +501,7 @@ def apply_schedule_lookup(connection: sqlite3.Connection, item: dict,
         "source_label": source.get("label"),
         "source_kind": source.get("kind"),
         "status_label": source.get("status_label"),
+        "calendar_checked_period": source.get("calendar_checked_period"),
         "related_qualification_id": qualification_source.get("related_qualification_id"),
         "related_qualification_label": qualification_source.get("related_qualification_label"),
         "registration_url": source.get("registration_url") or pqi_registration_url(item),

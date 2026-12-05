@@ -1,0 +1,100 @@
+{
+  "checked_at_kst": "2026-12-06T01:01:21+09:00",
+  "qualification_id": "P:2011-0185",
+  "issuer": "사단법인 한국포렌식학회",
+  "issuer_schedule_page": {
+    "url": "https://exam.forensickorea.org/web/exam/schedule.do",
+    "raw_path": "raw/forensic_2026_schedule_page_20261206_agent.html",
+    "sha256": "0c9aa0f39de563206ecbd067292a9cb90cecb518551eacd5c3fe8e567193a9e6",
+    "bytes": 17506,
+    "http_status": 200
+  },
+  "issuer_schedule_api": {
+    "url": "https://exam.forensickorea.org/api/examSchedule/selectList.do?maxYear=true&order=EXAM_SESSION",
+    "raw_path": "raw/forensic_2026_schedule_api_20261206_agent.json",
+    "sha256": "8c2794d901abff237e7b0186161c00515eed712c07b633573d035d7bff99c7a5",
+    "bytes": 2623,
+    "http_status": 200
+  },
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=2672",
+    "raw_path": "raw/forensic_pqi_2011_0185_20261206_agent.html",
+    "sha256": "a5d61680229510419fcd88f753e4854447e349a02318ff1c770047e520e1e4df",
+    "bytes": 67600,
+    "http_status": 200
+  },
+  "pqi_acquisition_evidence": {
+    "single_grade_annual_max": {
+      "year": 2015,
+      "grade": "2급(공인)",
+      "acquisitions": 408
+    },
+    "lifetime_unique_over_1000_proven": false,
+    "note": "A maximum annual single-grade acquisition count of 408 neither proves nor disproves more than 1,000 distinct lifetime acquirers."
+  },
+  "official_stages": [
+    {
+      "examId": "260",
+      "examNm": "디지털포렌식 전문가 2급",
+      "examSession": "26",
+      "examType": "필기",
+      "examStartDate": "2026-03-16",
+      "examEndDate": "2026-03-27",
+      "examDate": "2026-04-18",
+      "examAnnounceDate": "2026-04-24",
+      "examFinalDate": "2026-05-01",
+      "examStartTime": "14:00",
+      "examEndTime": "16:00"
+    },
+    {
+      "examId": "261",
+      "examNm": "디지털포렌식 전문가 2급",
+      "examSession": "26",
+      "examType": "실기",
+      "examStartDate": "2026-04-27",
+      "examEndDate": "2026-05-08",
+      "examDate": "2026-06-13",
+      "examAnnounceDate": "2026-07-17",
+      "examFinalDate": "2026-07-24",
+      "examStartTime": "13:00",
+      "examEndTime": "17:00"
+    },
+    {
+      "examId": "262",
+      "examNm": "디지털포렌식 전문가 2급",
+      "examSession": "27",
+      "examType": "필기",
+      "examStartDate": "2026-08-10",
+      "examEndDate": "2026-08-21",
+      "examDate": "2026-09-12",
+      "examAnnounceDate": "2026-09-18",
+      "examFinalDate": "2026-09-25",
+      "examStartTime": "14:00",
+      "examEndTime": "16:00"
+    },
+    {
+      "examId": "263",
+      "examNm": "디지털포렌식 전문가 2급",
+      "examSession": "27",
+      "examType": "실기",
+      "examStartDate": "2026-09-21",
+      "examEndDate": "2026-10-08",
+      "examDate": "2026-11-21",
+      "examAnnounceDate": "2026-12-11",
+      "examFinalDate": "2026-12-18",
+      "examStartTime": "13:00",
+      "examEndTime": "17:00"
+    }
+  ],
+  "future_exam_dates": 0,
+  "pending_2026_result": {
+    "examId": "263",
+    "result_date": "2026-12-11"
+  },
+  "date_mapping": {
+    "result_date": "examAnnounceDate (공식 표의 발표)",
+    "result_date_end": "examFinalDate (공식 표의 최종)",
+    "note": "These are two distinct milestones, not a continuous announcement period."
+  },
+  "shared_db_modified": false
+}

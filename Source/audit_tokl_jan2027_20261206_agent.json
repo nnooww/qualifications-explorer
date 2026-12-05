@@ -1,0 +1,61 @@
+{
+  "checked_at_kst": "2026-12-06T01:26:21+09:00",
+  "qualification_id": "P:2008-0282",
+  "issuer": "재단법인 한국언어문화연구원",
+  "registration_number": "2008-0282",
+  "accreditation": "현재 PQI 등록자격; 과거 취득현황의 공인 표시는 현행 상태로 승계하지 않음",
+  "sources": {
+    "issuer_schedule": {
+      "url": "https://www.tokl.or.kr/receipt/schedule",
+      "raw_path": "raw/tokl_jan2027_schedule_20261206_agent.html",
+      "sha256": "4ea1562e2c797b35b32746d732d15a7c07d59f5e1558cb7c4323eeb68f7448e3",
+      "bytes": 25104,
+      "encoding": "utf-8"
+    },
+    "issuer_receipt": {
+      "url": "https://www.tokl.or.kr/receipt/Treceipt",
+      "raw_path": "raw/tokl_jan2027_receipt_20261206_agent.html",
+      "sha256": "f85e83d763fbc23bc13705fd1e1bf2b7197cef033469733ee7c785acab59d293",
+      "bytes": 43609,
+      "encoding": "utf-8"
+    },
+    "pqi_registration": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=450",
+      "raw_path": "raw/tokl_jan2027_pqi_20261206_agent.html",
+      "sha256": "d0731685bcc8409ae72756f13ddb088dce3559395ab0d4e5f2cfa0535ee17bc1",
+      "bytes": 88179,
+      "encoding": "utf-8"
+    }
+  },
+  "events": [
+    {
+      "round_label": "상설 강남센터 1.2(토) 10시",
+      "exam_start": "2027-01-02",
+      "exam_start_time": "10:00",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-31",
+      "result_date": "2027-01-08"
+    },
+    {
+      "round_label": "상설 강남센터 1.3(일) 10시,15시",
+      "exam_start": "2027-01-03",
+      "exam_start_time": "10:00, 15:00",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-31",
+      "result_date": "2027-01-08"
+    }
+  ],
+  "existing_database_exam_dates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "future_events_to_add": 2,
+  "scope_note": "Two newly published Gangnam on-site sittings, not a nationwide annual schedule. Separate 10:00 and 15:00 times on January 3 are offered for one published day and kept in one event row, matching the existing ToKL model.",
+  "shared_db_modified": false
+}

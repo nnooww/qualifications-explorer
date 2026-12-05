@@ -1,0 +1,928 @@
+<!doctype html>
+
+
+
+
+
+
+
+
+<html>
+
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name='viewport' content='width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1' >
+    <title>국어능력인증시험</title>
+    <script type="text/javascript" src="/js/jquery.js"></script>
+    <link rel="stylesheet" type="text/css" href="/css/common.css">
+    <link rel="stylesheet" type="text/css" href="/css/layout.css">
+    <link rel="stylesheet" type="text/css" href="/css/style.css">
+	<link rel="stylesheet" type="text/css" href="/css/animation.min.css">
+    <link rel="stylesheet" type="text/css" href="/css/jquery.ui.css">
+    <link rel="stylesheet" type="text/css" href="/css/flatpickr.css">
+    <script type="text/javascript" src="/js/jquery.min.js"></script>
+    <script type="text/javascript" src="/js/jquery.ui.core.js"></script>
+    <script type="text/javascript" src="/js/jquery.ui.block.js"></script>
+    <!-- <script type="text/javascript" src="/js/jquery.ui.datepicker.js"></script> -->
+    <!-- <script type="text/javascript" src='/js/jquery.ui.datepicker.front.js'></script> -->
+    <script type="text/javascript" src="/js/script.js"></script>
+    <script type="text/javascript" src="/js/common.js"></script>
+    <script type="text/javascript" src="/js/af.js"></script>
+    <script type="text/javascript" src="/js/tendina.min.js"></script>
+    <script type="text/javascript" src="/js/flatpickr.js"></script>
+
+
+	<script src="/js/wow.min.js"></script>
+
+	<script>
+		new WOW().init();
+	</script>
+	<!--[if lt IE 9]>
+	<script src="js/html5shiv.js"></script>
+	<![endif]-->
+    <script type="text/javascript">
+    //<![CDATA[
+    var    THIS_MENU    = '000900010001';
+    var    THIS_URI		= '/receipt/Treceipt';
+    var    isMain		= THIS_URI.indexOf("/main");     
+    var    isAuth	    = '3';
+    document.addEventListener('DOMContentLoaded', function() {
+        flatpickr(".flatpickr", {});
+    });
+    $(function() {
+    	
+        //$(".datepicker").datepicker();
+      /*  $(".flatpickr").flatpickr();*/
+
+        
+
+        if (isMain < 0) {
+        	$(".mywork").hide();
+    		$(".quick_menu").hide();
+        } else {
+        	if (isAuth > 1) {
+        		$(".quick_menu").hide();
+            } 
+        	if (isAuth > 2) {
+        		$(".mywork").hide();
+            }
+        }
+    });
+    //]]>
+    </script>
+</head>
+
+<body>
+
+
+<form id="menuMoveFrm" method="post" action=""><input type="hidden" name="utp" value="1" /></form>
+<!-- 팝업 레이어 임시 제거  
+
+ -->
+
+<!-- header -->
+<header class="header">
+    <div class="gnb_wrap">
+    	<section class="t_area">
+        	<div class="w1100">
+            	<a href="/main" class="logo"><img src="/images/top_logo.gif" alt="국어능력인증시험"></a> 
+            <div class="right_btn_wrap">
+                    
+                	<ul class="login_off">
+                	    <li><a href="/Tlogin">로그인</a></li>
+                    	<li><a href="/join/authorization">회원가입</a></li>
+                    	<li><a href="/main/find">아이디/비밀번호 찾기</a></li>
+                    </ul>
+                    
+               <!-- 로그인 한 상태 -->
+                    
+                    <a href="#" class="site_map" onclick="SirenFunction('sitemap'); return false;">전체메뉴보기</a>
+            </div>
+            </div>
+        </section>
+        <!-- GNB -->
+        <nav class="gnb">
+        	<ul>
+            	<li><a href="/information/Tguide">시험안내</a></li>
+            	<li><a href="/receipt/Treceipt">시험접수</a></li>
+            	<li><a href="/grade/send">성적확인</a></li>
+                <li><a href="/share/interview">공유마당</a></li>
+            	<li><a href="/news/notice">토클소식</a></li>
+            	<li><a href="/customer/FAQ">고객센터</a></li>
+
+                <li><a href="#">모의고사</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- 사이트맵 -->
+<section class="sitemap" id="sitemap">
+    <div class="inner">
+        <button type="button" class="closebtn" onclick="SirenFunction('sitemap'); return false;" title="Close"><span>CLOSE</span></button>
+        <ul class="menu">
+        	<li class="line_b">
+            	<dl>
+                    <dt>시험안내</dt>
+                    <dd><a href="/information/Tguide">토클</a>
+                        <ul>
+                            <li><a href="/information/Tguide">토클 소개</a></li>
+                            <li><a href="/information/SCC">국가공인자격</a></li>
+                            <li><a href="/information/Tassess">평가영역 및 문항구성</a></li>
+<!--                            <li><a href="/information/Ttime">시험시간</a></li> -->
+                            <li><a href="/information/Tgrade">성적/급수 체계</a></li>
+                            <li><a href="/information/Treport">성적표/인증서 안내</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/information/Jguide">주니어토클</a>
+                        <ul>
+                            <li><a href="/information/Jguide">주니어토클 소개</a></li>
+                            <li><a href="/information/Jassess">평가영역 및 문항구성</a></li>
+<!--                            <li><a href="/information/Jtime">시험시간</a></li> -->
+                            <li><a href="/information/Jgrade">성적/급수 체계</a></li>
+                            <li><a href="/information/Jreport">성적표/인증서 안내</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/information/introduction">출제기관 소개</a></dd>
+                    <dd><a href="/information/Tuse">시험활용</a></dd>
+                </dl>
+            </li>
+        	<li class="line_b">
+            	<dl>
+                    <dt>시험접수</dt>
+                    <dd><a href="/receipt/Treceipt">토클</a>
+                        <ul>
+                            <li><a href="/receipt/Treceipt">토클 접수</a></li>
+                            <li><a href="/receipt/Texam">토클 수험자 가이드</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/receipt/Jreceipt">주니어토클</a>
+                        <ul>
+                            <li><a href=/receipt/Jreceipt>주니어토클 접수</a></li>
+                            <li><a href="/receipt/Jexam">주니어토클 수험자 가이드</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/receipt/schedule">시험일정 안내</a></dd>
+                    <dd><a href="/receipt/accueil">고사장 안내</a></dd>
+                    <dd><a href="/receipt/cancle">시험관리 규정</a>
+                        <ul>
+                            <li><a href="/receipt/cancle">접수취소 및 환불규정</a></li>
+                            <li><a href="/receipt/cheating">규정위반 및 부정행위 처리규정</a></li>
+                            <li><a href="/receipt/disabled">장애인 응시 규정</a></li>
+                        </ul>
+                    </dd>
+                </dl>
+            </li>
+        	<li class="line_b">
+            	<dl>
+                    <dt>성적확인</dt>
+                    <dd><a href="/grade/send">성적표/인증서 발송안내</a></dd>
+                    <dd><a href="/html/mypage/sub_03_01.html">회원 성적확인</a></dd>
+                </dl>
+            </li>
+        	<li class="line_b">
+            	<dl>
+                    <dt>모의고사</dt>
+                    <dd><a href="/share/interview">모의고사 일정(준비중)</a></dd>
+                    <dd><a href="/share/interview">모의고사 시험(준비중)</a></dd>
+                    <dd><a href="/share/eoulnuri">모의고사 성적(준비중)</a></dd>
+                </dl>
+            </li>
+        	        	<li class="line_b">
+            	<dl>
+                    <dt>내 시험 정보</dt>
+                    <dd><a href="/mypage/myupdate">개인정보 수정</a></dd>
+                    <dd><a href="/mypage/management">시험 접수관리</a>
+                        <ul>
+                            <li><a href="/mypage/management">접수/수정/취소</a></li>
+                            <li><a href="/mypage/testprint">수험표 출력</a></li>
+                            <li><a href="/mypage/payment">결제내역 확인</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/mypage/gradechk">성적확인</a>
+                        <ul>
+                            <li><a href="/mypage/gradechk">성적확인</a></li>
+                            <li><a href="/mypage/reissuance">재 발급 신청</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/mypage/QA_A">문의 답변</a>
+                        <ul>
+                            <li><a href="/mypage/QA_A">1:1문의 답변</a></li>
+                            <li><a href="/mypage/refund">환불문의 결과</a></li>
+                            <li><a href="/mypage/reissuance_A">재 발급 신청 결과</a></li>
+                        </ul>
+                    </dd>
+                </dl>
+            </li>
+        	<li>
+            	<dl>
+                    <dt>토클 소식</dt>
+                    <dd><a href="/news/notice">공지사항</a></dd>
+                    <dd><a href="/news/event">이벤트</a></dd>
+                    <dd><a href="/news/media">언론보도</a></dd>
+                </dl>
+            </li>
+        	<li>
+            	<dl>
+                    <dt>고객센터</dt>
+                    <dd><a href="/customer/FAQ">FAQ</a></dd>
+                    <dd><a href="/customer/QA">Q&amp;A</a>
+                        <ul>
+                            <li><a href="/customer/withdrawal">1:1문의</a></li>
+                        </ul>
+                    </dd>
+                    <dd><a href="/customer/agreed">회원탈퇴</a></dd>
+                </dl>
+            </li>
+        	<li>
+            	<dl>
+                    <dt>토클 비회원</dt>
+                    <dd><a href="/nonmember/nonReception">비회원/단체 접수정보 확인</a></dd>
+                    <dd><a href="/nonmember/nonPrint">비회원/단체 수험표 출력</a></dd>
+                    <dd><a href="/nonmember/nonGrade">비회원/단체 성적확인</a></dd>
+                </dl>
+            </li>
+        	<li></li>
+        	<li></li>
+        </ul>
+    </div>
+</section>
+<script>
+function SirenFunction(idMyDiv){
+	 var objDiv = document.getElementById(idMyDiv);
+	 if(objDiv.style.display=="block"){ objDiv.style.display = "none"; }
+	  else{ objDiv.style.display = "block"; }
+}
+</script>
+
+<div class="contents_wrap">   
+    <div class="sub_wrap">
+    	<!-- left menu -->
+    	<div class="left_wrap">
+            <h2 class='title'>시험접수</h2><menu><ul><li><a href="#" id=""  onclick="goMenu(''); return false;">토클</a><ul><li><a href="#" id=on onclick="goMenu('/receipt/Treceipt'); return false;">토클 접수</a></li><li><a href="#" id=""  onclick="goMenu('/receipt/Texam'); return false;">토클 수험자 가이드</a></li></ul></li><li><a href="#" id=""  onclick="goMenu(''); return false;">주니어토클</a><ul><li><a href="#" id=""  onclick="goMenu('/receipt/Jreceipt'); return false;">주니어토클 접수</a></li><li><a href="#" id=""  onclick="goMenu('/receipt/Jexam'); return false;">주니어 토클 수험자 가이드</a></li></ul></li><li><a href="#" id=""  onclick="goMenu('/receipt/schedule'); return false;">시험일정 안내</a></li><li><a href="#" id=""  onclick="goMenu('/receipt/accueil'); return false;">고사장 안내</a></li><li><a href="#" id=""  onclick="goMenu(''); return false;">시험관리 규정</a><ul><li><a href="#" id=""  onclick="goMenu('/receipt/cancle'); return false;">접수취소 및 환불에 관한 규정</a></li><li><a href="#" id=""  onclick="goMenu('/receipt/cheating'); return false;">부정행위 처리규정</a></li><li><a href="#" id=""  onclick="goMenu('/receipt/disabled'); return false;">장애인 응시규정</a></li></ul></li></ul></menu>
+
+            <div class="customer"><img src="/images/customer_center.png" alt="고객센터 1544-0651"></div>
+            <ul class="left_quickmenu">
+            	<li><a href="/customer/FAQ"><span>FAQ 바로가기</span></a></li>
+            	<li><a href="/customer/QA"><span>Q&amp;A 문의하기</span></a></li>
+            </ul>
+            
+        </div>
+        <div class="sub_contents">
+       <!--  <h2 class="s_title"><div><b><b style='font-size:18px'>토클 접수</b><ul class='nav'><li class='home'><a href='/'>HOME</a></li><li><a hre="#">시험접수</a></li> <li><a hre="#">토클</a></li> <li><a hre="#">토클 접수</a></li></ul></b></div></h2>  -->
+            <div class="contents">
+                
+
+
+
+
+<script type="text/javascript">
+    //<![CDATA[
+
+    function goProcView(examCd) {
+        var	fm	= $('#infoFrm').get(0);
+        fm.exam_cd.value	= examCd;
+        fm.action		= THIS_URI + "/Treceipt_proc";
+        fm.submit();
+    }
+
+    function goAccueil() {
+        var	fm	= $('#infoFrm').get(0);
+        fm.exam_type.value	= 1;
+        fm.action		= "/receipt/accueil";
+        fm.submit();
+    }
+
+    function goReceiptCancel() {
+        alert('접수 확인/수정/취소 페이지로 이동이 됩니다')
+        window.location.href = "/mypage/management";
+    }
+    //]]>
+</script>
+
+		<form id="infoFrm" method="post">
+            <input type="hidden" name="exam_cd" />
+            <input type="hidden" name="exam_type" />
+            <div class="sub_contents">
+        	<h2 class="s_title"><div><b>토클 접수</b></div></h2>
+            <div class="contents">
+            <!-- 내용 -->
+
+            	<h3 class="title_01"><b>토클 접수 안내</b></h3>
+                <div class="txt_01"><a onclick="goAccueil();" class="btn_s_03 fl_r"><span>토클 고사장 보기</span></a></div>
+                
+                
+                    
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 1.3(일) 10시,15시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2027년 01월 03일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 12월 04일 00 : 00 ~ <br> 2026년 12월 31일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2027년 01월 08일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`810`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 1.2(토) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2027년 01월 02일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 12월 04일 00 : 00 ~ <br> 2026년 12월 31일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2027년 01월 08일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`809`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.27(일) 10시,15시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 27일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 29일 00 : 00 ~ <br> 2026년 12월 24일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2027년 01월 01일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`808`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.26(토) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 26일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 29일 00 : 00 ~ <br> 2026년 12월 24일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2027년 01월 01일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`807`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">정기 부산 12.20(일) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 20일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 26일 00 : 00 ~ <br> 2026년 12월 14일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 30일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`806`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.20(일) 10시,15시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 20일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 20일 00 : 00 ~ <br> 2026년 12월 17일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 25일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`805`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.19(토) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 19일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 20일 00 : 00 ~ <br> 2026년 12월 17일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 25일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`804`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.13(일) 10시,15시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 13일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 15일 00 : 00 ~ <br> 2026년 12월 10일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 17일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`803`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.12(토) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 12일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 15일 00 : 00 ~ <br> 2026년 12월 10일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 17일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                                    
+                                        
+                                            <a onclick="goProcView(`802`); return false;" class="btn_s_01"><span>토클 시험 접수</span></a>
+                                        
+                                        
+                                    
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.6(일) 10시,15시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 06일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 08일 00 : 00 ~ <br> 2026년 12월 03일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 11일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                            </div>
+                        
+                            
+                            
+                            
+                            
+                            
+
+                            
+                            
+                            
+
+
+                            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="table_a">
+                                <colgroup>
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                    <col width="25%">
+                                </colgroup>
+                                <tbody>
+                                <tr>
+                                    <th colspan="2" class="txt_c" style="background-color: #FFE699"><strong class="fc_blue">상설 강남센터 12.5(토) 10시</strong></th>
+                                    <th>시험일</th>
+                                    <td class="txt_l">2026년 12월 05일</td>
+                                </tr>
+                                <tr>
+                                    <th>인터넷 접수기간</th>
+                                    <td class="txt_l">2026년 11월 08일 00 : 00 ~ <br> 2026년 12월 03일 23 : 59</td>
+                                    <th>성적발표</th>
+                                    <td class="txt_l">2026년 12월 11일 10 : 00 이후</td>
+
+                                </tr>
+                                </tbody>
+                            </table>
+                            <div class="receipt_0101_01 mb20">
+                                
+                            </div>
+                        
+                    
+                    
+                
+<!-- 
+            	<h3 class="title_01"><b>ToKL 접수 방법 안내</b></h3>
+                <div class="txt_01">아래의 접수 단계를 거쳐 국어논술한국어모의고사을 접수 하실 수 있으며, 자세한 안내는 수험자 가이드를 참고하여 주시기 바랍니다. </div>
+                <ul class="receipt_0101_02 mb20">
+                	<li class="m01">
+                    	<div class="box">
+                        	<i>01</i>
+                            <span class="icon"></span>
+                            <b>ToKL<br>접수 안내/동의</b>
+                        </div>
+                    </li>
+                	<li class="m02">
+                    	<div class="box">
+                        	<i>02</i>
+                            <span class="icon"></span>
+                            <b>고사장 선택</b>
+                        </div>
+                    </li>
+                	<li class="m03">
+                    	<div class="box">
+                        	<i>03</i>
+                            <span class="icon"></span>
+                            <b>접수자 정보입력</b>
+                        </div>
+                    </li>
+                	<li class="m04">
+                    	<div class="box">
+                        	<i>04</i>
+                            <span class="icon"></span>
+                            <b>결제</b>
+                        </div>
+                    </li>
+                </ul>
+                <p class="txt_02 mb30">국어논술한국어모의고사 접수 시 입력하는 정보는 정확하게 입력해 주시기 바라며,<br>잘못된 입력으로 인한 피해는 입력하신 고객님 본인 책임입니다. <a href="/receipt/Texam" class="btn_s_03 fl_r"><span>ToKL 수험자 가이드</span></a></p>
+ -->                
+            <!-- 내용 -->
+            </div>
+        </div>
+
+		</form>
+            </div>
+        </div>
+    </div>
+</div>    
+<footer>
+	<address class="address_wrap">
+    	<ul>
+        	<li><a href="#layer_p_agree" class="modalLink">이용약관</a></li>
+        	<li><a href="#layer_p_privacy" class="modalLink">개인정보보호정책</a></li>
+        	<li><a href="#layer_p_email" class="modalLink">이메일주소 무단 수집거부</a></li>
+            <li class="icon"><img src="/images/f_i_01.png"></li>
+        </ul>
+        <p>서울시 서초구 양재 1동 61번지 오창빌딩 2층 (주)토클  |  시험/제휴문의 : 1544-0651, djbae@tokl.net | 대표자 : 배동준 | 사업자번호 119-81-37697</p>
+        <p>COPYRIGHT(C) (주)토클. All rights reserved</p>
+    </address>
+</footer>
+
+<div class="wrap-loading dn">
+    <div><img src="/images/loading-ani.gif" /></div>
+</div> 
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+
+<!-- 레이어 팝업-->
+<script type='text/javascript' src='/js/jquery.modal.js'></script>
+<div class="overlay"></div>
+<!-- 이용약관 -->
+<div id="layer_p_agree" class="modal p_w600">
+    <div class="popup_wrap">
+        <h2><b>이용약관</b>
+            <p class="closeBtn" title="닫기">&times;</p></h2>
+        <div class="popup_cont">
+            <iframe src="/html/popup/pop_agree.html" width="100%" height="500px" scrolling="auto"
+                    frameborder="0"></iframe>
+        </div>
+    </div>
+</div>
+
+<!-- 개인정보보호정책 -->
+<div id="layer_p_privacy" class="modal p_w600">
+    <div class="popup_wrap">
+        <h2><b>개인정보보호정책</b>
+            <p class="closeBtn" title="닫기">&times;</p></h2>
+        <div class="popup_cont">
+            <iframe src="/html/popup/pop_privacy.html" width="100%" height="500px" scrolling="auto"
+                    frameborder="0"></iframe>
+        </div>
+    </div>
+</div>
+
+<!-- 이메일주소 무단 수집거부 -->
+<div id="layer_p_email" class="modal p_w600">
+    <div class="popup_wrap">
+        <h2><b>이메일주소 무단 수집거부</b>
+            <p class="closeBtn" title="닫기">&times;</p></h2>
+        <div class="popup_cont">
+            <iframe src="/html/popup/pop_email.html" width="100%" height="400px" scrolling="auto"
+                    frameborder="0"></iframe>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    // layer popup
+    $(document).ready(function () {
+
+        $('.modalLink').modal({
+            trigger: '.modalLink',          // id or class of link or button to trigger modal
+            olay: 'div.overlay',             // id or class of overlay
+            modals: 'div.modal',             // id or class of modal
+            animationEffect: 'slideDown',   // overlay effect | slideDown or fadeIn | default=fadeIn
+            animationSpeed: 200,            // speed of overlay in milliseconds | default=400
+            moveModalSpeed: 'slow',         // speed of modal movement when window is resized | slow or fast | default=false
+            background: '000000',           // hexidecimal color code - DONT USE #
+            opacity: 0.8,                   // opacity of modal |  0 - 1 | default = 0.8
+            openOnLoad: false,              // open modal on page load | true or false | default=false
+            docClose: true,                 // click document to close | true or false | default=true
+            closeByEscape: true,            // close modal by escape key | true or false | default=true
+            moveOnScroll: true,             // move modal when window is scrolled | true or false | default=false
+            resizeWindow: true,             // move modal when window is resized | true or false | default=false
+            video: 'http://player.vimeo.com/video/2355334?color=eb5a3d',    // enter the url of the video
+            videoClass: 'video',             // class of video element(s)
+            close: '.closeBtn'               // id or class of close button
+        });
+    });
+</script>
+
+<!-- 
+<script type="text/javascript">
+$(".sub_wrap .left_wrap menu ul li").click(function(e){
+    e.preventDefault();
+    $(".left_wrap menu ul ul").slideToggle();
+});
+</script>
+-->
+</body>
+</html>

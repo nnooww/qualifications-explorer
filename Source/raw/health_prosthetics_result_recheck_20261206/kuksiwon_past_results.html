@@ -1,0 +1,1281 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<!--[if IE 9 ]><html lang="ko" class="ie9"><![endif]-->
+<!--[if (gt IE 9)]><!--><html lang="ko"><!--<![endif]-->
+<head>
+	
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+
+<link href="/images/favicon.ico" type="image/x-icon" rel="shortcut icon">
+<link rel="stylesheet" href="/css/common.css?css_ver=202612060100">
+<link rel="stylesheet" href="/css/sub.css?css_ver=202612060100">
+<link rel="stylesheet" href="/css/main.css?css_ver=202612060100">
+<link rel="stylesheet" href="/css/jquery/jquery-ui.min.css?css_ver=202612060100">
+<link rel="stylesheet" href="/css/sub2.css?css_ver=202612060100">
+<script src="/js/jquery-1.12.4.min.js?version=202612060100"></script>
+<script src="/js/jquery-ui.min.js?version=202612060100"></script>
+<!--[if IE 9 ]>
+<script src="/js/placeholder.min.js"></script>
+<script src="/js/matchMedia.js"></script>
+<script src="/js/matchMedia.addListener.js"></script>
+<![endif]-->
+<script src="/js/slick.js?version=202612060100"></script>
+<script src="/js/ui.js?version=202612060100"></script>
+<script src="/js/wwwcommon.js?version=202612060100"></script>
+<script src="/js/main.js?version=202612060100"></script>
+<script src="/js/sessionTimer.js?version=202612060100"></script>
+<script src="/js/quickmenu.js?version=202612060100"></script>
+	<title>
+		한국보건의료인국가시험원
+		
+		
+		
+		시험정보 &gt;
+		
+		출제자료
+		
+		
+	</title>
+
+</head>
+
+<body>
+	<div id="wrap">
+		
+<div id="accessibility">
+	<a href="#content">본문 바로가기</a>
+	<a href="#gnb">주메뉴 바로가기</a>
+</div>
+		
+
+
+
+
+
+
+
+
+
+
+
+<!-- //popup -->
+<div class="layer-popup-box modal-popup" data-popup="sessionExtendPromptPopup" style="z-index: 1000;">
+    <div class="popup-content">
+        <div class="popup_title">
+            <h1 class="popup_name">시스템 이용안내</h1>
+        </div>
+        <div class="popup_inner">
+            <div>
+                <h2>로그인 후 20분 동안 서비스 이용이 없는 경우 자동으로 로그아웃 됩니다.</h2>
+                <br>
+                <h2>자동 로그아웃까지 남은 시간 : <span id="popup-timer-text" style="color: red;"></span></h2>
+            </div>
+            <div class="popup_btn">
+                <button type="button" class="btn btn-blue-bg" onclick="SessionTimer.keepSessionAlive();LayerPopupClose('sessionExtendPromptPopup')">로그인 시간 연장</button>
+                <button type="button" class="btn btn-gray-bg" onclick="LayerPopupClose('sessionExtendPromptPopup');">취소</button>
+            </div>
+        </div>
+        <button type="button" class="btn_popup_close popup_close" onclick="LayerPopupClose('sessionExtendPromptPopup');"></button>
+    </div>
+</div>
+
+
+
+
+
+
+	<script type="text/javascript">
+		var ssl = String(window.location);
+		if(ssl.toLowerCase().indexOf("https") == -1){
+			ssl = ssl.replace("http","https");
+			window.location.href = ssl;
+		}
+	</script>
+
+
+
+	<header id="header">
+		<div class="hd-tp">
+			<h1><a href="/index.do"><img src="/images/common/logo.png" alt="한국보건의료인국가시험원"></a></h1>
+			<div class="util-link">
+			
+				<div class="hd-util">
+						
+							
+							
+								<a href="/login.do">로그인</a>
+							
+						
+
+					<a href="/cnt/c_7003/view.do?seq=104">사이트맵</a>
+						<a href="/grp/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">단체기관 담당자</a>
+					
+						<a href="/uni/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">대학담당자</a>
+					
+					
+					
+						<a href="/hos/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">병원담당자</a>
+					
+					
+					<a href="http://757.co.kr/kuksiwon" target="_blank" rel="noopener noreferrer" title="새창으로 열림">원격바로가기</a>
+				</div>
+				<div class="hd-link">
+				
+					<a href="/EngHome/index.do" class="btn-hd-eng">English</a>
+					<a href="#n" class="btn-hd-menu"><span class="blind">전체메뉴</span></a>
+				</div>
+			</div>
+		</div>
+		<div class="gnb-box">
+			<div class="inner-ctr">
+			<div class="m-navi-top">
+				<div class="tp">
+				
+							
+							
+								<a href="/login.do" class="login-link">로그인하세요</a>
+							
+						
+
+					<a href="#n" role="button"><span class="blind">닫기</span></a>
+				</div>
+				<div class="mb">
+					<ul>
+						<li><a href="/index.do">Home</a></li>
+						<li>
+						
+							
+							
+								<a href="/login.do">Login</a>
+							
+						
+						</li>
+						<li><a href="/EngHome/index.do">English</a></li>
+					</ul>
+				</div>
+			</div>
+				<nav id="gnb">
+					<ul>
+					
+						<li>
+							<a href="javascript:;" class="1"><span>시험정보</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>시험정보</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_1/view.do?seq=7" >직종별 시험정보</a>
+									</li>
+								
+									<li>
+										<a href="/exam/brd/m_8/list.do?seq=8" >서식모음</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/examResult/list.do?seq=9" >합격자조회</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_2033/view.do?seq=10" >컴퓨터시험</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3008/view.do?seq=13" >출제자료</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="2"><span>응시원서접수</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>응시원서접수</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3010/view.do?seq=14" >응시원서 접수방법</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_1003/view.do?seq=15" >응시원서 접수</a>
+									</li>
+								
+									<li>
+										<a href="/app/payment/list.do?seq=17" >응시수수료 결제</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3016/view.do?seq=16" >응시수수료 감면</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/appResult/list.do?seq=18" >응시원서 접수결과</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3018/view.do?seq=19" >응시취소신청</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/appResult/examSelectSite.do?seq=20" >시험장소 선택</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3019/view.do?seq=21" >보건의료인국가시험 편의제공 대상자 지정 신청</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3020/view.do?seq=22" >응시지역(시험장) 변경</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3021/view.do?seq=42" >응시자격 자가진단</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="3"><span>면허·자격·증명서</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>면허·자격·증명서</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3022/view.do?seq=26" >면허·자격 발급신청 안내</a>
+									</li>
+								
+									<li>
+										<a href="/license/licenseIssueApp.do?seq=29" >면허·자격 신청 및 조회</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3024/view.do?seq=43" >증명서 발급신청</a>
+									</li>
+								
+									<li>
+										<a href="/license/omrCardReadingApp.do?seq=47" >답안카드 열람 방문신청</a>
+									</li>
+								
+									<li>
+										<a href="/license/certificateOpenGrade.do?seq=48" >성적열람</a>
+									</li>
+								
+									<li>
+										<a href="/license/issuanceOfConfirmation.do?seq=49" >응시확인서 발급</a>
+									</li>
+								
+									<li>
+										<a href="/license/forgeryChkList.do?seq=50" >원본확인</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="4"><span>고객소통</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>고객소통</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/notice/brd/m_51/list.do?seq=51" >공지사항</a>
+									</li>
+								
+									<li>
+										<a href="/faq/brd/m_52/list.do?seq=52" >자주하는 질문</a>
+									</li>
+								
+									<li>
+										<a href="/question/kswbrd/list.do?id=QANDA&seq=53" >질문하기</a>
+									</li>
+								
+									<li>
+										<a href="/participation/kswbrd/write.do?id=PRADA&seq=110" >칭찬하기</a>
+									</li>
+								
+									<li>
+										<a href="/customer/minwon1.do?seq=111" >참여하기</a>
+									</li>
+								
+									<li>
+										<a href="/customer/minwon.do?seq=56" >신고하기</a>
+									</li>
+								
+									<li>
+										<a href="/app/announce/list.do?seq=57" >이의신청</a>
+									</li>
+								
+									<li>
+										<a href="/opendata/kswbrd/list.do?id=PUBLIC_DATA&seq=117" >공공데이터 의견수렴</a>
+									</li>
+								
+									<li>
+										<a href="/news/brd/m_54/list.do?seq=54" >국시원 뉴스</a>
+									</li>
+								
+									<li>
+										<a href="/news/brd/m_88/list.do?seq=55" >국시원 간행물</a>
+									</li>
+								
+									<li>
+										<a href="https://rnd.kuksiwon.or.kr/mypage/index.do?seq=106"  target="_blank" rel="noopener noreferrer" title="새창열림">연구정보센터</a>
+									</li>
+								
+									<li>
+										<a href="https://www.jeehp.org/"  target="_blank" rel="noopener noreferrer" title="새창열림">기관학술지 Jeehp</a>
+									</li>
+								
+									<li>
+										<a href="/LostAndFound/brd/m_109/list.do?seq=109" >유실물관리센터</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="5"><span>국시원 소개</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>국시원 소개</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3031/view.do?seq=38" >인사말</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3032/view.do?seq=39" >원장소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3034/view.do?seq=58" >사무총장소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3036/view.do?seq=59" >기관현황</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3041/view.do?seq=60" >경영공시</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3042/view.do?seq=61" >윤리경영</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3050/view.do?seq=62" >고객만족경영</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3053/view.do?seq=63" >조직소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3054/view.do?seq=64" >찾아오시는 길</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3057/view.do?seq=65" >정보공개(공공데이터)</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						
+						<li class="m-ctn">
+							<a href="/PrivateInfo/brd/m_102/list.do">이용안내</a>
+							<div>
+								<div class="navi-dep2-tit"><strong>이용안내</strong></div>
+								<ul>
+									<li><a href="/PrivateInfo/brd/m_102/list.do">개인정보 목적외 이용·제공 안내</a></li>
+									<li><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+									<li><a href="/cnt/c_7003/view.do?seq=104&seq=104">사이트맵</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+
+
+
+		
+		<!-- container -->
+		<main id="container">
+
+			<!-- subTop -->
+			<div class="sub-top">
+				<div class="inner-ctr">
+					<!-- location -->
+					<div class="location">
+
+						<span class="home">홈</span>
+						
+						
+						
+						
+						<span>시험정보</span>
+						
+						
+							
+						
+						
+						
+						<strong>출제자료</strong>
+						
+						
+						
+							
+					</div>
+					<!-- // print -->
+				</div>
+			</div>
+			<!-- // subTop -->
+			<div class="inner-ctr">
+
+				<!-- lnb -->
+
+				<aside id="aside">
+					
+					<h2><span>시험정보</span></h2>
+					<ul>
+						
+						<li>
+							<a href="/cnt/c_1/view.do?seq=7"  >
+								직종별 시험정보
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/exam/brd/m_8/list.do?seq=8"  >
+								서식모음
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/mypage/examResult/list.do?seq=9"  >
+								합격자조회
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/cnt/c_2033/view.do?seq=10"  >
+								컴퓨터시험
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/cnt/c_3008/view.do?seq=13"   class="on">
+								출제자료
+							</a>
+							
+							
+							
+						</li>
+							
+					</ul>
+				</aside>
+				<!-- // lnb -->
+				<article id="content">
+					<div class="tit-share">
+						<h3>출제자료</h3>
+					</div>
+					<div class="ctn">
+							
+							
+
+
+
+
+
+
+
+
+
+<div class="tab-mn m-tab3">
+	<ul>
+		<li><a href="/cnt/c_3008/view.do?seq=13"><span>출제관리 정보</span></a></li>
+		<li><a href="/term/brd/m_90/list.do?seq=13"><span>출제관련 용어</span></a></li>
+		<!-- <li><a href="/cnt/c_3009/view.do?seq=13"><span>상시문항 개발</span></a></li> -->
+		<li><a href="/scope/brd/m_121/list.do?seq=13"><span>국가시험 출제범위 등</span></a></li>
+		<li><a href="/guidelines/brd/m_122/list.do?seq=13"><span>출제 관련 안내사항</span></a></li>
+		<li><a href="/analysis/brd/m_91/list.do?seq=13"><span>국가시험 분석결과</span></a></li>
+		<li><a href="/peryearPass/list.do?seq=13" class="on"><span>연도별 국가시험 합격률</span></a></li>
+		<li><a href="/CollectOfQuestions/brd/m_116/list.do"><span>국가시험 기출문제</span></a></li>
+		<li><a href="/cnt/c_5003/view.do?seq=13"><span>멀티미디어 문항</span></a></li>
+	</ul>
+</div>
+<!-- 검색 -->
+<div class="board-search default">
+	<form action="/peryearPass/list.do">
+		<input type="hidden" name="seq" value="13"/>
+		<div class="inr txt-center">
+			<span class="self-select">
+				<select name="srchWord" id="srchWord" title="시험직종 선택">
+					
+						<option value="01" >의사</option>
+					
+						<option value="02" >치과의사</option>
+					
+						<option value="03" >한의사</option>
+					
+						<option value="04" >조산사</option>
+					
+						<option value="05" >간호사</option>
+					
+						<option value="06" >약사</option>
+					
+						<option value="07" >영양사</option>
+					
+						<option value="08" >임상병리사</option>
+					
+						<option value="09" >방사선사</option>
+					
+						<option value="10" >치과기공사</option>
+					
+						<option value="11" >물리치료사</option>
+					
+						<option value="12" >치과위생사</option>
+					
+						<option value="13" >작업치료사</option>
+					
+						<option value="14" >보건의료정보관리사</option>
+					
+						<option value="15" >안경사</option>
+					
+						<option value="16" >보조공학사</option>
+					
+						<option value="17" >1급 응급구조사</option>
+					
+						<option value="18" >2급 응급구조사</option>
+					
+						<option value="21" >위생사</option>
+					
+						<option value="24" >한약사</option>
+					
+						<option value="25" >한약조제자격</option>
+					
+						<option value="26" >간호조무사</option>
+					
+						<option value="27" selected>의지·보조기기사</option>
+					
+						<option value="31" >보건교육사 1급</option>
+					
+						<option value="32" >보건교육사 2급</option>
+					
+						<option value="33" >보건교육사 3급</option>
+					
+						<option value="35" >요양보호사</option>
+					
+						<option value="37" >1급 언어재활사</option>
+					
+						<option value="38" >2급 언어재활사</option>
+					
+						<option value="41" >1급 장애인재활상담사</option>
+					
+						<option value="42" >2급 장애인재활상담사</option>
+					
+						<option value="43" >3급 장애인재활상담사</option>
+					
+						<option value="57" >의지·보조기기사(실기)</option>
+					
+						<option value="73" >1급 언어재활사 특례</option>
+					
+						<option value="74" >2급 언어재활사 특례</option>
+					
+						<option value="75" >1급 장애인재활상담사 특례</option>
+					
+						<option value="76" >2급 장애인재활상담사 특례</option>
+					
+						<option value="77" >3급 장애인재활상담사 특례</option>
+					
+						<option value="78" >보조공학사 특례</option>
+					
+						<option value="91" >의사예비시험(1차시험-필기)</option>
+					
+						<option value="92" >의사예비시험(2차시험-실기)</option>
+					
+						<option value="93" >치과의사예비시험(1차시험-필기)</option>
+					
+						<option value="94" >치과의사예비시험(2차시험-실기)</option>
+					
+						<option value="97" >약사예비시험</option>
+					
+				</select>
+			</span>
+			<button type="submit" class="btn-confirm">확인</button>
+		</div>
+	</form>
+</div>
+<!-- // 검색 -->
+<!-- 차트 -->
+<div id="chart"></div>
+<script src="../../js/highcharts.js"></script>
+<script>
+	// highchart-border-radius
+	$(function(){
+		'use strict';
+		(function(factory) {
+			if(typeof module === 'object' && module.exports) {
+				module.exports = factory;
+			} else {
+				factory(Highcharts);
+			}
+		}(function(Highcharts) {
+			(function(H) {
+				H.wrap(H.seriesTypes.column.prototype, 'translate', function(proceed) {
+					const options = this.options;
+					const topMargin = options.topMargin || 0;
+					const bottomMargin = options.bottomMargin || 0;
+
+					proceed.call(this);
+
+					H.each(this.points, function(point) {
+						if(options.borderRadiusTopLeft || options.borderRadiusTopRight || options.borderRadiusBottomRight || options.borderRadiusBottomLeft) {
+							const w = point.shapeArgs.width;
+							const h = point.shapeArgs.height;
+							const x = point.shapeArgs.x;
+							const y = point.shapeArgs.y;
+
+							var radiusTopLeft = H.relativeLength(options.borderRadiusTopLeft || 0, w);
+							var radiusTopRight = H.relativeLength(options.borderRadiusTopRight || 0, w);
+							var radiusBottomRight = H.relativeLength(options.borderRadiusBottomRight || 0, w);
+							var radiusBottomLeft = H.relativeLength(options.borderRadiusBottomLeft || 0, w);
+
+							const maxR = Math.min(w, h) / 2
+
+							radiusTopLeft = radiusTopLeft > maxR ? maxR : radiusTopLeft;
+							radiusTopRight = radiusTopRight > maxR ? maxR : radiusTopRight;
+							radiusBottomRight = radiusBottomRight > maxR ? maxR : radiusBottomRight;
+							radiusBottomLeft = radiusBottomLeft > maxR ? maxR : radiusBottomLeft;
+
+							point.dlBox = point.shapeArgs;
+
+							point.shapeType = 'path';
+							point.shapeArgs = {
+								d: [
+									'M', x + radiusTopLeft, y + topMargin,
+									'L', x + w - radiusTopRight, y + topMargin,
+									'C', x + w - radiusTopRight / 2, y, x + w, y + radiusTopRight / 2, x + w, y + radiusTopRight,
+									'L', x + w, y + h - radiusBottomRight,
+									'C', x + w, y + h - radiusBottomRight / 2, x + w - radiusBottomRight / 2, y + h, x + w - radiusBottomRight, y + h + bottomMargin,
+									'L', x + radiusBottomLeft, y + h + bottomMargin,
+									'C', x + radiusBottomLeft / 2, y + h, x, y + h - radiusBottomLeft / 2, x, y + h - radiusBottomLeft,
+									'L', x, y + radiusTopLeft,
+									'C', x, y + radiusTopLeft / 2, x + radiusTopLeft / 2, y, x + radiusTopLeft, y,
+									'Z'
+								]
+							};
+						}
+
+					});
+				});
+			}(Highcharts));
+		}));
+	});
+	
+	Highcharts.setOptions({
+		lang: {
+			thousandsSep: ','
+		}
+	});
+
+	Highcharts.chart('chart', {
+		chart: {
+			type: 'column',
+			width: 893,
+			height: 330,
+		},
+		//colors: ['#93d3c8', '#96c8f8', '#f4af9f'],		
+		colors: ['#93d3c8', '#f4af9f'],
+		legend: {
+			align: 'right',
+			verticalAlign: 'top',
+			x: 0,
+			y: -15,
+			floating: true,
+			itemDistance: 15,
+			itemStyle: {
+				color: '#666',
+				fontWeight: 'light',
+				fontSize: '14px'
+			},
+			symbolRadius: 0,
+		},
+		credits: {
+			enabled: false
+		},
+		xAxis: {
+			categories: [
+							"2016",
+						
+							"2017",
+						
+							"2018",
+						
+							"2019",
+						
+							"2020",
+						
+							"2021",
+						
+							"2022",
+						
+							"2023",
+						
+							"2024",
+						
+							"2025",
+						],
+			crosshair: true,
+			labels: {
+				align: 'center',              
+				style: {
+					fontSize: '14px',
+					whiteSpace: 'nowrap',
+					paddingLeft: '5px',
+					paddingRight: '5px',
+					paddingTop: '5px',
+					paddingBottom: '5px',
+				}
+			}
+		},
+		yAxis: {
+			gridLineDashStyle: 'ShortDash',
+			tickInterval: 1000,
+			labels: {
+				format: '{value:,.0f}',
+				style: {
+					color: '#666',
+					fontSize: '14px'
+				}
+			}
+		},
+		/*
+		tooltip: {
+			headerFormat: '<span style="font-size:10px">{point.key}</span><table>',
+			pointFormat: '<tr><td style="color:{series.color};padding:0">{series.name}: </td>' +
+				'<td style="padding:0"><b>{point.y:.1f} 명</b></td></tr>',
+			footerFormat: '</table>',
+			shared: true,
+			useHTML: true
+		},
+		*/
+		plotOptions: {
+			column: {
+				pointWidth:13,
+				pointPadding: 0.2,
+				borderWidth: 0,
+				borderRadiusTopLeft: 10,
+				borderRadiusTopRight: 10
+				// borderRadius: 6
+			}
+		},
+		series: [/* {
+			name: '접수인원',
+			data: [
+						113,
+					
+						113,
+					
+						129,
+					
+						127,
+					
+						149,
+					
+						145,
+					
+						165,
+					
+						123,
+					
+						134,
+					
+						111,
+					]
+		},  */{
+			name: '응시인원',
+			data: [
+						107,
+					
+						108,
+					
+						125,
+					
+						125,
+					
+						141,
+					
+						141,
+					
+						160,
+					
+						115,
+					
+						123,
+					
+						105,
+					]
+		}, {
+			name: '합격인원',
+			data: [
+						69,
+					
+						55,
+					
+						64,
+					
+						55,
+					
+						83,
+					
+						66,
+					
+						83,
+					
+						90,
+					
+						85,
+					
+						70,
+					]
+		}]
+	});
+</script>
+<!-- // 차트 -->
+<!-- 테이블 -->
+<div class="table-box">
+	<table class="data-table m-scroll">
+		<caption>직종별 횟수, 시험시행일, 합격자발표일, 응시인원, 합격인원, 합격률(%) 정보제공</caption>
+		<colgroup>
+			<col>
+			<col style="width:85px">
+			<col style="width:130px">
+			<col style="width:130px">
+			<col style="width:94px">
+			<!-- <col style="width:94px"> -->
+			<col style="width:94px">
+			<col style="width:94px">
+		</colgroup>
+		<thead>
+			<tr>
+				<th>직종</th>
+				<th>차수</th>
+				<th>시험시행일</th>
+				<th>합격자발표일</th>
+				<!-- <th>접수인원</th> -->
+				<th>응시인원</th>
+				<th>합격인원</th>
+				<th>합격률(%)</th>
+			</tr>
+		</thead>
+		<tbody>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>26        </td>
+					<td>2025.11.29</td>
+					<td>2025.12.16</td>
+					
+					<td>105</td>
+					<td>70</td>
+					<td>66.7</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>25        </td>
+					<td>2024.11.23</td>
+					<td>2024.12.11</td>
+					
+					<td>123</td>
+					<td>85</td>
+					<td>69.1</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>24        </td>
+					<td>2023.11.25</td>
+					<td>2023.12.13</td>
+					
+					<td>115</td>
+					<td>90</td>
+					<td>78.3</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>23        </td>
+					<td>2022.11.26</td>
+					<td>2023.02.21</td>
+					
+					<td>160</td>
+					<td>83</td>
+					<td>51.9</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>22        </td>
+					<td>2021.11.27</td>
+					<td>2022.02.15</td>
+					
+					<td>141</td>
+					<td>66</td>
+					<td>46.8</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>21        </td>
+					<td>2020.11.28</td>
+					<td>2021.02.17</td>
+					
+					<td>141</td>
+					<td>83</td>
+					<td>58.9</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>20        </td>
+					<td>2019.11.30</td>
+					<td>2020.02.11</td>
+					
+					<td>125</td>
+					<td>55</td>
+					<td>44</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>19        </td>
+					<td>2018.12.01</td>
+					<td>2019.02.19</td>
+					
+					<td>125</td>
+					<td>64</td>
+					<td>51.2</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>18        </td>
+					<td>2017.12.02</td>
+					<td>2018.02.14</td>
+					
+					<td>108</td>
+					<td>55</td>
+					<td>50.9</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>17        </td>
+					<td>2016.12.18</td>
+					<td>2017.02.21</td>
+					
+					<td>107</td>
+					<td>69</td>
+					<td>64.5</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>16        </td>
+					<td>2015.12.13</td>
+					<td>2016.02.22</td>
+					
+					<td>113</td>
+					<td>60</td>
+					<td>53.1</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>15        </td>
+					<td>2014.12.20</td>
+					<td>2015.02.23</td>
+					
+					<td>84</td>
+					<td>63</td>
+					<td>75</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>14        </td>
+					<td>2013.12.21</td>
+					<td>2014.02.21</td>
+					
+					<td>108</td>
+					<td>61</td>
+					<td>56.5</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>13        </td>
+					<td>2013.02.03</td>
+					<td>2013.03.15</td>
+					
+					<td>128</td>
+					<td>69</td>
+					<td>53.9</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>12        </td>
+					<td>2012.02.05</td>
+					<td>2012.03.08</td>
+					
+					<td>126</td>
+					<td>42</td>
+					<td>33.3</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>11        </td>
+					<td>2011.01.28</td>
+					<td>2011.03.16</td>
+					
+					<td>157</td>
+					<td>84</td>
+					<td>53.5</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>10        </td>
+					<td>2010.02.07</td>
+					<td>2010.03.17</td>
+					
+					<td>156</td>
+					<td>66</td>
+					<td>42.3</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>9         </td>
+					<td>2009.02.15</td>
+					<td>2009.03.25</td>
+					
+					<td>172</td>
+					<td>83</td>
+					<td>48.3</td>
+				</tr>
+			
+				
+				<tr>
+					<td>의지·보조기기사</td>
+					<td>8         </td>
+					<td>2008.02.17</td>
+					<td>2008.03.04</td>
+					
+					<td>117</td>
+					<td>40</td>
+					<td>34.2</td>
+				</tr>
+			
+		</tbody>
+	</table>
+</div>
+<!-- // 테이블 -->
+							
+							
+							
+					</div>
+				</article>
+							
+			</div>
+
+		</main>
+		<!-- // container -->
+
+		
+
+<footer id="footer">
+	<div class="ft-tp">
+		<div class="inner-ctr">
+			<ul>
+				<li><a href="/cnt/c_7023/view.do?seq=108" class="font-color-blue3">개인정보처리방침</a></li>
+				<!-- <li><a href="#n">정보보호 생활가이드</a></li> -->
+				<li><a href="/PrivateInfo/brd/m_102/list.do?seq=102">개인정보 목적외 이용·제공 안내</a></li>
+				<li class="dn"><a href="/employee/list.do?seq=79">전화번호 안내</a></li>
+				<li class="dn"><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+				<li class="dn"><a href="/cnt/c_7003/view.do?seq=104">사이트맵</a></li>
+				<li class="dn"><a href="/cnt/c_3054/view.do?seq=64">찾아오시는 길</a></li>
+				<li class="dn"><a href="/EngHome/index.do" target="_blank" title="새창으로 열림">ENGLISH</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="ft-bm">
+		<div class="l">
+			<address>
+				<div>[본관] 05103 서울특별시 광진구 자양로 45 사업자등록번호 106-82-05880 <span>대표번호 1544-4244</span></div>
+				<div>[별관] 05043 서울특별시 광진구 자양로 126 성지하이츠 2층(원서접수, 면허신청)</div>
+			</address>
+			<small>Copyright &copy; 2007 Korea Health Personnel Licensing Examination Institute. All Rights Reserved</small>
+		</div>
+		<div class="r">
+			<img src="/images/common/img_footer_logo.png" alt="가족친화 우수기관 인증마크">
+		</div>
+	</div>
+</footer>
+		
+		<!-- quickmenu 위치 -->
+		<div class="menu-overlay"></div>
+		<div class="ko menu-container">
+			<div class="quick-menu">
+				<div class="list-container">
+					<div class="menu-list-header">
+						<div>&#8226;</div>
+						<span>Quick Menu</span>
+						<div>&#8226;</div>
+					</div>
+					<ul class="menu-list">
+						<li>
+							<a href="/cnt/c_1003/view.do?seq=15">
+								<div class="img">
+									<img src="/images/quickmenu/icon_acc.png" alt="응시원서 접수" class="img_acc" />
+								</div>
+								<p>응시원서 접수</p>
+							</a>
+						</li>
+						<li>
+							<a href="/mypage/appResult/list.do">
+								<div class="img">
+									<img src="/images/quickmenu/icon_loc.png" alt="시험일자/장소변경" class="img_loc" />
+								</div>
+								<p>시험일자/장소변경</p>
+							</a>
+						</li>
+						<li>
+							<a href="/mypage/examResult/list.do">
+								<div class="img">
+									<img src="/images/quickmenu/icon_res.png" alt="시험결과" class="img_res" />
+								</div>
+								<p>시험결과</p>
+							</a>
+						</li>
+						<li>
+							<a href="/cnt/c_3024/view.do?seq=43">
+								<div class="img">
+									<img src="/images/quickmenu/icon_cer.png" alt="증명서 발급 신청" class="img_cer" />
+								</div>
+								<p>증명서 발급 신청</p>
+							</a>
+						</li>
+						<li>
+							<a href="/license/licenseIssueApp.do?seq=29">
+								<div class="img">
+									<img src="/images/quickmenu/icon_chec.png" alt="자격증 신청 (조회)" class="img_chec" />
+								</div>
+								<div class="flex">
+									<p>자격증 신청</p>
+									<span class="normal">(조회)</span>
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<div class="toggle mb-2r">
+					<div class="menu-btn">
+						<p>Quick Menu</p>
+					</div>
+					<div class="quick-btn">
+						<img src="/images/quickmenu/icon_plus.png" alt="퀵메뉴 버튼" class="icon_plus" />
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- quickmenu 위치 END-->
+	</div>
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174913756-1"></script>
+	<script>
+								window.dataLayer = window.dataLayer || [];
+								function gtag(){dataLayer.push(arguments);}
+								gtag('js', new Date());
+
+								gtag('config', 'UA-174913756-1');
+	</script>
+<div class="wrap-loading display-none">
+    <div><img src="/images/sub/loading_img4.svg" alt="화면 로딩 이미지" /></div>
+</div>
+</body>
+</html>

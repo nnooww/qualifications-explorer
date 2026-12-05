@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-12-06T01:06:59+09:00",
+  "qualification_id": "P:2008-0107",
+  "issuer": "사단법인 한국해킹보안협회",
+  "registration_number": "2008-0107",
+  "accreditation": "등록 민간자격 (2급 포함)",
+  "issuer_schedule": {
+    "url": "https://nahs.or.kr/license/license_schedule.php",
+    "raw_path": "raw/nahs_hacking_2026_schedule_20261206_agent.html",
+    "sha256": "0c21cdaae221a622bbd2b49c679c6cd63e687c00d4c3a29e252522558cd2ba9e",
+    "bytes": 24921,
+    "http_status": 200,
+    "encoding": "euc-kr"
+  },
+  "issuer_profile": {
+    "url": "https://nahs.or.kr/license/index.php",
+    "raw_path": "raw/nahs_hacking_profile_20261206_agent.html",
+    "sha256": "cf3b6f8213530486f564534a80f8c07be7f36a7e99a23359dec30572c53b146b",
+    "bytes": 17121,
+    "http_status": 200,
+    "encoding": "euc-kr"
+  },
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=193",
+    "raw_path": "raw/nahs_hacking_pqi_20261206_agent.html",
+    "sha256": "26f1c6880e511da25e9973709ad4b25a80253f5d98d24781b422c92c43a41ffe",
+    "bytes": 95461,
+    "http_status": 200,
+    "encoding": "utf-8"
+  },
+  "pqi_acquisition_evidence": {
+    "prior_single_grade_annual_max": {
+      "year": 2017,
+      "grade": "3급",
+      "acquisitions": 232
+    },
+    "lifetime_unique_over_1000_proven": false,
+    "note": "The official annual single-grade maximum of 232 does not establish the number of distinct lifetime acquirers."
+  },
+  "fourth_round": {
+    "round": 4,
+    "grade": "2급",
+    "phases": [
+      "필기",
+      "실기"
+    ],
+    "registration_start": "2026-12-02",
+    "registration_end": "2026-12-09",
+    "exam_date": "2026-12-12",
+    "result_date": "2026-12-18",
+    "official_cells": [
+      "12.02(수) ~ 12.09(수)",
+      "12.12(토)",
+      "12.18(금)"
+    ],
+    "ongoing_grades_excluded": [
+      "3급",
+      "주니어"
+    ]
+  },
+  "future_events_to_add": 1,
+  "method_limit": "Issuer annual table gives one combined exam date for the written and practical components; do not invent separate stage times. Grades 3 and junior are on-demand online exams and do not inherit the grade-2 date.",
+  "shared_db_modified": false
+}

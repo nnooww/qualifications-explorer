@@ -1,0 +1,57 @@
+{
+  "checked_at_kst": "2026-12-06T01:17:34+09:00",
+  "qualification_id": "P:2024-002660",
+  "qualification_name": "AI활용능력/AI상식",
+  "grade": "단일등급",
+  "issuer": "사단법인 한국정보통신진흥협회",
+  "registration_number": "2024-002660",
+  "accreditation": "등록 민간자격",
+  "issuer_registration_url": "https://www.ihd.or.kr/introducesubject11.do",
+  "issuer_schedule": {
+    "url": "https://www.ihd.or.kr/guidecert11.do",
+    "raw_path": "raw/kait_2026_dec19_ai.html",
+    "sha256": "31c0942a0b1b65683a50a429ff32a15b2df347bbf24ce6558f4049f993693063",
+    "bytes": 28430,
+    "capture_note": "Issuer HTML was archived for the earlier 2026 December audit. The AI상식 2612회 table row was rechecked on the live issuer page on 2026-12-06."
+  },
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115533",
+    "raw_path": "raw/pqi_kait_2026_dec19_ai_common.html",
+    "sha256": "eb744196d9e8ed7c27043efd118e72d997750eb74641d9abc66dd7114062d237",
+    "bytes": 53499
+  },
+  "issuer_2027_notice": {
+    "url": "https://www.ihd.or.kr/noticeview.do?board_no=6144",
+    "raw_path": "raw/kait_2027_official_schedule_20261206_agent.pdf",
+    "sha256": "6e8d740f24dc67d8eab056319fe21fe66bc48db3caf942030f2dfed8f6114a85",
+    "bytes": 71614,
+    "note": "The current two-page PDF adds a 2027 note that AI상식, 프로그래밍 and 서비스기획 run on request from institutions or groups. The PDF has no fixed 2027 AI상식 dates."
+  },
+  "official_2026_round": {
+    "round": "2612회",
+    "registration_start": "2026-11-09",
+    "registration_end": "2026-11-18",
+    "exam_date": "2026-12-19",
+    "result_date": "2027-01-08",
+    "official_cells": ["2612회", "11.09.(월) ~ 11.18.(수)", "12.19.(토)", "'27.01.08.(금)"]
+  },
+  "pqi_acquisition_evidence": {
+    "reported_acquisitions_by_year": {"2024": 222, "2025": 382},
+    "known_2024_2025_sum": 604,
+    "lifetime_unique_over_1000_proven": false,
+    "note": "PQI annual acquisition figures do not establish a lifetime distinct-acquirer count above 1,000; the 2026 total is not shown."
+  },
+  "prior_audit": {
+    "path": "audit_kait_2026_dec19.json",
+    "prior_decision": "defer_cumulative_1000_not_proven",
+    "current_decision": "import_one_confirmed_future_round_for_priority_IT_demo",
+    "rationale": "Parent approved adding an already listed priority IT qualification without implying its lifetime acquisition threshold is proven."
+  },
+  "future_events_to_add": 1,
+  "excluded": [
+    "2027 AI상식 on-demand sessions without fixed dates",
+    "2026 and 2027 프롬프트엔지니어, 프로그래밍 and 서비스기획 under separate registration numbers",
+    "DIAT 정보통신AI상식, which is a distinct nationally accredited qualification"
+  ],
+  "shared_db_modified": false
+}

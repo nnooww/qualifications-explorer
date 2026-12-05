@@ -1,0 +1,783 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<!--[if IE 9 ]><html lang="ko" class="ie9"><![endif]-->
+<!--[if (gt IE 9)]><!--><html lang="ko"><!--<![endif]-->
+<head>
+	
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+
+<link href="/images/favicon.ico" type="image/x-icon" rel="shortcut icon">
+<link rel="stylesheet" href="/css/common.css?css_ver=202612060107">
+<link rel="stylesheet" href="/css/sub.css?css_ver=202612060107">
+<link rel="stylesheet" href="/css/main.css?css_ver=202612060107">
+<link rel="stylesheet" href="/css/jquery/jquery-ui.min.css?css_ver=202612060107">
+<link rel="stylesheet" href="/css/sub2.css?css_ver=202612060107">
+<script src="/js/jquery-1.12.4.min.js?version=202612060107"></script>
+<script src="/js/jquery-ui.min.js?version=202612060107"></script>
+<!--[if IE 9 ]>
+<script src="/js/placeholder.min.js"></script>
+<script src="/js/matchMedia.js"></script>
+<script src="/js/matchMedia.addListener.js"></script>
+<![endif]-->
+<script src="/js/slick.js?version=202612060107"></script>
+<script src="/js/ui.js?version=202612060107"></script>
+<script src="/js/wwwcommon.js?version=202612060107"></script>
+<script src="/js/main.js?version=202612060107"></script>
+<script src="/js/sessionTimer.js?version=202612060107"></script>
+<script src="/js/quickmenu.js?version=202612060107"></script>
+	<title>
+		한국보건의료인국가시험원
+		
+		
+		
+		고객소통 &gt;
+		
+		국시원 뉴스
+		
+		
+	</title>
+
+</head>
+
+<body>
+	<div id="wrap">
+		
+<div id="accessibility">
+	<a href="#content">본문 바로가기</a>
+	<a href="#gnb">주메뉴 바로가기</a>
+</div>
+		
+
+
+
+
+
+
+
+
+
+
+
+<!-- //popup -->
+<div class="layer-popup-box modal-popup" data-popup="sessionExtendPromptPopup" style="z-index: 1000;">
+    <div class="popup-content">
+        <div class="popup_title">
+            <h1 class="popup_name">시스템 이용안내</h1>
+        </div>
+        <div class="popup_inner">
+            <div>
+                <h2>로그인 후 20분 동안 서비스 이용이 없는 경우 자동으로 로그아웃 됩니다.</h2>
+                <br>
+                <h2>자동 로그아웃까지 남은 시간 : <span id="popup-timer-text" style="color: red;"></span></h2>
+            </div>
+            <div class="popup_btn">
+                <button type="button" class="btn btn-blue-bg" onclick="SessionTimer.keepSessionAlive();LayerPopupClose('sessionExtendPromptPopup')">로그인 시간 연장</button>
+                <button type="button" class="btn btn-gray-bg" onclick="LayerPopupClose('sessionExtendPromptPopup');">취소</button>
+            </div>
+        </div>
+        <button type="button" class="btn_popup_close popup_close" onclick="LayerPopupClose('sessionExtendPromptPopup');"></button>
+    </div>
+</div>
+
+
+
+
+
+
+	<script type="text/javascript">
+		var ssl = String(window.location);
+		if(ssl.toLowerCase().indexOf("https") == -1){
+			ssl = ssl.replace("http","https");
+			window.location.href = ssl;
+		}
+	</script>
+
+
+
+	<header id="header">
+		<div class="hd-tp">
+			<h1><a href="/index.do"><img src="/images/common/logo.png" alt="한국보건의료인국가시험원"></a></h1>
+			<div class="util-link">
+			
+				<div class="hd-util">
+						
+							
+							
+								<a href="/login.do">로그인</a>
+							
+						
+
+					<a href="/cnt/c_7003/view.do?seq=104">사이트맵</a>
+						<a href="/grp/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">단체기관 담당자</a>
+					
+						<a href="/uni/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">대학담당자</a>
+					
+					
+					
+						<a href="/hos/index.do" target="_blank" rel="noopener noreferrer" title="새창으로 열림">병원담당자</a>
+					
+					
+					<a href="http://757.co.kr/kuksiwon" target="_blank" rel="noopener noreferrer" title="새창으로 열림">원격바로가기</a>
+				</div>
+				<div class="hd-link">
+				
+					<a href="/EngHome/index.do" class="btn-hd-eng">English</a>
+					<a href="#n" class="btn-hd-menu"><span class="blind">전체메뉴</span></a>
+				</div>
+			</div>
+		</div>
+		<div class="gnb-box">
+			<div class="inner-ctr">
+			<div class="m-navi-top">
+				<div class="tp">
+				
+							
+							
+								<a href="/login.do" class="login-link">로그인하세요</a>
+							
+						
+
+					<a href="#n" role="button"><span class="blind">닫기</span></a>
+				</div>
+				<div class="mb">
+					<ul>
+						<li><a href="/index.do">Home</a></li>
+						<li>
+						
+							
+							
+								<a href="/login.do">Login</a>
+							
+						
+						</li>
+						<li><a href="/EngHome/index.do">English</a></li>
+					</ul>
+				</div>
+			</div>
+				<nav id="gnb">
+					<ul>
+					
+						<li>
+							<a href="javascript:;" class="1"><span>시험정보</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>시험정보</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_1/view.do?seq=7" >직종별 시험정보</a>
+									</li>
+								
+									<li>
+										<a href="/exam/brd/m_8/list.do?seq=8" >서식모음</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/examResult/list.do?seq=9" >합격자조회</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_2033/view.do?seq=10" >컴퓨터시험</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3008/view.do?seq=13" >출제자료</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="2"><span>응시원서접수</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>응시원서접수</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3010/view.do?seq=14" >응시원서 접수방법</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_1003/view.do?seq=15" >응시원서 접수</a>
+									</li>
+								
+									<li>
+										<a href="/app/payment/list.do?seq=17" >응시수수료 결제</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3016/view.do?seq=16" >응시수수료 감면</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/appResult/list.do?seq=18" >응시원서 접수결과</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3018/view.do?seq=19" >응시취소신청</a>
+									</li>
+								
+									<li>
+										<a href="/mypage/appResult/examSelectSite.do?seq=20" >시험장소 선택</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3019/view.do?seq=21" >보건의료인국가시험 편의제공 대상자 지정 신청</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3020/view.do?seq=22" >응시지역(시험장) 변경</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3021/view.do?seq=42" >응시자격 자가진단</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="3"><span>면허·자격·증명서</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>면허·자격·증명서</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3022/view.do?seq=26" >면허·자격 발급신청 안내</a>
+									</li>
+								
+									<li>
+										<a href="/license/licenseIssueApp.do?seq=29" >면허·자격 신청 및 조회</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3024/view.do?seq=43" >증명서 발급신청</a>
+									</li>
+								
+									<li>
+										<a href="/license/omrCardReadingApp.do?seq=47" >답안카드 열람 방문신청</a>
+									</li>
+								
+									<li>
+										<a href="/license/certificateOpenGrade.do?seq=48" >성적열람</a>
+									</li>
+								
+									<li>
+										<a href="/license/issuanceOfConfirmation.do?seq=49" >응시확인서 발급</a>
+									</li>
+								
+									<li>
+										<a href="/license/forgeryChkList.do?seq=50" >원본확인</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="4"><span>고객소통</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>고객소통</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/notice/brd/m_51/list.do?seq=51" >공지사항</a>
+									</li>
+								
+									<li>
+										<a href="/faq/brd/m_52/list.do?seq=52" >자주하는 질문</a>
+									</li>
+								
+									<li>
+										<a href="/question/kswbrd/list.do?id=QANDA&seq=53" >질문하기</a>
+									</li>
+								
+									<li>
+										<a href="/participation/kswbrd/write.do?id=PRADA&seq=110" >칭찬하기</a>
+									</li>
+								
+									<li>
+										<a href="/customer/minwon1.do?seq=111" >참여하기</a>
+									</li>
+								
+									<li>
+										<a href="/customer/minwon.do?seq=56" >신고하기</a>
+									</li>
+								
+									<li>
+										<a href="/app/announce/list.do?seq=57" >이의신청</a>
+									</li>
+								
+									<li>
+										<a href="/opendata/kswbrd/list.do?id=PUBLIC_DATA&seq=117" >공공데이터 의견수렴</a>
+									</li>
+								
+									<li>
+										<a href="/news/brd/m_54/list.do?seq=54" >국시원 뉴스</a>
+									</li>
+								
+									<li>
+										<a href="/news/brd/m_88/list.do?seq=55" >국시원 간행물</a>
+									</li>
+								
+									<li>
+										<a href="https://rnd.kuksiwon.or.kr/mypage/index.do?seq=106"  target="_blank" rel="noopener noreferrer" title="새창열림">연구정보센터</a>
+									</li>
+								
+									<li>
+										<a href="https://www.jeehp.org/"  target="_blank" rel="noopener noreferrer" title="새창열림">기관학술지 Jeehp</a>
+									</li>
+								
+									<li>
+										<a href="/LostAndFound/brd/m_109/list.do?seq=109" >유실물관리센터</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="5"><span>국시원 소개</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>국시원 소개</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/cnt/c_3031/view.do?seq=38" >인사말</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3032/view.do?seq=39" >원장소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3034/view.do?seq=58" >사무총장소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3036/view.do?seq=59" >기관현황</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3041/view.do?seq=60" >경영공시</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3042/view.do?seq=61" >윤리경영</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3050/view.do?seq=62" >고객만족경영</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3053/view.do?seq=63" >조직소개</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3054/view.do?seq=64" >찾아오시는 길</a>
+									</li>
+								
+									<li>
+										<a href="/cnt/c_3057/view.do?seq=65" >정보공개(공공데이터)</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						
+						<li class="m-ctn">
+							<a href="/PrivateInfo/brd/m_102/list.do">이용안내</a>
+							<div>
+								<div class="navi-dep2-tit"><strong>이용안내</strong></div>
+								<ul>
+									<li><a href="/PrivateInfo/brd/m_102/list.do">개인정보 목적외 이용·제공 안내</a></li>
+									<li><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+									<li><a href="/cnt/c_7003/view.do?seq=104&seq=104">사이트맵</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</header>
+
+
+
+		
+		<!-- container -->
+		<main id="container">
+
+			<!-- subTop -->
+			<div class="sub-top">
+				<div class="inner-ctr">
+					<!-- location -->
+					<div class="location">
+
+						<span class="home">홈</span>
+						
+						
+						
+						
+						<span>고객소통</span>
+						
+						
+							
+						
+						
+						
+						<strong>국시원 뉴스</strong>
+						
+						
+						
+							
+					</div>
+					<!-- // print -->
+				</div>
+			</div>
+			<!-- // subTop -->
+			<div class="inner-ctr">
+
+				<!-- lnb -->
+
+				<aside id="aside">
+					
+					<h2><span>고객소통</span></h2>
+					<ul>
+						
+						<li>
+							<a href="/notice/brd/m_51/list.do?seq=51"  >
+								공지사항
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/faq/brd/m_52/list.do?seq=52"  >
+								자주하는 질문
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/question/kswbrd/list.do?id=QANDA&seq=53"  >
+								질문하기
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/participation/kswbrd/write.do?id=PRADA&seq=110"  >
+								칭찬하기
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/customer/minwon1.do?seq=111"  >
+								참여하기
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/customer/minwon.do?seq=56"  >
+								신고하기
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/app/announce/list.do?seq=57"  >
+								이의신청
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/opendata/kswbrd/list.do?id=PUBLIC_DATA&seq=117"  >
+								공공데이터 의견수렴
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/news/brd/m_54/list.do?seq=54"   class="on">
+								국시원 뉴스
+							</a>
+							
+							
+							
+						</li>
+							
+						<li>
+							<a href="/news/brd/m_88/list.do?seq=55"  >
+								국시원 간행물
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="https://rnd.kuksiwon.or.kr/mypage/index.do?seq=106"  target="_blank" title="새창으로열림" >
+								연구정보센터
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="https://www.jeehp.org/"  target="_blank" title="새창으로열림" >
+								기관학술지 Jeehp
+							</a>
+							
+						</li>
+							
+						<li>
+							<a href="/LostAndFound/brd/m_109/list.do?seq=109"  >
+								유실물관리센터
+							</a>
+							
+						</li>
+							
+					</ul>
+				</aside>
+				<!-- // lnb -->
+				<article id="content">
+					<div class="tit-share">
+						<h3>국시원 뉴스</h3>
+					</div>
+					<div class="ctn">
+							
+							
+
+
+
+
+
+
+
+
+
+<form name="mainform" action="" method="post" onsubmit="return false;">
+<input type="hidden" name="seq" value="464"/>			
+						<!-- 리스트 뷰 -->
+						<div class="board-view">
+							<div class="tp">
+								<h4>
+									<span class="board-cate"></span>
+									[보도자료] 2021년도 제22회 의지·보조기 기사 국가시험 합격자 발표
+								</h4>
+								<ul>
+									<li>
+										<strong>등록일 :</strong>
+										 2022-02-24
+									</li>
+									<li>
+										<strong>작성자 :</strong>
+										김가람
+									</li>
+									<li>
+										<strong>조회수 :</strong>
+										1801
+									</li>
+								</ul>
+							</div>
+							<div class="md">
+								
+				            		
+				            			<div style="text-align: center; " align="center"><span style="font-size: 14pt;"><b>2021년도 제22회 의지·보조기 기사 국가시험 합격자 발표</b></span></div><div><br/></div><div><span style="font-size: 11pt;">□ 한국보건의료인국가시험원(원장 이윤성, 이하 ‘국시원’)은 2021년 11월 27일(토) 시행한 의지·보조기 기사 국가시험 필기시험과 2022년 2월 5일(토) 시행한 의지·보조기 기사 국가시험 실기시험을 종합하여 2021년도 제22회 의지·보조기 기사 국가시험의 최종 합격자를 2월 15일(화)에 발표했다.</span></div><div><br/></div><div><span style="font-size: 11pt;">□ 제22회 의지·보조기 기사 국가시험은 전체 141명의 응시자 중 66명이 합격하여 46.8%의 합격률을 보였다. 필기시험의 경우 141명의 응시자 중 71명이 합격하여 50.4%의 합격률을 보였고, 실기시험은 필기시험 합격자 71명 중 69명이 응시하여 66명이 최종합격하였다.</span></div><div><br/></div><div><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAncAAADhCAYAAACqapMVAAAgAElEQVR4nO3dPYvr2Jo3/L8eztfogQGpAlPs5DnJI91wogmkSqo7MHRwY+gBKZShqaQxDAdMJ0WDdGcSTIOZoMHB7kq2FEw0MHLUT9IYB6UFB2Z/EN2B/KJ3ybZcVZb/PzDsXZaWJOvy0qWltZalJEkSEBEREdEg/D/vvQNERERE1B8md0REREQDwuSOiIiIaECY3BERERENCJM7IiIiogFhckdEREQ0IEzuqJEQAuK9d4JowPgdI6K+Mbn7oEJLgiTtXhrco2p/AdfSIEkSNE2DVbOycLXMNqpfiqJAOXr7fRMIQxeWpjUeT2MJrgVNkiBpGjTLvdDFVMC10u2cup9dz931eovjO38bfcXLpb9j/eznGfWFFe7LCN0eYl8rfz67TQjXgqadf6yd9jO0Ws9bdt/OItz0HOZeFs4vuvm8nneNoQ8voQ8pMJEASMygZoHYSVSkyxxeZhLkFlHTv9cW0roXiVlRbrdVzcK+Ve1nnDhq5u8t+1l3PPu/17z2i+8/sxOOZ1dEYCZqdp+hJqYTJHGH/awvNE6CIEiCTCHnn7us3XlMX6oTt69St6tBkARBnJxewracXo/v1G3sPpfyOdwWcHa8tDvjO7bTcT93dYpqOrlYOxRz7DmJkzhOX6eX0baJwnej6Vgr68Tq+uXc/Wytnz+Q5mM9fAfOqBboA2LL3bWSbURJgmT/ihEHj0BYfsSjjpTTtiFesU4LwNEl6B4Cc7t9J87sZ4Ik8aCnBwE7iuGo5f2saiVQpqvK45HtqFB+giQJkG7exKNe2LdTjgcAQguK4WO1UuHE6WcemCv4UwNKxS186XOvvEOXICkKDMOAoWRbQmrKqN85WLUtCjq85PA539/JDYfY0spkGDCMmpamuuMrtfKccnyX2IYOL3agov4cbgs4LV66aPiOtbX6lXa3ZT91L42BlT+FodS3DBU/r/r9UNJWR0UptTQdd17zsdvpu1F1rKU6MX3t6iGzVBHU72fb98Dwjzi8E4kwRFhRn+eW2bXc7l6aBTesXuPk6wBdJSZ3V6f60YUkKZkLbx9N+gDiDVZn7OfrOv1XUzIByHgYq+W/ViRssVNernbr7hw+ANV5QrlKP4WAO09rdDOIYMvpvu8umPDn7Y81ChefyuTXO3VvdXjxLqGt3Dju7juU4lV/5uUEffcZ1B9fl4vr0frehvyAXfj1sn/HaviOHX3T0irzXTMfO38vqvej+PLO+J7p8FrLP/G7IVxsv7bwjfKNYu0eeYfPOWjYp5O/rjjzRgpp0q1MfaxUB0GcIIkDmCsfU0Pp53ExXTUmd1dHhh0VK3pANQPEvVS0Fe7v0JSeVYuxWQGAije/YQyttPJWHSxKGcipdsdTvKjukqYVNvFRO4kXPy1v1tc+ygpG22t39kJ2amtDevFIL4KrqQLNCiGO7pdzOM7L5U5nbEN8wXIFQHXw9A65ndjeAanjh27fsfAF6aF2T84yW8OX9GDhnHCwpVYiSYJmuahpKDqeCGFpxVZCLY274rKrKZTW/mIhLGWKFXYt7afdKFbvaogwrNivI+RvpOL9DQqgwgziTH1ecSMlXEymKwAmgsiGLgOQdXjbQvz5pfoV07VgcnetRAhLM7C7Xq98A4qkwXLPq3Bym9hdeE7JznaPm7DCVMleDLrtX9Nj2UahBc3wAZgIFnb1BbPThaFolzit8Zpb/tBCeYxdy2K5vH6YQX3rVoe9g2tp+wQ5jgOY6jbGFOmoJC+0jJ5bUPvdRvg8xQpHJFc9ize7mI4RhiHCxg82hGX4ODU5Q/iMaXqweDjyYEutREmMwFG3j3iP/I5W7xwsxYC/WsEM4kzCs0rjrtgUpTrNyQ8O9aMZLCreb6Pj0QQAH0Ztq5oBpYdBFUK4sDQFhg+oppl2E9i22NXW57sW32KSrz+mN/yrJb4wu7tpTO6uzna0l2LAX6nbijBGYKrAru+Q1s9d2+7Cc9/pwlNaef+4SXUCxHF6Z1pZUVd5WCAOAjimClXd3sm23G0LV4Nk+FipJoLYS+9mq7ReGKrsHmmtMJ1Y29YKgdCabC+Yx7T8hHjeXwRXmCrHjFQ79E/SLjC8TYQWNEnB1F+lj2IjG7Ksw4sSxI4JFbskr8M+h9a2tbDH1sk+t7Ffd9syWXdAR94MdBkhW2xNXU2Nbd+ycv+1w+7uktiaZKVxP3eJ4Xa5I+uIXV1gzratRJCh27PSo8tzW8R6IVxo0qF+9HS59Ai0SxJa7KJQ+YpjPOLIunG3m9uWSkWZwocJJ04QeR6iYn3eVzcbui1HDb+gN1M3Gms38qlqxFscmLmRZPtlnYrRbCe/uo7qK4+kqx2Ztd/v/ChUVTVzoxirjmd74ImpHkYC1g762o2mUxuWaTuq0mhZJKpZPVq2blTq7tzCDDLnI/+Z1JeRGWFcGv12eK9qYFzrCL/dCGfVrBxNuf0AGreROYDtOa0ehdf2GXVy1jYOI4hV8xB/av4knB0v5c3uPuPjytzHSdV6HfbzEHPOIX4Kyzd9Xtntp7ERJ0HFPp11XuMgMdVi/aTmv1+NxxongVn9fao7nvepG7PHoSZm3ZctU6+Vv+o1o4Yr/t7te8DRskPD5O6D6jLUfp/MqWpiNlTIZ11Ae9WcfLSuXXU8XSrJ0rI9Xqy77mfhverpYA4V7Knn7nBx6zA1TPuBpBcXVU3UqqlC6lbbJ+v1F4xzY/O8bRw+8/17mal71N0H9CGSu0zCUrdOy36WE8PM1Dhq1yQgSWKnfBNWvMl8vzpnd07V0s1W5dId93M/fcx+ucN23uwQ99PB5De4T9h3CXd8OK/Z7ziTu9vE5O6D6jqPUtMcRu+a3JVa7ZLkIsndcQVcKLlLjzUInMQx1epWoCTJJBDFijRzsd1+ML2cuxNbiU4vI5uINLT+Jecc37nbqG/5LLWivlFyV/6e7N7Itkg3JCwN+5m7mYgr1sl8Ph/jZjDToqqala3Zaav+ZW/QinNDnn2jtNVv62CcBMWEW1UTp/ClYHJ3m9jnblAEhNj+moOltfQryU+p0m//LQF3ks5/le9e1zyCNtcv5pReyrlZ5Xvsp9I2t5qkQJlMMJ9vsBmNMTar+h0JuPM1VFWFExf7+R1GuV0vAXffKTxAHDX0eXzPbWwHFahmgLgwj4VsR9tBJ8eOfG7aXuGXDrL93nb9v6r62Qk37Ve7HTkZefoJAz5CPC8BtaoPqmwjCrZ9KI852NbvwhnfXwDZKX1WKz93HmQ72vbpW7VO0dQ2zUj7fjZPz3Lq17VxWpnD3EiZPsFNU87I0G0vPzVQFMHu/4tHV4jJ3TWpqFj3CZxv5JIMjMZwKpOMnfwEwv2SYS8cqAB8Q0sn1RQhXK25Q7juxSdXmtsCEF8iSaqZWy0pVKpR5MGzbTyMKguBHUWIopoBHLp35jx3RxDi+AEyrWXspuiJTkxEuuhhG9vPuW593UsQx/FZ85dVba/2Faffk9KkvLuYiyJ4J1+sdXjbuKwsQt8mBsccrGxjsas0zKB2LsqzJszNTOlTeuthjC5VVttgiNb9bPn5sbeYxJjoHH957x2gI8g2osTuvLhwl5g2F5jO0Xb6TMUNRduI4jtYEwNTQ9nuhwrTWcCrHdUoQxmptTsk2xHaDl9WRqgt4cjP7xpk56KrtZpCkeoiwYTjrDE9s4yg77kV35Ess+Xjo/ANCe+SR+keAtNPW4mdGNGlRnsTXQiTO6onQoQxoCg6TrrebafQ8HreHyj6iY/8BMK0AOgDeXTRJeHtwh5WzksDYQaFX4EQLjRlepH70WOIMERaFV2qlZroPEzubtyupWw1VVDbMIO3u3uV7+6hIp24VGq6ZTeD6sdJ8h3u1bS/jtFcwKBam4jeSufv6Bl2TxTereUO3evGUgJK9AEwufvg0sqtqhN+P/pq+emN7iFKzmnr67m1kIjyzv6OtpHTPnPv/CV+t7rxpJ97PF5ose/gkElJkiTvvRNERERE1A+OliUiIiIaECZ3RERERAPC5I6IiIhoQJjcEREREQ0IkzsiIiKiAWFyR0RERDQgTO6IiIiIBoTJHREREdGAMLkjIiIiGhAmd0REREQDwuSOiIiIaECY3BERERENCJM7IiIiogH5yyULlyTpksUTERERXY0kSd5kO2y5IyIiIhqQi7bc/fFGGSrdnr9KEuOLTsb4oVMxdugasOWOiIiIaECY3BERERENCJM7IiIiogFhckdEREQ0IEzuiIiIiAaEyd07+Bpa+EGS8FdNw89uiK9dVxQhftYk/FXS8IPlIhKX3Et6a19DCz9oJ8QF8AaxIfCbZeFny+28X9VxLhBZGn7QLER97+KHF+JnScJfsy9t+3n2cP6+hm5axoerV46PHYDxc5rLxdjJ8dXZaXGSXZ+xccDk7kK+ulr+CyZJ+DlM3/tG9/BrYAKrFT4vX7sXKuv4KYrxo7rCn/4S/3OZXaeO9hefzOuHkyumbVzMTogL4OjYiKxdxW/hZ7e9lv/qTvCLv8Y/P9n4Jrt+zevnsC7OZWhPY2Dl49+t8LhjvHo6fkoS/JF5/b54AITA17bzF1oNn7eG3wTwjW7jp4WDT29QrxwTP8XYya3P+OnZiTHWU3xVXfdKr5rzVo6TXTJ6iLVsQrrb1g/7+GNsZDG5u5Bv7Cj3BfsjjvE3hIfgVEb4VLlmw50XfRhfXQ3fGj7+VE24cYI/khiuo+JPf4pvpaY7x935rbn7rY2LKgJfRfo6lubF+FEFsFoDd3LL0iH+Ywl8Usf4X/Ju/QDfAQBMuJk4d83CqlXHI9v4VxP405/jt5tofa74Tm9f3ypK+tpeQGvpXr4+SRL8ETvpZ5s5L92dHjvAMfFTjp10fcZPv86MsZ7iq3Tdy76C4snN738+TgR+0wx8XgGfnBi/Oyaw8mFPdq2QLv5tugJUB3+3MzvH2Ni76CTGt+irq+Hb6ap5ITPAH091b6Z3Xj/t/y/wVQAQApCPrsHpIgT+e7kCoOLHhQdNBgAZmh3B3UiwfR//FXrQ9Kp1dfwUO4AyxeepAYEYv9rt5zWyJNh+wwKqg9+jh85H8DV8xn+uAGCFz4YGODP8b1vft6zklnXn+Lxa4ZOzqHy/ymdDwueG97VHE/B9/OcXge87HP91K36n6wj8dkSp0fMUfwLAaopvpWn9cj3HDtA9fk6JHYDxc7z+Y6xrfOXK1hT80nL5q1KKE/FlG18m/tWW8Q2e8OPSxy+rJf5b2Pin7b59N7NLccXYSLHlrmeNdy67l1d51a95VKHs77zYgjcQ8gP+WQUAFf/y0K3y0byKO2DVwe+7v0XlSq5a2i/lW8MHzAC/ByY+YYXPUwPfShp+Dsu3u/+zSWtrubWF7+C7oHD3X7Rtkflz+eV2Ylq4+cdM20dN5RaGFX5R8o/ESkIrTdiyMVDzefcXO8Cx8XNK7ACMn5P1FWNHxNeBjO8Xu9a+wnpJgj/iAG4Q4Pen8vWvNk7UEf6pYr9tH4AZ4KeqSyljAwCTuwtJK8Biv4UfrOZOqNlK+HdHTf9oBocvx1GVMF2OjP81VgGs8Mtk1w9EIHK1bQuJib9V5++p8Bm/rIBPzgLfn3BjGb34ANTKu9Z6ApFr4QdJge0D3wUxfvX0tF9TEuNHMz2ez4ZS6BMT4r+6HNOx5DvIALDa3Ejf0RA/K1N8Xqn4MT5cKL9b+fhFKV5cM8skUTlGhIsfDB+ACffIOuG02AFOi58LxQ5wg/HTRU8xdkZ8AbvzMsW3xYYKxYBtGPhWyfaTS/e7Nk5qz68Jt6aRhLGRYnJ3AZGlwPZX6Z1tsuuPBfzpG/i2U0fPEP8xTR/7ffeo1CzT4e6eLuYbO9q2WviwlbSF1Z6u8MkM8HviQatdM8TPRvqM7M/l8/EjE3d31Fjh87yub185NiJLgT3dtrbEEX7Ss7W5jO+93fEA8F8O5YpXnBJan41dhb59tFOibFsv1/ifW4vd+PQD/hpa+EGZ4k+YcGMPmnDzg3pqP2+cHDvAifFzYuwAjJ+znRhjZ8UXkA7OaXtylcT4+wMO/T2r4kR+wL+oAODj312Br+5z7nHvJ+epoY5lbADsc/cBbTuSAtjdCQszwN+9Yn8WFT/GFXf19Ga+0T38qns17277SgL4JtNXMrKMQ1+ilQ9bWR9xHg+J4ScV+HPlw5aQVsK59Stiw0vwR92uZo8naVlob1uBrnzYUrlD13dBkj4yEe72YnHrtn0tJ1P8Yij4Zfdn1cSPs6f28y8Efnue4Bd/te0jt2tRsfFrYmeWq/u8z4gdbJ8qMH4+uDNi7Iz46tTPvJYJNx5V/F3G91GAf2gGPk8VfJt9SzUhbyb4q7TbporvgkXhhoOY3F2A5sVwMYHtG/h2X2+p+LRN0ppE1iS9Q1Ed/L4A/k2Zpi1+axNu1NQiRJd0dgWWePin3WPbbeX5P5YE21/hF0XDP4Kouv9Ixj4xNAP86inbzss+bKXqIn2q6qS0TMb3UYLv+9jkrZBt/BTZDZ3e6z5Tgd8mCn5ZqfjOCWoHvuTc3+WWeZvYSfd1Hz+NyzF+LuKkGDsvvr6xI/xhZ98M8bNk4PO23tNwqD8/ORUDyISLf6/ciI6fot0gkcxgjZW/HUUb4O8Pr/gPZYrPxgT/zMaOHCZ3FyFD8yL84ZWDvElkaenj3Myd068x0jullQ/besQfXt1jWrqkcgV2nENyeOjH8o0X48e1gl9WK3w2LPytNkbE9lE/0tjY3iB8HwX4h2TgM3zYz9WxcX5S+ggZOL/lpJBsADH+cepu3ZwjEiHZxt/jh0xifnrsAOfGjw71xDVLGD8XdE58FYQW/mrsWjTKrbJ/ThX8dRPkBxVu+8g11jHbfsowTXzn+/gMFf/yoOMbWcffzCk++6vM6FjGBsA+d2/qqxD4Gob4zbXKjxpCq5TYAQBkG7/uRiitX2969M9Hs5+xvW0S4/2cTNt+LPs3ZHwfxfhRVfGp6SoYPuda/A4XufQxzCdVxaea2Ggavb2bU2w/MrH08qAd1X9F4LfiQKLJBv8SxOUR4rt+NifN0XbF9pPFavghN/r9ME/ZD5WjG8vL1b1yI+vPiB3g3Pj5P/j/jur7xPjpxVkxdmR8FVXNl9c6z11bHbPrUmDC9R7bj5+xAYDJXb+KnU+lXf8qH/b2S/Fv8zn+cwPIZuFqvvtSVI1Okm38ytGyH0to4VsjOzKtYRLj/fmrevwl4/sowq9Nj9zbYiOK8OvFYuMwMvg/vzRdobePTfwVPjnbgURxkI7UM5T9r7PsxZv05qbUIjNwuoc/ttOH5FsqdPyUBPhOBf5crZsKaO6wXpyq4ipiB2D89OisGDsyvgoaf6HCKPetTDXHyVd3js/YDaLQ8TcT22VDfBXudqRtZlopxgYAJnf92l3EG16/RhF+9Tz89DQ+4pcI6KNJp5QAvgt2/TxkaPYinbUfPv5rQL9+883DuH3eqN1jE9XB33d9dmQdP23v1j+/5D+Q3ZQcP1bMeTV4yrYDeWm6iHRG/iHpFDsA46dv7xRj39iz7S+PZKdaaZ/ntTZOKn6JQvPSqXf+nBr4Vpni83ZAxa6/HWMjxeSOiJrJNv7VVIHVEv/dx9QCwsW/+wDM2W13gC5N9Lr9Sa8h6Tt2AMbPMT5SjIkQURjuB9zk1MVJ5VOrdOqdwzFlpuZhbOwxuXtvJzUdq/ik3uOfbjx435P2uG1RMDT8FgqkHdcPI53/97k3jSc/UrhMbGjeAj+a9/jHc11fm6ftb41O8W/b38z9Gu4mQwW+e9x9IALR8zLtf9gycny46iZ6Pe2nm/rzTrEDMH56914xdnhsepgvsW0S41SnOGnE2MiSkiRJLlX4/3+pgunm/VWS8MflQrcb4eLnyTT3mOOT6eDv3nX0jUx/c7TP+RIFfrO2c2Xt7ObY+mBzUH2I+LmE3TxkZlD7M4d9udX4GWzsdPGG8TVU/+8bbYfJHV2lm65g6WyMHzoVY4fO8VbJHR/LEhEREQ0IkzsiIiKiAbnoY1lJki5VNBEREdFVuWDKlXPRnx9jvwS6FPZ7oXMwfuhUjB26BhdtuSO6FEmS3uwOiIaH8UOnYuzQNeBjWSIiIqI3MIjHsry7oUvh3TOdg/FDp2Ls0DXgaFkiIiKiAWFyR0RERDQgTO6IiIiIBoTJ3RsQoQVN02C5Ico/lyzgWm7F3xtLhGtp0DQLbnjcmn2pPyaB0LIQvsteERER0VUmd8K1oEkSJEmCpFlwq/KbML9MVQ7UqRxsExlJgnVixiLrHqLZPfzla8U+TIAnG+0/iy0QuruECrC9CLN7HxVFdjqubsto6fvbV/b4649Jhv40wsupHxbVOioORVgZ80eXQ8MlQlja7vutleOh7X26HXX1yYkxkr/+aO/WSDFk15fchRaUJTCLEyRJgng2wlLR8smJcKEZa4yDeLsMYCiF1qQu5QAQoYsveMLMrNoZAVcrJz6VlBHU8sHgeTnGQ2NmJyCEACBDtz0sxsC6afEux9Xx2GU7QpIk+5enCIjsMpXHBEC28Yh5bbJMx2uOw9LScCcGjOdyUB5XDg1XCEsxsB6ndWQSj7E2snVA2/t0O+rqk9NiRLgalOVof/1JFmMsDYU3D31LrkqcOCoSM8j/NTCRqE5c+//y37qVU3yvuHx9WenfgMJLdZJs6bGjFrZXs15m3ew65f3tclzty8SOWr0Pu9du5dhJ1MIxZQqs/Sz7cHWh25P6ODyIHTUxTfNwnk4sZ8huNX52YketrI92MdP2/i27tdipq09OjZGquqd8LaRzXVnLXYzNysSjnv+rMlJxf7dr/grx4puY2fnmMP3RxGr5Zds/rEs5Xcm4uy//zY6SXKtXEjulVq54sypsL7teABMqnN3dTdTl0W2X42pfpthiV3p5hZWrKCNg/3nTmxEuJpsZvMf33hH6yOLNCur4IVenyHa0/263vU83oqE+YYx8bFeW3OnwEg/50AnxvLw/JCviFWt1BKW06iPM1QZx13IuLk1Ca7cXvmBtzmAflWt2Oa6uxy4QWtk+dxo0q2pASA35Dvf7z5vehoA72WDGypUaCbyuVYxr+4O0vU+3oak+OT1GdC8A5od+diK0MFmOsTjuYkctriy5KwutOdbjJ5x7OeurnNShL97+pUyxyi3y2th3LnzxsVq/pP0EQ2tfjjJdNaxVUU6H46paJrQUGJgh3rfYLTAbzaF07hihYKSu8cqmuzcj3GdsZsXEnagoxmYF5G/gNFj7zlJt79MtaK5PzokRHd62n50kSVDmwGzR5ckUHeOqkzvhaphjhujMjL+vcrIeFjECx4HpBGmCVPFYtlZowVg7CMZrGJKFUPH2j0Rjp3MpnY7rEsdO70C4eN48go121M09Ns8TvDwu9jdvo6UCbX9xbnufBq1TfXJijIQWtMkmN6BvXjGgj85zvcmdcNOm3HOvZj2Uo4xU+EamlU6bYPL8BXh4gGfrR96RhLCMNZyFDd2OEJg+jFMCv8txNSyjezECzKHsWx8nmG9miJk9fEAC7vMGjzw31JmP9WgBT9/VTjLshZPpJ9v2Pg1X1/rklBgRcOdrjBcedqvJuo0ouMe0YnQ/ne5Kk7sQ1mSDWdUgg7q+XuEL/FJfvIZyjlAagBBFiDwbutxQqnyH0jgMCLiagbWz2Pe1070AJlaYTo6Z6LjLcbUtI0P3ou3ADhNBEiHyjklUd832dHHiC5a+DyPbDcDwAd/oNk0P3RgFI7Wiv9S+7mx7nwatU31yYoyIL1iu7lEat6iMoK5feePQo6tM7kJrjtEi2xcghLX/lQcdj6aPeaGpK3zxSyN7mss5eq9gVUz2W6/cJ024Eyzvg8IjUh3eMY900e24Tj12IQREGMJ1LWjFfoS5BV+xVtvm8KNeyDai4ojmwATMIJ2fkA16lCPjYQxsilfg/WC0tvdp0DrVJyfGSGWjBl3C1SV3wtXw8hjlR5GKV6xxt0/c9CcHmE5yo3GMwvQoXco5jg4vTqcvGdVF9n227PTLsfxySKdkO20dK5FtRB1bF7scV+Mywj3MHC5JkCQDPg53cZPJBJOXF+DuEYumpDPeYHV/6mdJRJck2zPAyPwygAjhTqbA9ga47X2iTjGyvZ4cGjzSxhdDcw+/eCFCWApjq3dvMZlef4LEbJtYd7+omaj7CYDNJIhPK6c8oa+Z1E/RGCeOqiad52JsmgS4dpWmSYy7HNcRn+EZ+x+YR3wOJ7i60D3TUXEYmI0TZ3eP5+G6tfipFAeJuZ80XU3M4he27f0bdXOx01CftMeQk6goT/IfOJnrM9TEDBhbfZOSJEkuljneHAFXmwCLqGJ+uvSnu+RCP7zQ0vD6VLV8zRZcDRMsENkyQkvCfBS/30hX4SI93EKronChPd9Vt0L2RJIkMHTpVIwfOhVjh67B1T2W/djSX6uYKoU57iQJkqRAURRIWr5fm+4tgOdT+/nhhF/U6Fnp0atA+MyJdImIiN4LW+7oKvHumc7B+KFTMXboGvzlvXfgGJIkvfcu0IlYGZ7mrWOe52n4+oopxsowfYTrLGPrfFeV3PGE061hzFPfGFPUhPExDOxzR0RERDQgTO6IiIiIBoTJHREREdGAXHS07EfomElERET0EbxVn8aLDqhgx0y6FE5HQOdg/NCpGDt0DfhYloiIiGhAmNwRERERDQiTOyIiIqIBYXJHRERENCBM7t6ACC1omgbLDSHK78K13Iq/N5YI19KgaRbc8Lg1+1J/TAKhZSF8l70iIiKiq0zuhGtBkyRIkgRJs+BW5TdhfpmqHKivctrIuododg9/+VqxDxPgyYbcWopA6O4SKsD2IszufVQU2e24sE3QJAlWTSYmXC0tY/vKLld/TDL0pxFe6gqlk7Wdr8LCtbF6VDk0WPl6QivdKIps3SdpsN7pRpLeQWjl6v7dSytcTNpiqE7xGsXQ6t/1JXehBWUJzOIESZIgno2wVLR8AiNcaMYa4yDeLgMYSqE1qT5iIMoAAB2WSURBVJdyBFytnPhUUkZQyweD5+UYD42ZnYAQAoAM3fawGAPrpsW7HBcAEbr4gifMzPqiZDtCkiT7l6cIiGw5lccEQLbxiHltUknH63K+MkvDnRgwnstBeVw5NFTC1aAsR/t6IlmMsTSUQz0WWlCMQz2SxDPAmPA7fSv0JziqCidOcteAyD5crFpjqEZ+vRjBeA1jcuzTK2qVXJU4cVQkZpD/a2AiUZ249v/lv/VVTl1Z6d+Awkt1ktyajlpZVmm9zLrZdbrtS/VxZN8rLh87avU+7F67FWInUQvHlCm4dpt9uLrQ7UnV+SqKHTUxTfNwnk4sZ8huNX526r732bql6f1bdhuxEyQmzKSpijgtRuLEUdUkv0j1dYvOc2UtdzE2KxOPev6vykjF/d3ujiLEi29iZuebw/RHE6vll+3dQV/lAICMu/vifsqwo/wdTxI7pVaueLPKbK+4XgATmTunqMuj2y7H1a7YYld6eXp7IcoIyH1O9CaEi8lmBu/xvXeErpnuJejyNSc6TozN6h75y5GMh7EK/4X9RPp0ZcmdDi/xkK9zQjwv7w8JjXjFWh1BKa36CHO1QdxrOedIk8diInZ4+wVrcwa7e06GTsfVmUBoZfvcadCsqgEhNeQ73PfyOVF3Au5kgxmvytRC9wJgfugjJUILk+UYi5oKp+19Gpi661/GsTHURH4YQ12/sjGgR1eW3JWF1hzr8RPOvZz1VU7q0Bdv/1KmWOUWeW3sOxe++FitX9L+fZnOrcp01bBWRTknHldoKTAwQ7xvsVtgNppD6dwLX8FIXeOV39Y3I9xnbGbF5J6oig5v20dKkiQoc2C2KD4dONRjirHGuPQ+DVa8wWo1hdI4oKZLDBXxuvBWrjq5E66GOWa5Tp7vWU7WwyJG4DgwnSBNkCoey9YKLRhrJ+1oKlkIFW//SDR2OpdykeOiD0q4eN488lEadRNa0Cab3MCreWng1aGbSByMsZyUB2bRQOlPiOM4061oBhQHS3SKoSIZD2NgOnH3I2RF6MKaFBo/6GzXm9wJN20CPvdq1kM5ykiFb2Ra6bQJJs9fgIcHeLZ+5N1uCMtYw1nY0O0IgenDaP3CVDjzuHQvRoB55s5tgvlmhpjZwwck4D5v8MhzQ50IuPM1xgsP+rZyknUbUXCPacUI6/37s/r3aWhkyHLmyiXr8AIT/nw3qvX4GNoXZUeIxxvMlfTaMnkBnmZHNH5QJ1ea3IWwJhvMqgYZ1PX1Cl/gl/oQ9FNOaQBCFCHybOhyQ1on36E0DgMCrmZg7Sz2fe10L4CJFaZHDRVvOK7OZOhetB3YYSJIIkTeMYlqjA1vxd6G+IKl78PIdgMwfMA3uk3TQ7dFfMGy1Kkd6dRGTf2elBFU/4UTlN+q7NRXp8bQlmx7iHbTq3g2ZGywur/jY/8eXWVyF1pzjBbZvkUhrP2vPOh4NH3MC01d4YsPdfyQC56+ytmvWzHZb71y3wPhTrC8DwqPUXV4xzzSbT2u8wghIMIQrmtBK/YjzC34irXaNocf9UK29xXl/hWYgBmk8xOyQY+yKm8sswRcreJpQbzBqqWTPQ1BCEuqOf+7BKw1hupUx1b44sM8ftQfNbi65E64Gl4eo/woUvGKNQ5Zv/7kANNJbhSPUZjWpK9yDnR4cTp9yaiu9svdmaR9D5ZfMpOq2GnrWIlsI+rYCtfluFoKyMxKL0GSDPg4tApNJhNMXl6Au0csmpLOmHdiRB9TeuNqaId+TxAhLGUKjB8gQ4Y9u8dUsfLvGz7MGQdVDJ8OL7jHstAvTjPWcJ70/TLNMbT7m1v4NZw0tnJluxrmawdPzO369TbT6fUlSMy2iXX3i5qJup8A2EyC+BLlFFVN0Ni0eMMkwLWrNE1i3P24yhMVN09Yeez+B+YRn8MJri50z3TU+QrMxomzzz7vA3Br8VMWJ4GTqdugJmahcouD5vdv1c3ETuwkpnq49pXr8/YYSmInUVEx2XEmtlTzuGsgdSMlSZJcNn28JQKuNgEWUcX8dOlPd8mFfnihpeH1qWr5mi24GiZYILJlhJaE+Sh+v9GwwkV6uIW7eeFCe76rboXsiSRJYOjSqRg/dCrGDl2Dq3ss+7Glv1YxVco/uCxJChRFgaTl+77p3gJ4Pr0/3DG/PHERpUevAuEzJ9IlIiJ6L2y5o6vEu2c6B+OHTsXYoWvAljsiIiKiAWFyR0RERDQgTO6IiIiIBoTJHREREdGAMLkjIiIiGpCLjpaVJOlSRRMRERFdlbcaaf2XSxbO4eJ0KZyOgM7B+KFTMXboGvCxLBEREdGAMLkjIiIiGhAmd0REREQDwuSOiIiIaECY3L0BEVrQNA2WG0KU34VruRV/bywRrqVB0yy44XFr9qX+mARCy0L4LntFREREV5ncCdeCJkmQJAmSZsGtym/C/DJ1OZDYLmfVZCPFbZ2SS8m6h2h2D3/5WlH+BHiyIbeWIhC6u4QKsL0Is3sfFUX29vkIV0vf376yn1H9McnQn0Z4qftA6WTHxmrpvIdW7nzuXlplgNCgtcUCY4WyRNh+7euyzE7H6zOd7vqSu9CCsgRmcYIkSRDPRlgqWv5CJlxoxhrjIN4uAxhKuTVJhC6+4Akzs3pTwtWgLEfbbcUIxmsYk2wrm4CrlROfSsoIavlg8Lwc46ExsxMQQgCQodseFmNg3bR4j5+PbEdIkmT/8hQBkS2n8pgAyDYeMa9OKukkbbHa6bzrT3BUFU6c5M5rZLffWtDAtMUCY4X2BNyJAeO56SLXZZndot2uP3Sm5KrEiaMiMYP8XwMTierEtf+v+1v2vWKZ6bbUJL9K1fbr/wYUXqqTZIuLHbWwTzXrZdbNrlM+pn4+n9hRq/dh99ptIHYStXBMmQJrP+8+XF3o9qQ+VtvPe5IEiQkzKa1+g241fg7aYoGxUufWYid21MQ0zUO9f+IyO8den+k0V9ZyF2OzMvGo5/+qjFTc3+3uKEO8+CZmhTtM/dHEavnliL5tMTare9zlipHxMFbhv4S5v93dF9eVYUf5O94kdkqtXPFmldnv4noBTGTunKMuj277+XyKLXall1fYQBVlBBz1edPpupx3IqIjCReTzQze45nL7PV1faY2V5bc6fASD/lrWIjn5f3hwiZesVZHUEqrPsJcbRCfuQfywxjq+rWHIEyDvHhBPrz9grU5w3FPQfr8fARCK9vnToNmVQ0IqSHf4b6Hz5u66HDegfpzT7enLRYYKwQBd7LBrPFmvssy2cUve32mgytL7spCa471+AkdQ+sICkbqGq8nZXGHvnj7lzLFKrfIa2PfufDFx2r9kvZDyHRuVqarhrUqyjnx8wktBQZmiPctdgvMRnMonQdKnPP50bkqz3u8wWo1hZJJ2C32ZL5NbbHAWLl5wn3GZla8aTx+GXofV53cCVfDHLMLdfKV8TAGphN3P5JHhC6sSSFJq/GwiBE4DkwnSBOkiseytUILxtpJB3BIFkLF2z8SjZ3OpVz486GPqva860+I4zjTVWAGGEr7YCAanrZYYKzcNuHiefOI5ka7DsvQu7ne5E64mCzHWFwwsmQ7QjzeYK6kd6+TF+BpVk7SlJEK38i00mkTTJ6/AA8P8Gy9Q1+5rBCWsYazsKHbEQLTh1Ec9djFmZ+P7sUIMM/cuU8w38wQ85v8sTWedxmynIlGWYcXmPDnx86zSNevLRYYK7dLwH3e4LHtcWzrMvSerjS5C2FNNphVDTKo6+sVvsA/oQ+JbHuIdtMAeDZkbLC6v8tttzQAIYoQeTZ0uSGtk+9QGocBAVczsHYW+752uhfAxArTyTGVah+fjwzdi7YDO0wESYTIOyZRjbE57gkyna3hvNepm86Gbk9bLDBWboP4gqXvw8h2KzJ8wDcO0351WaZKz9dnqneVyV1ozTFaZJ/zh7D2v/Kg49H0MS80dYUvPtTxwxHJiYCrlVvMwhcfZuUoiBBWxWS/9cp90oQ7wfI+KDxO0+Ed80gXl/18hBAQYQjXtaAV+xHmFnzFWm2bw4/61HzeQ1hSRQtwXL5ZoaFriwXGyk2T7X2Dxv4VmIAZpPOd6h2XqdTX9ZnaXF1yJ1wNL49RfhSpeMUah0pHf3KA6WT/01witGBUDL9uJsOe3WOZ7XPnapivHTxVBq4OL06nLxnV3X7kKsa0T9/yyyHIZTttHSvvio2oY2vM2Z+PcA8zh0sSJMmAj8Md2mQyweTlBbh7xKIp6eSF4E21n3cdXlCI5zCdTNSpDmgarLZYYKxQT7bXk2yDRz/XZ2p18Zn0ehUkZtvEuvtFzUTdTwBsJkHF/IjlyXrLk3bGmXJUs2bC3sPSFRMfNy3eMAlw7SpNkxj3+/mcs/+BecTncIKrC90zNcfqEec9dhJTPZz3W5039Nbip1JbLDBWKt1c7ARm7UT8rcvETqKiYuL1Pq4/1EhKkiS5cP54QwRcbQIsoor56dKf7pIL/fBCS8PrU9XyNVtwNUywQGTLCC0J81H8fqNhhYv0cAutisKF9nxX3QrZE0mSwNClUzF+6FSMHboGV/dY9mNLf61iqpR/cFuSFCiKAknLD4zQvQXwfPoItHf/BYLSo1eB8PmISS2JiIioV2y5o6vEu2c6B+OHTsXYoWvAljsiIiKiAWFyR0RERDQgTO6IiIiIBoTJHREREdGAMLkjIiIiGpCLjpaVJOlSRRMRERFdlbcaaf2XSxbO4eJ0KZyOgM7B+KFTMXboGvCxLBEREdGAMLkjIiIiGhAmd0REREQDwuSOiIiIaECY3BERERENCJO7NyBCC5qmwXJDiPK7cC234u+NJcK1NGiaBTc8bs2+1B+TQGhZCN9lr4iIiOgqkzvhWtAkCZIkQdIsuFX5TZhfpi4HEtvlrJpsJL8t7aRkStY9RLN7+MvXivInwJMNubUUgdDdJVSA7UWY3fuoKDJd+qjjqv58hKul729f2bLqj0mG/jTCS92G6WTHntPS9yK0cudz99Iqv0A0eCKEpe3iQKuNq92y73QfSe/hiLqirV6q0ukaTme5vuQutKAsgVmcIEkSxLMRloqWDw7hQjPWGAfxdhnAUMqtSSJ08QVPmJnVmxKuBmU52m8rWYyxNJRMEAu4WjnxqaSMoJYPBs/LMR4aMzsBIQQAGbrtYTEG1i2bOu64YgTjNYxJufVQtqP0uLcvTxEQ2YUqjwmAbOMRc35he9R2Tjt9L/QnOKoKJ05y5zWy228taGhCWIqB9TitI5N4jLWh1XxnBdyJAeOZN2w3o2Nd0VovVelSV9H5kqsSJ46KxAzyfw1MJKoT1/6/7m/Z94pl1v09dtRCOVX7lP4NKLxUJ4k7lFVaL7Nudp2mY6o/rjhxVDXJr5Y/hthRq/dh9zosmKiFY8psvHHfznV1oduT+nPa/r1IkiAxYSYVoX5zbjV+dmJHrayPUFERxo6amKZZ+d4tuo3YOa6uqLuGlnWtq+hcV9ZyF2OzMvGo5/+qjFTc3+3uKEK8+CZmhTsM/dHEavnlyL5tXci4uy//zY7ydzxJ7JRaueLNKrPfxfUCmMjcOUVdHt12EWOzukdus5DxMFbhv6R35sUWu9LL0ytLzlFGwEU+byrr8r0gOog3K6jjh1ydIttR+bstXEw2M3iPb7p7NFisq97KlSV3OrzEQz4uQjwv7w/BIl6xVkdQSqs+wlxtEB+zNS8A5od+diK0MFmOsejlMVaahBaD/PD2C9bmDG/1xEx+GENdv2aSMYHQyva506BZVQNC6gq8w/2RnzedqsP3Aqj/btCNEXhdqxg39wdB+jh2g1mXmzkalovVFR3rKjrblSV3ZaE1x3r8hMvEhQ5v289OkiQoc2C26Db4wdUKnVGVKVa5RV4b+86FLz5W65e0n2Cmc6syXTWs1YWCkbrGa0uWFloKDMwQ71vsFpiN5lA695rtth26jMrvRbzBajWFImU70fME3Z4YmxWQv4HTYBU6PQn3GZtZ8UJMN+EN64rLXsNv11Und8LVMMfsch3CQwvaZJPr+Dnv2PHzYREjcByYTpAmSBWPZZu2a6yddKCDZCFUvP0j0djpXEoNGQ9jYDpx96PfROjCmhSST7patd8L/QlxHGe6CsyA3AAhuh332DxP8PK42N+8jZbKYTSkcPG8eQQb7W7UG9UVF7+G37DrTe6Emz4ivVjtI+DO1xgvPOjbuJN1G1Fwj2lh1JgyUuEbmVY6bYLJ8xfg4QGerR/ZVy6EZazhLGzodoTA9GH0PJJItiPE4w3mSrq/kxfgaZZPPnUvRoB55s5tgvlmhpi1/cfW+L2QIcuZaJR1eIEJf37sPIt0/XysRwt4u8oNMuyFs+0nK+A+b/DI7/oNe4O64uLX8Nt2pcldCGuywaxqkEFdX6/wBf4xfQjEFyxLAw+QTv+R65tWMQAhihB5NnS5Ia2T71AahwEBVzOwdhb7vna6F8DECtOKqUrOIdseot3wds+GjA1W93eZz1OG7kXbgR0mgiRC5B2TqO4e/dDbafhe1KmbzoYGTMFIrehzt6s7xRcsfR9GtluJ4QO+0W3aJxqmXuuKE+oqOspVJnehNcdoke0LEsLa/8qDjkfTx7zQ1BW++KXRYY0qk6/GvYJVMdlvvXKfNOFOsLwPCk3UOrxjHum2EnC1cktg+OLD7NCjVQgBEYZwXQtasR9hbsFXrNW2OfyoT83fixCWVNECHBeTehq+tGvGpngHvOtEL9v7G7/9KzABM0jnu2RDy8Bdvq5orquoD1eX3AlXw8tjlB9FKl6xxiHo9CcHmE5yo1yNiulRmqVJoqEd+qZBhLCUKVCZJOrw4nT6klFd82ChZexhDCy/HMJZttPWsRLZRtTbHY4Me3aPZbbPnathvnbwpCOdADo3K7kBH4e7+MlkgsnLC3D3iEVT0smk4U21fy90eEHhvIfpZN/OE6/Wt0a2Z4CR+cUdEcKd1NVtdFt6rCu215Nsg0eXazj14E1m0+tNkJhtE+vuFzUTdT8BsJkEFfMjlifrLU7aGCeBkykHamJWFZRZvjxBcNPiDZMA167SPolx+3ElSZz5fFTzuH3osv+BecTncIKrC90zNZ/TI74XsZOY6uF7cavzht5a/FSKg0MsQE3MumAIzNqJ2G/RzcROh7qi9VoTO4mK7KTFR9RVdBYpSZLkksnjbRFwtQmwiCrmp0t/uksu9MMLLQ2vT1XL12zB1TDBApEtI7QkzEfx+400Ei7Swy20KgoX2vNddStkTyRJAkOXTsX4oVMxdugaXN1j2Y8t/bWKqVL+wWVJUqAoCiQt369A9xbA8+l9Dd59Vu/So1eB8JkTnxIREb0XttzRVeLdM52D8UOnYuzQNWDLHREREdGAMLkjIiIiGhAmd0REREQDwuSOiIiIaECY3BERERENyEVHy0qSdKmiiYiIiK7KW420/sslC+dwcboUTkdA52D80KkYO3QN+FiWiIiIaECY3BERERENCJM7IiIiogFhckdEREQ0IEzu3oAILWiaBssNIcrvwrXcir83lgjX0qBpFtzwuDX7Un9MAqFlIXyXvSIiIqKrTO6Ea0GTJEiSBEmz4FblN2F+mbocSGyXsyqykdDarl96HZe8yLqHaHYPf/lacSwT4MmG3FqKQOjuEirA9iLM7n1UFNl6XOl2s5+PVpkkClfLHXe2rPpjkqE/jfBSt2E6Wds57RLzXc473YDQqqzbtF1l2vY+DVvX89/xOltUvIazGurf9SV3oQVlCcziBEmSIJ6NsFS0fIInXGjGGuMg3i4DGEo5IROhiy94wsys2pDA69pEkKTb2b9iB6o6grJdxtXKiU8lZQS1fDB4Xo7x0JjZCQghAMjQbQ+LMbBu2VTzcaVJm7Ic7T/DZDHG0lBKxyDbUe7YPUVAZD/nymMCINt4xLw66aaTtJ3TLjHf9bzTDdCf4KgqnDhfv0W23O19GrYu57/jdbYoXw/FCMZrGJNjn15Rq+SqxImjIjGD/F8DE4nqxLX/r/tb9r1imUkSJKbqJMU1YkctlFO1T+nfgMKrUF5dWaX1Mutm12k6pvrjqv57ttzYUav3YffarRw7iVrxGW030rhv57q60O1J0zlti/m2835LbjV+DoLEhJlUhFLH92/XbcRO+/k/9jqbihNHVZP8ItXXdTrPlbXcxdisTDzq+b8qIxX3d7s7ihAvvolZ4Q5TfzSxWn454u5AhxcVH5cKfFneF8qWcXdfXFeGHVW0+BWPZrPK7HdxvQAmMndOpX25nGKLXenl6e2FKCPgqM+bTtdXzBMRdXFqnRNjs7pH7rIHGQ9jFf4LHyH06cqSOx1e4iGfWoR4Xt4fEj7xivX+sWl21UeYqw3iczYfPmN6/4gOqU2XwvDilxPVw9svWJszXOIpiO4FwPzQ30qEFibLMRa5jQmEVrbPnQbNqhoQUkO+w/25nzd10zHmu513ugl1MdP1fRq2U+PjxOus/DCGun7ljWiPriy5KwutOdbjp54SrpZtvfgwa7OxrENfvP1LmWKVW+S1se9c+OJjtX5J+y9kOrcq01XDWl3p8Lb9rSRJgjIHZot8y2BoKTAwQ7xvsVtgNppD6dxBS8FIXeOV39YPpP28042IN1itplAyN29Wtld72/s0bBc7/7wuvJWrTu6Eq2GO2Rt18m1paSt4WMQIHAemE6QJUsVj2fpNWTDWTtrRVLIQKt7+kWjsdC6lsXxtsskNSpkXB6XQ8PC8047+hDiOM91GZkB2cE3b+zRsFzv/Mh7GwHTi7kfIitCFNSk0ftDZrje5E276SKlL/68+hC/wzepHsspIhW9kWum0CSbPX4CHB3i2fmTLSAjLWMNZ2NDtCIHpw+j1AizgztcYLzzo2x2TdRtRcI/p8+Gbq3sxAswzd24TzDczxG/1eVPPup13uhUyZDlTM8k6vMCEP9+NWmx7n4btcudftiPE4w3mSnptmbwAT7MjGj+okytN7kJYkw1mVYMM6vp6hS/wz+hD0vRItjQAIYoQeTZ0uSGtk+9QGocBAVczsHYW+752uhfAxArTvoaKiy9Yljq0Ip3WJNfnQYbuRduBHSaCJELkHZOoxtjwVuxtdIn5zuedblbd1EZd36dhy57/M6+zsu0h2k2v4tmQscHq/o5dRHp0lcldaM0xWmQHVoSw9r/yoOPR9DEvNHWFLz7U8cNpwSNczNcOnhobrUJYFZP91iv3PRDuBMv7oPCYWYd3zCPdNpVJZXdCCIgwhOta0Ir9CHMLvmKtts3hR/3oEPNnnncakhCWVPE0IN5dYNvep2Hrcv5Pvc4KuFq57O792amzN5pypTexo5bnw4mdRM3+MXYSFWriBNt52wIzQcOcPXVzh2W32WkusDhITBTn8KnZx2PKrVnnnHnuoDpJsFs1DhIT27JiJ1Eb5rhTVTVRTTNxgiCJW+a5wwUnLrrC0O1Fbax2iPnG835jbjV+9gIzUTOxEAfb+Ik7vn/DbiJ2upz/LtfZ7fXEzFdE+bIdtf46Qie7sihNL0aViUd5ZuNDkqKahwtaRnmy3qoEsGrSxTrHLJs0TwJcu0p7ctd+XHESOJnPB2piVn1AZ+x/YF72QnATFWxGp1htjfmezvsA3Fr8VIqdxFQP8VL6vra9f6NuJna6nP+2OqcquUvSRHC3nmoysbsEKUmS5MKNgzdEwNUmwCKqmJ8u/ekuudAPL7Q0vD5VLV+zBVfDBAtEtozQkjAfxe/3k0DCRXq4hb6PwoX2fIfogoMvJEkCQ5dOxfihUzF26BpcZZ+7jyv9tYqpUv7BZUlSoCgKJC0/MEL3FsDz6YMl7ks95N9YqQ+OQPi8wYyjaomIiN4FW+7oKvHumc7B+KFTMXboGrDljoiIiGhAmNwRERERDQiTOyIiIqIBYXJHRERENCAXHVAhSdKliiYiIiK6Km81GIctd0REREQD8pdLFs7h4kRERERviy13RERERAPC5I6IiIhoQJjcEREREQ0IkzsiIiKiAWFyR0RERDQgTO6IiIiIBoTJHREREdGAMLkjIiIiGhAmd0REREQDwuSOiIiIaECY3BERERENCJM7IiIiogFhckdEREQ0IEzuiIiIiAaEyR0RERHRgDC5IyIiIhoQJndEREREA8LkjoiIiGhAmNwRERERDQiTOyIiIqIB+b9hsDhz6s0s/AAAAABJRU5ErkJggg==" alt="최근 5년간 의지·보조기 기사 국가시험 합격률 추이 표"><div class="blind"><p><strong>[최근 5년간 의지·보조기 기사 국가시험 합격률 추이]</strong></p><table><caption>최근 5년간 의지·보조기 기사 국가시험 합격률 추이 표</caption><thead><tr><th scope="col">회차</th><th scope="col">응시자수(명)</th><th scope="col">합격자수(명)</th><th scope="col">합격률(%)</th></tr></thead><tbody><tr><td>2021년(제22회)</td><td>141</td><td>66</td><td>46.8</td></tr><tr><td>2020년(제21회)</td><td>141</td><td>83</td><td>58.9</td></tr><tr><td>2019년(제20회)</td><td>125</td><td>55</td><td>44.0</td></tr><tr><td>2018년(제19회)</td><td>125</td><td>64</td><td>51.2</td></tr><tr><td>2017년(제18회)</td><td>108</td><td>55</td><td>50.9</td></tr></tbody></table></div></div><div><span style="font-size: 11pt;"><br/></span></div><div><span style="font-size: 11pt;">□ 이번 의지·보조기 기사 국가시험의 수석합격은 310점 만점에 288점(92.9점/100점 환산 기준)을 취득한 한국복지대학교 김윤호씨가 차지했다.</span></div><div><br/></div><div><span style="font-size: 11pt;">□ 이번 제22회 의지·보조기 기사 국가시험의 합격여부는 국시원 홈페이지(</span><a href="http://www.kuksiwon.or.kr)를" style="font-size: 11pt;">www.kuksiwon.or.kr)를</a><span style="font-size: 11pt;"> 통해 확인이 가능하다. 국시원은 원서접수 시 연락처를 기재한 응시자에게 문자메시지를 통해서도 직접 합격여부를 안내하였다.&nbsp; 끝.</span></div>
+				            		
+				            		
+				            	
+							</div>
+							<div class="view-add-file">
+								<strong>첨부파일</strong>
+								<ul>
+								
+									<li><a href="./down.do?brd_id=NEWS&amp;seq=464&amp;data_tp=A&amp;file_seq=1">
+										[보도자료] 2021년도 제22회 의지·보조기 기사 국가시험 합격자 발표.hwp
+										</a>
+										<!-- 20241028 바로보기 기능 추가 -->
+										
+										<a href="javascript:void(0);" onclick="fileDirectView('NEWS','20220224034846053.hwp','hwp')" class="btn direct-view">바로보기</a>
+										
+									</li>
+								
+								</ul>
+							</div>
+						</div>
+						<!-- // 리스트 뷰 -->
+						<div class="btn-box bottom-pst">
+							<div class="l">
+								<a href="./list.do?page=1&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;multi_itm_seq=0&amp;company_cd=&amp;company_nm=&amp;etc1=" class="btn default sz-free bg-grey">목록</a>
+							</div>
+						</div>
+</form>
+
+<script src="/js/cms-common.js"></script>
+
+							
+							
+							
+					</div>
+				</article>
+							
+			</div>
+
+		</main>
+		<!-- // container -->
+
+		
+
+<footer id="footer">
+	<div class="ft-tp">
+		<div class="inner-ctr">
+			<ul>
+				<li><a href="/cnt/c_7023/view.do?seq=108" class="font-color-blue3">개인정보처리방침</a></li>
+				<!-- <li><a href="#n">정보보호 생활가이드</a></li> -->
+				<li><a href="/PrivateInfo/brd/m_102/list.do?seq=102">개인정보 목적외 이용·제공 안내</a></li>
+				<li class="dn"><a href="/employee/list.do?seq=79">전화번호 안내</a></li>
+				<li class="dn"><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+				<li class="dn"><a href="/cnt/c_7003/view.do?seq=104">사이트맵</a></li>
+				<li class="dn"><a href="/cnt/c_3054/view.do?seq=64">찾아오시는 길</a></li>
+				<li class="dn"><a href="/EngHome/index.do" target="_blank" title="새창으로 열림">ENGLISH</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="ft-bm">
+		<div class="l">
+			<address>
+				<div>[본관] 05103 서울특별시 광진구 자양로 45 사업자등록번호 106-82-05880 <span>대표번호 1544-4244</span></div>
+				<div>[별관] 05043 서울특별시 광진구 자양로 126 성지하이츠 2층(원서접수, 면허신청)</div>
+			</address>
+			<small>Copyright &copy; 2007 Korea Health Personnel Licensing Examination Institute. All Rights Reserved</small>
+		</div>
+		<div class="r">
+			<img src="/images/common/img_footer_logo.png" alt="가족친화 우수기관 인증마크">
+		</div>
+	</div>
+</footer>
+		
+		<!-- quickmenu 위치 -->
+		<div class="menu-overlay"></div>
+		<div class="ko menu-container">
+			<div class="quick-menu">
+				<div class="list-container">
+					<div class="menu-list-header">
+						<div>&#8226;</div>
+						<span>Quick Menu</span>
+						<div>&#8226;</div>
+					</div>
+					<ul class="menu-list">
+						<li>
+							<a href="/cnt/c_1003/view.do?seq=15">
+								<div class="img">
+									<img src="/images/quickmenu/icon_acc.png" alt="응시원서 접수" class="img_acc" />
+								</div>
+								<p>응시원서 접수</p>
+							</a>
+						</li>
+						<li>
+							<a href="/mypage/appResult/list.do">
+								<div class="img">
+									<img src="/images/quickmenu/icon_loc.png" alt="시험일자/장소변경" class="img_loc" />
+								</div>
+								<p>시험일자/장소변경</p>
+							</a>
+						</li>
+						<li>
+							<a href="/mypage/examResult/list.do">
+								<div class="img">
+									<img src="/images/quickmenu/icon_res.png" alt="시험결과" class="img_res" />
+								</div>
+								<p>시험결과</p>
+							</a>
+						</li>
+						<li>
+							<a href="/cnt/c_3024/view.do?seq=43">
+								<div class="img">
+									<img src="/images/quickmenu/icon_cer.png" alt="증명서 발급 신청" class="img_cer" />
+								</div>
+								<p>증명서 발급 신청</p>
+							</a>
+						</li>
+						<li>
+							<a href="/license/licenseIssueApp.do?seq=29">
+								<div class="img">
+									<img src="/images/quickmenu/icon_chec.png" alt="자격증 신청 (조회)" class="img_chec" />
+								</div>
+								<div class="flex">
+									<p>자격증 신청</p>
+									<span class="normal">(조회)</span>
+								</div>
+							</a>
+						</li>
+					</ul>
+				</div>
+				<div class="toggle mb-2r">
+					<div class="menu-btn">
+						<p>Quick Menu</p>
+					</div>
+					<div class="quick-btn">
+						<img src="/images/quickmenu/icon_plus.png" alt="퀵메뉴 버튼" class="icon_plus" />
+					</div>
+				</div>
+			</div>
+		</div>
+		<!-- quickmenu 위치 END-->
+	</div>
+
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-174913756-1"></script>
+	<script>
+								window.dataLayer = window.dataLayer || [];
+								function gtag(){dataLayer.push(arguments);}
+								gtag('js', new Date());
+
+								gtag('config', 'UA-174913756-1');
+	</script>
+<div class="wrap-loading display-none">
+    <div><img src="/images/sub/loading_img4.svg" alt="화면 로딩 이미지" /></div>
+</div>
+</body>
+</html>

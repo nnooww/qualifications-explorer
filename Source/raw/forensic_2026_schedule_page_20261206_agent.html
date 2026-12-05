@@ -1,0 +1,1199 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta charset="UTF-8">
+<meta http-equiv="Content-Language" content="ko">
+<meta name="viewport" content="user-scalable=no, width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+<link href="/css/legacy.css" rel="stylesheet" type="text/css">
+<link href="/css/forensic_style.css" rel="stylesheet" type="text/css">
+<link href="/jqgrid/css/ui.jqgrid.min.css" rel="stylesheet" type="text/css">
+<link href="/adminlte/plugins/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+<link href="/adminlte/plugins/jquery-ui/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<link href="/css/customGrid.css" rel="stylesheet" type="text/css">
+<link href="/css/loading.css" rel="stylesheet" type="text/css">
+<link href="/css/jquery.modal.min.css" rel="stylesheet" type="text/css">
+<script src="/jquery/jquery-3.6.4.min.js"></script>
+<script src="/js/jquery.cookie.js"></script>
+<script src="/js/pdf.min.js"></script>
+<script src="/js/pdf.worker.min.js"></script>
+<script src="/js/jspdf.min.js"></script>
+<script src="/js/jquery.modal.min.js"></script>
+<script src="/js/fullcalendar.min.js"></script>
+
+<script src="/js/postcode.v2.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/commonFn.js"></script>
+<script src="/js/commonCls.js"></script>
+
+<!-- jqGrid -->
+<script src="/adminlte/plugins/jquery-ui/jquery-ui.min.js"></script>
+<script src="/jqgrid/js/jquery.jqgrid.min.js"></script>
+
+
+	
+		
+	
+		
+	
+		
+			
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+
+	
+		
+	
+
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+		
+	
+
+	
+		
+	
+		
+	
+		
+	
+
+<title>디지털포렌식자격검정시험 | 시험일정</title>
+
+
+</head>
+<style>
+.content_wrap {
+	margin-top: 24px !important;
+}
+</style>
+<body>
+	<header class="pc_header">
+		<!--모바일용 메뉴 추가-->
+		<div class="nav_area">
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="top-nav">
+	<ul class="d_f d_f_ac d_f_jc_fe common_nav">
+		<li>
+			<ul class="d_f d_f_ac d_f_jc_fe">
+
+				
+					
+					
+						<li>
+							<a href="/web/member/joinType.do">회원가입</a>
+						</li>
+						<li>
+							<a href="/web/member/login.do">로그인</a>
+						</li>
+					
+				
+			</ul>
+		</li>
+	</ul>
+</div>
+
+
+<script>
+	async function fnLogout() {
+	    const resp = await
+	    AsyncApi("/api/member/logout.do");
+	    if (resp.item) {
+	        window.location.href = resp.item.returnUrl;
+	    }
+	}
+	var sessMberId = "";
+	
+</script>
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- topmenu start -->
+<div class="bottom-nav">
+	<div class="nav_border"></div>
+	<div class="common_nav">
+		<h1 class="logo">
+			<a href="/web/main.do">
+				<img src="/img/logo.png" alt="메인 로고"/>
+			</a>
+		</h1>
+		<ul class="bottom_main_nav">
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/exam/items.do">시험안내</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/items.do">종목소개</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/rules.do">응시규정</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/schedule.do">시험일정</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/exam/receipt/info.do">시험접수</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/receipt/info.do">시험접수 안내</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/receipt.do">시험접수 신청</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/receipt/check.do">시험접수 확인</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/apply/history.do">시험응시 내역</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/apply/applyPrintList.do">수험표 출력</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/exam/pass.do">합격확인</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/pass.do">합격여부 확인</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/exam/confirm.do">응시 확인서</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/confirm.do">응시 확인서 발급</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/confirm/history.do">응시 확인서 발급 내역</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/exam/license/info.do">자격증 발급</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/license/info.do">자격증 발급 안내</a>
+									</li>
+								
+								
+							
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/license/licenseList.do">자격증 신청 내역</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+					<li>
+						<a class="main_nav_title" href="/web/bbs/list/boardList.do?bbsId=1">고객지원</a>
+						<ul class="sub_nav">
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/bbs/list/boardList.do?bbsId=1">공지사항</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/bbs/list/qnaList.do?bbsId=2">QnA</a>
+									</li>
+								
+								
+							
+								
+									<li style="font-size:15px;">
+										<a href="/web/exam/objection.do">이의제기</a>
+									</li>
+								
+								
+							
+						</ul>
+					</li>
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+		</ul>
+	</div>
+</div>
+
+
+<script type="text/javascript">
+	let licenseUseYn= "N"
+	if(licenseUseYn!=="Y"){
+	    $(".main_nav_title").each((_,n)=>{
+	        if($(n).attr("href").indexOf("license")!==-1){
+	            $(n).parent().remove()
+	        }
+	    })
+	}
+</script>
+<!-- //topmenu end -->
+		</div>
+	</header>
+	<header class="mobile_header">
+		<!--모바일용 메뉴 추가-->
+		<div class="nav_area">
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="bottom-nav">
+	<div class="common_nav">
+		<div class="mobile_visible_menu">
+			<h1 class="logo">
+				<a href="/web/main.do">
+					<img src="/img/logo.png" alt="메인 로고">
+				</a>
+			</h1>
+		</div>
+		<input type="checkbox" id="hamburger" />
+		<label for="hamburger">
+			<span></span>
+			<span></span>
+			<span></span>
+		</label>
+		<ul class="bottom_main_nav mobile_trans_menu">
+			<li class="three_list_wrap">
+				<ul class="mobile_three_list">
+					
+						
+						
+							<li>
+								<a href="/web/member/join.do">회원가입</a>
+							</li>
+							<li>
+								<a href="/web/member/login.do">로그인</a>
+							</li>
+						
+					
+				</ul>
+			</li>
+			
+				
+					
+						
+							<li class="first_item ">
+						
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">시험안내</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/exam/items.do">종목소개</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/rules.do">응시규정</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/schedule.do">시험일정</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+					
+						
+						
+							<li class="">
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">시험접수</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/exam/receipt/info.do">시험접수 안내</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/receipt.do">시험접수 신청</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/receipt/check.do">시험접수 확인</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/apply/history.do">시험응시 내역</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/apply/applyPrintList.do">수험표 출력</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+					
+						
+						
+							<li class="">
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">합격확인</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/exam/pass.do">합격여부 확인</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+					
+						
+						
+							<li class="">
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">응시 확인서</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/exam/confirm.do">응시 확인서 발급</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/confirm/history.do">응시 확인서 발급 내역</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+					
+						
+						
+							<li class="">
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">자격증 발급</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/exam/license/info.do">자격증 발급 안내</a>
+								</li>
+							
+
+						
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/license/licenseList.do">자격증 신청 내역</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+					
+						
+						
+							<li class="">
+						
+					
+					<a href="#none" class="title main_nav_title" onclick="fnMobileMenuToggle(this);">고객지원</a>
+					<ul class="sub_nav">
+						
+							
+								<li>
+									<a href="/web/bbs/list/boardList.do?bbsId=1">공지사항</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/bbs/list/qnaList.do?bbsId=2">QnA</a>
+								</li>
+							
+
+						
+							
+								<li>
+									<a href="/web/exam/objection.do">이의제기</a>
+								</li>
+							
+
+						
+					</ul>
+					</li>
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+				
+			
+		</ul>
+	</div>
+</div>
+
+<script>
+	function fnMobileMenuToggle(e) {
+		$(e).siblings("ul.sub_nav").toggle();
+	}
+</script>
+<script type="text/javascript">
+
+	if(licenseUseYn!=="Y"){
+		$(".sub_nav >li> a").each((_,n)=>{
+
+			if($(n).attr("href").indexOf("license")!==-1){
+				
+				$(n).parent().parent().parent().remove()
+			}
+		})
+	}
+</script>
+		</div>
+	</header>
+
+
+	<section>
+		<article class="container">
+			<div class="sub_banner_wrap">
+				
+					
+					
+						
+					
+						
+					
+						
+							<p class="banner_title">
+								시험일정
+							</p>
+						
+					
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+					
+				
+
+			</div>
+			<div class="breadcrumbs_wrap">
+				<ul class="d_f d_f_ac d_f_jc_fe">
+					<li>
+						<a href="#">홈</a>
+					</li>
+					
+						
+							<li>
+								<a href="#">시험안내</a>
+							</li>
+							
+								
+							
+								
+							
+								
+									<li>
+										<a href="#">시험일정</a>
+									</li>
+								
+							
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+						
+					
+				</ul>
+			</div>
+			<div class="content_wrap  d_f d_f_sb">
+
+				
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="aside_wrap pc">
+	<aside>
+		<ul>
+			
+				
+				
+				
+					
+						
+							
+							
+								<li>
+									<a href="/web/exam/items.do">종목소개</a>
+								</li>
+							
+						
+					
+						
+							
+							
+								<li>
+									<a href="/web/exam/rules.do">응시규정</a>
+								</li>
+							
+						
+					
+						
+							
+								<li class="on">
+									<a href="/web/exam/schedule.do">시험일정</a>
+								</li>
+							
+							
+						
+					
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+				
+				
+			
+		</ul>
+	</aside>
+</div>
+<!-- //메뉴 끝 -->
+
+				<div class="right_content">
+					<div class="content_wrap mobileWrap_custom">
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<form style="position: relative;">
+	<div class="common_search d_f d_f_ac border_none m_b15">
+		<h2>2026연간일정</h2>
+	</div>
+	<div id="dataTable" class="table_common_wrap" style="min-height: 320px;"></div>
+
+</form>
+
+<script>
+    
+    $("document").ready(async function(){
+    	loadTable().then(table=>table.draw())
+    });
+    
+    
+    async function loadTable(){
+        var cols = [ "종목", "회차", "구분", "접수기간","시험날짜", "발표","최종" ]
+        var colConfig = [ {
+            key : "examNm"
+        }, {
+            key : "examSession"
+        }, {
+            key : "examType"
+        }, {
+            key : "",
+            formatter:(row,col,item)=>{
+            	let s = item.examEndDate.split("-")
+            	return item.examStartDate + " ~ " + s[1] + "-" + s[2];
+            }
+        } , {
+            key : "examDate"
+        }, {
+            key : "examAnnounceDate"
+        }, {
+            key : "examFinalDate"
+        }]
+        
+        var config = {
+            url:"/api/examSchedule/selectList.do",
+            param:{
+                maxYear:true,
+                order : "EXAM_SESSION"
+            },
+            cols : cols,
+            colConfig : colConfig,
+        }
+        return new TableLoader("#dataTable", config);
+    }
+    
+    
+    
+</script>
+					</div>
+				</div>
+			</div>
+		</article>
+
+	</section>
+
+
+	<footer>
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section>
+	<article class="terms_wrap">
+		<div class="content_wrap">
+			<ul class="d_f d_f_ac d_f_jc_fe">
+				<li>
+					<a href="/web/legal/privacy.do">개인정보 처리방침</a>
+				</li>
+				
+				<li>
+					<ul class="d_f d_f_ac d_f_jc_fe">
+						<li>
+							<a href="/web/legal/terms.do">이용약관</a>	
+						</li>
+					</ul>
+					
+				</li>
+			</ul>
+		</div>
+	</article>
+	<article class="footer_info_wrap content_wrap">
+		<div>
+			<div class="f_logo_wrap">
+				<img src="/img/f_logo.png" alt="하단 로고">
+			</div>
+			<div>
+				<p>사단법인 한국포렌식학회 김영대</p>
+				<p>(04316) 서울시 용산구 원효로 245, 골든벨빌딩 7층</p>
+				<p>
+					<a href="tel:027441809">02. 744. 1809</a>
+				</p>
+				<p>
+					<a href="email:exam@forensickorea.org">exam@forensickorea.org</a>
+				</p>
+			</div>
+		</div>
+	</article>
+	
+	
+</section>
+
+	</footer>
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+	try{
+		if(typeof title !== undefined && title){
+	    	$("title").text($("title").text()+title)
+	    }	
+	}catch(err){}
+    
+    $("#dataForm").on("submit",e=>e.preventDefault());
+    $(".dataForm").on("submit",e=>e.preventDefault());
+	
+	$("#schCon").on("change",(e)=>{
+	    e.preventDefault();
+        $("#schStr").val("") 
+     });
+    
+    $("#schStr").on("keyup",e=>{
+        if(e.key==="Enter"){
+            fnSearch(e);	
+        }
+        
+    });
+    $("#search").on("click",e=>{
+        fnSearch(e);
+    });
+    
+    function fnOpenTab(e,target){
+    	$(".tablinks").removeClass("active");
+    	$(e.currentTarget).addClass("active");
+    	$(".tabcontent").hide();
+    	$("#"+target).show();
+    }
+    
+    $(".defaultOpen").click();
+    
+</script>
+</html>
