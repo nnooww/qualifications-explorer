@@ -1,0 +1,95 @@
+{
+  "checked_at_kst": "2026-12-06T00:04:37+09:00",
+  "official_schedule": {
+    "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026",
+    "raw": "raw/kpc_exam_schedule_2026_live_20261203.html",
+    "sha256": "58cb3ce378c9cec6f042e6d780dd39f608e8c061841e9a963d55912eaac393f9"
+  },
+  "source_recheck_note": "Direct KPC request on 2026-12-06 returned a blocked page; the official 2026-12-03 snapshot is SHA-verified.",
+  "pqi_cumulative_threshold_evidence": {
+    "P:2008-0191": {
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=325",
+      "pqi_raw": "raw/kpc_2026_more_yearend_itq_pqi_20261206.html",
+      "pqi_sha256": "424fc4d1041a8dfb28b25eaa1dddde210bae23f9058789e3b433e0e4a5975a47",
+      "grade": "A급(공인)",
+      "year": 2025,
+      "acquisitions_in_one_year": 135564
+    },
+    "P:2008-0192": {
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=326",
+      "pqi_raw": "raw/kpc_2026_more_yearend_gtq_pqi_20261206.html",
+      "pqi_sha256": "d99dbfe6e1e93da363af36191eb66fcbcd6bfc78ae6f3f54b218a11545da1cd2",
+      "grade": "1급(공인)",
+      "year": 2025,
+      "acquisitions_in_one_year": 25478
+    },
+    "P:2012-0697": {
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5177",
+      "pqi_raw": "raw/kpc_2026_more_yearend_gtqi_pqi_20261206.html",
+      "pqi_sha256": "da74596e830c6a3cdc605f7fd156fd61c12b962ed7932fb3d5b9e3b58d5809c2",
+      "grade": "1급(공인)",
+      "year": 2025,
+      "acquisitions_in_one_year": 8570
+    },
+    "P:2014-5715": {
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21523",
+      "pqi_raw": "raw/kpc_2026_more_yearend_gtqid_pqi_20261206.html",
+      "pqi_sha256": "262d89e5aca26a911910112c716d144a6bd1ee65c07d736edc4a64d9fea1a5ed",
+      "grade": "1급",
+      "year": 2025,
+      "acquisitions_in_one_year": 2400
+    }
+  },
+  "events": [
+    {
+      "id": "kpc-private-2026-design-it-results:P:2008-0191:제16회 특별",
+      "qualification_id": "P:2008-0191",
+      "round_label": "제16회 특별",
+      "registration_start": "2026-10-22",
+      "registration_end": "2026-10-28",
+      "exam_start": "2026-11-29",
+      "result_date": "2026-12-18",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-design-it-results:P:2008-0192:제11회",
+      "qualification_id": "P:2008-0192",
+      "round_label": "제11회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-28",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-design-it-results:P:2012-0697:제11회",
+      "qualification_id": "P:2012-0697",
+      "round_label": "제11회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-28",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-design-it-results:P:2014-5715:제4회",
+      "qualification_id": "P:2014-5715",
+      "round_label": "제4회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-28",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    }
+  ],
+  "existing_sources_not_modified": [
+    "kpc-private-2026-december-live",
+    "kpc-private-2027-pdf"
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10528,
+    "events_after": 10532,
+    "replaced_source_events": 0
+  }
+}

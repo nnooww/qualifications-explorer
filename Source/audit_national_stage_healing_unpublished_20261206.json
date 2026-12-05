@@ -1,0 +1,27 @@
+{
+  "checked_at_kst": "2026-12-06T00:09:03+09:00",
+  "meaning": "These current official issuer calendar pages publish 2026 examination schedules but no 2027 examination day. This is evidence for the display label '일정 공개 안됨' as of the check, not proof that no later notice can appear. No 2027 dates were inferred from 2026. No database event was added.",
+  "database_written": false,
+  "items": [
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "issuer": "국립극장 무대예술전문인 자격검정위원회",
+      "source_url": "https://www.ntok.go.kr/staff/examguide/examschedule",
+      "raw_path": "raw/national_gap_20261206/ntok_stage_2026_calendar.html",
+      "raw_sha256": "d2b7bbced162dd786ccdcbffbe05ed05f473e9993f318f40cac0c1a65277554a",
+      "page_evidence": "현행 자격검정시험 일정표는 2026년 제28회 필기 5월 31일, 실기 7월 28일~8월 13일과 8월 26일 합격 발표를 게시합니다.",
+      "future_exam_status": "2027년 시험일 미게시",
+      "display_status_label": "일정 공개 안됨"
+    },
+    {
+      "qualification_id": "NP:치유농업사",
+      "issuer": "농촌진흥청 치유농업ON, 한국농업기술진흥원",
+      "source_url": "https://www.agrohealing.go.kr/ps/application/testPblanc.do",
+      "raw_path": "raw/national_gap_20261206/agrohealing_2026_grades_calendar.html",
+      "raw_sha256": "9c716cbb9421de9cf843b037117f2b105434eda63219c2bcab3734e9a0311c4f",
+      "page_evidence": "현행 자격시험 공고 화면은 2026년 1급과 2급의 제1차 9월 5일, 제2차 11월 7일 및 최종 합격 발표 11월 25일을 게시합니다.",
+      "future_exam_status": "2027년 시험일 미게시",
+      "display_status_label": "일정 공개 안됨"
+    }
+  ]
+}

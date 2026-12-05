@@ -5,18 +5,30 @@ from __future__ import annotations
 import hashlib
 import shutil
 import tempfile
+from time import sleep
 from pathlib import Path, PurePosixPath
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 
-RELEASE = "qualifications-web-20261205-235600-1742b0"
+RELEASE = "qualifications-web-20261206-001453-708c13"
 URL = (
     "https://github.com/nnooww/qualifications-explorer/releases/"
-    f"download/v0.2.15/{RELEASE}.zip"
+    f"download/v0.2.16/{RELEASE}.zip"
 )
-SHA256 = "0be8aee03e616801ef4529fcd7543e3543c7b0ed012e0c7221031e6db1810f12"
+SHA256 = "0a7d0685566a5d32a0c458962e622186b44ce58896efdebd053e60c504391588"
 DESTINATION = Path("/app")
+
+
+def open_release(request: Request):
+    for attempt in range(8):
+        try:
+            return urlopen(request, timeout=60)
+        except HTTPError as error:
+            if error.code != 404 or attempt == 7:
+                raise
+            sleep(15)
 
 
 def main() -> None:
@@ -24,7 +36,7 @@ def main() -> None:
     with tempfile.TemporaryDirectory() as temporary:
         archive = Path(temporary) / "release.zip"
         digest = hashlib.sha256()
-        with urlopen(request, timeout=60) as response, archive.open("wb") as output:
+        with open_release(request) as response, archive.open("wb") as output:
             while chunk := response.read(1024 * 1024):
                 digest.update(chunk)
                 output.write(chunk)

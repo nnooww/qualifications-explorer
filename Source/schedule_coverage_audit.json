@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-05T23:55:36+09:00",
+  "as_of_kst": "2026-12-06T00:14:12+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
   "visible_qualifications": 69171,
   "visible_certification_exams": 15,
@@ -7,22 +7,22 @@
   "by_source_scope": {
     "national_non_qnet": {
       "visible": 232,
-      "saved_future_exam": 119,
-      "without_saved_future_exam": 113,
-      "without_future_exam_or_window": 112,
+      "saved_future_exam": 112,
+      "without_saved_future_exam": 120,
+      "without_future_exam_or_window": 119,
       "preliminary_window_only": 1
     },
     "private": {
       "visible": 68349,
-      "without_saved_future_exam": 67998,
-      "without_future_exam_or_window": 67998,
-      "saved_future_exam": 351
+      "without_saved_future_exam": 68014,
+      "without_future_exam_or_window": 68014,
+      "saved_future_exam": 335
     },
     "public_certification": {
       "visible": 15,
-      "saved_future_exam": 12,
-      "without_saved_future_exam": 3,
-      "without_future_exam_or_window": 3
+      "saved_future_exam": 11,
+      "without_saved_future_exam": 4,
+      "without_future_exam_or_window": 4
     },
     "qnet": {
       "visible": 590,
@@ -503,10 +503,24 @@
       "preliminary_window_only": false
     },
     {
+      "id": "NP:보건의료정보관리사",
+      "name": "보건의료정보관리사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
+      "preliminary_window_only": false
+    },
+    {
       "id": "NP:안마사",
       "name": "안마사",
       "family": "national_professional",
       "managing_body": "시각장애특수학교 또는 지정 수련기관",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:언어재활사",
+      "name": "언어재활사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
       "preliminary_window_only": false
     },
     {
@@ -535,6 +549,13 @@
       "name": "임상영양사",
       "family": "national_professional",
       "managing_body": "한국영양교육평가원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:작업치료사",
+      "name": "작업치료사",
+      "family": "national_professional",
+      "managing_body": "한국보건의료인국가시험원",
       "preliminary_window_only": false
     },
     {
@@ -598,6 +619,13 @@
       "name": "목구조기술자",
       "family": "national_professional",
       "managing_body": "산림청(양성기관: 한국목조건축직업학교)",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:목재교육전문가",
+      "name": "목재교육전문가",
+      "family": "national_professional",
+      "managing_body": "지정양성기관(9곳)",
       "preliminary_window_only": false
     },
     {
@@ -752,6 +780,27 @@
       "name": "기업재난관리사",
       "family": "national_professional",
       "managing_body": "기업재해경감협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:방재전문인력",
+      "name": "방재전문인력",
+      "family": "national_professional",
+      "managing_body": "기업재해경감협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:상수도관망시설운영관리사",
+      "name": "상수도관망시설운영관리사",
+      "family": "national_professional",
+      "managing_body": "한국상하수도협회",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:환경교육사",
+      "name": "환경교육사",
+      "family": "national_professional",
+      "managing_body": "국가환경교육센터(환경보전협회)",
       "preliminary_window_only": false
     },
     {

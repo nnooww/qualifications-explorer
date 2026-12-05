@@ -1,0 +1,153 @@
+{
+  "checked_at_kst": "2026-12-05T23:59:36+09:00",
+  "official_schedule": {
+    "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026",
+    "raw": "raw/kpc_exam_schedule_2026_live_20261203.html",
+    "sha256": "58cb3ce378c9cec6f042e6d780dd39f608e8c061841e9a963d55912eaac393f9"
+  },
+  "pqi_cumulative_threshold_evidence": {
+    "P:2013-0384": {
+      "registration_number": "2013-0384",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=7385",
+      "grades": {
+        "1급(컨설턴트)(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 4421
+        },
+        "2급(관리자)(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 6219
+        },
+        "3급(실무자)(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 10528
+        }
+      }
+    },
+    "P:2008-0193": {
+      "registration_number": "2008-0193",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=327",
+      "grades": {
+        "1급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 1329
+        },
+        "2급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 3767
+        }
+      }
+    },
+    "P:2008-0194": {
+      "registration_number": "2008-0194",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=328",
+      "grades": {
+        "1급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 1825
+        },
+        "2급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 3529
+        }
+      }
+    },
+    "P:2008-0195": {
+      "registration_number": "2008-0195",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=329",
+      "grades": {
+        "2급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 1886
+        },
+        "1급(공인)": {
+          "year": 2021,
+          "acquisitions_in_one_year": 1134
+        }
+      }
+    },
+    "P:2008-0196": {
+      "registration_number": "2008-0196",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=330",
+      "grades": {
+        "2급(공인)": {
+          "year": 2025,
+          "acquisitions_in_one_year": 2446
+        },
+        "1급(공인)": {
+          "year": 2021,
+          "acquisitions_in_one_year": 1196
+        }
+      }
+    }
+  },
+  "pqi_raw_sha256": {
+    "smat": "01f962a2bc65780e894c4779a2edfdec3d40a73c5b5eb693afe0d787f7f3ce27",
+    "erp_accounting": "513cb89c000f2788773fbcb33098ccf3a5fb29ada514a710ea8915449c92a8cd",
+    "erp_hr": "9995fd98865126e85c1293960f92a678e5b9ffe33521837a824f7e4ed1f1cc16",
+    "erp_production": "fc31590befa6b1359c963e89783aed7d3ff32400f6f477326b64a3269f45991c",
+    "erp_logistics": "f280712b07756fa374b9c928c5b794a5435aaa2dc01fa6700aa91608e27d61c0"
+  },
+  "events": [
+    {
+      "id": "kpc-private-2026-yearend-results:P:2013-0384:제7회",
+      "qualification_id": "P:2013-0384",
+      "round_label": "제7회",
+      "registration_start": "2026-10-22",
+      "registration_end": "2026-10-28",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-18",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-yearend-results:P:2008-0193:제6회",
+      "qualification_id": "P:2008-0193",
+      "round_label": "제6회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-15",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-yearend-results:P:2008-0194:제6회",
+      "qualification_id": "P:2008-0194",
+      "round_label": "제6회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-15",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-yearend-results:P:2008-0195:제6회",
+      "qualification_id": "P:2008-0195",
+      "round_label": "제6회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-15",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    },
+    {
+      "id": "kpc-private-2026-yearend-results:P:2008-0196:제6회",
+      "qualification_id": "P:2008-0196",
+      "round_label": "제6회",
+      "registration_start": "2026-10-28",
+      "registration_end": "2026-11-04",
+      "exam_start": "2026-11-28",
+      "result_date": "2026-12-15",
+      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+    }
+  ],
+  "existing_sources_not_modified": [
+    "kpc-private-2026-december-live",
+    "kpc-private-2027-pdf"
+  ],
+  "import_applied": true,
+  "import_outcome": {
+    "events_before": 10523,
+    "events_after": 10528,
+    "replaced_source_events": 0
+  }
+}

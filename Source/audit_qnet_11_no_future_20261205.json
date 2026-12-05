@@ -1,0 +1,376 @@
+{
+  "checked_at_kst": "2026-12-05T01:03:30+09:00",
+  "scope": "11 Q-Net-mapped qualifications without a saved future exam day or preliminary window in schedule_coverage_audit.json",
+  "meaning": "An official item calendar is the source for a subject's displayed round, but a multi-day practical window is not an individual appointment day. A missing 2027 row is only a checked current state, not proof the subject is retired. A complete newer Q-Net live API result with an exact date takes precedence over this snapshot.",
+  "items": [
+    {
+      "qualification_id": "NP:소방안전교육사",
+      "name": "소방안전교육사",
+      "qnet_code": "9657",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9657&jmInfoDivCcd=B0",
+      "state": "calendar_not_extracted",
+      "http_status": 200,
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:9657:1:written",
+          "phase": "written",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "result_date": "2026-10-14"
+        },
+        {
+          "id": "qnet-legacy-2026:9657:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-08-15",
+          "exam_end": "2026-08-15",
+          "result_date": "2026-12-09"
+        }
+      ],
+      "year_2027_status": "official_preannouncement_not_operated",
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "fallback_official_result_url": "https://q-net.or.kr/anc001.do?gId=33&gSite=L&id=anc00101",
+      "fallback_observation": "Q-Net confirms the 2026 twelfth examination second-stage result on 2026-12-09, already stored. The separate 2027 professional preannouncement explicitly says this qualification is not operated in 2027; the qualification itself is not abolished.",
+      "professional_preannouncement_url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402",
+      "professional_preannouncement_raw_path": "raw/qnet_professional_2027_preplan_20261128.html",
+      "professional_preannouncement_sha256": "4207667e3ad417cf88cf157015c709a260beb0bcd0e6f8d0883287ddf69e60af",
+      "professional_preannouncement_statement": "소방안전교육사, 호텔경영사는 격년 시행 자격으로 2027년 미시행"
+    },
+    {
+      "qualification_id": "NT:기사:프레스금형기사",
+      "name": "프레스금형기사",
+      "qnet_code": "1025",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=1025&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/1025.html",
+      "sha256": "7fcf741faf45d4f0c5e981f7f72638c677172ddb9832e1ef5d15be2d0fae05fd",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 2회 2026.04.20 ~ 2026.04.23 [빈자리접수 : 2026.05.03 ~ 2026.05.04] 2026.05.09 ~ 2026.05.29 2026.06.10 2026.06.22 ~ 2026.06.25 빈자리접수 : 2026.07.12 ~ 2026.07.13 2026.07.18 ~ 2026.08.05 2026.09.11",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:1025:1:written",
+          "phase": "written",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-29",
+          "result_date": "2026-06-10"
+        },
+        {
+          "id": "qnet-legacy-2026:1025:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-08-05",
+          "result_date": "2026-09-11"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:산업기사:광학기기산업기사",
+      "name": "광학기기산업기사",
+      "qnet_code": "2108",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=2108&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/2108.html",
+      "sha256": "166719cc0952852905e6857853b96765ed5fa172071e27449b97125f506e4a3d",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 2회 2026.04.20 ~ 2026.04.23 [빈자리접수 : 2026.05.03 ~ 2026.05.04] 2026.05.09 ~ 2026.05.29 2026.06.10 2026.06.22 ~ 2026.06.25 빈자리접수 : 2026.07.12 ~ 2026.07.13 2026.07.18 ~ 2026.08.05 2026.09.04",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:2108:1:written",
+          "phase": "written",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-29",
+          "result_date": "2026-06-10"
+        },
+        {
+          "id": "qnet-legacy-2026:2108:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-08-05",
+          "result_date": "2026-09-04"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:산업기사:궤도장비정비산업기사",
+      "name": "궤도장비정비산업기사",
+      "qnet_code": "2051",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=2051&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/2051.html",
+      "sha256": "738f651e1aa4427c928206a0cc7310da6153e2aa39f325a0d28dadab3c08b97c",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 3회 2026.07.20 ~ 2026.07.23 [빈자리접수 : 2026.08.01 ~ 2026.08.02] 2026.08.07 ~ 2026.09.01 2026.09.09 2026.09.21 ~ 2026.09.28 빈자리접수 : 2026.10.18 ~ 2026.10.19 2026.10.24 ~ 2026.11.15 2026.12.18",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:2051:1:written",
+          "phase": "written",
+          "exam_start": "2026-08-07",
+          "exam_end": "2026-09-01",
+          "result_date": "2026-09-09"
+        },
+        {
+          "id": "qnet-legacy-2026:2051:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-10-24",
+          "exam_end": "2026-11-15",
+          "result_date": "2026-12-18"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:산업기사:제품디자인산업기사",
+      "name": "제품디자인산업기사",
+      "qnet_code": "2432",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=2432&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/2432.html",
+      "sha256": "1367263ea56edbe54f0cfcdf7dffe92deec0023f76fabb6156f3aba7004a29cd",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 1회 2026.01.12 ~ 2026.01.15 [빈자리접수 : 2026.01.24 ~ 2026.01.25] 2026.01.30 ~ 2026.03.03 2026.03.11 2026.03.23 ~ 2026.03.26 빈자리접수 : 2026.04.12 ~ 2026.04.13 2026.04.18 ~ 2026.05.06 2026.06.12",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:2432:1:written",
+          "phase": "written",
+          "exam_start": "2026-01-30",
+          "exam_end": "2026-03-03",
+          "result_date": "2026-03-11"
+        },
+        {
+          "id": "qnet-legacy-2026:2432:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-04-18",
+          "exam_end": "2026-05-06",
+          "result_date": "2026-06-12"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:산업기사:포장산업기사",
+      "name": "포장산업기사",
+      "qnet_code": "2431",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=2431&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/2431.html",
+      "sha256": "8829e09119565dc36a6b4d8f161baca2c071dca7ee93e0be84a8f4bf92604bb7",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 2회 2026.04.20 ~ 2026.04.23 [빈자리접수 : 2026.05.03 ~ 2026.05.04] 2026.05.09 ~ 2026.05.29 2026.06.10 2026.06.22 ~ 2026.06.25 빈자리접수 : 2026.07.12 ~ 2026.07.13 2026.07.18 ~ 2026.08.05 2026.09.11",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:2431:1:written",
+          "phase": "written",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-29",
+          "result_date": "2026-06-10"
+        },
+        {
+          "id": "qnet-legacy-2026:2431:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-08-05",
+          "result_date": "2026-09-11"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:기능사:궤도장비정비기능사",
+      "name": "궤도장비정비기능사",
+      "qnet_code": "6051",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=6051&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/6051.html",
+      "sha256": "9482655435a233d265e8b264c09e32c48203fd4fbaad7be55eae685cdee468b6",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기능사 4회 2026.08.24 ~ 2026.08.27 [빈자리접수 : 2026.09.10 ~ 2026.09.11] 2026.09.16 ~ 2026.09.21 2026.10.07 2026.10.12 ~ 2026.10.15 빈자리접수 : 2026.11.08 ~ 2026.11.09 2026.11.14 ~ 2026.12.05 2026.12.11",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:6051:1:written",
+          "phase": "written",
+          "exam_start": "2026-09-16",
+          "exam_end": "2026-09-21",
+          "result_date": "2026-10-07"
+        },
+        {
+          "id": "qnet-legacy-2026:6051:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-11-14",
+          "exam_end": "2026-12-02",
+          "result_date": "2026-12-11"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:기능사:석공예기능사",
+      "name": "석공예기능사",
+      "qnet_code": "6792",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=6792&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/6792.html",
+      "sha256": "510d4bff1bd4b6e70d416e7222d491f9c0c5cee37082387fd6cd532bca0cfad6",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기능사 2회 2026.03.16 ~ 2026.03.20 [빈자리접수 : 2026.03.29 ~ 2026.03.30] 2026.04.04 ~ 2026.04.09 2026.04.22 2026.04.27 ~ 2026.04.30 빈자리접수 : 2026.05.24 ~ 2026.05.25 2026.05.30 ~ 2026.06.14 2026.06.26",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:6792:1:written",
+          "phase": "written",
+          "exam_start": "2026-04-04",
+          "exam_end": "2026-04-09",
+          "result_date": "2026-04-22"
+        },
+        {
+          "id": "qnet-legacy-2026:6792:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-05-30",
+          "exam_end": "2026-06-14",
+          "result_date": "2026-06-26"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:기능사:신발제조기능사",
+      "name": "신발제조기능사",
+      "qnet_code": "7904",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=7904&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/7904.html",
+      "sha256": "3aee55c03cc1608d146c458c072cc1203d7a5954625e10b309cf00a25ea17d88",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기능사 산업수요 맞춤형 고등학교 및 특성화 고등학교 필기시험 면제자 검정 ※ 일반인 필기시험 면제자 응시 불가 2026.05.11 ~ 2026.05.14 2026.06.13 ~ 2026.06.24 2026.07.10 2026년 정기 기능사 3회 2026.06.08 ~ 2026.06.11 [빈자리접수 : 2026.06.21 ~ 2026.06.22] 2026.06.27 ~ 2026.07.02 2026.07.15 2026.07.27 ~ 2026.07.30 빈자리접수 : 2026.08.23 ~ 2026.08.24 2026.08.29 ~ 2026.09.16 2026.10.02",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:7904:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-06-13",
+          "exam_end": "2026-06-24",
+          "result_date": "2026-07-10"
+        },
+        {
+          "id": "qnet-legacy-2026:7904:2:written",
+          "phase": "written",
+          "exam_start": "2026-06-27",
+          "exam_end": "2026-07-02",
+          "result_date": "2026-07-15"
+        },
+        {
+          "id": "qnet-legacy-2026:7904:2:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-08-29",
+          "exam_end": "2026-09-16",
+          "result_date": "2026-10-02"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "NT:기능사:제품응용모델링기능사",
+      "name": "제품응용모델링기능사",
+      "qnet_code": "6793",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=6793&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/6793.html",
+      "sha256": "8e90b6c6ae48795f202244acf0a8c5cec17790960334db1cfc329cb43218b228",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기능사 산업수요 맞춤형 고등학교 및 특성화 고등학교 필기시험 면제자 검정 ※ 일반인 필기시험 면제자 응시 불가 2026.05.11 ~ 2026.05.14 2026.06.13 ~ 2026.06.24 2026.07.10 2026년 정기 기능사 3회 2026.06.08 ~ 2026.06.11 [빈자리접수 : 2026.06.21 ~ 2026.06.22] 2026.06.27 ~ 2026.07.02 2026.07.15 2026.07.27 ~ 2026.07.30 빈자리접수 : 2026.08.23 ~ 2026.08.24 2026.08.29 ~ 2026.09.16 2026.10.02",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:6793:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-06-13",
+          "exam_end": "2026-06-24",
+          "result_date": "2026-07-10"
+        },
+        {
+          "id": "qnet-legacy-2026:6793:2:written",
+          "phase": "written",
+          "exam_start": "2026-06-27",
+          "exam_end": "2026-07-02",
+          "result_date": "2026-07-15"
+        },
+        {
+          "id": "qnet-legacy-2026:6793:2:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-08-29",
+          "exam_end": "2026-09-16",
+          "result_date": "2026-10-02"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    },
+    {
+      "qualification_id": "QN:T:9537",
+      "name": "소비자전문상담사1급",
+      "qnet_code": "9537",
+      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9537&jmInfoDivCcd=B0",
+      "state": "calendar_extracted",
+      "raw_path": "raw/qnet_11_no_future_20261205/9537.html",
+      "sha256": "1e1e105ea891c65efa1dc6fc42d1ac1caf0c4894c32f67cb7223d779d9b7eb33",
+      "schedule_text": "구분,필기원서접수(인터넷)(휴일제외),필기시험(예정자)발표,실기원서접수(휴일제외),실기시험,최종합격자 발표일 항목 순으로 시험일정 안내표 구분 필기원서접수 (인터넷) (휴일제외) 필기시험 필기합격 (예정자)발표 실기원서접수 (휴일제외) 실기시험 최종합격자 발표일 2026년 정기 기사 2회 2026.04.20 ~ 2026.04.23 [빈자리접수 : 2026.05.03 ~ 2026.05.04] 2026.05.09 ~ 2026.05.29 2026.06.10 2026.06.22 ~ 2026.06.25 빈자리접수 : 2026.07.12 ~ 2026.07.13 2026.07.18 ~ 2026.08.05 2026.09.11",
+      "schedule_years": [
+        "2026년"
+      ],
+      "stored_events": [
+        {
+          "id": "qnet-legacy-2026:9537:1:written",
+          "phase": "written",
+          "exam_start": "2026-05-09",
+          "exam_end": "2026-05-29",
+          "result_date": "2026-06-10"
+        },
+        {
+          "id": "qnet-legacy-2026:9537:1:practical_or_oral",
+          "phase": "practical_or_oral",
+          "exam_start": "2026-07-18",
+          "exam_end": "2026-08-05",
+          "result_date": "2026-09-11"
+        }
+      ],
+      "checked_at_kst": "2026-12-05T01:03:30+09:00",
+      "year_2027_status": "not_published_on_checked_item_calendar"
+    }
+  ],
+  "database_written": false,
+  "confirmed_2026_window_correction": {
+    "qualification_id": "NT:기능사:궤도장비정비기능사",
+    "qnet_code": "6051",
+    "event_id": "qnet-legacy-2026:6051:1:practical_or_oral",
+    "round": "2026년 정기 기능사 4회",
+    "first_inspected_stored_exam_end": "2026-12-02",
+    "official_practical_window_start": "2026-11-14",
+    "official_practical_window_end": "2026-12-05",
+    "official_result_date": "2026-12-11",
+    "date_role_warning": "The 2026-12-05 date ends an advertised multi-day practical window; it is not a single nationwide appointment day.",
+    "prepared_importer": "import_qnet_6051_2026_window_correction.py"
+  }
+}

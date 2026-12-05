@@ -1,0 +1,340 @@
+{
+  "checked_at_kst": "2026-12-06T00:12:42+09:00",
+  "scope": "Ninth cohort: nine current PQI private credentials with 2025 acquisitions >1000 and no future event on 2026-12-06. The tenth is CBAW coffee-barista P:2019-001960, audited separately with 22 exact future sittings.",
+  "checked_count": 9,
+  "separate_verified_cohort_member": {
+    "qualification_id": "P:2019-001960",
+    "audit_path": "audit_cbaw_coffee_future_20261206_agent.json",
+    "confirmed_future_sittings": 22
+  },
+  "new_confirmed_exam_or_result_events_in_this_audit": 0,
+  "shared_db_modified": false,
+  "official_sources": {
+    "kutest_landing": {
+      "url": "https://kutest.kr/",
+      "raw_path": "raw/private_ninth10_kutest_landing_20261206_agent.html",
+      "sha256": "dd375bba737e094d242311623e7631526f97feef0d6fd0ee931fcb4d15bdc117",
+      "bytes": 921,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "kutest_config": {
+      "url": "https://kutest.kr/config.js",
+      "raw_path": "raw/private_ninth10_kutest_config_20261206_agent.js",
+      "sha256": "415562f8eaa2d0406984e3c12294284587c80c1bd20339e3bf14282b2b72fcbb",
+      "bytes": 110,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "kutest_public_api": {
+      "url": "https://api.kutest.kr/tests/",
+      "raw_path": "raw/private_ninth10_kutest_public_api_20261206_agent.json",
+      "sha256": "08676cba3c79cde52d50b54bc1ce3864318dbc8169ab812fe0223ac10e36add9",
+      "bytes": 59,
+      "http_status": 401,
+      "encoding": "utf-8"
+    },
+    "kofa_redirect": {
+      "url": "http://kofa.co.kr/",
+      "raw_path": "raw/private_ninth10_kofa_redirect_20261206_agent.html",
+      "sha256": "2541004ec4d9176bebbe34ce47c84ffb06eb86df867250daf3366b0326d5d5f5",
+      "bytes": 795,
+      "http_status": 200,
+      "encoding": "euc-kr"
+    },
+    "ekcdi_guide": {
+      "url": "https://www.ekcdi.co.kr/html/notice/guide.php?bc_id=bbs_guide&mode=view&seq=7",
+      "raw_path": "raw/private_ninth10_ekcdi_guide_20261206_agent.html",
+      "sha256": "18b35a94f8b3a6df67307b0be78788ed629056829830934197863d2af9850fe6",
+      "bytes": 30461,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "hanjin_license": {
+      "url": "https://www.hanjinsabre.com/Education/License",
+      "raw_path": "raw/private_ninth10_hanjin_license_20261206_agent.html",
+      "sha256": "287874c08ea92455e76ba91ad8f226517a397355d4d89dac749a8dae595115a5",
+      "bytes": 107707,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "kdca_exam": {
+      "url": "https://kdca.io/exam?ct=nft",
+      "raw_path": "raw/private_ninth10_kdca_exam_20261206_agent.html",
+      "sha256": "beffd161fae771e7bb4e52856e5e9abc66b364b968570c8cf7fa1d5fda93fcce",
+      "bytes": 133848,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "eva_home": {
+      "url": "https://www.evawpet.com/",
+      "raw_path": "raw/private_ninth10_eva_home_20261206_agent.html",
+      "sha256": "bee38e69e4fb34a2e765291cab0fe9016c3973b86121dca8226f30d3e78c0105",
+      "bytes": 808367,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "fp_cpe": {
+      "url": "https://test.fpkorea.com/schedule/?ct=cpe",
+      "raw_path": "raw/private_ninth10_fp_cpe_20261206_agent.html",
+      "sha256": "2263f3166a640125d8139135c58acfe1246b9ad4acf7c253e11a7d72acc710a2",
+      "bytes": 31312,
+      "http_status": 200,
+      "encoding": "utf-8"
+    },
+    "hbaduk_main": {
+      "url": "http://www.hbaduk.com/main.html",
+      "raw_path": "raw/private_ninth10_hbaduk_main_20261206_agent.html",
+      "sha256": "66cd3e07972c9143973effc4801fb18dff85e04bcaba07332c90753c1617192c",
+      "bytes": 14071,
+      "http_status": 200,
+      "encoding": "euc-kr"
+    }
+  },
+  "access_failures": [
+    {
+      "url": "https://www.cbak.co.kr",
+      "failure": "DNS resolution failed, as did apex and HTTP variants"
+    },
+    {
+      "url": "http://www.bulnan.co.kr",
+      "failure": "DNS resolution failed after kofa.co.kr meta redirect"
+    },
+    {
+      "url": "https://www.hbaduk.com",
+      "failure": "TLS certificate validation failed; HTTP main page captured"
+    },
+    {
+      "url": "https://kofa.co.kr",
+      "failure": "TLS certificate validation failed; HTTP redirect page captured"
+    }
+  ],
+  "checked": [
+    {
+      "qualification_id": "P:2023-006090",
+      "name": "통·번역사자격시험",
+      "issuer": "(주) 케이비티영어교육",
+      "registration_number": "2023-006090",
+      "acquisitions_2025": 1511,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=109829",
+        "raw_path": "raw/private_ninth10_pqi_2023_006090_20261206_agent.html",
+        "sha256": "8f072249ed874d946e03313b05224dcdbd94b203e094f334c7ab6a6e7a7aff77",
+        "bytes": 62292,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "(주) 케이비티영어교육",
+        "listed_homepage": "kutest.kr",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "kutest_landing",
+        "kutest_config",
+        "kutest_public_api"
+      ],
+      "status": "official_spa_calendar_login_restricted",
+      "finding": "PQI identifies KBT English Education and kutest.kr. Its landing page is a client-rendered app; its configured official /tests/ API returned 401 without an account. No publicly verified future sitting was available from these primary endpoints."
+    },
+    {
+      "qualification_id": "P:2013-0972",
+      "name": "커피바리스타",
+      "issuer": "사단법인한국관광음식문화협회",
+      "registration_number": "2013-0972",
+      "acquisitions_2025": 1315,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8187",
+        "raw_path": "raw/private_ninth10_pqi_2013_0972_20261206_agent.html",
+        "sha256": "f09b42d1c444da2685e991554b96c2230f865ad54159838a5a06135b1c5e933d",
+        "bytes": 65006,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "사단법인한국관광음식문화협회",
+        "listed_homepage": "kofa.co.kr",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "kofa_redirect"
+      ],
+      "status": "issuer_site_redirect_target_unavailable",
+      "finding": "PQI points to kofa.co.kr, whose HTTP landing page meta-redirects to bulnan.co.kr. That target failed DNS resolution during this audit; the HTTPS kofa endpoint also failed TLS verification. No official future calendar could be read."
+    },
+    {
+      "qualification_id": "P:2009-0207",
+      "name": "6시그마프로젝트자격인증",
+      "issuer": "주식회사 한국커리어개발원",
+      "registration_number": "2009-0207",
+      "acquisitions_2025": 1307,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1206",
+        "raw_path": "raw/private_ninth10_pqi_2009_0207_20261206_agent.html",
+        "sha256": "b11906d0ebfcd57c0a6c2811021b4ef4ed6d38d086992406f7cae9e4448dbbcd",
+        "bytes": 79076,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "주식회사 한국커리어개발원",
+        "listed_homepage": "www.ekcdi.co.kr",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "ekcdi_guide"
+      ],
+      "status": "individual_exam_datetime_selected_after_training",
+      "finding": "The issuer's 6 Sigma qualification guidance says candidates select their preferred exam date/time after training. This is an individual assessment, so no common future exam day is published."
+    },
+    {
+      "qualification_id": "P:2015-000456",
+      "name": "커피바리스타",
+      "issuer": "(주) 월드커피바리스타협회",
+      "registration_number": "2015-000456",
+      "acquisitions_2025": 1259,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=22240",
+        "raw_path": "raw/private_ninth10_pqi_2015_000456_20261206_agent.html",
+        "sha256": "4ccf3fb4ced666f50d47d79e9b7c1b40b396c9ebea8cfa44d4fad8cd53b2c7d3",
+        "bytes": 65368,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "(주) 월드커피바리스타협회",
+        "listed_homepage": "www.cbak.co.kr",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [],
+      "status": "listed_issuer_domain_unresolved",
+      "finding": "PQI points to cbak.co.kr for this issuer. Both apex and www, HTTP and HTTPS, failed DNS resolution. The similarly named cbaw.co.kr is a different issuer and registration number; its 22 published exam sittings must not be mapped here."
+    },
+    {
+      "qualification_id": "P:2018-002754",
+      "name": "국제선항공예약",
+      "issuer": "한진세이버(주)",
+      "registration_number": "2018-002754",
+      "acquisitions_2025": 1257,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51784",
+        "raw_path": "raw/private_ninth10_pqi_2018_002754_20261206_agent.html",
+        "sha256": "e8b79f46ba41a80e40bdcb01cffb80ef9087cb5f01d311f48cce7e5b91f740db",
+        "bytes": 61690,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "한진세이버(주)",
+        "listed_homepage": "www.hanjinsabre.com",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "hanjin_license"
+      ],
+      "status": "issuer_credential_guide_no_future_calendar",
+      "finding": "Hanjin Sabre's official credential page explicitly identifies registration 2018-002754 and grades 1/2, but provides no 2026-12/2027/2028 sitting date. Course dates are distinct."
+    },
+    {
+      "qualification_id": "P:2023-005987",
+      "name": "NFT인증평가사",
+      "issuer": "한국데이터공인인증원 주식회사",
+      "registration_number": "2023-005987",
+      "acquisitions_2025": 1060,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=107678",
+        "raw_path": "raw/private_ninth10_pqi_2023_005987_20261206_agent.html",
+        "sha256": "bab021c131a0f4b2f74a6aab1add241ed98b91242bacf9158552a3dd83447bdd",
+        "bytes": 58937,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "한국데이터공인인증원 주식회사",
+        "listed_homepage": "kornft.org",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "kdca_exam"
+      ],
+      "status": "issuer_online_exam_no_dated_public_sitting",
+      "finding": "The issuer's NFT exam system explicitly identifies registration 2023-005987 and provides online study and examination/application links, but no dated shared future sitting on the checked public page."
+    },
+    {
+      "qualification_id": "P:2020-005038",
+      "name": "애견미용사",
+      "issuer": "(주)웨이브홀딩스",
+      "registration_number": "2020-005038",
+      "acquisitions_2025": 1020,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=78276",
+        "raw_path": "raw/private_ninth10_pqi_2020_005038_20261206_agent.html",
+        "sha256": "43f83862184cdf1d6de9203a75af2ff8f1418b112c35a339981f0c1ab85f1477",
+        "bytes": 58946,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "(주)웨이브홀딩스",
+        "listed_homepage": "www.evawpet.com",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "eva_home"
+      ],
+      "status": "issuer_training_site_no_exam_calendar",
+      "finding": "PQI points to evawpet.com. Its public pet grooming academy home shows training information, without a dated 2026-12/2027/2028 exam for registration 2020-005038."
+    },
+    {
+      "qualification_id": "P:2021-005427",
+      "name": "연금상담전문가",
+      "issuer": "사단법인한국에프피협회",
+      "registration_number": "2021-005427",
+      "acquisitions_2025": 1842,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=88704",
+        "raw_path": "raw/private_ninth10_pqi_2021_005427_20261206_agent.html",
+        "sha256": "7879dfe69652aaeb931a4dec2061cc5a3c2ee231e9b2392b94841b108f26bc0e",
+        "bytes": 53371,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "사단법인한국에프피협회",
+        "listed_homepage": "www.fpkorea.com",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "fp_cpe"
+      ],
+      "status": "2027_round_unpublished_last_2026_result_past",
+      "finding": "The 한국FP협회 official CPE schedule lists only 2026 rounds. Its last displayed round was 2026-11-07 with result 2026-11-19; both passed. No exact 2027 date is published there."
+    },
+    {
+      "qualification_id": "P:2010-0482",
+      "name": "바둑급증",
+      "issuer": "한국바둑협회",
+      "registration_number": "2010-0482",
+      "acquisitions_2025": 1419,
+      "catalog_future_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=2151",
+        "raw_path": "raw/private_ninth10_pqi_2010_0482_20261206_agent.html",
+        "sha256": "a9c73645e809bf49e9044e04b6bfcf7a1d35ed91a02468f5b482dda3cea2004c",
+        "bytes": 229375,
+        "http_status": 200,
+        "encoding": "utf-8",
+        "registration_matched": true,
+        "issuer_matched": "한국바둑협회",
+        "listed_homepage": "www.hbaduk.com",
+        "published_exam_schedule": ""
+      },
+      "official_source_keys": [
+        "hbaduk_main"
+      ],
+      "status": "issuer_site_integrity_problem_no_official_calendar",
+      "finding": "PQI identifies 한국바둑협회/hbaduk.com, distinct from 한국기원/baduk.or.kr. The HTTP main page contains unrelated advertising/spam and old 2019 association items, with no trustworthy dated qualification schedule. HTTPS certificate validation fails."
+    }
+  ],
+  "method_limit": "No candidate date was inferred from an individual-selected test time, course date, expired 2026 round, a similarly named issuer, an inaccessible login or domain, or a contaminated page. Access failure does not prove no exam exists."
+}

@@ -1,0 +1,828 @@
+{
+  "checked_at_kst": "2026-12-06T00:03:09+09:00",
+  "as_of_kst_date": "2026-12-06",
+  "qualification_id": "P:2019-001960",
+  "qualification_name": "커피바리스타",
+  "issuer": "사)월드커피바리스타협회",
+  "registration_number": "2019-001960",
+  "acquisitions_2025_grade2": 952,
+  "acquisitions_2025_grade1": 55,
+  "acquisitions_2025_total": 1007,
+  "lifetime_acquisitions_lower_bound": 1007,
+  "shared_db_modified": false,
+  "existing_future_events": 0,
+  "pqi_source": {
+    "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=62568",
+    "raw_path": "raw/cbaw_coffee_pqi_20261206_agent.html",
+    "sha256": "49bdd76983f42e37f504c5530179b1d812fe237ef6407cdf7742037c04f24227",
+    "bytes": 64288,
+    "http_status": 200,
+    "body_encoding": "utf-8",
+    "registration_matched": "2019-001960",
+    "issuer_matched": "사)월드커피바리스타협회",
+    "listed_homepage": "www.cbaw.co.kr"
+  },
+  "issuer_profile_source": {
+    "url": "https://www.cbaw.co.kr/page/sub2_1.php",
+    "raw_path": "raw/cbaw_coffee_issuer_profile_20261206_agent.html",
+    "sha256": "9b2f21beb2e5da14f5491958bd9d83c04ae561cb512c4d8acf14ceab6874b413",
+    "bytes": 18197,
+    "http_status": 200,
+    "body_encoding": "utf-8"
+  },
+  "official_calendar_pages": [
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=1",
+      "raw_path": "raw/cbaw_coffee_venue_page01_20261206_agent.html",
+      "sha256": "9300c92873bec8bd8c88dea3b4d88556e312c9975cfc534c4a19256372d98a5a",
+      "bytes": 24840,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 10
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=2",
+      "raw_path": "raw/cbaw_coffee_venue_page02_20261206_agent.html",
+      "sha256": "c45c1c4a1511081e24e1d3aad463d95d955fb85e2cd990a08ba544c9edb2a6c5",
+      "bytes": 24846,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 7
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=3",
+      "raw_path": "raw/cbaw_coffee_venue_page03_20261206_agent.html",
+      "sha256": "ada28188768f4d85c069b762567b84bc75734a937e6a945694ab13256ad7746f",
+      "bytes": 24904,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 4
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=4",
+      "raw_path": "raw/cbaw_coffee_venue_page04_20261206_agent.html",
+      "sha256": "89558f7b4cb9547b7aec0c472daf0240899421e0aff3faca553f56cb1559c0e1",
+      "bytes": 24851,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=5",
+      "raw_path": "raw/cbaw_coffee_venue_page05_20261206_agent.html",
+      "sha256": "56024444fda8056f0eb862a4c87205b2ce488d1c825ef1cac3c03d69ff52165e",
+      "bytes": 24873,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 1
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=6",
+      "raw_path": "raw/cbaw_coffee_venue_page06_20261206_agent.html",
+      "sha256": "215404b3f953fec3f716ec2c5a049baf230283ceadc31b352ed1270fba2f116a",
+      "bytes": 24888,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=7",
+      "raw_path": "raw/cbaw_coffee_venue_page07_20261206_agent.html",
+      "sha256": "3d65985902a248414ac2db8dc72b728636621c09e43e64f461ae4199a27dd6df",
+      "bytes": 24857,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=8",
+      "raw_path": "raw/cbaw_coffee_venue_page08_20261206_agent.html",
+      "sha256": "0ac0ffb3b357ab969ae716726424f90a729178570921817a6c1620490d10c8b1",
+      "bytes": 24861,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=9",
+      "raw_path": "raw/cbaw_coffee_venue_page09_20261206_agent.html",
+      "sha256": "8a7660d759d0406106533703ce1b4a49f0c04db19e3a9fa8da180989629c4a69",
+      "bytes": 24869,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=10",
+      "raw_path": "raw/cbaw_coffee_venue_page10_20261206_agent.html",
+      "sha256": "90e10d1828d32f139c15492e8438f85022506b4583f30832ba9c522c131c3a26",
+      "bytes": 24909,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=11",
+      "raw_path": "raw/cbaw_coffee_venue_page11_20261206_agent.html",
+      "sha256": "02554f312cf7fe3145d29f0d652eb87ced57d24e8aee8c3d7457befc7ddccea6",
+      "bytes": 24940,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=12",
+      "raw_path": "raw/cbaw_coffee_venue_page12_20261206_agent.html",
+      "sha256": "1d742b93c553599df627f3084abde62062d1b5bc564b7be9f74e8c54680591c3",
+      "bytes": 24943,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=13",
+      "raw_path": "raw/cbaw_coffee_venue_page13_20261206_agent.html",
+      "sha256": "e84458971499b0394997ec578e2b9d2aac91a880674e3c51245743868215e817",
+      "bytes": 24940,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=14",
+      "raw_path": "raw/cbaw_coffee_venue_page14_20261206_agent.html",
+      "sha256": "9a225a2bc70bd8028fae94a6837ee3921c5fcc1a0605dde02c6a11f933832af9",
+      "bytes": 24991,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    },
+    {
+      "url": "https://www.cbaw.co.kr/page/sub2_list.php?page=15",
+      "raw_path": "raw/cbaw_coffee_venue_page15_20261206_agent.html",
+      "sha256": "bcc0b1fcb8fecd7a0a7da22674bb012c1ff4c84b4d35d9aeee2f87d7ecbec8e2",
+      "bytes": 24968,
+      "http_status": 200,
+      "body_encoding": "utf-8",
+      "published_rows": 10,
+      "selected_future_rows": 0
+    }
+  ],
+  "published_coffee_future_rows": 22,
+  "unique_coffee_future_sessions": 22,
+  "sessions": [
+    {
+      "exam_date": "2026-12-08",
+      "exam_time": "09:30",
+      "venue": "신정고등학교",
+      "grade": "1급",
+      "phase": "practical",
+      "registration_start": "2026-11-17",
+      "registration_end": "2026-12-01",
+      "canonical_page": 3,
+      "canonical_row": 4,
+      "official_rows": [
+        {
+          "page": 3,
+          "row": 4,
+          "venue": "신정고등학교",
+          "qualification_phase": "커피바리스타 1급 [실기]",
+          "exam_at": "2026-12-08 09:30",
+          "registration_raw": "2026-11-17~2026-12-01",
+          "capacity_raw": "4명",
+          "fee_raw": "110,000원",
+          "grade": "1급",
+          "phase": "practical",
+          "exam_date": "2026-12-08",
+          "exam_time": "09:30",
+          "registration_start": "2026-11-17",
+          "registration_end": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-08",
+      "exam_time": "11:00",
+      "venue": "엠오씨",
+      "grade": "2급",
+      "phase": "written",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-06",
+      "canonical_page": 1,
+      "canonical_row": 2,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 2,
+          "venue": "엠오씨",
+          "qualification_phase": "커피바리스타 2급 [필기]",
+          "exam_at": "2026-12-08 11:00",
+          "registration_raw": "2026-12-04~2026-12-06",
+          "capacity_raw": "1명",
+          "fee_raw": "33,000원",
+          "grade": "2급",
+          "phase": "written",
+          "exam_date": "2026-12-08",
+          "exam_time": "11:00",
+          "registration_start": "2026-12-04",
+          "registration_end": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-09",
+      "exam_time": "14:00",
+      "venue": "진성여자고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-17",
+      "registration_end": "2026-12-02",
+      "canonical_page": 3,
+      "canonical_row": 6,
+      "official_rows": [
+        {
+          "page": 3,
+          "row": 6,
+          "venue": "진성여자고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-09 14:00",
+          "registration_raw": "2026-11-17~2026-12-02",
+          "capacity_raw": "14명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-09",
+          "exam_time": "14:00",
+          "registration_start": "2026-11-17",
+          "registration_end": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-10",
+      "exam_time": "13:30",
+      "venue": "인천서희학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-03",
+      "canonical_page": 1,
+      "canonical_row": 7,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 7,
+          "venue": "인천서희학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-10 13:30",
+          "registration_raw": "2026-12-01~2026-12-03",
+          "capacity_raw": "4명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-10",
+          "exam_time": "13:30",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-15",
+      "exam_time": "11:00",
+      "venue": "(주)어반라이트",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-25",
+      "registration_end": "2026-12-08",
+      "canonical_page": 2,
+      "canonical_row": 7,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 7,
+          "venue": "(주)어반라이트",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-15 11:00",
+          "registration_raw": "2026-11-25~2026-12-08",
+          "capacity_raw": "4명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-15",
+          "exam_time": "11:00",
+          "registration_start": "2026-11-25",
+          "registration_end": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-15",
+      "exam_time": "15:30",
+      "venue": "양산희망학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-08",
+      "canonical_page": 1,
+      "canonical_row": 10,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 10,
+          "venue": "양산희망학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-15 15:30",
+          "registration_raw": "2026-12-01~2026-12-08",
+          "capacity_raw": "6명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-15",
+          "exam_time": "15:30",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-16",
+      "exam_time": "15:00",
+      "venue": "스타셰프실용전문학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-09",
+      "canonical_page": 1,
+      "canonical_row": 3,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 3,
+          "venue": "스타셰프실용전문학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-16 15:00",
+          "registration_raw": "2026-12-04~2026-12-09",
+          "capacity_raw": "4명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-16",
+          "exam_time": "15:00",
+          "registration_start": "2026-12-04",
+          "registration_end": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-16",
+      "exam_time": "16:00",
+      "venue": "진성여자고등학교",
+      "grade": "2급",
+      "phase": "written",
+      "registration_start": "2026-11-25",
+      "registration_end": "2026-12-09",
+      "canonical_page": 2,
+      "canonical_row": 8,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 8,
+          "venue": "진성여자고등학교",
+          "qualification_phase": "커피바리스타 2급 [필기]",
+          "exam_at": "2026-12-16 16:00",
+          "registration_raw": "2026-11-25~2026-12-09",
+          "capacity_raw": "13명",
+          "fee_raw": "33,000원",
+          "grade": "2급",
+          "phase": "written",
+          "exam_date": "2026-12-16",
+          "exam_time": "16:00",
+          "registration_start": "2026-11-25",
+          "registration_end": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-16",
+      "exam_time": "16:00",
+      "venue": "철원여자고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-27",
+      "registration_end": "2026-12-09",
+      "canonical_page": 2,
+      "canonical_row": 2,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 2,
+          "venue": "철원여자고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-16 16:00",
+          "registration_raw": "2026-11-27~2026-12-09",
+          "capacity_raw": "4명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-16",
+          "exam_time": "16:00",
+          "registration_start": "2026-11-27",
+          "registration_end": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-17",
+      "exam_time": "11:00",
+      "venue": "문경공업고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-18",
+      "registration_end": "2026-12-10",
+      "canonical_page": 3,
+      "canonical_row": 1,
+      "official_rows": [
+        {
+          "page": 3,
+          "row": 1,
+          "venue": "문경공업고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-17 11:00",
+          "registration_raw": "2026-11-18~2026-12-10",
+          "capacity_raw": "5명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-17",
+          "exam_time": "11:00",
+          "registration_start": "2026-11-18",
+          "registration_end": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-17",
+      "exam_time": "15:00",
+      "venue": "창원동백학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-12-10",
+      "canonical_page": 2,
+      "canonical_row": 9,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 9,
+          "venue": "창원동백학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-17 15:00",
+          "registration_raw": "2026-11-24~2026-12-10",
+          "capacity_raw": "5명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-17",
+          "exam_time": "15:00",
+          "registration_start": "2026-11-24",
+          "registration_end": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-18",
+      "exam_time": "09:00",
+      "venue": "한국경진학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-03",
+      "registration_end": "2026-12-11",
+      "canonical_page": 5,
+      "canonical_row": 8,
+      "official_rows": [
+        {
+          "page": 5,
+          "row": 8,
+          "venue": "한국경진학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-18 09:00",
+          "registration_raw": "2026-11-03~2026-12-11",
+          "capacity_raw": "6명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-18",
+          "exam_time": "09:00",
+          "registration_start": "2026-11-03",
+          "registration_end": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-18",
+      "exam_time": "09:30",
+      "venue": "부산혜성학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-03",
+      "registration_end": "2026-12-11",
+      "canonical_page": 1,
+      "canonical_row": 5,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 5,
+          "venue": "부산혜성학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-18 09:30",
+          "registration_raw": "2026-12-03~2026-12-11",
+          "capacity_raw": "15명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-18",
+          "exam_time": "09:30",
+          "registration_start": "2026-12-03",
+          "registration_end": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-22",
+      "exam_time": "09:00",
+      "venue": "대현고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-17",
+      "registration_end": "2026-12-15",
+      "canonical_page": 3,
+      "canonical_row": 3,
+      "official_rows": [
+        {
+          "page": 3,
+          "row": 3,
+          "venue": "대현고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-22 09:00",
+          "registration_raw": "2026-11-17~2026-12-15",
+          "capacity_raw": "8명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-22",
+          "exam_time": "09:00",
+          "registration_start": "2026-11-17",
+          "registration_end": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-22",
+      "exam_time": "10:00",
+      "venue": "창인학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-24",
+      "registration_end": "2026-12-15",
+      "canonical_page": 2,
+      "canonical_row": 10,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 10,
+          "venue": "창인학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-22 10:00",
+          "registration_raw": "2026-11-24~2026-12-15",
+          "capacity_raw": "4명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-22",
+          "exam_time": "10:00",
+          "registration_start": "2026-11-24",
+          "registration_end": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-22",
+      "exam_time": "12:00",
+      "venue": "양산희망학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-15",
+      "canonical_page": 1,
+      "canonical_row": 9,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 9,
+          "venue": "양산희망학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-22 12:00",
+          "registration_raw": "2026-12-01~2026-12-15",
+          "capacity_raw": "7명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-22",
+          "exam_time": "12:00",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-22",
+      "exam_time": "18:30",
+      "venue": "양산희망학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-15",
+      "canonical_page": 1,
+      "canonical_row": 8,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 8,
+          "venue": "양산희망학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-22 18:30",
+          "registration_raw": "2026-12-01~2026-12-15",
+          "capacity_raw": "5명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-22",
+          "exam_time": "18:30",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-23",
+      "exam_time": "09:00",
+      "venue": "광주전자공업고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-16",
+      "canonical_page": 1,
+      "canonical_row": 1,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 1,
+          "venue": "광주전자공업고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-23 09:00",
+          "registration_raw": "2026-12-04~2026-12-16",
+          "capacity_raw": "7명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-23",
+          "exam_time": "09:00",
+          "registration_start": "2026-12-04",
+          "registration_end": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-23",
+      "exam_time": "09:00",
+      "venue": "함월고등학교",
+      "grade": "1급",
+      "phase": "practical",
+      "registration_start": "2026-12-03",
+      "registration_end": "2026-12-16",
+      "canonical_page": 1,
+      "canonical_row": 4,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 4,
+          "venue": "함월고등학교",
+          "qualification_phase": "커피바리스타 1급 [실기]",
+          "exam_at": "2026-12-23 09:00",
+          "registration_raw": "2026-12-03~2026-12-16",
+          "capacity_raw": "1명",
+          "fee_raw": "110,000원",
+          "grade": "1급",
+          "phase": "practical",
+          "exam_date": "2026-12-23",
+          "exam_time": "09:00",
+          "registration_start": "2026-12-03",
+          "registration_end": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-23",
+      "exam_time": "09:00",
+      "venue": "함월고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-25",
+      "registration_end": "2026-12-16",
+      "canonical_page": 2,
+      "canonical_row": 6,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 6,
+          "venue": "함월고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-23 09:00",
+          "registration_raw": "2026-11-25~2026-12-16",
+          "capacity_raw": "10명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-23",
+          "exam_time": "09:00",
+          "registration_start": "2026-11-25",
+          "registration_end": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "exam_date": "2026-12-23",
+      "exam_time": "14:00",
+      "venue": "명도복지관",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-11-27",
+      "registration_end": "2026-12-16",
+      "canonical_page": 2,
+      "canonical_row": 1,
+      "official_rows": [
+        {
+          "page": 2,
+          "row": 1,
+          "venue": "명도복지관",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2026-12-23 14:00",
+          "registration_raw": "2026-11-27~2026-12-16",
+          "capacity_raw": "6명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2026-12-23",
+          "exam_time": "14:00",
+          "registration_start": "2026-11-27",
+          "registration_end": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "exam_date": "2027-01-05",
+      "exam_time": "09:30",
+      "venue": "진도실업고등학교",
+      "grade": "2급",
+      "phase": "practical",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-29",
+      "canonical_page": 1,
+      "canonical_row": 6,
+      "official_rows": [
+        {
+          "page": 1,
+          "row": 6,
+          "venue": "진도실업고등학교",
+          "qualification_phase": "커피바리스타 2급 [실기]",
+          "exam_at": "2027-01-05 09:30",
+          "registration_raw": "2026-12-01~2026-12-29",
+          "capacity_raw": "11명",
+          "fee_raw": "66,000원",
+          "grade": "2급",
+          "phase": "practical",
+          "exam_date": "2027-01-05",
+          "exam_time": "09:30",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-29"
+        }
+      ]
+    }
+  ],
+  "scope_note": "Only coffee-barista rows matching grades 1 or 2 and written/practical are included. Latte-art and hand-drip rows in the same issuer calendar are other qualifications. Hamwol High School has separate grade-1 and grade-2 practical sittings at 2026-12-23 09:00; both are retained. Result dates are absent from the checked table and remain null. Pages 1-15 were scanned; pages 7-15 contain no future coffee-barista row."
+}
