@@ -1,0 +1,77 @@
+{
+  "checked_at_kst": "2026-12-06 01:52:00 KST",
+  "scope": "2026년 공식 공고로 확인한 과거 시험 2개 자격의 1차·2차 단계. 2027년 미래 일정으로 사용하지 않음.",
+  "qualifications": [
+    {
+      "qualification_id": "NP:전문간호사",
+      "name": "전문간호사",
+      "managing_body": "대한간호협회",
+      "source_id": "kna-apn-2026-round23-20261206-agent",
+      "source": {
+        "title": "대한간호협회 2026년도 제23회 전문간호사 자격시험 일정",
+        "url": "https://exam.koreanursing.or.kr/www/front/exam/schedule.do",
+        "raw_path": "raw/kna_apn_2026_schedule_20261206_national_agent.html",
+        "bytes": 58188,
+        "sha256": "aa909336453b2209d00adf99b0183e041fe66e6c3de4201f3adf834e6486950f"
+      },
+      "method_url": "https://exam.koreanursing.or.kr/www/front/exam/info.do",
+      "scope_note": "일정 페이지의 표제는 제23회 전문간호사 자격시험 전체이다. 13개 전문 분야 중 특정 분야만의 일정이 아니다. 1차 면제자도 같은 원서접수 기간을 사용한다. 2차의 7월 24일~31일은 별도 원서접수가 아닌 응시수수료 납부 기간이다.",
+      "events": [
+        {
+          "stage": 1,
+          "phase_raw": "1차 선택형 필기시험",
+          "registration_start": "2026-05-06",
+          "registration_end": "2026-05-15",
+          "exam_start": "2026-07-05",
+          "result_date": "2026-07-24"
+        },
+        {
+          "stage": 2,
+          "phase_raw": "2차 사례기반 서술형 필기시험",
+          "registration_start": "2026-05-06",
+          "registration_end": "2026-05-15",
+          "exam_start": "2026-08-23",
+          "result_date": "2026-09-18"
+        }
+      ]
+    },
+    {
+      "qualification_id": "NP:연구실안전관리사",
+      "name": "연구실안전관리사",
+      "managing_body": "한국생산성본부",
+      "source_id": "msit-lab-safety-2026-round5-20261206-agent",
+      "source": {
+        "title": "과학기술정보통신부 공고 제2026-0350호 제5회 연구실안전관리사 시험 시행계획",
+        "url": "https://global.inu.ac.kr/bbs/safety/358/382473/download",
+        "raw_path": "raw/msit_lab_safety_2026_plan_20261206_national_agent.pdf",
+        "bytes": 908014,
+        "sha256": "4d8e158310c0aa08a25d08cb0ce07d3ae969a82ef2d0fdd61865df7c35b38e1d"
+      },
+      "final_result_confirmation": {
+        "url": "https://www.msit.go.kr/bbs/view.do?bbsSeqNo=96&mId=310&mPid=121&nttSeqNo=3186641&sCode=user",
+        "raw_path": "raw/msit_lab_safety_2026_final_20261206_national_agent.html",
+        "bytes": 140914,
+        "sha256": "ccb79b1594a0dc4215e42a775e70933971ed58acba97fb4648a8ce91acc7c418"
+      },
+      "scope_note": "과기정통부가 작성하고 한국생산성본부가 공동 공고한 PDF를 국립 인천대학교 게시판에서 보존하였다. 2차는 실기가 아닌 단답형 및 서술형 시험이다. 2027년 교육 및 훈련 시행계획은 자격시험 일정이 아니다.",
+      "events": [
+        {
+          "stage": 1,
+          "phase_raw": "제1차 선택형 필기시험",
+          "registration_start": "2026-05-04",
+          "registration_end": "2026-05-15",
+          "exam_start": "2026-07-11",
+          "result_date": "2026-08-05"
+        },
+        {
+          "stage": 2,
+          "phase_raw": "제2차 단답형 및 서술형 필기시험",
+          "registration_start": "2026-08-31",
+          "registration_end": "2026-09-11",
+          "exam_start": "2026-10-03",
+          "result_date": "2026-11-09"
+        }
+      ]
+    }
+  ]
+}

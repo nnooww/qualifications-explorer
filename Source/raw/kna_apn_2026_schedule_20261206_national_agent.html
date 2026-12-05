@@ -1,0 +1,1913 @@
+<!DOCTYPE HTML>
+
+
+
+
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="author" content="iosys" />
+	<!-- 캐시 방지 -->
+	<meta http-equiv="Pragma" content="No-Cache"/>
+	<meta http-equiv="Cache-Control" content="no-cache; must-revalidate; no-store"/>
+	<meta http-equiv="cache-control" content="max-age=0">
+	<meta http-equiv="Expires" content="0"/>
+	<meta http-equiv="expires" content="Tue, 01 Jan 1980 1:00:00 GMT">
+	<meta name="og:site_name" content="대한간호협회 자격시험 관리시스템" />
+	<meta name="og:title" content="대한간호협회 자격시험 관리시스템" />
+	<meta name="og:description" content="대한간호협회 자격시험 관리시스템" />
+	<meta name="description" content="대한간호협회 자격시험 관리시스템" />
+	<meta name="keywords" content="대한간호협회, 전문간호사, 전문간호사자격시험, 보험심사관리사, 보험심사관리사자격시험, 보험심사간호사"/>
+	
+	<title>대한간호협회 자격시험 관리시스템</title>
+	
+	<link rel="stylesheet" type="text/css" href="/www/assets/style/common/font.css?ver=271201" />
+	<link rel="stylesheet" type="text/css" href="/www/assets/plugins/bootstrap.css?ver=271201" />
+	<link rel="stylesheet" type="text/css" href="/www/assets/style/common/iosys.css?ver=271201" />
+	<link rel="stylesheet" type="text/css" href="/www/assets/style/pages/style.css?ver=271201" />
+	<link rel="stylesheet" type="text/css" href="/www/assets/style/common/iosys_fix.css?ver=271201" />
+	<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:100,300,400,500,700,900&display=swap&subset=korean" rel="stylesheet">
+	<link rel="stylesheet" type="text/css" href="/www/assets/plugins/xeicon.min.css" />
+	<link rel="stylesheet" type="text/css" href="/www/assets/plugins/aos.css" />
+	
+	
+	<script type="text/javascript" src="/www/js/plugins/jquery.js"></script>
+	<script type="text/javascript" src="/www/js/plugins/jquery.bpopup.min.js"></script>
+	<script type="text/javascript" src="/www/js/plugins/bootstrap.js"></script>
+	<script type="text/javascript" src="/www/js/plugins/bootstrap-toggle.js"></script>
+	<script type="text/javascript" src="/www/js/plugins/vue.js"></script>
+	<script type="text/javascript" src="/www/js/plugins/vue-i18n.js"></script>
+	<script type="text/javascript" src="/www/js/iosys/globals-messages.js?ver=271201"></script>
+	<script type="text/javascript" src="/www/js/iosys/common.js?ver=271201"></script>
+	<script type="text/javascript" src="/www/js/iosys/sitefunction.js?ver=271201"></script>
+	<script type="text/javascript" src="/www/js/iosys/menu.js?ver=271201"></script>
+	<script type="text/javascript" src="/www/js/iosys/pine.js?ver=271201"></script>
+	<script type="text/javascript" src="/www/js/plugins/aos.js"></script>
+	<script type="text/javascript">
+		var contextRoot 	= "/www";
+		var membType 		= "";
+		var ssoMembIden 	= "";
+		var ssoMembToken	= "";
+		var ssoMnucd		= "B020";
+		var ssoMnuLoginFlg	= "N";
+		var language		= ""; // 기본 언어.
+		var site			= "FRONT";
+		
+		try{
+			AOS.init();			
+		}catch(e){}
+		var a_num = "";
+		var b_num = "";
+		var c_num = "";
+	</script>
+</head>
+<body>
+	<div id="wrap">
+		
+<div id="def-component" v-cloak>
+	<div class="pop-layer" v-if="visible" > <!-- 전체영역(body 전체) -->
+		<div class="pop-view">
+			<div class="pop-body">
+				<div class="pop-icon">
+					<template v-if="kind != undefined && kind != '' && ['SUCCESS', 'CHECK', 'WARNING', 'REMOVE', 'INFO', 'LOADING'].indexOf(kind) > -1">
+						<img v-if="kind == 'INFO'" src="/www/assets/img/comm/ico-pop1.png" alt="">
+						<img v-if="kind == 'WARNING'" src="/www/assets/img/comm/ico-pop2.png" alt="">
+						<img v-if="kind == 'REMOVE'" src="/www/assets/img/comm/ico-pop3.png" alt="">
+						<img v-if="kind == 'SUCCESS' || kind == 'CHECK'" src="/www/assets/img/comm/ico-pop4.png" alt="">
+						<img v-if="kind == 'LOADING'" src="/www/assets/img/loading.gif" alt="">
+					</template>
+				</div>
+				<div class="pop-title">
+					<h3>{{title}}</h3>
+				</div>
+				<div class="pop-cont" v-if="kind != 'LOADING'">
+					<span v-if="color != undefined && color == 'RED'" style="color:red;" v-html="message"></span>
+					<span v-else v-html="message"></span>
+				</div>
+			</div>
+			<div class="pop-footer">
+				<template v-if="type == 'CONFIRM'">	
+					<button type="button" v-if='kind == "REMOVE"' class="btn btn-danger btn-ok" @click="fnOk">{{$t("butn.remove")}}</button>
+					<button type="button" v-else class="btn btn-success btn-ok" @click="fnOk">{{$t("butn.ok")}}</button>
+					<button type="button" class="btn btn-secondary" @click="fnCancel">{{ $t("butn.cancel") }}</button>
+				</template>
+				<template v-else>	
+					<button type="button" class="btn btn-secondary btn-ok" @click="fnOk">{{ $t("butn.ok") }}</button>
+				</template>
+			</div>
+		</div>
+		<!-- .// pop-cont -->
+	</div>
+</div>
+
+<script type="text/javascript">
+/* jshint esversion: 6 */
+document.addEventListener("DOMContentLoaded", function(){
+	const messages = {};
+	
+	let data = {
+		title : ""
+		, type : "ALERT"
+		, message : ""
+		, kind : ""
+		, visible : false
+		, callbk : undefined
+		, color : undefined
+	}
+	// let app = Vue.createApp({
+	var app = siteFn.createVueApp({
+		data : function(){
+			return cloneDeep(data);
+		}
+		, computed : {}
+		, methods: {
+			fnInit : function(){
+				this.data = cloneDeep(data);
+			}
+			, fnCancel : function(){
+				if(this.callbk != undefined && typeof(this.callbk) == "function"){
+					this.callbk(this.type == "ALERT");
+					this.callbk = undefined;
+				}
+				this.visible = false;
+				webUtil.bodyScollFlg(true);
+			}
+			, fnOk : function(){
+				if(this.callbk != undefined && typeof(this.callbk) == "function"){
+					this.callbk(true);
+					this.callbk = undefined;
+				}
+				this.visible = false;
+				webUtil.bodyScollFlg(true);
+			}
+			, fnAlert : function(p){
+				let self = this;
+				let {meg, title, kind, callbk} = p;
+				this.fnInit();
+				this.visible = true;
+				this.type = "ALERT";
+				this.kind = kind || "";
+				this.title = title || this.$t("word.alert");
+				this.message = meg;
+				this.callbk = callbk;
+				webUtil.bodyScollFlg(false);
+				this.$nextTick(function() { 
+					var okbtn = self.$el.querySelector(".btn-ok");
+					if(okbtn != undefined){
+						okbtn.focus();
+					}
+				});
+			}
+			, fnConfirm : function(p){
+				let self = this;
+				let {meg, title, kind, callbk, color} = p;
+				this.fnInit();
+				this.visible = true;
+				this.type = "CONFIRM";
+				this.color = color;
+				this.kind = kind || "";
+				this.title = title || this.$t("word.alert");
+				this.message = meg;
+				this.callbk = callbk;
+				webUtil.bodyScollFlg(false);
+				this.$nextTick(function() { 
+					var okbtn = self.$el.querySelector(".btn-ok");
+					if(okbtn != undefined){
+						okbtn.focus();
+					}
+				});
+			}
+			, fnAlertText : function(p){
+				let {meg, title, kind, callbk} = p;
+				this.fnInit();
+				this.visible = true;
+				this.type = "ALERT";
+				this.kind = kind || "";
+				this.title = title || this.$t("word.alert");
+				this.message = meg;
+				this.callbk = callbk;
+				// webUtil.bodyScollFlg(false);
+			}
+		}
+	}, messages);
+	window.defComponent = app.mount('#def-component');
+});
+</script>
+
+		
+
+
+
+
+<!-- 모바일 메뉴 -->
+<section id="m-lnb-wrapper">
+	<div id="m-lnb">
+			<div class="all_menu">
+				<div class="gnb_wrap">
+					<p class="gnb_logo">
+					<a href="/www/main/home.do"><img src="/www/assets/img/logo_m.png" alt='logo'></a>
+					</p>
+					<ul class="util">
+					
+						
+						
+							<li><a href="/www/accounts/sso/login.do" title="로그인">로그인</a></li>
+							
+							    
+							    
+							        <li>
+							            <a href="https://login.koreanursing.or.kr/member/join.do"
+							               title="아이디발급">
+							               아이디발급
+							            </a>
+							        </li>
+							    
+							
+						
+					
+					</ul>
+					<ul class="dep1_wrap">
+						
+				  			
+				  		
+				  			
+				  		
+				  			
+				  				
+				  				
+				  					
+									
+									
+								
+				  				
+						  		<li class="dep1_con">
+						  			
+										
+										
+											<a href="javascript:;" class="dep1">시험안내</a>
+					  							<ul class="dep2_wrap">
+					  								
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/front/exam/info.do" class="dep2"><span>시험개요</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/front/exam/schedule.do" class="dep2"><span>시험일정</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/front/exam/subject.do" class="dep2"><span>시험과목</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/front/exam/notice.do" class="dep2"><span>응시자유의사항</span></a>
+															</li>
+														
+								  					
+					  							</ul>
+				  						
+				  					
+						  		</li>
+					  		
+				  		
+				  			
+				  				
+				  				
+				  					
+									
+									
+								
+				  				
+						  		<li class="dep1_con">
+						  			
+										
+										
+											<a href="javascript:;" class="dep1">원서접수</a>
+					  							<ul class="dep2_wrap">
+					  								
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/front/aply/guide.do" class="dep2"><span>접수안내</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>접수신청/결제</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>수험표출력</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>접수취소/결제취소</span></a>
+															</li>
+														
+								  					
+					  							</ul>
+				  						
+				  					
+						  		</li>
+					  		
+				  		
+				  			
+				  				
+				  				
+				  					
+									
+									
+								
+				  				
+						  		<li class="dep1_con">
+						  			
+										
+										
+											<a href="javascript:;" class="dep1">정보공유</a>
+					  							<ul class="dep2_wrap">
+					  								
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/bbs/notice/list.do" class="dep2"><span>공지사항</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/bbs/faq/list.do" class="dep2"><span>자주하는질문</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>자료실</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+																
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuReady('', 'D040');" class="dep2"><span>시험통계</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="/www/checkcert/list.do" class="dep2"><span>자격증진위확인</span></a>
+															</li>
+														
+								  					
+					  							</ul>
+				  						
+				  					
+						  		</li>
+					  		
+				  		
+				  			
+				  				
+				  				
+				  					
+									
+				  						
+				  					
+									
+								
+				  				
+						  		<li class="dep1_con">
+						  			
+										
+										
+											<a href="javascript:;" class="dep1">마이페이지</a>
+					  							<ul class="dep2_wrap">
+					  								
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>나의시험정보</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>결과조회</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>자격관리</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>확인서발급</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>1:1문의</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>이의신청</span></a>
+															</li>
+														
+								  					
+					  									
+						  									
+															
+															
+										  					
+										  						
+										  					
+															
+															
+															<li class="dep2_con">
+																<a href="javascript:siteFn.menuLogin();" class="dep2"><span>답안지열람신청</span></a>
+															</li>
+														
+								  					
+					  							</ul>
+				  						
+				  					
+						  		</li>
+					  		
+				  		
+				  			
+				  		
+				  			
+				  		
+				  			
+				  		
+		  		
+					</ul>
+
+				</div>
+			</div>		
+	</div>
+</section>
+
+<!-- 모바일 메뉴 버튼 -->
+<a id="btn-menu-m" href="#">
+  <span></span>
+  <span></span>
+  <span></span>
+</a>
+
+<!--로그메뉴-->
+<div class="htop_wrap">
+	<div class="htop">
+		<div class="log_area">
+			<ul class="log">	
+			
+				
+				
+					
+					    
+					    
+					    	<li><a href="javascript:;" onclick="fnLogin('R')" title="로그인">로그인</a></li>
+					        <li>
+					            <a href="https://login.koreanursing.or.kr/member/join.do"
+					               title="회원가입">
+					               아이디 발급
+					            </a>
+					        </li>
+					    
+					
+				
+			
+			</ul>
+		</div>
+	</div>
+</div>
+
+<!--PC 메뉴-->
+<header id="header">
+	<div class="w1200 cfix">
+		<h1 class="logo">
+			<a href="/www/main/home.do" title="홈으로"><img src="/www/assets/img/logo.png" alt='logo'></a>
+		</h1>
+		<nav id="gnb" class="gnb">
+			<ul class="dep1_wrap">
+				
+		  			
+		  		
+		  			
+		  		
+		  			
+		  				
+		  				
+		  					
+		  					
+							
+						
+				  		<li class="dep1_con">
+				  			
+								
+								
+									<a href="javascript:;" class="dep1">시험안내</a>
+			  							<ul class="dep2_wrap">
+			  								
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/front/exam/info.do" class="dep2"><span>시험개요</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/front/exam/schedule.do" class="dep2"><span>시험일정</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/front/exam/subject.do" class="dep2"><span>시험과목</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/front/exam/notice.do" class="dep2"><span>응시자유의사항</span></a>
+													</li>
+												
+						  					
+			  							</ul>
+		  						
+		  					
+				  		</li>
+			  		
+		  		
+		  			
+		  				
+		  				
+		  					
+		  					
+							
+						
+				  		<li class="dep1_con">
+				  			
+								
+								
+									<a href="javascript:;" class="dep1">원서접수</a>
+			  							<ul class="dep2_wrap">
+			  								
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/front/aply/guide.do" class="dep2"><span>접수안내</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>접수신청/결제</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>수험표출력</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>접수취소/결제취소</span></a>
+													</li>
+												
+						  					
+			  							</ul>
+		  						
+		  					
+				  		</li>
+			  		
+		  		
+		  			
+		  				
+		  				
+		  					
+		  					
+							
+						
+				  		<li class="dep1_con">
+				  			
+								
+								
+									<a href="javascript:;" class="dep1">정보공유</a>
+			  							<ul class="dep2_wrap">
+			  								
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/bbs/notice/list.do" class="dep2"><span>공지사항</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/bbs/faq/list.do" class="dep2"><span>자주하는질문</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>자료실</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+															
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuReady('', 'D040');" class="dep2"><span>시험통계</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="/www/checkcert/list.do" class="dep2"><span>자격증진위확인</span></a>
+													</li>
+												
+						  					
+			  							</ul>
+		  						
+		  					
+				  		</li>
+			  		
+		  		
+		  			
+		  				
+		  				
+		  					
+		  					
+		  						
+		  					
+							
+						
+				  		<li class="dep1_con">
+				  			
+								
+								
+									<a href="javascript:;" class="dep1">마이페이지</a>
+			  							<ul class="dep2_wrap">
+			  								
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>나의시험정보</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>결과조회</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>자격관리</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>확인서발급</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>1:1문의</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>이의신청</span></a>
+													</li>
+												
+						  					
+			  									
+				  									
+													
+														
+									  					
+									  						
+									  					
+														
+													
+													<li class="dep2_con">
+														<a href="javascript:siteFn.menuLogin();" class="dep2"><span>답안지열람신청</span></a>
+													</li>
+												
+						  					
+			  							</ul>
+		  						
+		  					
+				  		</li>
+			  		
+		  		
+		  			
+		  		
+		  			
+		  		
+		  			
+		  		
+				
+			</ul>		 
+
+		</nav> 
+		<!--우측버튼-->
+		<div id="open-button">
+			<div style="position:relative">
+				<div class="navicon-line nl1"></div>
+				<div class="navicon-line nl2"></div>
+				<div class="navicon-line nl3"></div>
+			</div>
+		</div>
+	</div>
+	<div id="gnb_bg">
+	</div>
+</header>
+
+<!--사이트맵-->
+<div id="sitemap" style="display:none;">
+	<h2>사이트맵</h2>
+	<button title="Close (Esc)" type="button" class="mfp-close b-close">×</button>
+	<ul data-depth="1" class="depth1" data-idx="1" style="margin-top:20px">
+		
+			
+		
+			
+		
+			
+				
+				
+					
+	 					
+					
+				
+		  		<li>
+		  			
+						
+						
+							<a href="javascript:;">시험안내</a>
+							<ul data-depth="2" class="depth2" data-idx="1">
+								
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/front/exam/info.do" target="_self"><span>시험개요</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/front/exam/schedule.do" target="_self"><span>시험일정</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/front/exam/subject.do" target="_self"><span>시험과목</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/front/exam/notice.do" target="_self"><span>응시자유의사항</span></a>
+										</li>
+									
+			  					
+							</ul>
+						
+					
+				</li>
+			
+		
+			
+				
+				
+					
+	 					
+					
+				
+		  		<li>
+		  			
+						
+						
+							<a href="javascript:;">원서접수</a>
+							<ul data-depth="2" class="depth2" data-idx="1">
+								
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/front/aply/guide.do" target="_self"><span>접수안내</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>접수신청/결제</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>수험표출력</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>접수취소/결제취소</span></a>
+										</li>
+									
+			  					
+							</ul>
+						
+					
+				</li>
+			
+		
+			
+				
+				
+					
+	 					
+					
+				
+		  		<li>
+		  			
+						
+						
+							<a href="javascript:;">정보공유</a>
+							<ul data-depth="2" class="depth2" data-idx="1">
+								
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/bbs/notice/list.do" target="_self"><span>공지사항</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/bbs/faq/list.do" target="_self"><span>자주하는질문</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>자료실</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+												
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuReady('','D040');" target="_self"><span>시험통계</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="/www/checkcert/list.do" target="_self"><span>자격증진위확인</span></a>
+										</li>
+									
+			  					
+							</ul>
+						
+					
+				</li>
+			
+		
+			
+				
+				
+					
+	 					
+	 						
+	 					
+					
+				
+		  		<li>
+		  			
+						
+						
+							<a href="javascript:;">마이페이지</a>
+							<ul data-depth="2" class="depth2" data-idx="1">
+								
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>나의시험정보</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>결과조회</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>자격관리</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>확인서발급</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>1:1문의</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>이의신청</span></a>
+										</li>
+									
+			  					
+									
+	 									
+										
+											
+						  					
+						  						
+						  					
+											
+										
+										<li class="dep2_con">
+											<a href="javascript:siteFn.menuLogin();" target="_self"><span>답안지열람신청</span></a>
+										</li>
+									
+			  					
+							</ul>
+						
+					
+				</li>
+			
+		
+			
+		
+			
+		
+			
+		
+	</ul>
+</div>
+
+<script>
+	$('#open-button').click(function(e) {
+		$('#sitemap').bPopup();
+	});
+	
+	function fnLogin(flag){
+		if(flag == "R"){
+			// 1. 폼 객체 생성
+		    const form = document.createElement('form');
+		    form.method = 'POST';
+		    form.action = 'https://login.koreanursing.or.kr/member/login.do';
+
+		    // 2. 파라미터 설정 (agentId = 11)
+		    const hiddenField = document.createElement('input');
+		    hiddenField.type = 'hidden';
+		    hiddenField.name = 'agentId';
+		    hiddenField.value = '11';
+
+		    form.appendChild(hiddenField);
+
+		    // 3. 폼을 문서에 추가하고 전송
+		    document.body.appendChild(form);
+		    form.submit();
+		} else if(flag == "D"){
+			//alert("스테이징 서버에서는 G로그인을 이용해주세요.");
+			// 1. 폼 객체 생성
+		    const form = document.createElement('form');
+		    form.method = 'POST';
+		    form.action = 'https://logintest.koreanursing.or.kr:8082/member/login.do';
+
+		    // 2. 파라미터 설정 (agentId = 11)
+		    const hiddenField = document.createElement('input');
+		    hiddenField.type = 'hidden';
+		    hiddenField.name = 'agentId';
+		    hiddenField.value = '12';
+
+		    form.appendChild(hiddenField);
+
+		    // 3. 폼을 문서에 추가하고 전송
+		    document.body.appendChild(form);
+		    form.submit();
+		}
+	}
+</script>
+		<section id="container-box" class="clearfix">
+			<div id="ctWrap" class="s">
+				
+					<div class="inBox">
+			            <a href="/"><i class="xi-home"></i></a>
+			            <i class="xi-angle-right-thin"></i><span >시험안내</span>
+			            <i class="xi-angle-right-thin"></i><span  class="strong">시험일정</span>
+			        </div>
+		        
+				
+
+
+
+
+
+
+
+<div class="s_route">
+    <nav class="wrap cfix">
+   	
+			
+	
+			
+	
+		
+			
+			
+		     	
+				
+				
+			
+			
+	        <ul class="route cfix">
+	            <li class="tit">
+	                <div>
+	                    시험안내
+	                    <span>Korean Nursing Association</span>
+	                </div>
+	            </li>
+	            <li class="con">
+	                <ul class="dep2_wrap">
+	                	
+							
+			  					
+			  					
+									
+									
+										
+										
+									
+								
+							
+					    <li class="dep2_con "><a href="/www/front/exam/info.do" class="dep2">시험개요</a></li>
+					    
+							
+			  					
+			  					
+									
+									
+										
+										
+									
+								
+							
+					    <li class="dep2_con active"><a href="/www/front/exam/schedule.do" class="dep2">시험일정</a></li>
+					    
+							
+			  					
+			  					
+									
+									
+										
+										
+									
+								
+							
+					    <li class="dep2_con "><a href="/www/front/exam/subject.do" class="dep2">시험과목</a></li>
+					    
+							
+			  					
+			  					
+									
+									
+										
+										
+									
+								
+							
+					    <li class="dep2_con "><a href="/www/front/exam/notice.do" class="dep2">응시자유의사항</a></li>
+					    
+					</ul>
+	            </li>
+	        </ul>
+        	
+	
+			
+	
+			
+	
+			
+	
+			
+	
+			
+	
+			
+	
+    </nav>
+</div>
+
+				
+				<div id="container">
+					<div class="inner">
+						<div class="title io-fn-get-scope">
+			                <h2>시험일정</h2>
+						</div>
+						<div class="sub_wrap">
+							
+
+
+
+<style>
+	.pre-line{
+		white-space: pre-line !important;
+	}
+	.center{
+		text-align: center !important;
+	}
+	.left{
+		text-align: left !important;
+	}
+</style>
+<div id="app" class="single-contents">
+    <div id="portal-contents">
+			<div class="sub_wrap gray">
+				<div id="bo_cate" v-if="certcd == 1 || certcd == 3">
+					<ul id="">
+						<li><a href="javascript:;" :class="certcd == '1' ? 'on' : ''" @click="fnChangecertcd(1)">전문간호사</a></li>
+						<li><a href="javascript:;" :class="certcd == '3' ? 'on' : ''" @click="fnChangecertcd(3)">보험심사관리사</a></li>            
+					</ul>
+				</div>
+		
+				<template v-if="certcd==1">
+				<div class="con_set mobile_tbl">
+                    <h3>{{ saveData.mainTitle_text_1 }}</h3>
+                        <table class="con_tbl mt20">
+
+						<caption>시험 일정</caption>
+						<col width="30%" />
+	                    <col width="30%" />
+	                    <col width="40%" />
+						<thead>
+						  <tr>
+						    <th>구 분</th>
+						    <th>일 정</th>
+						    <th>비 고</th>
+						  </tr>
+						</thead>
+						<tbody>
+						  <tr>
+						    <td>시행계획 공고</td>
+						    <td v-if="saveData.planAnnouncement_align_1 == 'left'" class="pre-line left">{{ saveData.planAnnouncement_text_1 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.planAnnouncement_text_1 }}</td>
+						    <td v-if="saveData.planAnnouncement_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.planAnnouncement_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.planAnnouncement_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						  	<td>응시원서 접수</td>
+						    <td v-if="saveData.examApplication_align_1 == 'left'" class="pre-line left">{{ saveData.examApplication_text_1 }} </td>
+						    <td v-else class="pre-line center">{{ saveData.examApplication_text_1 }} </td>
+						   	<td v-if="saveData.examApplication_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examApplication_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examApplication_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>서류심사 결과발표 및 수험표 출력</td>
+						    <td v-if="saveData.resultAnnouncement_align_1 == 'left'" class="pre-line left">{{ saveData.resultAnnouncement_1 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.resultAnnouncement_1 }}</td>
+						   	<td v-if="saveData.resultAnnouncement_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.resultAnnouncement_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.resultAnnouncement_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>1차시험 시행</td>
+						    <td v-if="saveData.examPhaseOne_align_1 == 'left'" class="pre-line left">{{ saveData.examPhaseOne_text_1 }} </td>
+						    <td v-else class="pre-line center">{{ saveData.examPhaseOne_text_1 }} </td>
+						    <td v-if="saveData.examPhaseOne_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examPhaseOne_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examPhaseOne_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>1차시험 합격자 발표</td>
+						    <td v-if="saveData.examPhaseOneResult_align_1 == 'left'" class="pre-line left">{{ saveData.examPhaseOneResult_text_1 }} </td>
+						    <td v-else class="pre-line center">{{ saveData.examPhaseOneResult_text_1 }} </td>
+						    <td v-if="saveData.examPhaseOneResult_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examPhaseOneResult_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examPhaseOneResult_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>2차시험 응시수수료 납부</td>
+						    <td v-if="saveData.examPhaseTwoFee_align_1 == 'left'" class="pre-line left">{{ saveData.examPhaseTwoFee_text_1 }} </td>
+						    <td v-else class="pre-line center" class="pre-line center">{{ saveData.examPhaseTwoFee_text_1 }} </td>
+						    <td v-if="saveData.examPhaseTwoFee_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examPhaseTwoFee_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examPhaseTwoFee_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>2차시험 시행</td>
+						    <td v-if="saveData.examPhaseTwo_align_1 == 'left'" class="pre-line left">{{ saveData.examPhaseTwo_text_1 }} </td>
+						    <td v-else class="pre-line center" class="pre-line center">{{ saveData.examPhaseTwo_text_1 }} </td>
+						   	<td v-if="saveData.examPhaseTwo_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examPhaseTwo_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examPhaseTwo_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>최종합격자 발표</td>
+						    <td v-if="saveData.examFinalResult_align_1 == 'left'" class="pre-line left">{{ saveData.examFinalResult_text_1 }}</td>
+						    <td v-else class="pre-line center" class="pre-line center">{{ saveData.examFinalResult_text_1 }}</td>
+						    <td v-if="saveData.examFinalResult_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.examFinalResult_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examFinalResult_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>추가서류 제출</td>
+						    <td v-if="saveData.extraDocuments_align_1 == 'left'" class="pre-line left">{{ saveData.extraDocuments_text_1 }}</td>
+						    <td v-else class="pre-line center" class="pre-line center">{{ saveData.extraDocuments_text_1 }}</td>
+						    <td v-if="saveData.extraDocuments_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.extraDocuments_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.extraDocuments_extra_1 }}</td>
+						  </tr>
+						  <tr>
+						    <td>자격증 발급</td>
+						    <td v-if="saveData.issuedCertificate_align_1 == 'left'" class="pre-line left">{{ saveData.issuedCertificate_text_1 }}</td>
+						    <td v-else class="pre-line center" class="pre-line center">{{ saveData.issuedCertificate_text_1 }}</td>
+						    <td v-if="saveData.issuedCertificate_extraFocus_1 == 'Y'" class="pre-line left red">{{ saveData.issuedCertificate_extra_1 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.issuedCertificate_extra_1 }}</td>
+						  </tr>
+						</tbody>
+					</table>
+				</div>
+				<p>※ 원서접수는 접수기간 내 응시원서 제출과 응시수수료 납부를 모두 완료한 경우에 한하여 접수완료로 인정함 
+				
+				</template>
+				<template v-if="certcd==3">
+				<div class="con_set mobile_tbl">
+				 	<h3>{{ saveData.mainTitle_text_3 }}</h3>
+					<table class="con_tbl mt20">
+						<caption>시험 일정</caption>
+						<col width="15%" />
+						<col width="15%" />
+	                    <col width="40%" />
+	                    <col width="30%" />
+						<thead>
+						  <tr>
+						    <th colspan="2">구 분</th>
+						    <th>일 정</th>
+						    <th>비 고</th>
+						  </tr>
+						</thead>
+						<tbody>
+						  <tr>
+						    <td rowspan="2">응시원서 접수</td>
+						    <td>기간</td>
+						    <td v-if="saveData.applicationPeriod_align_3 == 'left'" class="pre-line left">{{ saveData.applicationPeriod_text_3 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.applicationPeriod_text_3 }}</td>
+						    <td v-if="saveData.applicationPeriod_extraFocus_3 == 'Y'" rowspan="2" class="pre-line left red">{{ saveData.applicationPeriod_extra_3 }}</td>
+						    <td v-else rowspan="2" class="pre-line left">{{ saveData.applicationPeriod_extra_3 }}</td>
+						  </tr>
+						  <tr>
+						  	<td>방법</td>
+						  	<td v-if="saveData.applicationMethod_align_3 == 'left'" class="pre-line left">{{ saveData.applicationMethod_text_3 }}</td>
+						  	<td v-else class="pre-line center">{{ saveData.applicationMethod_text_3 }}</td>
+						  </tr>
+						  <tr>
+						  	<td colspan="2">수험표 출력</td>
+						    <td v-if="saveData.examTicketPrint_align_3 == 'left'" class="pre-line left">{{ saveData.examTicketPrint_text_3 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.examTicketPrint_text_3 }}</td>
+						  	<td v-if="saveData.examTicketPrint_extraFocus_3 == 'Y'" class="pre-line left red">{{ saveData.examTicketPrint_extra_3 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examTicketPrint_extra_3 }}</td>
+						  </tr>
+						  <tr>
+						    <td rowspan="3">시험시행</td>
+						    <td rowspan="2">일시</td>
+						    <td v-if="saveData.examDateTime_align_3 == 'left'" class="pre-line left">{{ saveData.examDateTime_text_3 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.examDateTime_text_3 }}</td>
+						    <td v-if="saveData.examDateTime_extraFocus_3 == 'Y'" rowspan="2" class="pre-line left red">{{ saveData.examDateTime_extra_3}}</td>
+						    <td v-else rowspan="2" class="pre-line left">{{ saveData.examDateTime_extra_3 }}</td>
+						  </tr>
+						  <tr>
+						    <td v-if="saveData.examDateTime2_align_3 == 'left'" class="pre-line left">{{ saveData.examDateTime2_text_3 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.examDateTime2_text_3 }}</td>
+						  </tr>
+						  <tr>
+						    <td>장소</td>
+						    <td v-if="saveData.examLocation_align_3 == 'left'" class="pre-line left">{{ saveData.examLocation_text_3 }}</td>
+						    <td v-else class="pre-line center">{{ saveData.examLocation_text_3 }}</td>
+						  	<td v-if="saveData.examLocation_extraFocus_3 == 'Y'" class="pre-line left red">{{ saveData.examLocation_extra_3 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.examLocation_extra_3 }}</td>
+						  </tr>
+						  <tr>
+						  	<td colspan="2">합격자 발표</td>
+						  	<td v-if="saveData.resultAnnouncement_align_3 == 'left'" class="pre-line left">{{ saveData.resultAnnouncement_text_3 }}</td>
+						  	<td v-else class="pre-line center">{{ saveData.resultAnnouncement_text_3 }}</td>
+						    <td v-if="saveData.resultAnnouncement_extraFocus_3 == 'Y'" class="pre-line left red">{{ saveData.resultAnnouncement_extra_3 }}</td>
+						    <td v-else class="pre-line left">{{ saveData.resultAnnouncement_extra_3 }}</td>
+						  </tr>
+						</tbody>
+					</table>
+  
+				</div>
+				<p>※ 원서접수는 접수기간 내 응시원서 제출과 응시수수료 납부를 모두 완료한 경우에 한하여 접수완료로 인정함 
+				</template>
+			</div>
+	</div>
+</div><!-- .//app -->
+
+<script type="text/javascript">
+	var paramsMap = {};
+	paramsMap.info = {"mainTitle_text_1":"2026년도 제23회 전문간호사 자격시험","planAnnouncement_text_1":"3. 23.(월)","planAnnouncement_align_1":"center","planAnnouncement_extra_1":"⦁ [정보공유]\u003e[공지사항]에서 확인 가능\n⦁ 전문간호사 교육기관 공문 발송","planAnnouncement_extraFocus_1":"N","examApplication_text_1":"5. 6.(수) 10:00 ~ 5. 15.(금) 18:00","examApplication_align_1":"center","examApplication_extra_1":"⦁ 1차시험 면제자도 동일기간 응시원서 접수","examApplication_extraFocus_1":"Y","qualificationDocumentSubmission_text_1":"5. 6.(수) 10:00 ~ 5. 15.(금) 18:00","qualificationDocumentSubmission_align_1":"center","qualificationDocumentSubmission_extra_1":"","qualificationDocumentSubmission_extraFocus_1":"Y","resultAnnouncement_1":"6. 8.(월) 14:00 이후","resultAnnouncement_align_1":"center","resultAnnouncement_extra_1":"⦁ [마이페이지]\u003e[나의시험정보]에서 확인 가능","resultAnnouncement_extraFocus_1":"N","examPhaseOne_text_1":" 7. 5.(일)\n(1) 입실가능: 09:00부터\n(2) 입실완료: 10:00까지\n(3) 응시자 유의사항 안내: 10:00 ~ 10:30\n(4) 시험시간: 10:30 ~ 13:00(150분)","examPhaseOne_align_1":"left","examPhaseOne_extra_1":"⦁ 10:00 이후 입실 불가\n⦁ 수험표 및 신분증 미지참자 시험 응시 불가","examPhaseOne_extraFocus_1":"N","examPhaseOneResult_text_1":"7. 24.(금) 14:00 이후","examPhaseOneResult_align_1":"center","examPhaseOneResult_extra_1":"⦁ [마이페이지]\u003e[나의시험정보]에서 확인 가능","examPhaseOneResult_extraFocus_1":"N","examPhaseTwoFee_text_1":"7. 24.(금) 14:00 ~ 7. 31.(금) 18:00까지","examPhaseTwoFee_align_1":"center","examPhaseTwoFee_extra_1":"⦁ 응시원서 미접수자는 2차시험 응시불가","examPhaseTwoFee_extraFocus_1":"Y","examPhaseTwo_text_1":" 8. 23.(일)\n(1) 입실가능: 09:00부터\n(2) 입실완료: 10:00까지\n(3) 응시자 유의사항 안내: 10:00 ~ 10:30\n(4) 시험시간: 10:30 ~ 12:10(100분)","examPhaseTwo_align_1":"left","examPhaseTwo_extra_1":"⦁ 10:00 이후 입실 불가\n⦁ 수험표 및 신분증 미지참자 시험 응시 불가","examPhaseTwo_extraFocus_1":"N","examFinalResult_text_1":"9. 18.(금) 14:00 이후","examFinalResult_align_1":"center","examFinalResult_extra_1":"⦁ [마이페이지]\u003e[나의시험정보]에서 확인 가능","examFinalResult_extraFocus_1":"N","extraDocuments_text_1":"9. 18.(금) 14:00 ~ 9. 25.(금) 18:00","extraDocuments_align_1":"center","extraDocuments_extra_1":"⦁ 전문간호사 교육과정 수료예정증 제출자에 한함\n⦁ [마이페이지]\u003e[나의시험정보]에서 제출 가능","extraDocuments_extraFocus_1":"N","issuedCertificate_text_1":"11월 이후","issuedCertificate_align_1":"center","issuedCertificate_extra_1":"전문간호사 교육기관으로 발송","issuedCertificate_extraFocus_1":"N","mainTitle_text_3":"2026년도 제6회 보험심사관리사 자격시험","applicationPeriod_text_3":"2026. 9. 16.(수) 10:00 ~ 9. 22.(화) 18:00","applicationPeriod_align_3":"center","applicationPeriod_extraFocus_3":"N","applicationMethod_text_3":"온라인 접수","applicationMethod_align_3":"center","examTicketPrint_text_3":"2026. 10. 19.(월) 14:00 이후","examTicketPrint_align_3":"center","examTicketPrint_extra_3":"","examTicketPrint_extraFocus_3":"N","examDateTime_text_3":"2026. 10. 25.(일)","examDateTime_align_3":"center","examDateTime_extra_3":"※ 10:00 이후 입실 불가\n※ 신분증, 수험표 미지참자 시험 응시 불가\n※ 주차불가, 대중교통 이용","examDateTime_extraFocus_3":"N","examDateTime2_text_3":"(1) 입실가능 시간 : 09:00 ~ 10:00\n(2) 응시자 유의사항 안내 : 10:00 ~ 10:30\n(3) 시험시간 : 10:30 ~ 12:20 (110분)","examDateTime2_align_3":"left","examLocation_text_3":"*용강중학교(서울시 용산구 소재) \n*용산고등학교 (서울시 용산구 소재)","examLocation_align_3":"center","examLocation_extra_3":"※ 시험장소가 2곳이므로 수험표에 기재된 시험장 확인 필수","examLocation_extraFocus_3":"Y","resultAnnouncement_text_3":"2026. 11. 20.(금) 14:00 이후","resultAnnouncement_align_3":"center","resultAnnouncement_extraFocus_3":"N","questionAnswerObjection_text_3":"마이페이지 \u003e 이의신청에서 상세 내용 확인 가능","questionAnswerObjection_align_3":"center","questionAnswerObjection_extra_3":"","questionAnswerObjection_extraFocus_3":"N","scorePassObjection_text_3":"마이페이지 \u003e 이의신청에서 상세 내용 확인 가능","scorePassObjection_align_3":"center","scorePassObjection_extraFocus_3":"N","edatetime":"2026-08-11 16:07:13","eid":"admin","usernm":"운영자","rownumIdx":0};
+</script>
+
+<script type="text/javascript">
+document.addEventListener("DOMContentLoaded", function(){
+	'use strict';
+	const messages = {};
+	
+	var data = {
+		certcd : 1
+		/* ,certcdList : [{certcd : 1}, {certcd : 2}] */
+		, saveData : {
+			mainTitle_text_1 : ""
+				, planAnnouncement_text_1 : ""
+				, planAnnouncement_align_1 : "center"
+				, planAnnouncement_extra_1 : ""
+				, planAnnouncement_extraFocus_1 : "N"
+				, examApplication_text_1 : ""
+				, examApplication_align_1 : "center"
+				, examApplication_extra_1 : ""
+				, examApplication_extraFocus_1 : "N"
+				, resultAnnouncement_1 : ""
+				, resultAnnouncement_align_1 : "center"
+				, resultAnnouncement_extra_1 : ""
+				, resultAnnouncement_extraFocus_1 : "N"
+				, examPhaseOne_text_1 : ""
+				, examPhaseOne_align_1 : "center"
+				, examPhaseOne_extra_1 : ""
+				, examPhaseOne_extraFocus_1 : "N"
+				, examPhaseOneResult_text_1 : ""
+				, examPhaseOneResult_align_1 : "center"
+				, examPhaseOneResult_extra_1 : ""
+				, examPhaseOneResult_extraFocus_1 : "N"
+				, examPhaseTwoFee_text_1 : ""
+				, examPhaseTwoFee_align_1 : "center"
+				, examPhaseTwoFee_extra_1 : ""
+				, examPhaseTwoFee_extraFocus_1 : "N"
+				, examPhaseTwo_text_1 : ""
+				, examPhaseTwo_align_1 : "center"
+				, examPhaseTwo_extra_1 : ""
+				, examPhaseTwo_extraFocus_1 : "N"
+				, examFinalResult_text_1 : ""
+				, examFinalResult_align_1 : "center"
+				, examFinalResult_extra_1 : ""
+				, examFinalResult_extraFocus_1 : "N"
+				, extraDocuments_text_1 : ""
+				, extraDocuments_align_1 : "center"
+				, extraDocuments_extra_1 : ""
+				, extraDocuments_extraFocus_1 : "N"
+				, issuedCertificate_text_1 : ""
+				, issuedCertificate_align_1 : "center"
+				, issuedCertificate_extra_1 : ""
+				, issuedCertificate_extraFocus_1 : "N"
+				, mainTitle_text_3 : ""
+				, applicationPeriod_text_3 : ""
+				, applicationPeriod_align_3 : "center"
+				, applicationPeriod_extra_3 : ""
+				, applicationPeriod_extraFocus_3 : "N"
+				, applicationMethod_text_3 : ""
+				, applicationMethod_align_3 : "center"
+				, examTicketPrint_text_3 : ""
+				, examTicketPrint_align_3 : "center"
+				, examTicketPrint_extra_3 : ""
+				, examTicketPrint_extraFocus_3 : "N"
+				, examDateTime_text_3 : ""
+				, examDateTime_align_3 : "center"
+				, examDateTime_extra_3 : ""
+				, examDateTime_extraFocus_3 : "N"
+				, examDateTime2_text_3 : ""
+				, examDateTime2_align_3 : "center"
+				, examLocation_text_3 : ""
+				, examLocation_align_3 : "center"
+				, examLocation_extra_3 : ""
+				, examLocation_extraFocus_3 : "N"
+				, resultAnnouncement_text_3 : ""
+				, resultAnnouncement_align_3 : "center"
+				, resultAnnouncement_extra_3 : ""
+				, resultAnnouncement_extraFocus_3 : "N"
+		}
+		, info : paramsMap.info || {}
+	};
+	
+	if (data.info) {
+		data.saveData = Object.assign({}, data.saveData, data.info);
+	}
+	
+	var app = siteFn.createVueApp({
+		data : function() {
+			return data;
+		}
+		, mounted : function(){
+			var self = this;
+			siteFn.loadVue(self);
+		}
+		, computed: {
+		}
+		, methods: {
+			fnChangecertcd : function(certcd){
+				var self = this;
+				self.certcd = certcd;
+			}
+		}
+	}, messages);
+	app.mount('#app');
+});
+</script>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		
+
+<section class="partner_list_wrap">
+	<div class="w1200">
+		<ul class="partner_list">
+		    <li><a href="https://koreanursing.or.kr/" target="_blank" ><img src="/www/assets/img/partner1.png" alt="대한간호협회"></a></li>
+			<li><a href="https://www.mohw.go.kr/" target="_blank" ><img src="/www/assets/img/partner2.png" alt="보건복지부"></a></li>
+            <li><a href="http://www.kabone.or.kr/" target="_blank" ><img src="/www/assets/img/partner3.png" alt="한국간호교육평가원"></a></li>
+            <li><a href="https://www.krivet.re.kr/" target="_blank" ><img src="/www/assets/img/partner4.png" alt="한국직업능력연구원"></a></li>
+            <li><a href="http://www.casemanager.or.kr/" target="_blank" ><img src="/www/assets/img/partner5.png" alt="보험심사간호사회"></a></li>
+		</ul>
+	</div>
+</section>
+<div id="footer3">
+    <div class="foot_menu foot_pc">
+        <ul class="w1200">
+            <li><span class="point"><a href="https://www.koreanursing.or.kr/kna_ko/206/subview.do"  target="_blank">개인정보처리방침</a></span></li>
+            <li><span><a href="https://koreanursing.or.kr/member/user_policy.php"  target="_blank">이용약관</a></span></li>
+            
+        </ul>
+    </div>
+    <div class="foot_mobile_partner">
+        <select class="bo_w_select" onchange="if(this.value) window.open(this.value);" title='wselect'>
+	        <option value="https://koreanursing.or.kr/">대한간호협회</option>
+	        <option value="https://www.mohw.go.kr/">보건복지부</option>
+	        <option value="http://www.kabone.or.kr/">한국간호교육평가원</option>
+	        <option value="https://www.krivet.re.kr/">한국직업능력연구원</option>
+        	<option value="http://www.casemanager.or.kr/">보험심사간호사회</option>
+        </select>
+    </div>
+    <div class="foot_menu foot_mobile">
+        <ul class="w1200">
+            <li><span><a href="https://koreanursing.or.kr/member/user_policy.php">이용약관</a></span></li>
+            <li><span class="point"><a href="https://www.koreanursing.or.kr/kna_ko/206/subview.do">개인정보처리방침</a></span></li>
+        </ul>  
+    </div>
+
+	<div class="foot_wrap w1200">
+        <div class="foot_content">
+            <div class="foot_logo">
+                <span class="link-text"><img src="/www/assets/img/foot_logo.png" alt="KNA자격시험"/></span>
+            </div>
+            <div class="foot_copy">
+            	대한간호협회&nbsp;&nbsp;(04615) 서울특별시 중구 동호로 314(쌍림동 88-7)
+            	<br/>
+				TEL: 1588-6282 &nbsp;&nbsp;&nbsp; FAX: 02-2260-2519 
+            	<br/>
+            	copyright ⓒ Korean Nursing Association, all rights reserved.
+            </div>
+        </div>
+        <div class="sns_bottom" style="display: none;">
+            <img src="/www/assets/img/sns.png" width="85" height="18" alt="" usemap="#sns_bottom"/>
+            <map name="sns_bottom">
+				<area shape="rect" coords="67,0,87,18" href="#" target="_blank" onfocus="blur()">
+                <area shape="rect" coords="33,1,53,19" href="#" target="_blank" onfocus="blur()">
+                <area shape="rect" coords="3,2,19,17" href="#" target="_blank" onfocus="blur()">
+            </map>
+        </div>
+    </div>
+</div>
+
+	</div>
+	<iframe id="fileDownFrm" name="_fileDownFrm" class="skip file-down" ></iframe>
+</body>
+</html>
