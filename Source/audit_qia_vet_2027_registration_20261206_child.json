@@ -1,0 +1,26 @@
+{
+  "checked_at_kst": "2026-12-06T13:16:16+09:00",
+  "applied": true,
+  "event_id": "qia-veterinary-2027:71",
+  "before": {
+    "registration_start": null,
+    "registration_end": null,
+    "result_date": null
+  },
+  "verified": {
+    "qualification_id": "NP:수의사",
+    "exam_start": "2027-01-15",
+    "registration_start": "2026-11-16",
+    "registration_end": "2026-11-20",
+    "registration_raw": "2026. 11. 16.(월) 09:00 ～ 2026. 11. 20.(금) 18:00",
+    "result_date": null,
+    "result_deadline_raw": "2027. 1. 22.(금) 이전",
+    "official_url": "https://www.apqa.go.kr/bbs/openAdm/viewInfoDataWebAction.do?id=228890&type=4",
+    "official_pdf_url": "https://www.apqa.go.kr/downloadInfoDataWebAction.do?id=228891",
+    "official_notice": "농림축산검역본부 공고 제2026-325호",
+    "html_sha256": "b839eee811d03c736a138e617fa951aaa1d83584194ee985584ba891646546b3",
+    "pdf_sha256": "11aa0ae8c895c294d030c3426176bc882fde6a7da1d2df89a1026b30886b553d"
+  },
+  "exact_result_date_published": false,
+  "note": "The official result notice says no later than 2027-01-22, not an exact date."
+}

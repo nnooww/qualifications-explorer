@@ -1,0 +1,63 @@
+{
+  "qualification_id": "NP:통신사",
+  "imported": true,
+  "outcome": {
+    "before": 10630,
+    "after": 10634,
+    "replaced": 0
+  },
+  "holder_evidence": {
+    "holders_as_of": "2024-12-31",
+    "holders": 18441,
+    "pdf_page_one_based": 513,
+    "measure": "valid licence holders, not summed annual issuances",
+    "source_page": "https://www.molit.go.kr/USR/policyData/dtl.jsp?id=4852",
+    "source_pdf": "https://www.molit.go.kr/portal/common/download/DownloadMltm2.jsp?FilePath=portal/DextUpload/202509/20250904_134618_391.pdf&FileName=%28%EB%B6%99%EC%9E%841%29%202025%EB%85%84%20%EA%B5%90%ED%86%B5%95%88%EC%A0%84%20%EC%97%B0%EC%B0%A8%EB%B3%B4%EA%B3%A0%EC%84%9C.pdf",
+    "pdf_sha256": "6b18e49af517ebbdb696b51976d5b29384101bd72c09d98577cad7a85d629eee",
+    "extracted_page_sha256": "3dd77cb6c7e998b37b8d30d4685245c7e49904040a47a58c69f71377e2267c81",
+    "pdf_raw_path": "raw/molit_maritime_license_holders_2024_20261206_agent.pdf",
+    "extracted_page_raw_path": "raw/molit_maritime_license_holders_2024_page_513_20261206_agent.txt"
+  },
+  "schedule_evidence": {
+    "source_url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",
+    "raw_path": "raw/kimft_seaman_schedule_2026_20261206_agent.html",
+    "sha256": "05b1a937852a2f58b177c00fc6afd28bea006e3806785e75214ce9ed65b2731c",
+    "scope": "2026 상시면접, 부산, 통신사 전 등급",
+    "2027_status": "No 2027 annual seaman schedule found on this 2026 page; no future dates inferred."
+  },
+  "event_count": 4,
+  "events": [
+    {
+      "round": 1,
+      "phase": "practical_or_oral",
+      "registration_start": "2026-01-15",
+      "registration_end": "2026-01-16",
+      "exam_start": "2026-01-24",
+      "result_date": "2026-01-26"
+    },
+    {
+      "round": 2,
+      "phase": "practical_or_oral",
+      "registration_start": "2026-04-09",
+      "registration_end": "2026-04-10",
+      "exam_start": "2026-04-18",
+      "result_date": "2026-04-20"
+    },
+    {
+      "round": 3,
+      "phase": "practical_or_oral",
+      "registration_start": "2026-07-15",
+      "registration_end": "2026-07-17",
+      "exam_start": "2026-07-25",
+      "result_date": "2026-07-27"
+    },
+    {
+      "round": 4,
+      "phase": "practical_or_oral",
+      "registration_start": "2026-10-01",
+      "registration_end": "2026-10-02",
+      "exam_start": "2026-10-10",
+      "result_date": "2026-10-12"
+    }
+  ]
+}

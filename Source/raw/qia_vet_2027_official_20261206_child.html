@@ -1,0 +1,875 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="x-ua-compatible" content="IE=edge" />
+
+<link href="/css/styles.css" rel="stylesheet" type="text/css" />
+<link href="images/layout/gov_logo.PNG" rel="shortcut icon" type="image/x-icon"  />
+<!--[if lte IE 6]><link href="/css/ie6.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+<!--[if lte IE 7]><link href="/css/ie7.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+<!--[if lte IE 8]><link href="/css/ie8.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+<!--[if lte IE 9]><link href="/css/ie9.css" rel="stylesheet" type="text/css" media="all" /><![endif]-->
+<script type="text/javascript" src="/js/jquery-1.6.min.js"></script>
+<script type="text/javascript" src="/js/fontzoom.js"></script>
+<script type="text/javascript" src="/js/menu_model.js"></script>
+<script type="text/javascript" src="/js/menu_model_left.js"></script>
+<script type="text/javascript" src="/js/togglelist.js"></script>
+<script type="text/javascript" src="/js/mainhover.js"></script>
+<script type="text/javascript" src="/js/plateswitch.js"></script>
+<script type="text/javascript" src="/js/tabscroll.js"></script>
+<script type="text/javascript" src="/js/tabscroll01.js"></script> 
+<script type="text/javascript" src="/js/popup.js"></script>
+<script type="text/javascript" src="/js/jquery.cycle.all.js"></script>
+<script type="text/javascript" src="/js/bannerScroller.js"></script>
+ 
+<script type="text/javascript" >
+
+
+
+
+$(function(){
+	//$('#gnb').menuModel({hightLight:{level_1:5+<//%=TopMenuPlus%>,level_2:7},imgOn:'_on.gif',imgOff:'.gif',target_obj:'#header',showOps:{display:'block'},hideOps:{display:'none'}});;
+	//$('#lnb').menuModel1({hightLight:{level_1:7,level_2:3},imgOn:'_on.gif',imgOff:'.gif',target_obj:'#left',showOps:{display:'block'},hideOps:{display:'none'}});	
+	//2015.03.25 lms 분기문 추가 
+	$('#gnb').menuModel({hightLight:{level_1:0+1,level_2:
+		8
+		
+	
+	},imgOn:'_on.gif',imgOff:'.gif',target_obj:'#header',showOps:{display:'block'},hideOps:{display:'none'}});
+	$('#lnb').menuModel1({hightLight:{level_1:
+		8
+		,level_2:
+		0
+		
+	
+	},imgOn:'_on.gif',imgOff:'.gif',target_obj:'#left',showOps:{display:'block'},hideOps:{display:'none'}});
+	
+})
+function tolist(){
+	//2015.03.25 lms type 분기 
+	
+	window.location="/bbs/openAdm/listInfoDataWebAction.do?type=4";
+	
+	
+}
+function downfiles(id){
+	//2015.03.25 lms type 분기 
+	
+	window.location="/bbs/openAdm/getZipInfoDataWebAction.do?type=4&id="+id;
+	
+	
+	
+}
+</script>
+<title>2027년도 제71회 수의사국가시험 시행 공고 - 수의사국가시험 - 정보공개 - 농림축산검역본부</title>
+</head>
+<body class="nosgnb">
+ 
+ 
+
+
+
+ 
+
+
+
+<!-- skip navi -->
+
+
+
+<script type="text/javascript" >
+
+//<![CDATA[
+
+$(function(){
+
+/* 	if (document.all){ */
+
+	$("#addmarker").click(function(){
+
+		var title=window.document.title;
+
+		var url=window.location;
+
+		try {
+
+			external.AddToFavoritesBar(url,title,'');//IE8
+
+		} catch(e){
+
+			try {
+
+				window.external.addFavorite(url, title);
+
+			} catch(e) {
+
+				alert("즐겨찾기 등록에 실패하였습니다. Ctrl+D로 추가하시기 바랍니다.");
+
+			}
+
+		}
+
+		return false;
+
+	});
+
+/* 	}else{
+
+		$("#addmarker").attr("href",window.location);
+
+		$("#addmarker").attr("rel",'sidebar');
+
+	} */
+
+	
+
+	$('.paging img').each(function(){
+
+		if($(this).attr('src')=='/admin/images/share_img/btn_start.jpg')
+
+		{
+
+			$(this).attr('src','/images/btn/btn_first.gif');
+
+		}
+
+		if($(this).attr('src')=='/admin/images/share_img/btn-end.jpg')
+
+		{
+
+			$(this).attr('src','/images/btn/btn_last.gif');
+
+		}
+
+	})
+
+	$('.paging li:eq(2)').attr('class','bg_none');
+
+	$('table img').each(function(){
+
+		if($(this).attr('src')=='/admin/images/share_img/ico01_121list.gif')
+
+		{
+
+			$(this).attr('src','/images/icon/ico_new.gif');
+
+		}
+
+		if($(this).attr('src')=='/admin/images/share_img/ico02_121list.gif')
+
+		{
+
+			$(this).attr('src','/images/icon/ico_save.gif');
+
+		}
+
+	})
+
+})
+
+// 특수문자체크
+function hasSpecialCharacter(str)
+{
+	// "체크한다.
+ for(var i=0; i < str.length; i++)
+  {
+    var temp = str.charAt(i);
+    if(temp == '\"' || temp == '#' || temp == '[' || temp == ']' || temp == '%' || temp == '=')
+		return true;
+	if(temp == '<' || temp == '>' || temp == '{' || temp == '}' || temp == '|' || temp == '(' || temp == ')')
+		return true;
+	if(temp == '$' || temp == ';' || temp == '\'' || temp == '`'  || temp == '?')
+		return true;
+  }
+
+}
+
+
+function on_searchNew(){
+	
+	var rad1 = document.getElementById("sea001");		// 통합검색
+
+	//var rad2 = document.getElementById("sea002");		// 직원검색
+
+	/* 20250214 업무검색 추가 */
+	var rad3 = document.getElementById("sea003");		// 업무검색
+
+	var f	 = document.getElementById("formSearch11");	// 폼이름
+
+	
+	
+	
+
+	if (f.keySearch.value == ""){
+
+		alert("검색어를 입력하세요");
+
+		f.keySearch.focus();
+
+		return;
+
+	}
+
+	
+		if(hasSpecialCharacter(f.keySearch.value)) {
+			alert("검색어에 특수문자는 올수없습니다.");
+			return;
+		}
+		
+
+	if (rad1.checked){
+		
+		// 검색어의 특수 기호 체크
+	
+		f.action = "/popup_search/Search.jsp";
+
+		document.getElementById("search_word").value = document.getElementById("keySearch").value;
+
+		f.submit()
+
+	} 
+
+	
+/*
+	if (rad2.checked) {
+
+		//f.action = "https://www.apqa.go.kr/intro/member/qia_staff_search.jsp";
+		f.action = "/intro/member/qia_staff_search.jsp?type=name";	//검색종류 분기용 쿼리스트링 추가
+		f.submit();
+
+	}
+*/
+	/* 20250214 업무검색 추가 */
+	if (rad3.checked){
+		
+		f.action = "/intro/member/qia_staff_search.jsp?type=job";	//검색종류 분기용 쿼리스트링 추가
+		
+// 		document.getElementById("job").value = document.getElementById("keySearch").value;
+		
+		f.submit();
+	}
+
+
+/**
+
+
+
+if(!$("#radioSel").attr("checked")){
+
+	alert("검색조건을 선택하세요");
+
+	return;
+
+}else if($("#radioSel").attr("checked") && ($("#key1").val()==null || $("#key1").val()=="")){
+
+	alert("검색어를 입력하여 주세요");
+
+    return;
+
+}else if($("#radioSel").attr("checked") && $("#key1").val()!=null && $("#key1").val()!=""){
+
+	document.getElementById("formSearch11").submit();
+
+	}
+
+	
+
+	*/
+
+}
+
+function twitter_re() {
+
+	var agent = navigator.userAgent.toLowerCase();
+	if( ( navigator.appName == 'Netscape' && agent.indexOf('trident') != -1 ) ||  ( agent.indexOf("msie") != -1 )) {
+		window.location = "microsoft-edge:https://twitter.com/qiakorea";
+	} else {
+//		window.location = "https://twitter.com/qiakorea";
+		window.open("https://twitter.com/qiakorea");
+	}
+}
+
+//]]>
+
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+	window.open(theURL,winName,features);
+}
+
+function getCookie(name) {
+	var nameOfCookie = name + "=";
+	var x = 0
+	
+	while ( x <= document.cookie.length ) {
+	var y = (x+nameOfCookie.length);
+	if ( document.cookie.substring( x, y ) == nameOfCookie ) {
+		
+	if ( (endOfCookie=document.cookie.indexOf( ";",y )) == -1 )
+	endOfCookie = document.cookie.length;
+	return unescape( document.cookie.substring(y, endOfCookie ) );
+	}
+	x = document.cookie.indexOf( " ", x ) + 1;
+	
+	if ( x == 0 )
+	break;
+	}
+	return "";
+}
+
+function animal_inf(){
+	/*  팝업 추가 부분 시작 */
+
+	var notice = getCookie("notice_dog_ant");  // cookie의 값을 얻어 온다.
+
+	if (notice != "done"){ // 광견병 항체 검사 공지
+		 width = 500;
+		 height = 500;
+		  if (screen.width < 1025){
+			LeftPosition5=300;
+			TopPosition5=0;
+		  } else {
+			LeftPosition5=1700;
+			TopPosition5=0;
+		  
+		  }
+		
+		MM_openBrWindow('/popup/notice_dog_ant_new.html','notice1','width=880px,height=575px,top="+TopPosition+",left=670');   //ServerRestart
+	}
+
+	/*  팝업 추가 부분 끝 */
+}
+
+
+</script>
+
+<!-- s: skip navi -->
+<dl>
+	<dt class="hidden"><strong>바로가기 메뉴</strong></dt>
+	<dd><a href="#path" class="accessibility01">본문 바로가기</a></dd><!--//2014.07.03.웹접근성의 본문바로가기 추가-->
+</dl>
+<!-- e: skip navi -->
+
+
+<!-- s: header -->
+<div id="header">
+	<div class="aside-wrap">
+		<div class="book-mark"><a title="농림축산검역본부" id="addmarker" href="#this">즐겨찾기에 추가</a></div>
+		<ul id="legibility">
+			<li>글자크기</li>
+			<li><a href="#this" id="font-size-bigger"><img src="/images/layout/img-bigger.png" alt="확대"/></a></li>
+			<li><a href="#this" id="font-size-smaller" ><img src="/images/layout/img-smaller.png" alt="축소"/></a></li>
+			<li><a href="#this" id="font-size-normal"><img src="/images/layout/img-normal.png" alt="원래대로"/></a></li>
+		</ul>
+		
+		<ul class="top-menu">
+			<li><a href="http://sup2.meatwatch.go.kr/">원격지원</a></li>
+			<li><a href="/guide/sitemap/qia_sitemap.jsp">SITEMAP</a></li>
+			<li class="eng"><a href="/english/html/indexqiaEngNoticeWebAction.do?clear=1" title="새창으로 열림" target="_blank">ENGLISH</a></li>
+			<li><a href="https://www.facebook.com/qiakorea" target="_blank" title="새창으로 열림"><img src="/images/layout/img-facebook.png" alt="페이스북 바로가기"/></a></li>
+			<li><a href="https://www.instagram.com/qia_korea/" target="_blank" title="새창으로 열림"><img src="/images/layout/img-instagram.jpg" alt="인스타그램 바로가기"/></a></li>
+			<li><a href="#" onclick="twitter_re(); return false;" title="새창으로 열림"><img src="/images/layout/img-twitter.png" alt="트위터 바로가기"/></a></li>
+			<li><a href="https://www.youtube.com/channel/UCqDecMbSajeZ4KmtJy1egcQ" target="_blank" title="새창으로 열림"><img src="/images/layout/img-youtube.jpg" alt="유튜브 바로가기"/></a></li>
+			<li><a href="https://blog.naver.com/qiakorea" target="_blank" title="새창으로 열림"><img src="/images/layout/img-naver.jpg" alt="네이버블로그 바로가기"/></a></li>
+		</ul>
+	</div>
+
+	<div class="header-wrap">
+		<h1><a href="http://www.apqa.go.kr"><img src="/images/layout/h1Logo.gif" alt="농림축산검역본부"/></a></h1>
+
+		<span class="ml_80">
+<!-- 			<img class="mt_25" src="/images/layout/newGovMent.jpg" alt="다시 대한민국! 새로운 국민의 나라" width="130" height="40"/> -->
+			&nbsp;&nbsp;
+			<a href="https://www.innovation.go.kr/ucms/main/main.do" target="_blank" title="새창열림"><img class="mt_20" src="/images/layout/newGovLogo.png" alt="정부혁신홈페이지" width="70" height="30"/></a>
+		</span>
+
+		<div id="search">
+
+			<form id="formSearch11" name="formSearch11" action=";jsessionid=S3wI7yQu1VvCvqODJHOb6lkEeIw1c32hqdZnaNnUOzL1zi7zj74FcNGZJ5gCiWz8.QIA_WEB_servlet_engine1" method="post"><input type="hidden" name="csSignature" value="uCnmYnOvN74j5t6IhP7XCg==" />
+
+
+			<input type="hidden" name="memberQuery.user_name" value="true" id="user_name1"/>
+
+			<input type="hidden" name="memberQuery.user_contents" value="true" id="user_contents1" />
+
+			<input type="hidden" name="search_word" id="search_word" value="" />
+			<input type="hidden" name="name" id="name" value="" />
+			<input type="hidden" name="job" id="job" value="" />
+
+				<fieldset>
+					<legend>통합검색폼</legend>
+					<div class="srhitem">
+						<!-- <img width="132px" alt="정부 혁신 - 보다 나은 정부 통합검색폼" src="/images/main/BI_icon.png" />			 -->
+						<input type="radio" name="rad" id="sea001" class="radio" checked="checked" title="검색조건:통합검색" />
+						<label for="sea001" style="margin-right:5px;">통합검색</label>
+						<!-- 직원검색 삭제 20251128 -->
+<!-- 						<input type="radio" name="rad" id="sea002" class="radio" title="검색조건:직원검색" /> -->
+<!-- 						<label for="sea002" style="margin-right:5px;">직원검색</label> -->
+						<input type="radio" name="rad" id="sea003" class="radio" title="검색조건:업무검색" />
+						<label for="sea003" style="margin-right:5px;">업무검색</label>
+					</div>
+
+					<div class="srhkey">
+						<label class="hidden">검색어</label>
+					<!--input type="text" name="memberQuery.key" id="key" value="검색어를 입력하세요" onfocus="this.value=''" onblur="if (this.value == '') this.value='검색어를 입력하세요'" class="text" /><input onclick="on_search();" type="image" src="/images/layout/btn_go.gif" class="btn_go" alt="go" /-->
+				<input type="text" name="keySearch" value="" id="keySearch" class="text" style="ime-mode:active;" title="검색어 입력" onfocus="this.value=''" onblur="if (this.value == '') this.value=''" onkeydown="if (event.keyCode == 13) {on_searchNew();}"/><input onclick="on_searchNew();return false;" type="image" src="/images/layout/btnSearch.gif" class="btn_go" alt="검색" />
+					</div>
+				</fieldset>
+
+			</form>
+
+
+
+
+		</div>
+	</div>
+
+
+	<div class="gnb_wrap">
+		<ul id="gnb"> 
+			<li><a href="/bbs/openAdm/qia_data_open.jsp" >정보공개</a>
+				<ul class="sgnb1" style="display: none;"> 
+					<li><a href="/bbs/openAdm/qia_data_open.jsp"><img src="/images/menu/sbtn10_01_gnb.gif" alt="정보공개제도안내" /></a></li>
+					<li><a href="/bbs/openAdm/listInfoPublWebAction.do?clear=1&type=0"><img src="/images/menu/sbtn10_02_gnb.gif" alt="사전정보공표" /></a></li>				
+					<li><a href="/bbs/openAdm/qia_info_private.jsp"><img src="/images/menu/sbtn10_03_gnb.gif" alt="정보목록" /></a></li>  
+					<li><a href="https://www.open.go.kr/com/main/mainView.do" target="_blank" title="새창열림"><img src="/images/menu/sbtn10_04_gnb.gif" alt="정보공개청구" /></a></li>				
+					<li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=5"><img src="/images/menu/sbtn10_05_gnb.gif" alt="주요 정책(사업)실명제" /></a></li>
+					<li><a href="/bbs/openAdm/qia_info_data_publ.jsp"><img src="/images/menu/sbtn10_06_gnb.gif" alt="공공데이터개방" /></a></li>
+					<li><a href="/bbs/openAdm/listInfoServeWebAction.do?clear=1"><img src="/images/menu/sbtn10_08_gnb.gif" alt="공시송달" /></a></li>
+					<li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=4"><img src="/images/menu/sbtn10_09_gnb.gif" alt="수의사국가시험" /></a></li>
+				</ul>
+			</li>
+	
+			<li><a href="/animal/prevent/ani_protect.jsp">동물방역</a>
+				<ul class="sgnb2">
+					<li><a href="/animal/prevent/ani_protect.jsp"><img src="/images/menu/sbtn03_gnb.gif" alt="가축방역" /></a></li>
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=2_23lylyy&clear=1"><img src="/images/menu/sbtn04_gnb.gif" alt="동물용의약품" /></a></li>
+					<li><a href="/anp/mediRev/study_medic_safty.jsp"><img src="/images/menu/sbtn21_gnb.gif" alt="동물용의약품평가" /></a></li>
+					<!-- 20260107 삭제 -->
+					<li><a href="/animal/protect/ani_prot_ani_law_his.jsp"><img src="/images/menu/sbtn05_gnb.gif" alt="동물보호" /></a></li>
+					<li class="bg_none"><a href="/animal/disease/ani_seq_dis.jsp"><img src="/images/menu/sbtn06_gnb.gif" alt="질병진단" /></a></li>
+				</ul>
+			</li>
+	
+			<li><a href="/livestock/qua/livestock_quar_ani_import_inf.jsp" onclick="animal_inf();">동물검역</a>
+				<ul class="sgnb3">
+					<li><a href="/livestock/qua/livestock_quar_ani_import_inf.jsp"><img src="/images/menu/sbtn01_gnb.gif" alt="동물축산물검역" /></a></li>
+					<li><a href="/livestock/qua/livestock_imp_sum.jsp"><img src="/images/menu/sbtn0201_gnb.gif" alt="수입위험분석" /></a></li>
+					<li><a href="/livestock/clean/livestock_idea_haccp.jsp"><img src="/images/menu/sbtn02_gnb.gif" alt="농장도축관리" /></a></li>
+					<li class="bg_none"><a href="/livestock/clean/listwebQiaCom.do?type=8_jcbb&clear=1"><img src="/images/menu/sbtn89_gnb.gif" alt="국내산축산물의 잔류물질정보" /></a></li>
+				</ul>
+			</li>
+	
+			<li><a href="/plant/imQua/plant_new_page/1_normal_info/plant_about_plant_quar.jsp">식물검역</a>
+				<ul class="sgnb4">
+					<li><a href="/plant/imQua/plant_new_page/1_normal_info/plant_about_plant_quar.jsp"><img src="/images/menu/sbtn07_gnb.gif" alt="수입식물검역정보" /></a></li>
+					<li><a href="/plant/exQua/plant_new_page/plant_exp_law.jsp"><img src="/images/menu/sbtn08_gnb.gif" alt="수출식물검역정보" /></a></li>
+					<li><a href="/plant/pest/plant_insec_rule.jsp"><img src="/images/menu/sbtn09_gnb.gif" alt="병해충정보" /></a></li>
+					<li><a href="/plant/lmo/plant_new_page/plant_lmo_country_insp.jsp"><img src="/images/menu/sbtn10_gnb.gif" alt="LMO" /></a></li>
+					<li><a href="/plant/woodQua/listMcjyWebAction.do?clear=1"><img src="/images/menu/sbtn11_gnb.gif" alt="목재포장재검역정보" /></a></li>
+					<li><a href="/plant/disinpect/plant_sterilize.jsp"><img src="/images/menu/sbtn12_gnb.gif" alt="수출입식물소독정보" /></a></li>
+					<li class="bg_none"><a href="/plant/dataBoard/plant_new_page/plant_quar_histo_prog.jsp"><img src="/images/menu/sbtn13_gnb.gif" alt="식물검역자료실" /></a></li>
+					<li class="bg_none"><a href="/plant/ePhyto/ePhyto_exp.jsp"><img src="/images/menu/sbtn14_ephyto.gif" alt="전자검역증(ePhyto)" /></a></li>
+				</ul>
+			</li>
+	
+			<li><a href="/anp/rchBiz/study_sum.jsp">동식물위생연구</a>
+				<ul class="sgnb5">
+					<li><a href="/anp/rchBiz/study_seq.jsp"><img src="/images/menu/sbtn17_gnb.gif" alt="동식물위생연구사업" /></a></li>
+					<li><a href="/anp/rchStatus/study_biotech.jsp"><img src="/images/menu/sbtn18_gnb.gif" alt="동식물위생연구현황" /></a></li>
+					<!--<li><a href="/anp/iDisease/study_infect_pigfoot.jsp"><img src="/images/menu/sbtn19_gnb.gif" alt="동물전염성질병검사" /></a></li>-->
+					<li><a href="/anp/certiLab/study_oie_lab.jsp"><img src="/images/menu/sbtn20_gnb.gif" alt="국제공인연구실" /></a></li>
+					<li class="bg_none"><a href="https://kahis.go.kr:9000/kvcc" target="_blank" title="새창으로 열림"><img src="/images/menu/sbtn22_gnb.gif" alt="수의유전자원분양및수입" /></a></li>
+					<li><a href="/anp/rchBiz/study_prop_intro.jsp"><img src="/images/menu/sbtn95_gnb.gif" alt="연구과제 제안성과" /></a></li>
+				</ul> 
+			</li>
+			
+			<li><a href="/animal/prevent/listwebQiaCom.do?type=6_18_1bdsm&amp;clear=1">알림마당</a>
+				<ul class="sgnb6">
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=6_18_1bdsm&amp;clear=1"><img src="/images/menu/sbtn25_gnb.gif" alt="보도/설명자료" /></a></li>
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=7_depart&amp;clear=1"><img src="/images/menu/sbtn24_gnb.gif" alt="공지사항" /></a></li>
+					<li><a href="/intro/contact/listwebQiaCom.do?type=9_1adsk&clear=1"><img src="/images/menu/sbtn51_gnb.gif" alt="인포그래픽" /></a></li>
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=6_18_2cygg&amp;clear=1"><img src="/images/menu/sbtn26_gnb.gif" alt="채용공고" /></a></li>
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=6_18_3zbgg&amp;clear=1"><img src="/images/menu/sbtn27_gnb.gif" alt="입찰공고" /></a></li>
+					<li><a href="/bbs/lawAnn/listLawWebAction.do?type=0&amp;clear=1"><img src="/images/menu/sbtn66_gnb.gif" alt="법령정보" /></a></li>
+					<li><a href="/bbs/standardAdm/standard.jsp"><img src="/images/menu/sbtn48_gnb.gif" alt="행정서비스헌장" /></a></li>
+					<li class="bg_none"><a href="/bbs/dailyPlantOffi/listApxzWebAction.do?clear=1"><img src="/images/menu/sbtn30_gnb.gif" alt="일일검역관 배정현황" /></a></li>
+					<li><a href="/anp/rchBiz/listwebQiaCom.do?type=92_hwjg&clear=1"><img src="/images/menu/sbtn52_gnb.gif" alt="동식물 해외직구 자료실" /></a></li>
+				</ul>
+			</li>
+	
+			<li><a href="/listqia6_3335WebAction.do?type=2&amp;clear=1">참여마당</a>
+				<ul class="sgnb7"> 
+					<li><a href="https://www.epeople.go.kr/nep/crtf/userLogn.npaid?returnUrl=%2Fnep%2Fpttn%2FgnrlPttn%2FPttnRqstWrtnInfo.paid" target="_blank" title="새창으로 열림"><img src="/images/menu/sbtn70_gnb.gif" alt="민원상담" /></a></li>
+					<li><a href="/listqia6_3335WebAction.do?type=2&amp;clear=0"><img src="/images/menu/sbtn33_gnb.gif" alt="직원칭찬" /></a></li>
+					<li><a href="/parti/poll/listwebQuestion.do?clear=1"><img src="/images/menu/sbtn34_gnb.gif" alt="설문조사" /></a></li>
+					<li><a href="https://apqaminwon.apqa.go.kr/minwon/info/expr/list.jsp" target="_blank" title="새창으로 열림"><img src="/images/menu/sbtn35_gnb.gif" alt="현장체험 및 교육신청" /></a></li>
+					<li><a href="/parti/reportCenter/qia_reportCenter.jsp"><img src="/images/menu/sbtn92_gnb.gif" alt="식물검역 위반사항 신고센터" /></a></li>
+					<li><a href="/parti/reportCenter/animal_drug_report.jsp"><img src="/images/menu/sbtn93_gnb.gif" alt="동물용의약품 온라인 불법판매" /></a></li>
+					<li><a href="/parti/free/listwebQiaCom.do?type=94_1_hbjl&amp;clear=0"><img src="/images/menu/sbtn96_gnb.gif" alt="은퇴 검역탐지견 민간입양" /></a></li>
+					<li><a href="/animal/prevent/listwebQiaCom.do?type=7_20kpb&clear=1"><img src="/images/menu/sbtn97_gnb.png" alt="어린이 포스터 공모전" /></a></li>	
+					<!-- 20251103 삭제 조치 -->			
+<!-- 					<li><a href="/listqia6_3335WebAction.do?type=3&amp;clear=0"><img src="/images/menu/sbtn99_gnb.png" alt="Q&A 게시판" /></a></li>				 -->
+				</ul>
+			</li>
+	
+			<li><a href="/intro/visionAndMission/visionAndMission.jsp">기관소개</a>
+				<ul class="sgnb8">
+					<li><a href="/intro/greet/qia_greeting.jsp"><img src="/images/menu/sbtn37_gnb.gif" alt="인사말" /></a></li>
+					<li><a href="/intro/visionAndMission/visionAndMission.jsp"><img src="/images/menu/sbtn94_gnb.gif" alt="비전과 미션" /></a></li>
+					<li><a href="/intro/history/qia_history_boss.jsp"><img src="/images/menu/sbtn90_gnb.gif" alt="역대기관장" /></a></li>
+					<li><a href="/intro/history/qia_history.jsp"><img src="/images/menu/sbtn39_gnb.gif" alt="연혁" /></a></li>
+					<li><a href="/intro/org/qia_org.jsp"><img src="/images/menu/sbtn40_gnb.gif" alt="조직도" /></a></li>
+					<li><a href="/intro/member/qia_staff_search.jsp"><img src="/images/menu/sbtn41_gnb.gif" alt="직원및업무안내" /></a></li>
+	                <li><a href="/intro/location/qia_gi_map.jsp"><img src="/images/menu/sbtn87_gnb.gif" alt="관할구역" /></a></li>
+<!-- 					<li><a href="/intro/promote/qia_adv_project.jsp"><img src="/images/menu/sbtn43_gnb.gif" alt="홍보자료" /></a></li> -->
+					<li><a href="/intro/promote/listqiaXcspWebAction.do?type=1&clear=1"><img src="/images/menu/sbtn43_gnb.gif" alt="홍보자료" /></a></li>
+					<li><a href="/intro/qiaGI/qia_gi_symbol_new.jsp"><img src="/images/menu/sbtn104_gnb.gif" alt="MI 및 상징물" /></a></li>
+					<li class="bg_none"><a href="/intro/contact/qia_visit.jsp"><img src="/images/menu/sbtn44_gnb.gif" alt="찾아오시는길" /></a></li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+</div>
+<!-- //header -->
+<!-- container -->
+<div id="container">
+	<div id="middle" class="group">
+		
+		
+<div id="left" class="bg06_lnb">
+	<h2><strong>정보공개</strong></h2>
+	<ul id="lnb">
+		<li><a href="/bbs/openAdm/qia_data_open.jsp">정보공개제도 안내</a></li>
+		<li><a href="/bbs/openAdm/listInfoPublWebAction.do?clear=1&amp;type=0">사전정보공표</a>
+              <ul>
+			    <li><a href="/bbs/openAdm/listInfoPublWebAction.do?clear=1&amp;type=0">사전정보공표</a></li>
+                <li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=0">정보공개 자료실</a></li>
+                <li><a href="/listqia6_3335WebAction.do?type=6&amp;clear=0">의견수렴</a></li>
+		 	</ul>
+		</li>
+		<li><a href="/bbs/openAdm/qia_info_private.jsp">정보 목록</a>
+              <ul>
+			    <li><a href="https://www.open.go.kr/othicInfo/infoList/infoList.do" target="_blank" title="새 창 열림">정보 목록</a></li>
+                <li><a href="/bbs/openAdm/qia_info_private.jsp">비공개 대상정보 세부기준</a></li>
+		 	</ul>
+		</li>
+		<li><a href="https://www.open.go.kr/com/main/mainView.do" target="_blank">정보공개청구</a></li>		
+		<li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=5">주요 정책(사업)실명제</a></li>	 
+		<li><a href="/bbs/openAdm/qia_info_data_publ.jsp">공공데이터 개방</a></li>				
+		<li><a href="/bbs/openAdm/listInfoServeWebAction.do?clear=1">공시송달</a></li>
+		<li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=4">수의사국가시험</a></li>
+		<li><a href="/bbs/openAdm/listInfoDataWebAction.do?clear=1&amp;type=6">부패공직자제재현황</a></li>
+	</ul>
+</div> 
+		<div id="right">
+			<!-- path -->
+			<p id="path"><a href="/" class="home"><img src="/images/icon/ico01_path.gif"  alt="홈" /></a> 
+				<!-- 2015.03.31 lms 접우 3.0 정보공개 로 메뉴 구성 변경 작업 -->
+			<!-- <a href="/animal/prevent/listwebQiaCom.do?type=6_18bbxx&clear=1">알림마당</a> <a href="/bbs/openAdm/qia_info_window.jsp">행정정보공개</a>  -->
+			<a href="/bbs/openAdm/qia_data_open.jsp">정보공개</a>
+			 
+			
+			
+			<strong>수의사국가시험</strong></p>
+			
+			
+			<!-- 2015.03.31 lms 접우 3.0 정보공개 로 메뉴 구성 변경 작업 -->
+			<!-- //path --> 
+			<!-- title -->
+			<div id="title">
+				<!-- 2015.03.25 lms 분기문 추가 
+				<h2><img src="/images/title/title_info_data.gif" alt="부서별 자료" /></h2> -->
+				<h2><img src="/images/title/tit_vet.gif
+				" alt="수의사국가시험" /></h2>
+				
+				<!-- 2015.03.25 lms 분기 시작
+				 <p><img src="/images/title/text_dail.gif" alt="농림축산검역본부의 소식을 알려드립니다." /></p> -->
+				<p>
+				
+				<p style="font-size:6px; color:#000000; font-weight:bold;">농림축산검역본부의 소식을 알려드립니다.</p>
+				
+				<!-- 2015.03.25 lms 분기 시작 -->
+			</div>
+			<!-- //title --> 
+			<!-- contents -->
+			<div id="contents">
+				<div class="view01 bord_violet">
+				<table border="1" cellpadding="0" summary="수의사국가시험 게시글 뷰의 제목,담당부서,작성자,날짜,내용,첨부파일을 표시하는 테이블">
+					<caption>수의사국가시험 게시글 뷰</caption>
+					<colgroup>
+					<col width="12%" />
+					<col width="35%" />
+					<col width="10%" />
+					<col width="22%" />
+					<col width="8%" />
+					<col width="13%" />
+					</colgroup>
+					<tbody>
+						<tr>
+							<th scope="col" abbr="제목" colspan="6" class="top_th">2027년도 제71회 수의사국가시험 시행 공고
+											(
+											2026-10-16
+											)</th>
+						</tr>
+						<tr>
+							<th scope="row" abbr="담당부서">담당부서</th>
+							<td> 농림축산검역본부 기획조정과</td>
+							<th scope="row" abbr="작성자">작성자</th>
+							<td>한관희</td>
+							<td class="tdbg01">1426</td>
+							<td>2026-10-16</td>
+						</tr>
+						<tr>
+							<td colspan="6"> 
+								<div class="p_box">
+									
+												<p class="0" style="line-height: 250%;"><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-weight: bold; font-size: 13pt;">[</span><span style="font-family: "맑은 고딕"; font-weight: bold; font-size: 13pt;">농림축산검역본부 공고 제</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-weight: bold; font-size: 13pt;">2026-325</span><span style="font-family: "맑은 고딕"; font-weight: bold; font-size: 13pt;">호</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-weight: bold; font-size: 13pt;">]</span></p><p class="0" style="line-height: 250%;"><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">2027</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">년도 제</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">71</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">회 수의사국가시험 시행 계획을 </span><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">「</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">수의사법</span><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">」 </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">제</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">8</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">조 및 같은법 시행령 제</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">8</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">조의 규정에 따라 다음과 같이 공고합니다</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">.</span></p><p class="0" style="line-height: 250%;"><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">2026</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">년 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">10</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">월 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">16</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">일</span></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; font-size: 11pt;">농림축산검역본부장   </span></p><p class="0" style="line-height: 250%;">  <!--[if !supportEmptyParas]--> <!--[endif]-->  <o:p /></p><p class="0" style="line-height: 250%;"><u><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-weight: bold; font-size: 13pt;">2027</span></u><u><span style="font-family: "맑은 고딕"; font-weight: bold; font-size: 13pt;">년도 제</span></u><u><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-weight: bold; font-size: 13pt;">71</span></u><u><span style="font-family: "맑은 고딕"; font-weight: bold; font-size: 13pt;">회 수의사국가시험 시행 공고</span></u></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">○ </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">시험 일시 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: 2027. 1. 15.(</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">) 09:00 </span><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">∼ </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">16:30</span></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">○ </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">시험 장소 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">가락중학교</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">(</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">서울특별시 송파구 송이로 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">45)</span></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">○ </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">응시원서 접수 기간 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: 2026. 11. 16.(</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">월</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">) 09:00 </span><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">～ </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">2026. 11. 20.(</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">) 18:00</span></p><p class="0" style="line-height: 250%;"><span lang="EN-US" style="font-size: 11pt;">   </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">- </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">접수방법 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">전자접수시스템</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">, </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">등기우편 또는 방문접수</span></p><p class="0" style="line-height: 250%;"><span lang="EN-US" style="font-size: 11pt;">   </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">- </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">등기우편 및 방문 접수처 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">농림축산검역본부</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">(39660 </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">경북 김천시 혁신</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">8</span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">로 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">177 </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">행복동 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">1</span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">층 고객지원센터</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">)</span></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">○ </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">합격자 발표 </span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">: 2027. 1. 22.(</span><span style="font-family: "맑은 고딕"; font-size: 11pt;">금</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: 0pt; font-size: 11pt;">) </span><span style="font-family: "맑은 고딕"; font-size: 11pt;">이전</span></p><p class="0" style="line-height: 250%; letter-spacing: -0.2pt; font-size: 11pt;">  <!--[if !supportEmptyParas]--> <!--[endif]-->  <o:p /></p><p class="0" style="line-height: 250%;"><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">※ </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">자세한 내용은 공고문을 참고하시고 기타 문의 사항은 </span><u><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">054-912-0356</span></u><span lang="EN-US" style="letter-spacing: -0.2pt; font-size: 11pt;"> </span><span style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">으로 연락주시기 바랍니다</span><span lang="EN-US" style="font-family: "맑은 고딕"; letter-spacing: -0.2pt; font-size: 11pt;">.  </span></p><div id="hwpEditorBoardContent" class="hwp_editor_board_content" data-hjsonver="1.0" data-jsonlen="16149"><!--[data-hwpjson]{<br/>"documentPr": {<br/>"di": "",<br/>"dp": {<br/>"dn": "test.hwp",<br/>"ta": 1,<br/>"d1": 5,<br/>"d2": 1,<br/>"dv": 0,<br/>"dr": 1,<br/>"do": 1,<br/>"vj": "1.1",<br/>"an": "Hancom Office Hangul",<br/>"av": "13, 0, 0, 3379",<br/>"ao": "WIN",<br/>"ab": "32",<br/>"ar": "LE"<br/>},<br/>"dis": false,<br/>"ds": {<br/>"ti": "",<br/>"la": "ko",<br/>"cr": "",<br/>"su": "",<br/>"de": "",<br/>"cd": "2026-10-16T00:08:41.350Z",<br/>"ke": ""<br/>}<br/>},<br/>"dh": {<br/>"do": {<br/>"pa": 1,<br/>"fo": 1,<br/>"en": 1,<br/>"pi": 1,<br/>"tb": 1,<br/>"eq": 1<br/>},<br/>"fo": [ ],<br/>"cd": {<br/>"tp": 0,<br/>"lc": {<br/>"af": false,<br/>"ui": false,<br/>"fu": false,<br/>"dn": false,<br/>"ul": false,<br/>"el": false,<br/>"at": false,<br/>"tq": false,<br/>"da": false,<br/>"dw": false,<br/>"dj": false,<br/>"bc": false,<br/>"bu": false,<br/>"al": false,<br/>"ab": false,<br/>"ap": false,<br/>"an": false,<br/>"aa": false,<br/>"ds": false,<br/>"de": false,<br/>"as": false,<br/>"cp": false,<br/>"ao": false,<br/>"et": false,<br/>"ay": false,<br/>"am": false,<br/>"a1": false,<br/>"bt": false,<br/>"av": false,<br/>"dh": false,<br/>"dp": false,<br/>"d1": false,<br/>"mf": false,<br/>"bl": false,<br/>"ag": false,<br/>"dg": false,<br/>"ae": false,<br/>"df": false,<br/>"do": false,<br/>"dl": false,<br/>"di": false,<br/>"d2": false,<br/>"d3": false,<br/>"ob": false,<br/>"d4": false,<br/>"ev": false,<br/>"d5": false,<br/>"d6": false,<br/>"a2": false,<br/>"dc": false<br/>}<br/>},<br/>"ld": {<br/>"pa": "",<br/>"pi": true,<br/>"fo": false<br/>}<br/>},<br/>"bf": {<br/>"01DD5D0280AC34B000000010": {<br/>"id": 1,<br/>"td": false,<br/>"sh": false,<br/>"st": 0,<br/>"sc": 0,<br/>"si": false,<br/>"bt": 0,<br/>"bi": false,<br/>"cl": 0,<br/>"bc": false,<br/>"lt": 0,<br/>"lw": 0,<br/>"lc": 0,<br/>"rt": 0,<br/>"rw": 0,<br/>"rc": 0,<br/>"tt": 0,<br/>"tw": 0,<br/>"tc": 0,<br/>"bbt": 0,<br/>"bbw": 0,<br/>"bbc": 0,<br/>"dt": 1,<br/>"dw": 0,<br/>"dc": 0,<br/>"fi": { }<br/>},<br/>"01DD5D0280AC34B000000011": {<br/>"id": 2,<br/>"td": false,<br/>"sh": false,<br/>"st": 0,<br/>"sc": 0,<br/>"si": false,<br/>"bt": 0,<br/>"bi": false,<br/>"cl": 0,<br/>"bc": false,<br/>"lt": 0,<br/>"lw": 0,<br/>"lc": 0,<br/>"rt": 0,<br/>"rw": 0,<br/>"rc": 0,<br/>"tt": 0,<br/>"tw": 0,<br/>"tc": 0,<br/>"bbt": 0,<br/>"bbw": 0,<br/>"bbc": 0,<br/>"dt": 1,<br/>"dw": 0,<br/>"dc": 0,<br/>"fi": {<br/>"wb": {<br/>"fc": 4294967295,<br/>"hc": 10066329,<br/>"al": 0,<br/>"hs": -1<br/>}<br/>}<br/>},<br/>"01DD5D0280AC34B000000012": {<br/>"id": 3,<br/>"td": false,<br/>"sh": false,<br/>"st": 0,<br/>"sc": 0,<br/>"si": false,<br/>"bt": 0,<br/>"bi": false,<br/>"cl": 0,<br/>"bc": false,<br/>"lt": 0,<br/>"lw": 0,<br/>"lc": 0,<br/>"rt": 0,<br/>"rw": 0,<br/>"rc": 0,<br/>"tt": 0,<br/>"tw": 0,<br/>"tc": 0,<br/>"bbt": 0,<br/>"bbw": 0,<br/>"bbc": 0,<br/>"dt": 1,<br/>"dw": 0,<br/>"dc": 0,<br/>"fi": {<br/>"wb": {<br/>"fc": 4294967295,<br/>"hc": 4278190080,<br/>"al": 0,<br/>"hs": -1<br/>}<br/>}<br/>}<br/>},<br/>"cp": {<br/>"01DD5D0280AC34B000000013": {<br/>"id": 0,<br/>"he": 1300,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": 0,<br/>"s2": 0,<br/>"s3": 0,<br/>"s4": 0,<br/>"s5": 0,<br/>"s6": 0,<br/>"s7": 0,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": true,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000014": {<br/>"id": 1,<br/>"he": 1100,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": 0,<br/>"s2": 0,<br/>"s3": 0,<br/>"s4": 0,<br/>"s5": 0,<br/>"s6": 0,<br/>"s7": 0,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000015": {<br/>"id": 2,<br/>"he": 1000,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": 0,<br/>"s2": 0,<br/>"s3": 0,<br/>"s4": 0,<br/>"s5": 0,<br/>"s6": 0,<br/>"s7": 0,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000016": {<br/>"id": 3,<br/>"he": 1300,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": 0,<br/>"s2": 0,<br/>"s3": 0,<br/>"s4": 0,<br/>"s5": 0,<br/>"s6": 0,<br/>"s7": 0,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": true,<br/>"ut": 1,<br/>"us": 9,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000017": {<br/>"id": 4,<br/>"he": 1100,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000012",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": -2,<br/>"s2": -2,<br/>"s3": -2,<br/>"s4": -2,<br/>"s5": -2,<br/>"s6": -2,<br/>"s7": -2,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000018": {<br/>"id": 5,<br/>"he": 1100,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000012",<br/>"f1": "HY신명조",<br/>"t1": 1,<br/>"f2": "HY신명조",<br/>"t2": 1,<br/>"f3": "HY신명조",<br/>"t3": 1,<br/>"f4": "HY신명조",<br/>"t4": 1,<br/>"f5": "HY신명조",<br/>"t5": 1,<br/>"f6": "HY신명조",<br/>"t6": 1,<br/>"f7": "HY신명조",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": -2,<br/>"s2": -2,<br/>"s3": -2,<br/>"s4": -2,<br/>"s5": -2,<br/>"s6": -2,<br/>"s7": -2,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B000000019": {<br/>"id": 6,<br/>"he": 1100,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000012",<br/>"f1": "맑은 고딕",<br/>"t1": 1,<br/>"f2": "맑은 고딕",<br/>"t2": 1,<br/>"f3": "맑은 고딕",<br/>"t3": 1,<br/>"f4": "맑은 고딕",<br/>"t4": 1,<br/>"f5": "맑은 고딕",<br/>"t5": 1,<br/>"f6": "맑은 고딕",<br/>"t6": 1,<br/>"f7": "맑은 고딕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": -2,<br/>"s2": -2,<br/>"s3": -2,<br/>"s4": -2,<br/>"s5": -2,<br/>"s6": -2,<br/>"s7": -2,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 1,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>},<br/>"01DD5D0280AC34B00000001A": {<br/>"id": 7,<br/>"he": 1000,<br/>"tc": 0,<br/>"sc": 4294967295,<br/>"uf": false,<br/>"uk": false,<br/>"sm": 0,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"f1": "함초롬바탕",<br/>"t1": 1,<br/>"f2": "함초롬바탕",<br/>"t2": 1,<br/>"f3": "함초롬바탕",<br/>"t3": 1,<br/>"f4": "함초롬바탕",<br/>"t4": 1,<br/>"f5": "함초롬바탕",<br/>"t5": 1,<br/>"f6": "함초롬바탕",<br/>"t6": 1,<br/>"f7": "함초롬바탕",<br/>"t7": 1,<br/>"r1": 100,<br/>"r2": 100,<br/>"r3": 100,<br/>"r4": 100,<br/>"r5": 100,<br/>"r6": 100,<br/>"r7": 100,<br/>"s1": 0,<br/>"s2": 0,<br/>"s3": 0,<br/>"s4": 0,<br/>"s5": 0,<br/>"s6": 0,<br/>"s7": 0,<br/>"e1": 100,<br/>"e2": 100,<br/>"e3": 100,<br/>"e4": 100,<br/>"e5": 100,<br/>"e6": 100,<br/>"e7": 100,<br/>"o1": 0,<br/>"o2": 0,<br/>"o3": 0,<br/>"o4": 0,<br/>"o5": 0,<br/>"o6": 0,<br/>"o7": 0,<br/>"it": false,<br/>"bo": false,<br/>"ut": 0,<br/>"us": 1,<br/>"uc": 0,<br/>"st": false,<br/>"ss": 1,<br/>"so": 0,<br/>"ot": 0,<br/>"ht": 0,<br/>"hc": 0,<br/>"hx": 0,<br/>"hy": 0,<br/>"em": false,<br/>"en": false,<br/>"su": false,<br/>"sb": false<br/>}<br/>},<br/>"tp": {<br/>"01DD5D0280AC34B00000001B": {<br/>"id": 0,<br/>"al": false,<br/>"ar": false,<br/>"tp": [ ]<br/>}<br/>},<br/>"nu": { },<br/>"bu": { },<br/>"pp": {<br/>"01DD5D0280AC34B00000001C": {<br/>"id": 0,<br/>"ah": 0,<br/>"av": 0,<br/>"ht": 0,<br/>"hi": "",<br/>"hl": 0,<br/>"tp": "01DD5D0280AC34B00000001B",<br/>"kb": 0,<br/>"kn": true,<br/>"ko": false,<br/>"kk": false,<br/>"kl": false,<br/>"kp": false,<br/>"kw": 0,<br/>"co": 0,<br/>"fl": false,<br/>"st": true,<br/>"sl": false,<br/>"ae": false,<br/>"aa": false,<br/>"mi": 0,<br/>"ml": 0,<br/>"mr": 0,<br/>"mp": 0,<br/>"mn": 0,<br/>"lt": 0,<br/>"lv": 250,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"bl": 0,<br/>"br": 0,<br/>"bt": 0,<br/>"bb": 0,<br/>"bc": false,<br/>"bi": false<br/>},<br/>"01DD5D0280AC34B00000001D": {<br/>"id": 1,<br/>"ah": 0,<br/>"av": 0,<br/>"ht": 0,<br/>"hi": "",<br/>"hl": 0,<br/>"tp": "01DD5D0280AC34B00000001B",<br/>"kb": 0,<br/>"kn": true,<br/>"ko": false,<br/>"kk": false,<br/>"kl": false,<br/>"kp": false,<br/>"kw": 0,<br/>"co": 0,<br/>"fl": false,<br/>"st": true,<br/>"sl": false,<br/>"ae": false,<br/>"aa": false,<br/>"mi": 0,<br/>"ml": 0,<br/>"mr": 0,<br/>"mp": 0,<br/>"mn": 0,<br/>"lt": 0,<br/>"lv": 160,<br/>"bf": "01DD5D0280AC34B000000011",<br/>"bl": 0,<br/>"br": 0,<br/>"bt": 0,<br/>"bb": 0,<br/>"bc": false,<br/>"bi": false<br/>}<br/>},<br/>"st": {<br/>"01DD5D0280AC34B00000001E": {<br/>"id": 0,<br/>"ty": 0,<br/>"na": "바탕글",<br/>"en": "Normal",<br/>"pp": "01DD5D0280AC34B00000001D",<br/>"cp": "01DD5D0280AC34B00000001A",<br/>"ns": "01DD5D0280AC34B00000001E",<br/>"li": 1042,<br/>"lf": false<br/>}<br/>},<br/>"mp": { },<br/>"ro": {<br/>"hp": "01DD5D0280AC34B000000002",<br/>"01DD5D0280AC34B000000002": {<br/>"np": "01DD5D0280AC34B000000003",<br/>"id": 0,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 3,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000013",<br/>"ch": [<br/>{<br/>"cc": 2,<br/>"ci": 1936024420,<br/>"co": "01DD5D0280AC34B000000000"<br/>}<br/>,<br/>{<br/>"cc": 2,<br/>"ci": 1668246628,<br/>"co": "01DD5D0280AC34B000000001"<br/>}<br/>,<br/>{<br/>"t": "[농림축산검역본부 공고 제2026-325호]"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000003": {<br/>"np": "01DD5D0280AC34B000000004",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "2027년도 제71회 수의사국가시험 시행 계획을 「수의사법」 제8조 및 같은법 시행령 제8조의 규정에 따라 다음과 같이 공고합니다."<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000004": {<br/>"np": "01DD5D0280AC34B000000005",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "2026년 10월 16일"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000005": {<br/>"np": "01DD5D0280AC34B000000006",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "농림축산검역본부장   "<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000006": {<br/>"np": "01DD5D0280AC34B000000007",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000015",<br/>"ch": [<br/>{<br/>"t": ""<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000007": {<br/>"np": "01DD5D0280AC34B000000008",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000016",<br/>"ch": [<br/>{<br/>"t": "2027년도 제71회 수의사국가시험 시행 공고"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000008": {<br/>"np": "01DD5D0280AC34B000000009",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "○ 시험 일시 : 2027. 1. 15.(금) 09:00 ∼ 16:30"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B000000009": {<br/>"np": "01DD5D0280AC34B00000000A",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "○ 시험 장소 : 가락중학교(서울특별시 송파구 송이로 45)"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000A": {<br/>"np": "01DD5D0280AC34B00000000B",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "○ 응시원서 접수 기간 : 2026. 11. 16.(월) 09:00 ～ 2026. 11. 20.(금) 18:00"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000B": {<br/>"np": "01DD5D0280AC34B00000000C",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "   - 접수방법 : "<br/>}<br/>]<br/>}<br/>,<br/>{<br/>"cp": "01DD5D0280AC34B000000017",<br/>"ch": [<br/>{<br/>"t": "전자접수시스템, 등기우편 또는 방문접수"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000C": {<br/>"np": "01DD5D0280AC34B00000000D",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "   - 등기우편 및 방문 접수처 : "<br/>}<br/>]<br/>}<br/>,<br/>{<br/>"cp": "01DD5D0280AC34B000000017",<br/>"ch": [<br/>{<br/>"t": "농림축산검역본부(39660 경북 김천시 혁신8로 177 행복동 1층 고객지원센터)"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000D": {<br/>"np": "01DD5D0280AC34B00000000E",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000014",<br/>"ch": [<br/>{<br/>"t": "○ 합격자 발표 : 2027. 1. 22.(금) 이전"<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000E": {<br/>"np": "01DD5D0280AC34B00000000F",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000018",<br/>"ch": [<br/>{<br/>"t": ""<br/>}<br/>]<br/>}<br/>]<br/>},<br/>"01DD5D0280AC34B00000000F": {<br/>"np": "",<br/>"id": -2147483648,<br/>"pp": "01DD5D0280AC34B00000001C",<br/>"si": "01DD5D0280AC34B00000001E",<br/>"bf": 0,<br/>"ru": [<br/>{<br/>"cp": "01DD5D0280AC34B000000017",<br/>"ch": [<br/>{<br/>"t": "※ 자세한 내용은 공고문을 참고하시고 기타 문의 사항은 "<br/>}<br/>]<br/>}<br/>,<br/>{<br/>"cp": "01DD5D0280AC34B000000019",<br/>"ch": [<br/>{<br/>"t": "054-912-0356"<br/>}<br/>]<br/>}<br/>,<br/>{<br/>"cp": "01DD5D0280AC34B000000017",<br/>"ch": [<br/>{<br/>"t": " 으로 연락주시기 바랍니다.  "<br/>}<br/>]<br/>}<br/>]<br/>}<br/>},<br/>"sl": { },<br/>"cs": {<br/>"01DD5D0280AC34B000000000": {<br/>"cc": 2,<br/>"ci": 1936024420,<br/>"td": 0,<br/>"tv": false,<br/>"sc": 1134,<br/>"ts": 8000,<br/>"ms": "",<br/>"os": "",<br/>"gl": 0,<br/>"gc": 0,<br/>"gw": false,<br/>"ns": 0,<br/>"np": 0,<br/>"ni": 0,<br/>"nt": 0,<br/>"ne": 0,<br/>"hh": false,<br/>"hf": false,<br/>"hm": false,<br/>"fb": false,<br/>"hb": false,<br/>"fi": false,<br/>"hi": false,<br/>"hp": false,<br/>"he": false,<br/>"sl": false,<br/>"lr": 0,<br/>"lc": 0,<br/>"ld": 0,<br/>"ls": 0,<br/>"pp": {<br/>"ls": false,<br/>"wi": 59528,<br/>"he": 84188,<br/>"gt": 0,<br/>"ml": 8504,<br/>"mr": 8504,<br/>"mt": 5668,<br/>"mb": 4252,<br/>"mh": 4252,<br/>"mf": 4252,<br/>"mg": 0<br/>},<br/>"fn": {<br/>"at": 0,<br/>"au": "",<br/>"ap": "",<br/>"ac": ")",<br/>"as": false,<br/>"ll": -1,<br/>"lt": 1,<br/>"lw": 1,<br/>"lc": 0,<br/>"sa": 850,<br/>"sb": 567,<br/>"st": 283<br/>,<br/>"nt": 0,<br/>"nn": 1,<br/>"pp": 0,<br/>"pb": false<br/>},<br/>"en": {<br/>"at": 0,<br/>"au": "",<br/>"ap": "",<br/>"ac": ")",<br/>"as": false,<br/>"ll": -4,<br/>"lt": 1,<br/>"lw": 1,<br/>"lc": 0,<br/>"sa": 850,<br/>"sb": 567,<br/>"st": 0<br/>,<br/>"nt": 0,<br/>"nn": 1,<br/>"pp": 0,<br/>"pb": false<br/>},<br/>"pb": [<br/>{<br/>"ty": 0,<br/>"bf": "01DD5D0280AC34B000000010",<br/>"tb": true,<br/>"hi": false,<br/>"fi": false,<br/>"fa": 0,<br/>"ol": 1417,<br/>"or": 1417,<br/>"ot": 1417,<br/>"ob": 1417<br/>},<br/>{<br/>"ty": 1,<br/>"bf": "01DD5D0280AC34B000000010",<br/>"tb": true,<br/>"hi": false,<br/>"fi": false,<br/>"fa": 0,<br/>"ol": 1417,<br/>"or": 1417,<br/>"ot": 1417,<br/>"ob": 1417<br/>},<br/>{<br/>"ty": 2,<br/>"bf": "01DD5D0280AC34B000000010",<br/>"tb": true,<br/>"hi": false,<br/>"fi": false,<br/>"fa": 0,<br/>"ol": 1417,<br/>"or": 1417,<br/>"ot": 1417,<br/>"ob": 1417<br/>}<br/>],<br/>"mp": [ ]<br/>}<br/>,<br/>"01DD5D0280AC34B000000001": {<br/>"cc": 2,<br/>"ci": 1668246628,<br/>"ty": 0,<br/>"la": 0,<br/>"co": 1,<br/>"ss": true,<br/>"sg": 0,<br/>"lt": 0,<br/>"lw": 0,<br/>"lc": 0,<br/>"cs": [ ]<br/>}<br/>},<br/>"bi": [ ],<br/>"bidt": { }<br/>}--></div><br/></div></td>
+						</tr>
+						<tr class="bg_tr">
+							<th abbr="첨부파일" class="th01">첨부파일</th>
+							<td colspan="5">
+<div class="btn_view02">
+												
+												
+												
+												<!--  
+										<img src="/admin/images/share_img/ico01_view.gif" alt="호글" />
+										-->
+												2
+												개/370KB (전체저장 버튼 클릭 시 압축파일로 저장됩니다.)
+												<input
+													onclick="downfiles('228890')"
+													type="image" src="/images/btn/btn_allsave.gif"
+													alt="전체저장" />
+											</div>
+</td>
+						</tr>
+						<tr>
+							<td colspan="6">
+							
+												
+													<p>
+														<a
+															href="/downloadInfoDataWebAction.do?id=228891">농림축산검역본부 공고 제2026-325호(2027년도 제71회 수의사국가시험 시행 공고).pdf </a>(251KB)
+													</p>
+												
+													<p>
+														<a
+															href="/downloadInfoDataWebAction.do?id=228892">농림축산검역본부 공고 제2026-325호(2027년도 제71회 수의사국가시험 시행 공고).hwpx </a>(119KB)
+													</p>
+												
+											
+							<!-- 
+							<ul>
+								<li><img src="/images/icon/btn_icoonword.gif" alt="excel" /> <a href="#this">잔류위반농가현황(검역원 홈페이지)[514].xls (456KB)</a></li>
+								<li><img src="/images/icon/btn_icoonexcel.gif" alt="word" /> <a href="#this">잔류위반농가현황(검역원 홈페이지)[514].doc (3.12MB)</a></li>
+							</ul>
+							 -->
+							</td>
+						</tr>
+					</tbody>
+				</table>
+				</div>
+				<div class="btn01_center">
+				<a href="#this" onclick="tolist()"><img src="/images/btn/btn_directory.gif" alt="목록" /> </a>
+				</div>
+				<div class="view03">
+					<dl class="dl01">
+									<dt>
+										&lt;
+										<strong>이전글</strong>
+									</dt>
+									<dd>
+										
+										
+										<a
+											href="viewInfoDataWebAction.do?type=4&amp;id=222659">2026년도 제70회 수의사국가시험 합격자 공고문(2026.1.22.) </a>
+										
+									</dd>
+								</dl>
+								<dl>
+									<dt>
+										&gt;
+										<strong>다음글</strong>
+									</dt>
+									<dd>
+										
+										
+										<a
+											href="viewInfoDataWebAction.do?type=4&amp;id=229547">2027년도 제71회 수의사국가시험 응시원서 접수 알림 </a>
+										
+									</dd>
+								</dl>
+				</div>
+			</div>
+			<!-- //contents --> 
+		</div>
+		
+
+<div id="quick">
+	<ul id="quickmenu">
+		<li><a href="#this"><img src="/images/layout/tit01_quick.gif" alt="Quick LiNK" /></a>
+			<ul>
+				<li><a href="http://qiaminwon.qia.go.kr/minwon/" target="_blank"><img width="65" src="/upload/20111208031242362_.gif" alt="전자민원 서비스" title="새 창 열림" /></a></li>
+				
+				<li><a href="https://unipass.customs.go.kr/csp/index.do" target="_blank"><img width="65" src="/upload/20120109094243585_.gif" alt="수출입검사신청(unipass)" title="새 창 열림" /></a></li>
+				
+				<li><a href="http://lib.qia.go.kr/" target="_blank"><img width="65" src="/upload/20120106171606529_.gif" alt="전자도서관" title="새 창 열림" /></a></li>
+				
+				<li><a href="/bbs/lawAnn/listLawWebAction.do?type=0&amp;clear=1" ><img width="65" src="/upload/20120109102049827_.gif" alt="법령정보" title="새 창 열림" /></a></li>
+				
+				<!-- <li><a href="#this"><img src="/images/layout/btn02_quick.gif" alt="menu_img02" /></a></li>
+				<li><a href="#this"><img src="/images/layout/btn03_quick.gif" alt="menu_img03" /></a></li>
+				<li><a href="#this"><img src="/images/layout/btn04_quick.gif" alt="menu_img04" /></a></li>
+				<li><a href="#this"><img src="/images/layout/btn05_quick.gif" alt="menu_img05" /></a></li>
+				<li><a href="#this"><img src="/images/layout/btn06_quick.gif" alt="menu_img06" /></a></li>
+				<li class="end"><a href="#this"><img src="/images/layout/btn07_quick.gif" alt="menu_img07" /></a></li>
+			 -->
+			 
+			</ul>
+		</li>
+		<li><a href="#this"><img src="/images/layout/tit02_quick.gif" alt="동물·축산물" /></a>
+			<ul>
+			
+				<li><a href="/livestock/qua/livestock_outforeign_hygiene_inf.jsp" ><img width="65" src="/upload/20120109094901965_.gif" alt="국가별 개고양이 검역절차" /></a></li>
+				
+				<li><a href="http://eminwon.qia.go.kr/departure/main.jsp?isResize=N" target="_blank"><img width="65" src="/upload/20120109094817361_.gif" alt="축산관계자 출국신고" /></a></li>
+				
+				
+			</ul>
+		</li>
+		<li><a href="#this"><img src="/images/layout/tit03_quick.gif" alt="식물" /></a>
+			<ul>
+			
+				<li><a href="/listWebQia3WGJYYQ.do?clear=1" ><img width="65" src="/upload/20120109095133469_.gif" alt="수출가능식물안내" /></a></li>
+				
+				<li><a href="/plant/imQua/plant_new_page/2_import_ready/plant_no_imp.jsp" ><img width="65" src="/upload/20120109094939390_.gif" alt=" 수입가능식물안내" /></a></li>
+				
+				
+			</ul>
+		</li>
+		<!--<li><a href="#this"><img src="/images/layout/tit04_quick.gif" alt="수산물" /></a>
+			<ul>
+			
+				<li>&nbsp;</li>
+			</ul>
+		</li>-->
+	</ul>
+</div>
+<div class="clear"></div>
+	</div>
+</div>
+<!-- //container -->
+
+
+<!-- footer -->
+<script type="text/javascript"> 
+function toBlank1(){
+	$("#targetForm1").attr('action',$("#targetSelect1").val());
+	$("#targetForm1").submit();
+	document.getElementById("targetSelect1").selectedIndex=0;
+}
+function toBlank(){
+	$("#targetForm").attr('action',$("#targetSelect").val());
+	$("#targetForm").submit();
+	document.getElementById("targetSelect").selectedIndex=0;
+}
+</script>
+
+<!--2015.06.11.PSD.본문내용의 하단부분에 해당담당부서 전화번호 ISP include-->
+<div class="orgPhone" style="text-align: center;">
+	
+
+
+<div>
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	
+
+	
+			&nbsp;
+	
+
+	<br/>
+	<br/>
+</div>
+
+</div>
+<!--2015.06.11.PSD.본문내용의 하단부분에 해당담당부서 전화번호 ISP include-->
+
+<div id="footer">
+	<div class="footer_wrap">
+		<ul class="foot_menu">
+			<li><a href="/guide/privacy/qia_privacy_2026_2.jsp" style="color:#bf5900;">개인정보 처리방침</a></li>
+			<li><a href="/guide/copyright/qia_copyright.jsp">저작권 정책</a></li>
+			<li><a href="/guide/code/qia_code.jsp">공무원행동강령</a></li>
+			<li><a href="http://www.juso.go.kr" target="_blank">도로명주소안내시스템</a></li>
+		</ul>
+	  
+		<ul class="foot_select">
+			<li>
+				<form id="targetForm" action="#this" target="_blank"><input type="hidden" name="csSignature" value="uCnmYnOvN74j5t6IhP7XCg==" />
+
+					<select id="targetSelect" title="지역본부 홈페이지 바로가기 선택">
+						<option value="#this">지역본부 홈페이지 바로가기</option>
+						<option value="/Incheon/html/main.jsp">인천공항지역본부</option>
+						<option value="/yeongnam/html/main.jsp">영남지역본부</option>
+						<option value="/Jungbu/html/main.jsp">중부지역본부</option>
+						<option value="/Seoul/html/main.jsp">서울지역본부</option>
+						<option value="/Honam/html/main.jsp">호남지역본부</option>
+						<option value="/Jeju/html/main.jsp">제주지역본부</option>
+					</select>
+					<a class="mainPage_a" href="#this" onClick="toBlank(); return false;" title="새창으로열림">go</a>
+				</form>
+			</li>
+			<li>
+				<form id="targetForm1" action="#this" target="_blank"><input type="hidden" name="csSignature" value="uCnmYnOvN74j5t6IhP7XCg==" />
+
+					<select id="targetSelect1" title="관련기관 바로가기 선택">
+						<option value="#this">관련기관 바로가기</option>
+						<option value="https://www.mafra.go.kr/">농림축산식품부</option>
+						<option value="/popup/popup_organlink01.jsp">농림축산식품부 유관기관</option>
+						<option value="/popup/popup_organlink02.jsp">중앙행정기관</option>
+						<option value="/popup/popup_organlink03.jsp">국내농업관련기관</option>
+						<option value="/popup/popup_organlink04.jsp">해외농업관련기관</option>
+						<option value="/popup/popup_organlink05.jsp">축산물안전성</option>
+						<option value="/popup/popup_organlink06.jsp">동물질병, 병리</option>
+						<option value="/popup/popup_organlink07.jsp">동물약품</option>
+						<option value="/popup/popup_organlink08.jsp">세균, 기생충</option>
+						<option value="/popup/popup_organlink09.jsp">축산, 농업</option>
+						<option value="/popup/popup_organlink10.jsp">바이러스유전자</option>
+						<option value="/popup/popup_organlink11.jsp">양돈관련정보</option>
+						<option value="/popup/popup_organlink12.jsp">국외수의관련기관</option>
+						<option value="/popup/popup_organlink13.jsp">학술정보</option>
+						<option value="/popup/popup_organlink14.jsp">신문/방송</option>
+						<option value="/popup/popup_organlink15.jsp">교육기관</option>
+					</select>
+					<a class="mainPage_a" href="#this" onClick="toBlank1()" title="새창으로열림">go</a>
+				</form>
+			</li>
+		</ul>	
+	</div>
+	
+	<div class="ftLogo"><img src="/images/layout/footlogo.png" alt="농림축산검역본부" /></div>
+
+	<address>
+		우 : 39660 경상북도 김천시 혁신8로 177 (율곡동) / 전화 : (代) 054-912-1000, (당직) 1001 
+		<span class="copy">COPYRIGHT &copy; ANIMAL AND PLANT QUARANTINE AGENCY. ALL RIGHTS RESERVED</span>
+	</address>
+	<div class="aside_logo">
+		<a href="http://www.wa.or.kr/board/list.asp?BoardID=0006" target="_blank" title="새창열림"><img class="wa" alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크) 새창열기" src="/images/main/wa_mark_2026.png"/></a>
+		<a href="http://www.kogl.or.kr/" target="_blank" title="새창열림"><img  src="/images/main/logo_open.jpg" alt="OPEN마크" /></a>
+	</div>
+</div>
+
+
+
+<!-- //footer -->
+</body>
+</html>

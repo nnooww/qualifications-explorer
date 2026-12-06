@@ -1,0 +1,49 @@
+{
+  "checked_at_kst": "2026-12-06T13:16:08+09:00",
+  "qualification_id": "P:2008-0033",
+  "registration_number": "2008-0033",
+  "official_sources": [
+    {
+      "url": "http://www.kcha.or.kr/download/14454",
+      "path": "raw/kcha_2026_hospital_admin_issuer_direct_20261206_private_high_agent.pdf",
+      "sha256": "9ca4594e8fcd713bd327f1703e723659e6b6edfc63430428a3877abea65573c4"
+    },
+    {
+      "url": "http://www.kcha.or.kr/center/board/notice/view?idx=44674",
+      "path": "raw/kcha_2026_hospital_admin_result_notice_20261206_private_high_agent.html",
+      "sha256": "c42bf9b39a77d68508cb17c7fb02ddbb6e17bceb933c14d6acb799b6dbc351fc"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68",
+      "path": "raw/pqi_hospital_admin_2008_0033_20261206_private_high_agent.html",
+      "sha256": "59da66aaecf5e3e398ec533812d09af46e7507b83fbea279d23802bd7924107f"
+    },
+    {
+      "url": "https://www.sn.ac.kr/bbs/healthcare/829/154873/download.do",
+      "path": "raw/kcha_2026_hospital_admin_original_letter_20261206_private_high_agent.pdf",
+      "sha256": "19290b2c6b9c41ceb1a7fc6b00cfe52b24cdd1cffc65acfacb6ba78610317727"
+    }
+  ],
+  "evidence": {
+    "qualification_id": "P:2008-0033",
+    "registration_number": "2008-0033",
+    "qualification_name": "병원행정사",
+    "issuer": "(사)대한병원행정관리자협회",
+    "2025_single_grade_acquirers": 1689,
+    "registration_start": "2026-09-09",
+    "registration_end": "2026-10-15",
+    "exam_date": "2026-11-08",
+    "exam_time": "09:00~11:00",
+    "regions": "서울 및 경기, 부산, 대구, 대전, 광주, 전북, 충북",
+    "pdf_planned_result_date": "2026-11-30",
+    "actual_result_announcement_date": "2026-11-26"
+  },
+  "supersession": "Original 2026 letter gave registration end 10/8 and planned result 12/8. Later direct issuer PDF changed registration end to 10/15 and planned result to 11/30. The issuer posted actual results for 병원행정사 on 11/26.",
+  "future_2027_exam_date_inferred": false,
+  "imported": true,
+  "outcome": {
+    "before": 10629,
+    "after": 10630,
+    "replaced": 0
+  }
+}
