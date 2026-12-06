@@ -1,0 +1,661 @@
+{
+  "checked_at_kst": "2026-12-06T14:20:23+09:00",
+  "database_written": false,
+  "official_api_source": "https://www.data.go.kr/data/15074408/openapi.do",
+  "api_years": [
+    2026,
+    2027
+  ],
+  "visible_mapped_count": 590,
+  "visible_mapped_by_family": {
+    "national_technical": 491,
+    "national_professional": 99
+  },
+  "first_future_non_window_count": 555,
+  "first_future_source_counts": {
+    "moel-2027-national-technical-plan": 134,
+    "moel-2027-other-grades-plan": 333,
+    "qnet-2027-patent-attorney-plan": 1,
+    "qnet-2027-professional-preannouncement": 64,
+    "qnet-2027-water-41-43": 2,
+    "qnet-2027-welfare-25": 1,
+    "qnet-legacy-2026": 20
+  },
+  "first_future_invalid_date_order": [],
+  "first_future_event_missing_registration_or_result_count": 0,
+  "first_future_event_missing_registration_or_result": [],
+  "no_future_non_window_count": 35,
+  "no_future_non_window_api_checks": [
+    {
+      "qualification_id": "QN:S:9674",
+      "name": "국가유산수리기능자(가공석공)",
+      "qnet_code": "9674",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:05+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9672",
+      "name": "국가유산수리기능자(대목수)",
+      "qnet_code": "9672",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:05+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9685",
+      "name": "국가유산수리기능자(도금공)",
+      "qnet_code": "9685",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:05+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9677",
+      "name": "국가유산수리기능자(드잡이공)",
+      "qnet_code": "9677",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:06+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9706",
+      "name": "국가유산수리기능자(모사공)",
+      "qnet_code": "9706",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:06+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9682",
+      "name": "국가유산수리기능자(목조각공)",
+      "qnet_code": "9682",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:06+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9693",
+      "name": "국가유산수리기능자(박제및표본제작공)",
+      "qnet_code": "9693",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9678",
+      "name": "국가유산수리기능자(번와와공)",
+      "qnet_code": "9678",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9690",
+      "name": "국가유산수리기능자(보존처리공)",
+      "qnet_code": "9690",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9683",
+      "name": "국가유산수리기능자(석조각공)",
+      "qnet_code": "9683",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9688",
+      "name": "국가유산수리기능자(세척공)",
+      "qnet_code": "9688",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9673",
+      "name": "국가유산수리기능자(소목수)",
+      "qnet_code": "9673",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:07+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9691",
+      "name": "국가유산수리기능자(식물보호공)",
+      "qnet_code": "9691",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:08+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9692",
+      "name": "국가유산수리기능자(실측설계사보)",
+      "qnet_code": "9692",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:08+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9675",
+      "name": "국가유산수리기능자(쌓기석공)",
+      "qnet_code": "9675",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:08+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9694",
+      "name": "국가유산수리기능자(온돌공)",
+      "qnet_code": "9694",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9679",
+      "name": "국가유산수리기능자(제작와공)",
+      "qnet_code": "9679",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9687",
+      "name": "국가유산수리기능자(조경공)",
+      "qnet_code": "9687",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9681",
+      "name": "국가유산수리기능자(철물공)",
+      "qnet_code": "9681",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9684",
+      "name": "국가유산수리기능자(칠공)",
+      "qnet_code": "9684",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9686",
+      "name": "국가유산수리기능자(표구공)",
+      "qnet_code": "9686",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:09+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9680",
+      "name": "국가유산수리기능자(한식미장공)",
+      "qnet_code": "9680",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:10+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9676",
+      "name": "국가유산수리기능자(화공)",
+      "qnet_code": "9676",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:10+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 6월 말~7월 초 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:S:9689",
+      "name": "국가유산수리기능자(훈증공)",
+      "qnet_code": "9689",
+      "qnet_kind": "S",
+      "grade_check": "not_compared",
+      "preliminary_window_only": true,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:10+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 1,
+      "saved_official_explanation": {
+        "status_label": "2027년 4월 중순 예정",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5278924&BOARD_ID=Q001&gId=43&gSite=L&id=man00402",
+        "note": "Q-Net 공식 사전 안내 기준입니다. 정확한 시험일과 원서접수일은 아직 공고되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NP:소방안전교육사",
+      "name": "소방안전교육사",
+      "qnet_code": "9657",
+      "qnet_kind": "S",
+      "grade_check": "not_applicable",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:11+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 미시행",
+        "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282729&BOARD_ID=Q001&gSite=L&id=man00402",
+        "note": "Q-Net 2027년도 국가전문자격시험 시행일정 사전공고 원문에 소방안전교육사와 호텔경영사는 격년 시행 자격으로 2027년 미시행이라고 명시되어 있습니다. 자격 폐지가 아니며 이후 회차의 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:산업기사:광학기기산업기사",
+      "name": "광학기기산업기사",
+      "qnet_code": "2108",
+      "qnet_kind": "T",
+      "grade_check": "broader_qnet_series",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:11+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:기능사:궤도장비정비기능사",
+      "name": "궤도장비정비기능사",
+      "qnet_code": "6051",
+      "qnet_kind": "T",
+      "grade_check": "same",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:11+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:산업기사:궤도장비정비산업기사",
+      "name": "궤도장비정비산업기사",
+      "qnet_code": "2051",
+      "qnet_kind": "T",
+      "grade_check": "broader_qnet_series",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:기능사:석공예기능사",
+      "name": "석공예기능사",
+      "qnet_code": "6792",
+      "qnet_kind": "T",
+      "grade_check": "same",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 폐지 예정",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 2027년 계획에서 이 종목의 폐지가 예고됐습니다. 현재 확인된 다음 시험일은 없습니다."
+      }
+    },
+    {
+      "qualification_id": "QN:T:9537",
+      "name": "소비자전문상담사1급",
+      "qnet_code": "9537",
+      "qnet_kind": "T",
+      "grade_check": "not_compared",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "소비자전문상담사1급은 고용노동부 계획상 2027년 정기 필기 및 실기 시험을 시행하지 않습니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:기능사:신발제조기능사",
+      "name": "신발제조기능사",
+      "qnet_code": "7904",
+      "qnet_kind": "T",
+      "grade_check": "same",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:산업기사:제품디자인산업기사",
+      "name": "제품디자인산업기사",
+      "qnet_code": "2432",
+      "qnet_kind": "T",
+      "grade_check": "broader_qnet_series",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:기능사:제품응용모델링기능사",
+      "name": "제품응용모델링기능사",
+      "qnet_code": "6793",
+      "qnet_kind": "T",
+      "grade_check": "same",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:12+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:산업기사:포장산업기사",
+      "name": "포장산업기사",
+      "qnet_code": "2431",
+      "qnet_kind": "T",
+      "grade_check": "broader_qnet_series",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:13+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 폐지 예정",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 2027년 계획에서 이 종목의 폐지가 예고됐습니다. 현재 확인된 다음 시험일은 없습니다."
+      }
+    },
+    {
+      "qualification_id": "NT:기사:프레스금형기사",
+      "name": "프레스금형기사",
+      "qnet_code": "1025",
+      "qnet_kind": "T",
+      "grade_check": "same",
+      "preliminary_window_only": false,
+      "api_status": "live",
+      "checked_at_kst": "2026-12-06T14:15:13+09:00",
+      "api_events": [],
+      "reason": null,
+      "preliminary_window_count": 0,
+      "saved_official_explanation": {
+        "status_label": "2027년 정기시험 미시행",
+        "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100752",
+        "note": "고용노동부 계획상 2027년 정기 필기 및 실기 시험은 미시행입니다. 2028년 시행 예정이지만 정확한 시험일은 아직 발표되지 않았습니다."
+      }
+    }
+  ],
+  "interpretation": "Q-Net 2027 heritage craft multi-day preannouncement periods are not individual appointment dates. Other professional preannouncements with a single stated exam day are included. An empty API response does not rule out a separate official notice."
+}

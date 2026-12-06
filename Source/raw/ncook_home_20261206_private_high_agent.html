@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=1300px">
+<meta property="og:title" content="(사)한국식음료외식조리교육협회">
+<meta property="og:description" content="(사)한국식음료외식조리교육협회">
+<meta name="description" content="(사)한국식음료외식조리교육협회"/>
+<meta name="naver-site-verification" content=""/>
+<meta name="title" content="(사)한국식음료외식조리교육협회"/>
+<meta name="type" content="Website"/>
+<meta name="subject" content="(사)한국식음료외식조리교육협회" />
+<meta name="image" content="http://ncook.org/data/logo/"/>
+<meta name="description" content="(사)한국식음료외식조리교육협회"/>
+<meta name="keywords" content="(사)한국식음료외식조리교육협회">
+<meta name="author" content="(사)한국식음료외식조리교육협회">
+<meta name="copyright" content="(사)한국식음료외식조리교육협회" />
+<meta property="og:title" content="(사)한국식음료외식조리교육협회">
+<meta property="og:image" content="http://ncook.org/data/logo/">
+<meta property="og:description" content="(사)한국식음료외식조리교육협회">
+<meta property="og:site_name" content="(사)한국식음료외식조리교육협회">
+<meta name="naver-site-verification" content=""/>
+<title>(사)한국식음료외식조리교육협회</title>
+<link rel="stylesheet" href="http://ncook.org/css/default.css?ver=5210632">
+<link rel="stylesheet" href="http://ncook.org/css/reset.css?ver=210632">
+<link rel="stylesheet" href="http://ncook.org/css/swiper-bundle.min.css?ver=210632">
+<link rel="stylesheet" href="http://ncook.org/css/layout.css?ver=210632">
+<!--[if lte IE 8]>
+<script src="http://ncook.org/js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "http://ncook.org";
+var g5_bbs_url   = "http://ncook.org/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="http://ncook.org/js/jquery-3.6.0.min.js?ver=210619"></script>
+<script src="http://ncook.org/js/swiper-bundle.min.js?ver=210619"></script>
+<script src="http://ncook.org/js/global.js?ver=210619"></script>
+<script src="http://ncook.org/js/common.js?ver=210619"></script>
+<script src="http://ncook.org/js/wrest.js?ver=210619"></script>
+</head>
+<body>
+<!-- 팝업레이어 시작 { -->
+<div id="hd_pop">
+    <h2>팝업레이어 알림</h2>
+
+<span class="sound_only">팝업레이어 알림이 없습니다.</span></div>
+
+<script>
+$(function() {
+    $(".hd_pops_reject").click(function() {
+        var id = $(this).attr('class').split(' ');
+        var ck_name = id[1];
+        var exp_time = parseInt(id[2]);
+        $("#"+id[1]).css("display", "none");
+        set_cookie(ck_name, 1, exp_time, g5_cookie_domain);
+    });
+    $('.hd_pops_close').click(function() {
+        var idb = $(this).attr('class').split(' ');
+        $('#'+idb[1]).css('display','none');
+    });
+    $("#hd").css("z-index", 1000);
+});
+</script>
+<!-- } 팝업레이어 끝 -->	<div class="wrap">
+        <header>
+            <div class="head_wrap">
+                <div class="inner">
+                    <h1>
+                        <a href="http://ncook.org"></a>
+                    </h1>
+                    <div class="gnb1">
+                        <ul>
+                            <li>
+                                <a href="http://ncook.org/bbs/board.php?bo_table=notice"><span>정보센터</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/bbs/board.php?bo_table=notice"><span>공지사항</span></a>
+                                        </li>
+                                                                                <li>
+                                            <a href="http://ncook.org/bbs/register_form.php"><span>회원가입</span></a>
+                                        </li>
+                                        <li>
+                                            <a href="http://ncook.org/bbs/password_lost.php"><span>ID찾기/비밀번호재발급</span></a>
+                                        </li>
+                                                                                <li>
+                                            <a href="http://ncook.org/contents/information/state.php"><span>민간자격 등록현황</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="http://ncook.org/contents/schedule/"><span>시험일정</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/contents/schedule/"><span>시험일정</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="http://ncook.org/contents/application/"><span>원서접수</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/contents/application/"><span>원서접수</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="http://ncook.org/contents/check/"><span>원서접수확인</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/contents/check/"><span>원서접수확인</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="http://ncook.org/contents/pass/"><span>합격자확인</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/contents/pass/"><span>합격자확인</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <a href="http://ncook.org/contents/license/"><span>자격증신청</span></a>
+                                <div class="gnb2">
+                                    <ul>
+                                        <li>
+                                            <a href="http://ncook.org/contents/license/"><span>자격증신청</span></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="member">
+                        <ul>
+
+
+
+                                                        <li class="ic1">
+                                <a href="http://ncook.org/bbs/login.php">로그인</a>
+                            </li>
+                            <li class="ic2">
+                                <a href="http://ncook.org/bbs/register_form.php">회원가입</a>
+                            </li>
+                                                    </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+    	<div class="content">
+            <div class="fit">
+                <div class="inner">
+                    <div class="vis">
+                        <div class="vis_sd">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="vis_img" style="background-image: url(images/vis1.jpg);"></div>
+                                    <div class="vis_ban">
+                                        <a href="http://ncook.or.kr/" target="_blank">
+                                            <img src="images/vis-ban.png" alt="">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!--
+                        <div class="vis_cont">
+                            <button class="prev"></button>
+                            <button class="btn stop"></button>
+                            <button class="next"></button>
+                            <div class="vis_pagination"></div>
+                        </div>
+                        -->
+                    </div>
+                    <div class="quick">
+                        <div class="main_tit">
+                            <p>자주 찾는 서비스</p>
+                        </div>
+                        <ul>
+                            <li class="q1">
+                                <a href="http://ncook.org/contents/schedule/">
+                                    <span>시험일정</span>
+                                </a>
+                            </li>
+                            <li class="q2">
+                                <a href="http://ncook.org/contents/application/">
+                                    <span>원서접수</span>
+                                </a>
+                            </li>
+                            <li class="q3">
+                                <a href="http://ncook.org/contents/check/">
+                                    <span>원서접수확인</span>
+                                </a>
+                            </li>
+                            <li class="q4">
+                                <a href="http://ncook.org/contents/pass/">
+                                    <span>합격자확인</span>
+                                </a>
+                            </li>
+                            <li class="q5">
+                                <a href="http://ncook.org/contents/license/">
+                                    <span>자격증신청</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tbl_area2">
+                        <div class="area lef">
+                            <div class="ex_sche">
+                                <div class="box">
+                                    <div class="main_tit">
+                                        <p>시험일정</p>
+                                        <div class="more_btn">
+                                            <a href="http://ncook.org/contents/schedule/"></a>
+                                        </div>
+                                    </div>
+                                    <div class="ex_tbl mt30">
+                                        <table>
+                                            <colgroup>
+                                                <col>
+                                                <col width="110px">
+                                                <col width="110px">
+                                                <col width="110px">
+                                            </colgroup>
+                                            <thead>
+                                                <tr>
+                                                    <th>자격종목</th>
+                                                    <th>접수기간</th>
+                                                    <th>시험일</th>
+                                                    <th>합격자발표</th>
+                                                </tr>
+                                            </thead>
+                                            <tr>
+                                                <td>
+                                                    <span>카페바리스타2급-실기(4056)</span>(춘경요리커피기술학원)
+                                                </td>
+                                                <td>12.04 ~ 12.07</td>
+                                                <td>2026-12-08</td>
+                                                <td>2026-12-14</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <span>카페바리스타2급-필기(4055)</span>(통영제과제빵커피전문학원)
+                                                </td>
+                                                <td>12.08 ~ 12.08</td>
+                                                <td>2026-12-10</td>
+                                                <td>2026-12-11</td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <span>카페바리스타2급-필기(4054)</span>(이영자요리학원)
+                                                </td>
+                                                <td>12.03 ~ 12.03</td>
+                                                <td>2026-12-08</td>
+                                                <td>2026-12-15</td>
+                                            </tr>
+                                        </table>
+                                    </div>
+                                </div>
+                                <div class="ori">
+                                    * 원서접수 시작은 <span>접수시작일 00:00 부터</span> 원서접수 마감은 <span>접수마감일 24:00</span> 까지입니다.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="area rig">
+                            <div class="notice">
+                                <div class="box">
+                                    <div class="main_tit">
+                                        <p>공지사항</p>
+                                        <div class="more_btn">
+                                            <a href="http://ncook.org/bbs/board.php?bo_table=notice"></a>
+                                        </div>
+                                    </div>
+                                    <div class="no_list mt20">
+                                        
+                            <ul>
+                                <li class="">
+                                    <p>
+                                        <a href="http://ncook.org/bbs/board.php?bo_table=notice&amp;wr_id=1001098">추석연휴 업무 휴무 안내</a>
+                                    </p>
+                                    <span>2025-10-02</span>
+                                </li>
+                                <li class="">
+                                    <p>
+                                        <a href="http://ncook.org/bbs/board.php?bo_table=notice&amp;wr_id=1001096">한국식음료외식조리교육협회에서 주관하고 있는 2…</a>
+                                    </p>
+                                    <span>2024-02-06</span>
+                                </li>
+                                <li class="">
+                                    <p>
+                                        <a href="http://ncook.org/bbs/board.php?bo_table=notice&amp;wr_id=1001095">카페바리스타 필기시험 문제집</a>
+                                    </p>
+                                    <span>2023-12-08</span>
+                                </li>
+                                <li class="">
+                                    <p>
+                                        <a href="http://ncook.org/bbs/board.php?bo_table=notice&amp;wr_id=1001092">바리스타 자격시험 안내</a>
+                                    </p>
+                                    <span>2022-04-01</span>
+                                </li>
+                                <li class="">
+                                    <p>
+                                        <a href="http://ncook.org/bbs/board.php?bo_table=notice&amp;wr_id=1001090">합격자 점수 공개 안내</a>
+                                    </p>
+                                    <span>2021-10-22</span>
+                                </li>
+                            </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+	    <footer>
+            <div class="foot_top">
+                <div class="inner">
+                    <ul>
+                        <li>
+                            <a href="files/약관.docx">이용약관</a>
+                        </li>
+                        <li>
+                            <a href="javascript:stopEmail()">이메일무단수집거부</a>
+                        </li>
+                        <li>
+                            <a href="files/개인정보처리방침.docx">개인정보취급방침</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="foot_bot">
+                <div class="inner">
+                    <div class="foot_logo"></div>
+                    <div class="ori">
+                        (사)한국식음료외식조리교육협회 회장 <span>김희순</span><br>
+                        ADD : 서울시 영등포구 경인로 829 3층 / 고유번호 : 106-82-11868
+                    </div>
+                    <address>COPYRIGHT ⓒ 2023 ALL RIGHT RESERVED.</address>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+</body>
+</html>

@@ -372,11 +372,11 @@
       "status_label": "시험장 예약 확인"
     },
     "NP:법무사": {
-      "url": "https://exam.scourt.go.kr/",
-      "label": "공식 출처",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s01Cmd&bbsid=bbs",
+      "label": "대한민국 법원 시험공고",
       "kind": "official_notice",
-      "note": "법원 시험포털 진입 페이지는 확인했으나 2027 상세 시행계획 문서가 확인되지 않음. 2026 1, 2차 시행일은 지남. 포털 상세 접근 한계 있음.",
-      "status_label": "다음 시험일 미확인"
+      "note": "대한민국 법원 공식 시험공고 게시판에서 제33회 법무사와 2027년도 법무사 공고를 검색했으나 결과가 없었습니다. 확인한 법무사 자료의 최신 회차는 2026년 제32회입니다. 2027년 시험일은 아직 공고되지 않았습니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:보건교사": {
       "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1017011299",
@@ -402,16 +402,16 @@
     "NP:보험계리사": {
       "url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
       "label": "공식 출처",
-      "kind": "issuer_exam_guide",
+      "kind": "issuer_schedule_page",
       "note": "보험개발원 공식 연간시험일정에는 2026년 시험만 기재되어 있으며, 확인한 일정표에 2027년 시험일은 없습니다. 2026년 시험일은 모두 지났습니다.",
-      "status_label": "일정 공개 없음"
+      "status_label": "일정 공개 안됨"
     },
     "NP:보험중개사": {
       "url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
       "label": "공식 출처",
-      "kind": "issuer_exam_guide",
+      "kind": "issuer_schedule_page",
       "note": "보험개발원 공식 연간시험일정에는 2026년 시험만 기재되어 있으며, 확인한 일정표에 2027년 시험일은 없습니다. 2026년 시험일은 모두 지났습니다.",
-      "status_label": "일정 공개 없음"
+      "status_label": "일정 공개 안됨"
     },
     "NP:부조종사": {
       "url": "https://lic.kotsa.or.kr/tsportal/board/view.do?board_idx=1449&manage_idx=10&menu_idx=9&viewPage=1",
@@ -507,9 +507,9 @@
     "NP:손해사정사": {
       "url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
       "label": "공식 출처",
-      "kind": "issuer_exam_guide",
+      "kind": "issuer_schedule_page",
       "note": "보험개발원 공식 연간시험일정에는 2026년 시험만 기재되어 있으며, 확인한 일정표에 2027년 시험일은 없습니다. 2026년 시험일은 모두 지났습니다.",
-      "status_label": "일정 공개 없음"
+      "status_label": "일정 공개 안됨"
     },
     "NP:수면비행선박조종사": {
       "url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",

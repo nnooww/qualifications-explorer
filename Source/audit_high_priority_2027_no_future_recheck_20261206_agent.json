@@ -1,0 +1,189 @@
+{
+  "checked_at_kst": "2026-12-06T14:22:26+09:00",
+  "scope": "Official exam notices recheck for selected national professional and public qualifications without a local future exam date",
+  "official_snapshots": [
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/court_bbs_search_round33.html",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl",
+      "sha256": "63ecc94e5408028cdfeb5429b9916f63a18ab227740df9e4fae584fbbfdfeb51",
+      "bytes": 15627,
+      "method": "POST",
+      "form": {
+        "cmd": "ex100.EX100s03Cmd",
+        "bbsid": "bbs",
+        "choice": "3",
+        "textbox": "제33회 법무사",
+        "serchyn": "1"
+      }
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/court_bbs_search_year2027.html",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl",
+      "sha256": "8e7bfdd04a7b67d8eb83314fdbbc90761cd7ed0e156336dd3fade3d803d9e3bc",
+      "bytes": 15633,
+      "method": "POST",
+      "form": {
+        "cmd": "ex100.EX100s03Cmd",
+        "bbsid": "bbs",
+        "choice": "3",
+        "textbox": "2027년도 법무사",
+        "serchyn": "1"
+      }
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/court_bbs_search_simple2027.html",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl",
+      "sha256": "45cc51ca9584ca6f54905f74fc54cbcc586f5073ab9943ffb159e7cc6234e10b",
+      "bytes": 15621,
+      "method": "POST",
+      "form": {
+        "cmd": "ex100.EX100s03Cmd",
+        "bbsid": "bbs",
+        "choice": "3",
+        "textbox": "2027 법무사",
+        "serchyn": "1"
+      }
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/court_data_law_latest.html",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s01Cmd&bbsid=data_law",
+      "sha256": "6c046f9993be876e984ac8ad5462758302c09d7456905a95abac94b0490570c9",
+      "bytes": 21871
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/kidi_schedule.html",
+      "url": "https://certi.kidi.or.kr:10443/exam/exam-guide/schedule",
+      "sha256": "c37244c07fdb0b6ffcd11e4ea2f23b7289dd411a9ae8ed7472b856d8d079ab6d",
+      "bytes": 119781
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/kidi_notice.html",
+      "url": "https://certi.kidi.or.kr:10443/exam/exam-guide/notice",
+      "sha256": "861a2e6e6d9fe7a02e8e1f51991164c052b6b1d27ce279b3a6258dfb91d45e3b",
+      "bytes": 140077
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/customs_bonded_search.html",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1364&mi=2895&currPage=1&listCo=50&searchType=sj&searchValue=%EB%B3%B4%EC%84%B8%EC%82%AC",
+      "sha256": "a624ad13acc36bbf3e9a48962efe15847cf2a3d16e6548b719a0cf989cb061ae",
+      "bytes": 109863
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/kiip_notice_page1.html",
+      "url": "https://www.kiiptest.org/service/notice?field=all&page=1&s=18",
+      "sha256": "7d8eaa6395dc5ef2c44cd3af37bfe1de0724c7c2dd36d017baabc6a797be1523",
+      "bytes": 6303
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/incheon_ged_notice.html",
+      "url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+      "sha256": "bfb0e482fd28beefea27946e09e9969d9111d6b84a3ddaebc9841802239c34e4",
+      "bytes": 197108
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/kabl_member_count_2025.html",
+      "url": "https://ebook.kabl.kr/magazine/ebooks/202508/38/",
+      "sha256": "407841b419d2e13bfc983d2f14ce7356c5693686c0ca769e75d112dfba8cfe01",
+      "bytes": 7085
+    },
+    {
+      "raw_path": "raw/high_priority_2027_recheck_20261206_agent/customs_bonded_passers_2025.html",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10149483&nttSnUrl=0f8d3bf6b8335802aaebeb18b4010314",
+      "sha256": "9a8cfc1fcd762f8d4c010c07250cc779161ae2d4c06cb2f38807c98cc92e2132",
+      "bytes": 149682
+    }
+  ],
+  "observations": [
+    {
+      "qualification_id": "NP:법무사",
+      "status": "official_notice_not_found",
+      "official_general_board_searches": [
+        {
+          "term": "제33회 법무사",
+          "results": 0
+        },
+        {
+          "term": "2027년도 법무사",
+          "results": 0
+        },
+        {
+          "term": "2027 법무사",
+          "results": 0
+        }
+      ],
+      "latest_qualification_resource_row": "204 제32회 법무사 제2차 시험 문제 법원행정처장 2026-10-31 1719",
+      "access_limited": false,
+      "date_decision": "No new 2027 exam event; 2026 round must not be extrapolated."
+    },
+    {
+      "qualification_ids": [
+        "NP:보험계리사",
+        "NP:손해사정사",
+        "NP:보험중개사"
+      ],
+      "status": "official_annual_schedule_2026_only",
+      "latest_visible_notice": "2026-12-02",
+      "access_limited": false,
+      "date_decision": "No new 2027 exam event from current annual schedule and visible notices."
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "status": "official_notice_not_found",
+      "official_board_title_search_total": 27,
+      "latest_notice": "27 2026년도 보세사 자격시험 합격자 공고 정희정 2026.08.12 1611",
+      "2027_notice_count": 0,
+      "access_limited": false,
+      "date_decision": "No 2027 date."
+    },
+    {
+      "qualification_id": "PUBLIC:kiip-permanent",
+      "status": "access_limited",
+      "observed_page": "Temporary queue / waiting screen in place of requested official notice list",
+      "access_limited": true,
+      "date_decision": "Keep 2027 schedule unverified; this response cannot establish that no notice exists."
+    },
+    {
+      "qualification_ids": [
+        "PUBLIC:ged-elementary",
+        "PUBLIC:ged-middle",
+        "PUBLIC:ged-high"
+      ],
+      "status": "2027_exam_date_not_on_checked_board",
+      "2027_question_plan_present": true,
+      "2027_exam_execution_plan_present": false,
+      "access_limited": false,
+      "scope_limit": "Incheon education office visible notice list, not all provincial boards."
+    }
+  ],
+  "new_verified_2027_exam_dates": 0,
+  "database_written": false,
+  "limits": "Only the specified official boards and their visible/searchable results were reviewed. A later notice requires refresh.",
+  "acquirer_threshold_evidence": [
+    {
+      "qualification_id": "NP:법무사",
+      "official_source_url": "https://ebook.kabl.kr/magazine/ebooks/202508/38/",
+      "current_association_members": 7861,
+      "metric_limit": "Current distinct registered members, not cumulative exam passers; current members are a lower bound on cumulative unique holders.",
+      "over_1000": true
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "official_source_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10149483&nttSnUrl=0f8d3bf6b8335802aaebeb18b4010314",
+      "2025_single_exam_passers": 1073,
+      "metric_limit": "A single exam cohort of passers is a lower bound on cumulative unique acquirers.",
+      "over_1000": true
+    }
+  ],
+  "local_future_event_counts": {
+    "NP:법무사": 0,
+    "NP:보험계리사": 0,
+    "NP:손해사정사": 0,
+    "NP:보험중개사": 0,
+    "NP:보세사": 0,
+    "PUBLIC:kiip-permanent": 0,
+    "PUBLIC:ged-elementary": 0,
+    "PUBLIC:ged-middle": 0,
+    "PUBLIC:ged-high": 0
+  },
+  "health_exam_audit_reference": "audit_kuksiwon_autumn_2027_unpublished_20261206_health_agent.json"
+}

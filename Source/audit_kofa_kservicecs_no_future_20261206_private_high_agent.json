@@ -1,0 +1,50 @@
+{
+  "checked_on_kst": "2026-12-06",
+  "source_files": [
+    {
+      "url": "http://kofa.co.kr/php/board.php?board=notice",
+      "path": "raw/kofa_notice_20261206_private_high_agent.html",
+      "sha256": "8de1797070f6335dfeeb94351ee9eac6620f0cdd228c5851a58228b574701ca9"
+    },
+    {
+      "url": "http://kofa.co.kr/php/sub0201.htm",
+      "path": "raw/kofa_certifications_20261206_private_high_agent.html",
+      "sha256": "9003934999e712385e61d21fa86c20cc816fa4f26053f86673da0e3d5d074306"
+    },
+    {
+      "url": "http://www.kservicecs.com/bbs/list.php?bbs_id=notice",
+      "path": "raw/kservicecs_notice_20261206_private_high_agent.html",
+      "sha256": "5ae9bf7e52f2e500c41cb827b9225bfaeb3f96bf2e439a38a5bfc9fe3cbcf8d0"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=8187",
+      "path": "raw/pqi_kofa_cafe_2013_0972_20261206_private_high_agent.html",
+      "sha256": "b4ead4ebf294d8be0af99a7ead6ef00a0ed7ed4cb13b175e716038e58035fca2"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=11789",
+      "path": "raw/pqi_kservicecs_hospital_2014_2881_20261206_private_high_agent.html",
+      "sha256": "59debe0669ad72e33e0bc3e1a5b8c061e9b0b4ccd37d9d2968a49e24cb5f7380"
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "P:2013-0972",
+      "name": "커피바리스타",
+      "issuer": "사단법인한국관광음식문화협회",
+      "pqi_2025_grade_2_acquirers": 1207,
+      "official_notice_latest_relevant": "2026-12-02 게시: 제26-CBS-63 2급 실기 시험 안내(시험 2026-12-04)",
+      "finding": "Official notice list has no 2026-12-06 onward cafe barista exam; cannot add a future date. Training course dates excluded."
+    },
+    {
+      "id": "P:2014-2881",
+      "name": "병원서비스코디네이터",
+      "issuer": "한국서비스인증협회",
+      "pqi_2025_single_grade_acquirers": 1642,
+      "official_notice_latest_relevant": "2026-06-23 게시: 김해 제92회 자격 시험 안내",
+      "finding": "Current first notice page has no future hospital service coordinator exam; pinned 2027 January item is a speaking course, not this exam."
+    }
+  ],
+  "future_exam_events_verified": 0,
+  "caveat": "A listing check does not establish permanent cessation or nonpublication of future rounds."
+}

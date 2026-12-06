@@ -1,0 +1,435 @@
+
+
+
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> 
+<html lang="ko" xml:lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+    <link rel="stylesheet" href="/css/common.css" type="text/css" />
+	<!--[if IE 7]>
+	<link rel="stylesheet" href="css/ie7fix.css" type="text/css" charset="euc-kr" media="all" />
+	<![endif]-->
+	<!--[if IE 8]>
+	<link rel="stylesheet" href="css/ie8fix.css" type="text/css" charset="euc-kr" media="all" />
+	<![endif]-->
+	<!--[if IE 9]>
+	<link rel="stylesheet" href="css/ie9fix.css" type="text/css" charset="euc-kr" media="all" />
+	<![endif]-->
+	<script type="text/javascript" src="/js/jquery-1.9.0.min.js"></script>
+	<script src="/js/jquery-1.7.1.min.js" type="text/javascript"></script>
+	<script src="/js/jquery.easing.1.3.js" type="text/javascript"></script>
+	<script type="text/javascript" src="/js/ui_common.js"></script>
+	<script src="/js/jcarousellite_1.0.1c4.js" type="text/javascript"></script>
+	<script src="/js/jquery.mousewheel-3.0.4.pack.js" type="text/javascript"></script>
+	<script src="/js/jqueryControl.js" type="text/javascript"></script>
+	<script src="/js/menu.js" type="text/javascript"></script>	
+	<!-- local head  -->
+
+		<title>시험공고 및 공지사항  | 대한민국 법원 시험정보</title>
+
+
+
+	<link rel="stylesheet" href="/css/notice.css" type="text/css" />	
+
+
+	<!-- //local head  -->
+
+	<script type="text/javascript">
+	
+		bbsid=new Array();
+		list = new Array();
+		root= new Array();
+		par = new Array();
+		depth= new Array();
+		title = new Array();
+		counter = new Array();
+	
+		
+	
+	var req_bbsid="bbs";
+	var req_serchyn = "1";
+		
+	function initPage(){
+		//document.getElementById('form1').cmd.value = "ex100.EX100s01Cmd";
+		//document.getElementById('form2').cmd.value = "ex100.EX100s03Cmd";
+		
+		document.form1.cmd.value = "ex100.EX100s01Cmd";
+		document.form2.cmd.value = "ex100.EX100s03Cmd";
+		
+		var index = "0";
+		index = Number(3-1);
+		document.getElementById('select').options[index].selected="true";
+		
+		form1.checkhistory.value = "0";
+		
+	}
+	
+	
+	//검색 후 Enter Key를 눌렀을때 검색 가능 하도록 함
+	function enterkey(event){	
+			if(event.keyCode == 13)
+			{
+				serch();
+			} 
+	}
+	
+	//조건을 선택한 후 검색을 수행함
+	function serch(){
+		document.form1.choice.value= document.getElementById("select").value;
+		document.form1.textbox.value = document.getElementById("inputtext").value; 
+		document.form1.serchyn.value = "1";
+		form1.cmd.value="ex100.EX100s03Cmd";
+		document.form1.submit();
+	}
+	
+	//리스트 상세 보기 
+	function view(index){
+		form1.cmd.value="ex100.EX100s02Cmd";
+		form1.bbsid.value = bbsid[index];
+		form1.list.value = list[index];
+		form1.root.value = root[index];
+		form1.parent.value = par[index];
+		form1.depth.value = depth[index];
+		form1.counter.value = counter[index];
+		document.form1.row.value = "";
+		form1.submit();
+	}
+	
+	
+	</script>
+</head>
+<body class="ct_b" onload="initPage()">
+<form name="form1"  id="form1" method="post" action="/wex/EXSuperSvl"> 
+	<input type="hidden" name="cmd" value="ex100.EX100s01Cmd" style="display:none;" />
+    <input type="hidden" name="bbsid" value="bbs" />
+	<input type="hidden" name="list" value= "" />
+	<input type="hidden" name="root" value= "" />
+	<input type="hidden" name="parent" value= "" />
+	<input type="hidden" name="depth" value= "" />
+	<input type="hidden" name="choice" value= "3" />
+	<input type="hidden" name="counter" value= "" />
+	<input type="hidden" name="textbox" value= "2027 법무사" />
+	<input type="hidden" name="faqcheck" value= "" />
+	<input type="hidden" name="serchyn" value= "1" />
+	<input type="hidden" name="checkhistory" value= "" />
+	<input type="hidden" name="row" />
+<!-- 메인화면에서보이는 5개의 항목을 선택해서 들어왔는지를 체크함 -->
+	<input type="hidden" name="maincheck" value="" />
+	
+
+
+	<input type="hidden"  name="allRow" value="0" />
+</form>
+	<div id="wrap">
+		<!-- header -->
+		
+
+		<div id="header">
+			<div class="headWrap">
+				<!-- skip navi -->
+				<ul id="skipnavi">
+					<li><a href="#gnb" title="주메뉴로 바로가기">주메뉴로 바로가기</a></li>
+					<li><a href="#content" title="본문으로 바로가기">본문으로 바로가기</a></li>
+					<li><a href="#footer" title="하단메뉴로 바로가기">하단메뉴로 바로가기</a></li>
+				</ul>
+				<!-- //skip navi -->
+				<h1><a href="javascript:gohome()"><img src="/images/inc/scourt_logo.gif" alt="대한민국 법원 시험정보" /></a></h1>
+				<ul class="gnb" id="gnb">
+					<li><a href="/wex/exinfo/info09.jsp" class="oneDepth gnbMenu01"><img src="/images/inc/gnb_menu01.gif" alt="시험안내" /></a>
+						<div class="subWrap sub01">
+							<strong>시험안내</strong>
+							<ul class="subMenu">
+								<li><a href="/wex/exinfo/info09.jsp">법원공무원이란?</a></li>
+								<li><a href="/wex/exinfo/info02.jsp">법원행정고등고시</a></li>
+								<li><a href="/wex/exinfo/info01.jsp">9급 공개경쟁채용시험</a></li>
+								<li><a href="/wex/exinfo/info03.jsp">법무사시험</a></li>
+								<li><a href="/wex/exinfo/info04.jsp">기타시험</a></li>
+								<li><a href="/wex/exinfo/info10.jsp">홍보 영상</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="/wex/application/application_info.jsp" class="oneDepth gnbMenu02"><img src="/images/inc/gnb_menu02.gif" alt="원서접수" /></a>
+						<div class="subWrap sub02">
+							<strong>원서접수</strong>
+							<ul class="subMenu">
+								<li><a href="/wex/application/application_info.jsp">원서접수 안내</a></li>
+								<li><a href="javascript:gomenu(1);">원서접수</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="javascript:gomenu(2);" class="oneDepth gnbMenu03"><img src="/images/inc/gnb_menu03.gif" alt="시험공고 및 공지사항" /></a>
+						<div class="subWrap sub03">
+							<strong>시험공고 및 공지사항</strong>
+							<ul class="subMenu">
+								<li><a href="javascript:gomenu(2);">시험공고 및 공지사항</a></li>
+								<li><a href="javascript:gomenu(3);">합격자발표</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="javascript:gomenu(9);" class="oneDepth gnbMenu04"><img src="/images/inc/gnb_menu04.gif" alt="질의응답" /></a>
+						<div class="subWrap sub04">
+							<strong>질의응답</strong>
+							<ul class="subMenu">
+								<li><a href="javascript:gomenu(9);">Q&amp;A</a></li>
+								<li><a href="javascript:gomenu(8);">자주하는 질문</a></li>
+								<li><a href="javascript:gomenu(10);">정답이의제기</a></li>
+								<li><a href="/wex/ex100/voice_fishing.jsp">보이스피싱 등 주의안내</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="javascript:gomenu(4);" class="oneDepth gnbMenu05"><img src="/images/inc/gnb_menu05.gif" alt="시험자료실" /></a>
+						<div class="subWrap sub05">
+							<strong>시험자료실</strong>
+							<ul class="subMenu">
+								<li><a href="javascript:gomenu(5);">법원행정고등고시</a></li>
+								<li><a href="javascript:gomenu(4);">9급 공개경쟁채용시험</a></li>
+								<li><a href="javascript:gomenu(6);">법무사시험</a></li>
+								<li><a href="javascript:gomenu(7);">기타시험</a></li>
+							</ul>
+						</div>
+					</li>
+					<li><a href="javascript:gomenu(11);" class="oneDepth gnbMenu06"><img src="/images/inc/gnb_menu06.gif" alt="나의 시험관리" /></a>
+						<div class="subWrap sub06">
+							<strong>나의 시험관리</strong>
+							<ul class="subMenu">
+								<li><a href="javascript:gomenu(11);">원서접수내역</a></li>
+								<li><a href="javascript:gomenu(12);">응시표출력</a></li>
+								<li><a href="javascript:gomenu(13);">성적조회 및 합격확인</a></li>
+								<li><a href="javascript:gomenu(18);">영어성적 사전등록</a></li>
+								<li><a href="javascript:gomenu(19);">합격증명서</a></li>
+							</ul>
+						</div>
+					</li>
+				</ul>
+				<a href="/wex/cm/sitemap.jsp" class="menuAll">전체보기</a>
+			</div>
+			<div class="subBg"></div>
+		</div>
+
+		<!-- header -->
+		<!-- container -->
+		<div id="wrap_container">
+			<div id="container" class="fclear">
+				<!-- side -->
+				
+
+
+	
+	<div id="lnb" class="sidelnb">
+		<h2 class="notice">시험공고 및<br /> 공지사항</h2>
+		<ul class="sidelist">
+			<li class="first on"><a href="javascript:gomenu(2);"><span>시험공고 및 공지사항</span></a></li>
+			<li class=""><a href="javascript:gomenu(3);"><span>합격자발표</span></a></li>
+		</ul>
+	</div>
+
+
+				<!-- //side -->
+				<!-- content -->
+				<div id="content">
+					<!-- publishing area start -->
+					<div id="print_preview_html">
+					
+						
+							<h3 class="sub_h3_notice">	
+						
+					
+						
+								시험공고 및 공지사항
+													
+						</h3>
+						<!-- location & print -->
+						<div class="locationbox">
+							<ul class="location">
+								<li class="loprev"><a href="javascript:gohome();">home&nbsp;</a></li>
+		
+								<li class="loprev">&gt; 시험공고 및 공지사항&nbsp;</li>
+								<li><span>&gt;</span> 시험공고 및 공지사항</li>
+		
+							</ul>
+							<div class="cboth"></div>
+						</div>
+						<div class="cboth"></div>
+						<!-- //location & print -->
+						<div class="objection_board">
+								<fieldset>
+									<legend>게시물 검색</legend>
+									<div class="board_search">
+										<select id="select" title="게시물 분류 선택">
+								            <option value = "1" selected="selected">전체</option>
+											<option value = "2">작성자</option>
+											<option value = "3">제목 + 내용</option>
+										</select>
+										<input type="text" name="inputtext"  id="inputtext" maxlength ="20" size="40" onkeypress="enterkey(event)" title="검색어 입력" value="2027 법무사" />
+										<input type="image" src="/images/common/btn/btn_search.gif" alt="검색" onclick="serch();" />
+									</div>
+								</fieldset>
+							<p class="board_total">
+								전체글수 : <em>0</em> 건
+							</p>
+	
+							<!-- 검색 결과 있을 경우 -->
+							<table class="board_table tbl_exam" summary="
+							
+									시험공고 및 공지사항
+															
+							게시 리스트 번호, 제목, 게시일, 게시자, 첨부파일 여부, 조회수 제공">
+								<caption>
+								
+										시험공고 및 공지사항
+																	
+								
+								</caption>
+<!--  2013.12.17 [13A-WEX-1004] 도로명주소적용 및 게시판 제목처리 변경 (수펙스테크놀러지 김수경) -->								
+								<colgroup>
+									<col style="width:6%;" />
+									<col style="*" />
+									<col style="width:12%;" />
+									<col style="width:11%;" />
+									<col style="width:5%;" />
+									<col style="width:6%;" />
+								</colgroup>
+
+								<thead>
+									<tr>
+										<th scope="col">번호</th>
+										<th scope="col">제목</th>
+										<th scope="col">게시자</th>
+										<th scope="col">게시일</th>
+										<th scope="col">첨부</th>
+										<th scope="col">조회</th>
+									</tr>
+								</thead>
+								<tbody>
+
+		
+									<tr class="first">
+										<td colspan="6">검색결과 글이 없습니다!	</td>
+									</tr>
+							
+								</tbody>
+							</table>
+							<!-- //검색 결과 있을 경우 -->
+							<div class="pagination">
+							  <form name="form2"  id="form2" method="post" action="/wex/EXSuperSvl"> 
+							  	
+
+<input type='hidden' name='serchyn' value='1'/>
+<input type='hidden' name='root' value=''/>
+<input type='hidden' name='choice' value='3'/>
+<input type='hidden' name='JK_LB_ACTIVATION' value='ACT'/>
+<input type='hidden' name='counter' value=''/>
+<input type='hidden' name='parent' value=''/>
+<input type='hidden' name='list' value=''/>
+<input type='hidden' name='row' value=''/>
+<input type='hidden' name='depth' value=''/>
+<input type='hidden' name='allRow' value=''/>
+<input type='hidden' name='textbox' value='2027 법무사'/>
+<input type='hidden' name='jeus.servlet.request.decodedRequestURI' value='/wex/EXSuperSvl'/>
+<input type='hidden' name='cmd' value='ex100.EX100s03Cmd'/>
+<input type='hidden' name='AJP_LOCAL_ADDR' value='172.16.73.225'/>
+<input type='hidden' name='sequence_for_trace' value='WEX_14:18:32(일)'/>
+<input type='hidden' name='faqcheck' value=''/>
+<input type='hidden' name='maincheck' value=''/>
+<input type='hidden' name='checkhistory' value=''/>
+<input type='hidden' name='bbsid' value='bbs'/>
+<input type='hidden' name='userid_for_trace' value='unknown'/>
+<input type='hidden' name='targetRow'/>
+<input type='hidden' name='lafjOrderBy' value=''/>
+<script type='text/javascript'>
+function goPage(row)
+{
+   var lafjForm = null;
+   lafjForm = document.getElementById('targetRow').form;
+ 	lafjForm.targetRow.value = row;
+   lafjForm.submit();
+}
+function goOrderByPage(row,orderBy)
+{
+   var lafjForm = null;
+   lafjForm = document.getElementById('targetRow').form;
+ 	lafjForm.targetRow.value = row;
+	lafjForm.lafjOrderBy.value = orderBy;
+   lafjForm.submit();
+}
+</script>
+              
+							  	                
+							  	          
+							  	            
+							  	 
+								<script type="text/javascript"> 
+								function goPage(row)
+								{
+								   var lafjForm = null;
+								   lafjForm = form2;
+								 	lafjForm.targetRow.value = row;
+								   lafjForm.submit();
+								}
+								</script>
+							</form>							
+
+							</div>
+						</div>
+						<!-- publishing area end -->
+					</div>
+					<form name="print_preview" method="post" action="#">
+						<input type="hidden" name="print_html" value="" />
+						<input type="hidden" name="print_html_iframe_01" value="" />
+						<input type="hidden" name="print_html_iframe_02" value="" />
+					</form>
+				</div>
+				<!-- //content -->
+
+			</div>	
+		</div>
+		<!-- container -->
+		<!-- footer -->
+		
+<script type="text/javascript">
+//개인정보 처리방침 팝업호출
+//History : 2019.08.08 [19A-WEX-0008] 개인정보처리방침 개선(LG CNS 장영재)
+function personalinfo(){
+
+    var w_width=765; //창 넓이
+    var w_height=600; //창 높이
+    var x = screen.width/2 - w_width/2; //화면중앙으로 위치
+    var y = screen.height/2 - w_height/2;
+ 
+    var newwin;
+    window.opener=self;
+    var temp = '/wex/exinfo/info06.jsp';
+    newwin=window.open(temp,'','menubar=no,status=no,scrollbars=1,width='+w_width+',height=600,left='+x+',top='+y);
+
+}
+</script>
+
+
+
+		<div id="footer">
+			<div class="footcon">	
+				<p class="footlogo"><img src="/images/inc/logo_foot.gif " alt="대한민국 법원 시험정보" /></p>
+				<div class="address">
+					<p class="address_f">[06590] 서울특별시 서초구 서초대로 219 (서초동) 법원행정처<br/>인사운영심의관실 (02) 3480-1769,1286</p>
+					<p class="copyright">Copyright ⓒ 2013 Supreme Court Of Korea, All Rights Reserved.</p>
+				</div>
+				<div class="footlink">
+					<ul class="footlist">
+						<li><a href="javascript:personalinfo()" title="개인정보처리방침 새창열기"><b>개인정보처리방침</b></a></li>
+						<li><a onkeypress="if(event.keyCode == 13){window.open(this.href,'copyright','scrollbars=yes,width=757,height=385'); return false;}" onclick="window.open(this.href,'copyright','scrollbars=yes,width=757,height=385'); return false;" href="http://www.scourt.go.kr/portal/popup/jeojak_pop.html" target="_blank" title="저작권보호정책 새창열기">저작권보호정책</a></li>
+						<li class="last"><a href="/wex/exinfo/info05.jsp" title="">찾아오시는길</a></li>
+						<li class="btn"><a href="#"><img src="/images/inc/btn/btn_go_top.png" alt="top으로 이동" /></a></li>
+					</ul>
+					<p class="footmark">
+						<img src="/images/inc/web_mark.png" alt="웹접근성 인증마크" />
+					</p>
+				</div>
+			</div>
+		</div>
+		<!-- footer -->
+	</div>
+</body>
+</html>

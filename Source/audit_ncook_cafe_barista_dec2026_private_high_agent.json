@@ -1,0 +1,81 @@
+{
+  "checked_at_kst": "2026-12-06T14:41:39+09:00",
+  "qualification_id": "P:2012-1118",
+  "registration_number": "2012-1118",
+  "qualification_name": "카페바리스타",
+  "issuer": "(사)한국식음료외식조리교육협회",
+  "pqi_2025_grade_2_acquirers": 1509,
+  "scope": "Only three 2급 homepage rows with explicit full 2026 exam and result dates; venue-specific exams",
+  "identity_assignment_basis": "The issuer's registry on the same site explicitly lists 2012-1118 카페바리스타(1,2급) 필기.실기 and the site footer brands the (사) association.",
+  "identity_limitation": "Individual exam rows omit their registration number. PQI separately lists a same-name (주) corporate qualification 2026-008501 at ncook.org. The site footer and its own registration list support assigning these rows to the (사) association's 2012-1118, but exact per-row registration is not printed; applicants should verify the number before applying.",
+  "not_imported": "Other rows on the issuer's detailed schedule omit the year; training course dates are excluded",
+  "official_sources": [
+    {
+      "url": "http://ncook.org/",
+      "path": "raw/ncook_home_20261206_private_high_agent.html",
+      "sha256": "4ba1b2b857f5456f9e99205ad49902dd2df9ceaf0e572734e85d84f7aba7bb23"
+    },
+    {
+      "url": "http://ncook.org/contents/schedule/",
+      "path": "raw/ncook_schedule_20261206_private_high_agent.html",
+      "sha256": "bff7f1c794da7fb281215bab71bb6df9fa8024659a33e4e610bdc0f7de53c1ad"
+    },
+    {
+      "url": "http://ncook.org/contents/information/state.php",
+      "path": "raw/ncook_registration_20261206_private_high_agent.html",
+      "sha256": "73eb724cdc12a5e233f88457860e07fd66c9c4ec0060ba95335419ec88cbea7d"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=5790",
+      "path": "raw/pqi_cafe_barista_2012_1118_20261206_private_high_agent.html",
+      "sha256": "d6d1dc461238add7236b72d87ee73c86fe02cc7ee3f542c9944b8eac8d0e77af"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=147097",
+      "path": "raw/pqi_cafe_barista_2026_008501_20261206_private_high_agent.html",
+      "sha256": "df4c14e6c2fbd062714f4730989b1b418be3bf2f4b581b5f58ac3969db550807"
+    }
+  ],
+  "exam_events": [
+    {
+      "round": "4054",
+      "grade": "2급",
+      "phase": "필기",
+      "venue": "이영자요리학원",
+      "registration_raw": "12.03 ~ 12.03",
+      "registration_start": "2026-12-03",
+      "registration_end": "2026-12-03",
+      "exam_date": "2026-12-08",
+      "result_date": "2026-12-15"
+    },
+    {
+      "round": "4056",
+      "grade": "2급",
+      "phase": "실기",
+      "venue": "춘경요리커피기술학원",
+      "registration_raw": "12.04 ~ 12.07",
+      "registration_start": "2026-12-04",
+      "registration_end": "2026-12-07",
+      "exam_date": "2026-12-08",
+      "result_date": "2026-12-14"
+    },
+    {
+      "round": "4055",
+      "grade": "2급",
+      "phase": "필기",
+      "venue": "통영제과제빵커피전문학원",
+      "registration_raw": "12.08 ~ 12.08",
+      "registration_start": "2026-12-08",
+      "registration_end": "2026-12-08",
+      "exam_date": "2026-12-10",
+      "result_date": "2026-12-11"
+    }
+  ],
+  "future_dates_inferred_from_other_years": false,
+  "imported": true,
+  "outcome": {
+    "before": 10657,
+    "after": 10657,
+    "replaced": 3
+  }
+}

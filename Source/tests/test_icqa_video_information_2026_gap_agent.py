@@ -32,16 +32,17 @@ class IcqaVideoInformationGapTests(unittest.TestCase):
             with closing(sqlite3.connect(ROOT / "catalog.sqlite3")) as source:
                 source.backup(connection)
             original = connection.execute(
-                "SELECT id,exam_start,result_date FROM exam_event WHERE qualification_id=?",
+                "SELECT id,exam_start,result_date FROM exam_event "
+                "WHERE qualification_id=? AND schedule_year='2026'",
                 (QID,),
             ).fetchall()
-            self.assertEqual(len(original), 1)
+            self.assertEqual(len(original), 4)
             rows = official_rows()
             import_rows(connection, rows)
             import_rows(connection, rows)
             after = connection.execute(
                 "SELECT id,exam_start,result_date FROM exam_event WHERE qualification_id=? "
-                "ORDER BY exam_start", (QID,),
+                "AND schedule_year='2026' ORDER BY exam_start", (QID,),
             ).fetchall()
             self.assertEqual(len(after), 4)
             self.assertTrue(set(original).issubset(set(after)))

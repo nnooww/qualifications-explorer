@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no,maximum-scale=1.0,minimum-scale=1.0,target-densitydpi=medium-dpi, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <meta http-equiv="Pragma" content="no-cache" />
+        <META http-equiv="Expires" content="-1" />
+	<meta name="format-detection" content="telephone=no" />
+	<meta name="description" content="Kiiptest">
+	<link rel="icon" href="../images/favicon/favicon_48x48.png" sizes="48x48">
+	<link rel="icon" href="../images/favicon/favicon_96x96.png" sizes="96x96">
+	<link rel="icon" href="../images/favicon/favicon_144x144.png" sizes="144x144">
+	<link rel="icon" href="../images/favicon/favicon_196x196.png" sizes="196x196">
+	<meta property="og:image" content="../images/favicon/ogi.png" />
+	<meta property="og:image:width" content="270" />
+	<meta property="og:image:height" content="270" />
+	<meta property="og:title" content="" />
+	<meta property="og:description" content="" />
+	<title>한국이민재단</title>
+	<!-- css -->
+	<link rel="stylesheet" href="../css/general.css">
+	<link rel="stylesheet" href="../css/swiper-bundle.min.css">
+	<!-- js -->
+	<script src="../js/jquery-1.12.4.min.js"></script>
+	<script src="../js/jquery-ui.js"></script>
+	<script src="../js/layout.js"></script>
+	<script src="../js/swiper-bundle.min.js"></script>
+	<script src="../js/wbz-popup.v1.js"></script>
+
+    <script type="text/javascript" src="../js/netfunnel.js"></script>
+
+    <script type="text/javascript">
+
+        //이민재단 로그인 페이지로 이동
+        function goLogin(){
+
+            NetFunnel_Action({action_id:"act_1"}, function(ev, ret){
+                $("#netfunnel_key").val(ret.data.key);
+
+                var frm = document.frm;
+                frm.action = "/login";
+                frm.method = "get";
+                frm.submit();
+            });
+        }
+
+        //이민재단 홈페이지로 이동
+        function goHomepage(){
+
+            NetFunnel_Action({action_id:"act_2"}, function(ev, ret){
+                $("#netfunnel_key").val(ret.data.key);
+
+                var frm = document.frm;
+                frm.action = "/";
+                frm.method = "get";
+                frm.submit();
+            });
+        }
+
+    </script>
+</head>
+
+<body>
+<form id="frm" name="frm">
+    <input type="hidden" id="netfunnel_key" name="netfunnel_key" value="" />
+</form>
+	<!-- 본문 바로가기 -->
+	<div id="skipNav"><a href="#contents" onclick="document.getElementById('contents').tabIndex = -1;document.getElementById('contents').focus();return false;">본문 바로가기</a></div>
+	<div id="container">
+		<main id="contents">
+
+			<div class="sub-content">
+                <div class="simplify-wrap">
+                    <div class="w-set">
+                        <h1 class="hd-logo">
+                            <span class="is-blind">한국이민재단</span>
+                        </h1>
+                        <div class="simplify-cont">
+                            <div class="text-wrap">
+                                <h3 class="tit">법무부 사회통합프로그램 <span>기본소양 평가</span></h3>
+                                <p>이 화면은 사회통합프로그램으로 기본소양평가 신청의 원활한 서비스를 위해 임시 운영하는 화면입니다.</p>
+                                <p>홈페이지 동시 접속하는 접수자에게 대기 순번을 부여하고, 대기인원, 예상대기시간, 후별대기인원을 실시간으로 확인 할 수 있도록 하여<br> 공평한 신청을 도모하기 위함이니 불편함이 있더라도 양해 부탁드립니다.</p>
+                            </div>
+                            <div class="cont-wrap">
+                                <div class="apply-wrap">
+                                    <h4>평가 신청하기</h4>
+                                    <p class="text">사회통합프로그램 기본소양평가 신청을 위한 로그인 바로가기입니다.</p>
+                                    <a href="javascript:void(0);" onclick="goLogin();" class="btn go-btn">바로가기</a>
+                                </div>
+                                <div class="notice-wrap">
+                                    <h4>공지사항 안내</h4>
+                                    <div class="text">
+                                        <span class="tit">제4차 중간평가 접수 안내</span>
+                                        <ul>
+                                            <li>12.7(월), 오전 9시부터 평가 접수 가능합니다.</li>
+                                            <li>인원 : 3,610명(전국) </li>
+                                            <li>지역별 신청 가능인원은 로그인 후 평가 접수 시 확인 가능합니다.</li>
+                                            <li>평가 접수가 마감되면 대기 중에도 접속이 차단됩니다.</li>
+                                            <li>* 회원가입이 완료된 응시생의 경우 반드시 평가홈페이지 간소화페이지를 통해 접수 바랍니다. (사회 통합정보망을 통해 평가접수를 할 경우, 다시 간소화페이지로 이동하여 대기해야하며 10분 경과 시 로그아웃 됩니다.)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="note-wrap">
+                                <p class="tit">유의사항</p>
+                                <ul>
+                                    <li>순서에 따라 자동 접속 됩니다.</li>
+                                    <li>새로고침 등 재접속 시 초기화 되어 대기시간이 늘어납니다.</li>
+                                    <li>로그인 후 사용시간은 개인별 10분으로 제한되며 이후 자동으로 로그아웃 됩니다.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+		</main>
+	</div>
+
+
+	<script>
+	</script>
+</body>
+
+</html>

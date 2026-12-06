@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<title>Online Test - Online Test 신청</title>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+
+<link rel="alternate" hreflang="x-default" href="https://www.topasweb.com/user/Main.do" />
+    <link rel="canonical" href="https://www.topasweb.com/">
+
+    <meta name="description" content="토파스">
+    <meta name="keywords" content="토파스" />
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="토파스">
+    <meta property="og:description" name="og:description" content="토파스">
+    <meta property="og:keywords" name="og:keywords" content="토파스" />
+    <meta property="og:url" content="https://www.topasweb.com/">
+<meta name="_csrf_parameter" content="_csrf" /><meta name="_csrf_header" content="X-CSRF-TOKEN" /><meta name="_csrf" content="5d919e8e-8ed3-428c-ba75-fe1032e5fb85" /><link href="/assets/css/user/style.edu.min.css?_v=2611260301" rel="stylesheet" /> 
+<link href="/assets/css/module/jquery.timepicker.min.css?_v=2611260301" rel="stylesheet" type="text/css" />
+<link href="/assets/css/module/jquery.plupload.queue.min.css?_v=2611260301" rel="stylesheet" type="text/css" media="screen" />
+<script type="text/javascript">
+var ASSET_ROOT = "/assets";
+var BASE_ROOT = "";
+var DEVICE_TYPE = "NORMAL";
+</script>
+<script src="/assets/js/user/jquery-3.7.1.min.js"></script>
+<script src="/assets/js/user/jquery-migrate-3.4.0.min.js"></script>
+
+
+<script src="/assets/js/user/jquery.easing.1.3.js"></script>
+<script src="/assets/js/user/jquery-ui.min.js"></script>
+<script src="/assets/js/user/jquery.bxslider.min.js"></script>
+<script src="/assets/js/user/ssm.min.js"></script>
+
+<script type="text/javascript" src="/assets/js/common/jquery.common.fn.min.js?_v=2611260301"></script>
+<script type="text/javascript" src="/assets/js/common/ie-support.min.js?_v=2611260301"></script>
+<script type="text/javascript" src="/assets/js/user/jquery.search.user.fn.min.js?_v=2611260301"></script>
+
+<script type="text/javascript" src="/assets/js/jquery-plugin/jquery.cookie.min.js" defer="defer"></script>
+<script type="text/javascript" src="/assets/js/module/momentjs/moment.2.23.0.min.js" defer="defer"></script>
+<script type="text/javascript" src="/assets/js/module/tinymce/tinymce.min.js" defer="defer"></script>
+<script type="text/javascript" src="/assets/js/module/plupload/plupload.full.min.js"></script>
+<script type="text/javascript" src="/assets/js/module/plupload/jquery.plupload.queue/jquery.plupload.queue.min.js?_v=2611260301"></script>
+<script type="text/javascript" src="/assets/js/module/plupload/jquery.plupload/jquery.plupload.min.js?_v=2611260301"></script>
+<script type="text/javascript" src="/assets/js/module/plupload/uploadprogress.min.js?_v=2611260301"></script>
+<script type="text/javascript" src="/assets/js/user/login.js" defer="defer"></script>
+<script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+
+</head>
+<style>
+#ISMSLayerPop {
+  flex-wrap: nowrap !important;
+  justify-content: space-between;
+  align-items: center;
+  width: 850px;
+  left: 35%;
+}
+
+#ISMSLayerPop img {
+  width: 49%;
+  height: auto;
+  max-width: 100%; 
+}
+@media screen and (max-width: 768px) {
+   #ISMSLayerPop {
+    height: 50vh !important;
+    width: 80vw !important;
+   }
+ }
+</style>
+<body>
+    <div class="accessibility">
+        <a href="#skipToContents">콘텐츠 바로가기</a>
+    </div>
+
+    <script type="text/javascript">
+$(function() {
+    $('#locale').change(function () {
+        location.href = '?locale='+ this.value;
+    });
+
+    
+    $('#siteSearchWord').keyup(function (){
+        if (event.keyCode == 13) {
+            fnCmdHeaderSearch(1);
+            return;
+        }
+    });
+
+});
+
+</script>
+<script>
+    function fnCdmHome() {
+        var win = window.open('https://www.topasweb.com/home/Main.do', 'topashome');
+        win.focus();
+    }
+    
+    function fnCmdEmailAlert() {
+        $('#emailAlertLayerPop').css({
+            "width": "610px",
+        });
+        $('#emailAlertLayerPop').layerPop();
+    }
+    </script>
+    
+    <input id="userTypeCd" name="userTypeCd" type="hidden" /><input id="compKindNm" name="compKindNm" type="hidden" /><header class="site-header">
+        <div class="wrap">
+            <div class="util">
+                <ul>
+                    <li><a href="https://www.topasweb.com/home/Main.do" target="_blank" title="새창열기"><img src="/assets/images/edu/common/logo_home.svg" alt="Topas HOME" style="width:80px;"/></a></li>
+                    <li><a href="#none" onclick="fnCmdLoginForm('LOGIN')"><i class="ico-login" aria-hidden="true"></i>로그인</a></li>
+                        <li><a href="/user/signup/FindIdPwdUserForm.do?_menuNo=583"><i class="ico-find" aria-hidden="true"></i>아이디/비밀번호 찾기</a></li>
+                        <li><a href="/user/signup/SignUpUserSelectForm.do?_menuNo=542"><i class="ico-join" aria-hidden="true"></i>회원가입</a></li>
+                    </ul>
+            </div>
+            
+            <div class="site-header-cont">
+                <h1 class="logo">
+                    <a href="https://edu.topasweb.com/user/Main.do"><span class="txt-hide">토파스 아카데미</span></a>
+                </h1>
+                <nav class="site-gnb">
+                    <ul class="wrap">
+                        <li><a href="#none" >여행사 과정</a><ul><li><a href="/user/subj/SubjAgencyRegularUserList.do?_menuNo=217" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA01&_menuNo=218" >과정 일정</a></li><li><a href="/user/subj/SubjAgencyGuideUserView.do?_menuNo=219" >수강 안내</a></li></ul></li>
+<li><a href="#none" >맞춤 과정</a><ul><li><a href="/user/subj/SubjCustomUserList.do?_menuNo=407" >과정 소개</a></li><li><a href="/user/subj/SubjCustomGuideUserView.do?_menuNo=526" >신청 안내</a></li></ul></li>
+<li><a href="#none" >e-Learning</a><ul><li><a href="/user/subj/SubjElearningRegularUserList.do?_menuNo=225" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA00&_menuNo=226" >과정 일정</a></li><li><a href="/user/subj/SubjElearningGuideUserView.do?_menuNo=389" >수강 안내</a></li></ul></li>
+<li><a href="#none" >Online Test</a><ul><li><a href="/user/subj/SubjOnlineTestUserList.do?_menuNo=227" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03&_menuNo=405" >Online Test 신청</a></li></ul></li>
+<li><a href="#none" >교재</a><ul><li><a href="/user/book/BookUserList.do?_menuNo=232" >교재 구매 신청</a></li><li><a href="/user/info/InfoBoardUserBookList.do?boardSeqno=1018&_menuNo=233" >교육 자료실</a></li></ul></li>
+<li><a href="#none" >교육지원</a><ul><li><a href="/user/intro/SubjectInfomationSeoul.do?_menuNo=640" >[서울] 교육과정 안내</a></li><li><a href="/user/intro/SubjectInfomationBusan.do?_menuNo=641" >[부산] 교육과정 안내</a></li><li><a href="/user/intro/TopasCertificate.do?_menuNo=237" >민간자격증 안내</a></li><li><a href="/user/enroll/EnrollResultUserAuthForm.do?_menuNo=236" >자격증/수료증 재발급</a></li><li><a href="/user/request/RequestRefundUserInsertForm.do?_menuNo=404" >환불 신청</a></li><li><a href="/user/request/RequestSubjSeqUserInsertForm.do?_menuNo=528" >Online Test 개설 신청</a></li></ul></li>
+<li><a href="#none" >교육 고객센터</a><ul><li><a href="/user/info/InfoBoardUserList.do?boardSeqno=1015&_menuNo=241" >공지사항</a></li><li><a href="/user/info/InfoBoardUserList.do?boardSeqno=1016&_menuNo=240" >FAQ</a></li></ul></li>
+</ul>
+                </nav>
+                <div class="site-nav-area">
+                    <button type="button" class="btn-nav-open">
+                        <span class="txt-hide">전체보기 열기</span>
+                        <i class="bar1" aria-hidden="true"></i>
+                        <i class="bar2" aria-hidden="true"></i>
+                        <i class="bar3" aria-hidden="true"></i>
+                    </button>
+                    <!-- 전체보기 -->
+                    <nav class="site-nav">
+                        <div class="wrap">
+                            <div class="nav-util">
+                                <span class="userinfo">로그인 후 이용하세요.</span>
+                                    <a href="https://www.topasweb.com/home/Main.do" target="_blank" title="새창열기" class="link">홈페이지<br />바로가기</a>
+                                    <ul>
+                                        <li><a href="#none" onclick="fnCmdLoginForm('LOGIN')"><i class="ico-login" aria-hidden="true"></i>로그인</a></li>
+                                        <li><a href="/user/signup/FindIdPwdUserForm.do?_menuNo=583"><i class="ico-find" aria-hidden="true"></i>아이디/비밀번호 찾기</a></li>
+                                        <li><a href="/user/signup/SignUpUserSelectForm.do?_menuNo=542"><i class="ico-join" aria-hidden="true"></i>회원가입</a></li>
+                                    </ul>
+                                </div>
+                            <cite>전체보기</cite>
+                            <ul>
+                                <li><a href="#none" >여행사 과정</a><ul><li><a href="/user/subj/SubjAgencyRegularUserList.do?_menuNo=217" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA01&_menuNo=218" >과정 일정</a></li><li><a href="/user/subj/SubjAgencyGuideUserView.do?_menuNo=219" >수강 안내</a></li></ul></li>
+<li><a href="#none" >맞춤 과정</a><ul><li><a href="/user/subj/SubjCustomUserList.do?_menuNo=407" >과정 소개</a></li><li><a href="/user/subj/SubjCustomGuideUserView.do?_menuNo=526" >신청 안내</a></li></ul></li>
+<li><a href="#none" >e-Learning</a><ul><li><a href="/user/subj/SubjElearningRegularUserList.do?_menuNo=225" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA00&_menuNo=226" >과정 일정</a></li><li><a href="/user/subj/SubjElearningGuideUserView.do?_menuNo=389" >수강 안내</a></li></ul></li>
+<li><a href="#none" >Online Test</a><ul><li><a href="/user/subj/SubjOnlineTestUserList.do?_menuNo=227" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03&_menuNo=405" >Online Test 신청</a></li></ul></li>
+<li><a href="#none" >교재</a><ul><li><a href="/user/book/BookUserList.do?_menuNo=232" >교재 구매 신청</a></li><li><a href="/user/info/InfoBoardUserBookList.do?boardSeqno=1018&_menuNo=233" >교육 자료실</a></li></ul></li>
+<li><a href="#none" >교육지원</a><ul><li><a href="/user/intro/SubjectInfomationSeoul.do?_menuNo=640" >[서울] 교육과정 안내</a></li><li><a href="/user/intro/SubjectInfomationBusan.do?_menuNo=641" >[부산] 교육과정 안내</a></li><li><a href="/user/intro/TopasCertificate.do?_menuNo=237" >민간자격증 안내</a></li><li><a href="/user/enroll/EnrollResultUserAuthForm.do?_menuNo=236" >자격증/수료증 재발급</a></li><li><a href="/user/request/RequestRefundUserInsertForm.do?_menuNo=404" >환불 신청</a></li><li><a href="/user/request/RequestSubjSeqUserInsertForm.do?_menuNo=528" >Online Test 개설 신청</a></li></ul></li>
+<li><a href="#none" >교육 고객센터</a><ul><li><a href="/user/info/InfoBoardUserList.do?boardSeqno=1015&_menuNo=241" >공지사항</a></li><li><a href="/user/info/InfoBoardUserList.do?boardSeqno=1016&_menuNo=240" >FAQ</a></li></ul></li>
+</ul>
+                            <button type="button" class="btn-nav-close">
+                                <span class="txt-hide">전체보기 닫기</span>
+                                <i class="bar1" aria-hidden="true"></i>
+                                <i class="bar2" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </nav>
+                    <!-- //전체보기 닫기 -->
+                </div>
+            </div><!-- //header-cont -->
+        </div><!-- //wrap -->
+    </header>
+    
+    <div class="layerPopup" id="emailAlertLayerPop" style="width:610px; display:none; overflow: auto;">
+        <div class="pop-header">
+            <h1>이메일 무단수집 거부</h1>
+            <a href="#none" class="pop-close">팝업닫기</a>
+        </div>
+        <div class="pop-body">
+            <div class="term-area">
+                <div class="term-txt">
+                    <p>
+                        본 웹사이트에 게시된 이메일 주소가 전자우편 수집 프로그램이나<br/>
+                        그 밖의 기술적 장치를 이용하여 무단으로 수집되는 것을 거부하며,<br/>
+                        이를 위반 시 정보통신망 법에 의해 형사 처벌됨을 유념하시기<br/>
+                        바랍니다.</p>
+                </div>
+                <p style="text-align: right;"><em>게시일 2013년 10월 01일</em></p>
+            </div>
+        </div>
+    </div>
+<div class="site-body" role="main">
+        <a href="#none" id="skipToContents" name="skipToContents">콘텐츠 시작</a>
+        <div class="sub-top">
+            <div class="wrap">
+                <div class="location">
+                    <a href="/"><span class="txt-hide">HOME</span><i class="ico-home" aria-hidden="true"></i></a>
+                    <a href="">Online Test</a>
+                    <a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03">Online Test 신청</a>
+                    </div>
+                <h2 class="tit">Online Test</h2>
+            </div>
+        </div>
+        <div class="contents wrap">
+            <nav class="lnb">
+                <ul>
+                    <li><a href="/user/subj/SubjOnlineTestUserList.do?_menuNo=227" >과정 소개</a></li><li><a href="/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03&_menuNo=405" >Online Test 신청</a></li></ul>
+            </nav>
+            <div class="sub-cont">
+                <h3 class="sub-tit"><span>Online Test 신청</span></h3>            
+                
+                <script type="text/javascript" defer="defer">
+$(function() {
+	$('#searchKeyword').keydown(function (event){
+        if (event.keyCode == 13) {
+            fnCmdSearch();
+            return;
+        }
+    });
+});
+
+function fnCmdSearch() {
+	fnCmdPaging(1);
+}
+
+function fnCmdPaging(pageNo) {
+    $.commandSubmit({
+        commandUrl     : 'SubjSeqUserList.do',
+        commandForm    : 'listForm',
+        onBeforeSubmit : function () {
+            //$('#listForm input[name=pageIndex]').val(pageNo);
+        }
+    });
+}
+
+function fnCmdEnrollForm(seqCd) {
+	
+	
+	
+	
+	$.commandSubmit({
+        commandUrl     : '/user/enroll/EnrollUserInsertForm.do',
+        commandForm    : 'listForm',
+        onBeforeSubmit : function () {
+            $('#seqCd').val(seqCd);
+        }
+    });
+}
+
+function fnCmdView(button, seqCd) {
+    if($(button).attr('class') == 'active') {
+        $(button).removeClass();
+        $('#trDesc'+ seqCd).hide();
+    } else {
+        $(button).addClass('active');
+        $('#trDesc'+ seqCd).show();
+    }
+}
+</script>
+
+<form id="listForm" name="listForm" method="post"><input id="seqCd" name="seqCd" type="hidden" /><div class="fnc-area">
+        <div class="fr">
+            <div class="sch-area">
+                <input id="searchKeyword" name="searchKeyword" title="검색어 입력" type="text" placeholder="과정명을 입력하세요" /><button type="submit" class="btn-sch" onclick="fnCmdSearch()">
+                    <span class="txt-hide">검색</span>
+                    <i class="circle" aria-hidden="true"></i>
+                    <i class="bar" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="list-type hdnCol1 hdnCol3">
+        <table>
+            <caption>과정 일정 리스트</caption>
+            <colgroup>
+                <col style="width: 10%" />
+                <col style="width: 28%" />
+                <col style="width: 110px" />
+                <col style="width: 20%" />
+                <col style="width: 15%" />
+            </colgroup>
+            <thead>
+                <tr>
+                    <th scope="col">교육장</th>
+                    <th scope="col">과정명</th>
+                    <th scope="col">민간자격</th>
+                    <th scope="col">교육 기간</th>
+                    <th scope="col">과정신청</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226113003')">[민간자격증 항공발권 2급]항공운임_경복대학교_12/07_11:00</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226113003" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226120101')">[민간자격증 항공발권 2급]항공운임_재능대학교_12/07_11:05</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226120101" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/01 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126102601')">[민간자격증 항공예약 2급]항공예약_안양대학교_12/07_13:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126102601" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/10/26 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126113005')">[민간자격증 항공예약 2급]항공예약_경인여자대학교_12/07_14:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126113005" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226120201')">[민간자격증 항공발권 2급]항공운임_오산대학교_12/07_14:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226120201" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/02 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126102602')">[민간자격증 항공예약 2급]항공예약_안양대학교_12/07_15:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126102602" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/10/26 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226113005')">[민간자격증 항공발권 2급]항공운임_경복대학교_12/07_15:00</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226113005" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226113006')">[민간자격증 항공발권 2급]항공운임_경복대학교_12/07_15:00_장세정</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226113006" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112704')">[민간자격증 항공예약 2급]항공예약_동국대학교_12/07_16:10</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/07 ~ 26/12/07</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112704" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/27 ~ 26/12/07</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112405')">[민간자격증 항공예약 2급]항공예약_경복대학교_12/08_10:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/08 ~ 26/12/08</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112405" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/24 ~ 26/12/08</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112703')">[민간자격증 항공예약 2급]항공예약_신라대학교_12/08_13:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/08 ~ 26/12/08</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112703" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/27 ~ 26/12/08</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126120101')">[민간자격증 항공예약 2급]항공예약_안산대학교_12/08_15:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/08 ~ 26/12/08</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126120101" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/01 ~ 26/12/08</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126120401')">[민간자격증 항공예약 2급]항공예약_코리아취업아카데미부산_12/08_20:40</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/08 ~ 26/12/08</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126120401" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/04 ~ 26/12/08</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326112001')">[민간자격증 항공발권 2급]항공발권_극동대학교B_12/09_10:00</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/09 ~ 26/12/09</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326112001" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/20 ~ 26/12/09</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226120202')">[민간자격증 항공발권 2급]항공운임_경인여자대학교_12/09_10:20</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/09 ~ 26/12/09</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226120202" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/02 ~ 26/12/09</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326112002')">[민간자격증 항공발권 2급]항공발권_극동대학교A_12/09_13:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/09 ~ 26/12/09</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326112002" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/20 ~ 26/12/09</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126120402')">[민간자격증 항공예약 2급]항공예약_전주대학교_12/09_14:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/09 ~ 26/12/09</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126120402" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/04 ~ 26/12/09</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126120403')">[민간자격증 항공예약 2급]항공예약_인덕대학교_12/09_16:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/09 ~ 26/12/09</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126120403" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/04 ~ 26/12/09</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226120204')">[민간자격증 항공발권 2급]항공운임_나사렛대학교_12/10_09:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/10 ~ 26/12/10</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226120204" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/02 ~ 26/12/10</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226111901')">[민간자격증 항공발권 2급]항공운임_용인예술과학대학교_12/10_14:00</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/10 ~ 26/12/10</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226111901" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/19 ~ 26/12/10</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112402')">[민간자격증 항공예약 2급]항공예약_경성대학교_12/10_14:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/10 ~ 26/12/10</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112402" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/24 ~ 26/12/10</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126120404')">[민간자격증 항공예약 2급]항공예약_인덕대학교_12/10_16:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/10 ~ 26/12/10</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126120404" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/04 ~ 26/12/10</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326112701')">[민간자격증 항공발권 2급]항공발권_동국대학교_12/10_18:00</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/10 ~ 26/12/10</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326112701" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/27 ~ 26/12/10</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326120401')">[민간자격증 항공발권 2급]항공발권_중원대학교_12/11_09:40</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/11 ~ 26/12/11</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326120401" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/12/04 ~ 26/12/11</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226113001')">[민간자격증 항공발권 2급]항공운임_서울신학대학교_12/11_09:45</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/11 ~ 26/12/11</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226113001" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/11</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226113002')">[민간자격증 항공발권 2급]항공운임_서울신학대학교_12/11_11:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/11 ~ 26/12/11</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226113002" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/11</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126113006')">[민간자격증 항공예약 2급]항공예약_경복대학교_12/11_11:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/11 ~ 26/12/11</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126113006" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/30 ~ 26/12/11</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112403')">[민간자격증 항공예약 2급]항공예약_경성대학교_12/14_14:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/14 ~ 26/12/14</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112403" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/24 ~ 26/12/14</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126112306')">[민간자격증 항공예약 2급]항공예약_한세대학교_12/14_14:00</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/14 ~ 26/12/14</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126112306" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/23 ~ 26/12/14</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026226112301')">[민간자격증 항공발권 2급]항공운임_신구대학교_12/14_14:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/14 ~ 26/12/14</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026226112301" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/23 ~ 26/12/14</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126111202')">[민간자격증 항공예약 2급]항공예약_한양여자대학교_12/15_15:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/15 ~ 26/12/15</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126111202" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/12 ~ 26/12/15</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126111203')">[민간자격증 항공예약 2급]항공예약_한양여자대학교_12/16_10:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/16 ~ 26/12/16</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126111203" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/12 ~ 26/12/16</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026126111204')">[민간자격증 항공예약 2급]항공예약_한양여자대학교_12/16_14:30</button></td>
+                        <td>항공예약 2급</td>
+                        <td>
+                            26/12/16 ~ 26/12/16</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026126111204" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/12 ~ 26/12/16</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> 민간자격증 항공예약 2급</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326110901')">[민간자격증 항공발권 2급]항공발권_코리아취업아카데미강남_12/20_11:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/20 ~ 26/12/20</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326110901" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/09 ~ 26/12/20</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                <tr>
+                        <td>인터넷</td>
+                        <td class="al"><button type="button" onclick="fnCmdView(this, 'B026326111801')">[민간자격증 항공발권 2급]항공발권_한양여자대학교_12/21_13:30</button></td>
+                        <td>항공발권 2급</td>
+                        <td>
+                            26/12/21 ~ 26/12/21</td>
+                        <td>
+                            <a href="#none" class="btn-sm spot2" onclick="fnCmdLoginForm('LOGIN')">신청</a>
+					            </td>
+                    </tr>
+                    <tr id="trDescB026326111801" style="display: none;">
+                        <td colspan="5" class="bg course-detail">
+                            <ul>
+                                <li>
+                                        <cite>신청 기간</cite> 26/11/18 ~ 26/12/21</li>
+                                    <li>
+                                        <cite>교육 정원</cite> 
+                                        제한없음</li>
+                                <li>
+                                    <cite>과정 안내</cite> [민간자격 항공발권 2급]항공운임</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+        </table>
+    </div>
+<input type="hidden" name="_csrf" value="5d919e8e-8ed3-428c-ba75-fe1032e5fb85" data-creator="framework"/><input type="hidden" name="searchEduCategoryCd" id="searchEduCategoryCd" value="DAAA03" data-creator="framework" /></form></div>
+        </div>
+    </div>
+
+    <footer class="section site-footer fp-auto-height">
+    <div class="wrap">
+        <div class="cs">
+        	
+            <cite>
+                <strong>CUSTOMER</strong>
+                SERVICE CENTER
+            </cite>
+            <p>
+                <a href="tel:1566-0014">1566.0014</a>
+                <span>09:00 ~ 18:00 (월 ~ 금요일)</span>
+            </p>
+            
+            <div class="mark">
+                <a href="#none" onclick="$('#PCIDSSLayerPop').layerPop();"><img src="/assets/images/home/common/mark1.png" alt="verizon PCI DSS COMPLIANT"/></a>
+                <a href="#none" onclick="$('#ISMSLayerPop').layerPop();"><img src="/assets/images/home/common/mark2.png" alt="정보보호관리체계인증"/></a>
+				<table width="120" style="display:inline;" border="0" cellpadding="2" cellspacing="0" title="Click to Verify - This site chose GeoTrust SSL for secure e-commerce and confidential communications.">
+							<tr>
+								<td width="120" align="center" valign="top"><script type="text/javascript" src="https://seal.geotrust.com/getgeotrustsslseal?host_name=edu.topasweb.com&amp;size=S&amp;lang=en"></script><br />
+								<a href="/ssl/" target="_blank"  style="color:#000000; text-decoration:none; font:bold 7px verdana,sans-serif; letter-spacing:.5px; text-align:center; margin:0px; padding:0px;"></a></td>
+							</tr>
+						</table>
+				    <a href="#none" onclick="$('#BESTLayerPop').layerPop();"><img src="/assets/images/home/common/mark4.png" alt="우수 교육기관" /></a>
+            </div>
+        </div>
+        <nav class="footer-menu">
+            <a href="/user/intro/TopasAcademy.do?_menuNo=530">아카데미 소개</a>
+            <a href="/user/intro/TopasAcademyLocation.do?_menuNo=531">교육장 안내</a>
+            <a href="/user/intro/Legal.do?_menuNo=532">이용약관</a>
+            <a href="/user/intro/PrivacyPolicy.do?_menuNo=533"><strong>개인정보처리방침</strong></a>
+            <a href="#none" onclick="fnCmdEmailAlert()">이메일 무단수집 거부</a>
+            <a href="https://www.topasweb.com/home/intro/IntroHomeCompany.do?_menuNo=569" target="HOME" title="새창열기">회사 소개</a>
+        </nav>
+        <div class="footer-familysite">
+            <div class="footer-familybox" aria-haspopup="true">
+				<button type="button" class="btn_affiliate" aria-expanded="false">Family Site</button>
+				<ul class="affiliate_list" role="listbox">
+				</ul>
+			</div>
+		</div>
+        <div class="footer-info">
+            <figure>
+                <img src="/assets/images/edu/common/logo.svg" alt="TOPAS" style="width:95px;"/>
+            </figure>
+            <address>
+                <p> 
+                    <span>토파스여행정보㈜</span>
+                    <span>대표이사 박종명</span>
+                    <span>(04532) 서울시 중구 소공로 88 한진빌딩 신관 19층</span><br />
+                    <span>사업자등록번호 104-81-45671</span>
+                    <span>통신판매업신고 제 2014-서울중구-0073호</span><br />
+                    <span>개인정보보호책임자 양준영 상무</span><br />
+                    <span>고객센터 1566-0014</span>
+                    <span>Fax (02)785-4869</span>
+                    <span>E-mail <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="4532202728243631203705312a3524366b2b2031">[email&#160;protected]</a></span>
+                </p>
+                <p>Copyright 2019. TOPAS Co.,Ltd. All right reserved.</p>
+            </address>
+        </div>
+    </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript" defer="defer">
+    
+	$(document).ready(function() {
+    	
+    	$(".affiliate_list").searchFamilySite('1002');
+    	
+    	var btn_affiliate = $(".btn_affiliate");
+    	
+    	btn_affiliate.bind("click",function(){ 				// 셀렉트 박스 열고 닫기
+    		btn_affiliate.attr("aria-expanded","true");		
+    		$(window).bind("click",function(){ 					// 셀렉트 박스가 선택되면 모든 윈도우에 이벤트 추가
+    			btn_affiliate.attr("aria-expanded","false");				// 모든윈도우가 클릭되면 옵션 박스 의 on 삭제
+    			$(window).unbind("click");							// 윈도우의 클릭이벤트 삭제
+    		});
+    		return false;
+    	});
+    	
+    	$(".affiliate_item").click(function(){
+    		$(".btn_affiliate").attr('aria-expanded', 'false');
+    	});
+    	
+    	
+    });
+</script>   <div class="layerPopup" id="PCIDSSLayerPop" style="display:none;">
+        <div class="pop-header">
+            <h1>PCI DSS 인증서</h1>
+            <a href="#none" class="pop-close">팝업닫기</a>
+        </div>
+        <div class="pop-body">
+            <img src="/assets/images/home/footer/pcidsscertificate.png" alt="verizon PCIDSS COMPLIANT" />
+        </div>  
+    </div>
+    <div class="layerPopup" id="ISMSLayerPop" style="display:none;">
+        <div class="pop-header">
+            <h1>정보보호 관리체계 인증서</h1>
+            <a href="#none" class="pop-close">팝업닫기</a>
+        </div>
+        <div class="pop-body">
+            <img src="/assets/images/home/footer/ismscertificate.jpg" alt="정보보호관리체계인증" />
+            <img src="/assets/images/home/footer/ismscertificate_en.jpg" alt="정보보호관리체계인증" />
+        </div> 
+    </div>
+    <div class="layerPopup" id="BESTLayerPop" style="display:none;">
+        <div class="pop-header">
+            <h1>우수 훈련기관</h1>
+            <a href="#none" class="pop-close">팝업닫기</a>
+        </div>
+        <div class="pop-body">
+            <img src="/assets/images/home/footer/besteducation.jpg" alt="우수훈련기관" />
+        </div> 
+    </div>
+    <script type="text/javascript" defer="defer">
+    $(function() {
+        $('#loginForm #loginId').keyup(function (event){
+            if (event.keyCode == 13) {
+                fnCmdLogin('user');
+                return;
+            }
+        });
+        $('#loginForm #loginPwd').keyup(function (event){
+            if (event.keyCode == 13) {
+                fnCmdLogin('user');
+                return;
+            }
+        });
+        
+        
+    });
+</script>
+
+
+<form id="loginForm" name="loginForm" method="post"><input id="sgrCd" name="sgrCd" type="hidden" value="N0001" /><div class="layerPopup pop-login" id="loginPop" style="display:none;">
+        <div class="pop-header">
+            <h1>로그인</h1>
+            <a href="#none" class="pop-close">팝업닫기</a>
+        </div>
+        <div class="pop-body">
+            <div class="form-cont">
+                <fieldset>
+                    <legend>로그인</legend>
+                    <div class="form-row">
+                        <input type="text" id="loginId" name="loginId" class="form-input" placeholder="아이디를 입력해주세요." title="아이디를 입력해주세요." />
+                    </div>
+                    <p class="error" style="display:none">아이디를 입력해주세요.</p>
+                    <div class="form-row">
+                        <input type="password" id="loginPwd" name="loginPwd" class="form-input" autocomplete="off" placeholder="비밀번호를 입력해주세요." title="비밀번호를 입력해주세요." />
+                    </div>
+                    <p class="error" style="display:none">비밀번호를 입력해주세요.</p>
+                    <div class="btn-cont">
+                        <a href="#none" onclick="fnCmdLogin('user')" class="btn-lg spot2 btn-login" role="button">로그인</a>
+                    </div>
+                    <label for="rememberMe"><input type="checkbox" id="rememberMe" value="yes"/> 아이디 저장</label>
+                </fieldset>
+               <div class="btn-lnk">
+                    <a href="/user/signup/SignUpUserSelectForm.do?_menuNo=542">회원가입</a>
+                    <a href="/user/signup/FindIdPwdUserForm.do?_menuNo=583">아이디/비밀번호 찾기</a>
+                </div>
+            </div>
+            <div class="sns-login">
+                <a href="/auth/naver" class="naver" title="네이버 열기">네이버 계정으로<br />로그인</a>
+                <a href="/auth/kakao" class="kakaotalk" title="카카오 열기">카카오 계정으로<br /> 로그인</a>
+                <!--<a href="/auth/google" class="google" title="구글 열기">구글 계정으로<br />로그인</a>-->
+            </div> 
+        </div>
+    </div>
+<input type="hidden" name="_csrf" value="5d919e8e-8ed3-428c-ba75-fe1032e5fb85" data-creator="framework"/><input type="hidden" name="searchEduCategoryCd" id="searchEduCategoryCd" value="DAAA03" data-creator="framework" /></form><div class="layerPopup" id="loginLock" style="display:none;">
+    <div class="pop-header">
+        <h1>계정 잠금 해제</h1>
+        <a href="#none" class="pop-close">팝업닫기</a>
+    </div>
+    <div class="pop-body">
+        <div class="form-cont">
+            <div class="tabs-cont">
+                <form id="loginLockForm" name="loginLockForm" method="post"><p class="red"><b>비밀번호 5회 입력 실패로 계정이 잠금 상태입니다. <br>비밀번호 초기화 후 이용해 주세요.</b></p>
+                    <fieldset class="login-form" id="loginLockArea">
+                        <div class="form-row">
+                            <input name="userNm" title="이름" type="text" maxlength="41" placeholder="이름" class="form-input" /></div>
+                        <div class="form-row">
+                            <input name="loginId" title="아이디" type="text" maxlength="41" placeholder="아이디" class="form-input" /></div>
+                        <div class="form-row">
+                            <input name="mobileno" title="휴대전화번호" type="text" maxlength="11" placeholder="예) 01012345678" class="form-input" /></div>
+                        
+                        <div class="btn-cont">
+                           <a href="#none" onclick="fnCmdLoginLockSmsAuth()" class="btn-lg spot2 btn-login" role="button">휴대전화 인증</a>
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset class="login-form" id="loginLockSmsArea" style="display:none">
+                        <div class="form-row">
+                            <input name="mobileno1" title="휴대전화번호" type="tel" maxlength="41" class="form-input" readonly="readonly" /></div>
+        
+                        <div class="form-row">
+                            <input id="smsAuthNo" name="smsAuthNo" title="SMS 인증번호" type="text" maxlength="41" placeholder="SMS 인증번호" class="form-input" /></div>            
+                        
+                        <div class="btn-cont">
+                           <a href="#none" onclick="fnCmdLoginLockSave()" class="btn-lg spot2 btn-login" role="button">잠금 해제</a>
+                        </div>
+                    </fieldset>
+                <input type="hidden" name="_csrf" value="5d919e8e-8ed3-428c-ba75-fe1032e5fb85" data-creator="framework"/><input type="hidden" name="searchEduCategoryCd" id="searchEduCategoryCd" value="DAAA03" data-creator="framework" /></form></div>
+        </div>
+    </div>    
+</div>    
+<div class="dim" style="display:none;"></div>
+    <div class="loader" style="display:none;"></div>
+    
+    <script src="/assets/js/user/common_edu.min.js?_v=2611260301"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a658da7fffe4f985',t:'MTc5NjUzNDU1Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a658da7fffe4f985',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+    

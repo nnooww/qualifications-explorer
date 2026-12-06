@@ -63,6 +63,8 @@ class ScheduleDateStateTests(unittest.TestCase):
     def test_insufficient_publication_evidence_stays_unverified(self):
         identifiers = (
             "P:2020-004060",
+            "P:2018-005340",
+            "P:2019-000525",
         )
         for identifier in identifiers:
             with self.subTest(qualification=identifier):
@@ -81,6 +83,15 @@ class ScheduleDateStateTests(unittest.TestCase):
 
     def test_ged_official_2027_announcement_lists_have_no_exam_date(self):
         for identifier in ("PUBLIC:ged-elementary", "PUBLIC:ged-middle", "PUBLIC:ged-high"):
+            with self.subTest(qualification=identifier):
+                source = server.QUALIFICATION_SCHEDULE_SOURCES[identifier]
+                self.assertEqual(source["status_label"], "일정 공개 안됨")
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, source,
+                    qualification_id=identifier), "checked_no_date")
+
+    def test_court_and_insurance_annual_boards_have_no_2027_date(self):
+        for identifier in ("NP:법무사", "NP:보험계리사", "NP:보험중개사", "NP:손해사정사"):
             with self.subTest(qualification=identifier):
                 source = server.QUALIFICATION_SCHEDULE_SOURCES[identifier]
                 self.assertEqual(source["status_label"], "일정 공개 안됨")

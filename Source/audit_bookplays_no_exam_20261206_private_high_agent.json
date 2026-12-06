@@ -1,0 +1,38 @@
+{
+  "checked_on_kst": "2026-12-06",
+  "official_sources": [
+    {
+      "url": "http://www.bookplays.com/main/",
+      "path": "raw/bookplays_main_20261206_private_high_agent.html",
+      "sha256": "1b68281277eca853c01aabda12487b1cc98b142ced2bf626472545f03ed117c2",
+      "manually_decompressed_gzip": true
+    },
+    {
+      "url": "http://www.bookplays.com/main/?skin=22.html",
+      "path": "raw/bookplays_training_20261206_private_high_agent.html",
+      "sha256": "8307803b7476b543eda01dfaab94e32c7ddd7aa6ea7fa6a591fc8bfd48a4d1ad",
+      "manually_decompressed_gzip": true
+    },
+    {
+      "url": "http://www.bookplays.com/modules/board/bd_list.html?id=wt_notice",
+      "path": "raw/bookplays_notice_20261206_private_high_agent.html",
+      "sha256": "05b7409376f0188b2641b4ff70f57d6e51d76af78d0c85ad70e07fb0ee3c4e69",
+      "manually_decompressed_gzip": true
+    }
+  ],
+  "qualifications": [
+    {
+      "id": "P:2018-005340",
+      "name": "초등책놀이지도사",
+      "pqi_2025_highest_grade_acquirers": 1652
+    },
+    {
+      "id": "P:2019-000525",
+      "name": "책놀이지도사",
+      "pqi_2025_highest_grade_acquirers": 1645
+    }
+  ],
+  "finding": "Official notice and qualification-course listings are reachable when the mislabelled gzip body is decompressed. Dates found are course periods, not separately announced exam sittings; no verified future exam date was imported.",
+  "future_exam_events_verified": 0,
+  "access_note": "HTTP works. HTTPS has certificate/access issues; public HTTP content is sufficient for this read-only audit."
+}
