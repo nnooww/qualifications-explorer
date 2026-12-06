@@ -1,14 +1,14 @@
 {
-  "checked_at_kst": "2026-12-03T14:58:14+09:00",
+  "checked_at_kst": "2026-12-06T18:25:37+09:00",
   "issuer": "한국금융투자협회",
   "official_schedule_page": "https://license.kofia.or.kr/examInfo/examYearly.do",
   "official_json_url": "https://license.kofia.or.kr/examInfo/ajax/examYearlyMstInfo.do?rcptSttType=ALL&licenseCd=ALL",
   "raw_path": "raw/kofia_annual_all_20261203.json",
   "raw_sha256": "235e672ee39f8d5e28eef9c50eefd53c07a3807512895410a8367e1557cbb3e1",
   "official_rows": 19,
-  "mapped_pqi_qualifications": 8,
-  "complete_registration_exam_result_rows": 19,
-  "imported": true,
+  "mapped_pqi_qualifications": 7,
+  "complete_registration_exam_result_rows": 18,
+  "imported": false,
   "events": [
     {
       "exam_code": "2027001",
@@ -179,16 +179,6 @@
       "registration_end": "2027-11-12",
       "exam_start": "2027-12-19",
       "result_date": "2027-12-30"
-    },
-    {
-      "exam_code": "2027007",
-      "qualification_id": "P:2013-2419",
-      "qualification_name": "금융투자분석사",
-      "round": "제25회",
-      "registration_start": "2027-03-29",
-      "registration_end": "2027-04-02",
-      "exam_start": "2027-05-09",
-      "result_date": "2027-05-20"
     },
     {
       "exam_code": "2027012",

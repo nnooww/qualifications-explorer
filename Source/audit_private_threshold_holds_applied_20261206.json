@@ -1,0 +1,169 @@
+{
+  "checked_at_kst": "2026-12-06T18:02:17+09:00",
+  "source_audit": "audit_private_existing_threshold_20261206_agent.json",
+  "qualification_ids": [
+    "P:2010-0402",
+    "P:2009-0203",
+    "P:2011-0713",
+    "P:2008-0202",
+    "P:2008-0203",
+    "P:2017-004402"
+  ],
+  "held_exam_events": {
+    "P:2010-0402": [
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:1",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-01-09"
+      },
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:2",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-03-13"
+      },
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:3",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-05-08"
+      },
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:4",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-07-03"
+      },
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:5",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-08-21"
+      },
+      {
+        "id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:6",
+        "source_id": "kmaa-2027-broadcast-stage-plan",
+        "exam_start": "2027-10-30"
+      }
+    ],
+    "P:2009-0203": [
+      {
+        "id": "aiot-2026-dec13-official:rfid-gl-40",
+        "source_id": "aiot-2026-dec13-official",
+        "exam_start": "2026-12-13"
+      },
+      {
+        "id": "aiot-2026-dec13-official:rfid-sl-23",
+        "source_id": "aiot-2026-dec13-official",
+        "exam_start": "2026-12-13"
+      }
+    ],
+    "P:2011-0713": [
+      {
+        "id": "kie-privacy-2026-2027:제26-12회",
+        "source_id": "kie-privacy-2026-2027",
+        "exam_start": "2026-12-13"
+      },
+      {
+        "id": "kie-privacy-2026-2027:제27-1회",
+        "source_id": "kie-privacy-2026-2027",
+        "exam_start": "2027-01-10"
+      }
+    ],
+    "P:2008-0202": [
+      {
+        "id": "kkf-test-apply-t3-20261203:036073f01ca1378ffc6a",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-07"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:0fbfc6f01f7cfcdfda60",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-22"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:1f86c01e538428b987ae",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-23"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:2f3aa6ffcc0366d118e2",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-18"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:64559104ff7ce33ecf95",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-21"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:9489c214464ba2c665f2",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-07"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:9a4e291a9abc3774fdea",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-16"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:b7c4ed7aa901c8bd6f46",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-08"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:bb86e1bda2bcc5510b95",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-04"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:be73a6c8021a680b32ed",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-18"
+      },
+      {
+        "id": "kkf-test-apply-t3-20261203:d2a7418fc111241da9b7",
+        "source_id": "kkf-test-apply-t3-20261203",
+        "exam_start": "2026-12-20"
+      }
+    ],
+    "P:2008-0203": [
+      {
+        "id": "kkf-test-apply-t2-20261203:0fb95d7c1cb5ddbbb717",
+        "source_id": "kkf-test-apply-t2-20261203",
+        "exam_start": "2026-12-07"
+      },
+      {
+        "id": "kkf-test-apply-t2-20261203:8b46eaf20b3406373d91",
+        "source_id": "kkf-test-apply-t2-20261203",
+        "exam_start": "2026-12-19"
+      },
+      {
+        "id": "kkf-test-apply-t2-20261203:93e0bd69faab3f7ced80",
+        "source_id": "kkf-test-apply-t2-20261203",
+        "exam_start": "2026-12-04"
+      },
+      {
+        "id": "kkf-test-apply-t2-20261203:d59bc4760ea94032d63f",
+        "source_id": "kkf-test-apply-t2-20261203",
+        "exam_start": "2026-12-11"
+      },
+      {
+        "id": "kkf-test-apply-t2-20261203:eda410219b7241822f98",
+        "source_id": "kkf-test-apply-t2-20261203",
+        "exam_start": "2026-12-19"
+      }
+    ],
+    "P:2017-004402": [
+      {
+        "id": "kkf-test-apply-t4-20261203:ad1a5105174090fdda55",
+        "source_id": "kkf-test-apply-t4-20261203",
+        "exam_start": "2026-12-19"
+      }
+    ]
+  },
+  "held_event_count": 27,
+  "corrected_kkf_acquisition_evidence": [
+    "P:2008-0202",
+    "P:2008-0203",
+    "P:2017-004402"
+  ],
+  "qualifications_retained": true,
+  "applied": true
+}

@@ -40,6 +40,7 @@ QUALIFICATIONS = {
     "FWR005": ("P:2013-2419", "금융투자분석사", (25,)),
     "FWD003": ("P:2013-2424", "재무위험관리사", (19,)),
 }
+HELD_REGISTRATIONS = {"P:2013-2419"}  # 금융투자분석사: distinct holder count unverified.
 
 
 def compact_date(raw: str) -> str:
@@ -113,6 +114,8 @@ def make_events(rows: list[dict]) -> list[dict]:
     for index, row in enumerate(rows, 1):
         code = row["licenseCd"]
         qid, name, _ = QUALIFICATIONS[code]
+        if qid in HELD_REGISTRATIONS:
+            continue
         reg_start = compact_datetime(row["receiptSrtDtTm"])
         reg_end = compact_datetime(row["receiptEndDtTm"])
         exam = compact_date(row["examinationDt"])
@@ -147,12 +150,14 @@ def make_events(rows: list[dict]) -> list[dict]:
             result_date=compact_date(row["successAnnDt"]),
         )
         events.append(event)
-    if len({event["id"] for event in events}) != 19:
+    if len(events) != 18 or len({event["id"] for event in events}) != 18:
         raise ValueError("KOFIA event IDs are not unique")
     return events
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if any(event["qualification_id"] in HELD_REGISTRATIONS for event in events):
+        raise ValueError("Financial analyst import held until distinct-acquirer threshold is verified")
     for event in events:
         conflicts = connection.execute(
             "SELECT id FROM exam_event WHERE qualification_id=? AND exam_start=? "

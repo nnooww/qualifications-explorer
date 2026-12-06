@@ -1,13 +1,11 @@
 {
-  "checked_at_kst": "2026-12-03T15:52:04+09:00",
+  "checked_at_kst": "2026-12-06T18:03:32+09:00",
   "source_url": "https://www.kmaa.or.kr/main/qexa/qexa1.php",
   "source_sha256": "72b693ab4f6819c7423ef7f42a2df28c621f22f4ed02326c686881d85410f3d6",
   "pqi_lower_bound": {
-    "P:2010-0402": 1312,
-    "P:2014-2045": 1785
+    "P:2014-2045": 1548
   },
   "pqi_source_sha256": {
-    "P:2010-0402": "70ea6fbd8a2907cc0d4869f10f4af686368cbc10774ad44560dbafb739353d20",
     "P:2014-2045": "3b308193183236b2f4a5699a14db1b96afb8c77a396363295b8f9acdbf341d0a"
   },
   "practical_rounds": [
@@ -54,7 +52,7 @@
       "result_date": "2027-11-10"
     }
   ],
-  "events": 12,
-  "imported": true,
+  "events": 6,
+  "imported": false,
   "written_limitation": "Online written examination is on demand during each registration period; no individual exam day is announced."
 }

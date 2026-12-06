@@ -20,12 +20,12 @@ class AiotDecemberExamTests(unittest.TestCase):
         self.assertEqual(rows[5], aiot.EXPECTED_ROWS[4])
         acquisitions = aiot.reported_acquisitions()
         self.assertEqual(acquisitions["P:2015-002492"]["reported_sum"], 11282)
-        self.assertEqual(acquisitions["P:2009-0203"]["reported_sum"], 2401)
+        self.assertEqual(acquisitions["P:2015-002492"]["single_grade_year_over_1000"],
+                         {"year": "2017", "grade": "등급없음", "acquirers": 4809})
         events = aiot.build_events()
-        self.assertEqual(len(events), 3)
-        self.assertEqual([event["round_label"] for event in events], ["22회", "40회, RFID-GL", "23회, RFID-SL"])
-        self.assertEqual([event["qualification_type"] for event in events],
-                         ["등록민간자격", "공인민간자격", "공인민간자격"])
+        self.assertEqual(len(events), 1)
+        self.assertEqual([event["round_label"] for event in events], ["22회"])
+        self.assertEqual([event["qualification_type"] for event in events], ["등록민간자격"])
         for event in events:
             self.assertEqual(event["registration_start"], "2026-10-05")
             self.assertEqual(event["registration_end"], "2026-11-13")
@@ -44,6 +44,10 @@ class AiotDecemberExamTests(unittest.TestCase):
             events = aiot.build_events()
             with closing(sqlite3.connect(target)) as connection:
                 connection.execute("PRAGMA foreign_keys=ON")
+                with self.assertRaisesRegex(ValueError, "Only threshold-verified"):
+                    aiot.import_events(connection, [
+                        *events, {**events[0], "qualification_id": "P:2009-0203"},
+                    ])
                 unrelated_before = connection.execute(
                     "SELECT id, exam_start, result_date FROM exam_event WHERE source_id<>? ORDER BY id",
                     (aiot.SOURCE["id"],),
@@ -58,8 +62,11 @@ class AiotDecemberExamTests(unittest.TestCase):
                     "SELECT id, exam_start, result_date FROM exam_event WHERE source_id<>? ORDER BY id",
                     (aiot.SOURCE["id"],),
                 ).fetchall()
-                self.assertEqual(first["events_after"], total_before - old + 3)
+                self.assertEqual(first["events_after"], total_before - old + 1)
                 self.assertEqual(second["events_before"], second["events_after"])
+                self.assertEqual(connection.execute(
+                    "SELECT qualification_id FROM exam_event WHERE source_id=?", (aiot.SOURCE["id"],)
+                ).fetchall(), [("P:2015-002492",)])
                 self.assertEqual(unrelated_before, unrelated_after)
                 self.assertEqual(connection.execute("PRAGMA foreign_key_check").fetchall(), [])
 

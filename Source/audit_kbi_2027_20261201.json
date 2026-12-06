@@ -1,13 +1,13 @@
 {
-  "checked_at_kst": "2026-12-01T18:57:21+09:00",
+  "checked_at_kst": "2026-12-06T18:25:37+09:00",
   "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=qualTestScheduleList",
   "schedule_page_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
   "source_path": "raw/kbi_exam_calendar_2027_20261201.json",
   "source_sha256": "81e74c81766b85538388d1db14c3b694fdc9dcec56c54602673be1fe465a4e0c",
   "official_rows": 33,
-  "mapped_pqi_qualifications": 14,
-  "event_rows": 33,
-  "imported": true,
+  "mapped_pqi_qualifications": 13,
+  "event_rows": 31,
+  "imported": false,
   "warnings": [
     "The official feed labels both July and November 2027 foreign-exchange grade I exams as round 59; no round number was corrected or inferred.",
     "Private-banker second-stage registration is blank in the official feed."
@@ -331,28 +331,6 @@
       "exam_start": "2027-11-06",
       "exam_end": "2027-11-06",
       "result_date": "2027-11-19"
-    },
-    {
-      "qualification_id": "P:2023-004792",
-      "name": "자금세탁방지 업무능력 검정시험",
-      "round": "제7회",
-      "phase": "시험",
-      "registration_start": "2027-04-20",
-      "registration_end": "2027-04-27",
-      "exam_start": "2027-05-29",
-      "exam_end": "2027-05-29",
-      "result_date": "2027-06-11"
-    },
-    {
-      "qualification_id": "P:2023-004792",
-      "name": "자금세탁방지 업무능력 검정시험",
-      "round": "제8회",
-      "phase": "시험",
-      "registration_start": "2027-08-17",
-      "registration_end": "2027-08-24",
-      "exam_start": "2027-09-25",
-      "exam_end": "2027-09-25",
-      "result_date": "2027-10-08"
     },
     {
       "qualification_id": "P:2025-005556",

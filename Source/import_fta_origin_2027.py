@@ -38,6 +38,7 @@ QUALIFICATIONS = (
     ("P:2010-0438", "원산지관리사", "2010-0438", 40, "국가공인33회"),
     ("P:2015-004250", "원산지실무사", "2015-004250", 22, ""),
 )
+HELD_REGISTRATIONS = {"P:2010-0438", "P:2015-004250"}  # Both lack distinct-holder proof.
 REVIEWED_DATES = {
     "exam_notice": "2027-06-30",
     "registration_start": "2027-07-02",
@@ -79,6 +80,8 @@ def build_events(connection: sqlite3.Connection) -> list[dict]:
     for index, (identifier, name, registration, round_number, accreditation) in enumerate(
         QUALIFICATIONS, start=1
     ):
+        if identifier in HELD_REGISTRATIONS:
+            continue
         row = connection.execute(
             "SELECT name,managing_body,status,registration_number,family "
             "FROM qualification WHERE id=?", (identifier,),
@@ -126,6 +129,10 @@ def build_events(connection: sqlite3.Connection) -> list[dict]:
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if any(event["qualification_id"] in HELD_REGISTRATIONS for event in events):
+        raise ValueError("Origin exam import held until distinct-acquirer threshold is verified")
+    if not events:
+        raise ValueError("No origin exam is eligible for import")
     connection.execute("PRAGMA foreign_keys=ON")
     for event in events:
         duplicate = connection.execute(
@@ -181,10 +188,8 @@ def main() -> None:
             ],
             "same_date_evidence": "Both qualification rows in the same official image independently print 8.7.(토), with the same registration and result dates.",
         },
-        "cumulative_acquisitions_threshold_evidence": {
-            "원산지관리사": "Issuer's 2020-2025 annual pass totals sum to 3,704: https://www.origin.or.kr/download.do?uuid=b655195f-db05-4f4b-883a-7342720a1d95.pdf",
-            "원산지실무사": "Official PQI 2015-2023 acquisitions sum to 1,846: https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28361",
-        },
+        "acquisition_review_note": "Annual pass or acquisition counts do not establish distinct cumulative holders by simple summation. Both 원산지관리사 and 원산지실무사 exam dates are held.",
+        "held_qualifications": sorted(HELD_REGISTRATIONS),
         "imported": args.do_import,
         "event_count": len(events),
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

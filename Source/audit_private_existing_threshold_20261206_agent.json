@@ -1,0 +1,436 @@
+{
+  "checked_at_kst": "2026-12-06T17:59:35.371017+09:00",
+  "policy": "A single PQI grade-year count above 1,000 establishes a lower bound. Annual or grade rows are not summed; a separate official cumulative distinct count has not been found for the held registrations.",
+  "entries": [
+    {
+      "qualification_id": "P:2010-0402",
+      "qualification_name": "무대분장사",
+      "grade": "2급",
+      "issuer": "사단법인한국분장예술인협회",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=2209",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2010-0402.html",
+      "raw_sha256": "35af30f6a0f5217c2bcefe090b7dc49af23fb867f05a5e02d46d309bff2a7b15",
+      "importer": "import_kmaa_2027.py",
+      "pqi_acquisition_row_count": 9,
+      "largest_single_grade_year": {
+        "year": 2013,
+        "grade": "2급",
+        "acquirers": 858
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": null,
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:1",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-01-09"
+        },
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:2",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-03-13"
+        },
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:3",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-05-08"
+        },
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:4",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-07-03"
+        },
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:5",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-08-21"
+        },
+        {
+          "event_id": "kmaa-2027-broadcast-stage-plan:P:2010-0402:6",
+          "source_id": "kmaa-2027-broadcast-stage-plan",
+          "exam_start": "2027-10-30"
+        }
+      ],
+      "future_saved_event_count": 6,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    },
+    {
+      "qualification_id": "P:2012-0277",
+      "qualification_name": "경제·금융이해력인증시험틴매경TEST",
+      "grade": "A+,A,B,C,D",
+      "issuer": "매일경제신문사",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=4852",
+      "raw_path": "raw/economics_2026_dec_mk_teen_pqi_20261205.html",
+      "raw_sha256": "8ef2734a960091c266f11f435e97748b724ec516d8e8ed7be34670013e3b0d7a",
+      "importer": "import_economics_tests_2026_dec.py",
+      "pqi_acquisition_row_count": 65,
+      "largest_single_grade_year": {
+        "year": 2014,
+        "grade": "D",
+        "acquirers": 3981
+      },
+      "single_grade_year_over_1000": true,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": null,
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "maekyung-2027:2012-0277:56",
+          "source_id": "maekyung-2027",
+          "exam_start": "2027-05-29"
+        },
+        {
+          "event_id": "maekyung-2027:2012-0277:57",
+          "source_id": "maekyung-2027",
+          "exam_start": "2027-10-23"
+        },
+        {
+          "event_id": "maekyung-2027:2012-0277:58",
+          "source_id": "maekyung-2027",
+          "exam_start": "2027-12-04"
+        }
+      ],
+      "future_saved_event_count": 3,
+      "decision": "threshold_proven_by_one_grade_year"
+    },
+    {
+      "qualification_id": "P:2009-0203",
+      "qualification_name": "RFID기술자격검정",
+      "grade": "RFID-GL,RFID-SL",
+      "issuer": "(사)한국에이아이사물인터넷협회",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1125",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2009-0203.html",
+      "raw_sha256": "7e0911b9cf85e4b3be09a97d2c2e9bab7ad242a4e1075e0c1fd66a70b2060f36",
+      "importer": "import_aiot_2026_dec13.py",
+      "pqi_acquisition_row_count": 34,
+      "largest_single_grade_year": {
+        "year": 2009,
+        "grade": "RFID-GL",
+        "acquirers": 460
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": null,
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "aiot-2026-dec13-official:rfid-gl-40",
+          "source_id": "aiot-2026-dec13-official",
+          "exam_start": "2026-12-13"
+        },
+        {
+          "event_id": "aiot-2026-dec13-official:rfid-sl-23",
+          "source_id": "aiot-2026-dec13-official",
+          "exam_start": "2026-12-13"
+        }
+      ],
+      "future_saved_event_count": 2,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    },
+    {
+      "qualification_id": "P:2011-0713",
+      "qualification_name": "개인정보보호사",
+      "grade": "등급없음",
+      "issuer": "(사)한국정보평가협회",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3618",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2011-0713.html",
+      "raw_sha256": "f745f13bead934c6c3c36d4325c2a937f74f28ba81295293c4ecb1498348cf45",
+      "importer": "import_kie_privacy_2026_2027.py",
+      "pqi_acquisition_row_count": 14,
+      "largest_single_grade_year": {
+        "year": 2015,
+        "grade": "등급없음",
+        "acquirers": 184
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": null,
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "kie-privacy-2026-2027:제26-12회",
+          "source_id": "kie-privacy-2026-2027",
+          "exam_start": "2026-12-13"
+        },
+        {
+          "event_id": "kie-privacy-2026-2027:제27-1회",
+          "source_id": "kie-privacy-2026-2027",
+          "exam_start": "2027-01-10"
+        }
+      ],
+      "future_saved_event_count": 2,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    },
+    {
+      "qualification_id": "P:2021-000946",
+      "qualification_name": "인공지능학습데이터전문가",
+      "grade": "1급,2급",
+      "issuer": "사단법인 한국인공지능협회",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=81014",
+      "raw_path": "raw/pqi_aide_acquisition_20261203.html",
+      "raw_sha256": "36796e96761633446055311e558809cb954e6024425dc042f31d437ec02032ad",
+      "importer": "import_aide_2026_2027.py",
+      "pqi_acquisition_row_count": 8,
+      "largest_single_grade_year": {
+        "year": 2023,
+        "grade": "2급",
+        "acquirers": 9725
+      },
+      "single_grade_year_over_1000": true,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": null,
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "aide-crowdworks-2026-2027:1208",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-09"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1209",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-09"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1210",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-12"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1211",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-12"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1216",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-16"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1217",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-16"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1218",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-23"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1219",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-23"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1220",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-30"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1221",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2026-12-30"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1234",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2027-01-06"
+        },
+        {
+          "event_id": "aide-crowdworks-2026-2027:1235",
+          "source_id": "aide-crowdworks-2026-2027",
+          "exam_start": "2027-01-06"
+        }
+      ],
+      "future_saved_event_count": 12,
+      "decision": "threshold_proven_by_one_grade_year"
+    },
+    {
+      "qualification_id": "P:2008-0202",
+      "qualification_name": "훈련사",
+      "grade": "사범,1등,2등,3등",
+      "issuer": "사단법인한국애견연맹",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=337",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2008-0202.html",
+      "raw_sha256": "6a3cd1f1cbf9eb8bc1d947af0be45e727c18f5a2f3b5eaf2020aabdf834a9d13",
+      "importer": "apply_kkf_cumulative_2024_2025.py",
+      "pqi_acquisition_row_count": 72,
+      "largest_single_grade_year": {
+        "year": 2023,
+        "grade": "3등",
+        "acquirers": 662
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": {
+        "lower_bound_count": 1219,
+        "source_id": "kkf-official-acquisitions-2024-2025-20261203",
+        "verdict": "over_1000_verified",
+        "breakdown": {
+          "annual_counts": {
+            "2025": 636,
+            "2024": 583
+          },
+          "method": "Sum only issuer-published 2024 and 2025 successful acquisitions; actual cumulative total can be higher.",
+          "caveat": null
+        }
+      },
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "kkf-test-apply-t3-20261203:036073f01ca1378ffc6a",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-07"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:9489c214464ba2c665f2",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-07"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:b7c4ed7aa901c8bd6f46",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-08"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:9a4e291a9abc3774fdea",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-16"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:2f3aa6ffcc0366d118e2",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-18"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:be73a6c8021a680b32ed",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-18"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:d2a7418fc111241da9b7",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-20"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:64559104ff7ce33ecf95",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-21"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:0fbfc6f01f7cfcdfda60",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-22"
+        },
+        {
+          "event_id": "kkf-test-apply-t3-20261203:1f86c01e538428b987ae",
+          "source_id": "kkf-test-apply-t3-20261203",
+          "exam_start": "2026-12-23"
+        }
+      ],
+      "future_saved_event_count": 10,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    },
+    {
+      "qualification_id": "P:2008-0203",
+      "qualification_name": "핸들러",
+      "grade": "사범,교사,1급,2급,3급",
+      "issuer": "사단법인한국애견연맹",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=338",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2008-0203.html",
+      "raw_sha256": "0884668a5c9a5c49dabd9185c9fd5b3bec3c63fb31a6646675f3b6cf29626b63",
+      "importer": "apply_kkf_cumulative_2024_2025.py",
+      "pqi_acquisition_row_count": 75,
+      "largest_single_grade_year": {
+        "year": 2023,
+        "grade": "3급",
+        "acquirers": 745
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": {
+        "lower_bound_count": 1811,
+        "source_id": "kkf-official-acquisitions-2024-2025-20261203",
+        "verdict": "over_1000_verified",
+        "breakdown": {
+          "annual_counts": {
+            "2025": 839,
+            "2024": 972
+          },
+          "method": "Sum only issuer-published 2024 and 2025 successful acquisitions; actual cumulative total can be higher.",
+          "caveat": "Issuer introduction has a registration-number typo (2014-1578 is Handler Judge); PQI identity is P:2008-0203 and its 2025 acquisitions match 839."
+        }
+      },
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "kkf-test-apply-t2-20261203:0fb95d7c1cb5ddbbb717",
+          "source_id": "kkf-test-apply-t2-20261203",
+          "exam_start": "2026-12-07"
+        },
+        {
+          "event_id": "kkf-test-apply-t2-20261203:d59bc4760ea94032d63f",
+          "source_id": "kkf-test-apply-t2-20261203",
+          "exam_start": "2026-12-11"
+        },
+        {
+          "event_id": "kkf-test-apply-t2-20261203:8b46eaf20b3406373d91",
+          "source_id": "kkf-test-apply-t2-20261203",
+          "exam_start": "2026-12-19"
+        },
+        {
+          "event_id": "kkf-test-apply-t2-20261203:eda410219b7241822f98",
+          "source_id": "kkf-test-apply-t2-20261203",
+          "exam_start": "2026-12-19"
+        }
+      ],
+      "future_saved_event_count": 4,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    },
+    {
+      "qualification_id": "P:2017-004402",
+      "qualification_name": "반려동물종합관리사",
+      "grade": "단일등급",
+      "issuer": "사단법인한국애견연맹",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47214",
+      "raw_path": "raw/private_existing_threshold_20261206_agent/pqi_2017-004402.html",
+      "raw_sha256": "75758327c19432724945003dca84d1299ffc29a9133e062434fd2da482f289a7",
+      "importer": "apply_kkf_cumulative_2024_2025.py",
+      "pqi_acquisition_row_count": 8,
+      "largest_single_grade_year": {
+        "year": 2022,
+        "grade": "단일등급",
+        "acquirers": 802
+      },
+      "single_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_sources": false,
+      "acquisition_evidence_in_database": {
+        "lower_bound_count": 1400,
+        "source_id": "kkf-official-acquisitions-2024-2025-20261203",
+        "verdict": "over_1000_verified",
+        "breakdown": {
+          "annual_counts": {
+            "2025": 668,
+            "2024": 732
+          },
+          "method": "Sum only issuer-published 2024 and 2025 successful acquisitions; actual cumulative total can be higher.",
+          "caveat": null
+        }
+      },
+      "catalog_visible": true,
+      "future_saved_events": [
+        {
+          "event_id": "kkf-test-apply-t4-20261203:ad1a5105174090fdda55",
+          "source_id": "kkf-test-apply-t4-20261203",
+          "exam_start": "2026-12-19"
+        }
+      ],
+      "future_saved_event_count": 1,
+      "decision": "hold_pending_official_cumulative_distinct_count"
+    }
+  ],
+  "database_mutated": false,
+  "recommendation": "Keep all catalog entries visible. Remove only future exam events for held registrations and correct the three KKF over_1000_verified evidence rows to current_total_unknown; fix importer threshold guards before any reimport. Restore dates only when an exact official cumulative distinct count is verified."
+}

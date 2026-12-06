@@ -23,9 +23,7 @@ class KpcDecemberAiItTests(unittest.TestCase):
         self.assertTrue(all(x["cumulative_unique_holders"] is None
                             for x in evidence.values()))
         events, _ = build_events()
-        self.assertEqual(len(events), 2)
-        self.assertEqual({e["exam_start"] for e in events}, {"2026-12-19"})
-        self.assertEqual({e["result_date"] for e in events}, {"2027-01-08"})
+        self.assertEqual(events, [])
 
     def test_existing_items_only_and_idempotent_import(self) -> None:
         with sqlite3.connect(":memory:") as connection:
@@ -52,20 +50,16 @@ class KpcDecemberAiItTests(unittest.TestCase):
                 connection.execute(INSERT_EVENT, existing)
             events, _ = build_events()
             verify_catalog(connection, events)
-            for _ in range(2):
+            for qid in SPECS:
+                with self.assertRaisesRegex(ValueError, "KPC AI import held"):
+                    import_events(connection, [{"qualification_id": qid}])
+            with self.assertRaisesRegex(ValueError, "No KPC AI exam"):
                 import_events(connection, events)
-                self.assertEqual(connection.execute(
-                    "SELECT COUNT(*) FROM exam_event WHERE source_id=?",
-                    (SOURCE_ID,)).fetchone()[0], 2)
-                self.assertEqual(connection.execute(
-                    "SELECT COUNT(*) FROM exam_event").fetchone()[0], 4)
-            duplicate = empty_event("duplicate", "existing-kpc-2027", 2,
-                                    SPECS["P:2025-007004"]["name"], {})
-            duplicate.update(qualification_id="P:2025-007004",
-                             exam_start="2026-12-19", exam_end="2026-12-19")
-            connection.execute(INSERT_EVENT, duplicate)
-            with self.assertRaisesRegex(ValueError, "already saved elsewhere"):
-                verify_catalog(connection, events)
+            self.assertEqual(connection.execute(
+                "SELECT COUNT(*) FROM exam_event WHERE source_id=?",
+                (SOURCE_ID,)).fetchone()[0], 0)
+            self.assertEqual(connection.execute(
+                "SELECT COUNT(*) FROM exam_event").fetchone()[0], 2)
 
 
 if __name__ == "__main__":

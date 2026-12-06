@@ -1,0 +1,62 @@
+{
+  "checked_at_kst": "2026-12-06T18:21:17+09:00",
+  "source_audit": "audit_private_saved_event_threshold_top15_20261206_private_next_batch.json",
+  "held_event_count": 9,
+  "held_events": {
+    "P:2023-004792": [
+      {
+        "id": "kbi-2027-official-calendar:28:10:2027-05-29",
+        "source_id": "kbi-2027-official-calendar",
+        "exam_start": "2027-05-29"
+      },
+      {
+        "id": "kbi-2027-official-calendar:28:20:2027-09-25",
+        "source_id": "kbi-2027-official-calendar",
+        "exam_start": "2027-09-25"
+      }
+    ],
+    "P:2025-006210": [
+      {
+        "id": "kpc-private-2026-dec-ai-it:P:2025-006210:제4회",
+        "source_id": "kpc-private-2026-dec-ai-it",
+        "exam_start": "2026-12-19"
+      },
+      {
+        "id": "kpc-private-2027-pdf:2025-006210:5:3:1",
+        "source_id": "kpc-private-2027-pdf",
+        "exam_start": "2027-03-13"
+      },
+      {
+        "id": "kpc-private-2027-pdf:2025-006210:5:3:2",
+        "source_id": "kpc-private-2027-pdf",
+        "exam_start": "2027-06-12"
+      },
+      {
+        "id": "kpc-private-2027-pdf:2025-006210:5:3:3",
+        "source_id": "kpc-private-2027-pdf",
+        "exam_start": "2027-09-04"
+      },
+      {
+        "id": "kpc-private-2027-pdf:2025-006210:5:3:4",
+        "source_id": "kpc-private-2027-pdf",
+        "exam_start": "2027-12-11"
+      }
+    ],
+    "P:2013-2419": [
+      {
+        "id": "kofia-2027-official-calendar:2027007",
+        "source_id": "kofia-2027-official-calendar",
+        "exam_start": "2027-05-09"
+      }
+    ],
+    "P:2010-0438": [
+      {
+        "id": "fta-origin-exams-2027:2010-0438",
+        "source_id": "fta-origin-exams-2027",
+        "exam_start": "2027-08-07"
+      }
+    ]
+  },
+  "qualifications_retained": true,
+  "applied": true
+}

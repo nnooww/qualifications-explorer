@@ -43,7 +43,9 @@ class Kpc2027Test(unittest.TestCase):
                 matches = catalog_matches(connection)
                 events = build_events(records, matches)
                 self.assertEqual(len(matches), 15)
-                self.assertEqual(len(events), 114)
+                self.assertEqual(len(events), 104)
+                self.assertFalse({"P:2025-006210", "P:2025-007004"}
+                                 & {e["qualification_id"] for e in events})
                 by_id = {event["id"]: event for event in events}
                 first_itq = by_id[f"{SOURCE_ID}:2008-0191:1:1:1"]
                 self.assertEqual(first_itq["registration_start"], "2026-12-03")
@@ -54,11 +56,17 @@ class Kpc2027Test(unittest.TestCase):
                 last_gtq = by_id[f"{SOURCE_ID}:2008-0192:2:1:12"]
                 self.assertEqual(last_gtq["result_date"], "2028-01-07")
 
+                with self.assertRaisesRegex(ValueError, "KPC AI import held"):
+                    import_events(connection, [*events, {**events[0],
+                                                        "qualification_id": "P:2025-006210"}], len(records))
+                with self.assertRaisesRegex(ValueError, "KPC AI import held"):
+                    import_events(connection, [*events, {**events[0],
+                                                        "qualification_id": "P:2025-007004"}], len(records))
                 import_events(connection, events, len(records))
                 import_events(connection, events, len(records))
                 self.assertEqual(connection.execute(
                     "SELECT COUNT(*) FROM exam_event WHERE source_id=?", (SOURCE_ID,)
-                ).fetchone()[0], 114)
+                ).fetchone()[0], 104)
 
                 connection.execute(
                     "UPDATE qualification SET managing_body='다른기관' WHERE id='P:2008-0191'"

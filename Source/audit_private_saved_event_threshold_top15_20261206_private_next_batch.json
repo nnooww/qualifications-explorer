@@ -1,0 +1,1498 @@
+{
+  "checked_at_kst": "2026-12-06T18:20:56.027823+09:00",
+  "as_of_date_kst": "2026-12-06",
+  "scope": "Top 15 selected visible private registrations with saved future exam events, no qualification_acquisition_evidence, and absent or <=1,000 prior grade-year evidence; excludes previous threshold audit cohort.",
+  "policy": "Official cumulative DISTINCT acquirers >1,000, or one PQI grade in one year >1,000. No annual or grade sums are calculated as proof.",
+  "summary": {
+    "audited_qualifications": 15,
+    "threshold_proven_by_single_grade_year": 10,
+    "threshold_proven_by_official_unique_roster_lower_bound": 1,
+    "held_without_official_distinct_count": 4,
+    "saved_future_events_audited": 52,
+    "held_future_event_count": 9,
+    "source_raw_files_hash_verified": 12,
+    "held_ids": [
+      "P:2023-004792",
+      "P:2025-006210",
+      "P:2013-2419",
+      "P:2010-0438"
+    ]
+  },
+  "event_sources": {
+    "kbi-2027-official-calendar": {
+      "title": "한국금융연수원 2027년 자격시험 일정",
+      "provider": "(사)한국금융연수원",
+      "source_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "raw_path": "raw/kbi_exam_calendar_2027_20261201.json",
+      "raw_sha256_verified": "81e74c81766b85538388d1db14c3b694fdc9dcec56c54602673be1fe465a4e0c",
+      "retrieved_at_kst": "2026-12-01T18:57:21+09:00"
+    },
+    "koas-hospital-2026-12-online-20261206": {
+      "title": "한국서비스진흥협회 2026년 12차 병원서비스코디네이터 온라인 시험일정",
+      "provider": "(사)한국서비스진흥협회",
+      "source_url": "https://www.koas.or.kr/html/exam/exam2_1.asp",
+      "raw_path": "raw/koas_hospital_calendar_20261206_agent.html",
+      "raw_sha256_verified": "1c8929a9772c45ed08d19528d6999266776d99a1b2ca1460322ffef2a52ac245",
+      "retrieved_at_kst": "2026-12-06T00:31:39+09:00"
+    },
+    "kpc-private-2026-dec-ai-it": {
+      "title": "한국생산성본부 2026년 12월 AI 자격시험",
+      "provider": "한국생산성본부",
+      "source_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026",
+      "raw_path": "raw/kpc_exam_schedule_2026_live_20261203.html",
+      "raw_sha256_verified": "58cb3ce378c9cec6f042e6d780dd39f608e8c061841e9a963d55912eaac393f9",
+      "retrieved_at_kst": "2026-12-06T00:29:35+09:00"
+    },
+    "kpc-private-2027-pdf": {
+      "title": "2027년 KPC 자격시험 일정 안내",
+      "provider": "한국생산성본부",
+      "source_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2027",
+      "raw_path": "raw/kpc_exam_schedule_2027.pdf",
+      "raw_sha256_verified": "cb5b8a10de6a4a6b86a4df62612c06101d9b87f1b5f657047d234851bdbcc6e6",
+      "retrieved_at_kst": "2026-11-24T21:35:00+09:00"
+    },
+    "hufs-flex-2027-six-listening-reading-20261206": {
+      "title": "한국외국어대학교 2027년 FLEX 정기시험 듣기/읽기 일정",
+      "provider": "한국외국어대학교",
+      "source_url": "https://hufspain.hufs.ac.kr/bbs/flex/2695/275001/artclView.do",
+      "raw_path": "raw/hufs_flex_2027_issuer_notice_20261206_agent.html",
+      "raw_sha256_verified": "ab2b8cd159d40143616692d225b01934183a26c791db369e99a31de1d1337961",
+      "retrieved_at_kst": "2026-12-06T00:18:29+09:00"
+    },
+    "kacpta-tax-exam-2027": {
+      "title": "한국세무사회 2027년 국가공인자격시험 시험일정",
+      "provider": "한국세무사회",
+      "source_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx",
+      "raw_path": "raw/kacpta_tax_exam_2027.html",
+      "raw_sha256_verified": "612fd928fd94e0b6e0bd61e5ae5bcf0dd58e90491f7feebe4a70882ca92a5f20",
+      "retrieved_at_kst": "2026-11-24T21:47:47+09:00"
+    },
+    "icqa-2026-december": {
+      "title": "2026년 12월 6일 ICQA 정기검정 접수 안내",
+      "provider": "한국정보통신자격협회",
+      "source_url": "https://www.icqa.or.kr/cn/board/notice/646",
+      "raw_path": "raw/icqa_2026_dec6_notice.html",
+      "raw_sha256_verified": "dd4e18c852a5239e341c57381621c771cad59e81dde12e1d8c4bc681ba252246",
+      "retrieved_at_kst": "2026-11-25T18:44:35+09:00"
+    },
+    "kofia-2027-official-calendar": {
+      "title": "한국금융투자협회 2027년 자격시험 연간일정",
+      "provider": "한국금융투자협회",
+      "source_url": "https://license.kofia.or.kr/examInfo/examYearly.do",
+      "raw_path": "raw/kofia_annual_all_20261203.json",
+      "raw_sha256_verified": "235e672ee39f8d5e28eef9c50eefd53c07a3807512895410a8367e1557cbb3e1",
+      "retrieved_at_kst": "2026-12-03T14:58:14+09:00"
+    },
+    "kait-2027-official-pdf": {
+      "title": "2027년 KAIT 자격검정 운영일정 안내",
+      "provider": "한국정보통신진흥협회",
+      "source_url": "https://ihd.or.kr/noticeview.do?board_no=6144",
+      "raw_path": "raw/kait_exam_schedule_2027.pdf",
+      "raw_sha256_verified": "bd18f7a4357d21095f03547f8b999f1d46112f4851837555f6e3c26793e65193",
+      "retrieved_at_kst": "2026-11-24T22:02:06+09:00"
+    },
+    "fta-origin-exams-2027": {
+      "title": "2027년도 원산지관리사 및 원산지실무사 자격시험 시행계획",
+      "provider": "한국원산지정보원",
+      "source_url": "https://www.ftaedu.or.kr/bskin2/?boardDataIDX=5002&boardIDX=2&boardType=A&noticeYN=Y&page=201&type=view",
+      "raw_path": "raw/fta_origin_2027_schedule_capture.png",
+      "raw_sha256_verified": "df4f20469cd500e6e895b539a7d82ec2fa1510e33c1fbeb16fd5ce4029bcf7c5",
+      "retrieved_at_kst": "2026-12-01T10:13:33+09:00"
+    },
+    "kcoach-coaching-2026-final": {
+      "title": "2026년 코치인증자격시험 일정",
+      "provider": "(사)한국코치협회",
+      "source_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1176",
+      "raw_path": "raw/kcoach_kac_2026_notice.html",
+      "raw_sha256_verified": "3e021bfefe53dc8e70254f1920a1fdd5988df2fcc32f10593cd7276fe9588b62",
+      "retrieved_at_kst": "2026-11-25T19:00:20+09:00"
+    },
+    "kcoach-coaching-2027": {
+      "title": "2027년 코치인증자격시험 일정",
+      "provider": "(사)한국코치협회",
+      "source_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252",
+      "raw_path": "raw/kcoach_kac_2027_notice.html",
+      "raw_sha256_verified": "47aa22da512c69c2d95b963cd5f95e03ddad230ba1d510156a71dee0ec4fc6e2",
+      "retrieved_at_kst": "2026-11-25T19:00:20+09:00"
+    }
+  },
+  "entries": [
+    {
+      "display_rank_in_selected_cohort": 1,
+      "qualification_id": "P:2023-004792",
+      "name": "자금세탁방지업무능력검정시험",
+      "grade": "1+,1,2,3",
+      "issuer": "(사)한국금융연수원",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 1133,
+        "highest_grade_reported_count": 898,
+        "verdict": "reported_annual_over_1000",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=108185",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2023-004792.html",
+        "raw_sha256": "c73502d82412c2ce36a973b223515073898f02f0044c80eaac0d2ed77aa83035",
+        "registered_number_verified": "2023-004792",
+        "issuer_verified": "(사)한국금융연수원",
+        "current_grade_tokens_verified": [
+          "1+",
+          "1",
+          "2",
+          "3"
+        ],
+        "acquisition_row_count": 8,
+        "largest_single_grade_single_year": {
+          "year": 2024,
+          "grade": "3",
+          "acquirers": 991
+        },
+        "one_grade_year_over_1000": false
+      },
+      "saved_future_events": [
+        {
+          "id": "kbi-2027-official-calendar:28:10:2027-05-29",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제7회 자금세탁방지 업무능력 검정시험 시험",
+          "round_label": "제7회",
+          "phase": "unspecified",
+          "registration_start": "2027-04-20",
+          "registration_end": "2027-04-27",
+          "exam_start": "2027-05-29",
+          "exam_end": "2027-05-29",
+          "result_date": "2027-06-11",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28&p_dYy=2027&p_qNum=10"
+        },
+        {
+          "id": "kbi-2027-official-calendar:28:20:2027-09-25",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제8회 자금세탁방지 업무능력 검정시험 시험",
+          "round_label": "제8회",
+          "phase": "unspecified",
+          "registration_start": "2027-08-17",
+          "registration_end": "2027-08-24",
+          "exam_start": "2027-09-25",
+          "exam_end": "2027-09-25",
+          "result_date": "2027-10-08",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28&p_dYy=2027&p_qNum=20"
+        }
+      ],
+      "saved_future_event_count": 2,
+      "decision": "hold_pending_official_distinct_cumulative_count",
+      "renewal_note": "Issuer permits reassessment after certification expiry, so cross-year or cross-grade sums must not be treated as distinct acquirers.",
+      "fiu_government_report": {
+        "government_source": {
+          "url": "https://www.fsc.go.kr/comm/getFile?fileNo=8&fileTy=ATTACH&srvcId=BBSTY1&upperNo=86319",
+          "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/tpac_fsc_2026_aml_education_appendix.pdf",
+          "raw_sha256": "239fdcd7e5e5ea20328c0704f45c0e98df897aaef294e4009e3cb0487d0ea20b",
+          "pdf_page": 5,
+          "required_text_verified": [
+            "TPAC",
+            "1,631",
+            "1,133",
+            "2,764"
+          ]
+        },
+        "issuer_source": {
+          "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&p_dYy=2026&p_iQlfn=28&p_qNum=10&pageName=qualInfo",
+          "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/tpac_kbi_qualification_guide.html",
+          "raw_sha256": "5ad3769cea05470bc2ebf628573be8d23469f8d8dfffcc7a0f69aa43eed9f122"
+        },
+        "government_reported_annual_all_grade_acquirers": {
+          "2024": 1631,
+          "2025": 1133
+        },
+        "government_reported_cumulative_exam_passers": 2764,
+        "pqi_grade_rows_by_year": {
+          "2024": [
+            {
+              "year": 2024,
+              "grade": "1+",
+              "acquirers": 3
+            },
+            {
+              "year": 2024,
+              "grade": "1",
+              "acquirers": 106
+            },
+            {
+              "year": 2024,
+              "grade": "2",
+              "acquirers": 531
+            },
+            {
+              "year": 2024,
+              "grade": "3",
+              "acquirers": 991
+            }
+          ],
+          "2025": [
+            {
+              "year": 2025,
+              "grade": "1+",
+              "acquirers": 0
+            },
+            {
+              "year": 2025,
+              "grade": "1",
+              "acquirers": 13
+            },
+            {
+              "year": 2025,
+              "grade": "2",
+              "acquirers": 222
+            },
+            {
+              "year": 2025,
+              "grade": "3",
+              "acquirers": 898
+            }
+          ]
+        },
+        "annual_government_totals_equal_pqi_grade_sums": true,
+        "unique_distinct_persons_explicit": false,
+        "verdict": "hold_multi_grade_and_multi_year_aggregates_not_distinct_unique_count",
+        "note": "The official figures are exam passers, not course completers. KBI lists four mutually exclusive score grades per sitting and allows reassessment after certification expiry. The reports do not explicitly de-duplicate persons across sittings or years."
+      }
+    },
+    {
+      "display_rank_in_selected_cohort": 2,
+      "qualification_id": "P:2008-0047",
+      "name": "병원서비스코디네이터",
+      "grade": "등급없음",
+      "issuer": "(사)한국서비스진흥협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 983,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=93",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0047.html",
+        "raw_sha256": "a732f515e47f20c2097c5339019c87ed2def05d89d31cdd9c1f334d6fa04839b",
+        "registered_number_verified": "2008-0047",
+        "issuer_verified": "(사)한국서비스진흥협회",
+        "current_grade_tokens_verified": [
+          "등급없음"
+        ],
+        "acquisition_row_count": 18,
+        "largest_single_grade_single_year": {
+          "year": 2010,
+          "grade": "등급없음",
+          "acquirers": 6601
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "koas-hospital-2026-12-online-20261206:2008-0047:2026-12",
+          "source_id": "koas-hospital-2026-12-online-20261206",
+          "exam_title": "병원서비스코디네이터 제144회 온라인 정기시험",
+          "round_label": "제144회 (2026년 12차)",
+          "phase": "written",
+          "registration_start": "2026-12-01",
+          "registration_end": "2026-12-21",
+          "exam_start": "2026-12-25",
+          "exam_end": "2026-12-27",
+          "result_date": "2026-12-31",
+          "source_record_url": "https://www.koas.or.kr/html/exam/exam2_1.asp"
+        }
+      ],
+      "saved_future_event_count": 1,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 3,
+      "qualification_id": "P:2025-006210",
+      "name": "AIBT(AI비즈니스활용능력)",
+      "grade": "1급,2급",
+      "issuer": "한국생산성본부",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 956,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=130480",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2025-006210.html",
+        "raw_sha256": "24fda23e4ab2207c104811e929975c81baf5f7d7559345e5efe4942f98022181",
+        "registered_number_verified": "2025-006210",
+        "issuer_verified": "한국생산성본부",
+        "current_grade_tokens_verified": [
+          "1급",
+          "2급"
+        ],
+        "acquisition_row_count": 2,
+        "largest_single_grade_single_year": {
+          "year": 2025,
+          "grade": "2급",
+          "acquirers": 956
+        },
+        "one_grade_year_over_1000": false
+      },
+      "saved_future_events": [
+        {
+          "id": "kpc-private-2026-dec-ai-it:P:2025-006210:제4회",
+          "source_id": "kpc-private-2026-dec-ai-it",
+          "exam_title": "AIBT(AI비즈니스활용능력) 2026년 제4회 시험",
+          "round_label": "제4회",
+          "phase": "unspecified",
+          "registration_start": "2026-11-18",
+          "registration_end": "2026-11-25",
+          "exam_start": "2026-12-19",
+          "exam_end": "2026-12-19",
+          "result_date": "2027-01-08",
+          "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-006210:5:3:1",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC AIBT 정기시험",
+          "round_label": "제1회",
+          "phase": "unspecified",
+          "registration_start": "2027-02-04",
+          "registration_end": "2027-02-10",
+          "exam_start": "2027-03-13",
+          "exam_end": "2027-03-13",
+          "result_date": "2027-04-01",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-006210:5:3:2",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC AIBT 정기시험",
+          "round_label": "제2회",
+          "phase": "unspecified",
+          "registration_start": "2027-05-06",
+          "registration_end": "2027-05-12",
+          "exam_start": "2027-06-12",
+          "exam_end": "2027-06-12",
+          "result_date": "2027-07-01",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-006210:5:3:3",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC AIBT 정기시험",
+          "round_label": "제3회",
+          "phase": "unspecified",
+          "registration_start": "2027-07-29",
+          "registration_end": "2027-08-04",
+          "exam_start": "2027-09-04",
+          "exam_end": "2027-09-04",
+          "result_date": "2027-09-23",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-006210:5:3:4",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC AIBT 정기시험",
+          "round_label": "제4회",
+          "phase": "unspecified",
+          "registration_start": "2027-11-04",
+          "registration_end": "2027-11-10",
+          "exam_start": "2027-12-11",
+          "exam_end": "2027-12-11",
+          "result_date": "2027-12-30",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        }
+      ],
+      "saved_future_event_count": 5,
+      "decision": "hold_pending_official_distinct_cumulative_count",
+      "issuer_acquisition_check": {
+        "issuer_url": "https://license.kpc.or.kr/nasec/qlfint/qlfint/selectAibt.do?pageKind=announcement",
+        "official_2026_calendar_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026",
+        "finding": "Issuer confirms registration 2025-006210 and grades 1 and 2, but has not published grade-specific 2026 or cumulative distinct acquirer totals. AI-POT statistics are a different qualification and cannot be used.",
+        "verdict": "hold_no_official_over_1000_acquirer_count"
+      }
+    },
+    {
+      "display_rank_in_selected_cohort": 4,
+      "qualification_id": "P:2008-0239",
+      "name": "FLEX스페인어(듣기/읽기)",
+      "grade": "1A급,1B급,1C급,2A급,2B급,2C급,3A급,3B급,3C급",
+      "issuer": "한국외국어대학교",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 927,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=391",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0239.html",
+        "raw_sha256": "e3481d07272d09849be32be062d3ba283b1f1b52769e100225dc56f850973473",
+        "registered_number_verified": "2008-0239",
+        "issuer_verified": "한국외국어대학교",
+        "current_grade_tokens_verified": [
+          "1A급",
+          "1B급",
+          "1C급",
+          "2A급",
+          "2B급",
+          "2C급",
+          "3A급",
+          "3B급",
+          "3C급"
+        ],
+        "acquisition_row_count": 97,
+        "largest_single_grade_single_year": {
+          "year": 2013,
+          "grade": "1A급(공인)",
+          "acquirers": 1982
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "hufs-flex-2027-six-listening-reading-20261206:2008-0239:round1",
+          "source_id": "hufs-flex-2027-six-listening-reading-20261206",
+          "exam_title": "FLEX스페인어(듣기/읽기) 2027년 제1회 정기시험",
+          "round_label": "제1회",
+          "phase": "unspecified",
+          "registration_start": "2027-04-22",
+          "registration_end": "2027-04-28",
+          "exam_start": "2027-05-30",
+          "exam_end": "2027-05-30",
+          "result_date": "2027-06-11",
+          "source_record_url": "https://hufspain.hufs.ac.kr/bbs/flex/2695/275001/artclView.do"
+        },
+        {
+          "id": "hufs-flex-2027-six-listening-reading-20261206:2008-0239:round2",
+          "source_id": "hufs-flex-2027-six-listening-reading-20261206",
+          "exam_title": "FLEX스페인어(듣기/읽기) 2027년 제2회 정기시험",
+          "round_label": "제2회",
+          "phase": "unspecified",
+          "registration_start": "2027-09-30",
+          "registration_end": "2027-10-06",
+          "exam_start": "2027-11-07",
+          "exam_end": "2027-11-07",
+          "result_date": "2027-11-19",
+          "source_record_url": "https://hufspain.hufs.ac.kr/bbs/flex/2695/275001/artclView.do"
+        }
+      ],
+      "saved_future_event_count": 2,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 5,
+      "qualification_id": "P:2008-0261",
+      "name": "세무회계",
+      "grade": "1급,2급,3급",
+      "issuer": "한국세무사회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 871,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=423",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0261.html",
+        "raw_sha256": "9e72eff4cac7f1df3fc1e616af1ff62d19097cba3e2696da755e988aa3979fb3",
+        "registered_number_verified": "2008-0261",
+        "issuer_verified": "한국세무사회",
+        "current_grade_tokens_verified": [
+          "1급",
+          "2급",
+          "3급"
+        ],
+        "acquisition_row_count": 54,
+        "largest_single_grade_single_year": {
+          "year": 2009,
+          "grade": "3급",
+          "acquirers": 1417
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:127",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제127회 세무회계 자격시험",
+          "round_label": "제127회",
+          "phase": "unspecified",
+          "registration_start": "2027-01-01",
+          "registration_end": "2027-01-08",
+          "exam_start": "2027-01-30",
+          "exam_end": "2027-01-30",
+          "result_date": "2027-02-25",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:128",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제128회 세무회계 자격시험",
+          "round_label": "제128회",
+          "phase": "unspecified",
+          "registration_start": "2027-03-04",
+          "registration_end": "2027-03-10",
+          "exam_start": "2027-04-03",
+          "exam_end": "2027-04-03",
+          "result_date": "2027-04-22",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:129",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제129회 세무회계 자격시험",
+          "round_label": "제129회",
+          "phase": "unspecified",
+          "registration_start": "2027-04-29",
+          "registration_end": "2027-05-06",
+          "exam_start": "2027-06-05",
+          "exam_end": "2027-06-05",
+          "result_date": "2027-06-24",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:130",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제130회 세무회계 자격시험",
+          "round_label": "제130회",
+          "phase": "unspecified",
+          "registration_start": "2027-07-01",
+          "registration_end": "2027-07-07",
+          "exam_start": "2027-07-31",
+          "exam_end": "2027-07-31",
+          "result_date": "2027-08-19",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:131",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제131회 세무회계 자격시험",
+          "round_label": "제131회",
+          "phase": "unspecified",
+          "registration_start": "2027-08-26",
+          "registration_end": "2027-09-01",
+          "exam_start": "2027-10-02",
+          "exam_end": "2027-10-02",
+          "result_date": "2027-10-28",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:세무회계:132",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제132회 세무회계 자격시험",
+          "round_label": "제132회",
+          "phase": "unspecified",
+          "registration_start": "2027-11-04",
+          "registration_end": "2027-11-10",
+          "exam_start": "2027-12-04",
+          "exam_end": "2027-12-04",
+          "result_date": "2027-12-23",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        }
+      ],
+      "saved_future_event_count": 6,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 6,
+      "qualification_id": "P:2008-0213",
+      "name": "PC정비사",
+      "grade": "1급,2급",
+      "issuer": "(사)한국정보통신자격협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 834,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=352",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0213.html",
+        "raw_sha256": "3396f1827be4a59cc88d1fa78b68617718b45c54c03d66ef0c723bf1d057e143",
+        "registered_number_verified": "2008-0213",
+        "issuer_verified": "(사)한국정보통신자격협회",
+        "current_grade_tokens_verified": [
+          "1급",
+          "2급"
+        ],
+        "acquisition_row_count": 36,
+        "largest_single_grade_single_year": {
+          "year": 2021,
+          "grade": "2급(공인)",
+          "acquirers": 2928
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "icqa-2026-december:2008-0213",
+          "source_id": "icqa-2026-december",
+          "exam_title": "제4회 PC정비사 2급 실기",
+          "round_label": "제4회",
+          "phase": "practical",
+          "registration_start": "2026-11-03",
+          "registration_end": "2026-11-06",
+          "exam_start": "2026-12-06",
+          "exam_end": "2026-12-06",
+          "result_date": "2026-12-15",
+          "source_record_url": "https://www.icqa.or.kr/cn/board/notice/646"
+        }
+      ],
+      "saved_future_event_count": 1,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 7,
+      "qualification_id": "P:2015-001262",
+      "name": "증권투자권유대행인",
+      "grade": "등급없음",
+      "issuer": "한국금융투자협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 824,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=23000",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2015-001262.html",
+        "raw_sha256": "97ae66a3470eba7ee5fc8d3fa86f86d7fc7164522b98a2a2c0f89d53c4335869",
+        "registered_number_verified": "2015-001262",
+        "issuer_verified": "한국금융투자협회",
+        "current_grade_tokens_verified": [
+          "등급없음"
+        ],
+        "acquisition_row_count": 11,
+        "largest_single_grade_single_year": {
+          "year": 2021,
+          "grade": "등급없음",
+          "acquirers": 2895
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kofia-2027-official-calendar:2027006",
+          "source_id": "kofia-2027-official-calendar",
+          "exam_title": "2027년 제25회 증권투자권유대행인",
+          "round_label": "제25회",
+          "phase": "unspecified",
+          "registration_start": "2027-03-08",
+          "registration_end": "2027-03-12",
+          "exam_start": "2027-04-18",
+          "exam_end": "2027-04-18",
+          "result_date": "2027-04-29",
+          "source_record_url": "https://license.kofia.or.kr/examInfo/examYearly.do"
+        },
+        {
+          "id": "kofia-2027-official-calendar:2027015",
+          "source_id": "kofia-2027-official-calendar",
+          "exam_title": "2027년 제26회 증권투자권유대행인",
+          "round_label": "제26회",
+          "phase": "unspecified",
+          "registration_start": "2027-09-06",
+          "registration_end": "2027-09-10",
+          "exam_start": "2027-10-17",
+          "exam_end": "2027-10-17",
+          "result_date": "2027-10-28",
+          "source_record_url": "https://license.kofia.or.kr/examInfo/examYearly.do"
+        }
+      ],
+      "saved_future_event_count": 2,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 8,
+      "qualification_id": "P:2022-001160",
+      "name": "SNS광고마케터",
+      "grade": "1급",
+      "issuer": "사단법인 한국정보통신진흥협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 820,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=91044",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2022-001160.html",
+        "raw_sha256": "a40a91107ec9bf3238b47eb33dc57c884b89423c93e735ce2e05e98d430e4304",
+        "registered_number_verified": "2022-001160",
+        "issuer_verified": "사단법인 한국정보통신진흥협회",
+        "current_grade_tokens_verified": [
+          "1급"
+        ],
+        "acquisition_row_count": 4,
+        "largest_single_grade_single_year": {
+          "year": 2023,
+          "grade": "1급",
+          "acquirers": 1305
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kait-2027-official-pdf:2:1:22",
+          "source_id": "kait-2027-official-pdf",
+          "exam_title": "2027년 SNS광고마케터 1급",
+          "round_label": "2701회",
+          "phase": "unspecified",
+          "registration_start": "2027-02-15",
+          "registration_end": "2027-02-26",
+          "exam_start": "2027-03-27",
+          "exam_end": "2027-03-27",
+          "result_date": "2027-04-16",
+          "source_record_url": "https://ihd.or.kr/noticeview.do?board_no=6144"
+        },
+        {
+          "id": "kait-2027-official-pdf:2:1:23",
+          "source_id": "kait-2027-official-pdf",
+          "exam_title": "2027년 SNS광고마케터 1급",
+          "round_label": "2702회",
+          "phase": "unspecified",
+          "registration_start": "2027-05-17",
+          "registration_end": "2027-05-28",
+          "exam_start": "2027-06-26",
+          "exam_end": "2027-06-26",
+          "result_date": "2027-07-16",
+          "source_record_url": "https://ihd.or.kr/noticeview.do?board_no=6144"
+        },
+        {
+          "id": "kait-2027-official-pdf:2:1:24",
+          "source_id": "kait-2027-official-pdf",
+          "exam_title": "2027년 SNS광고마케터 1급",
+          "round_label": "2703회",
+          "phase": "unspecified",
+          "registration_start": "2027-08-16",
+          "registration_end": "2027-08-27",
+          "exam_start": "2027-09-25",
+          "exam_end": "2027-09-25",
+          "result_date": "2027-10-15",
+          "source_record_url": "https://ihd.or.kr/noticeview.do?board_no=6144"
+        },
+        {
+          "id": "kait-2027-official-pdf:2:1:25",
+          "source_id": "kait-2027-official-pdf",
+          "exam_title": "2027년 SNS광고마케터 1급",
+          "round_label": "2704회",
+          "phase": "unspecified",
+          "registration_start": "2027-11-08",
+          "registration_end": "2027-11-19",
+          "exam_start": "2027-12-18",
+          "exam_end": "2027-12-18",
+          "result_date": "2028-01-07",
+          "source_record_url": "https://ihd.or.kr/noticeview.do?board_no=6144"
+        }
+      ],
+      "saved_future_event_count": 4,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 9,
+      "qualification_id": "P:2008-0260",
+      "name": "기업회계",
+      "grade": "1급,2급,3급",
+      "issuer": "한국세무사회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 761,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=422",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0260.html",
+        "raw_sha256": "d504eabe985fefee802de12f7447124cfd6d59c43261e5ac24ff77a5490275f4",
+        "registered_number_verified": "2008-0260",
+        "issuer_verified": "한국세무사회",
+        "current_grade_tokens_verified": [
+          "1급",
+          "2급",
+          "3급"
+        ],
+        "acquisition_row_count": 54,
+        "largest_single_grade_single_year": {
+          "year": 2014,
+          "grade": "3급",
+          "acquirers": 4772
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:101",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제101회 기업회계 자격시험",
+          "round_label": "제101회",
+          "phase": "unspecified",
+          "registration_start": "2027-01-01",
+          "registration_end": "2027-01-08",
+          "exam_start": "2027-01-30",
+          "exam_end": "2027-01-30",
+          "result_date": "2027-02-25",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:102",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제102회 기업회계 자격시험",
+          "round_label": "제102회",
+          "phase": "unspecified",
+          "registration_start": "2027-03-04",
+          "registration_end": "2027-03-10",
+          "exam_start": "2027-04-03",
+          "exam_end": "2027-04-03",
+          "result_date": "2027-04-22",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:103",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제103회 기업회계 자격시험",
+          "round_label": "제103회",
+          "phase": "unspecified",
+          "registration_start": "2027-04-29",
+          "registration_end": "2027-05-06",
+          "exam_start": "2027-06-05",
+          "exam_end": "2027-06-05",
+          "result_date": "2027-06-24",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:104",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제104회 기업회계 자격시험",
+          "round_label": "제104회",
+          "phase": "unspecified",
+          "registration_start": "2027-07-01",
+          "registration_end": "2027-07-07",
+          "exam_start": "2027-07-31",
+          "exam_end": "2027-07-31",
+          "result_date": "2027-08-19",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:105",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제105회 기업회계 자격시험",
+          "round_label": "제105회",
+          "phase": "unspecified",
+          "registration_start": "2027-08-26",
+          "registration_end": "2027-09-01",
+          "exam_start": "2027-10-02",
+          "exam_end": "2027-10-02",
+          "result_date": "2027-10-28",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        },
+        {
+          "id": "kacpta-tax-exam-2027:기업회계:106",
+          "source_id": "kacpta-tax-exam-2027",
+          "exam_title": "2027년 제106회 기업회계 자격시험",
+          "round_label": "제106회",
+          "phase": "unspecified",
+          "registration_start": "2027-11-04",
+          "registration_end": "2027-11-10",
+          "exam_start": "2027-12-04",
+          "exam_end": "2027-12-04",
+          "result_date": "2027-12-23",
+          "source_record_url": "https://license.kacta.or.kr/web/info/info_diary_2027.aspx"
+        }
+      ],
+      "saved_future_event_count": 6,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 10,
+      "qualification_id": "P:2011-0461",
+      "name": "DEQ(디지털윤리자격)",
+      "grade": "지도사,2급,3급",
+      "issuer": "한국생산성본부",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 626,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3070",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2011-0461.html",
+        "raw_sha256": "25dc2f5af9226b6d538f60d11ca7780ca3a3c175a913367206bb28e3a5e844a1",
+        "registered_number_verified": "2011-0461",
+        "issuer_verified": "한국생산성본부",
+        "current_grade_tokens_verified": [
+          "지도사",
+          "2급",
+          "3급"
+        ],
+        "acquisition_row_count": 45,
+        "largest_single_grade_single_year": {
+          "year": 2012,
+          "grade": "IEQ 관리사2급",
+          "acquirers": 1444
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kpc-private-2027-pdf:2011-0461:5:1:1",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC DEQ 정기시험",
+          "round_label": "제1회",
+          "phase": "unspecified",
+          "registration_start": "2027-01-07",
+          "registration_end": "2027-01-13",
+          "exam_start": "2027-02-13",
+          "exam_end": "2027-02-13",
+          "result_date": "2027-03-04",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2011-0461:5:1:2",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC DEQ 정기시험",
+          "round_label": "제2회",
+          "phase": "unspecified",
+          "registration_start": "2027-04-01",
+          "registration_end": "2027-04-07",
+          "exam_start": "2027-05-08",
+          "exam_end": "2027-05-08",
+          "result_date": "2027-05-27",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2011-0461:5:1:3",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC DEQ 정기시험",
+          "round_label": "제3회",
+          "phase": "unspecified",
+          "registration_start": "2027-07-01",
+          "registration_end": "2027-07-07",
+          "exam_start": "2027-08-07",
+          "exam_end": "2027-08-07",
+          "result_date": "2027-08-26",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2011-0461:5:1:4",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_title": "2027년 KPC DEQ 정기시험",
+          "round_label": "제4회",
+          "phase": "unspecified",
+          "registration_start": "2027-10-07",
+          "registration_end": "2027-10-13",
+          "exam_start": "2027-11-13",
+          "exam_end": "2027-11-13",
+          "result_date": "2027-12-02",
+          "source_record_url": "https://license.kpc.or.kr/nasec/download.do?filename=schedule%5CKPC_exam_schedule_2027.pdf"
+        }
+      ],
+      "saved_future_event_count": 4,
+      "decision": "threshold_proven_by_single_grade_year",
+      "grade_continuity_note": "The >1,000 PQI row uses the former IEQ 관리사2급 grade label under this same registration; the current catalog grade labels are verified separately on the same PQI page."
+    },
+    {
+      "display_rank_in_selected_cohort": 11,
+      "qualification_id": "P:2013-2419",
+      "name": "금융투자분석사",
+      "grade": "등급 없음",
+      "issuer": "한국금융투자협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 619,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9126",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2013-2419.html",
+        "raw_sha256": "cb3b58ecedad293844a05a731a51dda4977b423f444eb848bfa73db876d677ad",
+        "registered_number_verified": "2013-2419",
+        "issuer_verified": "한국금융투자협회",
+        "current_grade_tokens_verified": [
+          "등급 없음"
+        ],
+        "acquisition_row_count": 13,
+        "largest_single_grade_single_year": {
+          "year": 2025,
+          "grade": "등급 없음",
+          "acquirers": 619
+        },
+        "one_grade_year_over_1000": false
+      },
+      "saved_future_events": [
+        {
+          "id": "kofia-2027-official-calendar:2027007",
+          "source_id": "kofia-2027-official-calendar",
+          "exam_title": "2027년 제25회 금융투자분석사",
+          "round_label": "제25회",
+          "phase": "unspecified",
+          "registration_start": "2027-03-29",
+          "registration_end": "2027-04-02",
+          "exam_start": "2027-05-09",
+          "exam_end": "2027-05-09",
+          "result_date": "2027-05-20",
+          "source_record_url": "https://license.kofia.or.kr/examInfo/examYearly.do"
+        }
+      ],
+      "saved_future_event_count": 1,
+      "decision": "hold_pending_official_distinct_cumulative_count",
+      "financial_workforce_report_candidate": {
+        "research_report_source": {
+          "url": "https://www.fnet.or.kr/kmfiledir/133497499585701393_2023%20%EA%B8%88%EC%9C%B5%EC%9D%B8%EB%A0%A5%EA%B8%B0%EC%B4%88%ED%86%B5%EA%B3%84%20%EB%B6%84%EC%84%9D_%EC%B5%9C%EC%A2%85.pdf",
+          "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/kofia_2023_financial_workforce_report.pdf",
+          "raw_sha256": "232110e8546f158d104c5506d8b058e0256bd0e21c00c3ec2ac504d5a3fa49a7",
+          "pdf_page": 153,
+          "required_text_verified": [
+            "금융투자분석사",
+            "1,063"
+          ]
+        },
+        "reported_financial_firm_workers_with_financial_analyst_status_in_2022": 1063,
+        "report_scope_note": "Financial qualification exam passers employed in financial companies; the report does not print PQI registration 2013-2419.",
+        "professional_registration_rule_url": "https://law.kofia.or.kr/service/law/detailArticlePrint.do?contentSeq=279228&historySeq=1659&seq=138",
+        "professional_registration_rule_note": "KOFIA rules also allow financial-analyst professional registration through non-exam routes; the professional workforce count cannot be mapped exactly to exam credential P:2013-2419.",
+        "verdict": "hold_registration_specific_acquirer_count_unproven"
+      }
+    },
+    {
+      "display_rank_in_selected_cohort": 12,
+      "qualification_id": "P:2010-0438",
+      "name": "원산지관리사",
+      "grade": "등급없음",
+      "issuer": "한국원산지정보원",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 520,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=2191",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2010-0438.html",
+        "raw_sha256": "2d0defd98748931739b24688c95d8c904273823c825fac1823edd4f5cd596ce7",
+        "registered_number_verified": "2010-0438",
+        "issuer_verified": "한국원산지정보원",
+        "current_grade_tokens_verified": [
+          "등급없음"
+        ],
+        "acquisition_row_count": 16,
+        "largest_single_grade_single_year": {
+          "year": 2013,
+          "grade": "등급없음(공인)",
+          "acquirers": 914
+        },
+        "one_grade_year_over_1000": false
+      },
+      "saved_future_events": [
+        {
+          "id": "fta-origin-exams-2027:2010-0438",
+          "source_id": "fta-origin-exams-2027",
+          "exam_title": "2027년 제40회 원산지관리사 자격시험",
+          "round_label": "제40회",
+          "phase": "unspecified",
+          "registration_start": "2027-07-02",
+          "registration_end": "2027-07-15",
+          "exam_start": "2027-08-07",
+          "exam_end": "2027-08-07",
+          "result_date": "2027-09-03",
+          "source_record_url": "https://www.ftaedu.or.kr/bskin2/?boardDataIDX=5002&boardIDX=2&boardType=A&noticeYN=Y&page=201&type=view"
+        }
+      ],
+      "saved_future_event_count": 1,
+      "decision": "hold_pending_official_distinct_cumulative_count",
+      "customs_report_official_aggregate": {
+        "url": "https://www.customs.go.kr/upload/ftaportalkor/ebook/FTA-report-6.pdf#page=87",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/origin_2014_customs_report.pdf",
+        "raw_sha256": "7b7f53a3fa578452f305ff8cdabbda98f3f12af6b803b062d33394ebb321a36c",
+        "report_year": 2014,
+        "official_reported_aggregate_passers": 1701,
+        "scope": "First eleven 원산지관리사 exams through April 2014",
+        "source_phrase": "총 11회에 걸쳐 총 1,701명의 합격자를 배출",
+        "unique_distinct_acquirers_explicit": false,
+        "verdict": "hold_pending_explicit_unique_count_or_single_grade_year_over_1000",
+        "note": "This is the agency's own aggregate, not a sum computed in this audit; the source does not explicitly de-duplicate repeat passers.",
+        "issuer_renewal_notice_url": "https://www.ftaedu.or.kr/bskin2/?boardDataIDX=5002&boardIDX=2&boardType=A&noticeYN=Y&type=view",
+        "issuer_renewal_note": "The current issuer says the credential renews through continuing education after five years; that makes reexamination less necessary, but does not prove the 2014 aggregate has unique persons."
+      }
+    },
+    {
+      "display_rank_in_selected_cohort": 13,
+      "qualification_id": "P:2021-001872",
+      "name": "KBI금융DT테스트",
+      "grade": "DT-Gold,DT-Blue,DT-Green",
+      "issuer": "(사)한국금융연수원",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 495,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=82484",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2021-001872.html",
+        "raw_sha256": "e5663d2f287e5e583554eaeda16eb13a436eddb52929b2ab381d2a9b95a7fe2d",
+        "registered_number_verified": "2021-001872",
+        "issuer_verified": "(사)한국금융연수원",
+        "current_grade_tokens_verified": [
+          "DT-Gold",
+          "DT-Blue",
+          "DT-Green"
+        ],
+        "acquisition_row_count": 15,
+        "largest_single_grade_single_year": {
+          "year": 2021,
+          "grade": "DT-Green",
+          "acquirers": 2186
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kbi-2027-official-calendar:26:10:2027-07-24",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제15회 KBI 금융DT 테스트 시험",
+          "round_label": "제15회",
+          "phase": "unspecified",
+          "registration_start": "2027-06-15",
+          "registration_end": "2027-06-22",
+          "exam_start": "2027-07-24",
+          "exam_end": "2027-07-24",
+          "result_date": "2027-08-06",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=26&p_dYy=2027&p_qNum=10"
+        },
+        {
+          "id": "kbi-2027-official-calendar:26:20:2027-11-06",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제16회 KBI 금융DT 테스트 시험",
+          "round_label": "제16회",
+          "phase": "unspecified",
+          "registration_start": "2027-09-28",
+          "registration_end": "2027-10-05",
+          "exam_start": "2027-11-06",
+          "exam_end": "2027-11-06",
+          "result_date": "2027-11-19",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=26&p_dYy=2027&p_qNum=20"
+        }
+      ],
+      "saved_future_event_count": 2,
+      "decision": "threshold_proven_by_single_grade_year"
+    },
+    {
+      "display_rank_in_selected_cohort": 14,
+      "qualification_id": "P:2010-0137",
+      "name": "KPC/Korea Pro-Coach",
+      "grade": "KPC",
+      "issuer": "(사)한국코치협회",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 458,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1554",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2010-0137.html",
+        "raw_sha256": "0c11e43a3905e700c28ad58b02cbaf7c08438ca32ca4991cab9846bf58435892",
+        "registered_number_verified": "2010-0137",
+        "issuer_verified": "(사)한국코치협회",
+        "current_grade_tokens_verified": [
+          "KPC"
+        ],
+        "acquisition_row_count": 15,
+        "largest_single_grade_single_year": {
+          "year": 2025,
+          "grade": "KPC",
+          "acquirers": 458
+        },
+        "one_grade_year_over_1000": false
+      },
+      "saved_future_events": [
+        {
+          "id": "kcoach-coaching-2026-final:2026:6:KPC:practical",
+          "source_id": "kcoach-coaching-2026-final",
+          "exam_title": "2026년 제6차 KPC 실기시험",
+          "round_label": "2026년 제6차 KPC",
+          "phase": "practical",
+          "registration_start": "2026-11-25",
+          "registration_end": "2026-11-27",
+          "exam_start": "2026-12-12",
+          "exam_end": "2026-12-13",
+          "result_date": "2026-12-21",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1176"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:1:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제1차 KPC 필기시험",
+          "round_label": "2027년 제1차 KPC",
+          "phase": "written",
+          "registration_start": "2027-01-25",
+          "registration_end": "2027-01-27",
+          "exam_start": "2027-02-01",
+          "exam_end": "2027-02-02",
+          "result_date": "2027-02-03",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:1:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제1차 KPC 실기시험",
+          "round_label": "2027년 제1차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-02-03",
+          "registration_end": "2027-02-05",
+          "exam_start": "2027-02-20",
+          "exam_end": "2027-02-21",
+          "result_date": "2027-03-02",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:2:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제2차 KPC 필기시험",
+          "round_label": "2027년 제2차 KPC",
+          "phase": "written",
+          "registration_start": "2027-03-22",
+          "registration_end": "2027-03-24",
+          "exam_start": "2027-03-29",
+          "exam_end": "2027-03-30",
+          "result_date": "2027-03-31",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:2:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제2차 KPC 실기시험",
+          "round_label": "2027년 제2차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-03-31",
+          "registration_end": "2027-04-02",
+          "exam_start": "2027-04-17",
+          "exam_end": "2027-04-18",
+          "result_date": "2027-04-26",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:3:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제3차 KPC 필기시험",
+          "round_label": "2027년 제3차 KPC",
+          "phase": "written",
+          "registration_start": "2027-05-17",
+          "registration_end": "2027-05-19",
+          "exam_start": "2027-05-24",
+          "exam_end": "2027-05-25",
+          "result_date": "2027-05-26",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:3:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제3차 KPC 실기시험",
+          "round_label": "2027년 제3차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-05-26",
+          "registration_end": "2027-05-28",
+          "exam_start": "2027-06-12",
+          "exam_end": "2027-06-13",
+          "result_date": "2027-06-21",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:4:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제4차 KPC 필기시험",
+          "round_label": "2027년 제4차 KPC",
+          "phase": "written",
+          "registration_start": "2027-07-12",
+          "registration_end": "2027-07-14",
+          "exam_start": "2027-07-20",
+          "exam_end": "2027-07-21",
+          "result_date": "2027-07-22",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:4:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제4차 KPC 실기시험",
+          "round_label": "2027년 제4차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-07-26",
+          "registration_end": "2027-07-28",
+          "exam_start": "2027-08-14",
+          "exam_end": "2027-08-15",
+          "result_date": "2027-08-23",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:5:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제5차 KPC 필기시험",
+          "round_label": "2027년 제5차 KPC",
+          "phase": "written",
+          "registration_start": "2027-09-20",
+          "registration_end": "2027-09-22",
+          "exam_start": "2027-09-27",
+          "exam_end": "2027-09-28",
+          "result_date": "2027-09-29",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:5:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제5차 KPC 실기시험",
+          "round_label": "2027년 제5차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-09-29",
+          "registration_end": "2027-10-01",
+          "exam_start": "2027-10-16",
+          "exam_end": "2027-10-17",
+          "result_date": "2027-10-25",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:6:KPC:written",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제6차 KPC 필기시험",
+          "round_label": "2027년 제6차 KPC",
+          "phase": "written",
+          "registration_start": "2027-11-15",
+          "registration_end": "2027-11-17",
+          "exam_start": "2027-11-22",
+          "exam_end": "2027-11-23",
+          "result_date": "2027-11-24",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        },
+        {
+          "id": "kcoach-coaching-2027:2027:6:KPC:practical",
+          "source_id": "kcoach-coaching-2027",
+          "exam_title": "2027년 제6차 KPC 실기시험",
+          "round_label": "2027년 제6차 KPC",
+          "phase": "practical",
+          "registration_start": "2027-11-24",
+          "registration_end": "2027-11-26",
+          "exam_start": "2027-12-11",
+          "exam_end": "2027-12-12",
+          "result_date": "2027-12-20",
+          "source_record_url": "https://www.kcoach.or.kr/cms/FrBoardCon/FrBoardView.do?pageNo=1&pagePerCnt=15&MENU_ID=420&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=18&BBS_SEQ=1252"
+        }
+      ],
+      "saved_future_event_count": 13,
+      "decision": "threshold_proven_by_official_unique_roster_lower_bound",
+      "kpc_official_roster": {
+        "issuer_public_list_url": "https://www.kcoach.or.kr/cms/FrCon/index.do?MENU_ID=180&CONTENTS_NO=1",
+        "issuer_registration_url": "https://www.kcoach.or.kr/cms/FrCon/index.do?MENU_ID=280&CONTENTS_NO=1",
+        "api_url": "https://www.kcoach.or.kr/ajaxf/FrCoachSvc/frCoachList.do",
+        "public_api_request": {
+          "PAGE_GBN": "VALID",
+          "SEARCH_FLD": "LICENSE_NO",
+          "SEARCH": "KPC",
+          "pageNo": "1"
+        },
+        "api_response_sha256_not_archived_due_to_personal_data": "844f3ae770d964a47476343be50a5e3400c5dc9a76778e9c8554c9097a98d7cd",
+        "sanitized_snapshot_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/kpc_public_count_sanitized.json",
+        "sanitized_snapshot_sha256": "66657bf59d64e7ef78444c350478f2e1b180f3788adbb63e326214297918b0e2",
+        "captured_at_kst": "2026-12-06T18:20:14.281180+09:00",
+        "published_valid_kpc_coach_records": 2191,
+        "checked_pages": 110,
+        "directly_checked_distinct_persons": 1100,
+        "directly_checked_distinct_licenses": 1100,
+        "negative_control_records": 0,
+        "first_page_filter_and_distinct_user_checks_passed": true,
+        "issuer_list_semantics": "The issuer says it displays only the highest certification for each coach who consented to public listing; VALID means membership and certification are both current.",
+        "lower_bound_distinct_current_holders": 1100,
+        "verdict": "threshold_proven_by_official_unique_roster_lower_bound",
+        "privacy": "No personal row, name, member ID or full license number is stored."
+      }
+    },
+    {
+      "display_rank_in_selected_cohort": 15,
+      "qualification_id": "P:2008-0437",
+      "name": "은행텔러",
+      "grade": "등급없음",
+      "issuer": "(사)한국금융연수원",
+      "catalog_status": "등록완료",
+      "prior_private_acquisition_evidence": {
+        "period_year": 2025,
+        "annual_reported_count": 419,
+        "highest_grade_reported_count": null,
+        "verdict": "current_total_unknown",
+        "source_id": "pqi-acquisition-2025-20261125"
+      },
+      "pqi": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=592",
+        "raw_path": "raw/private_saved_event_threshold_top15_20261206_private_next_batch/pqi_2008-0437.html",
+        "raw_sha256": "e64011eed11c3e5e9b39ced93d9b00ae57ec81da68071adb42604374b3509f73",
+        "registered_number_verified": "2008-0437",
+        "issuer_verified": "(사)한국금융연수원",
+        "current_grade_tokens_verified": [
+          "등급없음"
+        ],
+        "acquisition_row_count": 15,
+        "largest_single_grade_single_year": {
+          "year": 2012,
+          "grade": "등급없음",
+          "acquirers": 1981
+        },
+        "one_grade_year_over_1000": true
+      },
+      "saved_future_events": [
+        {
+          "id": "kbi-2027-official-calendar:07:10:2027-04-03",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제59회 은행텔러 시험",
+          "round_label": "제59회",
+          "phase": "unspecified",
+          "registration_start": "2027-02-23",
+          "registration_end": "2027-03-02",
+          "exam_start": "2027-04-03",
+          "exam_end": "2027-04-03",
+          "result_date": "2027-04-16",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=07&p_dYy=2027&p_qNum=10"
+        },
+        {
+          "id": "kbi-2027-official-calendar:07:20:2027-09-25",
+          "source_id": "kbi-2027-official-calendar",
+          "exam_title": "2027년 제60회 은행텔러 시험",
+          "round_label": "제60회",
+          "phase": "unspecified",
+          "registration_start": "2027-08-17",
+          "registration_end": "2027-08-24",
+          "exam_start": "2027-09-25",
+          "exam_end": "2027-09-25",
+          "result_date": "2027-10-08",
+          "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=07&p_dYy=2027&p_qNum=20"
+        }
+      ],
+      "saved_future_event_count": 2,
+      "decision": "threshold_proven_by_single_grade_year"
+    }
+  ],
+  "recommended_action": "Keep catalog qualifications; saved future events on four held IDs need threshold enforcement review before presentation or reimport. KPC's thirteen events may remain because the issuer's public unique-coach roster establishes a >1,000 lower bound. The Customs Service aggregate is provisional because distinctness is not explicit.",
+  "database_mutated": false
+}

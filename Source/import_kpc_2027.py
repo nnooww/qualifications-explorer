@@ -71,6 +71,7 @@ EXPECTED_NAMES = {
     "2018-005136": "CAD실무능력평가(CAT)",
     "2017-002743": "SW코딩자격",
 }
+HELD_REGISTRATIONS = {"2025-006210", "2025-007004"}  # AIBT and GTQ-AI lack distinct-holder proof.
 
 
 def first_date(raw: str, default_year: int = 2027) -> str:
@@ -170,6 +171,8 @@ def build_events(records: list[dict], matches: dict[str, dict]) -> list[dict]:
     events = []
     for source_row, record in enumerate(records, start=1):
         for number in record["registration_numbers"]:
+            if number in HELD_REGISTRATIONS:
+                continue
             qualification = matches[number]
             raw = {key: value for key, value in record.items() if key not in (
                 "registration_numbers", "online_start", "online_end", "in_person_date",
@@ -208,12 +211,15 @@ def build_events(records: list[dict], matches: dict[str, dict]) -> list[dict]:
                 result_date=record["result_date"],
             )
             events.append(event)
-    if len(events) != 114 or len({e["id"] for e in events}) != 114:
-        raise ValueError("Expected 114 unique qualification-specific KPC events")
+    if len(events) != 104 or len({e["id"] for e in events}) != 104:
+        raise ValueError("Expected 104 unique threshold-eligible KPC events")
     return events
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict], raw_row_count: int) -> None:
+    if any(event["qualification_id"].removeprefix("P:") in HELD_REGISTRATIONS
+           for event in events):
+        raise ValueError("KPC AI import held until distinct-acquirer threshold is verified")
     source = {
         "id": SOURCE_ID,
         "title": "2027년 KPC 자격시험 일정 안내",

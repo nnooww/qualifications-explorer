@@ -42,10 +42,11 @@
     ],
     "same_date_evidence": "Both qualification rows in the same official image independently print 8.7.(토), with the same registration and result dates."
   },
-  "cumulative_acquisitions_threshold_evidence": {
-    "원산지관리사": "Issuer's 2020-2025 annual pass totals sum to 3,704: https://www.origin.or.kr/download.do?uuid=b655195f-db05-4f4b-883a-7342720a1d95.pdf",
-    "원산지실무사": "Official PQI 2015-2023 acquisitions sum to 1,846: https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28361"
-  },
-  "imported": true,
-  "event_count": 2
+  "acquisition_review_note": "Annual pass or acquisition counts do not establish distinct cumulative holders by simple summation. Both 원산지관리사 and 원산지실무사 exam dates are held.",
+  "held_qualifications": [
+    "P:2010-0438",
+    "P:2015-004250"
+  ],
+  "imported": false,
+  "event_count": 0
 }

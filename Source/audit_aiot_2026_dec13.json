@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-05T00:15:39+09:00",
+  "checked_at_kst": "2026-12-06T18:03:32+09:00",
   "official_schedule": {
     "url": "https://cp.kiot.or.kr/cms/html?CM_CODE=j11gu0",
     "raw_path": "raw/aiot_2026_dec13_schedule.html",
@@ -30,40 +30,12 @@
         "등급없음": 11282
       },
       "reported_sum": 11282,
-      "threshold_note": "PQI에 게시된 연도별 취득자 수의 합계로 누적 1,000명 초과 확인"
-    },
-    {
-      "qualification_id": "P:2009-0203",
-      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1125",
-      "raw_path": "raw/pqi_aiot_2026_rfid.html",
-      "sha256": "94207f32ac0ace731320249b983027aa15f333da893baa23cfba0e3d5d1aca78",
-      "reported_year_totals": {
-        "2025": 25,
-        "2024": 27,
-        "2023": 35,
-        "2022": 30,
-        "2021": 26,
-        "2020": 33,
-        "2019": 74,
-        "2018": 100,
-        "2017": 72,
-        "2016": 68,
-        "2015": 88,
-        "2014": 145,
-        "2013": 209,
-        "2012": 187,
-        "2011": 410,
-        "2010": 395,
-        "2009": 477
+      "single_grade_year_over_1000": {
+        "year": "2017",
+        "grade": "등급없음",
+        "acquirers": 4809
       },
-      "reported_grade_totals": {
-        "RFID-GL(공인)": 920,
-        "RFID-SL(공인)": 12,
-        "RFID-GL": 1438,
-        "RFID-SL": 31
-      },
-      "reported_sum": 2401,
-      "threshold_note": "PQI에 게시된 연도별 취득자 수의 합계로 누적 1,000명 초과 확인"
+      "threshold_note": "단일 등급 및 연도 취득자 수 1,000명 초과로 확인"
     }
   ],
   "events": [
@@ -79,41 +51,10 @@
       "exam_location": "서울",
       "result_date": "2026-12-25",
       "source_record_url": "https://cp.kiot.or.kr/cms/html?CM_CODE=j11gu0"
-    },
-    {
-      "qualification_id": "P:2009-0203",
-      "qualification_name": "RFID기술자격검정",
-      "qualification_type": "공인민간자격",
-      "round_label": "40회, RFID-GL",
-      "registration_start": "2026-10-05",
-      "registration_end": "2026-11-13",
-      "exam_start": "2026-12-13",
-      "exam_start_time": "10:00",
-      "exam_location": "서울",
-      "result_date": "2026-12-25",
-      "source_record_url": "https://cp.kiot.or.kr/cms/html?CM_CODE=j11gu0"
-    },
-    {
-      "qualification_id": "P:2009-0203",
-      "qualification_name": "RFID기술자격검정",
-      "qualification_type": "공인민간자격",
-      "round_label": "23회, RFID-SL",
-      "registration_start": "2026-10-05",
-      "registration_end": "2026-11-13",
-      "exam_start": "2026-12-13",
-      "exam_start_time": "10:00",
-      "exam_location": "서울",
-      "result_date": "2026-12-25",
-      "source_record_url": "https://cp.kiot.or.kr/cms/html?CM_CODE=j11gu0"
     }
   ],
-  "database_source_events_before_run": 3,
-  "database_writes_this_run": 3,
-  "imported_this_run": true,
-  "outcome": {
-    "events_before": 10500,
-    "events_after": 10500,
-    "replaced_source_events": 3,
-    "unrelated_events_unchanged": true
-  }
+  "database_source_events_before_run": 1,
+  "database_writes_this_run": 0,
+  "imported_this_run": false,
+  "outcome": null
 }

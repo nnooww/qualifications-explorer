@@ -1,0 +1,170 @@
+{
+  "official_notice": {
+    "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5265924&BOARD_ID=Q001&gId=66&gSite=L&id=man00402",
+    "published_on": "2026-06-11",
+    "effective_on": "2027-01-01",
+    "raw_path": "raw/qnet_youth_grade3_abolished_2027_qnet_next_batch.html",
+    "sha256": "155419f759c18e1c259787a7893c4d16e1fd878bf27a304a36ef611c45db3ff8",
+    "findings": {
+      "grade3": "3급 자격등급 폐지. 기존 취득자 자격은 유지.",
+      "grade2": "2급 필기·면접시험 폐지, 서류심사로 대체.",
+      "grade1": "1급 필기시험은 계속 시행하되 주관식 폐지."
+    }
+  },
+  "catalog_before_change": {
+    "qualifications": [
+      {
+        "id": "NP:청소년지도사",
+        "name": "청소년지도사",
+        "grade": "1, 2, 3급",
+        "managing_body": "한국산업인력공단",
+        "status": null,
+        "source_id": "15090299"
+      },
+      {
+        "id": "QN:S:9750",
+        "name": "1급 청소년지도사",
+        "grade": null,
+        "managing_body": null,
+        "status": null,
+        "source_id": "qnet-catalog"
+      },
+      {
+        "id": "QN:S:9751",
+        "name": "2급 청소년지도사",
+        "grade": null,
+        "managing_body": null,
+        "status": null,
+        "source_id": "qnet-catalog"
+      },
+      {
+        "id": "QN:S:9752",
+        "name": "3급 청소년지도사",
+        "grade": null,
+        "managing_body": null,
+        "status": null,
+        "source_id": "qnet-catalog"
+      }
+    ],
+    "events": {
+      "NP:청소년지도사": [
+        {
+          "id": "qnet-youth-leader-2026-interview:1",
+          "source_id": "qnet-youth-leader-2026-interview",
+          "exam_title": "2026년 제34회 청소년지도사 면접",
+          "phase_raw": "면접",
+          "exam_start": "2026-12-07",
+          "result_date": "2026-12-30"
+        },
+        {
+          "id": "kywa-2027-youth-worker-grade2-review:1",
+          "source_id": "kywa-2027-youth-worker-grade2-review",
+          "exam_title": "2027년 청소년지도사 2급 서류심사",
+          "phase_raw": "서류심사",
+          "exam_start": "2027-03-03",
+          "result_date": "2027-03-30"
+        }
+      ],
+      "QN:S:9750": [
+        {
+          "id": "qnet-legacy-2026:9750:1:written",
+          "source_id": "qnet-legacy-2026",
+          "exam_title": "2026년 제 34회 청소년지도사",
+          "phase_raw": "필기",
+          "exam_start": "2026-08-22",
+          "result_date": "2026-11-04"
+        },
+        {
+          "id": "qnet-2027-professional-preannouncement:QN:S:9750:제35회:1차",
+          "source_id": "qnet-2027-professional-preannouncement",
+          "exam_title": "2027년 1급 청소년지도사 1차 사전공고 (최종 시행계획 확인 필요)",
+          "phase_raw": "1차",
+          "exam_start": "2027-08-21",
+          "result_date": "2027-11-03"
+        }
+      ],
+      "QN:S:9751": [
+        {
+          "id": "qnet-legacy-2026:9751:1:written",
+          "source_id": "qnet-legacy-2026",
+          "exam_title": "2026년 제 34회 청소년지도사",
+          "phase_raw": "필기",
+          "exam_start": "2026-08-22",
+          "result_date": "2026-11-04"
+        },
+        {
+          "id": "qnet-legacy-2026:9751:1:practical_or_oral",
+          "source_id": "qnet-legacy-2026",
+          "exam_title": "2026년 제 34회 청소년지도사",
+          "phase_raw": "실기/면접",
+          "exam_start": "2026-12-07",
+          "result_date": "2026-12-30"
+        },
+        {
+          "id": "kywa-2027-youth-worker-grade2-review:2",
+          "source_id": "kywa-2027-youth-worker-grade2-review",
+          "exam_title": "2027년 청소년지도사 2급 서류심사",
+          "phase_raw": "서류심사",
+          "exam_start": "2027-03-03",
+          "result_date": "2027-03-30"
+        }
+      ],
+      "QN:S:9752": [
+        {
+          "id": "qnet-legacy-2026:9752:1:written",
+          "source_id": "qnet-legacy-2026",
+          "exam_title": "2026년 제 34회 청소년지도사",
+          "phase_raw": "필기",
+          "exam_start": "2026-08-22",
+          "result_date": "2026-11-04"
+        },
+        {
+          "id": "qnet-legacy-2026:9752:1:practical_or_oral",
+          "source_id": "qnet-legacy-2026",
+          "exam_title": "2026년 제 34회 청소년지도사",
+          "phase_raw": "실기/면접",
+          "exam_start": "2026-12-07",
+          "result_date": "2026-12-30"
+        }
+      ]
+    },
+    "qualification_detail_row_counts": {
+      "NP:청소년지도사": 0,
+      "QN:S:9750": 0,
+      "QN:S:9751": 0,
+      "QN:S:9752": 0
+    },
+    "search_before_change": {
+      "청소년지도사": [
+        "NP:청소년지도사",
+        "QN:S:9750",
+        "QN:S:9751",
+        "QN:S:9752",
+        "P:2010-0289",
+        "P:2023-003553",
+        "P:2009-0298",
+        "P:2022-003499",
+        "P:2014-3261",
+        "P:2017-005065"
+      ],
+      "청소년지도사3급": [
+        "NP:청소년지도사"
+      ],
+      "3급 청소년지도사": [
+        "NP:청소년지도사",
+        "QN:S:9752"
+      ]
+    },
+    "explicit_search_alias_rows": [],
+    "visibility_rule": "(((q.family = 'private' AND q.status = '등록완료') OR (q.family <> 'private' AND COALESCE(q.status, '') <> '미운영')) AND NOT EXISTS (SELECT 1 FROM qualification_acquisition_evidence acq WHERE acq.qualification_id=q.id AND acq.verdict='at_or_below_1000_verified'))"
+  },
+  "proposed_reconciliation": {
+    "do_not_change_before_effective_date": "On 2026-12-06 grade 3 remains valid and its 2026-12-07 interview is still upcoming. Do not hide its record or remove its search alias now.",
+    "grade3_record_from_2027_01_01": "From the official 2027-01-01 effective date in KST, exclude QN:S:9752 from current exam discovery while retaining its historical database row, 2026 events, and existing holders' credential validity.",
+    "parent_grade_from_2027_01_01": "From 2027-01-01 KST, display NP:청소년지도사 as 1, 2급 and generate aliases from that effective grade, while retaining the original source grade in the database.",
+    "active_grades": "Keep QN:S:9750 and QN:S:9751 visible. Keep the official 2027 1급 written exam and 2급 document review events.",
+    "build_note": "Apply the KST effective-date rule at read time in the search and API layer so a catalog rebuild neither hides grade 3 early nor restores its obsolete exam route in 2027.",
+    "historical_note": "Existing 3급 holders retain their credentials; a hidden current search record is not a claim that past awards are invalid.",
+    "shared_database_writes": 0
+  }
+}

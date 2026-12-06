@@ -27,6 +27,18 @@ FAMILY_PRIORITY = {
 }
 _LOCK = threading.RLock()
 _CACHE: tuple[tuple[str, int | None, int | None, str], tuple["SearchEntry", ...]] | None = None
+YOUTH_LEADER_GRADE3_ABOLITION_DATE = "2027-01-01"
+
+
+def current_kst_day() -> str:
+    return datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+
+
+def displayed_grade(identifier: str, grade: str | None) -> str | None:
+    """Reflect the 2027 grade abolition without rewriting historical source rows."""
+    if identifier == "NP:청소년지도사" and current_kst_day() >= YOUTH_LEADER_GRADE3_ABOLITION_DATE:
+        return "1, 2급"
+    return grade
 
 
 def visible_qualification_sql(connection: sqlite3.Connection, alias: str = "q") -> str:
@@ -37,6 +49,8 @@ def visible_qualification_sql(connection: sqlite3.Connection, alias: str = "q") 
         f"(({alias}.family = 'private' AND {alias}.status = '등록완료') OR "
         f"({alias}.family <> 'private' AND COALESCE({alias}.status, '') <> '미운영'))"
     )
+    if current_kst_day() >= YOUTH_LEADER_GRADE3_ABOLITION_DATE:
+        base = f"({base} AND {alias}.id <> 'QN:S:9752')"
     has_evidence = connection.execute(
         "SELECT 1 FROM sqlite_master WHERE type='table' "
         "AND name='qualification_acquisition_evidence'"
@@ -299,7 +313,7 @@ def _build_index(connection: sqlite3.Connection) -> tuple[SearchEntry, ...]:
     has_events = connection.execute(
         "SELECT 1 FROM sqlite_master WHERE type='table' AND name='exam_event'"
     ).fetchone()
-    today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
+    today = current_kst_day()
     future_ids = ({row[0] for row in connection.execute(
         "SELECT DISTINCT qualification_id FROM exam_event "
         "WHERE qualification_id IS NOT NULL AND exam_start IS NOT NULL "
@@ -319,6 +333,7 @@ def _build_index(connection: sqlite3.Connection) -> tuple[SearchEntry, ...]:
     """)
     entries: list[SearchEntry] = []
     for identifier, name, family, body, registration, grade in rows:
+        grade = displayed_grade(identifier, grade)
         key = normalize(name)
         combined_aliases = (aliases.get(identifier, ())
                             + (_grade_aliases(name, grade) if family == "private" else ())
@@ -348,7 +363,7 @@ def _get_index(connection: sqlite3.Connection) -> tuple[SearchEntry, ...]:
         str(database_path) if database_path else f":memory:{id(connection)}",
         _file_mtime(database_path) if database_path else None,
         _file_mtime(ALIASES_PATH),
-        datetime.now(timezone(timedelta(hours=9))).date().isoformat(),
+        current_kst_day(),
     )
     with _LOCK:
         if _CACHE is None or _CACHE[0] != cache_key:

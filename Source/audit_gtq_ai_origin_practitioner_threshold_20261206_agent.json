@@ -1,0 +1,130 @@
+{
+  "checked_at_kst": "2026-12-06T18:26:30+09:00",
+  "policy": "Official cumulative DISTINCT acquirers >1,000 or a single grade-year PQI count >1,000; annual sums do not prove distinct holders.",
+  "entries": [
+    {
+      "qualification_id": "P:2025-007004",
+      "name": "GTQ-AI(그래픽기술자격-AI)",
+      "issuer": "한국생산성본부",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=133587",
+      "pqi_raw_path": "raw/gtq_ai_origin_practitioner_threshold_20261206_agent/pqi_2025-007004.html",
+      "pqi_raw_sha256": "32dcba0643d1d5a94c189aa36eb839e37c3f16d7c1c5d10e41068bff8f50915f",
+      "annual_acquisition_rows": [],
+      "largest_single_grade_year": null,
+      "one_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_source": false,
+      "saved_future_events": [
+        {
+          "id": "kpc-private-2026-dec-ai-it:P:2025-007004:제3회",
+          "source_id": "kpc-private-2026-dec-ai-it",
+          "exam_start": "2026-12-19"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:1",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-02-27"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:2",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-04-24"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:3",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-06-26"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:4",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-08-28"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:5",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-10-23"
+        },
+        {
+          "id": "kpc-private-2027-pdf:2025-007004:3:2:6",
+          "source_id": "kpc-private-2027-pdf",
+          "exam_start": "2027-12-18"
+        }
+      ],
+      "saved_future_event_count": 7,
+      "decision": "hold_candidate_pending_official_distinct_holder_evidence"
+    },
+    {
+      "qualification_id": "P:2015-004250",
+      "name": "원산지실무사",
+      "issuer": "한국원산지정보원",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28361",
+      "pqi_raw_path": "raw/gtq_ai_origin_practitioner_threshold_20261206_agent/pqi_2015-004250.html",
+      "pqi_raw_sha256": "f80819d5dc99c3b52ba3db3169f18c575c38a21cbd33b9e30154736d35e15185",
+      "annual_acquisition_rows": [
+        {
+          "year": 2023,
+          "grade": "등급없음",
+          "acquirers": 35
+        },
+        {
+          "year": 2022,
+          "grade": "등급없음",
+          "acquirers": 66
+        },
+        {
+          "year": 2021,
+          "grade": "등급없음",
+          "acquirers": 69
+        },
+        {
+          "year": 2020,
+          "grade": "등급없음",
+          "acquirers": 120
+        },
+        {
+          "year": 2019,
+          "grade": "등급없음",
+          "acquirers": 300
+        },
+        {
+          "year": 2018,
+          "grade": "등급없음",
+          "acquirers": 375
+        },
+        {
+          "year": 2017,
+          "grade": "등급없음",
+          "acquirers": 359
+        },
+        {
+          "year": 2016,
+          "grade": "등급없음",
+          "acquirers": 277
+        },
+        {
+          "year": 2015,
+          "grade": "등급없음",
+          "acquirers": 245
+        }
+      ],
+      "largest_single_grade_year": {
+        "year": 2018,
+        "grade": "등급없음",
+        "acquirers": 375
+      },
+      "one_grade_year_over_1000": false,
+      "official_cumulative_distinct_count_in_reviewed_source": false,
+      "saved_future_events": [
+        {
+          "id": "fta-origin-exams-2027:2015-004250",
+          "source_id": "fta-origin-exams-2027",
+          "exam_start": "2027-08-07"
+        }
+      ],
+      "saved_future_event_count": 1,
+      "decision": "hold_candidate_pending_official_distinct_holder_evidence"
+    }
+  ],
+  "database_mutated": false,
+  "caveat": "The absence of a published count does not prove 1,000 or fewer current holders. These are review candidates, not verified low-acquisition qualifications."
+}

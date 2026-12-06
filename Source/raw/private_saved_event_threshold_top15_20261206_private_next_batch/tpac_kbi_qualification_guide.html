@@ -1,0 +1,2579 @@
+<!doctype html>
+
+
+
+
+
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="Generator" content="EditPlus®">
+	<meta name="Author" content="">
+	<meta name="Keywords" content="">
+	<meta name="Description" content="">
+	
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="WT.conname" content="">
+<meta name="WT.contype" content="">
+<meta name="WT.conID" content="">
+<meta name="WT.Agency" content="">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+
+
+<meta name="WT.login" content="0">
+
+
+<link rel="stylesheet" href="/css/platformWeb/webfonts.css" >
+<link rel="stylesheet" href="/css/platformWeb/common.css" >
+<link rel="stylesheet" href="/css/platformWeb/kbi_ui.css?v=20260325" >
+<link rel="stylesheet" href="/css/platformWeb/main.css" >
+<link rel="stylesheet" href="/css/platformWeb/sub_main.css" >
+<link rel="stylesheet" href="/css/platformWeb/lightslider.css"/>
+<link rel="stylesheet" href="/css/platformWeb/donut_chart.css"/>
+<link rel="stylesheet" href="/css/platformWeb/jquery-ui.css">
+<link rel="stylesheet" href="/css/platformWeb/flipdown.css">
+<link rel="stylesheet" href="/css/fontawesome/css/all.min.css" />
+
+<script src="/js/platformWeb/jquery.1.9.1.min.js"></script>
+<script src="/js/platformWeb/kbi_ui_ready.js"></script>
+<script src="/js/platformWeb/kbi_ui.js?v=20240813"></script>
+<script src="/js/platformWeb/waypoints.min.js"></script>
+<script src="/js/platformWeb/jquery.counterup.min.js"></script>
+<script src="/js/platformWeb/lightslider.min.js"></script>
+
+<script src="/js/common/jquery/jquery.form.js"></script>
+<script src="/js/platformWeb/common.js"></script>
+<script src="/js/platformWeb/common2.js?v=20260414"></script>
+
+<script src="/js/platformWeb/flipdown.js"></script>
+<script src="/js/platformWeb/js.cookie.js"></script>
+<script src="/js/vender/jquery/jquery-ui.1.11.4.js"></script>
+<script src="//developers.kakao.com/sdk/js/kakao.min.js"></script>
+<script src="https://www.kbi.or.kr/js/home/dcs_tag.js" type="text/javascript" charset="utf-8"></script> 
+
+<script>
+	 var sessionScope = '';
+     var user_name = '';
+     var chatbotid = 'onboarding_bot';
+</script>
+<script type="module" src="/js/chat/login.js"></script>
+  
+
+
+
+	<script>
+		$(document).ready(function() {
+		    var userDomain = 'null';
+		    var link = document.location.href;
+		    
+		    var linkRear = link.replace('www.kbi.or.kr', userDomain);
+		    
+		    if(linkRear.indexOf('/platformWeb/Login.do') == -1 && linkRear.indexOf('/platformTubeWeb/Login.do') == -1 ) {
+			    if(userDomain != null && userDomain != 'null') {
+			        window.location.href = linkRear;
+			    }
+		    }
+		});
+	</script>
+
+
+
+	
+	<title>자금세탁방지 업무능력 검정시험 :: 자격시험안내 :: 자격 :: 한국금융연수원</title>
+
+	<script src="/js/platformWeb/main_ui.js"></script>
+	<script src="/js/platformWeb/sub_main_ui.js"></script>
+	<script src="/js/platformWeb/sub_slider.js"></script>
+	
+	<script>
+		$(function(){
+			//고객센터 일떄 = hCustomer, 나머지는 번호 첫번째는 1 부터 
+			gnbActive = 4;
+
+			// 해당 서브 메뉴 ID // MY = smMy, 연수 = smTraining, KBI TUBE = smKbiTube, 자격 = smQual, 도서 = smBook, 금융지식톡 = smTalk, 고객센터 = smCustomer 
+			smId = "smQual";
+
+			// 페이지 로딩시 서브메뉴 열기 show = 열기, hide = 닫기 
+			isSm = "show";
+
+			// 페이지 로딩시 서브메뉴 활성화 첫번쨰는 1 부터 
+			smActive = "1";
+
+			p_nQlfn = "자금세탁방지 업무능력 검정시험";
+
+			//메타태그
+			$("meta[name='WT.contype']").attr("content", "자격");
+			$("meta[name='WT.conname']").attr("content", p_nQlfn);
+			$("meta[name='WT.conID']").attr("content", '28');
+
+			$.getScript("https://www.kbi.or.kr/js/home/dcs_tag.js");
+
+		});
+
+		jQuery(document).ready(function(){
+			
+			$('.btn_icon_s_like').hide();
+			
+
+			
+			getView();
+			
+
+			
+			var link_i = "";
+			var link_d = "";
+			var link_e = "";
+			
+			
+			
+			
+			
+			link_i += "<a href=\"javascript:win_course('7739');\" class=\"link_red\">자금세탁방지 업무능력(TPAC) 핵심포인트</a>";
+			
+			
+			
+			
+			
+			
+			
+			link_d += "<a href=\"javascript:win_course('7697');\" class=\"link_red\">자금세탁방지 업무능력(TPAC) 향상</a>";
+			
+			
+			
+			
+			$('#course_i').html(link_i);
+			$('#course_d').html(link_d);
+			$('#course_e').html(link_e);
+			
+		});
+
+		function getView(){
+			var p_search_no = $('#p_search_no').val();
+			var p_iQlfn = "";
+			var p_qNum = "";
+			var p_dYy = "";
+
+			if(p_search_no){
+				var arr = p_search_no.split("_");
+				p_iQlfn = arr[0];
+				p_qNum = arr[1];
+				p_dYy = arr[2];
+			}
+
+			jQuery.ajax({
+				type			: "POST"
+				, url			: "/platformWeb/Qual.do?cmd=scheduleView"
+				, data 			: {
+					p_nQlfn : p_nQlfn
+					,	p_iQlfn : p_iQlfn
+					,	p_qNum : p_qNum
+					,	p_dYy : p_dYy
+				}
+				, dataType		: "json"
+				, async 		: false
+				, contentType: "application/x-www-form-urlencoded; charset=UTF-8",
+				success: function(data) {
+					var detail02_txt = data.D_OF_APPR;
+
+					if (data.EAXM_PERIOD && data.EAXM_PERIOD != ' ~ ') {
+						detail02_txt += '('+data.EAXM_PERIOD+')';
+						if(data.I_QLFN == "14" || data.I_QLFN == "15" || data.I_QLFN == "16") {
+							$('#test_time').text('('+data.EAXM_PERIOD+')');
+						}
+					}
+
+					if (p_iQlfn == "25" && (p_qNum == "12" || p_qNum == "22")) {
+						$('#detaila_1').hide();
+						$('#detaila_2').hide();
+						$('#detaila_3').hide();
+						$('#detailb_3').show();
+						$('#detail04_tit').text("장소");
+						$('#detail03').text(data.D_SUCC_ANNO);
+						$('#detail04').text(data.N_EXAM_REGN);
+						$('#detail02_1').text(data.D_CPB2_DT);
+					} else {
+						$('#detaila_1').show();
+						$('#detaila_2').show();
+						$('#detaila_3').show();
+						$('#detailb_3').hide();
+						$('#detail04_tit').text("시험장소");
+						$('#detail02_1').text(detail02_txt);
+						$('#detail01').text(data.D_INT_ACPT_DT);
+						$('#detail06').text(data.D_ADD_ACPT_DT);
+						$('#detail02').text(detail02_txt);
+						$('#detail03').text(data.D_SUCC_ANNO);
+						$('#detail04').text(data.N_EXAM_REGN);
+					}
+
+
+
+					if (!data.W_APP_EXAM2 || data.W_APP_EXAM2 == 0) {
+						$('#detail05').html("<b class=\"bi_list_b_red\">"+data.SUM_W_APP_EXAM+"원</b>");
+					} else {
+						$('#detail05').html("<b>전과목</b> <b class=\"bi_list_b_red\">"+data.SUM_W_APP_EXAM+"원</b> (1부 : "+data.W_APP_EXAM1+"원 / 2부 : "+data.W_APP_EXAM2+"원)");
+					}
+
+					var button01 = "";
+					button01+= "<button type=\"button\" class=\"btn_gray\" onclick=\"location.href='/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList&nQlfn="+data.N_QLFN+"';\">";
+					button01+= "	<span class=\"txt_btn_name\">전체일정확인</span>";
+					button01+= "</button>";
+
+					if (p_iQlfn == '25') {
+						button01+= "<button type=\"button\" class=\"btn_blue\" onclick=\"location.href='/platformWeb/Qual.do?cmd=openPage&pageName=qualOnAcceptPreApply';\">";
+						button01+= "<span class=\"txt_btn_name\">응시자격 사전등록 및 확인</span>";
+						button01+= "</button>";
+
+						if (data.D_INT_ACPT_TYPE == '원서접수') {
+							$('#button01').addClass('st2');
+						} else {
+							$('#button01').removeClass('st2');
+						}
+					}
+
+					if(data.D_INT_ACPT_TYPE == '원서접수'){
+						button01+= "<button type=\"button\" class=\"btn_blue\" onclick=\"javSascript:select_qlfn('"+data.I_QLFN+"','"+data.D_YY+"','"+data.Q_NUM+"','"+data.N_QLFN+"','"+data.Y_INSU+"','"+data.Q_SEQ+"','"+data.Y_ADD_ACPT+"');\">";
+						button01+= "	<span class=\"txt_btn_name\">원서접수</span></a>";
+						button01+= "</button>";
+
+						$('#buttonTest').html("<button type=\"button\" class=\"btn_whiteLine_small\" id=\"testSiteButton\"><span class=\"txt_btn_name\">상세보기</span></button>");
+
+						$('#testSiteButton').attr('onclick', 'testSiteSearch(\''+data.D_YY+'\', \''+data.I_QLFN+'\', \''+data.Q_NUM+'\', \''+data.N_QLFN+'\', \''+data.Q_SEQ+'\')');
+
+					} else if (data.D_INT_ACPT_TYPE == '마감'){
+						$('#buttonTest').html("<button type=\"button\" class=\"btn_whiteLine_small\" id=\"testSiteButton\"><span class=\"txt_btn_name\">상세보기</span></button>");
+
+						$('#testSiteButton').attr('onclick', 'testSiteSearch(\''+data.D_YY+'\', \''+data.I_QLFN+'\', \''+data.Q_NUM+'\', \''+data.N_QLFN+'\', \''+data.Q_SEQ+'\')');
+					} else {
+						$('#buttonTest').html("");
+					}
+					$('#button01').html(button01);
+					if (p_iQlfn == "25" && (p_qNum == "12" || p_qNum == "22")) {
+						$('#buttonTest').html("");
+					}
+
+					if(data.WISH_LIST_CNT > 0){
+						$('.btn_icon_s_like').addClass('active');
+						$('.btn_icon_s_like').attr('onclick', 'fnWishDelete(\'자격\',\'D\',\'wishqual\',\''+data.D_YY+'\',\''+data.I_QLFN+'\',\''+data.Q_NUM+'\')');
+					}else{
+						$('.btn_icon_s_like').attr('onclick', 'fnWishInsert(\'자격\',\'D\',\'wishqual\',\''+data.D_YY+'\',\''+data.I_QLFN+'\',\''+data.Q_NUM+'\')');
+					}
+
+				},
+				error: function(jqXHR, textStatus, errorThrown) {
+					// display an error message in any way
+					alert("error");
+				}
+			});
+		}
+
+		function select_qlfn(ls_i_qlfn, ls_d_yy, ls_q_num, ls_n_qlfn, ls_y_insu,  ls_q_seq, ls_y_add_acpt){
+
+			$("#d_yy").val(ls_d_yy);
+			$("#i_qlfn").val(ls_i_qlfn);
+			$("#n_qlfn").val(ls_n_qlfn);
+			$("#q_num").val(ls_q_num);
+			$("#q_seq").val(ls_q_seq);
+			$("#y_add_acpt").val(ls_y_add_acpt);
+
+			$('#selectform').submit();
+		}
+
+		// 자격정보 팝업
+		function Qualinfo() {
+			var alertHeight = $('.popup_big_Qualinfo').outerHeight(),
+					alerMt = alertHeight/2;
+
+			$('.modal').fadeTo(200, 0.5);
+			$('.popup_big_Qualinfo').show().css({'margin-top': '-' + alerMt + 'px'});
+
+			$('.popup_big_Qualinfo .btn_icon_close').click(function(){
+				$(this).parent().parent().hide();
+				$('.modal').fadeOut(200);
+			});
+
+			$('.popup_big_Qualinfo .btn_blue_confirm').click(function(){
+				$(this).parent().parent().parent().hide();
+				$('.modal').fadeOut(200);
+			});
+
+			$('.popup_big_Qualinfo .btn_gray_cancle').click(function(){
+				$(this).parent().parent().parent().hide();
+				$('.modal').fadeOut(200);
+			});
+
+		};
+
+		function testSiteSearch(d_yy, p_iQlfn, p_qNum, n_qlfn, q_seq) {
+			jQuery.ajax({
+				type			: "POST"
+				, url			: "/platformWeb/Qual.do?cmd=testSiteSearch"
+				, data : {
+					gs_d_yy : d_yy
+					, gs_i_qlfn : p_iQlfn
+					, gs_q_num : p_qNum
+					, q_seq : q_seq
+				}
+				, dataType		: "json"
+				, async 		: false
+				, contentType: "application/x-www-form-urlencoded; charset=UTF-8",
+				success: function(data) {
+					var innerData = "";
+
+					if (data.list.length == 0) {
+						alert('현재 고사장 정보가 등록되어있지 않습니다.');
+						return false;
+					}
+
+					for(var i=0; i<data.list.length; i++){
+						innerData += '<tr>';
+						innerData += '	<td style="padding:3px 10px 3px 10px;">';
+						innerData += '		<span class="txt_cont04_cDarkgray1">'+data.list[i].N_DTL+'</span>';
+						innerData += '	</td>';
+						innerData += '	<td class="td_left" style="padding:3px 10px 3px 10px;">';
+						innerData += '		<span class="txt_cont04_cDarkgray1">'+data.list[i].N_CSTM+'</span>';
+						innerData += '	</td>';
+						innerData += '	<td class="td_left" style="padding:3px 10px 3px 10px;">';
+						innerData += '		<span class="txt_cont04_cDarkgray1">'+data.list[i].N_ADDR+'</span>';
+						innerData += '	</td>';
+						innerData += '	<td style="padding:3px 10px 3px 10px;">';
+						innerData += '		<button type="button" class="btn_gray_line_map" onclick="map(\''+data.list[i].I_TEST_PLC+'\');">';
+						innerData += '			<span class="txt_btn_name">보기</span>';
+						innerData += '		</button>';
+						innerData += '	</td>';
+						innerData += '</tr>';
+					}
+					$("#testSiteList").html(innerData);
+
+					$("#n_qlfn_pop").text(n_qlfn);
+					if(null!=data.nSeq && data.nSeq!="" && data.nSeq!=undefined)
+						$("#nSeq_pop").text("("+data.nSeq+")");
+					$("#q_seq_pop").text(q_seq);
+
+					alert();
+					$(".popup_big_slctExaminer").css('display','block');
+
+					var alertHeight = $('.popup_big_slctExaminer').outerHeight(),
+							alerMt = alertHeight/2;
+
+					$('.modal').fadeTo(200, 0.5);
+					$('.popup_big_slctExaminer').show().css({'margin-top': '-' + alerMt + 'px'});
+
+					$('.popup_big_slctExaminer .btn_icon_close').click(function(){
+						$(this).parent().parent().hide();
+						$('.modal').fadeOut(200);
+					});
+
+					$('.popup_big_slctExaminer .btn_gray_cancel').click(function(){
+						$(this).parent().parent().parent().hide();
+						$('.modal').fadeOut(200);
+					});
+				},
+				error: function(jqXHR, textStatus, errorThrown) {
+					// display an error message in any way
+					alert("error");
+				}
+			});
+		}
+
+		function map(i_test_plc){
+
+			jQuery.ajax({
+				type			: "POST"
+				, url			: "/platformWeb/Qual.do?cmd=map"
+				, data : {
+					i_test_plc : i_test_plc
+				}
+				, dataType		: "json"
+				, async 		: false
+				, contentType: "application/x-www-form-urlencoded; charset=UTF-8",
+				success: function(data) {
+					$("#n_skth").attr("src",data.N_SKTH);
+					$("#n_trnpn").html(data.N_TRNPN.replace(/\r\n/gi, "<br/>").replace(/\n/gi,"<br/>"));
+
+					$(".popup_big_mapExaminer").css('display','block');
+
+					var alertHeight = $('.popup_big_mapExaminer').outerHeight(),
+					alerMt = alertHeight/2;
+
+					$('.modal').fadeTo(200, 0.5);
+					$('.popup_big_mapExaminer').show().css({'margin-top': '-' + alerMt + 'px'});
+
+					$('.popup_big_mapExaminer .btn_icon_close').click(function(){
+						$(this).parent().parent().hide();
+						$('.popup_big_slctExaminer').css('z-index','1100');
+					});
+
+					$('.popup_big_mapExaminer .btn_gray_cancel').click(function(){
+						$(this).parent().parent().parent().hide();
+						$('.popup_big_slctExaminer').css('z-index','1100');
+					});
+
+					$('.popup_big_slctExaminer').css('z-index','1000');
+
+				},
+				error: function(jqXHR, textStatus, errorThrown) {
+					// display an error message in any way
+					alert("error");
+				}
+			});
+
+
+
+		}
+
+		function itgSearch($btn) {
+			$('#totalSearchWord').val($btn.children('.txt_btn_name').text().substring(1));
+			$('#p_searchLocationGb').val('L72006');
+			fnCmdTotalSearch();
+		}
+
+		
+		function fnLogin(){
+			var f = document.commonBasicForm;
+			f.submit();
+		}
+	</script>
+</head>
+<body>
+
+<form id="selectform" name="selectform" method="post" action="/platformWeb/Qual.do?cmd=openPage&pageName=qualOnAcceptWrite01">
+	<input type="hidden" name="d_yy" id="d_yy"/>
+	<input type="hidden" name="i_qlfn" id="i_qlfn"/>
+	<input type="hidden" name="q_num" id="q_num"/>
+	<input type="hidden" name="n_qlfn" id="n_qlfn"/>
+	<input type="hidden" name="q_seq" id="q_seq"/>
+	<input type="hidden" name="y_highSchooler" id="y_highSchooler"/>
+	
+	<input type="hidden" name="y_add_acpt" id="y_add_acpt"/>
+	<input type="hidden" name="beforePageName" value="qualInfo&p_iQlfn=28"/>
+</form>
+<form name="commonBasicForm" id="commonBasicForm" action="/platformWeb/Login.do" method="post">
+	<input type="hidden" name="cmd" id="cmd" value="moveLogin"/>
+	<input type="hidden" name="returnUrl" id="returnUrl" value="Y"/>
+	<input type="hidden" name="mobile_yn" id="mobile_yn" value=""/>
+</form>
+
+
+<div class="popup_big_slctExaminer">
+	<section class="pop_inner">
+		<header class="pop_header">
+			<h1 class="tit_main_cDarkgray2">고사장 선택</h1>
+		</header>
+		<div class="pop_content qual_st pc_scroll">
+			<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine pop_chckexam info">
+				<caption class="ir">고사장 목록</caption>
+				<colgroup>
+					<col style="width:790px;" />
+					<col style="width:100px;" />
+					<col style="width:84px;" />
+				</colgroup>
+				<tbody>
+				<tr>
+					<td class="td_left" style="padding:3px 10px 3px 10px;"><span id="n_qlfn_pop"></span><em><span id="nSeq_pop"></span></em></td>
+					<th style="padding:3px 10px 3px 10px;">회차</th>
+					<td id="q_seq_pop" style="padding:3px 10px 3px 10px;"></td>
+				</tr>
+				</tbody>
+			</table>
+
+			<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine pop_chckexam">
+				<caption class="ir">고사장 목록</caption>
+				<colgroup>
+					<col style="width:80px" />
+					<col style="width:240px" />
+					<col style="width:550px;" />
+					<col style="width:80px;" />
+				</colgroup>
+				<thead>
+				<tr>
+					<th scope="col" style="padding:3px 10px 3px 10px;">
+						<span class="txt_cont03_cDarkgray1">시험지역</span>
+					</th>
+					<th scope="col" style="padding:3px 10px 3px 10px;">
+						<span class="txt_cont03_cDarkgray1">시험장소</span>
+					</th>
+					<th scope="col" style="padding:3px 10px 3px 10px;">
+						<span class="txt_cont03_cDarkgray1">주소</span>
+					</th>
+					<th scope="col" style="padding:3px 10px 3px 10px;">
+						<span class="txt_cont03_cDarkgray1">약도</span>
+					</th>
+				</tr>
+				</thead>
+				<tbody id="testSiteList">
+				<tr class="no_list"> 
+					<td colspan="4">조회된 고사장목록이 없습니다.</td>
+				</tr>
+				</tbody>
+			</table>
+
+		</div>
+		<footer class="pop_bottom">
+			<button type="button" class="btn_gray_cancel">
+				<span class="txt_btn_name">닫기</span>
+			</button>
+		</footer>
+		<button type="button" class="btn_icon_close">
+			<span class="ir">닫기</span>
+		</button>
+	</section>
+</div>
+
+
+
+
+<div class="popup_big_mapExaminer">
+	<section class="pop_inner">
+		<header class="pop_header">
+			<h1 class="tit_main_cDarkgray2">고사장 약도 확인</h1>
+		</header>
+		<div class="pop_content qual_st pc_scroll"> 
+			<div class="map_wrap">
+				<img id="n_skth" src="" style="max-width: 100%" alt="" class="map" onerror="this.src='/css/images/training/thumb_training.png'">
+			</div>
+
+			<div class="qr_info map">
+				<div class="guideBox">
+					<ul class="context_lists_main">
+						<li class="ct_list">
+								<span class="txt_icon">
+									<span class="icon">
+										<i class="icon_bullet"></i>
+									</span>
+									교통안내
+								</span>
+							<ul class="context_lists_sub">
+								<li>
+									<span class="txt_cDarkgray1_fBo" id="n_trnpn"></span>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+
+			</div>
+		</div>
+		<footer class="pop_bottom">
+			<button type="button" class="btn_gray_cancel">
+				<span class="txt_btn_name">닫기</span>
+			</button>
+		</footer>
+		<button type="button" class="btn_icon_close">
+			<span class="ir">닫기</span>
+		</button>
+	</section>
+</div>
+
+
+
+<div id="wrap">
+	<header class="header">
+		<span style="display:block; padding:10px 0; width:100%; text-align:center">헤더영역</span>
+	</header>
+
+	<div class="container book">
+		<i class="visual_qual"></i>
+		<div class="content">
+
+			<div class="page_map" style="margin-bottom:10px;">
+				<ul class="pm_lists_w">
+					<li class="pm_list">
+						<span class="txt_map">Home</span>
+					</li>
+					<li class="pm_list">
+						<span class="txt_map">자격</span>
+					</li>
+					<li class="pm_list">
+						<span class="txt_map">자격시험안내</span>
+					</li>
+					<li class="pm_list">
+						<span class="txt_map">자금세탁방지 업무능력 검정시험</span>
+					</li>
+				</ul>
+			</div>
+
+			<h2 class="tit_main_cDakgray2">자금세탁방지 업무능력 검정시험</h2>
+
+			<div class="qual_detail_w" >
+
+				<div class="qd_top_btn">
+					<button type="button" onclick="Qualinfo()"  class="btn_whiteLine_small02">
+						<span class="txt_btn_name">자격정보</span>
+					</button>
+				</div>
+
+				<div class="qd_box" >
+
+					<div class="thumb_wrap_qual">
+						<div class="thumbnail_qual">
+							<div class="thum_img qual">
+								<img src="https://www.kbi.or.kr/kbidata/file/pic/qlfn/TPAC 썸네일_20240411.png" alt="썸네일 이미지" onerror="this.src='/css/images/training/thumb_training.png'">
+							</div>
+							<div class="thum_cont qual">
+								<span class="txt_categori">민간자격</span>
+								<span class="txt_head">자금세탁방지 업무능력 검정시험</span>
+								<span class="txt_head_eng">Test of Proficiency in AML/CFT</span>
+								
+							</div>
+
+							<ul class="bi_utill_w">
+								<li class="biu_list_view">
+										<span class="txt_icon_view flt">
+											<i class="icon_view"></i>259432
+										</span>
+								</li>
+							</ul>
+
+							<div class="thumb_btn_wrap">
+
+								<button type="button" class="btn_icon_s_like">
+									<span class="ir">좋아요</span>
+								</button>
+								<button type="button" class="btn_icon_s_share">
+									<span class="ir">공유하기</span>
+								</button>
+							</div>
+
+							
+							
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+//FACEBOOK
+function fnCmdShareFaceBook(url){
+	//SNS 공유 현황 등록
+	kbif_insertSnsSharedHist("M16001", "L95002", "");
+
+	var current_url =document.URL;
+	var href = current_url;
+	if(url){
+		href =url;
+	}
+	var title = "페이스북 SNS공유";
+	var loc = '//www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(href)+'&t='+title;
+	var win = window.open(loc, "PopupWin", "width=500,height=600");
+}
+
+//LINE
+function fnCmdShareLine(url){
+	//SNS 공유 현황 등록
+	kbif_insertSnsSharedHist("M16002", "L95002", "");
+
+	var current_url =document.URL;
+	var href = current_url;
+	if(url){
+		href =url;
+	}
+	var title = "Line 공유";
+	var loc = 'https://social-plugins.line.me/lineit/share?url=' + encodeURIComponent(href);
+	var win = window.open(loc, "PopupWin", "width=500,height=600");
+}
+
+//TALK
+function fnCmdShareTalk(){
+	//SNS 공유 현황 등록
+	kbif_insertSnsSharedHist("M16003", "L95002", "");
+
+	try { 
+	    Kakao.init('cb8a5f5706bcef6c511e0becd1eb858b');
+	}catch(e){
+		
+	}
+    // // 카카오링크 버튼을 생성합니다. 처음 한번만 호출하면 됩니다.
+    Kakao.Link.sendDefault({
+     
+      objectType: 'feed',
+      content: {
+        title: "[자격] 자금세탁방지 업무능력 검정시험",
+        description: "",
+        imageUrl:"http://kbi.or.kr/css/images/common/kbi_logo.png",
+        link: {
+          webUrl: "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28",
+          mobileWebUrl: "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28"
+        }
+      },
+      buttons: [
+        {
+          title: 'OPEN',
+          link: {
+            mobileWebUrl:"https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28",
+            webUrl: "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=28"
+          }
+        }  
+      ]
+    });
+}
+
+//COPY CLIP
+function fnCmdShareCopyClip(url){
+	//SNS 공유 현황 등록
+	kbif_insertSnsSharedHist("M16004", "L95002", "");
+
+	var current_url = location.href;
+	var href = current_url;
+	if(url){
+		href =url;
+	}
+	
+    var IE = (document.all) ? true : false; 
+    if (IE) { 
+        window.clipboardData.setData("Text", href); 
+        alert("URL  클립보드에 복사되었습니다."); 
+    } else { 
+        temp = prompt("이 글의 URL입니다. Ctrl+C를 눌러 클립보드로 복사하세요", href); 
+    } 
+}
+
+//TIME LINE
+function fnCmdShareTimeLine(){
+
+	if(!chkSessionYn()){
+		var v_param = {
+			msg : "로그인을 해주세요.",
+			ok  : function() {
+				location.href = "/platformWeb/Login.do?cmd=moveLogin"; 
+			},
+			nok : function() {
+				return;
+			}
+		};
+		alert(v_param);
+	} else {		
+		//연수
+		if("L95002" == "L95004"){
+			var v_I_COUR = "28";				//연수 코드
+			var v_D_OPN_YY = "";		//연수 년도
+			var v_O_SIM_NUM = "";	//연수 기수
+		}
+		//KBI Tube
+		if("L95002" == "L95006"){
+			var v_O_KBITUBE_SEQ = "28";		//KBI Tube 코드;
+		}
+		//도서
+		if("L95002" == "L95001"){
+			var v_I_BOOK = "28";				//도서 코드
+		}
+		//자격
+		if("L95002" == "L95002"){
+			var v_I_QLFN = "28";				//자격 코드
+		}
+		//지식
+		if("L95002" == "L95007"){
+			var v_O_KNOWLEDGE_SEQ = "28";	//지식 코드
+		}
+		$.ajax({
+			type        : "post", 
+			url         : "/platformWeb/Common.do?cmd=shareTimeline", 
+			data        :   {
+				GUBUN	: "L95002",			//연수: L95004, KBI Tube: L95006, 도서: L95001,자격: L95002
+				I_COUR 	: v_I_COUR,
+				D_OPN_YY: v_D_OPN_YY,
+				O_SIM_NUM : v_O_SIM_NUM,
+				O_KBITUBE_SEQ : v_O_KBITUBE_SEQ,
+				I_BOOK	: v_I_BOOK,
+				I_QLFN	: v_I_QLFN,
+				O_KNOWLEDGE_SEQ	: v_O_KNOWLEDGE_SEQ
+			},
+			dataType    : "json", 
+			cache       : false, 
+			success     : function(data) {
+				//SNS 공유 현황 등록
+				kbif_insertSnsSharedHist("M16005", "L95002", data);
+				
+				alert("타임라인에 추가되었습니다.");
+		    }, 
+		    error       : function(jqXHR, textStatus, errorThrown) {
+			    alert("에러가 발생하였습니다.\n잠시후에 재시도 하세요.");
+			}
+		});
+	}
+}
+
+</script>
+
+
+
+	
+	
+	
+		<div class="share_wrap">
+			<button type="button" class="btn_icon" onclick="fnCmdShareFaceBook('https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&amp;pageName=qualInfo&amp;p_iQlfn=28');return false;">
+				<i class="icon_facebook"></i>
+				<span class="ir">페이스북공유</span>
+			</button>
+			<button type="button" class="btn_icon" onclick="fnCmdShareLine('https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&amp;pageName=qualInfo&amp;p_iQlfn=28');return false;">
+				<i class="icon_line"></i>
+				<span class="ir">라인공유</span>
+			</button>
+			<button type="button" class="btn_icon" onclick="fnCmdShareTalk('https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&amp;pageName=qualInfo&amp;p_iQlfn=28');return false;">
+				<i class="icon_kakao"></i>
+				<span class="ir">카카오공유</span>
+			</button>
+			<button type="button" class="btn_icon" onclick="fnCmdShareCopyClip('https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&amp;pageName=qualInfo&amp;p_iQlfn=28');return false;">
+				<i class="icon_url"></i>
+				<span class="ir">url공유</span>
+			</button>
+			<button type="button" class="btn_icon" onclick="fnCmdShareTimeLine();return false;">
+				<i class="icon_share"></i>
+				<span class="ir">타임라인공유</span>
+			</button>
+		</div>
+	
+	
+	
+
+							
+						</div>
+					</div>
+					
+						
+						
+							<div class="qual_info_w">
+								<ul class="qi_lists_w">
+									<li class="bi_list">
+										<strong class="tit_sub03_cDarkgray4">회차선택</strong>
+										<div class="inp_selectbox_qual">
+											<span class="txt_selected ellipsis"></span>
+											<select title="선택" id="p_search_no" onchange="getView();">
+												
+													
+												
+												
+													
+													
+														
+													
+												
+													
+													
+														
+													
+												
+													
+													
+												
+													
+													
+												
+													
+													
+												
+													
+													
+												
+													
+													
+												
+													
+													
+												
+												
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_20_2027" >민간자격 자금세탁방지 업무능력 검정시험 8회
+														
+															(08.17 (화)~08.24 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_10_2027" >민간자격 자금세탁방지 업무능력 검정시험 7회
+														
+															(04.20 (화)~04.27 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_20_2026" >민간자격 자금세탁방지 업무능력 검정시험 6회
+														
+															(08.11 (화)~08.18 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_10_2026" selected>민간자격 자금세탁방지 업무능력 검정시험 5회
+														
+															(04.21 (화)~04.28 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_20_2025" >민간자격 자금세탁방지 업무능력 검정시험 4회
+														
+															(08.12 (화)~08.19 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_10_2025" >민간자격 자금세탁방지 업무능력 검정시험 3회
+														
+															(04.22 (화)~04.29 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_20_2024" >민간자격 자금세탁방지 업무능력 검정시험 2회
+														
+															(08.27 (화)~09.03 (화))
+														
+														
+													</option>
+												
+													
+													
+														
+														
+															
+														
+													
+													<option value="28_10_2024" >민간자격 자금세탁방지 업무능력 검정시험 1회
+														
+															(04.23 (화)~04.30 (화))
+														
+														
+													</option>
+												
+											</select>
+											<span class="txt_placeholder_cLightgray" >선택하세요</span>
+											<i class="icon_select" ></i>
+										</div>
+									</li>
+									<li class="bi_list" id="detaila_1">
+										<span class="tit_sub03_cDarkgray4">원서접수일시</span>
+										<span class="bi_list_b" id="detail01"></span>
+									</li>
+									<li class="bi_list" id="detaila_2">
+										<span class="tit_sub03_cDarkgray4">추가접수일시</span>
+										<span class="bi_list_b" id="detail06"></span>
+									</li>
+									<li class="bi_list" id="detaila_3">
+										<span class="tit_sub03_cDarkgray4">시험일</span>
+										<span class="bi_list_b" id="detail02"></span>
+									</li>
+									<li class="bi_list" id="detailb_3" style="display:none">
+										<span class="tit_sub03_cDarkgray4">실무교육일자</span>
+										<span class="bi_list_b" id="detail02_1"></span>
+									</li>
+									<li class="bi_list">
+										<span class="tit_sub03_cDarkgray4">합격자발표</span>
+										<span class="bi_list_b" id="detail03"></span>
+									</li>
+									<li class="bi_list">
+										<span class="tit_sub03_cDarkgray4" id="detail04_tit">시험장소</span>
+										<span class="bi_list_b" id="detail04"></span>
+										<span id="buttonTest" style="width:120px;"></span>
+									</li>
+									<li class="bi_list">
+										<span class="tit_sub03_cDarkgray4">검정료(응시료)</span>
+										<span id="detail05"></span>
+									</li>
+								</ul>
+								<div class="bd_btn_w" id="button01">
+								</div>
+							</div>
+						
+					
+
+					<div class="qd_keyword_w">
+						<ul class="bdk_lists_w">
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#자금세탁방지</span>
+									</button>
+								</li>
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#AML</span>
+									</button>
+								</li>
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#CFT</span>
+									</button>
+								</li>
+							
+						</ul>
+					</div>
+					<div class="qd_keyword_w">
+						<ul class="bdk_lists_w">
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#자금세탁방지</span>
+									</button>
+								</li>
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#AML</span>
+									</button>
+								</li>
+							
+								<li class="bdk_list">
+									<button type="button" class="btn_keyword" onclick="itgSearch($(this))">
+										<span class="txt_btn_name">#CFT</span>
+									</button>
+								</li>
+							
+						</ul>
+					</div>
+
+				</div>
+				
+				
+				
+					<div class="qd_inner">
+						<div class="mw_form">
+							<h4>자격소개</h4>
+							<div class="wrap_form_qual">
+								<span class="qual_info">금융시스템을 이용한 자금세탁행위와 공중협박자금조달행위를 적발 및 예방할 수 있는 전문적인 업무역량 평가</span>
+							</div>
+						</div>
+						<div class="mw_form">
+							
+<!doctype html>
+<html lang="ko">
+<head>
+<title>자격</title>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+<meta name="Generator" content="EditPlus®">
+<meta name="Author" content="">
+<meta name="Keywords" content="">
+<meta name="Description" content="">
+<script>
+	function fileDownload(fileName, tmpFileName, sub_path){
+		if (!sub_path) {
+			sub_path = '/kbidata/htdocs/qual';	
+		}
+		
+		location.href = "https://download.kbi.or.kr/download_utf8.php?simplePath="+sub_path+"/&fileName="+encodeURIComponent(fileName)+"&tempFileName="+encodeURIComponent(tmpFileName);	
+	}
+</script>
+
+</head>
+	<div class="mw_form">
+		<h4>자격취득절차</h4>	
+		<div class="wrap_form_qual">
+			
+			
+			<div class="support_step qual">
+				<ul>
+					<li>
+						<span>01</span>
+						<i class="icon_qu_test"></i>
+						<p>시험응시</p>
+					</li>											
+					<li>
+						<span>02</span>
+						<i class="icon_qu_get"></i>
+						<p>취득점수에 따른 <br/>등급부여</p>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+
+	<div class="mw_form half">
+		<div class="mw_half left">
+			<h4>응시정보</h4>	
+			<div class="wrap_form_qual">
+				<dl>
+					<dt>응시자격</dt>
+					<dd><strong>제한없음</strong></dd>
+				</dl>
+				<dl>
+					<dt>시험방법</dt>
+					<dd><strong>필기시험(객관식 5지 선다형)</strong></dd>
+				</dl>
+				<dl>
+					<dt>시험준비물</dt>
+					<dd><strong>수험표, 신분증, 필기도구</strong></dd>
+				</dl>
+				<dl>
+					<dt>수험참고도서</dt>
+					<dd><a href="/platformWeb/Book.do?cmd=openPage&pageName=bookList&ls_gubun=9&fieldGubun=216015&bookMore=QUAL" class="link_red">도서안내 바로가기 ></a></dd> 
+				</dl>
+			</div>
+		</div>
+
+		<div class="mw_half right">
+			<h4>자격관련 연수과정</h4>	
+			<div class="wrap_form_qual">
+				<dl>
+					<dt>집합연수</dt>
+					<dd id=course_i></dd>
+				</dl>
+				<dl>
+					<dt>통신연수</dt>
+					<dd id=course_d></dd>
+				</dl>
+				<dl>
+					<dt>사이버연수</dt>
+					<dd id=course_e></dd>
+				</dl>
+			</div>
+		</div>
+	</div>
+
+	<div class="mw_form">
+		<h4>시험과목</h4>	
+		<div class="wrap_form_qual st2">
+			<table class="table_info_grayLine">
+				<colgroup>
+					<col style="width:200px;" />
+					<col style="width:460px;" />
+					<col style="width:150px;" />
+					<col style="width:150px;" />
+					<col style="width:180px;" />
+				</colgroup>
+				<thead>
+					<tr>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">시험과목</span>
+						</th>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">세부교과목</span>
+						</th>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">문항 수</span>
+						</th>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">배점</span>
+						</th>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">시험시간</span>
+						</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td rowspan="2" class="bttm_line">
+							<span class="txt_cont01_cDarkgray2_fBo">자금세탁방지 제도</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">자금세탁방지 글로벌 기준</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">20문항</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">200점</span>
+						</td>
+						<td rowspan="6" class="bttm_line">
+							<span class="txt_cont01_cDarkgray1_fBo">120분</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">국내 자금세탁방지 제도</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">30문항</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">300점</span>
+						</td>
+					</tr>
+					<tr class="top_line">
+						<td rowspan="4" class="bttm_line">
+							<span class="txt_cont01_cDarkgray2_fBo">자금세탁방지 실무</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">자금세탁 위험과 방법</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">10문항</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">100점</span>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<span class="txt_cont01_cDarkgray1">위험평가(RA)</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">5문항</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">50점</span>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<span class="txt_cont01_cDarkgray1">고객확인의무(CDD)</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">15문항</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cDarkgray1">150점</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">고액현금거래보고(CTR) 및 의심거래보고(STR)/이상거래</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">20문항</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">200점</span>
+						</td>
+					</tr>
+					<tr class="bg_gray2 bott_gray">
+						<td colspan="2">
+							<span class="txt_cont02_cDarkgray1_fBo">합계</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cRed_fBo">100문항</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cRed_fBo">1,000점</span>
+						</td>
+						<td>
+							<span class="txt_cont01_cRed_fBo">120분</span>
+						</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+	</div>
+
+	
+	<div class="btm_info_qual">
+		<ul class="context_lists_main">
+			<li class="ct_list">
+				<span class="txt_icon_cDarkgray2">
+					<span class="icon">
+						<i class="icon_bullet"></i>
+					</span>
+					등급 인증
+				</span>
+				<ul class="context_lists_sub">
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">
+							1,000점 만점 중 600점 이상 득점 시 점수 구간에 따라 4개 등급 부여
+						</span> 
+					</li>
+				</ul>
+			</li>
+		</ul>
+		<div class="wrap_form_qual st2">
+			<table class="table_info_grayLine">
+				<colgroup>
+					<col style="width:40%;" />
+					<col style="width:60%;" />
+				</colgroup>
+				<thead>
+					<tr>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">등급명</span>
+						</th>
+						<th scope="col">
+							<span class="tit_sub03_cDarkgray1_fBo">부여기준</span>
+						</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">1+</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">900점 이상</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="bttm_line" style="border-left:0px;">
+							<span class="txt_cont01_cDarkgray1">1</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">800점 이상 &nbsp;&nbsp;&nbsp;900점 미만</span>
+						</td>
+					</tr>
+					<tr>
+						<td class="bttm_line" style="border-left:0px;">
+							<span class="txt_cont01_cDarkgray1">2</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">700점 이상 &nbsp;&nbsp;&nbsp;800점 미만</span>
+						</td>						
+					</tr>
+					<tr>
+						<td class="bttm_line" style="border-left:0px;">
+							<span class="txt_cont01_cDarkgray1">3</span>
+						</td>
+						<td class="bttm_line">
+							<span class="txt_cont01_cDarkgray1">600점 이상 &nbsp;&nbsp;&nbsp;700점 미만</span>
+						</td>						
+					</tr>
+				</tbody>
+			</table>
+		</div>
+		
+		<div class="tb_bttm_info"> 
+			
+		</div>
+	</div>
+	
+	<div class="btm_info_qual">
+		<ul class="context_lists_main">
+			<li class="ct_list">
+				<span class="txt_icon_cDarkgray2">
+					<span class="icon">
+						<i class="icon_bullet"></i>
+					</span>
+					인증 유효기간 : 3년
+				</span>
+				<ul class="context_lists_sub">
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">자금세탁방지 업무능력 검정시험 3등급 이상 취득자는 인증 유효기간 만료 후에는 자격시험 재응시를 통해 등급을 재부여 받을 수 있습니다.
+</span>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+	
+	<div class="btm_info_qual">
+		<ul class="context_lists_main">
+			<li class="ct_list">
+				<span class="txt_icon_cDarkgray2">
+					<span class="icon">
+						<i class="icon_bullet"></i>
+					</span>
+					기타 안내
+				</span>
+				<ul class="context_lists_sub">
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">장애인 응시자에 대한 편의지원 제공 안내
+							<a href="#none" class="link_red" onclick="popDisabledInfo()">자세히 보기 > </a>
+						</span>
+					</li>
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">증명서 서식/안내
+							<a href="#none" class="link_red" onclick="popCertificateInfo()">자세히 보기 > </a>
+						</span>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+	<div class="btm_info_qual">
+		<ul class="context_lists_main">
+			<li class="ct_list">
+				<span class="txt_icon_cDarkgray2">
+					<span class="icon">
+						<i class="icon_bullet"></i>
+					</span>
+					소비자 알림 사항
+				</span>
+				<ul class="context_lists_sub">
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">상기 자금세탁방지 업무능력 검정시험은 자격기본법 규정에 따라 등록한 민간자격으로, 국가로부터 인정받은 공인자격이 아닙니다.</span>
+					</li>
+					<li class="ct_list">
+						<span class="txt_dash_cDarkgray1">민간자격 등록 및 공인 제도에 대한 상세내용은 민간자격정보서비스(<a href="https://www.pqi.or.kr/indexMain.do" class="url_link" target="_blank">www.pqi.or.kr</a>)의 민간자격 소개란을 참고하여 주십시오.</span>
+					</li>
+				</ul>
+			</li>
+		</ul>
+	</div>
+</html>
+
+						</div>
+					</div>
+				
+				
+					<div class="sub_carousel_qualBkDetail">
+						<div class="sc_header">
+							<h3 class="tit_main_cDarkgray1">수험 참고도서</h3>
+						</div>
+
+						<div class="sc_slider_w">
+							<ul id="qualBkDetail_slider" class="scSlider_lists_w">
+								<li class="scSlider_list">
+									<ul  class="sc_lists_w">
+										
+										
+										<li class="sc_list">
+											<div class="thumbnail_book">
+												<a href="/platformWeb/Book.do?cmd=openPage&pageName=bookDetail&detailView=intro&ls_gubun=0&ls_gubun1=&i_book=222101&i_sale_pgrs=222001" class="link_thum">
+													<div class="thum_img book">
+														<div class="bk_img_w">
+															<div class="img_bk">
+																<img src="http://www.kbi.or.kr/kbidata/file/pic/book/b2221.jpg" alt="자금세탁방지 제도" onerror="this.src='/css/images/training/thumb_training.png'">
+															</div>
+														</div>
+													</div>
+													<div class="thum_cont">
+														<span class="txt_head">도서</span>
+														<strong class="tit_sub02_cDarkgray2 ellipsisC2">자금세탁방지 제도</strong>
+														<div class="price_w">
+															<del class="txt_price_cost flt">22,000원</del>
+															<span class="txt_price_cDarkgray3">
+																		<span class="fltB">19,800</span>원
+																	</span>
+															<span class="txt_sale_cRed flt">10%↓</span>
+														</div>
+														<span class="txt_categori">금융직무>법률/컴플라이언스>자금세탁방지</span>
+													</div>
+												</a>
+												<label class="inp_checkbox_like" id="BookWish_222101">
+													
+												</label>
+											</div>
+										</li>
+										
+										
+										
+								
+										<li class="sc_list">
+											<div class="thumbnail_book">
+												<a href="/platformWeb/Book.do?cmd=openPage&pageName=bookDetail&detailView=intro&ls_gubun=0&ls_gubun1=&i_book=222001&i_sale_pgrs=222001" class="link_thum">
+													<div class="thum_img book">
+														<div class="bk_img_w">
+															<div class="img_bk">
+																<img src="http://www.kbi.or.kr/kbidata/file/pic/book/b2220.jpg" alt="자금세탁방지 실무" onerror="this.src='/css/images/training/thumb_training.png'">
+															</div>
+														</div>
+													</div>
+													<div class="thum_cont">
+														<span class="txt_head">도서</span>
+														<strong class="tit_sub02_cDarkgray2 ellipsisC2">자금세탁방지 실무</strong>
+														<div class="price_w">
+															<del class="txt_price_cost flt">22,000원</del>
+															<span class="txt_price_cDarkgray3">
+																		<span class="fltB">19,800</span>원
+																	</span>
+															<span class="txt_sale_cRed flt">10%↓</span>
+														</div>
+														<span class="txt_categori">금융직무>법률/컴플라이언스>자금세탁방지</span>
+													</div>
+												</a>
+												<label class="inp_checkbox_like" id="BookWish_222001">
+													
+												</label>
+											</div>
+										</li>
+										
+										
+										
+									</ul>
+								</li>
+								
+								
+							</ul>
+							<div class="sc_slider_controls">
+								<button type="button" class="btn_icon_prev">
+									<span class="ir">이전</span>
+								</button>
+								<button type="button" class="btn_icon_next">
+									<span class="ir">다음</span>
+								</button>
+							</div>
+						</div>
+						
+					</div>
+				
+				
+				<h3 class="tit_cs_cDarkgray2_qual">누가 이 자격시험에 많이 응시했을까요?</h3>
+				
+				
+				
+				
+				
+				
+				
+				
+				<div class="train_stats_w">
+					<div class="ts_section_w">
+						<h4 class="tit_ts_cDarkgray2">직급별</h4>
+						<ul class="ts_lists_w">
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">사원&middot;대리</strong>
+								<span class="grap_stick">
+									<i class="gsBar_green" style="width:28.7%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">28.7%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">과장&middot;차장</strong>
+								<span class="grap_stick">
+									<i class="gsBar_green" style="width:30.3%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">30.3%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">팀장&middot;부장</strong>
+								<span class="grap_stick">
+									<i class="gsBar_green" style="width:12.6%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">12.6%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">기타</strong>
+								<span class="grap_stick">
+									<i class="gsBar_green" style="width:28.5%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">28.5%</span>
+							</li>
+						</ul>
+					</div>
+
+					<div class="ts_section_w">
+						<h4 class="tit_ts_cDarkgray2">연령별</h4>
+						<ul class="ts_lists_w">
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">20대 이하</strong>
+								<span class="grap_stick">
+									<i class="gsBar_brown" style="width:7.7%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">7.7%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">30대</strong>
+								<span class="grap_stick">
+									<i class="gsBar_brown" style="width:36.6%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">36.6%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">40대</strong>
+								<span class="grap_stick">
+									<i class="gsBar_brown" style="width:38.5%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">38.5%</span>
+							</li>
+							<li class="ts_list">
+								<strong class="tit_field_cDarkgary4">50대 이상</strong>
+								<span class="grap_stick">
+									<i class="gsBar_brown" style="width:17.3%;"></i>
+								</span>
+								<span class="txt_percent_cDarkgray4">17.3%</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<div class="bv_btn_w">
+				<a href="/platformWeb/Qual.do?cmd=openPage&pageName=qualMain" class="btn_gray_line">
+					<span class="txt_btn_name">목록</span>
+				</a>
+			</div>
+
+		</div>
+	</div>
+
+	
+	<div class="popup_big_Qualinfo">
+		<section class="pop_inner">
+			<header class="pop_header">
+				<h1 class="tit_main_cDarkgray2">자격정보</h1>
+			</header>
+			<div class="pop_content pc_scroll">
+				<div class="qual_management">
+					<div class="qm_name">
+						<i class="align_maker"></i>
+						<p>(사)한국금융연수원</p>
+					</div>
+					<div class="qm_info">
+						<dl>
+							<dt>대표자</dt>
+							<dd>이준수</dd>
+						</dl>
+						<dl>
+							<dt>연락처</dt>
+							<dd>02-3700-1500</dd>
+						</dl>
+						<dl>
+							<dt>이메일</dt>
+							<dd>certif@kbi.or.kr</dd>
+						</dl>
+						<dl>
+							<dt>홈페이지</dt>
+							<dd>www.kbi. or.kr</dd>
+						</dl>
+						<dl>
+							<dt>소재지</dt>
+							<dd>서울특별시 종로구 삼청로 118</dd>
+						</dl>
+					</div>
+				</div>
+
+				
+				
+				<div class="qw_list">
+					<h4>국가공인 민간자격</h4>
+					<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine qualList">
+						<caption class="ir">국가공인 목록</caption>
+						<colgroup>
+							<col style="width:25%;" />
+							<col style="width:25%;" />
+							<col style="width:17%;" />
+							<col style="width:33%;" />
+						</colgroup>
+						<thead>
+						<tr>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">자격명</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">공인번호</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">등록번호</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">검정료(응시료)</span>
+							</th>
+						</tr>
+						</thead>
+						<tbody>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">신용분석사</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">금융위원회 제2024 - 1호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0438</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">66,000원</span><br>
+								(1부 : <span class="cRed">28,000원</span>, 2부 : <span class="cRed">39,000원</span>)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">여신심사역</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">금융위원회 제2024 - 2호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0439</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">66,000원</span><br/>
+								(1부 : <span class="cRed">28,000원</span>, 2부 : <span class="cRed">39,000원</span>)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">국제금융역</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">기획재정부 제2025 - 1호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0440</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">66,000원</span><br/>
+								(1부 : <span class="cRed">33,000원</span>, 2부 : <span class="cRed">33,000원</span>)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">신용위험분석사(CRA)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">금융위원회 제2023 - 2호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0442</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">1차 : <span class="cRed">77,000원</span>, 2차 : <span class="cRed">88,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">자산관리사(FP)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">금융위원회 제2025 - 6호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0441</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">55,000원</span><br/>
+								(1부 : <span class="cRed">28,000원</span>, 2부 : <span class="cRed">28,000원</span>)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">외환전문역 I, II종</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">기획재정부 제2025 - 2호</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0436</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 각 <span class="cRed">55,000원</span></span>
+							</td>
+						</tr>
+						</tbody>
+					</table>
+				</div>
+
+				
+				<div class="qw_list">
+					<h4>등록 민간자격(공개시험형)</h4>
+					<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine qualList">
+						<caption class="ir">민간자격 목록</caption>
+						<colgroup>
+							<col style="width:30%;" />
+							<col style="width:30%;" />
+							<col style="width:40%;" />
+						</colgroup>
+						<thead>
+						<tr>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">자격명</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">등록번호</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">검정료(응시료)</span>
+							</th>
+						</tr>
+						</thead>
+						<tbody>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">은행텔러</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2008-0437</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">55,000원</span></span>
+							</td>
+
+
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">영업점 컴플라이언스 오피서(은행)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2010-0118</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">44,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">영업점 컴플라이언스 오피서(보험)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2013-0702</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">44,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">영업점 컴플라이언스 오피서(증권)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2013-0703</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">44,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">프라이빗뱅커(CPB)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2018-004091</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">1차 : <span class="cRed">11만원</span> / 2차 : <span class="cRed">38.1만원</span>(실무교육)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">KBI 금융DT 테스트</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2021-001872</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">44,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">자금세탁방지 업무능력 검정시험(TPAC)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2023-004792</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">66,000원</span></span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">KBI 금융 AI 리터러시(K-ALFA)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2025-005556</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">전과목 <span class="cRed">55,000원</span></span>
+							</td>
+						</tr>
+						</tbody>
+					</table>
+				</div>
+
+				
+				
+				<div class="qw_list">
+					<h4>총 비용(세부내역)</h4>
+					<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine qualList st2">
+						<caption class="ir">총 비용(세부내역) 목록</caption>
+						<colgroup>
+							<col style="width:20%;" />
+							<col style="width:20%;" />
+							<col style="width:60%;" />
+						</colgroup>
+						<tbody>
+						<tr>
+							<th colspan="2">
+								<span class="tit_sub03_cDarkgray1">응시료(공통)</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">고시된 자격별 응시료</span>
+							</td>
+						</tr>
+						<tr>
+							<th colspan="2">
+								<span class="tit_sub03_cDarkgray1">자격발급비(공통)</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">온라인 발급 : <span class="cRed">무료</span> / 방문 발급 : <span class="cRed">4,000원</span> /<br>우편 발급 : <span class="cRed">7,000원</span>(등기우편료 포함)</span>
+							</td>
+						</tr>
+						<tr>
+							<th rowspan="2" class="th_left">
+								<span class="tit_sub03_cDarkgray1">교육비</span>
+							</th>
+							<th>
+								<span class="tit_sub03_cDarkgray1">여신심사역</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">&#60;여신심사&#62; <span class="cRed">364만원 내외</span>, &#60;여신법률&#62; <span class="cRed">418만원 내외</span></span>
+							</td>
+						</tr>
+						<tr>
+							<th>
+								<span class="tit_sub03_cDarkgray1">프라이빗뱅커(CPB)</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2차 실무교육 <span class="cRed">38.1만원</span></span>
+							</td>
+						</tr>
+						</tbody>
+					</table>
+				</div>
+
+				
+				<div class="qw_list">
+					<h4>등록 민간자격(연수과정연계형)</h4>
+					<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine qualList">
+						<caption class="ir">민간자격(연수과정연계형) 목록</caption>
+						<colgroup>
+							<col style="width:30%;" />
+							<col style="width:30%;" />
+							<col style="width:40%;" />
+						</colgroup>
+						<thead>
+						<tr>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">자격명</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">등록번호</span>
+							</th>
+							<th scope="col">
+								<span class="tit_sub03_cDarkgray1">총비용(교육비) -
+									<span class="light">교육비외 추가비용없음</span>
+								</span>
+							</th>
+						</tr>
+						</thead>
+						<tbody>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">자금운용역</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2012-0728</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">203만원 내외</span>
+								<br>(집)주식운용전문가, (집)채권운용전문가</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">은퇴설계전문가 - Core</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2014-1977</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">12만원 내외</span>
+								<br>(통)은퇴설계전문가 - Core</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">은퇴설계전문가 - Master</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2014-1976</span>
+							</td>
+							<td>
+                                <span class="txt_cont01_cDarkgray1"><span class="cRed">85만원 내외</span>
+                                <br>(집)은퇴설계전문가 - Master</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">금융소비자보호 전문역</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2014-0040</span>
+							</td>
+							<td>
+                                <span class="txt_cont01_cDarkgray1"><span class="cRed">80만원 내외</span>
+                                <br>(집)금융소비자보호 전문, (집)금융소비자보호 실무자 <br/>과정, (통)금융소비자보호 기초</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">자금세탁방지 핵심요원(기초)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2017-000408</span>
+							</td>
+							<td>
+                                <span class="txt_cont01_cDarkgray1"><span class="cRed">10만원 내외</span>
+                                <br>(사)자금세탁방지 핵심요원(기초)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">자금세탁방지 핵심요원(전문)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2017-000409</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">40만원 내외</span>
+								<br>(집)자금세탁방지 핵심요원(전문)</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">금융 데이터 관리사<br/>※ 공동발급기관 : 한국신용정보원</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2022-001744</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">109만원 내외</span>
+								<br/>(집)금융 데이터 관리사 양성</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">금융윤리 이수자(기본)</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2022-005374</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">9만원 내외</span>
+								<br>(사)금융윤리</span>
+							</td>
+						</tr>
+						<tr>
+							<td>
+								<span class="txt_cont01_cDarkgray2_fBo">기업회생전문역</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1">2024-005845</span>
+							</td>
+							<td>
+								<span class="txt_cont01_cDarkgray1"><span class="cRed">135만원 내외</span>
+								<br/>(사)기업회생 실무법률, (집)기업회생 전문가 양성</span>
+							</td>
+						</tr>
+						</tbody>
+					</table>
+				</div>
+
+				
+				<div class="qw_list">
+					<h4>환불규정</h4>
+					<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine qualList st2">
+						<caption class="ir">환불규정 목록</caption>
+						<colgroup>
+							<col style="width:25%;" />
+							<col style="width:75%;" />
+						</colgroup>
+						<tbody>
+						<tr>
+							<th>
+								<span class="tit_sub03_cDarkgray1">응시료</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">접수기간 중 100%, 접수 종료 후 시험일 5일전 18시까지 50%환불 / 이후 환불 불가</span>
+							</td>
+						</tr>
+						<tr>
+							<th>
+								<span class="tit_sub03_cDarkgray1">자격발급비</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">합격자에 한하며 자격증 제작 및 발송 이전 취소 시 100% 환불, 이후 취소시 환불 불가</span>
+							</td>
+						</tr>
+						<tr>
+							<th>
+								<span class="tit_sub03_cDarkgray1">교육비</span>
+							</th>
+							<td>
+								<span class="txt_cont01_cDarkgray1">개강 전일까지 취소신청서를 접수하는 경우에 한하여 전액 환급</span>
+							</td>
+						</tr>
+						</tbody>
+					</table>
+				</div>
+
+				<div class="btm_info_qual">
+					<ul class="context_lists_main">
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								소비자 알림사항
+							</span>
+							<ul class="context_lists_sub">
+								<li class="ct_list">
+									<span class="txt_dott_cDarkgray1">상기 <b>은행텔러, 영업점 컴플라이언스 오피서(은행)(보험)(증권), 프라이빗뱅커, KBI 금융DT 테스트, 자금세탁방지 업무능력 검정시험(TPAC),<br/>KBI 금융 AI 리터러시(K-ALFA), 자금운용역, 은퇴설계전문가-Core, 은퇴설계전문가-Master, 금융소비자보호전문역, 자금세탁방지 핵심요원(기초), <br/>자금세탁방지 핵심요원(전문), 금융 데이터 관리사, 금융윤리 이수자(기본), 기업회생전문역</b> 자격은 자격기본법 규정에 따라 등록한 민간자격으로, 국가로부터 인정받은 공인자격이 아닙니다.</span>
+								</li>
+								<li class="ct_list">
+									<span class="txt_dott_cDarkgray1">민간자격 등록 및 공인 제도에 대한 상세내용은 민간자격정보서비스(<a href="https://www.pqi.or.kr/indexMain.do" class="url_link" target="_blank">www.pqi.or.kr</a>)의 민간자격 소개란을 참고하여 주십시오.</span>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<footer class="pop_bottom">
+				<button type="button" class="btn_gray_cancle">
+					<span class="txt_btn_name">닫기</span>
+				</button>
+
+			</footer>
+			<button type="button" class="btn_icon_close">
+				<span class="ir">닫기</span>
+			</button>
+		</section>
+	</div>
+
+	
+	<div class="popup_big_disabledinfo">
+		<section class="pop_inner">
+			<header class="pop_header">
+				<h1 class="tit_main_cDarkgray2">장애인 응시자에 대한 편의지원 제공 안내</h1>
+			</header>
+			<div class="pop_content pc_scroll">
+				<div class="disinfo_w">
+					<ul class="context_lists disinfo">
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								대상시험
+							</span>
+							<ul class="context_lists_sub">
+								<li class="ct_list">
+									<span class="txt_cDarkgray1">한국금융연수원이 주관·실시하는 공인·공개 자격검정시험</span>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								편의지원 제공 대상
+							</span>
+							<ul class="context_lists_sub">
+								<li class="ct_list">
+									<span class="txt_cDarkgray1">자격검정시험 응시원서 접수자 중, 아래의 사유로 원서접수 마감일까지 장애인 응시자 편의 지원 제공 신청서 및 해당 증빙서류를 제출하여 편의지원 제공이 필요하다고 인정된 자</span>
+								</li>
+								<li class="ct_list">
+									<span class="txt_dash_cDarkgray1">장애인복지법 시행령 제2조에 의한 장애인으로 유효하게 등록되거나, 국가유공자 등 예우 및 지원에 관한 법률 시행령 제14조 제3항에 의한 이등급기준에 해당되어 유효하게 등록된 자로서, 시각·지체·뇌병변·청각 장애 등 외부 신체장애로 인해 시험응시에 현실적으로 어려움이 있는 자
+									</span>
+								</li>
+								<li class="ct_list">
+									<span class="txt_dash_cDarkgray1">장애인으로 등록되지 않았으나, 기타 특수·중복장애, 일시적 장애 등으로 시험응시에 현저한 지장이 있는 자 및 임산부 등 편의지원 제공이 필요한 자
+									</span>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+							<table cellspacing="0" cellpadding="0" border="0" class="table_list_grayLine">
+								<caption class="ir">편의지원 제공 대상 목록</caption>
+								<colgroup>
+									<col style="width:150px;" />
+									<col style="width:350px;" />
+									<col style="" />
+								</colgroup>
+								<thead>
+								<tr>
+									<th scope="col" colspan="2">
+										<span class="tit_sub03_cDarkgray1_fBo">장애종류</span>
+									</th>
+									<th scope="col">
+										<span class="tit_sub03_cDarkgray1_fBo">편의지원 제공 내용</span>
+									</th>
+								</tr>
+								</thead>
+								<tbody>
+								<tr>
+									<td colspan="2">
+										<span class="txt_cont01_cDarkgray1">시각장애</span>
+									</td>
+									<td rowspan="4" class="tb_left">
+										<ul>
+											<li>
+												<span class="txt_dash_cDarkgray1">보조기구(독서확대기, 보청기 등) 사용 허용<br>보조기구는 감독자의 확인 후 시험에 지장이 없는 범위 내에서 사용 허용</span>
+											</li>
+											<li>
+												<span class="txt_dash_cDarkgray1">장애 종류와 정도에 따라 선택적으로 제공<br>
+													∙ 확대 문제지 제공<br>∙ 답안지 대필(이기) 지원<br>∙ 응시자 유의사항 등 안내자료 서면 제공<br>∙ 출입이 쉬운 고사실 배정<br>∙ 고사실 좌석 간격 조정<br>∙ 전담 감독자 지정 등
+												</span>
+											</li>
+										</ul>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<span class="txt_cont01_cDarkgray1">청각 장애</span>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<span class="txt_cont01_cDarkgray1">뇌병변 장애</span>
+									</td>
+								</tr>
+								<tr>
+									<td colspan="2">
+										<span class="txt_cont01_cDarkgray1">지체 장애(상지·하지·복합)</span>
+									</td>
+								</tr>
+								<tr>
+									<td rowspan="2">
+										<span class="txt_cont01_cDarkgray1">기타</span>
+									</td>
+									<td class="tb_left">
+										<span class="txt_cont01_cDarkgray1">과민성대장·방광 증후군, 신장, 심장, 장루,<br>요루 장애, 임산부 등</span>
+									</td>
+									<td class="tb_left">
+										<ul>
+											<li>
+												<span class="txt_dash_cDarkgray1">화장실 가까운 고사실 배정</span>
+											</li>
+											<li>
+												<span class="txt_dash_cDarkgray1">시험 중 화장실 사용 허용 (동성 감독자 동행)
+												</span>
+											</li>
+										</ul>
+									</td>
+								</tr>
+								<tr>
+									<td class="tb_left">
+										<span class="txt_cont01_cDarkgray1">일시적 장애</span>
+									</td>
+									<td class="tb_left">
+										<span class="txt_dash_cDarkgray1">장애 종류와 정도를 파악하여 필요한 편의 제공</span>
+									</td>
+								</tr>
+								</tbody>
+							</table>
+						</li>
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								신청방법
+							</span>
+							<ul class="context_lists_sub st2">
+								<li>
+									<span class="txt_cDarkgray1">「장애인 응시자 편의지원 제공 신청서」와 해당 증빙서류(편의지원 제공 여부 및 그 세부사항 결정에 필요한 서류)를 원서접수 마감일까지 원서접수 담당자에게 제출</span>
+								</li>
+								<li>
+									<span class="txt_cDarkgray1">신청서 서식</span>
+									<ul class="button_lists_w">
+										<li class="button_list">
+											<a href="javascript:fileDownload('apply.doc', '장애인 응시자 편의지원 제공 신청서.doc', '/kbidata/file/qual/2019/');" class="btn_txtIcon_download">
+												<span class="txt_btn_name">워드 신청서 다운로드</span>
+												<i class="icon_download"></i>
+											</a>
+										</li>
+										<li class="button_list">
+											<a href="javascript:fileDownload('apply.pdf', '장애인 응시자 편의지원 제공 신청서.pdf', '/kbidata/file/qual/2019/');" class="btn_txtIcon_download">
+												<span class="txt_btn_name">PDF 신청서 다운로드</span>
+												<i class="icon_download"></i>
+											</a>
+										</li>
+										<li class="button_list">
+											<a href="javascript:fileDownload('apply.hwp', '장애인 응시자 편의지원 제공 신청서.hwp', '/kbidata/file/qual/2019/');" class="btn_txtIcon_download">
+												<span class="txt_btn_name">한글 신청서 다운로드</span>
+												<i class="icon_download"></i>
+											</a>
+										</li>
+									</ul>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								증빙서류 예시(필요서류 선택 제출)
+							</span>
+							<ul class="context_lists_sub">
+								<li>
+									<span class="txt_dash_cDarkgray1">장애인등록증(명서) 또는 장애인복지카드 사본 1부</span>
+								</li>
+								<li>
+									<span class="txt_dash_cDarkgray1">(상이등급에 해당하는 국가유공자의 경우) 국가보훈처장이 발행한 국가유공자증 사본 1부
+									</span>
+								</li>
+								<li>
+									<span class="txt_dash_cDarkgray1">(장해급여지급 대상자로 결정된 경우) 관계기관이 발행한 장해보험 급여확인원 원본 1부
+									</span>
+								</li>
+								<li>
+									<span class="txt_dash_cDarkgray1">(의료법 제3조제2항제3호에서 정한) 의료기관에서 발행한 진단(소견)서 원본 1부)
+									</span>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+								<span class="txt_icon_cDarkgray2">
+									<span class="icon">
+										<i class="icon_bullet"></i>
+									</span>
+									편의지원 제공 안내
+								</span>
+							<ul class="context_lists_sub">
+								<li>
+									<span class="txt_cDarkgray1">신청자에 대한 편의지원 제공 여부 및 그 세부사항은 신청서와 증빙서류 검토 후 개별 안내</span>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+								<span class="txt_icon_cDarkgray2">
+									<span class="icon">
+										<i class="icon_bullet"></i>
+									</span>
+									문의처
+								</span>
+							<ul class="context_lists_sub">
+								<li>
+									<span class="txt_cDarkgray1">한국금융연수원 고객센터(전화 02-3700-1500)</span>
+								</li>
+							</ul>
+						</li>
+						<li class="ct_list">
+							<span class="txt_icon_cDarkgray2">
+								<span class="icon">
+									<i class="icon_bullet"></i>
+								</span>
+								[참고] 의사진단(소견)서 발급 시 유의사항
+							</span>
+							<ul class="context_lists_sub st2">
+								<li>
+									<span class="txt_cDarkgray1">1. 발급기관: 의료법 제3조 제2항 제3호에서 정한 의료기관<br>건강보험심사평가원 홈페이지(<a href="http://www.hira.or.kr" target="_blank">www.hira.or.kr</a>)의 “병원찾기” 서비스에서 조회 후 해당되는 병원에서 발급<br>전문의 면허번호와 서명(날인)이 기재되어 있어야 함<br>* 단, 임산부의 경우 의료법 제3조에 의한 의원급 의료기관 및 병원급 의료기관에서 발급 가능</span>
+								</li>
+								<li>
+									<span class="txt_cDarkgray1">2. 발급일자 : 제출일 기준 2년 이내 발급된 원본</span>
+								</li>
+								<li>
+									<span class="txt_cDarkgray1">3. 의사진단서(소견서) 발급 시 반드시 포함되어야 할 내용<br>① 장애 종류 및 정도(등급)에 대한 구체적 진술<br>② 장애로 인한 시험 응시 시 불편사항<br>③ 제공받고자 하는 편의지원 내용에 대한 필요성(구체적으로 기술)</span>
+								</li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<footer class="pop_bottom">
+				<button type="button" class="btn_gray_cancle">
+					<span class="txt_btn_name">닫기</span>
+				</button>
+			</footer>
+			<button type="button" class="btn_icon_close">
+				<span class="ir">닫기</span>
+			</button>
+		</section>
+	</div>
+	
+
+	
+	<div class="popup_big_certifiInfo">
+		<section class="pop_inner">
+			<header class="pop_header">
+				<h1 class="tit_main_cDarkgray2">증명서 서식 / 안내</h1>
+			</header>
+			<div class="pop_content pc_scroll">
+				<div class="certi_wrap">
+					<ul class="certi_box">
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert01.png" alt="카드식 자격증">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">카드식 자격증</span>
+									<ul class="context_lists">
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">우편발송, 방문수령 가능</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">온라인 발급 불가</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">오프라인 발급수수료 4,000원<br>(우편발송의 경우 우편료 3,000원 추가)</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert02.png" alt="증서식 자격증">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">증서식 자격증</span>
+									<ul class="context_lists">
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">우편발송, 방문수령 가능</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">온라인 발급 가능(무료)</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">오프라인 발급수수료 4,000원<br>(우편발송의 경우 우편료 3,000원 추가)</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert03.png"  alt="NH보험모집자격 썸네일 이미지">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">NH보험모집자격</span>
+									<ul class="context_lists">
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">우편발송, 방문수령 가능</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">온라인 발급 불가</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">오프라인 발급수수료 4,000원<br>(우편발송의 경우 우편료 3,000원 추가)</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</li>
+					</ul>
+					<ul class="certi_box">
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert04.png"  alt="영문자격증명서(기관제출용) 썸네일 이미지">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">영문자격증명서(기관제출용)</span>
+									<ul class="context_lists">
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">2010.3.31 부터 가능</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">온라인 발급 가능 (무료)</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">오프라인 발급 불가</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert05.png"  alt="CRA(신용위험분석사 합격증) 썸네일 이미지">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">CRA(신용위험분석사 합격증)</span>
+									<ul class="context_lists">
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">2010.3.31 부터 가능</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">온라인 발급 가능 (무료)</span>
+										</li>
+										<li class="ct_list">
+											<span class="txt_dash_cDarkgray1">오프라인 발급 불가</span>
+										</li>
+									</ul>
+								</div>
+							</div>
+						</li>
+						<li>
+							<div class="thumbnail_certificate">
+								<div class="thum_img cert">
+									<img src="/css/images/qual/cert06.png"  alt="SME-FA(중소기업금융상담사 합격증) 썸네일 이미지">
+								</div>
+								<div class="thum_cont cert">
+									<span class="txt_head">SME-FA(중소기업금융상담사 합격증)</span>
+								</div>
+							</div>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<footer class="pop_bottom">
+				<button type="button" class="btn_gray_cancle">
+					<span class="txt_btn_name">닫기</span>
+				</button>
+
+			</footer>
+			<button type="button" class="btn_icon_close">
+				<span class="ir">닫기</span>
+			</button>
+		</section>
+	</div>
+	
+	<i class="modal"></i>
+	<div class="footer">
+		<span style="display:block; width:100%; color:#fff; text-align:center;">푸터영역</span>
+	</div>
+</div>
+</body>
+</html>

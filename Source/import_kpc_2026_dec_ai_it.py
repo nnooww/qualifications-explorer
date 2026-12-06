@@ -38,6 +38,7 @@ SPECS = {
         "acquisition_note": "PQI reports 956 acquisitions in 2025 grade 2; cumulative distinct holders unknown.",
     },
 }
+HELD_REGISTRATIONS = {"P:2025-006210", "P:2025-007004"}  # AIBT and GTQ-AI unverified.
 OFFICIAL_DATE_CELLS = ("11.18 ~ 11.25", "12.19", "27.1.8")
 
 
@@ -101,6 +102,8 @@ def build_events() -> tuple[list[dict], dict]:
     evidence = pqi_identity()
     events = []
     for number, (qid, spec) in enumerate(SPECS.items(), 1):
+        if qid in HELD_REGISTRATIONS:
+            continue
         raw = source[qid]
         event = empty_event(f"{SOURCE_ID}:{qid}:{spec['round']}", SOURCE_ID,
                             number, spec["name"], {
@@ -134,7 +137,7 @@ def verify_catalog(connection: sqlite3.Connection, events: list[dict]) -> None:
             "FROM qualification WHERE id=?", (qid,)).fetchone()
         if row != (spec["name"], "private", "한국생산성본부", "등록완료", qid[2:]):
             raise ValueError(f"Existing KPC qualification identity changed: {qid}: {row}")
-        if connection.execute(
+        if qid not in HELD_REGISTRATIONS and connection.execute(
             "SELECT COUNT(*) FROM exam_event WHERE qualification_id=? "
             "AND exam_start>='2027-01-01'", (qid,)).fetchone()[0] == 0:
             raise ValueError(f"Expected already cataloged 2027 KPC exam missing: {qid}")
@@ -148,6 +151,10 @@ def verify_catalog(connection: sqlite3.Connection, events: list[dict]) -> None:
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if any(event["qualification_id"] in HELD_REGISTRATIONS for event in events):
+        raise ValueError("KPC AI import held until distinct-acquirer threshold is verified")
+    if not events:
+        raise ValueError("No KPC AI exam is eligible for import")
     verify_catalog(connection, events)
     connection.execute("PRAGMA foreign_keys=ON")
     with connection:
@@ -182,6 +189,8 @@ def main() -> None:
                               "sha256": SCHEDULE_SHA256},
         "source_recheck_note": "Official schedule search snapshot still showed both rows on 2026-12-06; direct KPC HTTP request was blocked, so the 2026-12-03 raw snapshot is SHA-verified.",
         "existing_qualification_only": True,
+        "held_qualifications": sorted(HELD_REGISTRATIONS),
+        "threshold_note": "AIBT and GTQ-AI remain in the catalog; their exam dates are held until >1,000 distinct cumulative acquirers are verified.",
         "pqi_identity_and_acquisition_status": evidence,
         "events": [{key: event[key] for key in
                     ("id", "qualification_id", "round_label", "registration_start",

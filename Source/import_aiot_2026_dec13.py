@@ -35,11 +35,6 @@ PQI = {
         "path": ROOT / "raw/pqi_aiot_2026_iot.html",
         "sha256": "38a5ac94613d1514409d166c05245e5beb4277781f4ecc603e5b2cab60363d1a",
     },
-    "P:2009-0203": {
-        "name": "RFID기술자격검정", "pqi_id": "1125", "reported_total": 2401,
-        "path": ROOT / "raw/pqi_aiot_2026_rfid.html",
-        "sha256": "94207f32ac0ace731320249b983027aa15f333da893baa23cfba0e3d5d1aca78",
-    },
 }
 EXPECTED_ROWS = (
     ("IoT지식능력검정", "21회", "4.6(월) ~ 5.15(금)", "6.14(일) 10:00", "6.26(금)", "서울, 대전, 부산"),
@@ -50,8 +45,6 @@ EXPECTED_ROWS = (
 )
 EVENT_SPECS = (
     (2, "P:2015-002492", "등급없음", "22회", "iot-22"),
-    (4, "P:2009-0203", "RFID-GL", "40회", "rfid-gl-40"),
-    (5, "P:2009-0203", "RFID-SL", "23회", "rfid-sl-23"),
 )
 
 
@@ -96,6 +89,7 @@ def reported_acquisitions() -> dict[str, dict]:
             raise ValueError(f"PQI annual acquisition table absent or ambiguous: {qid}")
         by_year: dict[str, int] = {}
         by_grade: dict[str, int] = {}
+        best: tuple[str, str, int] | None = None
         for row in tables[0].find_all("tr")[1:]:
             cells = [cell.get_text(" ", strip=True) for cell in row.find_all(["th", "td"], recursive=False)]
             if len(cells) != 7 or len(cells[0]) != 4 or not cells[0].isdigit():
@@ -103,10 +97,15 @@ def reported_acquisitions() -> dict[str, dict]:
             count = int(cells[5].replace(",", ""))
             by_year[cells[0]] = by_year.get(cells[0], 0) + count
             by_grade[cells[1]] = by_grade.get(cells[1], 0) + count
+            if best is None or count > best[2]:
+                best = (cells[0], cells[1], count)
         total = sum(by_year.values())
-        if total != evidence["reported_total"] or total <= 1000:
-            raise ValueError(f"PQI cumulative threshold not verified: {qid}: {total}")
-        result[qid] = {"reported_year_totals": by_year, "reported_grade_totals": by_grade, "reported_sum": total}
+        if total != evidence["reported_total"] or best is None or best[2] <= 1000:
+            raise ValueError(f"PQI single grade-year threshold not verified: {qid}: {best}")
+        result[qid] = {"reported_year_totals": by_year, "reported_grade_totals": by_grade,
+                       "reported_sum": total,
+                       "single_grade_year_over_1000": {"year": best[0], "grade": best[1],
+                                                       "acquirers": best[2]}}
     return result
 
 
@@ -119,13 +118,13 @@ def build_events() -> list[dict]:
         name = PQI[qid]["name"]
         event = empty_event(
             f"{SOURCE['id']}:{code}", SOURCE["id"], row_number, name,
-            {"official_exam_row": row, "grade": grade, "qualification_anchor": rows[1 if qid.startswith("P:2015") else 3]},
+            {"official_exam_row": row, "grade": grade, "qualification_anchor": rows[1]},
         )
         event.update(
             source_record_id=f"AIOT-2026-{code}",
             source_record_url=SOURCE["url"],
             qualification_id=qid,
-            qualification_type="공인민간자격" if qid == "P:2009-0203" else "등록민간자격",
+            qualification_type="등록민간자격",
             exam_title=f"2026년 {name} {grade + ' ' if grade != '등급없음' else ''}{round_name} 시험",
             exam_kind="정기검정",
             round_label=f"{round_name}, {grade}" if grade != "등급없음" else round_name,
@@ -156,7 +155,7 @@ def verify_catalog(connection: sqlite3.Connection, events: list[dict]) -> None:
         ).fetchone()
         expected = (
             event["qualification_id"], event["qualification_name"], BODY,
-            "공인" if event["qualification_id"] == "P:2009-0203" else "등록",
+            "등록",
         )
         if identity != expected:
             raise ValueError(f"PQI catalog identity changed: {identity}, expected {expected}")
@@ -170,6 +169,8 @@ def verify_catalog(connection: sqlite3.Connection, events: list[dict]) -> None:
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> dict:
+    if len(events) != 1 or {event["qualification_id"] for event in events} != {"P:2015-002492"}:
+        raise ValueError("Only threshold-verified IoT qualification may be imported")
     verify_catalog(connection, events)
     before = connection.execute("SELECT COUNT(*) FROM exam_event").fetchone()[0]
     old = connection.execute("SELECT COUNT(*) FROM exam_event WHERE source_id=?", (SOURCE["id"],)).fetchone()[0]
@@ -231,7 +232,7 @@ def main() -> None:
                 "raw_path": str(data["path"].relative_to(ROOT)).replace("\\", "/"),
                 "sha256": data["sha256"],
                 **acquisitions[qid],
-                "threshold_note": "PQI에 게시된 연도별 취득자 수의 합계로 누적 1,000명 초과 확인",
+                "threshold_note": "단일 등급 및 연도 취득자 수 1,000명 초과로 확인",
             }
             for qid, data in PQI.items()
         ],

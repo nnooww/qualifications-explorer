@@ -3,7 +3,14 @@
   "pqi_registration": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=3618",
   "schedule_sha256": "7db86c84f34db8b906f06115af7da2888fedfb742b0d01cb1501561b17068012",
   "pqi_sha256": "6234cb26519312f8d2c407773c6da04330b65721704d257a541d15cc5323310a",
-  "cumulative_acquired_2012_2025": 1277,
+  "acquisition_evidence": {
+    "reported_sum_of_annual_rows": 1277,
+    "largest_single_year": {
+      "year": 2015,
+      "acquirers": 184
+    },
+    "cumulative_distinct_over_1000_verified": false
+  },
   "qualification_id": "P:2011-0713",
   "events": [
     {
@@ -21,5 +28,5 @@
       "result_date": "2027-01-15"
     }
   ],
-  "imported": true
+  "imported": false
 }

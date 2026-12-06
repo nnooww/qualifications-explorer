@@ -21,7 +21,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlsplit
 
 from live_schedule import LIVE_SCHEDULES, LookupResult, SOURCE_URL as LIVE_SOURCE_URL, years_to_check
-from search_index import former_names, name_matches, search_matches, visible_qualification_sql
+from search_index import displayed_grade, former_names, name_matches, search_matches, visible_qualification_sql
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -627,6 +627,7 @@ def enrich_qualification_items(connection: sqlite3.Connection, items: list[dict]
         "AND name='qualification_overview_evidence'"
     ).fetchone() is not None
     for item in items:
+        item["grade"] = displayed_grade(item["id"], item.get("grade"))
         item["pqi_registration_url"] = pqi_registration_url(item)
         institution_evidence = VERIFIED_INSTITUTIONS.get(item["id"])
         if institution_evidence and institution_evidence["name"] == item["name"]:

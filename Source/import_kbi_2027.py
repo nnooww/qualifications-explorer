@@ -46,6 +46,7 @@ QUALIFICATIONS = {
     "28": ("P:2023-004792", "자금세탁방지업무능력검정시험", "2023-004792"),
     "30": ("P:2025-005556", "KBI 금융 AI 리터러시", "2025-005556"),
 }
+HELD_REGISTRATIONS = {"P:2023-004792"}  # TPAC: distinct cumulative acquirers >1,000 unverified.
 
 OFFICIAL_NAMES = {
     "01": "신용분석사", "02": "여신심사역", "03": "국제금융역",
@@ -137,6 +138,8 @@ def make_events(rows: list[dict]) -> list[dict]:
     for row in rows:
         code = row["I_QLFN"]
         qid = QUALIFICATIONS[code][0]
+        if qid in HELD_REGISTRATIONS:
+            continue
         title_name = row["N_QLFN"]
         exam = iso_date(row["D_OF_APPR"])
         result = iso_date(row["D_SUCC_ANNO"])
@@ -186,12 +189,14 @@ def make_events(rows: list[dict]) -> list[dict]:
             result_date=result,
         )
         events.append(event)
-    if len({event["id"] for event in events}) != 33:
+    if len(events) != 31 or len({event["id"] for event in events}) != 31:
         raise ValueError("KBI event IDs are not unique")
     return events
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if any(event["qualification_id"] in HELD_REGISTRATIONS for event in events):
+        raise ValueError("TPAC import held until distinct-acquirer threshold is verified")
     # Prevent adding the same KBI/PQI exam via a different source importer.
     for event in events:
         existing = connection.execute(

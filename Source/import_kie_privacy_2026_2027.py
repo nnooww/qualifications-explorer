@@ -41,7 +41,7 @@ def _verified_soup(path: Path, expected_sha: str) -> BeautifulSoup:
     return BeautifulSoup(raw, "html.parser")
 
 
-def acquisition_total() -> int:
+def acquisition_evidence() -> dict:
     soup = _verified_soup(ACQUISITIONS, PQI_SHA256)
     visible = soup.get_text(" ", strip=True)
     if "2011-0713" not in visible or NAME not in visible or "(사)한국정보평가협회" not in visible:
@@ -59,8 +59,13 @@ def acquisition_total() -> int:
         raise ValueError(f"Unexpected PQI acquisition years: {by_year}")
     total = sum(by_year.values())
     if total != 1277:
-        raise ValueError(f"Reviewed PQI acquisition sum changed: {total}")
-    return total
+        raise ValueError(f"Reviewed PQI annual rows changed: {total}")
+    best_year, best_count = max(by_year.items(), key=lambda item: item[1])
+    return {
+        "reported_sum_of_annual_rows": total,
+        "largest_single_year": {"year": best_year, "acquirers": best_count},
+        "cumulative_distinct_over_1000_verified": best_count > 1000,
+    }
 
 
 def official_rows() -> list[dict]:
@@ -125,6 +130,8 @@ def build_events(rows: list[dict]) -> list[dict]:
 
 
 def import_events(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if not acquisition_evidence()["cumulative_distinct_over_1000_verified"]:
+        raise ValueError("Official cumulative distinct acquirers >1,000 not verified; import held")
     connection.execute("PRAGMA foreign_keys=ON")
     with connection:
         upsert_source(connection, {
@@ -144,7 +151,7 @@ def main() -> None:
     parser.add_argument("--audit-output", type=Path, default=AUDIT)
     parser.add_argument("--import", dest="do_import", action="store_true")
     args = parser.parse_args()
-    total = acquisition_total()
+    evidence = acquisition_evidence()
     rows = official_rows()
     with sqlite3.connect(args.database, timeout=30) as connection:
         catalog_identity(connection)
@@ -154,10 +161,11 @@ def main() -> None:
     args.audit_output.write_text(json.dumps({
         "official_schedule": SOURCE_URL, "pqi_registration": PQI_URL,
         "schedule_sha256": SCHEDULE_SHA256, "pqi_sha256": PQI_SHA256,
-        "cumulative_acquired_2012_2025": total, "qualification_id": QID,
+        "acquisition_evidence": evidence, "qualification_id": QID,
         "events": rows, "imported": args.do_import,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"imported": args.do_import, "events": len(events), "acquired": total}))
+    print(json.dumps({"imported": args.do_import, "events": len(events),
+                      "acquisition_evidence": evidence}))
 
 
 if __name__ == "__main__":

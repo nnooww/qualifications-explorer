@@ -1,4 +1,4 @@
-"""Import six published 2027 practical dates for two high-acquisition KMAA registrations."""
+"""Import six published 2027 practical dates for 방송분장사."""
 
 from __future__ import annotations
 
@@ -21,11 +21,9 @@ SOURCE_ID = "kmaa-2027-broadcast-stage-plan"
 KST = timezone(timedelta(hours=9))
 HASHES = {
     "raw/kmaa_2027_calendar_20261203.html": "72b693ab4f6819c7423ef7f42a2df28c621f22f4ed02326c686881d85410f3d6",
-    "raw/pqi_kmaa_stage_2_20261203.html": "70ea6fbd8a2907cc0d4869f10f4af686368cbc10774ad44560dbafb739353d20",
     "raw/pqi_kmaa_broadcast_20261203.html": "3b308193183236b2f4a5699a14db1b96afb8c77a396363295b8f9acdbf341d0a",
 }
 REGISTRATIONS = {
-    "P:2010-0402": ("무대분장사", "2급", "raw/pqi_kmaa_stage_2_20261203.html", "2010-0402"),
     "P:2014-2045": ("방송분장사", "3급,2급,1급", "raw/pqi_kmaa_broadcast_20261203.html", "2014-2045"),
 }
 EXPECTED_EXAMS = ("2027-01-09", "2027-03-13", "2027-05-08", "2027-07-03", "2027-08-21", "2027-10-30")
@@ -93,12 +91,9 @@ def verify_qualifications(connection: sqlite3.Connection) -> dict[str, int]:
                 cells = [x.get_text(" ", strip=True) for x in tr.find_all(["th", "td"])]
                 if len(cells) >= 6 and cells[0].isdigit():
                     rows.append((int(cells[0]), cells[1], int(cells[5].replace(",", ""))))
-        if qid == "P:2010-0402":
-            count = sum(value for year, level, value in rows if year in (2017, 2018, 2019) and level == "2급")
-        else:
-            count = sum(value for year, level, value in rows if year in (2018, 2019) and level == "3급")
+        count = max((value for _, level, value in rows if level == "3급"), default=0)
         if count <= 1000:
-            raise ValueError(f"Cumulative lower bound below user threshold: {qid} {count}")
+            raise ValueError(f"Single grade-year does not prove user threshold: {qid} {count}")
         lower[qid] = count
     return lower
 
@@ -124,6 +119,8 @@ def build_events(rows: list[dict]) -> list[dict]:
 
 
 def apply(connection: sqlite3.Connection, events: list[dict]) -> None:
+    if len(events) != 6 or {event["qualification_id"] for event in events} != {"P:2014-2045"}:
+        raise ValueError("Only threshold-verified 방송분장사 rounds may be imported")
     connection.execute("PRAGMA foreign_keys=ON")
     with connection:
         upsert_source(connection, {

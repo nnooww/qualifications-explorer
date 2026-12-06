@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-06T00:29:36+09:00",
+  "checked_at_kst": "2026-12-06T18:28:39+09:00",
   "official_schedule": {
     "url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026",
     "raw": "raw/kpc_exam_schedule_2026_live_20261203.html",
@@ -7,6 +7,11 @@
   },
   "source_recheck_note": "Official schedule search snapshot still showed both rows on 2026-12-06; direct KPC HTTP request was blocked, so the 2026-12-03 raw snapshot is SHA-verified.",
   "existing_qualification_only": true,
+  "held_qualifications": [
+    "P:2025-006210",
+    "P:2025-007004"
+  ],
+  "threshold_note": "AIBT and GTQ-AI remain in the catalog; their exam dates are held until >1,000 distinct cumulative acquirers are verified.",
   "pqi_identity_and_acquisition_status": {
     "P:2025-007004": {
       "registration_number": "2025-007004",
@@ -27,27 +32,6 @@
       "cumulative_evidence_note": "PQI reports 956 acquisitions in 2025 grade 2; cumulative distinct holders unknown."
     }
   },
-  "events": [
-    {
-      "id": "kpc-private-2026-dec-ai-it:P:2025-007004:제3회",
-      "qualification_id": "P:2025-007004",
-      "round_label": "제3회",
-      "registration_start": "2026-11-18",
-      "registration_end": "2026-11-25",
-      "exam_start": "2026-12-19",
-      "result_date": "2027-01-08",
-      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
-    },
-    {
-      "id": "kpc-private-2026-dec-ai-it:P:2025-006210:제4회",
-      "qualification_id": "P:2025-006210",
-      "round_label": "제4회",
-      "registration_start": "2026-11-18",
-      "registration_end": "2026-11-25",
-      "exam_start": "2026-12-19",
-      "result_date": "2027-01-08",
-      "source_record_url": "https://license.kpc.or.kr/nasec/rceptexmncnfirm/selectExprschdul.do?year=2026"
-    }
-  ],
-  "import_applied": true
+  "events": [],
+  "import_applied": false
 }

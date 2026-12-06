@@ -1,0 +1,82 @@
+{
+  "captured_at_kst": "2026-12-06T18:20:14.281180+09:00",
+  "api_url": "https://www.kcoach.or.kr/ajaxf/FrCoachSvc/frCoachList.do",
+  "official_public_list_url": "https://www.kcoach.or.kr/cms/FrCon/index.do?MENU_ID=180&CONTENTS_NO=1",
+  "official_registration_page_url": "https://www.kcoach.or.kr/cms/FrCon/index.do?MENU_ID=280&CONTENTS_NO=1",
+  "pqi_registration_number": "2010-0137",
+  "selected_aggregate": {
+    "request_public_parameters": {
+      "PAGE_GBN": "VALID",
+      "SEARCH_FLD": "LICENSE_NO",
+      "SEARCH": "KPC",
+      "pageNo": "1"
+    },
+    "http_status": 200,
+    "response_sha256_not_archived_due_to_personal_data": "844f3ae770d964a47476343be50a5e3400c5dc9a76778e9c8554c9097a98d7cd",
+    "data_field_names": [
+      "currentPageNo",
+      "jsFunction",
+      "list",
+      "recordCountPerPage",
+      "totalRecordCount"
+    ],
+    "row_field_names_only": [
+      "COACH_DT",
+      "COACH_STATUS",
+      "COACH_STATUS_NM",
+      "END_DT",
+      "EXAM_GBN",
+      "EXAM_GBN_NM",
+      "LICENSE_DT",
+      "LICENSE_NO",
+      "REGULAR_DT",
+      "REG_DATE",
+      "RNUM",
+      "RNUM_DESC",
+      "START_DT",
+      "USER_ID",
+      "USER_NM"
+    ],
+    "total_record_count": 2191,
+    "first_page_row_count": 10,
+    "first_page_all_license_prefix_matches": true,
+    "first_page_all_valid_status": true,
+    "first_page_user_ids_distinct": true
+  },
+  "negative_control_aggregate": {
+    "request_public_parameters": {
+      "PAGE_GBN": "VALID",
+      "SEARCH_FLD": "LICENSE_NO",
+      "SEARCH": "ZZZZZZ",
+      "pageNo": "1"
+    },
+    "http_status": 200,
+    "response_sha256_not_archived_due_to_personal_data": "ea91f28c3d85c7a8456c9088477ce826138586d70f7cb7b9e54c6b78f49a3703",
+    "data_field_names": [
+      "currentPageNo",
+      "jsFunction",
+      "list",
+      "recordCountPerPage",
+      "totalRecordCount"
+    ],
+    "row_field_names_only": [],
+    "total_record_count": 0,
+    "first_page_row_count": 0,
+    "first_page_all_license_prefix_matches": true,
+    "first_page_all_valid_status": true,
+    "first_page_user_ids_distinct": true
+  },
+  "distinct_person_lower_bound_check": {
+    "pages_checked": 110,
+    "rows_checked": 1100,
+    "distinct_user_ids": 1100,
+    "distinct_license_numbers": 1100,
+    "all_rows_valid": true,
+    "all_rows_kpc_license_prefix": true,
+    "all_page_totals_above_1000": true,
+    "personal_values_stored": false
+  },
+  "official_list_semantics": "The issuer says it displays only the highest certification for each coach who consented to public listing; VALID means membership and certification are both current.",
+  "interpretation": "The first 110 pages contain at least 1,100 distinct valid KPC coaches (distinct USER_ID and LICENSE_NO), independently proving a >1,000 lower bound without relying only on the reported total of 2,191.",
+  "privacy": "No personal row, name, member ID or full license number is stored."
+}

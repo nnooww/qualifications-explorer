@@ -1,4 +1,4 @@
-"""Verify conservative two-year acquisition lower bounds from KKF statistics."""
+"""Keep KKF annual statistics without treating two-year sums as unique holders."""
 
 from __future__ import annotations
 
@@ -96,20 +96,21 @@ def build_report(connection: sqlite3.Connection) -> dict:
         counts = read_counts(qid, record)
         if annual != (counts[2025],):
             raise ValueError(f"KKF/PQI 2025 acquisition mismatch: {qid} {annual}")
-        lower_bound = counts[2025] + counts[2024]
-        if lower_bound <= 1000:
-            raise ValueError(f"KKF lower bound not above 1000: {qid}")
         rows.append({"qualification_id": qid, "name": record["name"],
                      "source_url": record["url"], "raw_path": f"raw/{record['file']}",
                      "sha256": record["sha256"], "annual_counts": counts,
-                     "lower_bound_count": lower_bound, "caveat": record["caveat"]})
+                     "largest_reported_annual_count": max(counts.values()),
+                     "lower_bound_count": 0, "caveat": record["caveat"]})
     return {"checked_at_kst": datetime.now(KST).isoformat(timespec="seconds"),
             "source_id": SOURCE_ID,
-            "method": "Sum only issuer-published 2024 and 2025 successful acquisitions; actual cumulative total can be higher.",
-            "verdict": "over_1000_verified", "rows": rows}
+            "method": "Issuer's 2024 and 2025 counts are annual, not a verified cumulative distinct-person total. No annual rows are summed for the 1,000-person gate.",
+            "verdict": "current_total_unknown", "rows": rows}
 
 
 def apply(connection: sqlite3.Connection, report: dict) -> None:
+    if report["verdict"] != "current_total_unknown" or any(
+            row["lower_bound_count"] != 0 for row in report["rows"]):
+        raise ValueError("KKF annual counts cannot prove a distinct-person total")
     connection.execute("PRAGMA foreign_keys=ON")
     with connection:
         handler = QUALIFICATIONS["P:2008-0203"]
@@ -139,8 +140,9 @@ def apply(connection: sqlite3.Connection, report: dict) -> None:
                   verdict=excluded.verdict,
                   breakdown_json=excluded.breakdown_json""",
                 (row["qualification_id"], row["lower_bound_count"], 2025,
-                 SOURCE_ID, row["source_url"], row["sha256"], "over_1000_verified",
+                 SOURCE_ID, row["source_url"], row["sha256"], report["verdict"],
                  json.dumps({"annual_counts": row["annual_counts"],
+                             "largest_reported_annual_count": row["largest_reported_annual_count"],
                              "method": report["method"], "caveat": row["caveat"]},
                             ensure_ascii=False)),
             )
@@ -157,7 +159,7 @@ def main() -> None:
             apply(connection, report)
     report["applied"] = args.apply
     AUDIT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({"applied": args.apply,
+    print(json.dumps({"applied": args.apply, "verdict": report["verdict"],
                       "lower_bounds": {r["qualification_id"]: r["lower_bound_count"]
                                        for r in report["rows"]}}, ensure_ascii=False))
 

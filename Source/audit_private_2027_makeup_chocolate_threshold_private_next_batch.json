@@ -1,0 +1,219 @@
+{
+  "retrieved_at_kst": "2026-12-06T17:52:20.300159+09:00",
+  "policy": "No annual-count summation; one grade in one year must exceed 1,000 if lifetime official count is unavailable.",
+  "issuers": {
+    "KMAA": {
+      "url": "https://www.kmaa.or.kr/main/qexa/qexa1.php",
+      "ids": [
+        "P:2014-2045",
+        "P:2010-0402",
+        "P:2013-1508",
+        "P:2013-1509",
+        "P:2015-000831",
+        "P:2024-004960",
+        "P:2024-004961",
+        "P:2024-005784",
+        "P:2024-005785",
+        "P:2024-005786"
+      ],
+      "raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\KMAA_official_schedule.html"
+    },
+    "chocolatier_korea": {
+      "url": "http://m.koreachocolatier.or.kr/page/page7",
+      "ids": [
+        "P:2013-2204",
+        "P:2014-1820"
+      ],
+      "raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\chocolatier_korea_official_schedule.html"
+    }
+  },
+  "qualifications": [
+    {
+      "qualification_id": "P:2014-2045",
+      "qualification_name": "방송분장사",
+      "grade": "3급,2급,1급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=13114",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2014-2045.html",
+      "pqi_acquisition_rows": 18,
+      "largest_single_grade_single_year": {
+        "year": 2014,
+        "grade": "3급",
+        "acquirers": 1548
+      },
+      "above_1000_proved_by_one_row": true,
+      "saved_future_exam_events": 6
+    },
+    {
+      "qualification_id": "P:2010-0402",
+      "qualification_name": "무대분장사",
+      "grade": "2급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=2209",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2010-0402.html",
+      "pqi_acquisition_rows": 9,
+      "largest_single_grade_single_year": {
+        "year": 2013,
+        "grade": "2급",
+        "acquirers": 858
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 6
+    },
+    {
+      "qualification_id": "P:2013-1508",
+      "qualification_name": "무대분장사",
+      "grade": "1급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9210",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2013-1508.html",
+      "pqi_acquisition_rows": 7,
+      "largest_single_grade_single_year": {
+        "year": 2019,
+        "grade": "1급",
+        "acquirers": 94
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2013-1509",
+      "qualification_name": "바디페인팅",
+      "grade": "1급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9287",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2013-1509.html",
+      "pqi_acquisition_rows": 7,
+      "largest_single_grade_single_year": {
+        "year": 2015,
+        "grade": "1급",
+        "acquirers": 237
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2015-000831",
+      "qualification_name": "뷰티스타일리스트",
+      "grade": "3급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=22447",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2015-000831.html",
+      "pqi_acquisition_rows": 5,
+      "largest_single_grade_single_year": {
+        "year": 2018,
+        "grade": "3급",
+        "acquirers": 77
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2024-004960",
+      "qualification_name": "헤어스타일링디렉터",
+      "grade": "1급(기술강사),2급,3급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118831",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2024-004960.html",
+      "pqi_acquisition_rows": 0,
+      "largest_single_grade_single_year": null,
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2024-004961",
+      "qualification_name": "퍼스널컬러컨설턴트",
+      "grade": "1급(기술강사),2급,3급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118830",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2024-004961.html",
+      "pqi_acquisition_rows": 0,
+      "largest_single_grade_single_year": null,
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2024-005784",
+      "qualification_name": "아트마스크디렉터",
+      "grade": "기술강사,1급,2급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118890",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2024-005784.html",
+      "pqi_acquisition_rows": 0,
+      "largest_single_grade_single_year": null,
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2024-005785",
+      "qualification_name": "뷰티에어브러쉬디렉터",
+      "grade": "기술강사,1급,2급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118881",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2024-005785.html",
+      "pqi_acquisition_rows": 0,
+      "largest_single_grade_single_year": null,
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2024-005786",
+      "qualification_name": "뷰티일러스트디렉터",
+      "grade": "기술강사,1급,2급,3급",
+      "issuer": "사단법인한국분장예술인협회",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=118829",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2024-005786.html",
+      "pqi_acquisition_rows": 0,
+      "largest_single_grade_single_year": null,
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2013-2204",
+      "qualification_name": "쇼콜라티에",
+      "grade": "1급,2급,3급",
+      "issuer": "쇼콜라티에코리아(주)",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9866",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2013-2204.html",
+      "pqi_acquisition_rows": 42,
+      "largest_single_grade_single_year": {
+        "year": 2018,
+        "grade": "3급",
+        "acquirers": 239
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    },
+    {
+      "qualification_id": "P:2014-1820",
+      "qualification_name": "초콜릿소믈리에",
+      "grade": "1급,2급",
+      "issuer": "쇼콜라티에코리아(주)",
+      "catalog_status": "등록완료",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=14041",
+      "pqi_raw_file": "C:\\Users\\woohy\\Desktop\\응프개인프로젝트\\Qualifications\\raw\\private_2027_makeup_chocolate_threshold_private_next_batch\\pqi_2014-1820.html",
+      "pqi_acquisition_rows": 18,
+      "largest_single_grade_single_year": {
+        "year": 2018,
+        "grade": "2급",
+        "acquirers": 46
+      },
+      "above_1000_proved_by_one_row": false,
+      "saved_future_exam_events": 0
+    }
+  ],
+  "eligible_unsaved_2027_candidates": [],
+  "decision": "No importer: the sole threshold-qualified KMAA registration already has six future events; all other KMAA registrations and both chocolatier registrations lack threshold proof.",
+  "chocolate_69th_round_note": "The issuer lists a 2026-12-05 written exam and 2027-01-07 (chocolate sommelier), 2027-01-08 to 09 (chocolatier) practical exams; these exact dates are withheld solely because the acquirer threshold is unproved."
+}

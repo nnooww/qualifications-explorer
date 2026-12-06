@@ -41,11 +41,13 @@ def memory_catalog() -> sqlite3.Connection:
 
 
 class Kofia2027Tests(unittest.TestCase):
-    def test_nineteen_official_complete_events(self) -> None:
+    def test_eighteen_threshold_eligible_complete_events(self) -> None:
         rows = official_rows()
+        self.assertEqual(len(rows), 19)
         events = make_events(rows)
-        self.assertEqual(len(events), 19)
-        self.assertEqual(len({event["qualification_id"] for event in events}), 8)
+        self.assertEqual(len(events), 18)
+        self.assertEqual(len({event["qualification_id"] for event in events}), 7)
+        self.assertNotIn("P:2013-2419", {e["qualification_id"] for e in events})
         self.assertTrue(all(
             event["registration_start"] and event["registration_end"]
             and event["exam_start"] and event["result_date"]
@@ -61,12 +63,15 @@ class Kofia2027Tests(unittest.TestCase):
         try:
             check_catalog(connection)
             events = make_events(official_rows())
+            with self.assertRaisesRegex(ValueError, "Financial analyst import held"):
+                import_events(connection, [*events, {**events[0],
+                                                    "qualification_id": "P:2013-2419"}])
             import_events(connection, events)
             import_events(connection, events)
             self.assertEqual(
                 connection.execute(
                     "SELECT COUNT(*) FROM exam_event WHERE source_id=?", (SOURCE_ID,)
-                ).fetchone()[0], 19,
+                ).fetchone()[0], 18,
             )
             first = events[0]
             connection.execute(
@@ -85,7 +90,7 @@ class Kofia2027Tests(unittest.TestCase):
                 import_events(connection, events)
             self.assertEqual(connection.execute(
                 "SELECT COUNT(*) FROM exam_event WHERE source_id=?", (SOURCE_ID,)
-            ).fetchone()[0], 19)
+            ).fetchone()[0], 18)
         finally:
             connection.close()
 
