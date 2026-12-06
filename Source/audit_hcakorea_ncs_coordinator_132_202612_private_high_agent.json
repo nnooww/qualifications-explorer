@@ -1,0 +1,58 @@
+{
+  "checked_at_kst": "2026-12-06T16:53:41+09:00",
+  "official_sources": [
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48214",
+      "path": "raw/hcakorea_ncs_coordinator_132_202612_private_high_agent/pqi.html",
+      "sha256": "c9da5de18c3f590ae9e94d38a2a971868b886bc7c3252d2735a47e47c35d2a02"
+    },
+    {
+      "url": "http://hcakorea.org/new/contents/sub0401.php",
+      "path": "raw/hcakorea_ncs_coordinator_132_202612_private_high_agent/qualification.html",
+      "sha256": "a30f48eac41c5087ece3c3f63e7fd3aa8e4a011e81e7d967f0cabaf0c9c31aa3"
+    },
+    {
+      "url": "http://hcakorea.org/new/contents/sub0407.php?code=10",
+      "path": "raw/hcakorea_ncs_coordinator_132_202612_private_high_agent/official_application_list.html",
+      "sha256": "0324fcafd3c717e019871d7f9c1daa9210c8a86ddc15e14be8c2dfeb163f2ec3"
+    },
+    {
+      "url": "http://hcakorea.org/new/contents/sub0501.php?t_idx=10",
+      "path": "raw/hcakorea_ncs_coordinator_132_202612_private_high_agent/online_exam_list.html",
+      "sha256": "833419012ea4cb2052c9c46cbef4aa2beaa17b907c93f1f69b9f21c31e930af2"
+    }
+  ],
+  "evidence": {
+    "qualification_id": "P:2017-005497",
+    "registration_number": "2017-005497",
+    "qualification_name": "NCS활용병원코디네이터",
+    "issuer": "사단법인 병원코디네이터협회",
+    "registered_grade": "단일등급",
+    "pqi_2019_single_grade_acquirers": 1296,
+    "pqi_2022_single_grade_acquirers": 1020,
+    "pqi_2025_annual_acquirers_separate": 979,
+    "round": 132,
+    "registration_start": "2026-12-01",
+    "registration_end": "2026-12-30",
+    "exam_date": "2026-12-31",
+    "exam_window": "10시~22시",
+    "exam_location": "온라인",
+    "round_specific_result_date_published": false
+  },
+  "event_dates": {
+    "registration_start": "2026-12-01",
+    "registration_end": "2026-12-30",
+    "exam_start": "2026-12-31",
+    "exam_start_time": null,
+    "exam_location": "온라인",
+    "result_date": null
+  },
+  "scope_note": "Only the issuer's online round 132 is imported. Listed college and high-school sittings may be institution-limited. The generic qualification page says results are on the next month's 10th, but the round-specific listing has no result date; NULL is retained.",
+  "acquisition_note": "PQI reports 1,296 single-grade acquirers in 2019. A single grade-year alone clears 1,000; no years or grades are summed. The separate 2025 annual count of 979 stays intact.",
+  "imported": true,
+  "outcome": {
+    "before": 10669,
+    "after": 10669,
+    "replaced": 1
+  }
+}

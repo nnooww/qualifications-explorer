@@ -1,0 +1,332 @@
+{
+  "checked_at_kst": "2026-12-06T16:52:50+09:00",
+  "scope": "15 additional mid-volume private qualifications with no saved exam after 2026-12-06",
+  "threshold_definition": "An official PQI issuer-reported acquisition count >1000 for one grade in one year; this is a lower bound, not an exact lifetime distinct-holder total.",
+  "qualification_count": 15,
+  "over_1000_proven": 5,
+  "new_importable_future_events": 1,
+  "shared_db_modified": false,
+  "qualifications": [
+    {
+      "id": "P:2020-002608",
+      "name": "ProDS",
+      "grades": "Professional(고급),Advanced(중급),Associate(입문),Business Professional(실무 고급),Business Advanced(실무 중급)",
+      "issuer": "(주)멀티캠퍼스",
+      "registration_number": "2020-002608",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=74752",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2020-002608.html",
+      "pqi_sha256": "ee6bebc6b4703fa1b7625aab991292fd8379f23034e5f7640058072d750e5787",
+      "max_single_grade_year": {
+        "year": 2023,
+        "grade": "Business Advanced(실무 중급)",
+        "acquirers": 2012
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "future_exam_unverified_dynamic_schedule",
+        "official_url": "https://certi.multicampus.com/main",
+        "finding": "Official schedule data loads dynamically; no registration-matched 2027 exact sitting could be verified. Training dates are excluded."
+      }
+    },
+    {
+      "id": "P:2008-0213",
+      "name": "PC정비사",
+      "grades": "1급,2급",
+      "issuer": "(사)한국정보통신자격협회",
+      "registration_number": "2008-0213",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=352",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2008-0213.html",
+      "pqi_sha256": "f766f0bb595b045b387c18350acf33186f57ecee685ca1a1136af8c664258646",
+      "max_single_grade_year": {
+        "year": 2021,
+        "grade": "2급(공인)",
+        "acquirers": 2928
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "2027_not_listed_on_checked_issuer_page",
+        "official_url": "https://exam.icqa.or.kr/cn/page/pc",
+        "finding": "The official page names registration 2008-0213 and lists PC정비사 1급/2급 only through 2026-12-06. A 2027 exact date was not on this checked page."
+      }
+    },
+    {
+      "id": "P:2021-005432",
+      "name": "스마트해상물류관리사",
+      "grades": "단일등급",
+      "issuer": "울산항만공사",
+      "registration_number": "2021-005432",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=88840",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2021-005432.html",
+      "pqi_sha256": "17ae685ecdcd1af7fddb580beafbee1bafeb149f404de0c7d063316ec9cac8f5",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "단일등급(공인)",
+        "acquirers": 791
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2013-1321",
+      "name": "SW테스트전문가(CSTS)",
+      "grades": "일반(Foundation Level),고급(Advanced Level) ,기본(Basic Level)",
+      "issuer": "한국정보통신기술협회",
+      "registration_number": "2013-1321",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=8628",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2013-1321.html",
+      "pqi_sha256": "ad0f19f2d32f31e204fc0d26000828b8b5c775a8a1f58a7a53a8f1334077b8d8",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "일반(Foundation Level)(공인)",
+        "acquirers": 723
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2016-000235",
+      "name": "기술신용평가사",
+      "grades": "1급,2급,3급",
+      "issuer": "기술보증기금",
+      "registration_number": "2016-000235",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=32241",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2016-000235.html",
+      "pqi_sha256": "6fd437127e54468fe758fa3efe2d30b25f828207252a1052c1ca49e3e79673ee",
+      "max_single_grade_year": {
+        "year": 2016,
+        "grade": "3급",
+        "acquirers": 823
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2018-004746",
+      "name": "채용전문면접관",
+      "grades": "1급,2급",
+      "issuer": "한국바른채용인증원 주식회사",
+      "registration_number": "2018-004746",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57796",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2018-004746.html",
+      "pqi_sha256": "666546ae8a4bcad0b70ef10c3ec814a1d9c5bbfe24834bff372853ae1b5947d7",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "2급",
+        "acquirers": 617
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2008-0509",
+      "name": "옥외광고사",
+      "grades": "단일등급",
+      "issuer": "한국옥외광고협회중앙회",
+      "registration_number": "2008-0509",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=664",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2008-0509.html",
+      "pqi_sha256": "885a79f44d205c140402e68bdc7a226ed9858f410cfcace01001cb1cd2ace8ae",
+      "max_single_grade_year": {
+        "year": 2008,
+        "grade": "2급(공인)",
+        "acquirers": 972
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2020-004002",
+      "name": "외식운영관리사",
+      "grades": "단일등급",
+      "issuer": "(사)한국외식업중앙회",
+      "registration_number": "2020-004002",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=76432",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2020-004002.html",
+      "pqi_sha256": "1fa84186141d0c6383aa4208e24ba96e4a726fcdd00f5b1546bec3e18c8d274b",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "단일등급",
+        "acquirers": 907
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2017-005497",
+      "name": "NCS활용병원코디네이터",
+      "grades": "단일등급",
+      "issuer": "사단법인 병원코디네이터협회",
+      "registration_number": "2017-005497",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48214",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2017-005497.html",
+      "pqi_sha256": "44afd71645bc689c95a92c1cedf60a63e22df718ff74092265d5cebcedcaafc3",
+      "max_single_grade_year": {
+        "year": 2019,
+        "grade": "단일등급",
+        "acquirers": 1296
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "future_online_exam_verified_in_separate_importer",
+        "official_url": "http://hcakorea.org/new/contents/sub0407.php?code=10",
+        "finding": "Issuer lists public online round 132: registration 2026-12-01 through 2026-12-30; exam 2026-12-31. Institution-located sittings are excluded.",
+        "independent_importer": "import_hcakorea_ncs_coordinator_132_202612_private_high_agent.py"
+      }
+    },
+    {
+      "id": "P:2018-002753",
+      "name": "항공운임발권",
+      "grades": "1급,2급",
+      "issuer": "한진세이버(주)",
+      "registration_number": "2018-002753",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51838",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2018-002753.html",
+      "pqi_sha256": "21bbee26603d85cc42981a5c9836a03fefc800c90ccdcca297e92eba980b1941",
+      "max_single_grade_year": {
+        "year": 2019,
+        "grade": "1급",
+        "acquirers": 3533
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "course_linked_no_common_exam_date_verified",
+        "official_url": "https://www.hanjinsabre.com/Education/License",
+        "finding": "Issuer identifies registration 2018-002753 and says evaluation is part of a travel-agency, special, or e-learning course; no centrally published 2027 exam day for this registration was verified. Course dates are excluded."
+      }
+    },
+    {
+      "id": "P:2021-000063",
+      "name": "수영경영심판자격",
+      "grades": "1급,2급,3급",
+      "issuer": "(사) 대한수영연맹",
+      "registration_number": "2021-000063",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=65464",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2021-000063.html",
+      "pqi_sha256": "38dd29d6ae031e67a01b2a2de3e5152f99a21857e15f5c7c3347ecc1a7d0aad7",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "3급",
+        "acquirers": 927
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2019-002737",
+      "name": "배구심판자격",
+      "grades": "A급,B급,C급",
+      "issuer": "사단법인대한배구협회",
+      "registration_number": "2019-002737",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=46480",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2019-002737.html",
+      "pqi_sha256": "afe4e113da49966bc458c210c4b0da004915c56a5cc8f8b0c05dbc919cb7e0d6",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "C급",
+        "acquirers": 553
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2022-003512",
+      "name": "HDAT",
+      "grades": "level4,level3,level2,level1",
+      "issuer": "현대엔지비 주식회사",
+      "registration_number": "2022-003512",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=94038",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2022-003512.html",
+      "pqi_sha256": "270752bf270775d8ff5203e27009f79af2c759335fa9561d005cb98e0aa6064a",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "level2",
+        "acquirers": 391
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    },
+    {
+      "id": "P:2021-001767",
+      "name": "한경협ESG전문가",
+      "grades": "단일등급",
+      "issuer": "(사)국제경영원",
+      "registration_number": "2021-001767",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=83139",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2021-001767.html",
+      "pqi_sha256": "600975506efe82ae131db2e94b4e6172d8ccba3b8198cb34917348dd1919f699",
+      "max_single_grade_year": {
+        "year": 2022,
+        "grade": "단일등급",
+        "acquirers": 1250
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "course_window_not_exam_date",
+        "official_url": "https://imi.or.kr/edu/edu_info.html?code=CD0055",
+        "finding": "Issuer site shows an ESG specialist certificate course window 2026-01-01 to 2026-12-31, which is not an exact exam sitting. No 2027 exam date was verified."
+      }
+    },
+    {
+      "id": "P:2014-3747",
+      "name": "목공체험지도사",
+      "grades": "1급,2급,3급",
+      "issuer": "목재문화진흥회",
+      "registration_number": "2014-3747",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=18666",
+      "pqi_raw_path": "raw/private_mid15_historical_grade_20261206_private_high_agent/2014-3747.html",
+      "pqi_sha256": "c50ecb4644fb8a33c33dc501b0d200809758caa51129d6c261276a5cf41efee6",
+      "max_single_grade_year": {
+        "year": 2023,
+        "grade": "3급",
+        "acquirers": 927
+      },
+      "threshold_over_1000_proven": false,
+      "count_policy": "One reported grade and one year; no grade/year summation",
+      "issuer_review": {
+        "status": "threshold_not_proven",
+        "finding": "No individual reported grade-year exceeds 1,000; future dates are not imported under the project threshold."
+      }
+    }
+  ]
+}

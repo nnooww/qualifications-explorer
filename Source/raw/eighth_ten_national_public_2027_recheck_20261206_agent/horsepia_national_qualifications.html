@@ -1,0 +1,3680 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<title>국가자격_말산업자격증안내_자격제도안내_말산업자격</title>
+<meta charset="utf-8" />
+<meta name="author" content="junho"><!-- 웹페이지의 소유자, 또는 회사명 -->
+<meta name="keywords" content=""><!-- 해당 컨텐츠 내용의 대표적인 키워드 지정 -->
+<meta name="description" content=""><!-- 해당 페이지의 설명 -->
+<meta name="format-detection" content="telephone=no"><!-- 아이폰 전화번호 자동인식X -->
+
+
+	
+	
+		<meta name="viewport" content="initial-scale=1.0, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0, width=device-width" />
+	
+
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+
+
+
+<link rel="stylesheet" href="/hp/sbchart/sbchart.css">
+
+<link rel="stylesheet" href="/hp/sbchart/css/sub.css">
+<link rel="stylesheet" href="/hp/sbchart/css/media.css"></link>
+<link rel="stylesheet" href="/hp/sbchart/css/jquery.mCustomScrollbar.min.css"></link>
+<script type="text/javascript" src="/hp/sbchart/sbchart.js"></script>
+<script type="text/javascript" src="/hp/sbchart/js/jquery-sbgrid.min.js"></script>
+
+
+
+<script>
+this.strSBGridPATH = "/hp/sbgrid/";
+this.strSBGridTHEME = "";
+</script>
+
+
+
+
+<script type="text/javascript" src="/hp/sbgrid/SBGrid_Lib.js"></script>
+<script type="text/javascript" src="/hp/sbgrid/SBGrid_min.js"></script>
+<link rel="stylesheet" href="/hp/sbgrid/css/SBGrid.css" />
+<link rel="stylesheet" href="/hp/sbgrid/css/SBGrid_Default.css" />
+
+
+
+
+
+
+<link rel="stylesheet" href="/hp/css/swiper.min.css">
+<link rel="stylesheet" href="/hp/css/common.css?version=202403211100" />
+<link rel="stylesheet" href="/hp/css/main.css" />
+<link rel="stylesheet" href="/hp/css/jquery-ui.css" />
+<script type="text/javascript" src="/hp/js/jquery-1.11.0.min.js"></script>
+<script type="text/javascript" src="/hp/js/jquery-ui.js"></script>
+<script type="text/javascript" src="/hp/js/swiper.min.js"></script>
+<script type="text/javascript" src="/hp/js/ui.js"></script>
+
+<script type="text/javascript" src="/hp/js/encrypt/jsbn.js"></script>
+<script type="text/javascript" src="/hp/js/encrypt/prng4.js"></script>
+<script type="text/javascript" src="/hp/js/encrypt/rng.js"></script>
+<script type="text/javascript" src="/hp/js/encrypt/rsa.js"></script>
+
+
+
+
+
+	
+<script type="text/javascript" src="/hp/js/netfunnel_pa.js" charset="UTF-8"></script>
+	
+	
+
+
+
+
+<style>
+/* datepicker의 선택 불가능한 날짜 */
+.ui-datepicker .ui-datepicker-unselectable.ui-state-disabled span.ui-state-default {
+	color: #aaa !important
+}
+</style>
+<script>
+
+
+
+var userAgent = navigator.userAgent.toLowerCase();
+var browserType = {
+	isChrome:      userAgent.indexOf("chrome") > -1,
+	isEdge:        userAgent.indexOf("edge") > -1,
+	isFirefox:     userAgent.indexOf("firefox") > -1,
+	isMSIE:        userAgent.indexOf("msie") > -1 || userAgent.indexOf("rv:11.0") > -1,
+	isOpera:       userAgent.indexOf("opera") > -1,
+	isSafari:      userAgent.indexOf("safari") > -1 && (userAgent.match(/chrome/i)? false:true),
+	isiOSSafari:   userAgent.indexOf("safari") > -1 && (userAgent.match(/like mac os x/i)? true:false)
+};
+
+
+
+
+var deviceType = {
+	isMobile: (userAgent.match(/android|blackberry|kindle|iphone|ipad|ipod|opera mini|iemobile/i) != null)?true:false,
+	isPC:     !this.isMobile
+};
+
+
+function isEmpty(value) {
+	return value == undefined || value == null || value.length == 0;
+}
+
+
+function leftPad(value, length, padChr) {
+	var result = value + "";
+	padChr += "";
+	while (result.length < length) {
+		result = padChr + result;
+	}
+
+	return result;
+}
+
+
+function getNowDatetimeString() {
+	var date = new Date();
+	return "" + date.getFullYear() + leftPad(date.getMonth() + 1, 2, "0") + leftPad(date.getDate(), 2, "0") + leftPad(date.getHours(), 2, "0") + leftPad(date.getMinutes(), 2, "0") + leftPad(date.getSeconds(), 2, "0");
+}
+
+
+function date8ToDate10String(value, showWeek) {
+	if (isEmpty(value)) {
+		return "";
+	}
+
+	if ($.trim(value).length < 8) {
+		return;
+	}
+
+	var date;
+	try {
+		date = $.datepicker.parseDate('yymmdd', value);
+	} catch (error) {
+		return "";
+	}
+
+	var result = date.getFullYear() + "." + leftPad(date.getMonth() + 1, 2, "0") + "." + leftPad(date.getDate(), 2, "0");
+
+	if (showWeek) {
+		var weekName = [ '일', '월', '화', '수', '목', '금', '토' ];
+		result += " (" + weekName[date.getDay()] + ")";
+	}
+
+	return result;
+}
+
+
+function datetime12ToDatetime19String(value, showWeek) {
+	if (isEmpty(value)) {
+		return "";
+	}
+
+	if ($.trim(value).length < 12) {
+		return;
+	}
+
+	var week = "";
+	if (showWeek) {
+		var date;
+		try {
+			date = $.datepicker.parseDate('yymmdd', value.substring(0, 8));
+		} catch (error) {
+			return "";
+		}
+		var weekName = [ '일', '월', '화', '수', '목', '금', '토' ];
+		week += " (" + weekName[date.getDay()] + ")";
+	}
+
+	return value.substring(0, 4) + "." + value.substring(4, 6) + "." + value.substring(6, 8) + week + " " + value.substring(8, 10) + ":" + value.substring(10, 12);
+}
+
+
+function time4ToTime5String(value) {
+	if (isEmpty(value)) {
+		return "";
+	}
+
+	if ($.trim(value).length < 4) {
+		return;
+	}
+
+	return value.substring(0, 2) + ":" + value.substring(2, 4);
+}
+
+
+function getDate(elem) {
+	var date;
+	try {
+		date = $.datepicker.parseDate('yy-mm-dd', $(elem).val());
+	} catch (error) {
+		date = null;
+	}
+
+	return date;
+}
+
+function fnOpenWindow(url, title, width, height) {
+	if(width == "" || height == "") {
+		return window.open(url, title, "width=" + screen.width + ", height=" + screen.height + ", scrollbars=yes, menubar=no, status=no, toolbar=no");
+	} else {
+		return window.open(url, title, "width=" + width + "px, height=" + height + "px, scrollbars=yes, menubar=no, status=no, toolbar=no");
+	}
+
+}
+
+
+function readLocalImage(jInputElem, jImgElem) {
+	if (jInputElem.files && jInputElem.files[0]) {
+		var reader = new FileReader();
+
+		reader.onload = function (event) {
+			jImgElem.attr("src", event.target.result);
+		};
+
+		reader.readAsDataURL(jInputElem.files[0]);
+	}
+}
+
+
+function convertMessage(msg, values) {
+	return msg.replace(/\{(\d+)\}/g, function() {
+		return values[arguments[1]];
+	});
+}
+
+
+function getByteLength(s) {
+	if (!!s && $.trim(s).length > 0) {
+		for (var b = 0, i = 0, c = 0; c = s.charCodeAt(i++); b += c >> 11 ? 3 : c >> 7 ? 2 : 1);
+		return b;
+	} else {
+		return 0;
+	}
+}
+
+
+function validateForm(formId) {
+	$frm = $("#" + formId);
+	// 필수입력 항목 체크
+	var requiredEls = $frm.find("[v-required]");
+	for (var i = 0; i < requiredEls.size(); i++) {
+		var el = requiredEls.eq(i);
+		if ($.trim(el.val()).length < 1) {
+			MessagePopup.alert(convertMessage("{0}은(는) 필수입력항목입니다.", [el.prop("title")]), { focus: el.prop("id"), warning: true });
+			return false;
+		}
+	}
+	return true;
+}
+
+
+function runDisabledElem(elem) {
+	var target = $(elem).data("target");
+	var disabled = !$(elem).is(":checked");
+
+	$(target).prop("disabled", disabled);
+
+	if (!disabled) {
+		$(target).removeClass("disabled");
+		$(target).each(function(index, item) {
+			if ($(item).is(":file") || $(item).is("button")) {
+				$(item).parent().removeClass("disabled");
+			}
+		});
+	} else {
+		$(target).addClass("disabled");
+		$(target).each(function(index, item) {
+			if ($(item).is(":file") || $(item).is("button")) {
+				if ($(item).is(":file")) {
+					$(item).val("");
+				}
+				$(item).parent().addClass("disabled");
+			}
+		});
+	}
+}
+
+ 
+function nvl(arg) {
+	if(arg==undefined || arg==null || arg==""){
+		return "-";
+	}else{
+		return arg;
+	}
+}
+
+
+function nvl2(arg) {
+	if(arg==undefined || arg==null || arg==""){
+		return "";
+	}else{
+		return arg;
+	}
+}
+
+
+function fnViewCmsArticle(url) {
+	  document.location.href = url;
+}
+
+
+
+
+$(function() {
+	$(document).on("show", ".popup", function(event) {
+		var popHeight = $(this).find(".pop_wrap").outerHeight();
+		var popHeaderHeight = $(this).find(".pop_header").outerHeight();
+		var winPadding = 40;
+
+		var winHeight = $(window).height();
+		if ( winHeight <= popHeight + winPadding ){
+			$(this).addClass("over").find(".pop_content").outerHeight(winHeight - popHeaderHeight - winPadding);
+		};
+	}).on("hide", ".popup", function(event) {
+		$(this).stop().fadeOut(100).removeClass("on over");
+		$(this).find(".pop_content").removeAttr("style");
+	});
+
+	// 
+	$(document).on("change", ".chk_disabled", function(event) {
+		runDisabledElem(this);
+	});
+
+	
+	$(document).on("keyup", "[v-number]:not(textarea),[v-maxlength]:not(textarea)", function(event) {
+		var key = event.which || event.keyCode || event.charCode;
+
+		
+
+		
+		if (key == 8 || key == 9 || key == 13 || (key >= 16 && key <= 20) ||(key >= 32 && key <= 40) || key == 45 || key ==46 || (key >= 91 && key <= 93) || key == 144 || key == 145) {
+			return true;
+		}
+
+		
+		if ($(this).is("[v-number]")) {
+			if (($(this).attr("v-number") == true || $(this).attr("v-number") == "true")) {
+				$(this).val($(this).val().replace(/[^0-9]/gi, ""));
+			}
+		}
+
+		
+		if ($(this).is("[v-maxlength]")) {
+			var strLength = 0, strTitle = "", maxlength = 0;
+
+			var maxlengthStr = $(this).attr("v-maxlength");
+			if (!maxlengthStr || !/[0-9]/g.test(maxlengthStr)) {
+				console.log("v-maxlength 값을 잘못 설정했습니다.");
+				return false;
+			} else {
+				maxlength = parseInt(maxlengthStr);
+			}
+
+			var value = $(this).val();
+			var showElemId = $(this).attr("v-showlength");
+
+			var valLength = getByteLength(value);
+			if (valLength > maxlength) {
+				strLength = 0;
+				strTitle = "";
+				for (var i = value.length - 1; i >= 0; i--) {
+					strTitle = value.substr(0, i);
+					strLength = getByteLength(strTitle);
+					if (strLength <= maxlength) {
+						$(this).val(strTitle);
+						if (!isEmpty(showElemId)) {
+							$("#" + showElemId).text(strLength);
+						}
+						break;
+					}
+				}
+			}
+			if (!isEmpty(showElemId)) {
+				$("#" + showElemId).text(valLength);
+			}
+		}
+	});
+
+	
+	$(document).on("keyup", "textarea[v-maxlength]", function(event) {
+		var strLength = 0, strTitle = "", maxlength = 0;
+
+		var maxlengthStr = $(this).attr("v-maxlength");
+		if (!maxlengthStr || !/[0-9]/g.test(maxlengthStr)) {
+			console.log("v-maxlength 값을 잘못 설정했습니다.");
+			return false;
+		} else {
+			maxlength = parseInt(maxlengthStr);
+		}
+
+		
+		var value = $(this).val();
+		var showElemId = $(this).attr("v-showlength");
+
+		var valLength = getByteLength(value);
+		if (valLength > maxlength) {
+			strLength = 0;
+			strTitle = "";
+			for (var i = value.length - 1; i >= 0; i--) {
+				strTitle = value.substr(0, i);
+				strLength = getByteLength(strTitle);
+				if (strLength <= maxlength) {
+					$(this).val(strTitle);
+					if (!isEmpty(showElemId)) {
+						$("#" + showElemId).text(strLength);
+					}
+					break;
+				}
+			}
+		} else {
+			if (!isEmpty(showElemId)) {
+				$("#" + showElemId).text(valLength);
+			}
+		}
+	});
+});
+
+
+
+//
+
+//
+function fnLogoutRedirect(redirectUrl) {
+
+	location.href = "/hp/pa/ac/withdrawLogout.do";
+
+}
+//
+
+</script>
+</head>
+
+<body class="hq">
+
+
+
+
+
+
+<div id="wrap">
+
+	<header id="header">
+		
+
+		
+		
+		<h1><a href="/hp/pa/hq/main.do">HORSEPIA 말산업정보포털</a></h1>
+		
+		
+
+		<div class="wrap">
+			<button type="button" class="btn_menu_open">(mobile) 메뉴 열기</button>
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 사이트맵 -->
+<nav id="sitemap">
+	<button type="button" class="btn_sitemap_open">사이트맵 열기</button>
+	<div class="sitemap">
+		<div class="wrap">
+			<ul><li><a href="#none" title="말이력·등록" id="hhRoot"onclick="fnMoveSubMain('hh','/hp/pa/hh/main.do')"><span>말이력·등록</span></a><ul class="depth"><li><a href="/hp/pa/hh/PAHH2010/search.do" title="말검색" class="is_depth"><span style="color:greenyellow;">말검색</span></a></li><li><a href="#none" title="말소개">말소개</a><ul class="depth02"><li><a href="#none" title="말이야기">말이야기</a><ul class="depth03"><li><a href="/hp/pa/hh/HH0010C_001_001_001.do" title="말의역사">말의역사</a></li><li><a href="/hp/pa/hh/HH0020C_001_001_002.do" title="말의진화">말의진화</a></li><li><a href="/hp/pa/hh/HH0030C_001_001_003.do" title="말의분류">말의분류</a></li><li><a href="/hp/pa/hh/HH0040C_001_001_004.do" title="말의특성">말의특성</a></li></ul></li><li><a href="#none" title="말의본성">말의본성</a><ul class="depth03"><li><a href="/hp/pa/hh/HH0050C_001_002_001.do" title="말의진화">말의진화</a></li><li><a href="/hp/pa/hh/HH0060C_001_002_002.do" title="말의라이프사이클">말의라이프사이클</a></li><li><a href="/hp/pa/hh/HH0070C_001_002_003.do" title="행동과 의사소통">행동과 의사소통</a></li><li><a href="/hp/pa/hh/HH0080C_001_002_004.do" title="말의동작">말의동작</a></li><li><a href="/hp/pa/hh/HH0090C_001_002_005.do" title="말의품종">말의품종</a></li><li><a href="/hp/pa/hh/HH0100C_001_002_006.do" title="털색과 마체상의 특징">털색과 마체상의 특징</a></li><li><a href="/hp/pa/hh/HH0110C_001_002_007.do" title="말의체격">말의체격</a></li></ul></li><li><a href="#none" title="말의과학">말의과학</a><ul class="depth03"><li><a href="/hp/pa/hh/HH0120C_001_003_001.do" title="털색 유전">털색 유전</a></li><li><a href="/hp/pa/hh/HH0130C_001_003_002.do" title="말의 치아와 나이 추정">말의 치아와 나이 추정</a></li></ul></li><li><a href="#none" title="유전자정보">유전자정보</a><ul class="depth03"><li><a href="/hp/pa/hh/HH0140C_001_004_001.do" title="말유전자">말유전자</a></li><li><a href="/hp/pa/hh/HH0151C_001_004_002_001.do" title="말유전능력평가체계">말유전능력평가체계</a></li></ul></li></ul></li><li><a href="#none" title="말이력정보">말이력정보</a><ul class="depth02"><li><a href="#none" title="말이력안내">말이력안내</a><ul class="depth03"><li><a href="/hp/pa/hh/HH0160C_002_001_001.do" title="말이력이란?">말이력이란?</a></li><li><a href="/hp/pa/hh/HH0180C_002_001_003.do" title="말이력흐름도">말이력흐름도</a></li><li><a href="https://race.kra.co.kr/raceguide/RaceWordSearchService.do" title="말용어사전">말용어사전</a></li></ul></li><li><a href="#none" title="말검색">말검색</a><ul class="depth03"><li><a href="/hp/pa/hh/PAHH2010/search.do" title="전체검색">전체검색</a></li><li><a href="/hp/pa/hh/PAHH2020/search.do" title="주제별검색">주제별검색</a></li><li><a href="/hp/pa/hh/PAHH2330/viewPop.do" title="소재지검색">소재지검색</a></li><li><a href="/hp/pa/hh/PAHH2051/index.do" title="상세검색(더러브렛)">상세검색(더러브렛)</a></li><li><a href="/hp/pa/hh/PAHH2052/index.do" title="상세검색(일반마)">상세검색(일반마)</a></li><li><a href="/hp/pa/hh/PAHH2053/index.do" title="상세검색(제주마)">상세검색(제주마)</a></li><li><a href="/hp/pa/hh/PAHH2060/index.do" title="마명조회">마명조회</a></li><li><a href="/hp/pa/hh/PAHH2070N/viewPop.do" title="개체식별운영원 확인">개체식별운영원 확인</a></li><li><a href="/hp/pa/hh/PAHH2071/viewPop.do" title="개체식별운영원 확인 상세">개체식별운영원 확인 상세</a></li></ul></li></ul></li><li><a href="#none" title="말등록/신청(더러브렛)">말등록/신청(더러브렛)</a><ul class="depth02"><li><a href="#none" title="말등록안내">말등록안내</a><ul class="depth03"><li><a href="/hp/pa/hh/HI0010C_003_001_001.do" title="말등록이란?">말등록이란?</a></li><li><a href="/hp/pa/hh/HI0020C_003_001_002.do" title="등록업무절차">등록업무절차</a></li><li><a href="/hp/pa/hh/HI0030C_003_001_003.do" title="등록신청양식/수수료">등록신청양식/수수료</a></li><li><a href="/hp/pa/hh/HI0040C_003_001_004.do" title="개체식별요령">개체식별요령</a></li><li><a href="/hp/pa/hh/HI0050C_003_001_005.do" title="등록규정">등록규정</a></li></ul></li><li><a href="#none" title="말등록신청">말등록신청</a><ul class="depth03"><li><a href="/hp/pa/hi/PAHI3110/index.do" title="번식등록신청">번식등록신청</a></li><li><a href="/hp/pa/hi/PAHI1160/index.do" title="씨수말보고서 제출">씨수말보고서 제출</a></li><li><a href="/hp/pa/hi/PAHI3160/index.do" title="씨암말보고서 제출">씨암말보고서 제출</a></li><li><a href="/hp/pa/hi/PAHI3180/index.do" title="수입마등재신청">수입마등재신청</a></li><li><a href="/hp/pa/hi/PAHI3130/index.do" title="마명부여신청">마명부여신청</a></li><li><a href="/hp/pa/hi/PAHI3140/index.do" title="마명변경신청">마명변경신청</a></li><li><a href="/hp/pa/hi/PAHI3120/index.do" title="등록말변동사항신청">등록말변동사항신청</a></li><li><a href="/hp/pa/hi/PAHI3170/index.do" title="경주마등록신청">경주마등록신청</a></li></ul></li><li><a href="#none" title="이용가이드">이용가이드</a><ul class="depth03"><li><a href="/hp/pa/hh/HI3191C_003_019_001.do" title="번식등록신청">번식등록신청</a></li><li><a href="/hp/pa/hh/HI3192C_003_019_002.do" title="씨암말보고서 제출">씨암말보고서 제출</a></li><li><a href="/hp/pa/hh/HI3193C_003_019_003.do" title="수입마등재신청">수입마등재신청</a></li><li><a href="/hp/pa/hh/HI3194C_003_019_004.do" title="마명부여신청">마명부여신청</a></li><li><a href="/hp/pa/hh/HI3196C_003_019_006.do" title="등록말변동사항신청">등록말변동사항신청</a></li><li><a href="/hp/pa/hh/HI3198C_003_019_008.do" title="결제방법(결제모듈설치)">결제방법(결제모듈설치)</a></li><li><a href="/hp/pa/hh/HI3197C_003_019_007.do" title="경주마등록신청">경주마등록신청</a></li></ul></li></ul></li><li><a href="#none" title="말등록/신청(일반마)">말등록/신청(일반마)</a><ul class="depth02"><li><a href="#none" title="말등록안내">말등록안내</a><ul class="depth03"><li><a href="/hp/pa/hh/HI1010C_003_002_001.do" title="말등록이란?">말등록이란?</a></li><li><a href="/hp/pa/hh/HI1020C_003_002_002.do" title="등록업무절차">등록업무절차</a></li><li><a href="/hp/pa/hh/HI1030C_003_002_003.do" title="등록신청양식/수수료">등록신청양식/수수료</a></li><li><a href="/hp/pa/hh/HI1040C_003_002_004.do" title="개체식별요령">개체식별요령</a></li><li><a href="/hp/pa/hh/HI1050C_003_002_005.do" title="등록규정">등록규정</a></li></ul></li><li><a href="#none" title="말등록신청">말등록신청</a><ul class="depth03"><li><a href="/hp/pa/hi/PAHI1110/index.do" title="기초/혈통/번식등록신청">기초/혈통/번식등록신청</a></li><li><a href="/hp/pa/hi/PAHI1120/index.do" title="등록말변동사항신청">등록말변동사항신청</a></li><li><a href="/hp/pa/hi/PAHI1130/index.do" title="마명부여신청">마명부여신청</a></li><li><a href="/hp/pa/hi/PAHI1140/index.do" title="마명변경신청">마명변경신청</a></li><li><a href="/hp/pa/hi/PAHI1150/index.do" title="유전자(DNA)감정신청">유전자(DNA)감정신청</a></li></ul></li><li><a href="#none" title="이용가이드">이용가이드</a><ul class="depth03"><li><a href="/hp/pa/hh/HI1091C_003_029_010.do" title="기초/혈통/번식등록신청">기초/혈통/번식등록신청</a></li><li><a href="/hp/pa/hh/HI1092C_003_029_021.do" title="등록말변동사항신청(일반)">등록말변동사항신청(일반)</a></li><li><a href="/hp/pa/hh/HI1092CB_003_029_022.do" title="등록말변동사항신청(주요)">등록말변동사항신청(주요)</a></li><li><a href="/hp/pa/hh/HI1093C_003_029_031.do" title="마명부여신청">마명부여신청</a></li><li><a href="/hp/pa/hh/HI1093CB_003_029_032.do" title="마명변경신청">마명변경신청</a></li><li><a href="/hp/pa/hh/HI1094C_003_029_040.do" title="유전자(DNA)감정신청">유전자(DNA)감정신청</a></li><li><a href="/hp/pa/hh/HI1096C_003_029_061.do" title="결제방법(결제모듈설치)">결제방법(결제모듈설치)</a></li></ul></li></ul></li><li><a href="#none" title="증명서발급신청">증명서발급신청</a><ul class="depth02"><li><a href="/hp/pa/hi/PAHI2110/index.do" title="발급/재발급신청">발급/재발급신청</a><ul class="depth03"></ul></li><li><a href="/hp/pa/hi/PAHI2120/index.do" title="발급신청확인">발급신청확인</a><ul class="depth03"></ul></li><li><a href="#none" title="이용가이드">이용가이드</a><ul class="depth03"><li><a href="/hp/pa/hh/HI1095C_003_029_051.do" title="증명서발급신청(패스포트)">증명서발급신청(패스포트)</a></li><li><a href="/hp/pa/hh/HI1095CB_003_029_052.do" title="증명서발급신청(전자증명서)">증명서발급신청(전자증명서)</a></li><li><a href="/hp/pa/hh/HI1095CC_003_029_053.do" title="증명서발급신청(진위확인)">증명서발급신청(진위확인)</a></li></ul></li></ul></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth02"><li><a href="/hp/pa/hh/HI0070C_009_001.do" title="말이력·등록공지사항">말이력·등록공지사항</a><ul class="depth03"></ul></li><li><a href="#none" title="자료실">자료실</a><ul class="depth03"><li><a href="/hp/pa/hh/HI0080C_009_002_001.do" title="말이력·등록자료실">말이력·등록자료실</a></li><li><a href="/hp/pa/hh/HI0090C_009_002_002.do" title="말혈통자료실">말혈통자료실</a></li><li><a href="/hp/pa/hh/HI0120C_009_002_003.do" title="경마정보자료실">경마정보자료실</a></li></ul></li></ul></li><li><a href="/hp/pa/hh/main.do" title="말이력·등록 메인"><span style="color:greenyellow;">말이력·등록 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="지원사업" id="ppRoot"onclick="fnMoveSubMain('pp','/hp/pa/pp/main.do')"><span>지원사업</span></a><ul class="depth"><li><a href="#none" title="지원사업소개">지원사업소개</a><ul class="depth02"><li><a href="/hp/pa/pp/PP0010C_001_001.do" title="지원사업안내">지원사업안내</a><ul class="depth03"></ul></li><li><a href="#none" title="KRA목장사업안내">KRA목장사업안내</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0020C_001_002_001.do" title="KRA목장사업개요">KRA목장사업개요</a></li><li><a href="/hp/pa/pp/PP0030C_001_002_002_001.do" title="제주목장안내">제주목장안내</a></li><li><a href="/hp/pa/pp/PP0040C_001_002_002_002.do" title="장수목장안내">장수목장안내</a></li></ul></li></ul></li><li><a href="#none" title="생산(교배)지원">생산(교배)지원</a><ul class="depth02"><li><a href="/hp/pa/pp/PAPP3010/index.do" title="씨암말입퇴사신청(장수)">씨암말입퇴사신청(장수)</a><ul class="depth03"></ul></li><li><a href="#none" title="승용말시범생산">승용말시범생산</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP4140/index.do" title="시범생산신청">시범생산신청</a></li><li><a href="/hp/pa/mp/PAMP4150/index.do" title="보조금지급내역">보조금지급내역</a></li></ul></li></ul></li><li><a href="#none" title="육성지원">육성지원</a><ul class="depth02"><li><a href="/hp/pa/pp/PAPP3039/index.do" title="실내언덕주로">실내언덕주로</a><ul class="depth03"></ul></li><li><a href="/hp/pa/pp/PAPP3040/index.do" title="마사대부현황">마사대부현황</a><ul class="depth03"></ul></li><li><a href="#none" title="수입조사료">수입조사료</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0090C_003_002_001.do" title="수입조사료쿼터안내">수입조사료쿼터안내</a></li><li><a href="/hp/pa/mp/PAMP4130/index.do" title="수입조사료쿼터신청">수입조사료쿼터신청</a></li></ul></li></ul></li><li><a href="#none" title="방역지원">방역지원</a><ul class="depth02"><li><a href="#none" title="방역사업">방역사업</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0100C_004_001.do" title="전국 말 방역사업 안내">전국 말 방역사업 안내</a></li></ul></li><li><a href="#none" title="말전염병 정보">말전염병 정보</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0101C_004_002.do" title="K-말방역 가이드">K-말방역 가이드</a></li></ul></li><li><a href="#none" title="말전염병 발생동향">말전염병 발생동향</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0102C_004_003_001.do" title="국내현황">국내현황</a></li><li><a href="/hp/pa/pp/PP0103C_004_003_002.do" title="해외현황">해외현황</a></li></ul></li></ul></li><li><a href="#none" title="유통지원">유통지원</a><ul class="depth02"><li><a href="#none" title="말품평">말품평</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0110C_005_001_001_001.do" title="말품평사업안내">말품평사업안내</a></li><li><a href="/hp/pa/pp/PAPP4010/list.do" title="품평정보">품평정보</a></li></ul></li><li><a href="#none" title="경매/거래정보">경매/거래정보</a><ul class="depth03"><li><a href="/hp/pa/pp/PAPP4030/list.do" title="말켓 (온라인 자율거래)">말켓 (온라인 자율거래)</a></li><li><a href="/hp/pa/pp/PAPP4040/list1.do" title="국내경매">국내경매</a></li><li><a href="/hp/pa/pp/PP0150C_005_002_001_001.do" title="외국경매소식">외국경매소식</a></li><li><a href="/hp/pa/pp/PP0160C_005_002_001_002.do" title="외국경매평가자료">외국경매평가자료</a></li></ul></li></ul></li><li><a href="#none" title="종축개량지원">종축개량지원</a><ul class="depth02"><li><a href="/hp/pa/pp/PP0210C_008_001.do" title="K-Nicks 사업 안내">K-Nicks 사업 안내</a><ul class="depth03"></ul></li><li><a href="/hp/pa/pp/PP0220C_008_002.do" title="마이K닉스 사업 안내">마이K닉스 사업 안내</a><ul class="depth03"></ul></li><li><a href="/hp/pa/pp/PAHI3500/index.do" title="마이K닉스 신청">마이K닉스 신청</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="말산업컨설팅/매뉴얼">말산업컨설팅/매뉴얼</a><ul class="depth02"><li><a href="#none" title="말산업컨설팅">말산업컨설팅</a><ul class="depth03"><li><a href="/hp/pa/pp/PP0170C_006_001_001.do" title="말산업컨설팅안내">말산업컨설팅안내</a></li><li><a href="/hp/pa/pp/PAPP5010/form.do" title="말산업컨설팅신청">말산업컨설팅신청</a></li></ul></li><li><a href="/hp/pa/pp/PAPP5030/form.do" title="생산농가컨설팅신청">생산농가컨설팅신청</a><ul class="depth03"></ul></li><li><a href="/hp/pa/pp/PP0180C_006_003.do" title="표준매뉴얼">표준매뉴얼</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth02"><li><a href="/hp/pa/pp/PP0190C_007_001.do" title="지원사업공지사항">지원사업공지사항</a><ul class="depth03"></ul></li><li><a href="/hp/pa/pp/PP0200C_007_002.do" title="지원사업자료실">지원사업자료실</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/pp/main.do" title="지원사업 메인"><span style="color:greenyellow;">지원사업 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="승마" id="orRoot"onclick="fnMoveSubMain('or','/hp/pa/or/main.do')"><span>승마</span></a><ul class="depth"><li><a href="#none" title="승마안내">승마안내</a><ul class="depth02"><li><a href="/hp/pa/or/OR0010C_001_001.do" title="승마란?">승마란?</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/OR0020C_001_002.do" title="승마의기초">승마의기초</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/OR0030C_001_003.do" title="재활힐링승마">재활힐링승마</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="승마장안내">승마장안내</a><ul class="depth02"><li><a href="javascript:void(0);" title="전국승마장지도" onclick="fnOpenWindow('https://www.horsepia.com/hp/pa/hh/PAHH2330/viewPop.do', '전국승마장지도', '1920', '1024');">전국승마장지도</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/PAOR4010/list.do" title="승마장검색">승마장검색</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/OR0070C_002_001.do" title="그린승마존(협력승마시설)">그린승마존(협력승마시설)</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="기승능력인증제">기승능력인증제</a><ul class="depth02"><li><a href="#none" title="기승능력인증제안내">기승능력인증제안내</a><ul class="depth03"><li><a href="/hp/pa/or/OR0040C_003_001_001.do" title="기승능력인증제란?">기승능력인증제란?</a></li><li><a href="/hp/pa/or/OR0050C_003_001_002.do" title="인증시험 시행 지침">인증시험 시행 지침</a></li><li><a href="/hp/pa/or/OR0061C_003_001_004.do" title="자주 묻는 질문">자주 묻는 질문</a></li><li><a href="/hp/pa/or/OR0062C_003_001_005.do" title="관련 매뉴얼">관련 매뉴얼</a></li></ul></li><li><a href="/hp/pa/or/PAOR1010/list.do" title="(응시자)시험신청">(응시자)시험신청</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/PAOR1020/list.do" title="(응시자)결과확인">(응시자)결과확인</a><ul class="depth03"></ul></li><li><a href="#none" title="(응시자)인증서 신청">(응시자)인증서 신청</a><ul class="depth03"><li><a href="/hp/pa/or/PAOR1030T01/list.do" title="일반등급(온라인 출력)">일반등급(온라인 출력)</a></li><li><a href="/hp/pa/or/PAOR1030T02/list.do" title="포니등급(온라인 출력)">포니등급(온라인 출력)</a></li><li><a href="/hp/pa/or/PAOR1030T03/list.do" title="일반등급 배지신청">일반등급 배지신청</a></li></ul></li><li><a href="#none" title="(심사위원) 참여 신청">(심사위원) 참여 신청</a><ul class="depth03"><li><a href="/hp/pa/or/PAOR1040/intro.do" title="심사위원 신청">심사위원 신청</a></li><li><a href="/hp/pa/or/PAOR1060/list.do" title="심사위원 보수교육 신청">심사위원 보수교육 신청</a></li><li><a href="/hp/pa/or/PAOR1050/list.do" title="심사참여공고및신청">심사참여공고및신청</a></li></ul></li></ul></li><li><a href="#none" title="힐링승마 지원사업">힐링승마 지원사업</a><ul class="depth02"><li><a href="/hp/pa/or/OR0080C_004_001.do" title="힐링승마 지원사업 안내">힐링승마 지원사업 안내</a><ul class="depth03"></ul></li><li><a href="#none" title="힐링승마 지원사업 신청">힐링승마 지원사업 신청</a><ul class="depth03"><li><a href="/hp/pa/or/OR0090C_004_002_001.do" title="신청자격및선정">신청자격및선정</a></li><li><a href="/hp/pa/or/PAOR2010/intro.do" title="승마체험참여신청">승마체험참여신청</a></li></ul></li><li><a href="/hp/pa/or/PAOR2020/list.do" title="체험 후기">체험 후기</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="학생승마 지원사업">학생승마 지원사업</a><ul class="depth02"><li><a href="#none" title="사업 안내">사업 안내</a><ul class="depth03"><li><a href="/hp/pa/or/OR0131C_006_001_001.do" title="사업 안내">사업 안내</a></li><li><a href="/hp/pa/or/OR0132C_006_001_002.do" title="학생승마FAQ">학생승마FAQ</a></li><li><a href="/hp/pa/or/OR0133C_006_001_003.do" title="관련매뉴얼">관련매뉴얼</a></li></ul></li><li><a href="#none" title="참여 신청">참여 신청</a><ul class="depth03"><li><a href="/hp/pa/or/OR0134C_006_002_001.do" title="신청방법">신청방법</a></li><li><a href="/hp/pa/or/PASR1030/info.do" title="신청하기">신청하기</a></li></ul></li><li><a href="#none" title="수업 준비">수업 준비</a><ul class="depth03"><li><a href="/hp/pa/or/OR0135C_006_003_001.do" title="교육자료">교육자료</a></li><li><a href="/hp/pa/or/PASR1031/index.do" title="퀴즈풀이">퀴즈풀이</a></li></ul></li><li><a href="/hp/pa/or/OR0137C_006_004.do" title="지자체 담당자 연락처">지자체 담당자 연락처</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="유소년(청소년) 승마단">유소년(청소년) 승마단</a><ul class="depth02"><li><a href="/hp/pa/or/OR0138C_007_001.do" title="유소년(청소년) 승마단 안내">유소년(청소년) 승마단 안내</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/PAOR5010/list.do" title="유소년(청소년) 승마단 목록">유소년(청소년) 승마단 목록</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="승마대회">승마대회</a><ul class="depth02"><li><a href="/hp/pa/or/OR0100C_005_001.do" title="승마대회안내">승마대회안내</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/PAOR3010/list.do" title="대회별 성적정보">대회별 성적정보</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/PAOR3012/list.do" title="마필별 성적정보">마필별 성적정보</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth02"><li><a href="/hp/pa/or/OR0110C_009_001.do" title="승마공지사항">승마공지사항</a><ul class="depth03"></ul></li><li><a href="/hp/pa/or/OR0120C_009_002.do" title="승마자료실">승마자료실</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/or/main.do" title="승마 메인"><span style="color:greenyellow;">승마 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="교육·일자리" id="teRoot"onclick="fnMoveSubMain('te','/hp/pa/te/main.do')"><span>교육·일자리</span></a><ul class="depth"><li><a href="#none" title="말직업">말직업</a><ul class="depth02"><li><a href="/hp/pa/te/TE0010C_001_001.do" title="말산업소개">말산업소개</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="교육기관소개">교육기관소개</a><ul class="depth02"><li><a href="/hp/pa/te/TE0110C_002_001.do" title="말산업인력교육체계">말산업인력교육체계</a><ul class="depth03"></ul></li><li><a href="/hp/pa/te/TE0120C_002_002.do" title="양성기관소개">양성기관소개</a><ul class="depth03"></ul></li><li><a href="/hp/pa/te/TE0130C_002_003.do" title="교육기관및시설안내">교육기관및시설안내</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="신규인력양성교육">신규인력양성교육</a><ul class="depth02"><li><a href="#none" title="교육과정안내">교육과정안내</a><ul class="depth03"><li><a href="/hp/pa/te/TE0140C_003_001_001.do" title="말산업전문인력양성(학생/교사)">말산업전문인력양성(학생/교사)</a></li></ul></li><li><a href="/hp/pa/te/PATE1010/list.do" title="원서접수">원서접수</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP2030/list.do" title="접수결과조회">접수결과조회</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP2100/list.do" title="수료증발급">수료증발급</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="재직자/사업주교육">재직자/사업주교육</a><ul class="depth02"><li><a href="/hp/pa/te/TE0170C_004_001.do" title="컨소시엄사업안내">컨소시엄사업안내</a><ul class="depth03"></ul></li><li><a href="#none" title="교육과정안내">교육과정안내</a><ul class="depth03"><li><a href="/hp/pa/te/TE0180C_004_002_001.do" title="교육과정별안내">교육과정별안내</a></li><li><a href="/hp/pa/te/TE0190C_004_002_002.do" title="연간교육일정">연간교육일정</a></li></ul></li><li><a href="#none" title="교육참여신청">교육참여신청</a><ul class="depth03"><li><a href="/hp/pa/te/PATE2021/list.do" title="접수교육과정목록">접수교육과정목록</a></li><li><a href="/hp/pa/te/PATE2022/list.do" title="지원현황">지원현황</a></li></ul></li><li><a href="/hp/pa/mp/PAMP2110/list.do" title="수료이력관리">수료이력관리</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="인건비 지원">인건비 지원</a><ul class="depth02"><li><a href="/hp/pa/te/TE0210C_005_001.do" title="인건비 지원 사업 안내">인건비 지원 사업 안내</a><ul class="depth03"></ul></li><li><a href="/hp/pa/te/PATE3010/form.do" title="신규 채용 인력 DB 등록">신규 채용 인력 DB 등록</a><ul class="depth03"></ul></li><li><a href="/hp/pa/te/PATE3020/form.do" title="말사업체 DB 등록">말사업체 DB 등록</a><ul class="depth03"></ul></li><li><a href="#none" title="인건비 지원 사업 신청">인건비 지원 사업 신청</a><ul class="depth03"><li><a href="/hp/pa/te/PATE3040/list.do" title="근로자 참여신청">근로자 참여신청</a></li><li><a href="/hp/pa/te/PATE3030/list.do" title="사업자 참여신청">사업자 참여신청</a></li></ul></li></ul></li><li><a href="#none" title="채용/인재정보">채용/인재정보</a><ul class="depth02"><li><a href="/hp/pa/te/PATE4010/list.do" title="채용정보">채용정보</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth02"><li><a href="/hp/pa/te/TE0220C_009_001.do" title="교육·일자리 공지사항">교육·일자리 공지사항</a><ul class="depth03"></ul></li><li><a href="/hp/pa/te/TE0230C_009_002.do" title="교육·일자리 자료실">교육·일자리 자료실</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/te/main.do" title="교육·일자리 메인"><span style="color:greenyellow;">교육·일자리 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="말산업자격" id="hqRoot"onclick="fnMoveSubMain('hq','/hp/pa/hq/main.do')"><span>말산업자격</span></a><ul class="depth"><li><a href="#none" title="자격제도안내">자격제도안내</a><ul class="depth02"><li><a href="#none" title="말산업자격증안내">말산업자격증안내</a><ul class="depth03"><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="국가자격">국가자격</a></li><li><a href="/hp/pa/hq/HQ0020C_001_001_002.do" title="민간자격(승마지도사)">민간자격(승마지도사)</a></li></ul></li><li><a href="/hp/pa/hq/HQ0030C_001_002.do" title="자격증취득절차">자격증취득절차</a><ul class="depth03"></ul></li><li><a href="#none" title="자격증종류안내">자격증종류안내</a><ul class="depth03"><li><a href="/hp/pa/hq/HQ0040C_001_003_001.do" title="말조련사">말조련사</a></li><li><a href="/hp/pa/hq/HQ0050C_001_003_002.do" title="재활승마지도사">재활승마지도사</a></li><li><a href="/hp/pa/hq/HQ0060C_001_003_003.do" title="장제사">장제사</a></li><li><a href="/hp/pa/hq/HQ0070C_001_003_004.do" title="승마지도사">승마지도사</a></li></ul></li></ul></li><li><a href="/hp/pa/hq/PAHQ1010/intro.do" title="시험전형안내">시험전형안내</a></li><li><a href="/hp/pa/hq/PAHQ2010/list.do" title="원서접수">원서접수</a></li><li><a href="/hp/pa/hq/PAHQ3010/list.do" title="합격자/답안공개">합격자/답안공개</a></li><li><a href="/hp/pa/hq/PAHQ4010/intro.do" title="자격증발급신청">자격증발급신청</a></li><li><a href="/hp/pa/hq/PAHQ4020/index.do" title="자격증진위확인">자격증진위확인</a></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth02"><li><a href="/hp/pa/hq/HQ0080C_009_001.do" title="말산업자격공지사항">말산업자격공지사항</a><ul class="depth03"></ul></li><li><a href="/hp/pa/hq/HQ0090C_009_002.do" title="말산업자격자료실">말산업자격자료실</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/hq/main.do" title="말산업자격 메인"><span style="color:greenyellow;">말산업자격 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="현황 통계" id="ssRoot"onclick="fnMoveSubMain('ss','/hp/pa/ss/main.do')"><span>현황 통계</span></a><ul class="depth"><li><a href="javascript:void(0);" title="말산업실태현황" onclick="fnOpenWindow('/hp/pa/ss/PASS1081/viewPop.do', '말산업실태현황', '1080', '905');">말산업실태현황</a></li><li><a href="#none" title="말현황">말현황</a><ul class="depth02"><li><a href="#none" title="말등록현황">말등록현황</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS1010/index.do" title="등록말현황(조회일기준)">등록말현황(조회일기준)</a></li></ul></li><li><a href="#none" title="더러브렛현황">더러브렛현황</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS1020/index.do" title="경주마 현황">경주마 현황</a></li><li><a href="/hp/pa/ss/PASS1030/index.do" title="번식마 현황">번식마 현황</a></li><li><a href="/hp/pa/ss/PASS1040/index.do" title="육성마 현황">육성마 현황</a></li></ul></li><li><a href="#none" title="일반마현황">일반마현황</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS1050/index.do" title="일반마 현황">일반마 현황</a></li><li><a href="/hp/pa/ss/PASS1060/index.do" title="주요 품종별 현황">주요 품종별 현황</a></li></ul></li><li><a href="/hp/pa/ss/PASS1070/index.do" title="지역별 소재지/소유자현황">지역별 소재지/소유자현황</a><ul class="depth03"></ul></li><li><a href="/hp/pa/ss/PASS1090/index.do" title="식용사용금지약물투여현황">식용사용금지약물투여현황</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="말통계">말통계</a><ul class="depth02"><li><a href="#none" title="등록통계">등록통계</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS2010/index.do" title="등록구분 통계">등록구분 통계</a></li></ul></li><li><a href="#none" title="더러브렛 통계">더러브렛 통계</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS2030/index.do" title="수입마 통계">수입마 통계</a></li><li><a href="/hp/pa/ss/PASS2040/index.do" title="번식마 통계">번식마 통계</a></li><li><a href="/hp/pa/ss/PASS2020/index.do" title="번식생산 통계">번식생산 통계</a></li><li><a href="/hp/pa/ss/PASS2060/index.do" title="경주마 퇴역통계">경주마 퇴역통계</a></li><li><a href="/hp/pa/ss/PASS2070/index.do" title="경매통계">경매통계</a></li></ul></li><li><a href="#none" title="일반마 통계">일반마 통계</a><ul class="depth03"><li><a href="/hp/pa/ss/PASS2080/index.do" title="생산국별 통계">생산국별 통계</a></li><li><a href="/hp/pa/ss/PASS2100/index.do" title="번식마 통계">번식마 통계</a></li></ul></li></ul></li><li><a href="	/hp/pa/ss/SS0010C_001_001.do" title="말산업자료실">말산업자료실</a></li><li><a href="/hp/pa/ss/main.do" title="현황 통계 메인"><span style="color:greenyellow;">현황 통계 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="고객센터" id="ccRoot"onclick="fnMoveSubMain('cc','/hp/pa/cc/main.do')"><span>고객센터</span></a><ul class="depth"><li><a href="/hp/pa/cc/CC0010C_001.do" title="공지사항">공지사항</a></li><li><a href="/hp/pa/cc/CC0020C_002.do" title="자료실">자료실</a></li><li><a href="https://www.kra.co.kr/voc/faq/faqList.do?menuId=skr0381_skr03811" target="_blank" title="Q&A">Q&A</a></li><li><a href="https://www.kra.co.kr/voc/faq/faqList.do?menuId=skr0381_skr03811" target="_blank" title="FAQ">FAQ</a></li><li><a href="#none" title="입찰안내">입찰안내</a><ul class="depth02"><li><a href="/hp/pa/cc/PACC1010/list.do" title="입찰공고">입찰공고</a><ul class="depth03"></ul></li><li><a href="/hp/pa/cc/PACC1020/list.do" title="발주계획">발주계획</a><ul class="depth03"></ul></li><li><a href="/hp/pa/cc/PACC1030/list.do" title="사전규격안내">사전규격안내</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/cc/CC0080C_005.do" title="업무담당자안내">업무담당자안내</a></li><li><a href="/hp/pa/cc/main.do" title="고객센터 메인"><span style="color:greenyellow;">고객센터 메인</span></a></li></ul></li></li></li></li></li></li></li></li></li></li><li><a href="#none" title="마이페이지" id="mpRoot"onclick="fnMoveSubMain('mp','/hp/pa/mp/PAMP/mainList.do')"><span>마이페이지</span></a><ul class="depth"><li><a href="#none" title="My신청관리">My신청관리</a><ul class="depth02"><li><ul class="depth03"></ul></li><li><ul class="depth03"></ul></li><li><a href="#none" title="산업관계자정보등록">산업관계자정보등록</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP1310/index.do" title="말소유자">말소유자</a></li><li><a href="/hp/pa/mp/PAMP1020/index.do" title="승마장">승마장</a></li><li><a href="/hp/pa/mp/PAMP1030/index.do" title="유소년(청소년) 승마단">유소년(청소년) 승마단</a></li></ul></li><li><a href="/hp/pa/mp/PASR3010/index.do" title="학생승마 지자체담당자등록">학생승마 지자체담당자등록</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PASR1010/index.do" title="학생승마 정보 등록/수정">학생승마 정보 등록/수정</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="신청조회">신청조회</a><ul class="depth02"><li><a href="#none" title="말산업">말산업</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP2010/list.do" title="힐링승마">힐링승마</a></li><li><a href="/hp/pa/mp/PASR1060/list.do" title="학생승마">학생승마</a></li><li><a href="/hp/pa/mp/PAMP2020/list.do" title="자격검정">자격검정</a></li><li><a href="/hp/pa/mp/PAMP2030/list.do" title="교육과정">교육과정</a></li><li><a href="/hp/pa/mp/PAMP2040/list.do" title="인건비 지원">인건비 지원</a></li><li><a href="/hp/pa/mp/PAMP2050/list.do" title="컨설팅">컨설팅</a></li><li><a href="/hp/pa/mp/PAMP2070/list.do" title="기승능력인증">기승능력인증</a></li><li><a href="/hp/pa/mp/PAMP2080/list.do" title="기승능력인증심사위원">기승능력인증심사위원</a></li></ul></li><li><a href="#none" title="자격증명서/인증서">자격증명서/인증서</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP2090/list.do" title="자격검정">자격검정</a></li><li><a href="/hp/pa/mp/PAMP2100/list.do" title="인재교육">인재교육</a></li><li><a href="/hp/pa/mp/PAMP2110/list.do" title="컨소시엄">컨소시엄</a></li><li><a href="/hp/pa/mp/PAMP2120/list1.do" title="기승능력인증">기승능력인증</a></li></ul></li></ul></li><li><a href="#none" title="수수료">수수료</a><ul class="depth02"><li><a href="/hp/pa/mp/PAMP3010/index.do" title="납부내역">납부내역</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP3020/index.do" title="환불조회">환불조회</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="말소유자">말소유자</a><ul class="depth02"><li><a href="#none" title="더러브렛 신청/조회">더러브렛 신청/조회</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP4310/index.do" title="번식등록">번식등록</a></li><li><a href="/hp/pa/mp/PAMP4070/index.do" title="씨수말보고서 제출">씨수말보고서 제출</a></li><li><a href="/hp/pa/mp/PAMP4360/index.do" title="씨암말보고서 제출">씨암말보고서 제출</a></li><li><a href="/hp/pa/mp/PAMP4380/index.do" title="수입마등재신청">수입마등재신청</a></li><li><a href="/hp/pa/mp/PAMP4330/index.do" title="마명부여">마명부여</a></li><li><a href="/hp/pa/mp/PAMP4340/index.do" title="마명변경">마명변경</a></li><li><a href="/hp/pa/mp/PAMP4320/index.do" title="등록말변동사항">등록말변동사항</a></li><li><a href="/hp/pa/mp/PAMP4370/index.do" title="경주마등록신청">경주마등록신청</a></li><li><a href="/hp/pa/mp/PAMP4390/index.do" title="씨수말교배내역">씨수말교배내역</a></li><li><a href="/hp/pa/mp/PAMP4400/index.do" title="씨암말교배내역">씨암말교배내역</a></li></ul></li><li><a href="#none" title="일반마 신청/조회">일반마 신청/조회</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP4010/index.do" title="기초/혈통/번식등록">기초/혈통/번식등록</a></li><li><a href="/hp/pa/mp/PAMP4030/index.do" title="등록말변동사항">등록말변동사항</a></li><li><a href="/hp/pa/mp/PAMP4040/index.do" title="마명부여">마명부여</a></li><li><a href="/hp/pa/mp/PAMP4050/index.do" title="마명변경">마명변경</a></li><li><a href="/hp/pa/mp/PAMP4060/index.do" title="유전자(DNA)감정">유전자(DNA)감정</a></li><li><a href="/hp/pa/mp/PAMP4140/index.do" title="승용말시범생산신청">승용말시범생산신청</a></li><li><a href="/hp/pa/mp/PAMP4110/index.do" title="정액발송신청">정액발송신청</a></li><li><a href="/hp/pa/mp/PAMP4150/index.do" title="승용말시범생산보조금지급내역">승용말시범생산보조금지급내역</a></li></ul></li><li><a href="#none" title="신청/조회 공통">신청/조회 공통</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP4120/index.do" title="말증명서발급신청확인">말증명서발급신청확인</a></li><li><a href="/hp/pa/mp/PAMP4020/index.do" title="소재지등록신청">소재지등록신청</a></li><li><a href="/hp/pa/mp/PAMP4130/index.do" title="수입조사료쿼터신청">수입조사료쿼터신청</a></li><li><a href="/hp/pa/mp/PAMP4160/index.do" title="생산장려금지급내역">생산장려금지급내역</a></li><li><a href="/hp/pa/mp/PAMP4180/index.do" title="씨암말입퇴사신청내역(장수)">씨암말입퇴사신청내역(장수)</a></li><li><a href="/hp/pa/mp/PAMP4170/index.do" title="말켓 (온라인 자율거래)">말켓 (온라인 자율거래)</a></li></ul></li><li><a href="#none" title="My 소유마 조회">My 소유마 조회</a><ul class="depth03"><li><a href="/hp/pa/mp/PAMP4190/index.do" title="My 소유마 조회 (목록형)">My 소유마 조회 (목록형)</a></li><li><a href="/hp/pa/mp/PAMP4191/index.do" title="My 소유마 조회 (카드형)">My 소유마 조회 (카드형)</a></li></ul></li><li><a href="/hp/pa/mp/PAMP4200/index.do" title="말 소유변동 승인">말 소유변동 승인</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP4250/index.do" title="마이K닉스 신청/조회">마이K닉스 신청/조회</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="승마장주">승마장주</a><ul class="depth02"><li><a href="/hp/pa/mp/PAMP5010/index.do" title="승마장변경등록">승마장변경등록</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP5020/list.do" title="승마장강습현황">승마장강습현황</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP5030/list.do" title="기승능력자체시행신청">기승능력자체시행신청</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP5040/list.do" title="포니등급합격자등록">포니등급합격자등록</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PASR2010/list.do" title="학생승마 배정인원관리">학생승마 배정인원관리</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PASR2020/list.do" title="학생승마 현황조회">학생승마 현황조회</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="기승능력인증심사위원">기승능력인증심사위원</a><ul class="depth02"><li><a href="/hp/pa/mp/PAMP8010/list.do" title="시험 결과 입력">시험 결과 입력</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP8020/list.do" title="심사위원 확인서 발급">심사위원 확인서 발급</a><ul class="depth03"></ul></li><li><a href="/hp/pa/mp/PAMP2080/list.do" title="심사이력관리">심사이력관리</a><ul class="depth03"></ul></li></ul></li><li><a href="#none" title="마주등록">마주등록</a><ul class="depth02"><li><a href="/hp/pa/mp/PAMP7010/index.do" title="신규마주등록">신규마주등록</a><ul class="depth03"></ul></li></ul></li><li><a href="/hp/pa/mp/PAMP/mainList.do" title="마이페이지 메인"><span style="color:greenyellow;">마이페이지 메인</span></a></li></ul></li><li></ul></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></li></ul>
+			<button type="button" class="btn_sitemap_close">사이트맵 닫기</button>
+		</div>
+	</div>
+</nav>
+<!-- //사이트맵 -->
+			
+
+
+
+<nav id="gnb">
+	<a href="/hp/pa/main.do" class="btn_global_home">HOME</a>
+
+	<ul id="gnb02">
+		<li><a href="/hp/pa/hh/main.do">말이력·등록</a></li>
+		
+		<li><a href="/hp/pa/pp/main.do">지원 사업</a></li>
+		<li><a href="/hp/pa/or/main.do">승마</a></li>
+		<li><a href="/hp/pa/te/main.do">교육·일자리</a></li>
+		<li><a href="/hp/pa/hq/main.do">말산업자격</a></li>
+		<li><a href="/hp/pa/ss/main.do">현황·통계</a></li>
+		<li><a href="/hp/pa/cc/main.do">고객 센터</a></li>
+		<li><a href="/hp/pa/mp/PAMP/mainList.do">마이 페이지</a></li>
+	</ul>
+	<script>
+		
+		function themeClass() {
+			var li = $("#gnb > ul > li");
+			var liStm = $(".sitemap > .wrap > ul > li");
+			var theme = -1;
+			var themeDefault = "";
+			if ( $("body").is(".hi") ){ if (deviceType.isMobile) {theme = 0;} else {theme = 0;} themeDefault = "hh" }
+			else if ( $("body").is(".hh") ){ if (deviceType.isMobile) {theme = 0;} else {theme = 0;}  themeDefault = "hh" }
+			else if ( $("body").is(".pp") ){ theme = 1; themeDefault = "pp" }
+			else if ( $("body").is(".or") ){ theme = 2; themeDefault = "or" }
+			else if ( $("body").is(".te") ){ theme = 3; themeDefault = "te" }
+			else if ( $("body").is(".hq") ){ theme = 4; themeDefault = "hq" }
+			else if ( $("body").is(".ss") ){ theme = 5; themeDefault = "ss" }
+			else if ( $("body").is(".cc") ){ theme = 6; themeDefault = "cc" }
+			else if ( $("body").is(".mp") ){ theme = 7; themeDefault = "mp" }
+
+			
+
+			if ( theme < 0 ){
+				$(".sitemap .wrap > ul > .on").removeClass("on");
+			}
+			else if ( theme >= 0 ){
+				li.eq(theme).addClass("on");
+				liStm.removeClass("on").eq(theme).addClass("on");
+			};
+
+			return themeDefault;
+		};
+
+		$(function() {
+			themeClass();
+		});
+	</script>
+</nav>
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="login_search_wrap">
+	
+	
+	<form id="totalSearchGnbForm" name="totalSearchGnbForm" method="POST" action="/hp/pa/ac/PAAC8010/index.do" class="global_search_form">
+		<fieldset>
+			<legend>검색</legend>
+			
+			<label for="totalSearchGnbTxt" class="lb_global_search"><input type="text" id="totalSearchGnbTxt" name="totalSearchTxt" title="검색어 입력" placeholder="통합검색" /></label>
+			<button type="button" id="totalSearchGnbBtn" class="btn_global_search">검색</button>
+		</fieldset>
+	</form>
+	
+
+	
+
+	
+	<div class="global_login on" id="divLogin">
+		
+		
+		<p class="txt_global_login lock"><a href="#none">로그인후 이용하세요.</a></p>
+		<form action="#none" class="global_login_form">
+			<fieldset>
+				<legend>로그인</legend>
+				<div class="global_login_inp_box">
+					<label for="userId"><input type="text" id="userId" name="usrId" title="아이디 입력" placeholder="아이디" /></label>
+					<label for="userPw"><input type="password" id="userPw" name="usrPw" title="비밀번호 입력" placeholder="비밀번호" /></label>
+				</div>
+
+				
+				
+
+				
+				<span class="chkrdo">
+					<input type="checkbox" id="chk_cell_id_remember" class="chk_group" data-group="chk_choice">
+					<label for="chk_cell_id_remember" style="font-size:14px;color:#FFFFFF">아이디 기억하기</label>
+				</span>
+				
+				<button type="button" class="btn_global_login" id="btnLogin">로그인</button>
+				<div class="global_login_link">
+					<a href="javascript:void(0)" onclick="fnLink('https://www.kra.co.kr/memb/joinGuide.do')">회원가입</a>
+					<a href="javascript:void(0)" onclick="fnLink('https://www.kra.co.kr/memb/idFind.do')">ID찾기</a>
+					<a href="javascript:void(0)" onclick="fnLink('https://www.kra.co.kr/memb/pwFind.do')">PW찾기</a>
+				</div>
+			</fieldset>
+		</form>
+		
+
+		
+		
+	</div>
+	
+	
+</div>
+
+
+<script type="text/javascript">
+
+var gSearchClickYn = 'N';
+
+$(document).ready(function(){
+
+	
+	$("#btnLogin").on("click", function() {
+
+		if ($.trim($("#userId").val()) == "") {
+			MessagePopup.alert("회원로그인 아이디를 입력하십시오.", {callback:function(){$("#userId").focus();} });
+			return;
+		}
+		if ($.trim($("#userPw").val()) == "") {
+			MessagePopup.alert("회원로그인 비밀번호를 입력하십시오.", {callback:function(){$("#userPw").focus();} });
+			return;
+		}
+
+		//
+		NetFunnel_Action({action_id:'pa_act_01'},function(ev,ret){
+		//
+			$.ajax({
+				url:'/hp/pa/ac/PAAC1000/selectData.do',
+				type:'post',
+				dataType:'json',
+				data:{},
+				success:function(data){
+					if (data.status) {
+						var rsa = new RSAKey();
+						rsa.setPublic(data.param1, data.param2);
+						
+						var uid  = $.trim($("#userId").val().toLocaleLowerCase());
+						var id   = rsa.encrypt(uid); 
+						var pwd  = rsa.encrypt($.trim($("#userPw").val()));
+
+						var stateful = $("#chk_stateful").is(":checked")?"Y":"N";
+						
+
+						
+						var chk = $("#chk_cell_id_remember").is(":checked") == true;
+
+						$.ajax({
+							url:'/hp/pa/ac/PAAC1000/procData.do',
+							type:'post',
+							dataType:'json',
+							data:{usrId: id, usrPw: pwd, param: data.message, stateful: stateful},
+							success:function(data){
+								//
+								NetFunnel_Complete();
+								//
+								if (data.result == 'successp') {
+									$("#divLogin").html(data.html);
+									//
+
+									//
+									
+									//
+
+									
+									//
+									if(chk){
+										fnSetCookie("horsepia_uid", uid, 30);
+									}else{
+										fnSetCookie("horsepia_uid", null, 0);
+									}
+									//
+
+									if (data.stateful == 'Y') {
+										
+										
+									}
+
+									
+									
+									var locationUrl = location.href;
+									if(locationUrl.indexOf('PAPP4030/list.do') > 0    ||
+										locationUrl.indexOf('PAOR1010/list.do') > 0   ||
+										locationUrl.indexOf('PAOR1010/detail.do') > 0) {
+										window.location.reload();
+									}
+
+									//
+
+									
+									if(data.msLinkListAdd != "" && data.msLinkListAdd != undefined) {
+										$("#msLinkList").append(data.msLinkListAdd);
+										$("#menuLinkList").append(data.menuLinkListAdd);
+									}
+
+								} else if (data.result == 'drtm') {
+									//
+									MessagePopup.alert(data.msg, {warning:true, callback:function(){
+										location.href = "https://www.kra.co.kr/memb/login.do";
+									}});
+									//
+
+									//
+
+								} else {
+									MessagePopup.alert(data.result);
+								}
+							},
+							error: function(err) {
+								//
+								NetFunnel_Complete();
+								//
+								MessagePopup.alert(err.responseText, {warning:true});
+							}
+						});
+					} else {
+						//
+						NetFunnel_Complete();
+						//
+						MessagePopup.alert(ret);
+					}
+				},
+				error: function(err) {
+					//
+					NetFunnel_Complete();
+					//
+					MessagePopup.alert(err.responseText, {warning:true});
+				}
+			});
+		//
+		});
+		//
+
+	});
+
+	$("#userId").on("keypress", function() {
+		if(event.keyCode=='13'){
+			$("#btnLogin").trigger("click");
+		}
+	});
+
+	$("#userPw").on("keypress", function() {
+		if(event.keyCode=='13'){
+			$("#btnLogin").trigger("click");
+		}
+	});
+
+	
+
+//	
+
+	$("#totalSearchGnbTxt").on("keydown", function(event) {
+		var keyCode = event.which || event.keyCode || event.charCode;
+		if (keyCode == 13) {
+			event.preventDefault();
+			$("#totalSearchGnbBtn").trigger("click");
+			return false;
+		}
+	});
+
+	
+	$("#totalSearchGnbBtn").on("click", function(event) {
+		if (isEmpty($.trim($("#totalSearchGnbTxt").val()))) {
+			MessagePopup.alert("검색어를 입력해 주세요.", { warning: false, callback: function() {
+				$("#totalSearchGnbTxt").val("")
+				$("#totalSearchGnbTxt").focus();
+			} });
+			return false;
+		}
+
+		if (gSearchClickYn != "Y") {
+			gSearchClickYn = "Y";
+			window.setTimeout("fnReleaseSearch()",5000);
+			$("#totalSearchGnbForm").submit();
+		}
+
+
+	});
+	
+	$("#submainTotalSearchGnbBtn").on("click", function(event) {
+
+		if (isEmpty($.trim($("#submainTotalSearchGnbTxt").val()))) {
+			MessagePopup.alert("등록말 검색어를 입력해 주세요.", { warning: false, callback: function() {
+				$("#submainTotalSearchGnbTxt").val("")
+				$("#submainTotalSearchGnbTxt").focus();
+			} });
+			return false;
+		}
+
+		$("#submainTotalSearchGnbForm").submit();
+	});
+
+	$("#submainTotalSearchGnbTxt").on("keypress", function() {
+		if(event.keyCode=='13'){
+			if (isEmpty($.trim($("#submainTotalSearchGnbTxt").val()))) {
+				MessagePopup.alert("등록말 검색어를 입력해 주세요.", { warning: false, callback: function() {
+					$("#submainTotalSearchGnbTxt").val("");
+					$("#submainTotalSearchGnbTxt").focus();
+				} });
+				return false;
+			}
+
+			$("#submainTotalSearchGnbForm").submit();
+		}
+	});
+
+//	
+	$("#chk_cell_id_remember").on("click", function() {
+		var chk = $("#chk_cell_id_remember").is(":checked") == true;
+		if(!chk){
+			fnSetCookie("horsepia_uid", null, 0);
+		}
+	});
+
+	var horsepia_uid_cookie = fnGetCookie('horsepia_uid');
+	
+
+	if(horsepia_uid_cookie != null && horsepia_uid_cookie != "" && horsepia_uid_cookie != undefined) {
+		$("#chk_cell_id_remember").prop("checked", true);
+		$("#userId").val(horsepia_uid_cookie);
+		fnSetCookie("horsepia_uid", horsepia_uid_cookie, 30);
+	}
+//	
+
+	
+
+	
+		
+	
+
+});
+
+function fnReleaseSearch() {
+	gSearchClickYn = 'N';
+}
+
+
+//
+function fnSetCookie(name, value, expiredays)
+{
+	var todayDate = new Date();
+	todayDate.setDate(todayDate.getDate() + expiredays);
+	
+	document.cookie = name + "=" + escape( value ) + "; path=/; expires=" + todayDate.toUTCString() + ";";
+
+}
+
+function fnGetCookie(cKey) {
+	var allcookies = document.cookie;
+	var cookies = allcookies.split("; ");
+	for (var i = 0; i < cookies.length; i++) {
+		var keyValues = cookies[i].split("=");
+		if (keyValues[0] == cKey) {
+			return unescape(keyValues[1]);
+		}
+	}
+	return "";
+}
+//
+
+</script>
+			
+
+
+
+
+<nav id="lnb">
+	<h2>말산업자격</h2>
+	<ul>
+		<li class="on"><a href="#none" title="자격제도안내">자격제도안내</a><ul class="depth" style="display: block;"><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="말산업자격증안내">말산업자격증안내</a><ul class="depth02"><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="국가자격">국가자격</a></li><li><a href="/hp/pa/hq/HQ0020C_001_001_002.do" title="민간자격(승마지도사)">민간자격(승마지도사)</a></li></ul></li><li><a href="/hp/pa/hq/HQ0030C_001_002.do" title="자격증취득절차">자격증취득절차</a></li><li><a href="/hp/pa/hq/HQ0040C_001_003_001.do" title="자격증종류안내">자격증종류안내</a><ul class="depth02"><li><a href="/hp/pa/hq/HQ0040C_001_003_001.do" title="말조련사">말조련사</a></li><li><a href="/hp/pa/hq/HQ0050C_001_003_002.do" title="재활승마지도사">재활승마지도사</a></li><li><a href="/hp/pa/hq/HQ0060C_001_003_003.do" title="장제사">장제사</a></li><li><a href="/hp/pa/hq/HQ0070C_001_003_004.do" title="승마지도사">승마지도사</a></li></ul></li></ul></li><li><a href="/hp/pa/hq/PAHQ1010/intro.do" title="시험전형안내">시험전형안내</a></li><li><a href="/hp/pa/hq/PAHQ2010/list.do" title="원서접수">원서접수</a></li><li><a href="/hp/pa/hq/PAHQ3010/list.do" title="합격자/답안공개">합격자/답안공개</a></li><li><a href="/hp/pa/hq/PAHQ4010/intro.do" title="자격증발급신청">자격증발급신청</a></li><li><a href="/hp/pa/hq/PAHQ4020/index.do" title="자격증진위확인">자격증진위확인</a></li><li><a href="#none" title="커뮤니티">커뮤니티</a><ul class="depth"><li><a href="/hp/pa/hq/HQ0080C_009_001.do" title="말산업자격공지사항">말산업자격공지사항</a></li><li><a href="/hp/pa/hq/HQ0090C_009_002.do" title="말산업자격자료실">말산업자격자료실</a></li></ul></li>
+	</ul>
+</nav>
+
+
+			
+
+
+
+
+<footer id="footer" class="pcOnly">
+	<div class="wrap">
+		<ul class="etc_link_list">
+			<li><a href="https://www.kra.co.kr/voc/park/transInfo1.do?menuId=skr0385_skr03851_skr038511" target="_blank">찾아오시는 길</a></li>
+			<li><a href="#none" class="btn_sitemap_footer_link">사이트 맵</a></li>
+			
+			
+			<li><a href="http://www.kra.co.kr/etc/personPolicy.do" target="_blank" style="color:#ffcf4d;font-weight: bold;font-size: medium;">개인정보처리방침</a></li>
+			<li><a href="https://www.kra.co.kr/board/op/smypg06.do?menuId=smypg_smypg06" target="_blank">이용약관</a></li>
+			<li><a href="/hp/pa/cc/CC0080C_005.do">담당자 연락처</a></li>
+		</ul>
+		<div class="etc_site_list">
+			<div class="slt_box global_slt_box">
+				<a href="#none" class="btn_slt">유관단체사이트 바로가기</a>
+				<ul>
+					<li><a href="https://www.lrf.or.kr/index.do" target="_blank" title="새창열림">렛츠런재단</a></li>
+					<li><a href="https://www.rhof.or.kr/index_action.do?link_menu_id=00000000&amp;service_id=intro&amp;service_tp=S_INTRO&amp;count_yn=Y" target="_blank" title="새창열림">농어촌희망재단</a></li>
+					<li><a href="http://www.sroa.or.kr/home/index.phtml" target="_blank" title="새창열림">서울마주협회</a></li>
+					<li><a href="https://www.ktba.co.kr/" target="_blank" title="새창열림">한국경주마생산자협회</a></li>
+					<li><a href="https://m.facebook.com/koreajockeys/" target="_blank" title="새창열림">한국경마기수협회</a></li>
+					<li><a href="https://jeju.go.kr/livestock/index.htm" target="_blank" title="새창열림">제주축산진흥원</a></li>
+				</ul>
+			</div>
+			<div class="slt_box global_slt_box">
+				<a href="#none" class="btn_slt">패밀리사이트 바로가기</a>
+				<ul>
+					<li><a href="https://www.kra.co.kr/main.do" target="_blank" title="새창열림">한국마사회</a></li>
+					<li><a href="https://park.kra.co.kr/intro" target="_blank" title="새창열림">렛츠런파크</a></li>
+					
+					<li><a href="https://studbook.kra.co.kr" target="_blank" title="새창열림">말혈통</a></li>
+					<li><a href="https://ebid.kra.co.kr/main/home.do" target="_blank" title="새창열림">전자입찰</a></li>
+					<li><a href="https://cc.kra.co.kr" target="_blank" title="새창열림">지사·문화센터</a></li>
+					<li><a href="https://recruit.kra.co.kr" target="_blank" title="새창열림">채용정보</a></li>
+				</ul>
+			</div>
+		</div>
+		<p class="copyright">COPYRIGHT HORSEPIA ALL RIGHTS RESERVED.</p>
+	</div>
+</footer>
+
+			<button type="button" class="btn_menu_close">(mobile) 메뉴 닫기</button>
+		</div>
+	</header>
+
+	<div id="content">
+		<div class="wrap">
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div class="tit_header" >
+		
+		<div class="location">
+			<ul>
+				
+				<li>
+					<a href="/hp/pa/hq/main.do" class="home">home</a>
+					<a href="/hp/pa/hq/main.do" title="말산업자격"><span>말산업자격</span></a>
+				</li>
+				
+				
+				<li><div class="slt_box"><a href="#none" class="btn_slt" title="자격제도안내 닫힘"><span>자격제도안내</span></a><ul><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="자격제도안내" >자격제도안내</a></li><li><a href="/hp/pa/hq/PAHQ1010/intro.do" title="시험전형안내" >시험전형안내</a></li><li><a href="/hp/pa/hq/PAHQ2010/list.do" title="원서접수" >원서접수</a></li><li><a href="/hp/pa/hq/PAHQ3010/list.do" title="합격자/답안공개" >합격자/답안공개</a></li><li><a href="/hp/pa/hq/PAHQ4010/intro.do" title="자격증발급신청" >자격증발급신청</a></li><li><a href="/hp/pa/hq/PAHQ4020/index.do" title="자격증진위확인" >자격증진위확인</a></li><li><a href="/hp/pa/hq/HQ0080C_009_001.do" title="커뮤니티" >커뮤니티</a></li></ui></div></li><li><div class="slt_box"><a href="#none" class="btn_slt" title="말산업자격증안내 닫힘"><span>말산업자격증안내</span></a><ul><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="말산업자격증안내" >말산업자격증안내</a></li><li><a href="/hp/pa/hq/HQ0030C_001_002.do" title="자격증취득절차" >자격증취득절차</a></li><li><a href="/hp/pa/hq/HQ0040C_001_003_001.do" title="자격증종류안내" >자격증종류안내</a></li></ui></div></li><li><div class="slt_box"><a href="#none" class="btn_slt" title="국가자격 닫힘"><span>국가자격</span></a><ul><li><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="국가자격" >국가자격</a></li><li><a href="/hp/pa/hq/HQ0020C_001_001_002.do" title="민간자격(승마지도사)" >민간자격(승마지도사)</a></li></ui></div></li>
+			</ul>
+		</div>
+		<div class="tit_area">
+			<h2 class="tit01" id="locationMenuTitle">국가자격</h2>
+		</div>
+		
+	</div>
+
+			
+			
+			<div class="con_body">
+				
+				
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- con_body -->
+<!-- div class="con_body" -->
+	
+	
+<div class="tab01 n02">
+  <ul>
+    
+     <li class="on"><a href="/hp/pa/hq/HQ0010C_001_001_001.do" title="선택됨"><span>국가자격</span></a></li>
+    
+     <li><a href="/hp/pa/hq/HQ0020C_001_001_002.do" ><span>민간자격</span></a></li>
+    
+  </ul>
+</div>
+  
+  	
+<!-- 국가자격제도 안내 -->
+<div class="tit_area_sec"> 
+<h3 class="tit02 icon">국가자격제도 안내</h3></div>
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon"> 법적근거:국가자격(말산업 육성법 제11조) </h4></div>
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">발급기관 : 농림축산식품부장관</h4></div>
+<ul class="list06"> 
+<li class="blt_point02">정부통합콜센터 국번없이 110</li> 
+<li class="blt_point02">홈페이지 : <a href="http://www.mafra.go.kr">http://www.mafra.go.kr</a></li> 
+<li class="blt_point02">소재지 : 세종특별자치시 다솜2로 94 정부세종청사 농림축산식품부</li> 
+</ul>
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">시행기관 : 한국마사회</h4></div>
+<div class="isb_group_box row"> 
+<ul class="list06"> 
+<li class="blt_point02">전화번호 : 02-509-2881~2, 2884</li> 
+<li class="blt_point02">이메일 : kra1065@kra.co.kr</li> 
+</ul> 
+<ul class="list06"> 
+<li class="blt_point02">홈페이지 : <a href="http://www.horsepia.com">http://www.horsepia.com</a></li> 
+<li class="blt_point02">소재지 : 경기도 과천시 경마공원대로 107</li> 
+</ul></div><!-- 국가자격제도 안내 --><!-- 말산업 관련 자격 정의 -->
+<div class="content_wrap type02"> 
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">말산업 관련 자격 정의</h4></div> 
+<table class="tbl01 col"> 
+<caption>구분, 정의로 구성 된 말산업 관련 자격 정의</caption> 
+<colgroup> 
+<col style="width: 20%;" /> 
+<col /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th scope="col">구분</th> 
+<th scope="col">정의</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td>말조련사</td> 
+<td class="left">말의 용도별 조련, 말의 능력향상 등 말 조련에 관한 업무(경마장에서 경주마를 조련하는 행위는 제외)를 수행하는 사람</td> 
+</tr> 
+<tr> 
+<td>재활승마지도사</td> 
+<td class="left">승마를 통하여 신체적&middot; 정신적 장애를 치료하도록 지도하는 업무를 수행하는 사람</td> 
+</tr> 
+<tr> 
+<td>장제사</td> 
+<td class="left">말발굽 깎기, 편자의 제작 등 장제업무를 수행하는 사람</td> 
+</tr> 
+</tbody> 
+</table></div><!-- 말산업 관련 자격 정의 --><!-- 필기 및 실기시험 -->
+<div class="content_wrap type02"> 
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">필기 및 실기시험</h4></div> 
+<div class="tbl_board_wrap"> 
+<table class="tbl01 col"> 
+<caption>구분, 말조련사, 장제사, 재활승마지도사, 응시자격으로 구성 된 필기 및 실기시험 안내</caption> 
+<colgroup> 
+<col style="width: 10%;" /> 
+<col style="width: 10%;" /> 
+<col style="width: 25%;" /> 
+<col style="width: 25%;" /> 
+<col style="width: 30%;" /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th scope="col" colspan="2">구분</th> 
+<th scope="col">말조련사</th> 
+<th scope="col">장제사</th> 
+<th scope="col">재활승마지도사</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td rowspan="5">시험<br /> 과목</td> 
+<td rowspan="4">필기</td> 
+<td>마술학</td> 
+<td>장제학의 장제이론</td> 
+<td>마술학</td> 
+</tr> 
+<tr> 
+<td>마학</td> 
+<td>말의 해부 및 생리</td> 
+<td>마학</td> 
+</tr> 
+<tr> 
+<td>말보건관리</td> 
+<td>말관련 상식 및<br /> 법규</td> 
+<td>재활승마이론</td> 
+</tr> 
+<tr> 
+<td>말관련 상식 및<br /> 법규</td> 
+<td></td> 
+<td>말관련 상식 및<br /> 법규</td> 
+</tr> 
+<tr> 
+<td>실기</td> 
+<td>마술, 말조련 및 관리실무</td> 
+<td>장제실무</td> 
+<td>마술, 재활승마실무</td> 
+</tr> 
+<tr> 
+<td colspan="2">합격기준</td> 
+<td colspan="3" class="left">과목 당 100점 만점 기준<br /> 각 과목 40점 이상이고 전 과목 평균 60점 이상 </td> 
+</tr> 
+<tr> 
+<td colspan="2">응시자격</td> 
+<td colspan="3" class="left"> 
+<ul class="list05"> 
+<li class="blt_point02">만 17세 이상자 <em>응시연령 기산일 : 필기시험일&nbsp;기준</em></li> 
+<li class="blt_point02">공통 제한요건 <em>피성년후견인 또는 피한정후견인</em> <em>정신질환자(다만, 정신건강의학과전문의가 업무를 수행할 수 있다고 인정하는 사람은 예외)</em> <em>마약이나 향정신성 의약품 중독자</em> <em>자격취소 후 3년 미경과자</em><em>부정행위로 시험의 정지 또는 무효 처분을 받거나 취소 처분일부터 3년 미경과자</em></li> 
+</ul></td> 
+</tr> 
+</tbody> 
+</table></div></div><!-- 필기 및 실기시험 --><!-- 최종합격예정자 사후심사 제도 -->
+<div class="content_wrap type02"> 
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">최종합격예정자 사후심사 제도</h4></div> 
+<table class="tbl01 col"> 
+<caption>관련근거, 제출서류로 구성 된 최종합격예정자 사후심사 제도</caption> 
+<colgroup> 
+<col style="width: 22%;" /> 
+<col /> 
+</colgroup> 
+<thead> 
+<tr> 
+<th scope="col">관련근거</th> 
+<th scope="col">제출서류</th> 
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td>말산업육성법 제13조<br /> (결격사유 및 자격취소)</td> 
+<td class="left"> 
+<p>1. 후견 등기사항 부존재 증명서 또는 행정정보 공동이용 사전동의서 1부</p> 
+<p>2. 정신보건법 제3조 제1호에 따른 정신질환자가 아님을 증명하는 의사진단서 또는 자동차운전면허증 사본 1부</p> 
+<p>3. 마약&middot;대마(大麻) 또는 향정신성의약품 중독자가 아님을 증명하는 의사진단서 또는 자동차운전면허증 사본 1부</p></td> 
+</tr> 
+</tbody> 
+</table></div><!-- 최종합격예정자 사후심사 제도 -->
+
+<!-- 말산업 관련 국가자격별 취득현황 -->
+<div class="content_wrap type02"> 
+<div class="tit_area_sec"> 
+<h4 class="tit10 icon">말산업 관련 국가자격별 취득현황</h4></div> 
+<div class="tbl_board_wrap"> 
+<table class="tbl01 col"> 
+<caption>구분, 1회(2012)부터 14회(2025)까지, 합계로 구성 된 말산업 관련 국가자격별 취득현황</caption> 
+<colgroup> 
+<col /> 
+</colgroup> 
+<colgroup> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+<col style="width: 6%;" /> 
+</colgroup> 
+<colgroup> 
+<col style="width: 6%;" /> 
+</colgroup><tfoot> 
+<tr> 
+<th scope="row">계</th> 
+<td>19</td> 
+<td>40</td> 
+<td>56</td> 
+<td>77</td> 
+<td>107</td> 
+<td>108</td> 
+<td>127</td> 
+<td>106</td> 
+<td>132</td> 
+<td>140</td> 
+<td>94</td> 
+<td>130</td> 
+<td>121</td>
+<td>100</td> 
+<td>1,357</td> 
+</tr></tfoot> 
+<thead> 
+<tr> 
+<th scope="col">구분</th> 
+<th scope="col">1회 
+<p> (2012)</p></th> 
+<th scope="col">2회 
+<p> (2013)</p></th> 
+<th scope="col">3회 
+<p> (2014)</p></th> 
+<th scope="col">4회 
+<p> (2015)</p></th> 
+<th scope="col">5회 
+<p> (2016)</p></th> 
+<th scope="col">6회 
+<p> (2017)</p></th> 
+<th scope="col">7회 
+<p> (2018)</p></th> 
+<th scope="col">8회 
+<p> (2019)</p></th> 
+<th scope="col">9회 
+<p> (2020)</p></th> 
+<th scope="col">10회 
+<p> (2021)</p></th> 
+<th scope="col">11회 
+<p> (2022)</p></th> 
+<th scope="col">12회 
+<p> (2023)</p></th> 
+<th scope="col">13회 
+<p> (2024)</p></th>
+<th scope="col">14회 
+<p> (2025)</p></th> 
+<th scope="col">계</th>
+</tr> 
+</thead> 
+<tbody> 
+<tr> 
+<td>말조련사</td> 
+<td>5</td> 
+<td>14</td> 
+<td>19</td> 
+<td>34</td> 
+<td>47</td> 
+<td>63</td> 
+<td>81</td> 
+<td>59</td> 
+<td>72</td> 
+<td>89</td> 
+<td>48</td> 
+<td>87</td> 
+<td>78</td>
+<td>62</td>
+<td>758</td> 
+</tr> 
+<tr> 
+<td>장제사</td> 
+<td>2</td> 
+<td>7</td> 
+<td>3</td> 
+<td>12</td> 
+<td>23</td> 
+<td>11</td> 
+<td>6</td> 
+<td>12</td> 
+<td>7</td> 
+<td>8</td> 
+<td>6</td> 
+<td>5</td> 
+<td>3</td> 
+<td>4</td> 
+<td>109</td> 
+</tr> 
+<tr> 
+<td>재활승마지도사</td> 
+<td>12</td> 
+<td>19</td> 
+<td>34</td> 
+<td>31</td> 
+<td>37</td> 
+<td>34</td> 
+<td>40</td> 
+<td>35</td> 
+<td>53</td> 
+<td>43</td> 
+<td>40</td> 
+<td>38</td> 
+<td>40</td> 
+<td>34</td> 
+<td>490</td> 
+</tr> 
+</tbody> 
+</table></div></div><!-- 말산업 관련 국가자격별 취득현황 -->
+
+
+	
+	<!-- jsp:include page="/WEB-INF/jsp/common/satisfactionWrap.jsp" / -->
+	
+
+<!-- /div -->
+<!-- //con_body -->
+
+				
+
+
+<script type="text/javascript">
+
+
+$(document).ready(function(){
+
+	$("#btnCC0080C").on("click", function() {
+
+		location.href = "/hp/pa/cc/CC0080C_005.do";
+
+	});
+
+	$("#btnStsfctn").on("click", function() {
+		fnStsfctnTx();
+	});
+
+	$("#btnStsfctnMo").on("click", function() {
+		fnStsfctnTx();
+	});
+
+});
+
+function fnStsfctnTx() {
+
+	var menuId = "HQ0010C";
+	var point = $('div.chkarea').find('input:radio[name=grade]:checked').val();
+
+	
+
+	var datas = {'menuId': menuId, 'point': point};
+
+	$.ajax({
+		type: 'post'
+		, url:  '/hp/pa/ac/PAAC1000/stsfctnTx.do'
+		, dataType : 'json'
+		, data: datas
+		, success: function(data) {
+			if (data.code == "PA0000") {
+				MessagePopup.alert(data.msg, {warning:false});
+			} else {
+				
+				loadingBar.end();
+				if (data._system_.retCode == "9996") {
+					MessagePopup.alert("로그인이 필요합니다.", {warning:false});
+				} else {
+					MessagePopup.alert(data.msg, {warning:true, callback:function(){$("#"+data.focus).focus();}});
+				}
+
+				return false;
+			}
+		}
+		, error: function (jqXHR, textStatus, errorThrown) {
+			if (jqXHR.responseText && $.trim(jqXHR.responseText).length > 0) {
+				var errObj = jqXHR.responseJSON || $.parseJSON(jqXHR.responseText);
+				MessagePopup.alert(errObj.retMsg || errObj._system_.retMsg);
+			}
+			loadingBar.end();
+		}
+	});
+}
+
+</script>
+
+
+
+	<!-- 만족도 조사 -->
+	<div class="satisfaction_wrap">
+		<div class="satisfaction">
+			<div class="chkarea">
+				<h3>홈페이지 품질향상을 위한 만족도 조사 <span>현재 열람하신 정보에 대해 만족하시나요?</span></h3>
+
+				<ul>
+					<li>
+						<span class="chkrdo">
+							<input type="radio" id="rdo_cell_satisfaction_01" name="grade" value="100" checked>
+							<label for="rdo_cell_satisfaction_01">매우만족</label>
+						</span>
+					</li>
+					<li>
+						<span class="chkrdo">
+							<input type="radio" id="rdo_cell_satisfaction_02" name="grade" value="80"  >
+							<label for="rdo_cell_satisfaction_02">대체로 만족</label>
+						</span>
+					</li>
+					<li>
+						<span class="chkrdo">
+							<input type="radio" id="rdo_cell_satisfaction_03" name="grade" value="60" >
+							<label for="rdo_cell_satisfaction_03">보통</label>
+						</span>
+					</li>
+					<li>
+						<span class="chkrdo">
+							<input type="radio" id="rdo_cell_satisfaction_04" name="grade" value="40" >
+							<label for="rdo_cell_satisfaction_04">대체로 불만족</label>
+						</span>
+					</li>
+					<li>
+						<span class="chkrdo">
+							<input type="radio" id="rdo_cell_satisfaction_05" name="grade" value="20" >
+							<label for="rdo_cell_satisfaction_05">매우 불만족</label>
+						</span>
+					</li>
+				</ul>
+
+				<button type="button" id="btnStsfctn" class="btn s17 c06 r02 partici pcOnly fright" title="참여">참여</button>
+				<button type="button" id="btnStsfctnMo" class="partici moOnly" title="설문참여"></button>
+			</div>
+
+			<div class="contact">
+				<h3>담당자 연락처</h3>
+				<button type="button" class="btn goto" id="btnCC0080C" title="바로가기">바로가기</button>
+			</div>
+		</div>
+	</div>
+	<!-- 만족도 조사 -->
+
+
+
+			</div>
+
+		</div>
+	</div>
+
+	
+
+
+
+
+
+<footer id="footer" class="moOnly" >
+	<div class="wrap">
+		<ul class="etc_link_list">
+			<li><a href="https://www.kra.co.kr/voc/park/transInfo1.do?menuId=skr0385_skr03851_skr038511" target="_blank">찾아오시는 길</a></li>
+			<li><a href="#none" class="btn_sitemap_footer_link">사이트 맵</a></li>
+			
+			
+			<li><a href="http://www.kra.co.kr/etc/personPolicy.do" target="_blank" style="color:#ffcf4d;font-weight: bold;font-size: medium;">개인정보처리방침</a></li>
+			<li><a href="https://www.kra.co.kr/board/op/smypg06.do?menuId=smypg_smypg06" target="_blank">이용약관</a></li>
+			<li><a href="/hp/pa/cc/CC0080C_005.do">담당자 연락처</a></li>
+		</ul>
+		<div class="etc_site_list">
+			<div class="slt_box global_slt_box">
+				<a href="#none" class="btn_slt">유관단체사이트 바로가기</a>
+				<ul>
+					<li><a href="https://www.lrf.or.kr/index.do" target="_blank" title="새창열림">렛츠런재단</a></li>
+					<li><a href="https://www.rhof.or.kr/index_action.do?link_menu_id=00000000&amp;service_id=intro&amp;service_tp=S_INTRO&amp;count_yn=Y" target="_blank" title="새창열림">농어촌희망재단</a></li>
+					<li><a href="http://www.sroa.or.kr/home/index.phtml" target="_blank" title="새창열림">서울마주협회</a></li>
+					<li><a href="https://www.ktba.co.kr/" target="_blank" title="새창열림">한국경주마생산자협회</a></li>
+					<li><a href="https://m.facebook.com/koreajockeys/" target="_blank" title="새창열림">한국경마기수협회</a></li>
+					<li><a href="https://jeju.go.kr/livestock/index.htm" target="_blank" title="새창열림">제주축산진흥원</a></li>
+				</ul>
+			</div>
+			<div class="slt_box global_slt_box">
+				<a href="#none" class="btn_slt">패밀리사이트 바로가기</a>
+				<ul>
+					<li><a href="https://www.kra.co.kr/main.do" target="_blank" title="새창열림">한국마사회</a></li>
+					<li><a href="https://park.kra.co.kr/intro" target="_blank" title="새창열림">렛츠런파크</a></li>
+					
+					<li><a href="https://studbook.kra.co.kr" target="_blank" title="새창열림">말혈통</a></li>
+					<li><a href="https://ebid.kra.co.kr/main/home.do" target="_blank" title="새창열림">전자입찰</a></li>
+					<li><a href="https://cc.kra.co.kr" target="_blank" title="새창열림">지사·문화센터</a></li>
+				</ul>
+			</div>
+		</div>
+		<p class="copyright">Copyright HORSEPIA All Rights Reserved.</p>
+	</div>
+</footer>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="dim" data-z-index="999">&nbsp;</div>
+
+
+<script>
+
+var loadingBar = {
+	start : function (msg, options) {
+		if(msg != null && msg != null){
+			$(".txt_loading").html(msg);
+		}
+		if (options) {
+			// z-index 설정 값
+			if (options.zIndex) {
+				$("div.loading").css("z-index", options.zIndex);
+			}
+		}
+		$("div.loading").addClass("on");
+	},
+	end : function () {
+		$("div.loading").removeClass("on");
+		$(".txt_loading").html("로딩중 입니다.<br /> 잠시만 기다려 주시기 바랍니다.");
+		$("div.loading").css("z-index", 1000);
+	}
+}
+</script>
+<div class="loading" style="z-index: 5000;"><!-- class="on"이면, 열립니다. -->
+	<div class="loading_wrap">
+		<p class="txt_loading">로딩중 입니다.<br /> 잠시만 기다려 주시기 바랍니다.</p>
+	</div>
+</div>
+
+
+<Script>
+
+var MessagePopup = {
+	alert: function(msg, options) {
+		$("#alert_txt_pop").html(msg);
+		if (options) {
+			// 경고 여부 설정
+			if (options.warning) {
+				$("#popup_alert").addClass("alert");
+			} else {
+				$("#popup_alert").addClass("infor");
+			}
+			// focus 설정
+			if (options.focus && $.trim(options.focus).length > 0) {
+				$("#hidFocusObjectId").val(options.focus);
+			}
+			// callbackFunc 설정
+			if (options.callback && typeof options.callback == "function") {
+				this.callbackFunc = options.callback;
+			}
+			// url 설정
+			if (options.url && $.trim(options.url).length > 0) {
+				$("#hidHrefUrl").val(options.url);
+			}
+		}
+
+		$("#popup_alert").css("z-index", 11000);
+		$('<div id="MessagePopup-dim" class="dim"/>').css({ display: "block", "z-index": 10000 }).appendTo($("body")).show();
+		$("#popup_alert").show();
+
+		var userAgent = navigator.userAgent.toLocaleLowerCase();
+		var browser = "";
+
+		if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+			browser = "IOS";
+		}
+		else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+			browser = "AOS";
+		}
+
+		if (browserType.isSafari) {
+			browser = "IOS";
+		}
+
+		if (browserType.isiOSSafari) {
+			browser = "IOS";
+		}
+
+		
+		if(browser == "IOS"){
+			$("body").css("touch-action","none");
+			$("#popup_alert").find(".pop_content").css("touch-action","none");
+		}
+
+		// Alert 창의 확인 버튼으로 포커스 이동
+		$("#popup_alert_ok_btn").focus();
+	},
+	close: function() {
+
+		var userAgent = navigator.userAgent.toLocaleLowerCase();
+		var browser = "";
+
+		if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+			browser = "IOS";
+		}
+		else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+			browser = "AOS";
+		}
+
+		if (browserType.isSafari) {
+			browser = "IOS";
+		}
+
+		if (browserType.isiOSSafari) {
+			browser = "IOS";
+		}
+
+		
+		if(browser == "IOS"){
+			$("body").removeAttr("style");
+			$("#popup_alert").find(".pop_content").removeAttr("style");
+		}
+
+		$("#alert_txt_pop").html("");
+		$("#popup_alert").hide();
+		$("#MessagePopup-dim").remove();
+		$("#popup_alert").removeClass("alert infor");
+
+		// close 클릭시 포커스를 잃어버려서 한번 더 포커스를 줌
+		if ($("#hidFocusObjectId").val() != null && $("#hidFocusObjectId").val() != "") {
+			$obj = $("#" + $("#hidFocusObjectId").val());
+			$("html, body").scrollTop($obj.scrollTop());
+			$obj.focus();
+		}
+		// callback 함수 실행
+		if (this.callbackFunc && typeof this.callbackFunc == "function") {
+			this.callbackFunc.call(null);
+		}
+		this.callbackFunc = null;
+		// 로딩바 닫기
+		if (loadingBar) loadingBar.end();
+		if ($("#hidHrefUrl").val() != null && $("#hidHrefUrl").val() != "") {
+			location.href = $("#hidHrefUrl").val();
+		}
+	}
+};
+</script>
+<div id="popup_alert" class="popup system" tabindex="0">
+	<input type="hidden" id="hidFocusObjectId" />
+	<input type="hidden" id="hidHrefUrl" />
+	<div class="pop_wrap">
+		<div class="pop_content">
+			<p id="alert_txt_pop" class="txt_pop"></p>
+			<div class="btn_area">
+				<button type="button" id="popup_alert_ok_btn" class="btn s05 r02" onclick="MessagePopup.close('close');">확인</button>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close" onclick="MessagePopup.close();">닫기</button>
+	</div>
+</div>
+
+
+<script>
+
+var ConfirmPopup = {
+	confirm : function (msg, callbackFunc) {
+		this.callbackFunc = callbackFunc;
+		$("#confirm_txt_pop").html(msg);
+		$("#popup_confirm").css("z-index", 10000);
+		$('<div id="ConfirmPopup-dim" class="dim"/>').css({ display: "block", "z-index": 9000 }).appendTo($("body")).show();
+		$("#popup_confirm").show();
+
+		var userAgent = navigator.userAgent.toLocaleLowerCase();
+		var browser = "";
+
+		if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+			browser = "IOS";
+		}
+		else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+			browser = "AOS";
+		}
+
+		if (browserType.isSafari) {
+			browser = "IOS";
+		}
+
+		if (browserType.isiOSSafari) {
+			browser = "IOS";
+		}
+
+		
+		if(browser == "IOS"){
+			$("body").css("touch-action","none");
+			$("#popup_confirm").find(".pop_content").css("touch-action","none");
+		}
+
+		// Confirm 창의 확인 버튼으로 포커스 이동
+		$("#popup_confirm_ok_btn").focus();
+	},
+	close : function (result) {
+
+		var userAgent = navigator.userAgent.toLocaleLowerCase();
+		var browser = "";
+
+		if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+			browser = "IOS";
+		}
+		else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+			browser = "AOS";
+		}
+
+		if (browserType.isSafari) {
+			browser = "IOS";
+		}
+
+		if (browserType.isiOSSafari) {
+			browser = "IOS";
+		}
+
+		
+		if(browser == "IOS"){
+			$("body").removeAttr("style");
+			$("#popup_confirm").find(".pop_content").removeAttr("style");
+		}
+
+		$("#confirm_txt_pop").html("");
+		$("#ConfirmPopup-dim").remove();
+		$("#popup_confirm").hide();
+		if (this.callbackFunc && typeof this.callbackFunc == "function") {
+			this.callbackFunc.call(null, result);
+		}
+		this.callbackFunc = null;
+	}
+};
+</script>
+<div id="popup_confirm" class="popup system confirm" tabindex="0">
+	<div class="pop_wrap">
+		<div class="pop_content">
+			<p id="confirm_txt_pop" class="txt_pop"></p>
+			<div class="btn_area">
+				<button type="button" id="popup_confirm_ok_btn" class="btn s05 r02 btn_pop_confirm" onclick="ConfirmPopup.close(true)">확인</button>
+				<button type="button" class="btn s05 r02 btn_pop_cancel" onclick="ConfirmPopup.close(false)">취소</button>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close">닫기</button>
+	</div>
+</div>
+<form name="frmJuso" id="frmJuso" method="post">
+	<input type="hidden" name="currentPage" id="frmJusoCurrentPage" value="1"/>
+	<input type="hidden" name="countPerPage" id="frmJusoCurrentPerPage" value="20"/>
+	<input type="hidden" name="resultType" value="json"/>
+	<input type="hidden" name="confmKey" value="U01TX0FVVEgyMDIxMDYxMTE1NDg0NzExMTI3MzM="/>
+	<input type="hidden" name="keyword" id="frmJusoKeyword" value=""/>
+</form>
+<!-- //팝업: Confirm 팝업 -->
+
+<script>
+
+
+var SearchingAddressPopup = {
+	open: function(selectFunc, options) {
+		this.resultFunc = selectFunc;
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		$("#searchAddressPopup").css("z-index", 6000);
+		$('<div id="searchAddressPopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchAddressPopup").show();
+
+		// 주소 검색 팝업의 도로명 입력 항목으로 포커스 이동
+		$("#searchAddressPopupSearchValue").focus();
+	},
+	setGridData: function(list) {
+		if (!list || list.length < 1) {
+			$("#searchAddressPopupTbody").html(
+				'<tr>' +
+					'<td colspan="3" style="height:348px;">' +
+						'<div class="no_data_search">' +
+							'<div class="no_data_wrap">' +
+								'<p class="txt_no_data">해당 정보가 없습니다.</p>' +
+							'</div>' +
+						'</div>' +
+					'</td>' +
+				'</tr>'
+			);
+			return;
+		}
+		$("#searchAddressPopupTbody").html("");
+		for (var i = 0; i < list.length; i++) {
+			var juso = list[i];
+			
+/*
+			
+				
+ */
+			var zipNo        = juso.zipNo;
+			var roadAddr     = juso.roadAddr;
+			var jibunAddr    = juso.jibunAddr;
+			var admCd        = juso.admCd;
+			var rnMgtSn      = juso.rnMgtSn;
+			var udrtYn       = juso.udrtYn;
+			var buldMnnm     = juso.buldMnnm;
+			var buldSlno     = juso.buldSlno;
+			var roadAddrEng  = juso.engAddr;
+			var jibunAddrEng = "";
+/*
+				
+				
+			
+ */
+			$("<tr/>").append($("<td/>")
+					.data("zipNo"       , zipNo)
+					.data("roadAddr"    , roadAddr)
+					.data("jibunAddr"   , jibunAddr)
+					.data("admCd"       , admCd)
+					.data("rnMgtSn"     , rnMgtSn)
+					.data("udrtYn"      , udrtYn)
+					.data("buldMnnm"    , buldMnnm)
+					.data("buldSlno"    , buldSlno)
+					.data("roadAddrEng" , roadAddrEng)
+					.data("jibunAddrEng", jibunAddrEng)
+					.text(zipNo))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectAddrValue" title="' + roadAddr + ' 주소 선택" tabindex="0"/>').text(roadAddr)))
+					.append($("<td/>").text(jibunAddr))
+					.appendTo("#searchAddressPopupTbody");
+		}
+		$("#searchAddressPopupTable").scrollTop();
+
+	},
+	close: function() {
+		$("#searchAddressPopup").hide();
+		$("#searchAddressPopup-dim").remove();
+		$("#searchAddressPopupSearchValue").val("");
+		$("#searchAddressPopupTbody").html(
+			'<tr>' +
+				'<td colspan="3" style="height:348px;">' +
+					'<div class="no_data_search">' +
+						'<div class="no_data_wrap">' +
+							'<p class="txt_no_data">주소를 검색해 주세요.</p>' +
+						'</div>' +
+					'</div>' +
+				'</td>' +
+			'</tr>'
+		);
+		this.resultFunc = null;
+
+		if (this.$focusElem && this.$focusElem.size() > 0) {
+			this.$focusElem.focus();
+		}
+	}
+};
+
+
+$(function() {
+	$(document).on("click", "a.selectAddrValue", function(event) {
+		event.preventDefault();
+
+		var $td          = $(this).parent().parent().children().eq(0);
+		var zipNo        = $td.data("zipNo");
+		var roadAddr     = $td.data("roadAddr");
+		var jibunAddr    = $td.data("jibunAddr");
+		var admCd        = $td.data("admCd");
+		var rnMgtSn      = $td.data("rnMgtSn");
+		var udrtYn       = $td.data("udrtYn");
+		var buldMnnm     = $td.data("buldMnnm");
+		var buldSlno     = $td.data("buldSlno");
+		var roadAddrEng  = $td.data("roadAddrEng");
+		var jibunAddrEng = $td.data("jibunAddrEng");
+		if (SearchingAddressPopup.resultFunc && typeof SearchingAddressPopup.resultFunc == "function") {
+			SearchingAddressPopup.resultFunc.call(
+				null,
+				$.trim(zipNo),
+				$.trim(roadAddr),
+				$.trim(admCd),
+				$.trim(rnMgtSn),
+				$.trim(udrtYn),
+				$.trim(buldMnnm),
+				$.trim(buldSlno),
+				$.trim(jibunAddr),
+				$.trim(roadAddrEng),
+				$.trim(jibunAddrEng)
+			);
+		}
+		SearchingAddressPopup.close();
+
+		return false;
+	});
+	$("#searchAddressPopupSearchValue").on("keydown", function(event) {
+		var keyCode = event.which || event.keyCode || event.charCode;
+		if (keyCode == 13) {
+			event.preventDefault();
+			$("#searchAddressPopupSearchBtn").trigger("click");
+			return false;
+		}
+	});
+	$("#searchAddressPopupSearchBtn").on("click", function(event) {
+		event.preventDefault();
+
+		var searchValue = $.trim($("#searchAddressPopupSearchValue").val());
+		if (searchValue.length < 1) {
+			$("#searchAddressPopupSearchValue").focus();
+			return;
+		}
+		
+
+/*		*/
+
+		
+/*		*/
+		$("#frmJusoKeyword").val(searchValue);
+		$("#frmJusoCurrentPage").val("1");
+		callApiInSearchAddressPopup();
+/*		*/
+
+		return false;
+	});
+
+	$("#searchAddressPopupGridCloseBtn").on("click", function(event) {
+		event.preventDefault();
+
+		SearchingAddressPopup.close();
+
+		return false;
+	});
+});
+
+/**/
+function callApiInSearchAddressPopup() {
+	$.ajax({
+		url:"//www.juso.go.kr/addrlink/addrLinkApiJsonp.do"
+		,type:"post"
+		,data:$("#frmJuso").serialize()
+		,dataType:"jsonp" // 크로스도메인으로 인한 jsonp 이용, 검색결과형식 JSON
+		,crossDomain:true
+		,success:function(jsonStr){
+			var totalCount = jsonStr.results.common.totalCount;
+
+			$("#jusoList").html("");
+			$("#pageApiInSearchAddressPopup").html("");
+			var errCode = jsonStr.results.common.errorCode;
+			var errDesc = jsonStr.results.common.errorMessage;
+
+			if(errCode != "0"){
+				alert(errCode+"="+errDesc);
+			}else{
+				if(totalCount != "0") {
+					if(jsonStr!= null){
+						SearchingAddressPopup.setGridData(jsonStr.results.juso);
+						pageMakeInSearchAddressPopup(jsonStr);
+					}
+				} else {
+					alert("입력하신 [" + $("#frmJusoKeyword").val() + "]의 도로명 주소가 없습니다. 다른 검색어로 조회하시기 바랍니다.");
+				}
+			}
+		}
+		,error: function(xhr,status, error){
+			alert("주소를 가져오는데 실패했습니다.");
+		}
+	});
+}
+
+
+function pageMakeInSearchAddressPopup(jsonStr){
+	var total      = jsonStr.results.common.totalCount; // 총건수
+	var pageNum    = parseInt($("#frmJusoCurrentPage").val());// 현재페이지
+	var paggingStr = "";
+	if (total > 0) {
+		var pageSize    = parseInt($("#frmJusoCurrentPerPage").val());
+		var totalPages  = Math.floor((total - 1) / pageSize) + 1;
+		var firstPage   = Math.floor((pageNum - 1) / pageSize) * pageSize + 1;
+		if (firstPage  <= 0) {
+			firstPage   = 1;
+		}
+		var lastPage    = firstPage - 1 + pageSize;
+		if (lastPage    > totalPages) {
+			lastPage    = totalPages;
+		}
+		var nextPage    = lastPage + 1 ;
+		var prePage     = firstPage - 5 ;
+		if (firstPage   > pageSize) {
+			paggingStr += '<a href="javascript:goPageInSearchAddressPopup(' + prePage + ');">◁</a>';
+		}
+		for (var i = firstPage; i <= lastPage; i++) {
+			if (pageNum == i)
+				paggingStr += '<strong title="현재페이지">' + i + '</strong>';
+			else
+				paggingStr += '<a href="javascript:goPageInSearchAddressPopup(' + i + ');">' + i + '</a>';
+		}
+		if (lastPage < totalPages) {
+			paggingStr += '<a href="javascript:goPageInSearchAddressPopup(' + nextPage + ');">▷</a>';
+		}
+		$("#pageApiInSearchAddressPopup").html(paggingStr);
+	}
+}
+
+function goPageInSearchAddressPopup(pageNum){
+	$("#frmJusoCurrentPage").val(pageNum);
+	callApiInSearchAddressPopup();
+}
+/**/
+</script>
+<div class="popup big" id="searchAddressPopup" style="z-index: 6000;">
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">도로명조회</h2>
+		</div>
+		<div class="pop_content">
+			<!-- 검색 -->
+			<form action="#none" class="search_form">
+				<fieldset>
+					<legend>검색</legend>
+					<div class="searchBox oneLine">
+						<div class="search_item_date_detail">
+							<dl>
+								<dt><label for="searchAddressPopupSearchValue">도로명</label></dt>
+								<dd>
+									<label><input type="text" id="searchAddressPopupSearchValue" class="inp02" title="도로명" placeholder="도로명을 입력하세요" /></label>
+								</dd>
+							</dl>
+						</div>
+						<div class="btnArea">
+							<button type="button" id="searchAddressPopupSearchBtn" class="btn r02 inquiry icon_before_onesearch" title="검색 하기"></button>
+						</div>
+					</div>
+				</fieldset>
+			</form>
+			<!-- //검색 -->
+			<!-- 그리드 -->
+			<div class="grid_area">
+
+				<div class="tbl_board_wrap" style="height: 400px;">
+					<table id="searchAddressPopupTable" class="tbl01 col">
+						<caption>주소 목록</caption>
+						<colgroup>
+							<col style="width: 20%;">
+							<col style="width: 40%;">
+							<col style="width: 40%;">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">우편번호</th>
+								<th scope="col">도로명주소</th>
+								<th scope="col">지번주소</th>
+							</tr>
+						</thead>
+						<tbody id="searchAddressPopupTbody">
+							<tr>
+								<td colspan="3" style="height:348px;">
+									<div class="no_data_search">
+										<div class="no_data_wrap">
+											<p class="txt_no_data">주소를 검색해 주세요.</p>
+										</div>
+									</div>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<div class="paging" id="pageApiInSearchAddressPopup"></div>
+			</div>
+			<!-- //그리드 -->
+		</div>
+		<button type="button" id="searchAddressPopupGridCloseBtn" class="btn_pop_close">닫기</button>
+
+	</div>
+</div>
+
+
+<script>
+
+var SearchingOwnHorsePopup = {
+	open: function(gndrGbCd, searchOpt, hrsGbCd, selectFunc, options, ownerId) {
+		$("#searchOwnHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchOwnHorsePopupHidOption").val(searchOpt);
+		$("#searchOwnHorsePopupHidHrsGbCd").val(hrsGbCd);
+		$("#searchOwnHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchOwnHorsePopup").css("z-index", 6000);
+
+		if(searchOpt == "3") {
+			$("#searchOwnHorsePopupTitle").html("미확정 마필 조회");
+		}
+		$('<div id="searchOwnHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchOwnHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchOwnHorsePopupSearchValue").focus();
+	},
+	openOneAnd100: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchOwnHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchOwnHorsePopupHidOption").val("1");
+		$("#searchOwnHorsePopupHidHrsGbCd").val("00100");
+		$("#searchOwnHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchOwnHorsePopup").css("z-index", 6000);
+
+		$('<div id="searchOwnHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchOwnHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchOwnHorsePopupSearchValue").focus();
+	},
+	openOneAnd200: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchOwnHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchOwnHorsePopupHidOption").val("1");
+		$("#searchOwnHorsePopupHidHrsGbCd").val("00200");
+		$("#searchOwnHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchOwnHorsePopup").css("z-index", 6000);
+
+		$('<div id="searchOwnHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchOwnHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchOwnHorsePopupSearchValue").focus();
+	},
+	openOneAndAll: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchOwnHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchOwnHorsePopupHidOption").val("1");
+		$("#searchOwnHorsePopupHidHrsGbCd").val("");
+		$("#searchOwnHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchOwnHorsePopup").css("z-index", 6000);
+
+		$('<div id="searchOwnHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchOwnHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchOwnHorsePopupSearchValue").focus();
+	},
+	setGridData: function(list) {
+		if (!list || list.length < 1) {
+			$("#searchOwnHorsePopupTbody").html(
+				'<tr>' +
+					'<td colspan="11" style="height:348px;">' +
+						'<div class="no_data_search">' +
+							'<div class="no_data_wrap">' +
+								'<p class="txt_no_data">해당 정보가 없습니다.</p>' +
+							'</div>' +
+						'</div>' +
+					'</td>' +
+				'</tr>'
+			);
+			return;
+		}
+		$("#searchOwnHorsePopupTbody").html("");
+		for (var i = 0; i < list.length; i++) {
+			var horse = list[i];
+			$("<tr/>").append($("<td/>")
+					.data("hrNo"       , horse.hrNo)
+					.data("bfHrno"     , horse.bfHrno)
+					.data("hrNm"       , horse.hrNm)
+					.data("engHrnm"    , horse.engHrnm)
+					.data("mc"         , horse.mc)
+					.data("engOrgNm"   , horse.engOrgNm)
+					.data("sexCd"      , horse.sexCd)
+					.data("sex"        , horse.sex)
+					.data("birthdiff"  , horse.birthdiff)
+					.data("colorCd"    , horse.colorCd)
+					.data("color"      , horse.color)
+					.data("breedCd"    , horse.breedCd)
+					.data("breed"      , horse.breed)
+					.data("owNo"       , horse.owNo)
+					.data("owNm"       , horse.owNm)
+					.data("birthday"   , horse.birthday)
+					.data("fhrNo"      , horse.fhrNo)
+					.data("fhrNm"      , horse.fhrNm)
+					.data("mhrNo"      , horse.mhrNo)
+					.data("mhrNm"      , horse.mhrNm)
+					.data("poNo"       , horse.poNo)
+					.data("poNm"       , horse.poNm)
+					.data("bsshNm"     , horse.bsshNm)
+					.data("useCd"      , horse.useCd)
+					.data("useNm"      , horse.useNm)
+					.data("prdCtyCd"   , horse.prdCtyCd)
+					.data("prdCty"     , horse.prdCty)
+					.data("age"        , horse.age)
+					.data("brNo"       , horse.brNo)
+					.data("brNm"       , horse.brNm)
+					.data("newZipCd"   , horse.newZipCd)
+					.data("newAddr1"   , horse.newAddr1)
+					.data("newAddr2"   , horse.newAddr2)
+					.data("newAddr"    , horse.newAddr)
+					.data("regDt"      , horse.regDt)
+					.data("pdgDt"      , horse.pdgDt)
+					.data("breedDt"    , horse.breedDt)
+					.data("hrsGbNm"    , horse.hrsGbNm)
+					.data("hrsGbCd"    , horse.hrsGbCd)
+					.data("rccrsNm"    , horse.rccrsNm)
+					.data("rccrsCd"    , horse.rccrsCd)
+					.data("fstRccrsCd" , horse.fstRccrsCd)
+					.data("majuValidYn", horse.majuValidYn)
+					.data("sampNoYn"   , horse.sampNoYn)
+					.text(horse.rnum))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectOwnHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.hrNo)))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectOwnHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.hrNm)))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectOwnHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.mc)))
+					.append($("<td/>").text(horse.sex))
+					.append($("<td/>").text(horse.birthdiff))
+					.append($("<td/>").text(horse.breed))
+					.append($("<td/>").text(horse.useNm))
+					.append($("<td/>").text(horse.owNm))
+					.append($("<td/>").text(horse.poNm))
+					.append($("<td/>").text(horse.rccrsNm))
+					.appendTo("#searchOwnHorsePopupTbody");
+		}
+		$("#searchOwnHorsePopupTable").scrollTop();
+
+	},
+	close: function() {
+		$("#searchOwnHorsePopup").hide();
+		$("#searchOwnHorsePopup-dim").remove();
+		$("#searchHorsePopupHidGndrGbCd").val("");
+		$("#searchHorsePopupHidOption").val("1");
+		$("#searchOwnHorsePopupSearchSel").val("1");
+		$("#searchOwnHorsePopupSearchValue").val("");
+		$("#searchOwnHorsePopupTbody").html(
+				'<tr>' +
+					'<td colspan="11" style="height:348px;">' +
+						'<div class="no_data_search">' +
+							'<div class="no_data_wrap">' +
+								'<p class="txt_no_data">소유마 마필을 검색해 주세요.</p>' +
+							'</div>' +
+						'</div>' +
+					'</td>' +
+				'</tr>'
+			);
+		this.resultFunc = null;
+
+		if (this.$focusElem && this.$focusElem.size() > 0) {
+			this.$focusElem.focus();
+		}
+	}
+};
+
+$(function() {
+	$(document).on("click", "a.selectOwnHorseValue", function(event) {
+		event.preventDefault();
+
+		var $td        = $(this).parent().parent().children().eq(0);
+		var resultData = {
+				  hrNo       : $td.data("hrNo")         /* 마번         */
+				, bfHrno     : $td.data("bfHrno")       /* (구)마번     */
+				, hrNm       : $td.data("hrNm")         /* 마명         */
+				, engHrnm    : $td.data("engHrnm")      /* 영문마명         */
+				, mc         : $td.data("mc")           /* MC칩 번호    */
+				, engOrgNm   : $td.data("engOrgNm")     /* 원마명       */
+				, sexCd      : $td.data("sexCd")        /* 성별Cd       */
+				, sex        : $td.data("sex")          /* 성별         */
+				, birthdiff  : $td.data("birthdiff")    /* 월령         */
+				, colorCd    : $td.data("colorCd")      /* 털색Cd       */
+				, color      : $td.data("color")        /* 털색         */
+				, breedCd    : $td.data("breedCd")      /* 품종Cd       */
+				, breed      : $td.data("breed")        /* 품종         */
+				, owNo       : $td.data("owNo")         /* 소유자No     */
+				, owNm       : $td.data("owNm")         /* 소유자명     */
+				, birthday   : $td.data("birthday")     /* 출생일자     */
+				, fhrNo      : $td.data("fhrNo")        /* 부마No       */
+				, fhrNm      : $td.data("fhrNm")        /* 부마명       */
+				, mhrNo      : $td.data("mhrNo")        /* 모마No       */
+				, mhrNm      : $td.data("mhrNm")        /* 모마명       */
+				, poNo       : $td.data("poNo")         /* 소재지No     */
+				, poNm       : $td.data("poNm")         /* 소재지명     */
+				, bsshNm     : $td.data("bsshNm")       /* 승마장       */
+				, useCd      : $td.data("useCd")        /* 용도Cd       */
+				, useNm      : $td.data("useNm")        /* 용도         */
+				, prdCtyCd   : $td.data("prdCtyCd")     /* 생산국Cd     */
+				, prdCty     : $td.data("prdCty")       /* 생산국       */
+				, age        : $td.data("age")          /* 나이         */
+				, brNo       : $td.data("brNo")         /* 생산자No     */
+				, brNm       : $td.data("brNm")         /* 생산자명     */
+				, newZipCd   : $td.data("newZipCd")     /* 소재지ZIP    */
+				, newAddr1   : $td.data("newAddr1")     /* 소재지주소1  */
+				, newAddr2   : $td.data("newAddr2")     /* 소재지주소2  */
+				, newAddr    : $td.data("newAddr")      /* 소재지주소   */
+				, regDt      : $td.data("regDt")        /* 기초등록일   */
+				, pdgDt      : $td.data("pdgDt")        /* 혈통등록일   */
+				, breedDt    : $td.data("breedDt")      /* 번식등록일   */
+				, hrsGbNm    : $td.data("hrsGbNm")      /* 마필구분     */
+				, hrsGbCd    : $td.data("hrsGbCd")      /* 마필구분CD    */
+				, rccrsNm    : $td.data("rccrsNm")      /* 입사경마장   */
+				, rccrsCd    : $td.data("rccrsCd")      /* 입사경마장CD */
+				, fstRccrsCd : $td.data("fstRccrsCd")   /* 최초경마장CD */
+				, majuValidYn: $td.data("majuValidYn")  /* 유효한마주YN */
+				, sampNoYn   : $td.data("sampNoYn")     /* 검체번호YN */
+		};
+
+		if (SearchingOwnHorsePopup.resultFunc && typeof SearchingOwnHorsePopup.resultFunc == "function") {
+			SearchingOwnHorsePopup.resultFunc.call(null, resultData);
+		}
+		SearchingOwnHorsePopup.close();
+
+		return false;
+	});
+	$("#searchOwnHorsePopupSearchValue").on("keydown", function(event) {
+		var keyCode = event.which || event.keyCode || event.charCode;
+		if (keyCode == 13) {
+			event.preventDefault();
+			$("#searchOwnHorsePopupSearchBtn").trigger("click");
+			return false;
+		}
+	});
+	$("#searchOwnHorsePopupSearchBtn").on("click", function(event) {
+		event.preventDefault();
+
+		
+
+		loadingBar.start("마필을 조회중입니다.", { zIndex: 9000 });
+
+		 var gubun      = $("#searchOwnHorsePopupSearchSel").val();
+		 var searchWord = $("#searchOwnHorsePopupSearchValue").val();
+		 var gndrGbCd   = $("#searchOwnHorsePopupHidGndrGbCd").val();
+		 var searchOpt  = $("#searchOwnHorsePopupHidOption").val();
+		 var hrsGbCd    = $("#searchOwnHorsePopupHidHrsGbCd").val();
+		 var ownerId    = $("#searchOwnHorsePopupHidOwnerId").val();
+
+		$.ajax({
+			type : 'post',
+			url : '/hp/pa/ac/PAAC3000/searchMyHorse.do',
+			dataType : 'json',
+			data : {
+				  "gubun"		: gubun
+				, "searchWord"	: searchWord
+				, "gndrGbCd"	: gndrGbCd
+				, "option"		: searchOpt
+				, "hrsGbCd"		: hrsGbCd
+				, "ownerId"		: ownerId
+			},
+			success : function(data) {
+				loadingBar.end();
+
+				if (data.code == "PA0000") {
+					SearchingOwnHorsePopup.setGridData(data.list);
+				} else if (data.code == "PA0099") {
+					MessagePopup.alert(data.msg, {callback:function(){SearchingOwnHorsePopup.setGridData(data.list);}});
+				} else {
+					
+					if(data._system_ == undefined) {
+						$("#hidFocusObjectId").val(data.focus);
+						MessagePopup.alert(data.msg, {callback:function(){$("#MessagePopup-dim").remove();}});
+					} else if(data._system_ != undefined && data._system_.retCode == "9996") {
+						MessagePopup.alert("로그인이 필요합니다.", {callback:function(){location.href=data.retUrl;}});
+					} else {
+						MessagePopup.alert(data.msg, {callback:function(){$("#"+data.focus).focus();$("#MessagePopup-dim").remove();}});
+					}
+				}
+
+			},
+			error : function(jqXHR, status, error) {
+				if (jqXHR.responseText && $.trim(jqXHR.responseText).length > 0) {
+					var errObj = jqXHR.responseJSON || $.parseJSON(jqXHR.responseText);
+					MessagePopup.alert((errObj.retCode || errObj._system_.retCode) + "<br/>" + (errObj.retMsg || errObj._system_.retMsg) + "<br/>");
+					console.log(jqXHR.status + " / " + jqXHR.responseText);
+				}
+			}
+		});
+
+		return false;
+	});
+
+	$("#searchOwnHorsePopupCloseBtn").on("click", function(event) {
+		event.preventDefault();
+
+		SearchingOwnHorsePopup.close();
+
+		return false;
+	});
+});
+</script>
+<div class="popup big" id="searchOwnHorsePopup" style="z-index: 6000;">
+	<input type="hidden" id="searchOwnHorsePopupHidGndrGbCd" />
+	<input type="hidden" id="searchOwnHorsePopupHidOption"  value="1" />
+	<input type="hidden" id="searchOwnHorsePopupHidHrsGbCd" value="" />
+	<input type="hidden" id="searchOwnHorsePopupHidOwnerId" value="" />
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop" id="searchOwnHorsePopupTitle">소유마 마필 조회</h2>
+		</div>
+		<div class="pop_content">
+			<!-- 검색 -->
+			<form action="#none" class="search_form">
+				<fieldset>
+					<legend>검색</legend>
+					<div class="searchBox oneLine">
+						<div class="search_item_date_detail">
+							<dl>
+								<dt><label for="searchOwnHorsePopupSearchSel">카테고리</label></dt>
+								<dd>
+									<select id="searchOwnHorsePopupSearchSel" class="slt" title="카테고리">
+										<option value="1">마명</option>
+										<option value="2">마번</option>
+										<option value="3">마이크로칩 번호</option>
+										<option value="4">소유자</option>
+										<option value="5">생산자</option>
+									</select>
+								</dd>
+								<dt><label for="searchOwnHorsePopupSearchValue">검색어</label></dt>
+								<dd>
+									<input type="text" id="searchOwnHorsePopupSearchValue" class="inp02" title="검색어" placeholder="마명, 마번, 마이크로칩 번호를 입력하세요" autocomplete="off"/>
+								</dd>
+							</dl>
+						</div>
+						<div class="btnArea">
+							<button type="button" id="searchOwnHorsePopupSearchBtn" class="btn r02 inquiry icon_before_onesearch" title="검색 하기"></button>
+						</div>
+					</div>
+				</fieldset>
+			</form>
+			<!-- //검색 -->
+			<!-- 그리드 -->
+			<div class="grid_area">
+
+				<div class="tbl_board_wrap" style="height: 400px;">
+					<table id="searchOwnHorsePopupTable" class="tbl01 col">
+						<caption>소유마 마필 목록</caption>
+						<colgroup>
+							<col style="width: 40px;">
+							<col style="width: 100px;">
+							<col style="width: 150px;">
+							<col style="width: 150px;">
+							<col style="width: 40px;">
+							<col style="width: 40px;">
+							<col style="width: 80px;">
+							<col style="width: 80px;">
+							<col style="width: 120px;">
+							<col style="width: 120px;">
+							<col style="width: 80px;">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">순번</th>
+								<th scope="col">마번</th>
+								<th scope="col">마명</th>
+								<th scope="col">MC칩 번호</th>
+								<th scope="col">성별</th>
+								<th scope="col">월령</th>
+								<th scope="col">품종</th>
+								<th scope="col">용도</th>
+								<th scope="col">소유자명</th>
+								<th scope="col">소재지명</th>
+								<th scope="col">입사경마장</th>
+							</tr>
+						</thead>
+						<tbody id="searchOwnHorsePopupTbody">
+							<tr>
+								<td colspan="11" style="height:348px;">
+									<div class="no_data_search">
+										<div class="no_data_wrap">
+											<p class="txt_no_data">소유마 마필을 검색해 주세요.</p>
+										</div>
+									</div>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+			<!-- //그리드 -->
+		</div>
+		<button type="button" id="searchOwnHorsePopupCloseBtn" class="btn_pop_close">닫기</button>
+	</div>
+</div>
+<!-- </div> -->
+
+
+<script type="text/javascript">
+
+var SearchingHorsePopup = {
+	open: function(gndrGbCd, searchOpt, hrsGbCd, selectFunc, options, ownerId) {
+		$("#searchHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchHorsePopupHidOption").val(searchOpt);
+		$("#searchHorsePopupHidHrsGbCd").val(hrsGbCd);
+		$("#searchHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchHorsePopup").css("z-index", 6000);
+		$('<div id="searchHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchHorsePopupSearchValue").focus();
+	},
+	openZeroAnd100: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchHorsePopupHidOption").val("0");
+		$("#searchHorsePopupHidHrsGbCd").val("00100");
+		$("#searchHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchHorsePopup").css("z-index", 6000);
+		$('<div id="searchHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchHorsePopupSearchValue").focus();
+	},
+	openZeroAnd200: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchHorsePopupHidOption").val("0");
+		$("#searchHorsePopupHidHrsGbCd").val("00200");
+		$("#searchHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchHorsePopup").css("z-index", 6000);
+		$('<div id="searchHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchHorsePopupSearchValue").focus();
+	},
+	openOneAndAll: function(gndrGbCd, selectFunc, options, ownerId) {
+		$("#searchHorsePopupHidGndrGbCd").val(gndrGbCd);
+		$("#searchHorsePopupHidOption").val("1");
+		$("#searchHorsePopupHidHrsGbCd").val("");
+		$("#searchHorsePopupHidOwnerId").val(ownerId);
+		if (options && options.openElement) {
+			this.$focusElem = $(options.openElement);
+		} else {
+			this.$focusElem = null;
+		}
+		this.resultFunc = selectFunc;
+		$("#searchHorsePopup").css("z-index", 6000);
+		$('<div id="searchHorsePopup-dim" class="dim"/>').css({ display: "block", "z-index": 5900 }).appendTo($("body")).show();
+		$("#searchHorsePopup").show();
+
+		// 소유마 검색 팝업의 검색어 입력 항목으로 포커스 이동
+		$("#searchHorsePopupSearchValue").focus();
+	},
+	setGridData: function(list) {
+		if (!list || list.length < 1) {
+			$("#searchHorsePopupTbody").html(
+				'<tr>' +
+					'<td colspan="15" style="height:348px;">' +
+						'<div class="no_data_search">' +
+							'<div class="no_data_wrap">' +
+								'<p class="txt_no_data">해당 정보가 없습니다.</p>' +
+							'</div>' +
+						'</div>' +
+					'</td>' +
+				'</tr>'
+			);
+			return;
+		}
+		$("#searchHorsePopupTbody").html("");
+		for (var i = 0; i < list.length; i++) {
+			var horse = list[i];
+			$("<tr/>").append($("<td/>")
+					.data("rnum"      , horse.rnum)
+					.data("hrNo"      , horse.hrNo)
+					.data("bfHrno"    , horse.bfHrno)
+					.data("hrNm"      , horse.hrNm)
+					.data("engHrnm"   , horse.engHrnm)
+					.data("mc"        , horse.mc)
+					.data("engOrgNm"  , horse.engOrgNm)
+					.data("sexCd"     , horse.sexCd)
+					.data("sex"       , horse.sex)
+					.data("birthdiff" , horse.birthdiff)
+					.data("colorCd"   , horse.colorCd)
+					.data("color"     , horse.color)
+					.data("breedCd"   , horse.breedCd)
+					.data("breed"     , horse.breed)
+					.data("owNo"      , horse.owNo)
+					.data("owNm"      , horse.owNm)
+					.data("birthday"  , horse.birthday)
+					.data("birthyear" , horse.birthyear)
+					.data("fhrNo"     , horse.fhrNo)
+					.data("fhrNm"     , horse.fhrNm)
+					.data("mhrNo"     , horse.mhrNo)
+					.data("mhrNm"     , horse.mhrNm)
+					.data("poNo"      , horse.poNo)
+					.data("poNm"      , horse.poNm)
+					.data("bsshNm"    , horse.bsshNm)
+					.data("useCd"     , horse.useCd)
+					.data("useNm"     , horse.useNm)
+					.data("prdCtyCd"  , horse.prdCtyCd)
+					.data("prdCty"    , horse.prdCty)
+					.data("age"       , horse.age)
+					.data("brNo"      , horse.brNo)
+					.data("brNm"      , horse.brNm)
+					.data("newZipCd"  , horse.newZipCd)
+					.data("newAddr1"  , horse.newAddr1)
+					.data("newAddr2"  , horse.newAddr2)
+					.data("newAddr"   , horse.newAddr)
+					.data("regDt"     , horse.regDt)
+					.data("pdgDt"     , horse.pdgDt)
+					.data("breedDt"   , horse.breedDt)
+					.data("hrGtype"   , horse.hrGtype)
+					.data("hrGtypeNm" , horse.hrGtypeNm)
+					.data("hrsGbNm"   , horse.hrsGbNm)
+					.data("hrsGbCd"   , horse.hrsGbCd)
+					.data("rccrsNm"   , horse.rccrsNm)
+					.data("rccrsCd"   , horse.rccrsCd)
+					.data("fstRccrsCd", horse.fstRccrsCd)
+					.data("lstCtrStartDt", horse.lstCtrStartDt)
+					.data("lstInctDt", horse.lstInctDt)
+					.text(horse.rnum))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.hrNo)))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.hrNm)))
+					.append($("<td/>").append($('<a href="#none" class="txt_wsp selectHorseValue" title="' + horse.hrNm + ' 마필 선택" tabindex="0"/>').text(horse.mc)))
+					.append($("<td/>").text(horse.sex))
+					.append($("<td/>").text(horse.birthyear))
+					.append($("<td/>").text(horse.birthdiff))
+					.append($("<td/>").text(horse.breed))
+					.append($("<td/>").text(horse.prdCty))
+					.append($("<td/>").text(horse.fhrNm))
+					.append($("<td/>").text(horse.mhrNm))
+					.append($("<td/>").text(horse.useNm))
+					.append($("<td/>").text(horse.owNm))
+					.append($("<td/>").text(horse.poNm))
+					.append($("<td/>").text(horse.rccrsNm))
+					.appendTo("#searchHorsePopupTbody");
+		}
+		$("#searchHorsePopupTable").scrollTop();
+
+	},
+	close: function() {
+		$("#searchHorsePopup").hide();
+		$("#searchHorsePopup-dim").remove();
+		$("#searchHorsePopupHidGndrGbCd").val("");
+		$("#searchHorsePopupHidOption").val("1");
+		$("#searchHorsePopupSearchSel").val("1");
+		$("#searchHorsePopupTbody").html(
+				'<tr>' +
+					'<td colspan="15" style="height:348px">' +
+						'<div class="no_data_search">' +
+							'<div class="no_data_wrap">' +
+								'<p class="txt_no_data">마필을 검색해 주세요.</p>' +
+							'</div>' +
+						'</div>' +
+					'</td>' +
+				'</tr>'
+			);
+		this.resultFunc = null;
+
+		if (this.$focusElem && this.$focusElem.size() > 0) {
+			this.$focusElem.focus();
+		}
+	}
+};
+
+$(function() {
+	$(document).on("click", "a.selectHorseValue", function(event) {
+		event.preventDefault();
+
+		var $td        = $(this).parent().parent().children().eq(0);
+		var resultData = {
+				  hrNo      : $td.data("hrNo")      /* 마번         */
+				, bfHrno    : $td.data("bfHrno")    /* (구)마번     */
+				, hrNm      : $td.data("hrNm")      /* 마명         */
+				, engHrnm   : $td.data("engHrnm")   /* 영문마명         */
+				, mc        : $td.data("mc")        /* MC칩 번호    */
+				, engOrgNm  : $td.data("engOrgNm")  /* 원마명       */
+				, sexCd     : $td.data("sexCd")     /* 성별Cd       */
+				, sex       : $td.data("sex")       /* 성별         */
+				, birthdiff : $td.data("birthdiff") /* 월령         */
+				, colorCd   : $td.data("colorCd")   /* 털색Cd       */
+				, color     : $td.data("color")     /* 털색         */
+				, breedCd   : $td.data("breedCd")   /* 품종Cd       */
+				, breed     : $td.data("breed")     /* 품종         */
+				, owNo      : $td.data("owNo")      /* 소유자No     */
+				, owNm      : $td.data("owNm")      /* 소유자명     */
+				, birthday  : $td.data("birthday")  /* 출생일자     */
+				, fhrNo     : $td.data("fhrNo")     /* 부마No       */
+				, fhrNm     : $td.data("fhrNm")     /* 부마명       */
+				, mhrNo     : $td.data("mhrNo")     /* 모마No       */
+				, mhrNm     : $td.data("mhrNm")     /* 모마명       */
+				, poNo      : $td.data("poNo")      /* 소재지No     */
+				, poNm      : $td.data("poNm")      /* 소재지명     */
+				, bsshNm    : $td.data("bsshNm")    /* 승마장       */
+				, useCd     : $td.data("useCd")     /* 용도Cd       */
+				, useNm     : $td.data("useNm")     /* 용도         */
+				, prdCtyCd  : $td.data("prdCtyCd")  /* 생산국Cd     */
+				, prdCty    : $td.data("prdCty")    /* 생산국       */
+				, age       : $td.data("age")       /* 나이         */
+				, brNo      : $td.data("brNo")      /* 생산자No     */
+				, brNm      : $td.data("brNm")      /* 생산자명     */
+				, newZipCd  : $td.data("newZipCd")  /* 소재지ZIP    */
+				, newAddr1  : $td.data("newAddr1")  /* 소재지주소1  */
+				, newAddr2  : $td.data("newAddr2")  /* 소재지주소2  */
+				, newAddr   : $td.data("newAddr")   /* 소재지주소   */
+				, regDt     : $td.data("regDt")     /* 기초등록일   */
+				, pdgDt     : $td.data("pdgDt")     /* 혈통등록일   */
+				, breedDt   : $td.data("breedDt")   /* 번식등록일   */
+				, hrGtype   : $td.data("hrGtype")   /* 접종마유형   */
+				, hrGtypeNm : $td.data("hrGtypeNm") /* 접종마유형명 */
+				, lstCtrStartDt : $td.data("lstCtrStartDt") /* 최근 소유 시작일 */
+				, lstInctDt : $td.data("lstInctDt") /* 최종입사일 */
+				, hrsGbNm : $td.data("hrsGbNm")
+				, hrsGbCd : $td.data("hrsGbCd")
+				, rccrsNm : $td.data("rccrsNm")
+				, rccrsCd : $td.data("rccrsCd")
+		};
+
+		if (SearchingHorsePopup.resultFunc && typeof SearchingHorsePopup.resultFunc == "function") {
+			SearchingHorsePopup.resultFunc.call(null, resultData);
+		}
+		SearchingHorsePopup.close();
+
+		return false;
+	});
+	$("#searchHorsePopupSearchValue").on("keydown", function(event) {
+		var keyCode = event.which || event.keyCode || event.charCode;
+		if (keyCode == 13) {
+			event.preventDefault();
+			$("#searchHorsePopupSearchBtn").trigger("click");
+			return false;
+		}
+	});
+	$("#searchHorsePopupSearchBtn").on("click", function(event) {
+		event.preventDefault();
+
+		var searchSel = $.trim($("#searchHorsePopupSearchSel").val());
+		if (searchSel.length < 1) {
+			$("#searchHorsePopupSearchSel").focus();
+			return;
+		}
+		var searchValue = $.trim($("#searchHorsePopupSearchValue").val());
+		if (searchValue.length < 1) {
+			MessagePopup.alert("검색어를 입력하신 후 조회하시기 바랍니다.", {callback:function(){$("#searchHorsePopupSearchValue").focus();}});
+			return;
+		}
+
+		loadingBar.start("마필을 조회중입니다.", { zIndex: 9000 });
+
+		var gubun      = $("#searchHorsePopupSearchSel").val();
+		var searchWord = $("#searchHorsePopupSearchValue").val();
+		var gndrGbCd   = $("#searchHorsePopupHidGndrGbCd").val();
+		var searchOpt  = $("#searchHorsePopupHidOption").val();
+		var hrsGbCd    = $("#searchHorsePopupHidHrsGbCd").val();
+		var ownerId    = $("#searchHorsePopupHidOwnerId").val();
+
+		var orcpyYn    = ($("#searchHorseOrcpyYn").is(":checked"))?"Y":"N";
+		var sundaeYn    = ($("#searchHorseSundaeYn").is(":checked"))?"Y":"N";
+
+		
+
+		$.ajax({
+			type : 'post',
+			url : '/hp/pa/ac/PAAC3000/searchHorse.do',
+			dataType : 'json',
+			data : {
+				  "gubun"		: gubun
+				, "searchWord"	: searchWord
+				, "gndrGbCd"	: gndrGbCd
+				, "option"		: searchOpt
+				, "hrsGbCd"		: hrsGbCd
+				, "ownerId"		: ownerId
+				, "orcpyYn"		: orcpyYn
+				, "sundaeYn"	: sundaeYn
+			},
+			success : function(data) {
+				loadingBar.end();
+
+				if (data.code == "PA0000") {
+					SearchingHorsePopup.setGridData(data.list);
+				} else {
+					SearchingHorsePopup.setGridData(data.list);
+
+					
+					if(data._system_ == undefined) {
+						$("#hidFocusObjectId").val(data.focus);
+						MessagePopup.alert(data.msg, {callback:function(){$("#MessagePopup-dim").remove();}});
+					} else if(data._system_ != undefined && data._system_.retCode == "9996") {
+						MessagePopup.alert("로그인이 필요합니다.", {callback:function(){location.href=data.retUrl;}});
+					} else {
+						MessagePopup.alert(data.msg, {callback:function(){$("#"+data.focus).focus();$("#MessagePopup-dim").remove();}});
+					}
+				}
+
+			},
+			error : function(jqXHR, status, error) {
+				if (jqXHR.responseText && $.trim(jqXHR.responseText).length > 0) {
+					var errObj = jqXHR.responseJSON || $.parseJSON(jqXHR.responseText);
+					MessagePopup.alert((errObj.retCode || errObj._system_.retCode) + "<br/>" + (errObj.retMsg || errObj._system_.retMsg) + "<br/>");
+					console.log(jqXHR.status + " / " + jqXHR.responseText);
+				}
+			}
+		});
+
+		return false;
+	});
+
+	$("#searchHorsePopupCloseBtn").on("click", function(event) {
+		event.preventDefault();
+
+		SearchingHorsePopup.close();
+
+		return false;
+	});
+
+//	
+
+});
+</script>
+<div class="popup big" id="searchHorsePopup" style="z-index: 6000;">
+	<input type="hidden" id="searchHorsePopupHidGndrGbCd" />
+	<input type="hidden" id="searchHorsePopupHidOption"  value="1" />
+	<input type="hidden" id="searchHorsePopupHidHrsGbCd" value="" />
+	<input type="hidden" id="searchHorsePopupHidOwnerId" value="" />
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">마필 조회</h2>
+		</div>
+		<div class="pop_content">
+			<!-- 검색 -->
+			<form action="#none" class="board_search_form">
+				<fieldset>
+					<legend>검색</legend>
+					<div class="searchBox oneLine">
+						<div class="search_item_date_detail search_item_date_detail_min_height_150">
+							<dl>
+								<dd class="type03">
+									<span class="chkrdo">
+									<input type="checkbox" id="searchHorseOrcpyYn" class="chk_group" data-group="chk_choice">
+									<label for="searchHorseOrcpyYn">폐사마 포함 조회</label>
+									</span>
+								</dd>
+								<dd class="type03">
+									<span class="chkrdo">
+									<input type="checkbox" id="searchHorseSundaeYn" class="chk_group" data-group="chk_choice">
+									<label for="searchHorseSundaeYn">선대마 포함 조회</label>
+									</span>
+								</dd>
+								<dt><label for="searchHorsePopupSearchSel">카테고리</label></dt>
+								<dd class="type03">
+									<select id="searchHorsePopupSearchSel" class="slt" title="카테고리">
+										<option value="1">마명</option>
+										<option value="2">마번</option>
+										<option value="3">마이크로칩 번호</option>
+										<option value="4">소유자</option>
+										<option value="5">생산자</option>
+									</select>
+								</dd>
+								<dt><label for="searchHorsePopupSearchValue">검색어</label></dt>
+								<dd>
+									<input type="text" id="searchHorsePopupSearchValue" class="inp02" title="검색어" placeholder="마명, 마번, 마이크로칩 번호를 입력하세요" autocomplete="off"/>
+								</dd>
+							</dl>
+						</div>
+						<div class="btnArea">
+							<button type="button" id="searchHorsePopupSearchBtn" class="btn r02 inquiry icon_before_onesearch" title="검색 하기"></button>
+						</div>
+					</div>
+				</fieldset>
+			</form>
+			<!-- //검색 -->
+			<!-- 그리드 -->
+			<div class="grid_area">
+
+				<div class="tbl_board_wrap" style="height: 400px;">
+					<table id="searchHorsePopupTable" class="tbl01 col">
+						<caption>마필 목록</caption>
+						<colgroup>
+							<col style="width: 40px;">
+							<col style="width: 100px;">
+							<col style="width: 150px;">
+							<col style="width: 150px;">
+							<col style="width: 40px;">
+							<col style="width: 70px;">
+							<col style="width: 40px;">
+							<col style="width: 80px;">
+							<col style="width: 80px;">
+							<col style="width: 100px;">
+							<col style="width: 100px;">
+							<col style="width: 80px;">
+							<col style="width: 120px;">
+							<col style="width: 120px;">
+							<col style="width: 80px;">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">순번</th>
+								<th scope="col">마번</th>
+								<th scope="col">마명</th>
+								<th scope="col">MC칩 번호</th>
+								<th scope="col">성별</th>
+								<th scope="col">출생년도</th>
+								<th scope="col">월령</th>
+								<th scope="col">품종</th>
+								<th scope="col">생산국</th>
+								<th scope="col">부마명</th>
+								<th scope="col">모마명</th>
+								<th scope="col">용도</th>
+								<th scope="col">소유자명</th>
+								<th scope="col">소재지</th>
+								<th scope="col">입사경마장</th>
+							</tr>
+						</thead>
+						<tbody id="searchHorsePopupTbody">
+							<tr>
+								<td colspan="15" style="height:348px;">
+									<div class="no_data_search">
+										<div class="no_data_wrap">
+											<p class="txt_no_data">마필을 검색해 주세요.</p>
+										</div>
+									</div>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+			<!-- //그리드 -->
+		</div>
+		<button type="button" id="searchHorsePopupCloseBtn" class="btn_pop_close">닫기</button>
+	</div>
+</div>
+<!-- </div> -->
+
+
+
+
+<script type="text/javascript">
+var modalWindow = new initModalWindow();
+
+function initModalWindow() {
+
+	var that		= this;
+		$modal		= $('.popup'),
+		$openBtn	= $('.modal-button'),
+		$closeBtn	= $('.modal-close'),
+		modalTarget	= null,
+		currentBtn	= null,
+		focusableElement = "a[href], area[href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), button:not([disabled]), iframe, object, embed, *[tabindex], *[contenteditable]";
+
+
+	if( $modal.length == 0 ) {
+		return false;
+	}
+
+	that.init = function()
+	{
+		that.handler();
+	}
+
+	that.handler = function()
+	{
+		$openBtn.on('click', function(e) {
+			e.preventDefault();
+			that.modalShow($(this));
+		});
+
+		$closeBtn.on('click', function(e) {
+			e.preventDefault();
+			that.modalHide(currentBtn);
+		});
+
+		$(window).on('keydown', function(e) {
+			if( e.keyCode === 27 ) {
+				e.preventDefault();
+				that.modalHide(currentBtn);
+			}
+		});
+
+		$('.popup').on('keydown', function(e){
+			that.tapTracking($(this), e);
+		});
+	}
+
+	that.tapTracking = function(obj, event) {
+		if (event.which == 9) {
+			var o = obj.find('*');
+			var focusItmes, focusedItem, focuseItemsNumber, focusedItemIndex;
+			focusItmes = o.filter(focusableElement).filter(':visible');
+			focusedItem = jQuery(':focus');
+			focuseItemsNumber = focusItmes.length;
+			focusedItemIndex = focusItmes.index(focusedItem);
+			// tab tracking
+			if (event.shiftKey) {
+				if (focusedItemIndex == 0) {
+					focusItmes.get(focuseItemsNumber - 1).focus();
+					event.preventDefault();
+				}
+
+			} else {
+				if (focusedItemIndex == focuseItemsNumber - 1) {
+					focusItmes.get(0).focus();
+					event.preventDefault();
+				}
+			}
+		}
+	}
+
+	that.modalShow = function(el, modal)
+	{
+		var inDimmed = true;
+
+		if( $modal.hasClass('on over') ) {
+			return false;
+		}
+
+		if( el == 'modal' ) {
+
+			modalTarget = $(modal);
+			currentBtn = that.getButton(modalTarget);
+
+		} else {
+
+			currentBtn	= el;
+			modalTarget = that.getTarget(currentBtn);
+		}
+
+		if( currentBtn != null && !currentBtn.hasClass('on over') ) {
+			currentBtn.addClass('on over');
+		}
+
+		if( modalTarget.length == 0 ) {
+			return false;
+		}
+
+		if( !modalTarget.hasClass('on over') ) {
+			modalTarget.fadeIn(300).addClass('on over').attr('tabindex', '0').focus();
+		}
+
+		modalTarget.after('<div class="modal-dimed"></div>');
+
+		$('.modal-dimed').fadeTo(300, 0.5);
+
+		if( modalTarget.scrollTop() > 0 ) {
+			modalTarget.animate({ 'scrollTop' : 0 }, 300);
+		}
+
+		$('body').addClass('modal-open');
+
+		that.setPosition(modalTarget);
+		that.setScrollbarArea();
+
+		$('div').animate({ scrollTop: 0 }, "fast");
+
+		$(window).resize(function() {
+
+			that.setPosition(modalTarget);
+			that.setScrollbarArea();
+		});
+
+		that.pluginsRefresh();
+	}
+
+	that.modalHide = function(el, modal)
+	{
+		if( modalTarget == null ) {
+			return false;
+		}
+
+		if( el == 'modal' ) {
+			modalTarget = $(modal);
+			currentBtn = that.getButton(modalTarget);
+		}
+
+		if( currentBtn != null && currentBtn.hasClass('on over') ) {
+			currentBtn.removeClass('on over').focus();
+		}
+
+		if( modalTarget.hasClass('on over') ) {
+			modalTarget.fadeOut(300, function(){
+
+				$('body').removeClass('modal-open');
+
+			}).removeClass('on over').removeAttr('tabindex');
+		}
+
+		if( $('.modal-dimed').length > 0 ) {
+			$('.modal-dimed').fadeOut(300, function(){
+
+				$('.modal-dimed').remove();
+				$('body').removeClass('modal-open');
+				$('body').css({ 'padding-right' : '0' });
+			});
+		}
+
+		$(window).off('resize');
+	}
+
+	that.getTarget = function(el)
+	{
+		var targetId;
+
+		if( el.attr('href') ) {
+			targetId = el.attr('href').split('#')[1];
+		} else {
+			targetId = el.attr('data-modal-anchor');
+		}
+
+		return $('#' + targetId);
+	}
+
+	that.getButton = function(el)
+	{
+		var button = null;
+
+		$openBtn.each(function() {
+
+			if( $(this).attr('data-modal-anchor') == el.attr('id') || $(this).attr('href') == '#' + el.attr('id') ) {
+				button = $(this);
+			}
+		});
+
+		return button;
+	}
+
+	that.setPosition = function(modalTarget)
+	{
+		var modalContainer = modalTarget.find('.modal-container'),
+			modalHeight = modalContainer.outerHeight(),
+			modalWidth	= modalContainer.outerWidth(),
+			winHeight	= $(window).height(),
+			winWidth	= $(window).width(),
+			docHeight	= $(document).height(),
+			docWidth	= $(document).width();
+
+		if( modalHeight < winHeight ) {
+			modalContainer.css({
+				'top'			: '50%',
+				'margin-top'	: -(modalHeight / 2)
+			});
+		} else {
+			modalContainer.css({
+				'top'			: 0,
+				'margin-top'	: 0
+			});
+		}
+
+		if( modalWidth < winWidth ) {
+			modalContainer.css({
+				'left'			: '50%',
+				'margin-left'	: -(modalWidth / 2)
+			});
+		} else {
+			modalContainer.css({
+				'left'			: 0,
+				'margin-left'	: 0
+			});
+		}
+	}
+
+	that.setScrollbarArea = function()
+	{
+		var winHeight	= $(window).outerHeight(),
+			docHeight	= $(document).outerHeight();
+
+		if( winHeight < docHeight ) {
+			$('body').css({ 'padding-right' : '17px' });
+		} else {
+			$('body').css({ 'padding-right' : '0' });
+		}
+	}
+
+	that.pluginsRefresh = function()
+	{
+		//$(".forms select, .search-box select, #footer select, .popup select, .riding-contest-wrap  select, .apply-forms select, .table-list select").selectmenu("refresh");
+	}
+
+	that.init();
+}
+</script>
+
+<script>
+
+function fnLink(url){
+
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+	else if(userAgent.indexOf('horsepia_2.0_ios')>0){
+		browser = "IOS2.0";
+	}
+	else if(userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS2.1";
+	}
+
+	if(browser == "AOS"){
+
+		var arry = [url];
+		window.android.externalBrowser(arry);
+	}
+	else if(browser == "IOS"){
+
+		
+		window.open(url,"_blank");
+	}
+	else if(browser == "IOS2.0" || browser == "IOS2.1"){
+		window.webkit.messageHandlers.externalBroswer.postMessage(url);
+	}
+	else {
+		
+		window.open(url,"_blank");
+	}
+}
+
+
+
+
+
+function fnCmsFileDownload(fileUrl) {
+
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+	else if(userAgent.indexOf('horsepia_2.0_ios')>0){
+		browser = "IOS2.0";
+	}
+	else if(userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS2.1";
+	}
+
+	if(browser == "AOS"){
+		var url = "https://www.horsepia.com/hp/pa/co/sc/COSC0010/downloadCmsFile.do?file=" + fileUrl;
+		var arry = [url];
+		window.android.externalBrowser(arry);
+
+	} else if(browser == "IOS" || browser == "IOS2.0" || browser == "IOS2.1"){
+		var url = "https://www.horsepia.com/hp/pa/co/sc/COSC0010/downloadCmsFile.do?file=" + fileUrl;
+		window.webkit.messageHandlers.externalBroswer.postMessage(url);
+
+	} else {
+		$("#cmsFile").val(fileUrl);
+		$("#frmCmsFileDown").submit();
+	}
+}
+
+
+
+
+function fnMoveSubMain(menuType, moveUrl) {
+	//
+}
+
+function fnPopupClose() {
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+
+	if (browserType.isSafari) {
+		browser = "IOS";
+	}
+
+	if (browserType.isiOSSafari) {
+		browser = "IOS";
+	}
+
+	
+	if(browser == "IOS"){
+		$("body").removeAttr("style");
+	}
+}
+
+function fnPopupOpenInWrap(isFreezePopContent) {
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+
+	if (browserType.isSafari) {
+		browser = "IOS";
+	}
+
+	if (browserType.isiOSSafari) {
+		browser = "IOS";
+	}
+
+	
+	if(browser == "IOS"){
+		setTimeout(function() {
+			$(".dim").hide();
+			
+			$(".wrap").css("touch-action","none");
+
+			if(isFreezePopContent) {
+				$(".pop_content").css("touch-action","none");
+			}
+			$("#popupDim").show();
+		}, 200);
+
+	} else {
+		setTimeout(function() {
+			$("#popupDim").hide();
+		}, 200);
+	}
+}
+
+function fnPopupCloseInWrap() {
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0 || userAgent.indexOf('horsepia_2.0_ios')>0 || userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+
+	if (browserType.isSafari) {
+		browser = "IOS";
+	}
+
+	if (browserType.isiOSSafari) {
+		browser = "IOS";
+	}
+
+	
+	if(browser == "IOS"){
+		$(".wrap").removeAttr("style");
+	}
+}
+
+function fnReplaceAll(c, b, a){
+	return c.split(b).join(a);
+}
+
+function fnSetHtmlById(id, value){
+	//
+	$("#"+id).empty();
+	var elm = document.getElementById(id);
+	elm.insertAdjacentHTML('afterbegin', value);
+}
+
+function fnSetAppendById(id, value, mode){
+	//
+	var elm = document.getElementById(id);
+	elm.insertAdjacentHTML(mode, value);
+}
+
+function getCookie(name) {
+	name = name + "=";
+	var cookieData = document.cookie;
+
+	var start = cookieData.indexOf(name);
+	var cookieValue = '';
+	if(start != -1){
+		start += name.length;
+		var end = cookieData.indexOf(';', start);
+		if(end == -1) end = cookieData.length;
+		cookieValue = cookieData.substring(start, end);
+	}
+
+	return unescape(cookieValue);
+}
+
+function setCookie(name, value, expiredays, option) {
+	var todayDate = new Date();
+
+	if(option == "1") {
+		todayDate.setDate(todayDate.getDate() + expiredays);
+	} else {
+		todayDate = new Date(parseInt(todayDate.getTime() / 86400000) * 86400000 + 54000000);
+
+		if(todayDate > new Date()) {
+			expiredays = expiredays - 1;
+		}
+
+		todayDate.setDate(todayDate.getDate() + expiredays);
+	}
+
+	document.cookie = name + '=' + escape(value) + '; path=/; expires=' + todayDate.toGMTString() + ';';
+}
+</script>
+
+
+
+<div class="popup big" id="popup_statistics_horse_list" style="z-index:10000;">
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">2020년도 미국수입 수입마 상세내역</h2>
+		</div>
+		<div class="pop_content">
+			<div class="tit_area_sec type01">
+				<div class="stateNum po02">
+					전체 <span class="color02" id="gridPopupCount"></span> 건
+				</div>
+				<div class="fright">
+					<button type="button" class="btn s02 c01 icon_before_excel"  gubun="Popup">엑셀다운로드</button>
+				</div>
+			</div>
+			<div class="grid_area">
+				<div>
+					<div>
+						<div id="popup_grid" style="height: 300px; line-height: 300px; font-size: 16px; background: #f1eeee; text-align: center;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close" onclick="fnPopupClose();">닫기</button>
+	</div>
+</div>
+
+
+
+<div class="popup big" id="popup_statistics_list">
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">2019년 상장건수</h2>
+			<p class="txt_dsc" style="display: none;">상장건수의 경우 낙찰취소건으로 인해  전체건수가 다를 수 있습니다.</p>
+		</div>
+		<div class="pop_content">
+			<div class="tit_area_sec type01">
+				<div class="stateNum po02">
+					전체 <span class="color02" id="gridPopupCount_2070"></span> 건
+				</div>
+				<div class="fright">
+					<button type="button" class="btn s02 c01 icon_before_excel"  gubun="popupGrid">엑셀다운로드</button>
+				</div>
+			</div>
+			<div class="grid_area">
+				<div>
+					<div>
+						<div id="popup_grid_2070" style="height: 300px; line-height: 300px; font-size: 16px; background: #f1eeee; text-align: center;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close" onclick="fnPopupClose();">닫기</button>
+	</div>
+</div>
+
+
+
+<div class="popup big" id="popup_horse_list_thoroughbred">
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">말현황 > 더러브렛현황> 경주마 현황 - 상세현황</h2>
+		</div>
+		<div class="pop_content">
+			<div class="tit_area_sec type01">
+				<div class="stateNum po02">
+					전체 <span class="color02" id="gridPopupCount_1020"></span> 건
+				</div>
+				<div class="fright">
+					<button type="button" class="btn s02 c01 icon_before_excel" gubun="popup_grid">엑셀다운로드</button>
+				</div>
+			</div>
+			<div class="grid_area">
+				<div>
+					<div>
+						<div id="popup_grid_1020" style="height: 300px; line-height: 300px; font-size: 16px; background: #f1eeee; text-align: center;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close" onclick="fnPopupClose();">닫기</button>
+	</div>
+</div>
+
+
+
+<div class="popup big" id="popup_horse_list_1090">
+	<div class="pop_wrap">
+		<div class="pop_header">
+			<h2 class="tit_pop">식용사용 금지약물 투여내역</h2>
+		</div>
+		<div class="pop_content">
+			<div class="tit_area_sec type01">
+				<div class="stateNum po02">
+					전체 <span class="color02" id="gridPopupCount_1090"></span> 건
+				</div>
+				<div class="fright">
+					<button type="button" class="btn s02 c01 icon_before_excel" gubun="HoClCsmLimIDetailStateSBGridArea">엑셀다운로드</button>
+				</div>
+			</div>
+			<div class="grid_area">
+				<div>
+					<div>
+						<div id="HoClCsmLimIDetailStateSBGridArea" style="height: 300px; line-height: 300px; font-size: 16px; background: #f1eeee; text-align: center;"></div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button type="button" class="btn_pop_close" onclick="fnPopupClose();">닫기</button>
+	</div>
+</div>
+
+
+<form method="POST" id="frmCmsFileDown" action="/hp/pa/co/sc/COSC0010/downloadCmsFile.do">
+<input type="hidden" name="file" id="cmsFile">
+</form>
+
+
+
+<form name="kcbOkCertStartForm" id="kcbOkCertStartForm" method="post" action="/hp/pa/mp/PAMP1010/kcbOkCertStart.do">
+	<input type="hidden" name="referer_uri" id="referer_uri" value="/hp/pa/hq/HQ0010C_001_001_001.do"/> 
+	<input type="hidden" name="ext_param" id="ext_param" value=""/>
+</form>
+
+
+<form id="frmLoginCheck" name="frmLoginCheck" method="post">
+	<input type="hidden" name="dummyValue"/>
+</form>
+
+
+<script>
+//
+function fnKcbOkCertInit(referer_uri, ext_param) {
+
+	var userAgent = navigator.userAgent.toLocaleLowerCase();
+
+	var browser = "";
+
+	if(userAgent.indexOf('horsepia_ios')>0){
+		browser = "IOS";
+	}
+	else if(userAgent.indexOf('horsepia_aos')>0 || userAgent.indexOf('horsepia_2.1_aos')>0){
+		browser = "AOS";
+	}
+	else if(userAgent.indexOf('horsepia_2.0_ios')>0){
+		browser = "IOS2.0";
+	}
+	else if(userAgent.indexOf('horsepia_2.1_ios')>0){
+		browser = "IOS2.1";
+	}
+
+	if(browser == "AOS"){
+		ConfirmPopup.confirm("호스피아 모바일앱에서는 휴대폰 본인인증을 하실 수 없습니다. 모바일웹이나 PC로 접속하시기 바랍니다.<br/>모바일 웹 사이트로 이동 하시겠습니까?", function(result) {
+			if (result) {
+				var arry = ['https://www.horsepia.com/hp/pa/main.do'];
+				window.android.externalBrowser(arry);
+			} else {
+				location.href = "/hp/pa/main.do";
+			}
+		});
+	}
+	else if(browser == "IOS"){
+		ConfirmPopup.confirm("호스피아 모바일앱에서는 휴대폰 본인인증을 하실 수 없습니다. 모바일웹이나 PC로 접속하시기 바랍니다.<br/>모바일 웹 사이트로 이동 하시겠습니까?", function(result) {
+			if (result) {
+				location.href = "externalbrower://https|www.horsepia.com/hp/pa/main.do";
+			} else {
+				location.href = "/hp/pa/main.do";
+			}
+		});
+	}
+	else if(browser == "IOS2.0" || browser == "IOS2.1"){
+		ConfirmPopup.confirm("호스피아 모바일앱에서는 휴대폰 본인인증을 하실 수 없습니다. 모바일웹이나 PC로 접속하시기 바랍니다.<br/>모바일 웹 사이트로 이동 하시겠습니까?", function(result) {
+			if (result) {
+				window.webkit.messageHandlers.externalBroswer.postMessage("https://www.horsepia.com/hp/pa/main.do");
+			} else {
+				location.href = "/hp/pa/main.do";
+			}
+		});
+	}
+	else {
+
+		//
+
+		//
+		var frm = $("#frmLoginCheck").prop("action", "/hp/pa/mp/PAMP1010/isLogin.do");
+
+		$.ajax({
+			  type: "POST"
+			, url: frm.prop("action")
+			, dataType: "json"
+			, data: frm.serialize()
+			, success: function (data) {
+				if (data.code == "PA0000") {
+					loadingBar.end();
+
+					KCBOkCert_window = window.open('', 'KCBOkCertPopup', 'width=430, height=640, scrollbar=yes' );
+
+					if(KCBOkCert_window == null){
+						//
+						alert("※ 윈도우 XP SP2 또는 인터넷 익스플로러 7 사용자일 경우에는 \n 화면 상단에 있는 팝업 차단 알림줄을 클릭하여 팝업을 허용해 주시기 바랍니다. \n\n※구글 팝업 차단 등의 툴바가 설치된 경우 팝업허용을 해주시기 바랍니다.");
+						//
+
+						//
+					}
+
+					
+
+					if(referer_uri != undefined && referer_uri != "") {
+						$("#referer_uri").val(referer_uri);
+					}
+
+					if(ext_param != undefined && ext_param != "") {
+						$("#ext_param").val(ext_param);
+					}
+
+					$("#kcbOkCertStartForm").attr("target", "KCBOkCertPopup");
+					$("#kcbOkCertStartForm").submit();
+
+				} else {
+					
+					
+
+					if(data._system_ == undefined) {
+						loadingBar.end();
+						MessagePopup.alert(data.msg, {warning:true});
+						return false;
+					} else if(data._system_ != undefined && data._system_.retCode == "9996") {
+						MessagePopup.alert("로그인이 필요합니다.", {callback:function(){location.href=data.retUrl;}});
+					} else {
+						loadingBar.end();
+						MessagePopup.alert(data._system_.retMsg, {warning:true});
+						return false;
+					}
+				}
+			}
+			, error: function (jqXHR, textStatus, errorThrown) {
+				if (jqXHR.responseText && $.trim(jqXHR.responseText).length > 0) {
+					var errObj = jqXHR.responseJSON || $.parseJSON(jqXHR.responseText);
+					MessagePopup.alert(errObj.retMsg || errObj._system_.retMsg, { focus: (errObj.fieldId || errObj._system_.fieldId), warning: true });
+				}
+				loadingBar.end();
+			}
+		});
+
+		//
+	}
+}
+//
+</script>
+
+</body>
+</html>
+

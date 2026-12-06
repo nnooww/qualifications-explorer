@@ -1,0 +1,249 @@
+{
+  "captured_at_kst": "2026-12-06T16:45:22+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new event imported. One restricted 3rd-grade special second exam is published but held for directly verified cumulative unique acquirer count; nine other qualifications have no common certification exam calendar.",
+  "qnet_3rd_grade": {
+    "qualification_id": "QN:S:9741",
+    "credential_active": true,
+    "regular_exam_ended_on": "2026-08-16",
+    "route_after_2026_08_17": "3rd-grade training-course completion",
+    "restricted_event": {
+      "label": "제37~40회 3급 1차 합격자 대상 제42회 2차 특별시험",
+      "application_start": "2027-05-10",
+      "application_end": "2027-05-14",
+      "exam_date": "2027-06-12",
+      "result_date": "2027-08-18",
+      "official_pdf_page": 2
+    },
+    "statistics": {
+      "qnet_3rd_to_39th_second_exam_passes_total": 2205,
+      "meaning": "A sum of grade-3 second-stage passes across rounds, not a directly named count of unique certificate holders or cumulative unique acquirers.",
+      "official_xlsx_sheet": "Sheet1",
+      "official_xlsx_row": 8,
+      "grade_cell": "B8",
+      "pass_count_cell": "I8"
+    },
+    "import_decision": "held_until_direct_official_cumulative_unique_acquirer_count_above_1000"
+  },
+  "official_search_scope": [
+    "site:pro.kwwa.or.kr 2027 정수시설운영관리사 3급 이수평가",
+    "site:moe.go.kr 2027 보건교사 사서교사 영양교사 전문상담교사 자격증 취득 시험",
+    "site:mogef.go.kr 2027 아이돌봄사 적성 검사"
+  ],
+  "sources": [
+    {
+      "key": "qnet_jeongsu_2027_notice",
+      "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5282727&BOARD_ID=Q001&gId=54&gSite=L&id=man00402",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/qnet_jeongsu_2027_notice.html",
+      "sha256": "5c55fe489a595eb9d14cbcc69f7d29415c1531ff486365dc44c66dddb963faaf",
+      "bytes": 131895,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "water_act_current_article24",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029748275",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/water_act_current_article24.html",
+      "sha256": "9a6a9c2afdc8392bbab2b6820b2e4d663297f02186821289bd390b0000b0c1fa",
+      "bytes": 19474,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "teacher_current_article21",
+      "url": "https://www.law.go.kr/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900637947",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/teacher_current_article21.html",
+      "sha256": "f09fe26b321f06283778a6d5b068e19aab6543338b53b970e15cf9fcf8c67f00",
+      "bytes": 4552,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "teacher_examination_eligibility",
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025517239",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/teacher_examination_eligibility.html",
+      "sha256": "db0edc772c83b0c8e50eb39bb0512ca9f92a58ae160b472aa7ea2bc4b67ce0e1",
+      "bytes": 15848,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "childcare_director_current_requirements",
+      "url": "https://chrd.childcare.go.kr/ctis/content/fcl_kind_01_1.jsp",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/childcare_director_current_requirements.html",
+      "sha256": "319c0d72f330d9d1fa6d67531484ded49477e8846fd3c4a596e8d46ab88a869c",
+      "bytes": 41902,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "idol_care_qualification_process",
+      "url": "https://idolbomsa.idolbom.go.kr/certaply/aplyInfo",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/idol_care_qualification_process.html",
+      "sha256": "2bdd5014a90428b387449d05acb92b9697367d6b79761505a91e16a2d6f5bd23",
+      "bytes": 44955,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "qnet_jeongsu_2027_41_43_official",
+      "url": "https://www.q-net.or.kr/man004.do?id=man00402s01&gSite=L&gId=54&fileCode=R001&BOARD_ID=Q001&ARTL_SEQ=5282727&filePath=bbs%2FQ001%2FQ001_2271841&fileName=2027%EB%85%84%EB%8F%84+%EC%A0%9C41%ED%9A%8C%2C+%EC%A0%9C42%ED%9A%8C%2C+%EC%A0%9C43%ED%9A%8C+%EC%A0%95%EC%88%98%EC%8B%9C%EC%84%A4%EC%9A%B4%EC%98%81%EA%B4%80%EB%A6%AC%EC%82%AC+%EC%9E%90%EA%B2%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0.pdf&fileSeq=2271841&href=0",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/qnet_jeongsu_2027_41_43_official.pdf",
+      "sha256": "ff27afebcd6a1281a90b8e78b2d4544d15e487e3c76b174bc8086626f074d2ef",
+      "bytes": 1127777,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "qnet_jeongsu_3_39_statistics",
+      "url": "https://www.q-net.or.kr/cst003.do?id=cst00302s01&gSite=Q&gId=&fileCode=R001&filePath=bbs%2FQ008%2FQ008_2265418&fileName=%EC%A0%95%EC%88%98%EC%8B%9C%EC%84%A4%EC%9A%B4%EC%98%81%EA%B4%80%EB%A6%AC%EC%82%AC+%ED%86%B5%EA%B3%84%ED%98%84%ED%99%A9%283~39%ED%9A%8C%29_%ED%81%90%EB%84%B7%EA%B3%B5%EA%B3%A0%EC%9A%A9.xlsx&fileSeq=2265418&artlSeq=5273524&href=0",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/qnet_jeongsu_3_39_statistics.xlsx",
+      "sha256": "5c51b18b26f1fcd71588670fcfa7b41b4bddf2f06023832d2f820e2b2fd60abc",
+      "bytes": 35184,
+      "http_status": 200,
+      "access": "retrieved"
+    },
+    {
+      "key": "mental_health_training_rule",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=170826879",
+      "raw_path": "raw/seventh_ten_national_public_2027_recheck_20261206_agent/mental_health_training_rule.pdf",
+      "sha256": "bdb96d3207b798ef310145f214340f09e0fe2ceadce0c65943bffca38dff92d3",
+      "bytes": 264566,
+      "http_status": 200,
+      "access": "retrieved"
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "QN:S:9741",
+      "name": "정수시설운영관리사3급",
+      "grade": null,
+      "family": "national_professional",
+      "managing_body_at_audit": null,
+      "saved_events": 2,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "qnet_jeongsu_2027_notice",
+      "future_exam_date_status": "published_restricted_2027_special_second_exam_import_held",
+      "recommended_ui_status": "적용 보류",
+      "evidence_and_scope": "3급 일반 검정형은 2026-08-17부터 폐지됐지만 3급 자격은 양성과정 이수형으로 유지. 2027-06-12 제42회 3급 2차 특별시험은 제37~40회 3급 1차 합격자만 대상, 정기 접수 2027-05-10~14, 발표 2027-08-18. Q-Net 통계의 2차 합격 2,205는 제3~39회 집계로, 직접 명시된 누적 고유 자격취득자 수가 아니므로 사용자 1,000명 기준 확인 전 수입 보류."
+    },
+    {
+      "qualification_id": "NP:보건교사",
+      "name": "보건교사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "교원양성기관(대학) 또는 시도교육청",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "teacher_current_article21",
+      "future_exam_date_status": "qualification_review_not_hiring_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "현행 초·중등교육법 제21조 교원자격과 교원 임용후보자 선정경쟁시험은 별개. 보건교사 자격 발급을 2027 공립 교원 임용시험일로 표시하지 않는다."
+    },
+    {
+      "qualification_id": "NP:사서교사",
+      "name": "사서교사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "교원양성기관(대학) 또는 시도교육청",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "teacher_current_article21",
+      "future_exam_date_status": "qualification_review_not_hiring_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "현행 초·중등교육법 제21조 교원자격과 교원 임용후보자 선정경쟁시험은 별개. 사서교사는 사서자격증과도 서로 다른 ID다."
+    },
+    {
+      "qualification_id": "NP:영양교사",
+      "name": "영양교사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "교원양성기관(대학) 또는 시도교육청",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "teacher_current_article21",
+      "future_exam_date_status": "qualification_review_not_hiring_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "영양교사 교원자격은 자격기준·교원자격검정 절차에 따른다. 임용시험 일정은 자격증 취득일정이 아니다."
+    },
+    {
+      "qualification_id": "NP:전문상담교사",
+      "name": "전문상담교사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "교원양성기관(대학) 또는 시도교육청",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "teacher_current_article21",
+      "future_exam_date_status": "qualification_review_not_hiring_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "전문상담교사 1·2급은 초·중등교육법의 교원자격. 임용시험이나 별도 민간 상담자격 시험일을 복사하지 않는다."
+    },
+    {
+      "qualification_id": "NP:정교사",
+      "name": "정교사",
+      "grade": "유치원(1, 2급), 초등학교 10과목(1, 2급), 중등학교 68과목(1, 2급), 특수학교 3과목(1, 2급)",
+      "family": "national_professional",
+      "managing_body_at_audit": "교원양성기관(대학) 또는 시도교육청",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "teacher_current_article21",
+      "future_exam_date_status": "qualification_review_not_hiring_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "정교사 1·2급은 교원자격기준을 충족해 검정·수여받는 자격. 교원자격검정령 시험검정 대상 목록에는 정교사가 없고 임용시험은 취업 선발이다."
+    },
+    {
+      "qualification_id": "NP:어린이집원장",
+      "name": "어린이집원장",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국영유아보육·교육진흥원",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "childcare_director_current_requirements",
+      "future_exam_date_status": "education_experience_review_no_common_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "어린이집 원장 자격은 보육 경력·기초 자격·사전직무교육 등을 서류 심사한다. 기관별 교육 일정은 전국 공통 자격시험일이 아니다."
+    },
+    {
+      "qualification_id": "NP:아이돌봄사",
+      "name": "아이돌봄사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국건강가정진흥원",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "idol_care_qualification_process",
+      "future_exam_date_status": "applicant_specific_online_aptitude_no_common_date",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "2026 신설 국가자격은 교육 수료·결격사유 확인 후 신청자별 온라인 적성·인성검사로 진행된다. 각 신청자에게 안내되는 검사 기한은 공통 시험일이 아니다."
+    },
+    {
+      "qualification_id": "NP:정신건강간호사",
+      "name": "정신건강간호사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립정신건강센터",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "mental_health_training_rule",
+      "future_exam_date_status": "supervised_training_no_common_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "2026 현행 정신건강전문요원 수련규정에 정신건강간호사가 포함된다. 지정 수련기관의 모집·평가와 간호사 면허시험은 별개다."
+    },
+    {
+      "qualification_id": "NP:정신건강작업치료사",
+      "name": "정신건강작업치료사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립정신건강센터",
+      "saved_events": 0,
+      "future_or_ongoing_event_windows": 0,
+      "main_source_snapshot": "mental_health_training_rule",
+      "future_exam_date_status": "supervised_training_no_common_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "2026 현행 정신건강전문요원 수련규정에 정신건강작업치료사가 포함된다. 작업치료사 국가시험 날짜를 이 전문요원 자격에 중복 수입하지 않는다."
+    }
+  ],
+  "no_importer_reason": "The only exact future date has a restricted cohort and lacks directly proven >1,000 cumulative unique acquirers; other dates found are hiring, training, or separate credential exams."
+}

@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<!-------------------------------------------------------------------------
+                            ## jsp header 정의 ##
+-------------------------------------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+  var activexRootPath = "/activex";
+  var activexPath     = "/activex/common";
+  var imageRootPath   = "https://chrd.childcare.go.kr";
+  var imagePath       = "https://chrd.childcare.go.kr/ctis";
+  var imageCtisPath   = "https://chrd.childcare.go.kr";
+  var serverType      = "P";
+  var serverId        = "ctis";
+
+  var MSG_SESSION_TIMEOUT  = "인가되지 않은 접근이거나 세션이 종료되어 로그아웃됩니다.";
+
+
+//]]>
+document.oncontextmenu = function()
+  {
+    alert("오른쪽 마우스는 사용할 수 없습니다.");
+    return false;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>보육교직원 통합정보</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="/js/ctis/ctismenu.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/common.css?version=1.3" />
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/sub.css?version=1.3" />
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/jquery-ui.css?version=1.3" />
+
+
+<script type="text/javascript" src="/js/ctis/jquery-3.4.1.min.js?version=1.3"></script>
+<script type="text/javascript" src="/js/common/fncommon.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/uicommon.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/common.js?version=1.3"></script>
+<script type="text/javascript" src="/js/common/common.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/xmlHttpRequest.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/AC_RunActiveContent.js?version=1.3"></script>
+
+<script type="text/javascript" src="/js/common/IssacWebJs.js"></script>
+<script type="text/javascript" src="/js/common/IBSheetInfo.js"></script>
+<script type="text/javascript" src="/js/common/IBUpload.js"></script>
+
+<script type="text/javascript" src="/js/ctis/ibsheet_config2.js"></script>
+<script type="text/javascript" src="/js/ctis/editor.js"></script>
+
+
+<!-- <script type="text/javascript" src="/html/Xecure/xecureweb_up.js"></script> --> <!-- êµ¬ë²ì  XecureWeb ëª¨ë  -->
+<!-- <script type="text/javascript" src="/html/Xecure/xecureCommon.js"></script> -->  <!-- êµ¬ë²ì  XecureWeb ê³µíµ  -->
+
+<script type="text/javascript" src="/AnySignLitePlus/anySign4PCInterface.js"></script>
+<script type="text/javascript" src="/AnySignLitePlus/xkeypad/plugin/js/xkeypad_config.js"></script>
+<script type="text/javascript" src="/AnySignLitePlus/xkeypad/plugin/js/xkeypad_plugin.js"></script>
+
+
+
+
+<META http-equiv="Pragma" content="no-cache">
+<META http-equiv="Expires" content="0">
+<META http-equiv="Cache-Control" content="no-cache">
+
+
+<style>
+.basicTbl th, td {text-align:center;}
+</style>
+</head>
+
+<body>
+
+    <!-- 전체 영역 start -->
+<div id="wrap">
+  <ul id="skipnavi">
+    <li><a href="#lnb" onclick="">좌측메뉴로 바로가기</a></li>
+    <li><a href="#content" onclick="">본문으로 바로가기</a></li>
+  </ul>
+  <hr />
+  <!-- top menu -->
+  
+
+
+
+<!-- <script type="text/javascript" src="/js/common/tajax.js"></script> -->
+<script language="javascript">
+// 세션 타임 시작
+  var sessionDate = "20261206165010";
+  var sessionYear = sessionDate.substring(0,4);
+  var sessionMonth = sessionDate.substring(4,6);
+  var sessionDay = sessionDate.substring(6,8);
+  var sessionHour = sessionDate.substring(8,10);
+  var sessionMin = sessionDate.substring(10,12);
+  var sessionSec = sessionDate.substring(12,14);
+  sessionMonth = sessionMonth*1 -1;
+
+  var sessionChk = "";
+
+
+  var sessionAuto = setInterval( "fnChangeTime()", 1000);
+
+  var dSessionTime = new Date(sessionYear, sessionMonth, sessionDay, sessionHour, sessionMin, sessionSec);  // 마지막 세션 접근 시간
+
+  var addSessionTime = dSessionTime.getTime();
+
+  addSessionTime = addSessionTime + 1000*60*120; // 2시간 후: 1000ms(1초) * 60 * 120 -> 120분
+  var finalSessionTime = new Date(addSessionTime);
+
+
+  function fnChangeTime() {
+
+      var t = new Date();
+      var dmt = ( finalSessionTime - t ) / 86400000;
+      var dhs = ( finalSessionTime - t ) / 3600000 % 60;
+      var dmn = ( finalSessionTime - t ) / 60000 % 60;
+      var dsd = ( finalSessionTime - t ) / 60000 * 60 % 60;
+      var hour = (finalSessionTime - t) / (1000 * 60 * 60);
+
+      // 여기서 화면 뿌려주고
+      if(sessionChk == ""){
+        document.getElementById("sessionTimeText2").innerHTML = "";
+      }else{
+        document.getElementById("sessionTimeText2").innerHTML = parseInt(hour) + "시간" + parseInt(dmn) + "분" + parseInt(dsd) + "초";
+      }
+
+      if ( finalSessionTime < t ) { // 인타발 종료
+        clearInterval(sessionAuto);
+      }
+  }
+
+    function fnSetChangeTime() {
+
+    sessionDate = document.getElementById("sessionMenuTime").value;
+    sessionYear = sessionDate.substring(0,4);
+    sessionMonth = sessionDate.substring(4,6);
+    sessionDay = sessionDate.substring(6,8);
+    sessionHour = sessionDate.substring(8,10);
+    sessionMin = sessionDate.substring(10,12);
+    sessionSec = sessionDate.substring(12,14);
+    sessionMonth = sessionMonth*1 -1;
+
+    dSessionTime = new Date(sessionYear, sessionMonth, sessionDay, sessionHour, sessionMin, sessionSec);  // 마지막 세션 접근 시간
+    addSessionTime = dSessionTime.getTime();
+
+    addSessionTime = addSessionTime + 1000*60*120; // 2시간 후: 1000ms(1초) * 60 * 120 -> 120분
+    finalSessionTime = new Date(addSessionTime);
+  }
+
+    //ajax 송신 이벤트
+function fnSessionTimeAjax(){
+
+   var frm = document.sessionFrm;
+
+   frm.sessionFlag.value = "sessionTimenfo";
+
+   //tj.ajax('/ctis/indexAjax.jsp',frm,'',fnResSessionTimeAjax);
+   $.ajax({
+		url:"/ctis/indexAjax.jsp",
+		data:{
+			sessionFlag:"sessionTimenfo"
+			},
+		dataType:"json",
+		cache:false,
+		success:function(data){			
+			document.getElementById("sessionMenuTime").value = data.SESSIONREDATE;
+			//alert(data.SESSIONREDATE);
+			  clearInterval(sessionAuto);
+			  fnSetChangeTime();
+			  sessionAuto = setInterval( "fnChangeTime()", 1000);			
+		}
+	});
+
+}
+
+  //ajax 수신 이벤트
+function fnResSessionTimeAjax(){
+
+  var v = arguments;
+  var obj = eval(v[0]);
+  var SESSIONREDATE        = obj[0].SESSIONREDATE;
+
+  document.getElementById("sessionMenuTime").value = SESSIONREDATE;
+
+  clearInterval(sessionAuto);
+  fnSetChangeTime();
+  sessionAuto = setInterval( "fnChangeTime()", 1000);
+
+}
+
+
+</script>
+    <form name="sessionFrm" id="sessionFrm" method="post">
+      <input type="hidden" name="sessionFlag" value="">
+    </form>
+<input type='hidden' id="sessionMenuTime" name="sessionMenuTime" value="20261206165010">
+<!-- header 영역 start -->
+<header>
+<!-- 메뉴 이외 start -->
+<div id="logo-tnb" class="comm_top" style=""><!-- logo-tnb start -->
+ 	<div class="inner"><!-- inner start -->
+            <h1 style=""><a href="/ctis/main.jsp"><img src="https://chrd.childcare.go.kr/ctis/img/common/logo_n.png" alt="보육인력 국가자격증"  /></a></h1>
+			
+			    <ul id="tnb" class="lnb">
+			      <li><span  id="sessionTimeText2" style="font-size: 12px;" ></span> </li>
+			      <li><a href="/ctis/main.jsp">HOME</a></li>
+			      <li><a href="/ctis/loginF.jsp">로그인</a></li>
+			      <li><a href="/ctis/usr/MbrSbscrbStep10.jsp">회원가입</a></li>
+			      <li><a href="/ctis/content/sitemap.jsp">사이트맵</a></li>
+			    </ul>
+			
+				
+	</div> <!-- inner end -->
+</div><!-- logo-tnb end -->
+<!--  메뉴 이외  끝 -->
+   
+<!--  메뉴 start -->
+<div id="gnb" class="gnb"><!--gnb start -->
+	<div id="gnbarea" class="posiRel inner"><!-- gnbarea start -->
+    <!--   depth1 메뉴 start -->
+    <ul id="depth1">
+    <!-- <div class="inner"> -->
+	
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_intro_03.jsp">보육교직원</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_03.jsp">보육교직원 정의</a>
+						
+						       <a href="/ctis/content/cnt_kind_01_1.jsp">보육교직원 종류</a>
+						
+						       <a href="/ctis/content/cnt_intro_02.jsp">연혁</a>
+						
+						       <a href="/ctis/content/cnt_intro_04.jsp">연도별 교부현황</a>
+						
+						       <a href="/ctis/content/tch_kind_02_1.jsp">보육관련 교과목</a>
+						
+						       <a href="/ctis/content/tch_kind_03.jsp">교육 및 실습</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_intro_01.jsp">자격</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_01.jsp">자격증발급 안내</a>
+						
+						       <a href="/ctis/content/tch_kind_01_0.jsp">자격기준 및 제출 서류</a>
+						
+						       <a href="/ctis/indvdl/reqst/IndvdlCrqfcReqst01.jsp">개인 자격증 신청</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_job_01.jsp">인력뱅크</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_job_01.jsp">인력뱅크 이용안내</a>
+						
+						       <a href="/ctis/job/JobOfferSlPL.jsp">구인</a>
+						
+						       <a href="/ctis/job/JobSearchSlPL.jsp">구직</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/community/data/DataSlPL.jsp?BBSGB=641">자료실</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=641">정책자료</a>
+						
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=644">통계자료</a>
+						
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=645">서식자료</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/community/notice/NoticeSlPL.jsp?BBSGB=640">정보마당</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/community/notice/NoticeSlPL.jsp?BBSGB=640">공지사항</a>
+						
+						       <a href="/ctis/community/faqboard/FaqBoardSlPL.jsp?flag=SlPL&amp;FAQGBCODE=CTF001">자주하는 질문(FAQ)</a>
+						
+						       <a href="/ctis/cnfirm/CnfirmDocIssuSl.jsp">확인서 발급 내역 확인</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/edu/EdcManage.jsp?page_type=SUBPAGE=banner">교육</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_07.jsp">교육일정안내</a>
+						
+						       <a href="/ctis/edu/EduInfoSlL.jsp">교육신청</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	
+	<!-- </div>-->
+	</ul>
+	
+    		
+   	   <script type="text/javascript">cms.setTopMenu()</script>
+     
+	</div><!-- gnbarea end-->
+</div><!--gnb end -->
+<!--  메뉴 end -->
+</header>
+
+
+
+  
+
+ 
+  <!-- //top menu -->
+
+  <!-- left menu & navi -->
+  
+  <!-- container 영역 start -->
+  <div id="container"> <!-- container :: LeftMenu.jspf start --> 
+  <div class="inner"> <!-- inner :: LeftMenu.jspf  start -->  
+  		<div id="left"><!-- left  영역 start -->
+	     
+	     <!-- lnb 영역 start (left메뉴)-->
+        <div id="lnb">
+           
+			<h2>자격</h2>
+            <ul class="depth1"> 
+                                            
+                  
+                    
+                  		<li class="hvdepth">
+                  		<a class="dropbtn" href="/ctis/content/cnt_intro_01.jsp">자격증발급 안내<span></span></a>  
+                  	 
+                  	    
+                  	     
+                  	                    	   
+                          <ul class="depth2">
+                          
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_intro_01.jsp" > 자격증제도 소개</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      	 	                      
+			                     	<a class="active"  href="/ctis/content/cnt_intro_06.jsp" > 발급절차</a>
+			                      
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_reissue_01.jsp" > 자격증(자격 확인서) 재발급</a>
+			                      
+		                      </li>
+		                      
+	                    </ul>
+	                    
+                        
+                    </li>
+                      
+                                           
+                  
+                     
+                  	
+                  		<li class="">
+                  		<a href="/ctis/content/tch_kind_01_0.jsp">자격기준 및 제출 서류<span></span></a>  
+                  	    
+                  	     
+                  	                    	   
+                          <ul class="depth2">
+                          
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/tch_kind_01_0.jsp" > 보육교사</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/fcl_kind_01_0.jsp" > 어린이집원장</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/trtch_kind_01_1.jsp" > 장애영유아를 위한 보육교사</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_doc_01.jsp" > 경력 증명 제출 서류</a>
+			                      
+		                      </li>
+		                      
+	                    </ul>
+	                    
+                        
+                    </li>
+                      
+                                           
+                  
+                     
+                  	
+                  		<li class="">
+                  		<a href="/ctis/indvdl/reqst/IndvdlCrqfcReqst01.jsp">개인 자격증 신청<span></span></a>  
+                  	    
+                  	     
+                  	     
+                        
+                    </li>
+                      
+             
+        </div>         
+        <!-- lnb 영역 end -->
+	        <div id="bannerCustomer"><!--bannerCustomer  start -->
+	            <span>문의전화 안내</span>
+	            <div class="number"><p>자격&middot;교육</p><em>1661-5666</em><br /><span>한국영유아보육·교육진흥원</span></div>
+	            <div class="number"><p>경력&middot;급여</p><span class="noNum lsm">관할 지자체, 어린이집</span></div>
+	            <div class="number"><p>시스템 오류</p><em>1566-3232</em><br /><span class="lsm">한국사회보장정보원</span></div>
+	        </div><!--bannerCustomer  end -->
+        </div><!-- left  영역 end -->   
+        <div id="location"> HOME &gt; 자격 &gt; 자격증발급 안내 &gt; 발급절차</div>   
+        
+        <!-- content 영역 start -->
+        <div id="content"> <!-- content :: LeftMenu.jspf  start -->           
+          <div id="content_title"><!-- content_title start -->
+           <h3>발급절차</h3>
+          </div><!-- content_title end -->        
+          <script type="text/javascript">cms.setLeftMenu('ctis_2502010000', 'ctis_2502010200') ;</script>
+
+  <!-- //left menu & navi -->
+
+   <!-- 본문 시작 -->
+
+   <div class="pd_15">
+<table class="Bbox_round mgB20" summary="국가자격증 제도 도입 배경">
+    <tbody>
+        <tr>
+            <td class="Bbg_lt"></td>
+            <td class="Bbg_top"></td>
+            <td class="Bbg_rt"></td>
+        </tr>
+        <tr>
+            <td class="Bbg_left"></td>
+            <td class="pd_15" style="text-align:left;">
+            <div class="sub_detail02">
+            	신청방법 : 보육교직원 통합정보 홈페이지(chrd.childcare.go.kr)에서 인터넷신청
+            </div><br/>
+            <div class="sub_detail02">
+            	신청절차
+            </div><br/>
+            <!-- 퍼블리싱 적용 2021.04.07 -->
+            <div class="tbl_fixed_wrap type01" style="width:90%;margin:0 auto;">
+            <div class="tbl_fixed02">
+	            <div class="table_fixed table_fixed_title">
+			        <div>신청절차</div>
+			        <div><div>내용</div></div>
+			        <div>주체</div>
+			    </div>
+			 </div>
+			 <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>회원가입</div>
+		        <div><div>· 보육교직원 통합정보 홈페이지 회원가입 및 로그인</div></div>
+		        <div>신청인</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>발급신청서 작성</div>
+		        <div><div>
+		            · 자격종류(보육교사/어린이집 원장/장애영유아를 위한 보육교사)선택<br />
+		            · 학력 등 세부사항 입력<br />
+		            · 신청자 증명사진 파일(jpg, gif) 등록
+		        </div></div>
+		        <div>신청인</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>수수료 결제</div>
+		        <div><div>
+		            · 수수료 10,000원<br />
+		            · 신용카드, 실시간 계좌이체, 가상계좌 중 선택하여 납부<br />
+		            * 서류접수 이후에는 자격증 신청 취소 및 수수료 환불 불가
+		        </div></div>
+		        <div>신청인</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>서류 제출</div>
+		        <div><div>
+		            · 자격종류 및 자격기준 별 제출서류 확인<br />
+		            * ‘자격기준 및 제출서류’ 메뉴에서 확인 가능<br />
+		            · 자격 신청 구비서류를 한국영유아보육·교육진흥원으로 등기우편 제출
+		        </div></div>
+		        <div>신청인</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>결격사유 확인</div>
+		        <div><div>
+		            · 어린이집 원장 또는 보육교사 자격 취득의 결격사유 확인<br />
+		            * 성범죄경력 조회(행정정보공동이용을 통한 일괄 확인)<br />
+		            * 마약·대마·향정신성의약품 중독자 확인(개인별 서류 제출)
+		        </div></div>
+		        <div>진흥원</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">                
+		        <div>자격검정</div>
+		        <div><div>
+		            · (처리기한) 수수료결제 및 서류도착일로부터 14일이내<br />
+		            * 단 공휴일, 서류보완에 소요되는 기간 및 특수사례 심의기간은 처리 기간에 미포함<br />
+		            · 제출서류를 통한 자격요건 충족여부 확인<br /><br />
+		            <table class="tableCol">
+		                <caption>자격요건 기준</caption>
+		                <colgroup>
+		                    <col width="20%" />
+		                    <col width="20%" />
+		                    <col width="60%" />
+		                </colgroup>
+		                <tbody>
+		                    <tr><th colspan="2" scope="col">자격요건</th><th scope="col">내용</th></tr>
+		                    <tr>
+		                        <td>충족</td><td>인정</td><td>자격요건 충족으로 자격 인정됨</td>
+		                    </tr>
+		                    <tr>
+		                        <td rowspan="3">불충족</td><td>보류</td><td>보완서류 제출을 통해 재검정 진행</td>
+		                    </tr>
+		                    <tr>
+		                        <td>특수사례</td><td>검정위원회 안건 의견을 통해 검정 진행</td>
+		                    </tr>
+		                    <tr>
+		                        <td>불인정</td><td>자격요건 불충족 또는 결격사유에 해당 시 불인정</td>
+		                    </tr>
+		                </tbody>
+		            </table><br /><br />
+		            * ‘보류’로 검정된 날로부터 30일 이내에 보완서류 미제출시 불인정 대상
+		        </div></div>
+		        <div>진흥원</div>
+		    </div></div>
+		    <div class="tbl_fixed02">
+		    <div class="table_fixed">
+		        <div>자격증(자격확인서) 발급</div>
+		        <div><div>
+		            · 자격 인정 건의 자격증/자격확인서 제작 및 발송
+		        </div></div>
+		        <div>진흥원</div>
+		    </div></div></div>
+
+            <br/> <br/>
+           	 ※ 자격증 신청 진행현황은 ‘마이페이지’에서 확인할 수 있으며, 자격 인정 시 자격번호 확인이 가능합니다.
+           	<br/><br/>
+           	<div class="sub_detail02">
+            	신청취소 방법<br/><br/>
+            	
+            	<!-- step -->
+		        <div class="step">
+		        	<ol>
+		        		<li>
+		        			<span>STEP 1.</span>
+		        			<div>
+		        				<strong>홈페이지 로그인</strong>
+		        			</div>
+		        		</li>
+		        		<li>
+		        			<span>STEP 2.</span>
+		        			<div>
+		        				<strong>마이페이지</strong>
+		        			</div>
+		        		</li>
+		        		<li>
+		        			<span>STEP 3.</span>
+		        			<div>
+		        				<strong>접수번호</strong>
+		        				<a href="#">상세보기 &gt;</a>
+		        			</div>
+		        		</li>
+		        		<li>
+		        			<span>STEP 4.</span>
+		        			<div>
+		        				<strong>신청</strong>
+		        				<a href="#">취소하기 &gt;</a>
+		        			</div>
+		        		</li>
+		        		<li>
+		        			<span>STEP 5.</span>
+		        			<div>
+		        				<strong>신청취소</strong>
+		        			</div>
+		        		</li>
+		        	</ol>
+		        </div>
+		        <!--// step -->
+            </div>
+            <div class="sub_detail02">
+            	환불기준 : 서류접수완료 전까지만 취소 및 환불 가능<br /><br />
+            	<table class="tableCol" summary="환불기준">
+                <caption>환불기준</caption>
+            		<colgroup>
+						<col width="10%" />
+						<col width="50%" />
+						<col width="40%" />
+					</colgroup>
+					<thead>
+						<tr>
+							<th class="first" scope="col">구분</th>
+							<th scope="col">인터넷신청완료(결제완료) ~ 서류접수완료 전</th>
+							<th scope="col">서류접수완료 이후*</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>환불</td>
+							<td>100%</td>
+							<td>0%</td>
+						</tr>
+					</tbody>
+            	</table>
+            </div><br/>
+            <div class="sub_detail02">
+            	환불방법 : 수수료 결제방법에 따라 처리방법 적용<br/>
+            	· <b>(신용카드 및 실시간계좌이체)</b> 자격증 신청취소 시, 자동 환불<br/>
+            	 &nbsp;* 해당 영업일로부터 2~7일 소요<br/>
+            	· <b>(가상계좌)</b> 신청취소 후, 마이페이지 &gt; 나의 민원 &gt; 민원등록으로 환불신청<br/>
+            	 &nbsp;* 게시글 작성일로부터 익월 25일 내외<br/><br/>
+            	 ※ 신용카드 및 실시간계좌이체라 하더라도 취소기간이 경과되어 자동환불이 불가한 경우, 가상계좌의 환불신청 방법에 따라야 함.
+            </div><br/>
+            </td>
+            <td class="Bbg_right"></td>
+        </tr>
+        <tr>
+            <td class="Bbg_lb"></td>
+            <td class="Bbg_bottom"></td>
+            <td class="Bbg_rb"></td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- 본문 끝--></div>
+
+   <!-- 본문 끝-->
+
+
+
+    	 </div><!-- content // LeftMenu.jspf  end -->  
+    </div> <!-- inner // LeftMenu.jspf  end --> 
+<!-- footer 영역 start -->
+<div id="footer">
+   <div id="footerMenu">
+     <ul class="inner">
+       <li><a href="/ctis/content/cnt_usag_01.jsp">이용약관</a></li>
+       <li class="personalInfo"><a href="/ctis/content/cnt_usag_02.jsp">개인정보 처리방침</a></li>
+       <li><a href="/ctis/content/cnt_usag_03.jsp">저작권정책</a></li>
+       <li><a href="/ctis/content/cnt_usag_04.jsp">이메일무단수집거부</a></li>
+     </ul>
+   </div><!--//footerMenu-->
+   <div id="footerInfo">
+     <div class="inner">
+       <h2>한국영유아보육·교육진흥원</h2>
+
+         (04303) 서울특별시 용산구 청파로 345 주연빌딩 5층 한국영유아보육·교육진흥원 자격관련부서 / 사업자 등록번호: 106-82-14642 / 대표전화: 1661-5666 / 대표자: 조용남</br>
+         <span>COPYRIGHT (C) 2020 CERTIFICATION FOR CHILDCARE TEACHER. ALL RIGHT RESERVED.</span>
+
+       <!-- <div id="contact">
+         <p>TEL: <a href="tel:1661-5666">1661-5666</a> / FAX: 02-6901-0240</p>
+         <p>(아이디/비밀번호 문의 : <a href="tel:1661-3232">1566-3232)</a></p>
+       </div> -->
+     </div>
+   </div><!--//footerInfo-->
+ </div><!--//footer-->
+
+<!-- footer 영역 end -->
+  </div><!-- container :: LeftMenu.jspf end --> 
+  <!-- container 영역 end -->
+  <div align="right" style="display:none"><font size="15" color="white">w1</font></div>
+</div><!-- 본문 :: wrapper end-->
+<!-- 전체 영역 end -->
+
+
+</body>
+</html><!-- This page is generated by CMS -->

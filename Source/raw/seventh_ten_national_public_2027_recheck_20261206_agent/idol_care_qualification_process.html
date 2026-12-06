@@ -1,0 +1,899 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>자격 발급 &gt; 자격증 발급 신청 - 아이돌봄사누리집</title>
+	<meta name="description" content="자격증 발급 신청 절차와 준비 서류를 안내하는 화면입니다."> <!-- 2026-09-21 추가: 검색 최적화 메타 -->
+	<meta name="naver-site-verification" content="5cbc34ea52ab53336f6edae0221f66ad5a84272a" />
+
+	
+	<meta name="contextPath" content="">
+
+	
+
+    <link rel="shortcut icon" href="/images/idolbom.ico" sizes="32x32"> <!-- 2026-09-21 수정: 파비콘 이미지 교체(32x32 정사각형) 및 sizes 추가 -->
+    <link rel="icon" type="image/svg+xml" href="/images/idolbom.svg"> <!-- 2026-09-21 추가: SVG 파비콘(구버전 사파리 대비 ico 폴백 병행) -->
+
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="ko"/>
+
+    
+        <meta property="og:title" content="자격 발급 &gt; 자격증 발급 신청 - 아이돌봄사누리집"/>
+    
+
+    
+        <meta property="og:description" content="자격증 발급 신청 절차와 준비 서류를 안내하는 화면입니다."/>
+    
+
+    <meta property="og:image" content="/images/og_image.png"/> <!-- 2026-09-17 수정: 공유 이미지 교체 (원래 ../images/logo.png) -->
+    <meta property="og:site_name" content="아이돌봄사누리집"/>
+    <meta property="og:updated_time" content="2025-11-26T14:48:13Z"/>
+	
+
+  	
+  	<meta name="anyid-server-mode" content="prod">
+	<meta name="sso-by-pass" content="">
+
+	
+    
+
+	
+	<script src="/js/vendor/jquery-3.7.1.min.js"></script>
+
+	
+	
+
+	
+	
+		<link rel="stylesheet" href="/css/common.css?v=202612061617467">
+		<link rel="stylesheet" href="/css/base.css?v=202612061617467">
+		<link rel="stylesheet" href="/css/content.css?v=202612061617467">
+		<link rel="stylesheet" href="/css/layout.css?v=202612061617467">
+		<link rel="stylesheet" href="/css/main.css?v=202612061617467">
+
+		
+		<script src="/js/core/app.js?v=202612061617467"></script>
+		<script src="/js/core/context.js?v=202612061617467"></script>
+		<script src="/js/core/logger.js?v=202612061617467"></script>
+		<script src="/js/core/event.js?v=202612061617467"></script>
+		<script src="/js/core/state.js?v=202612061617467"></script>
+		<script src="/js/core/util.js?v=202612061617467"></script>
+
+		
+		<script src="/js/config/env.js?v=202612061617467"></script>
+
+		
+		<script src="/js/infra/indexeddb-cache.js?v=202612061617467"></script>
+		<script src="/js/infra/cache-key.js?v=202612061617467"></script>
+		<script src="/js/infra/session-cache.js?v=202612061617467"></script>
+		<script src="/js/infra/api.js?v=202612061617467"></script>
+		<script src="/js/infra/security.js?v=202612061617467"></script>
+		<script src="/js/infra/session-timeout.js?v=202612061617467"></script>
+
+		
+		<script src="/js/ui/modal.js?v=202612061617467"></script>
+		<script src="/js/ui/pagination.js?v=202612061617467"></script>
+		<script src="/js/ui/form.js?v=202612061617467"></script>
+	
+	
+
+	
+	<script src="/js/common/script.js?v=202612061617467"></script>
+
+	
+	<script src="/anyid/app/api/anyidAdaptor.js"></script>
+	<script src="/js/anyid/anyid-util.js?v=202612061617467" defer></script>
+</head>
+<body>
+	<!-- 본문 바로가기 (skip navigation) -->
+	<a href="#content" class="skip_nav">본문 바로가기</a>
+
+	<!-- wrapper -->
+	<div id="wrapper">
+			
+			
+
+
+
+<!-- =========================================================
+공통 header (GNB)  →  개발 시 /common/header.jsp
+※ <!DOCTYPE>,<html>,<body> 등 문서 골격은 넣지 않음
+※ 현재 페이지 메뉴 활성화: 해당 메뉴 <li>(또는 a)에 class="active"
+※ .gnb = 자리 차지용(placeholder, script.js가 높이 고정)
+.gnb_in = 실제 헤더 본체(스크롤 시 fixed 전환·숨김/표시 대상)
+========================================================= -->
+<header class="gnb" id="gnb">
+  <div class="gnb_in">
+    <!-- 전자정부 마스트헤드 -->
+    <div class="gnb_masthead">
+      <div class="l_inner gnb_masthead_inner">
+        <img src="/images/common/flag.svg" alt="국기" aria-hidden="true" class="gnb_flag">
+        <p class="gnb_masthead_txt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</p>
+      </div>
+    </div>
+
+
+    <!-- 헤더 본체 -->
+    <div class="gnb_body">
+      <div class="l_inner gnb_inner">
+        <!-- 로고 -->
+        <h1 class="gnb_logo">
+          <a href="/">
+            <img src="/images/common/logo_symbol.png" alt="로고" aria-hidden="true" class="gnb_logo_symbol">
+            <span class="gnb_logo_txt">아이돌봄사 누리집</span>
+          </a>
+        </h1>
+
+        <!-- 유틸리티 + 주메뉴 (모바일에서 전체메뉴 버튼으로 펼침) -->
+        <div class="gnb_menu" id="gnbMenu">
+          <ul class="gnb_util">
+            <li><a href="/common/validQlfc" class="gnb_util_link">자격증 진위여부 확인</a></li>
+
+            
+            
+            <li><a href="#" onclick="APP.anyid.join();" class="gnb_util_link">회원가입</a></li>
+             
+            
+            
+            <li><a href="#" onclick="return APP.anyid.login();" class="gnb_util_link">로그인</a></li>
+            
+
+            
+            
+          </ul>
+
+          <!-- PC 메뉴: JavaScript로 동적 렌더링 -->
+          <nav class="gnb_nav" aria-label="주메뉴">
+            <ul class="gnb_nav_list" id="gnbNavList">
+              <!-- 메뉴가 여기에 동적으로 추가됩니다 -->
+            </ul>
+          </nav>
+        
+        
+        </div>
+
+        <!-- 모바일 로그인 (로그인전 — 768px 이하에서만 표시) -->
+        
+        <a href="#" onclick="return APP.anyid.login();" class="gnb_m_login">
+          <span class="gnb_m_login_ico" aria-hidden="true"></span>
+          <span class="gnb_m_login_txt">로그인</span>
+        </a>
+        
+
+        <!-- 모바일 마이페이지 (로그인후 — 위 로그인 버튼 대신 사용) -->
+        
+
+        <!-- 전체메뉴 (PC: 메가메뉴 펼침 / 모바일: 전체 화면 레이어) -->
+        <button type="button" class="gnb_allmenu" aria-expanded="false" aria-controls="gnbMenu gnbMobile">
+          <span class="gnb_allmenu_ico" aria-hidden="true"></span>
+          <span class="gnb_allmenu_txt">전체메뉴</span>
+        </button>
+      </div>
+
+      <!-- 전체메뉴 펼침 배경 패널 (데스크톱 메가메뉴) -->
+      <div class="gnb_mega_bg" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- 모바일 전체메뉴 레이어 (768px 이하 — 화면 전체를 덮는 레이어팝업, 전체메뉴 버튼으로 열림)
+             ※ .gnb_in 내부는 transform이 있어 fixed 기준이 어긋나므로 반드시 .gnb_in 바깥에 둘 것 -->
+  <div class="gnb_mobile_dim" aria-hidden="true"></div>
+  <div class="gnb_mobile" id="gnbMobile" role="dialog" aria-modal="true" aria-label="전체메뉴">
+    <div class="gnb_mobile_head">
+      <div class="gnb_mobile_util">
+        <ul class="gnb_mobile_util_list">
+          <li><a href="/common/validQlfc" class="gnb_mobile_util_link">자격증 진위여부 확인</a></li>
+        </ul>
+        <button type="button" class="gnb_mobile_close">
+          <span class="blind">전체메뉴 닫기</span>
+        </button>
+      </div>
+      <!-- 1 (로그인후에는 아래 사용자 영역으로 교체) -->
+      
+        <a href="#" onclick="return APP.anyid.login();" class="gnb_mobile_login">로그인 후 더 많은 서비스를 이용해보세요.</a>
+      
+
+      <!-- 로그인후 사용자 영역 (위 로그인전 문구 대신 사용) -->
+      
+    </div>
+
+    <!-- 모바일 메뉴: JavaScript로 동적 렌더링 -->
+    <div class="gnb_mobile_body">
+      <!-- 1depth 탭 -->
+      <ul class="gnb_mobile_tabs" id="gnbMobileTabs">
+        <!-- 탭이 여기에 동적으로 추가됩니다 -->
+      </ul>
+
+      <!-- 2/3depth 메뉴 -->
+      <div class="gnb_mobile_panels" id="gnbMobilePanels">
+        <!-- 섹션이 여기에 동적으로 추가됩니다 -->
+      </div>
+    </div>
+  </div>
+</header>
+
+<script src="/js/domain/menu/menu.service.js?v=202612061617467" defer></script>
+<script>
+  document.addEventListener('keydown', function(e) {
+    // Ctrl + Shift + F12 커맨드 입력
+    const isShortcut = e.ctrlKey && e.shiftKey && !e.altKey && !e.metaKey && e.key === 'F12';
+    if(!isShortcut) return;
+
+    e.preventDefault();
+    if(e.repeat) return;
+
+    APP.api.get('/api/auth/cnslIpCheck').then(result => {
+      if (result?.allow) {
+        $('#cnslLoginModal').addClass('is_open');
+      } else {
+        APP.modal.alert('알림',
+          '[사용중인 IP : ' + (result?.ip || '확인 불가') +']' +' 는(은)' + ' <br>인가되지 않은 IP입니다.' + '<br>담당자에게 문의해 주세요.');
+      }
+    }).catch(() => APP.modal.alert('알림', '인가되지 않은 PC입니다.'));
+  });
+</script>
+
+
+
+<!-- 주소 검색 Modal -->
+<div class="popup_layer" id="cnslLoginModal">
+  <div class="popup type_address" role="dialog" aria-modal="true" aria-labelledby="cnslLoginModalTitle">
+    <div class="popup_head">
+      <h2 class="popup_title" id="cnslLoginModalTitle">상담원 민원전용 로그인</h2>
+      <button type="button" class="popup_close" data-popup-dismiss><span class="blind">닫기</span></button>
+    </div>
+    <div class="popup_body">
+      <!-- 검색 영역 -->
+      <div class="addr_search">
+        <p class="addr_search_desc">아이디를 입력해주세요</p>
+        <div class="addr_search_row">
+            <span class="field_box size_lg">
+                   <input type="text" id="cnslLoginId" name="loginId" class="field_input"
+                          placeholder="아이디를 입력하세요" autocomplete="username">
+                   <button type="button" class="field_clear"><span
+                     class="blind">입력 내용 지우기</span></button>
+               </span>
+        </div>
+        <div class="addr_search_row" style="margin-top: 16px;">
+          <button id="cnslLoginBtn" type="button" class="search_btn btn_fill">로그인</button>
+        </div>
+        <div id="certHint" class="hint"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+
+  (function() {
+    // 로그인 버튼 클릭
+    $('#cnslLoginBtn').on('click', (e) => _doLogin(e));
+
+    async function tmpLogin(loginId) {
+      return APP.api.post('/api/auth/cnslLogin', {loginId});
+    }
+
+    async function _doLogin(e) {
+      e.preventDefault();
+
+      const loginId = $('#cnslLoginId').val().trim();
+
+      // 아이디 유효성 검사
+      if (!loginId) {
+        APP.modal.alert('아이디 입력', '아이디를 입력하세요.');
+        $('#cnslLoginId').focus();
+        return;
+      }
+
+      await tmpLogin(loginId).then(result => {
+        if (result && result.success) {
+          APP.logger.info('[LOGIN] 로그인 성공 - 아이디:', loginId);
+          sessionStorage.setItem("userId", result.userId);
+          // 인증 성공 이벤트 발행 - 메뉴 캐시 갱신
+          APP.event.emit('auth:login', { userId: loginId });
+          // 로그인 성공 시 페이지 리로드 또는 리다이렉트
+          window.location.href = APP.util.getContextPath() + '/';
+        } else {
+          // 로그인 실패
+          APP.logger.warn('[LOGIN] 로그인 실패 - 아이디:', loginId);
+          const errorMessage = result?.message || '아이디가 올바르지 않습니다.';
+          APP.modal.alert('알림', errorMessage);
+        }
+      }).catch(e => {
+        APP.logger.error('[LOGIN] 로그인 실패', {error: e.message});
+      });
+    }
+  })();
+</script>
+
+
+			
+		<!-- container -->
+		<div id="container">
+			
+			
+
+
+<nav class="side_menu" aria-label="마이페이지 메뉴">
+  <h2 class="side_menu_title" id="sideMenuTitle"></h2>
+  <ul class="side_menu_list" id="sideMenuList">
+    <!-- 동적 메뉴 바인딩 -->
+  </ul>
+</nav>
+
+<script>
+  // sessionStorage에서 마지막으로 클릭한 메뉴 ID 읽어 사이드 메뉴 렌더링
+  function renderSideMenuFromSession() {
+    const lastMenuId = sessionStorage.getItem('lastMenuId');
+    if (lastMenuId) {
+      APP.getService('menuService').renderSideMenu(lastMenuId);
+    }
+  }
+
+  // 메인화면 접근 시 sessionStorage 초기화 및 메뉴 데이터 재로드
+  function initializeMenuOnMainPage() {
+    // 현재 경로 확인
+    const contextPath = APP.util.getContextPath() || '';
+    const currentPath = window.location.pathname;
+
+    // 메인화면(/) 또는 contextPath만 있는 경우
+    const isMainPage = currentPath === '/' || currentPath === contextPath;
+
+    if (isMainPage) {
+      APP.logger.info('[MENU] 메인화면 접근 감지 - 세션 초기화 및 메뉴 재로드');
+
+      // sessionStorage 초기화
+      sessionStorage.removeItem('menuCache');
+      sessionStorage.removeItem('lastMenuId');
+
+      // menuService 내부 캐시 초기화
+      APP.getService('menuService').clearMenuCache();
+
+      // 메뉴 데이터 강제 재로드 (API 호출)
+      APP.getService('menuService').renderMenu();
+    }
+  }
+
+  // 현재 URL을 기반으로 메뉴 ID 찾기
+  async function findMenuIdByCurrentPath() {
+    // 메뉴 데이터가 로드될 때까지 대기
+    await APP.getService('menuService').loadMenuData();
+
+    const currentPath = window.location.pathname;
+    return APP.getService('menuService').findMenuIdByPath(currentPath);
+  }
+
+  // 초기 로드 시 사이드 메뉴 렌더링 (DOMContentLoaded)
+  document.addEventListener('DOMContentLoaded', async function() {
+    // 메인화면 접근 시 세션 초기화 및 메뉴 재로드
+    initializeMenuOnMainPage();
+
+    // 1. 현재 URL 기반으로 메뉴 ID 찾기
+    const menuId = await findMenuIdByCurrentPath();
+    if (menuId) {
+      // 현재 페이지에 해당하는 menuId가 found면 sessionStorage 업데이트
+      sessionStorage.setItem('lastMenuId', menuId);
+      APP.getService('menuService').renderSideMenu(menuId);
+      return;
+    }
+
+    // 2. currentPath로 menuId를 찾을 수 없으면 sessionStorage의 lastMenuId 사용
+    const lastMenuId = sessionStorage.getItem('lastMenuId');
+    if (lastMenuId) {
+      APP.getService('menuService').renderSideMenu(lastMenuId);
+    }
+  });
+
+  // 브라우저 뒤로가기/앞으로가기 시 사이드 메뉴 갱신
+  window.addEventListener('pageshow', function(event) {
+    // bfcache에서 복원된 경우에만 메뉴 갱신
+    if (event.persisted) {
+      renderSideMenuFromSession();
+    }
+  });
+</script>
+
+			
+			<!-- 콘텐츠 영역 (GNB·좌측·푸터 우선 작업 / 본문은 추후) -->
+
+  <main class="content" id="content" tabindex="-1">
+    <!-- 위치 경로 (breadcrumb) -->
+    <nav class="breadcrumb" aria-label="현재 위치">
+      <ol class="breadcrumb_list">
+        <li class="breadcrumb_item">
+          <a href="/" class="breadcrumb_link breadcrumb_home"><span>홈</span></a>
+        </li>
+        <li class="breadcrumb_item"><!-- 2026-07-01 수정: '자격발급' depth 추가 -->
+          <a href="#none" class="breadcrumb_link">자격발급</a>
+        </li>
+        <li class="breadcrumb_item">
+          <span class="breadcrumb_link is_current" aria-current="page">자격증 발급 신청</span><!-- 2026-08-26 수정: '자격증 발급 신청안내' → '자격증 발급 신청' -->
+        </li>
+      </ol>
+    </nav>
+
+    <!-- 페이지 제목 + 신청하기 + 민원 안내 (PC: 제목·버튼 한 줄 → 박스 / MO: 제목 → 박스 → 버튼) -->
+    <div class="content-header type_tile has_detail">
+      <h1 class="content_title">자격증 발급 신청</h1><!-- 2026-07-01 수정: '자격증 발급 신청' → '자격증 발급 신청안내' -->
+      <button type="button" class="btn_fill" id="beforeApply">신청하기</button><!-- 2026-06-30 수정: 버튼 텍스트 끝 '하기' 제거 -->
+      <p class="lead_box type_primary">이 민원은 아이돌봄사 국가자격증 발급을 위한 민원 사무입니다.</p>
+    </div>
+
+    <!-- 섹션 이동 앵커 탭 (PC 노출 / MO 숨김) -->
+    <nav class="anchor_tab" aria-label="페이지 내 이동">
+      <a href="#overview" class="anchor_tab_item is_active">서비스 개요</a>
+      <a href="#process" class="anchor_tab_item">신청 방법 및 절차</a>
+      <a href="#documents" class="anchor_tab_item">제출 서류</a>
+      <a href="#extra" class="anchor_tab_item">부가 정보</a>
+    </nav>
+
+    <!-- 서비스 개요 -->
+    <section class="section" id="overview">
+      <div class="section-header">
+        <h2 class="section_title">서비스 개요</h2>
+      </div>
+      <div class="section-body">
+        <div class="overview_box">
+          <dl class="overview_list">
+            <div class="overview_row"><!-- 2026-08-27 수정: '신청대상' 행 신설 -->
+              <dt class="overview_label">신청 대상</dt>
+              <dd class="overview_value">아이돌봄사 양성교육 이수자 또는 양성교육 면제자</dd>
+            </div>
+            <div class="overview_row">
+              <dt class="overview_label">신청 방법</dt>
+              <dd class="overview_value">온라인(방문 및 우편접수 불가)</dd>
+            </div>
+            <div class="overview_row"><!-- 2026-08-27 수정: '구비서류' → '신청서류'로 변경·발급서류 앞으로 이동, 목록을 숫자(1.) 목록 5개 + 별표 부연으로 교체 (원래 <ol class="text_list type_circle"> 원숫자 4개 항목) -->
+              <dt class="overview_label">신청 서류</dt>
+              <dd class="overview_value">
+                <ol class="text_list" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                  <li>아이돌봄사 자격증 신청서(이름, 주민등록번호, 주소, 휴대전화 번호, 이메일 주소)</li>
+                  <li>사진 1매(가로 3cm x 세로 4cm)</li>
+                  <li>교육 수료증 1부(표준교육, 단축교육, 직무연수과정 중)</li>
+                  <li>건강진단서 1부(신청일 기준 1개월 이내 발급분)</li>
+                  <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                    <li style="font-weight: bold">정신질환자 및 마약, 대마 또는 향정신성의약품 중독자가 아님</li>
+                  </ul>
+                  <li>자격증 사본 또는 자격증명서 1부</li>
+                </ol>
+                <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                  <li>교육 대상별 세부 신청 서류는 하단 내용 참조</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="overview_row">
+              <dt class="overview_label">처리 기간</dt>
+              <dd class="overview_value">30일</dd>
+            </div>
+            <div class="overview_row"><!-- 2026-08-27 수정: 처리기간 뒤로 이동, 종이 출력물 표기 삭제 (원래 아이돌봄사 자격증(종이 출력물), 아이돌봄사 자격증 (모바일 자격증)) -->
+              <dt class="overview_label">발급 서류</dt>
+              <dd class="overview_value">아이돌봄사 자격증(온라인 발급)</dd>
+            </div>
+            <div class="overview_row"><!-- 2026-08-27 수정: 수수료 '없음' → '무료' -->
+              <dt class="overview_label">수수료</dt>
+              <dd class="overview_value">무료</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 신청 방법 및 절차 -->
+    <section class="section" id="process">
+      <div class="section-header">
+        <h2 class="section_title">신청 방법 및 절차</h2>
+      </div>
+      <div class="section-body">
+        <p class="lead_box">아이돌봄사 자격 신청 전 본인 인증 수단 준비가 필요합니다.</p>
+
+        <div class="subsection"><!-- 2026-08-27 수정: 신청 방법 목록 재구성 — '신청 대상(교육과정 표 블록)' 항목 신설·항목 순서 변경, ※ 부연을 하위 type_ref 목록·최상위 mk_ref로 재배치 (원래 신청기한/신청방법/신청 대상 3항목 + mk_ref 혼재) -->
+          <h3 class="subsection_title">신청 방법</h3>
+          <ul class="text_list" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+            <li>신청 기한: 연중 상시</li>
+            <li>신청 대상 : 만 19세 이상 국민 중 양성교육 수료자 및 면제자
+              <div class="course_block">
+                <div class="table_wrap" role="region" aria-label="교육과정 표">
+                  <table class="data_table type_stack apply_course_table" role="table">
+                    <caption class="blind">교육 과정 — 교육 과정, 교육 시간, 방식, 대상</caption>
+                    <colgroup>
+                      <col style="width:200px">
+                      <col style="width:160px">
+                      <col style="width:200px">
+                      <col>
+                    </colgroup>
+                    <thead role="rowgroup">
+                    <tr role="link" tabindex="0">
+                      <th scope="col" role="columnheader">교육 과정</th>
+                      <th scope="col" role="columnheader">교육 시간</th>
+                      <th scope="col" role="columnheader">방식</th>
+                      <th scope="col" role="columnheader">대상</th>
+                    </tr>
+                    </thead>
+                    <tbody role="rowgroup">
+                    <tr role="row">
+                      <td role="cell">표준교육과정</td>
+                      <td role="cell">120시간</td>
+                      <td rowspan="2" role="cell">대면교육<br>(아이돌봄사 교육기관)</td>
+                      <td class="align_left" role="cell">
+                        <ul class="text_list" role="list">
+                          <li>아이돌봄사 자격 취득 희망자</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr role="row">
+                      <td role="cell">단축교육과정</td>
+                      <td role="cell">40시간</td>
+                      <td class="for_mo" role="cell">대면교육<br>(아이돌봄사 교육기관)</td><!-- PC는 위 행 rowspan 병합 셀, 카드형(MO)에서만 노출 -->
+                      <td class="align_left" role="cell">
+                        <ul class="text_list" role="list">
+                          <li>간호조무사, 건강가정사, 사회복지사, 요양보호사, 청소년지도사, 청소년상담사 등 유사 자격 소지자</li>
+                          <li>아동양육 관련 분야 학사 이상 소지자</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr role="row">
+                      <td role="cell">직무연수과정</td>
+                      <td role="cell">16시간</td>
+                      <td role="cell">온라인교육<br>(아이돌봄사 자격관리 전담기관)</td>
+                      <td class="align_left" role="cell">
+                        <ul class="text_list" role="list">
+                          <li>아래에 해당하는 자 중 양성교육 면제자가 아닌 자
+                            <ul class="text_list type_dot" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                              <li>「영유아보육법」 제21조 제3항에 따른 보육교사
+                                <span class="tooltip_wrap"><!-- 2026-09-15 수정: 도움말 툴팁 추가 -->
+                                    <button type="button" class="tooltip_btn" aria-expanded="false" aria-controls="tooltipTrain1"><span class="blind">영유아보육법 보육교사 도움말</span></button>
+                                    <span class="tooltip_layer" id="tooltipTrain1">
+                                        <span class="tooltip_body">
+                                            <span class="tooltip_text">o 보육교사 2급, 3급</span>
+                                            <span class="tooltip_text">(※ 보육교사 1급 소지자는 양성교육 면제)</span>
+                                        </span>
+                                        <button type="button" class="tooltip_close"><span class="blind">도움말 닫기</span></button>
+                                        <span class="tooltip_arrow" aria-hidden="true"></span>
+                                    </span>
+                                </span>
+                              </li>
+                              <li>「유아교육법」 제22조 제2항에 따른 교사
+                                <span class="tooltip_wrap"><!-- 2026-09-15 수정: 도움말 툴팁 추가 -->
+                                  <button type="button" class="tooltip_btn" aria-expanded="false" aria-controls="tooltipTrain2"><span class="blind">유아교육법 교사 도움말</span></button>
+                                  <span class="tooltip_layer" id="tooltipTrain2">
+                                      <span class="tooltip_body">
+                                          <span class="tooltip_text">o 유치원 정교사 2급 등(<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95" target="_blank" rel="noopener" title="새창" style="color: #256ef4">세부 자격 확인<span class="blind"> (새 창 열림)</span></a>)</span>
+                                          <span class="tooltip_text">(※ 유치원 정교사 1급 소지자는 양성교육 면제)</span>
+                                      </span>
+                                      <button type="button" class="tooltip_close"><span class="blind">도움말 닫기</span></button>
+                                      <span class="tooltip_arrow" aria-hidden="true"></span>
+                                  </span>
+                              </span>
+                              </li>
+                              <li>「초·중등교육법」 제21조 제2항에 따른 교사
+                                <span class="tooltip_wrap"><!-- 2026-09-15 수정: 도움말 툴팁 추가 -->
+                                  <button type="button" class="tooltip_btn" aria-expanded="false" aria-controls="tooltipTrain3"><span class="blind">초·중등교육법 교사 도움말</span></button>
+                                  <span class="tooltip_layer" id="tooltipTrain3">
+                                      <span class="tooltip_body">
+                                          <span class="tooltip_text">o 초등학교 정교사 2급 등(<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B4%88%C2%B7%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95" target="_blank" rel="noopener" title="새창" style="color: #256ef4">세부 자격 확인<span class="blind"> (새 창 열림)</span></a>)</span>
+                                          <span class="tooltip_text">(※ 초등학교 또는 특수학교(유치원 또는 초등학교 과정) 정교사 1급 소지자는 양성교육 면제)</span>
+                                      </span>
+                                      <button type="button" class="tooltip_close"><span class="blind">도움말 닫기</span></button>
+                                      <span class="tooltip_arrow" aria-hidden="true"></span>
+                                  </span>
+                              </span>
+                              </li>
+                            </ul>
+                          </li>
+                          <li>의료인(의사, 치과의사, 한의사, 조산사, 간호사) 자격(면허) 소지자</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    <tr role="row">
+                      <td role="cell">양성교육 면제자</td>
+                      <td role="cell">-</td>
+                      <td role="cell">-</td>
+                      <td class="align_left" role="cell">
+                        <ul class="text_list" role="list">
+                          <li> 보육교사 1급</li>
+                          <li> 유치원 정교사 1급</li>
+                          <li> 초등학교 정교사 1급</li>
+                          <li> 특수학교(유치원 및 초등학교 과정으로 한정) 정교사 1급 자격 소지자</li>
+                        </ul>
+                      </td>
+                    </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <ul class="text_list" role="list" style="gap:0.2rem"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                  <li class="mk_ref">직무연수과정은 KIHF온라인교육플랫폼(<a href="https://edu.kihf.or.kr" target="_blank" rel="noopener" title="새창" style="color: #256ef4">edu.kihf.or.kr<span class="blind"> (새 창 열림)</span></a>) 에서 수강 가능</li>
+                  <li class="mk_ref">단축교육과정 및 직무연수과정 이수자, 양성교육 면제자는 자격증 또는 자격증명서 제출 필수</li>
+                </ul>
+              </div>
+            </li>
+            <li>신청 방법 : 온라인(방문 및 우편접수 불가)
+              <ul class="text_list type_dot" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                <li><a href="/" class="guidebox_link">아이돌봄사 누리집</a> 접속 → 회원 가입 후 신청</li><!-- 2026-08-27 수정: '본인인증 후 신청' → '회원가입 후 신청', 도메인 임시 문구 주의 색(point-dark) 처리 (원래 class="c_primary") -->
+                <li>개인정보 제공 동의 후 구비 서류 첨부하여 자격증 신청</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+
+        <div class="subsection"><!-- 2026-08-27 수정: 발급 절차를 번호 배지 타임라인 카드(process_card)로 교체, 2~4단계를 '자격검정' 그룹으로 묶음 (원래 <ol class="step_flow"> 6단계) -->
+          <h3 class="subsection_title type_step">자격증 발급 절차</h3>
+          <div class="infobox type_slim type_primary">
+            <i class="infobox_ico" aria-hidden="true"></i>
+            <p class="infobox_text">해당 절차는 총 30일의 처리 기간이 소요되므로 일정을 참고하시기 바랍니다.</p>
+          </div>
+          <div class="process_card">
+            <ul class="process_list" role="list">
+              <li class="process_item">
+                <span class="process_num">1</span>
+                <div class="process_body">
+                  <h3 class="process_title">서류 준비 · 등록</h3>
+                  <p class="process_desc">사진, 교육 수료증, 건강진단서, 자격(면허)증 사본 등 온라인 제출</p>
+                </div>
+              </li>
+              <li class="process_group_item">
+                <div class="process_group">
+                  <h3 class="process_group_title">자격 검정</h3>
+                  <ul class="process_list" role="list">
+                    <li class="process_item">
+                      <span class="process_num">2</span>
+                      <div class="process_body">
+                        <h4 class="process_title">서류 검토</h4>
+                        <p class="process_desc">담당자 배정 후 서류 검토<br>필요시 서류 보완 요청, 14일 이내 보완하여 제출 필수</p>
+                      </div>
+                    </li>
+                    <li class="process_item">
+                      <span class="process_num">3</span>
+                      <div class="process_body">
+                        <h4 class="process_title">결격 사유 유무 확인</h4>
+                        <p class="process_desc">결격 사유(범죄경력) 조회 및 결과 확인</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="process_item">
+                <span class="process_num">4</span>
+                <div class="process_body">
+                  <h3 class="process_title">적성 · 인성 검사 수행</h3>
+                  <p class="process_desc">안내일로부터 7일 이내 검사 진행(40분 내 제출 필수)</p>
+                </div>
+              </li>
+              <li class="process_item">
+                <span class="process_num">5</span>
+                <div class="process_body">
+                  <h3 class="process_title">자격증 발급 및 출력</h3>
+                  <p class="process_desc">온라인 발급 및 개별 출력</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 제출 서류 -->
+    <section class="section" id="documents">
+      <div class="section-header">
+        <h2 class="section_title">제출 서류</h2>
+      </div>
+      <div class="section-body">
+        <div class="subsection"><!-- 2026-08-27 수정: 제출 서류를 대상별 2열 비교 표 + ※ 파일형식 부연으로 교체 (원래 <h3>신청인이 제출해야하는 서류</h3> + 점 목록 5항목) -->
+          <div class="table_wrap" role="region" aria-label="제출 서류 표">
+            <table class="data_table type_stack docs_table" role="table">
+              <caption class="blind">제출 서류 — 표준교육과정 및 단축교육과정 이수자, 직무연수과정 이수자 및 양성교육 면제자 대상별 제출 서류</caption>
+              <thead role="rowgroup">
+              <tr role="row">
+                <th scope="col" role="columnheader">표준교육과정 이수자</th>
+                <th scope="col" role="columnheader">단축교육과정 이수자 및 직무연수과정 이수자</th>
+                <th scope="col" role="columnheader">양성교육 면제자</th>
+              </tr>
+              </thead>
+              <tbody role="rowgroup">
+              <tr role="row">
+                <td class="align_left" role="cell">
+                  <ol class="text_list" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                    <li>사진 1매(3cm x 4cm)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>최근 6개월 이내 모자를 쓰지 않고 정면 상반신 촬영한 사진</li>
+                        <li>배경 없음. 흑백/포토샵 불가</li>
+                      </ul>
+                    </li>
+                    <li>교육 수료증 1부</li>
+                    <li>건강진단서 1부(1개월 이내 발급분)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>정신질환, 마약·대마 또는 향정신성의약품 중독에 대한 검사</li>
+                      </ul>
+                    </li>
+                  </ol>
+                </td>
+                <td class="align_left" role="cell">
+                  <ol class="text_list" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                    <li>사진 1매(3cm x 4cm)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>최근 6개월 이내 모자를 쓰지 않고 정면 상반신 촬영한 사진</li>
+                        <li>배경 없음. 흑백/포토샵 불가</li>
+                      </ul>
+                    </li>
+                    <li>교육 수료증 1부
+                    </li>
+                    <li>건강진단서 1부(1개월 이내 발급분)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>정신질환, 마약·대마 또는 향정신성의약품 중독에 대한 검사</li>
+                      </ul>
+                    </li>
+                    <li>자격증 사본 또는 자격증명서 중 1부</li>
+                  </ol>
+                </td>
+                <td class="align_left" role="cell">
+                  <ol class="text_list" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                    <li>사진 1매(3cm x 4cm)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>최근 6개월 이내 모자를 쓰지 않고 정면 상반신 촬영한 사진</li>
+                        <li>배경 없음. 흑백/포토샵 불가</li>
+                      </ul>
+                    </li>
+                    <li>건강진단서 1부(1개월 이내 발급분)
+                      <ul class="text_list type_star" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                        <li>정신질환, 마약·대마 또는 향정신성의약품 중독에 대한 검사</li>
+                      </ul>
+                    </li>
+                    <li>자격증 사본 또는 자격증명서 중 1부</li>
+                  </ol>
+                </td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul class="text_list type_ref" role="list"><!-- role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+            <li>허용 파일 형식: (사진) jpg,jpeg, png / (교육 수료증 , 건강진단서, 자격증 사본 또는 자격증명서) pdf, jpg, jpeg, png</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 부가정보 -->
+    <section class="section" id="extra">
+      <div class="section-header">
+        <h2 class="section_title">부가 정보</h2>
+      </div>
+      <div class="section-body">
+        <div class="subsection">
+          <h3 class="subsection_title">법령 및 제도 안내</h3>
+          <p class="text_para">아이돌봄 지원법(<a href="https://www.law.go.kr/DRF/lawService.do?OC=dl_lawinfosearch&target=law&MST=285395&type=HTML&mobileYn=&efYd=20260423" target="_blank" rel="noopener" title="새창" style="color: #256ef4">법령 보기<span class="blind"> (새 창 열림)</span></a>), 시행령(<a href="https://www.law.go.kr/DRF/lawService.do?OC=dl_lawinfosearch&target=law&MST=285581&type=HTML&mobileYn=&efYd=20260423" target="_blank" rel="noopener" title="새창" style="color: #256ef4">법령 보기<span class="blind"> (새 창 열림)</span></a>), 시행규칙(<a href="https://www.law.go.kr/DRF/lawService.do?OC=dl_lawinfosearch&target=law&MST=285573&type=HTML&mobileYn=&efYd=20260423 " target="_blank" rel="noopener" title="새창" style="color: #256ef4">법령 보기<span class="blind"> (새 창 열림)</span></a>)</p>
+        </div>
+        <div class="subsection">
+          <h3 class="subsection_title">문의 및 지원</h3>
+          <ul class="text_list" role="list"><!-- 2026-08-27 수정: 1뎁스 목록을 기본 대시(-) 마커로 (원래 class="text_list type_dot") / role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+            <li><strong style="font-size: large">아이돌봄사 자격관리 전담기관 : 1577-9386</strong>
+              <ul class="text_list type_dot" role="list"><!-- 2026-08-27 수정: 하위 뎁스 목록을 점(·) 마커로 (원래 class="text_list") / role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                <li>운영 시간: 평일 09:00~18:00(토요일, 일요일, 공휴일 휴무)</li>
+              </ul>
+            </li>
+            <li><strong style="font-size: large">홈페이지 이용 문의 : 1577-8136</strong>
+              <ul class="text_list type_dot" role="list"><!-- 2026-08-27 수정: 하위 뎁스 목록을 점(·) 마커로 (원래 class="text_list") / role="list": flex 적용 목록 Safari/VoiceOver 시맨틱 보강 -->
+                <li>운영 시간: 평일 09:00~18:00(토요일, 일요일, 공휴일 휴무)</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+		</div>
+		
+		
+
+<footer class="footer">
+    <div class="l_inner footer_inner">
+        <!-- 상단: 정부상징/로고 + 주소 + 관련사이트 -->
+        <div class="footer_top">
+            <div class="footer_top_info">
+                <div class="footer_brand">
+                    <a href="https://www.mogef.go.kr">
+                      <img src="/images/common/footer_moge.png" alt="성평등가족부" class="footer_moge">
+                    </a>
+                    <span class="footer_logo">
+                        <img src="/images/common/logo_symbol.png" alt="로고" aria-hidden="true" class="footer_logo_symbol">
+                        <span class="footer_logo_txt">아이돌봄사 누리집</span>
+                    </span>
+                </div>
+                <address class="footer_addr">
+                    <p>서울시 종로구 세종대로 209 정부서울청사 18층(03171)</p>
+                  <p>자격관리 전담기관 : 1577-9386(평일 09:00~18:00 / 점심 시간 12:00~13:00)</p>
+                    <p>홈페이지 이용 문의 : 1577-8136(평일 09:00~18:00 / 점심 시간 12:00~13:00)</p>
+                </address>
+            </div>
+           <!-- 2026-10-20 추가: QR 이미지 영역 + 바로가기 링크를 .footer_side로 묶음 (원래 .footer_util 단독) -->
+            <div class="footer_side">
+                <!-- QR 이미지 (퍼블은 샘플 이미지 — 실제 QR 이미지와 alt는 개발에서 적용) -->
+                <div class="footer_qr">
+                    <img src="../images/img_cert_qr.png" alt="아이돌봄 누리집 모바일 앱다운받기" class="footer_qr_img">
+                </div>
+                 <div class="footer_webWatch">
+                    <img src="../images/WA_Mark_2026.png" alt=" WA(WEB접근성) 품질인증마크,웹와치(WebWatch) 2026.11.19~2027.11.18" title="WA(WEB접근성) 품질인증마크,웹와치(WebWatch) 2026.11.19~2027.11.18" class="footer_webWatch_img">
+                </div>    
+         
+          <div class="footer_sites">
+            <button type="button" class="footer_sites_btn" aria-expanded="false" aria-controls="footerSitesList">
+              <span class="footer_sites_label">관련사이트</span>
+              <i class="footer_sites_arrow" aria-hidden="true"></i>
+            </button>
+            <ul class="footer_sites_list" id="footerSitesList" hidden>
+              <li><a href="https://www.idolbom.go.kr/" target="_blank" rel="noopener">아이돌봄 통합플랫폼<span class="blind"> (새 창 열림)</span></a></li>
+              <li><a href="https://rca.idolbom.go.kr/" target="_blank" rel="noopener">등록 아이돌봄서비스제공기관 누리집<span class="blind"> (새 창 열림)</span></a></li>
+              <li><a href="https://www.kihf.or.kr/" target="_blank" rel="noopener">한국건강가정진흥원<span class="blind"> (새 창 열림)</span></a></li>
+              <li><a href="https://www.mogef.go.kr/" target="_blank" rel="noopener">성평등가족부<span class="blind"> (새 창 열림)</span></a></li>
+            </ul>
+          </div>
+        </div>
+        </div>
+
+        <!-- 하단: 약관/정책 + 카피라이트 -->
+        <div class="footer_bottom">
+            <nav class="footer_links" aria-label="약관 및 정책">
+                <a href="/main/privacy" class="is_point">개인정보처리방침</a>
+                <a href="/main/email">이메일수집거부</a>
+                <a href="/main/policy">저작권정책</a>
+            </nav>
+            <p class="footer_copy">&copy; Ministry of Gender Equality and Family. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+		
+		<!-- 주소 검색 Modal (공통) -->
+		
+		<!-- 임시 본인인증 Modal (공통) -->
+		
+		<!-- 임시 본인인증 확장 Modal (기존 입력항목 + 생년월일, 휴대전화번호) -->
+		
+		
+        
+
+        
+
+		<!-- ↓ 퍼블 미리보기 전용. 개발(JSP) 통합 시 이 줄 삭제 -->
+		<!-- <script src="../js/common/include.js"></script> -->
+
+		
+		
+		
+		
+			<script src="/js/page/certaply/certaply.applyInfo.js?v=202612061617467" defer></script>
+		
+
+		
+		<script>
+		$(function () {
+			APP.init();
+		});
+		</script>
+		
+	</div>
+</body>
+</html>
+

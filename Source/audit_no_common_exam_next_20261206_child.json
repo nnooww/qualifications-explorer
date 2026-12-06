@@ -1,0 +1,334 @@
+{
+  "checked_at_kst": "2026-12-06",
+  "scope": "국가전문 자격 중 전국 공통 시험일이 없는 교육·수련·자격심사형",
+  "target_count": 10,
+  "targets": [
+    {
+      "qualification_id": "NP:아이돌봄사",
+      "catalog": {
+        "id": "NP:아이돌봄사",
+        "family": "national_professional",
+        "name": "아이돌봄사",
+        "managing_body": "한국건강가정진흥원",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713596&mid=mda700",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "소관 부처 안내는 교육 이수와 결격사유 및 건강 확인 후 자격을 발급하는 절차를 설명합니다. 이 페이지에는 전국 공통 자격시험 날짜가 없습니다.",
+        "status_label": "교육과 심사 일정 확인"
+      },
+      "official_basis": "지정 양성교육, 결격사유 확인, 자격검정과 인·적성검사를 거친 뒤 발급한다. 전국 공통 자격시험 회차는 안내하지 않는다.",
+      "source": {
+        "url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713596&mid=mda700",
+        "final_url": "https://www.mogef.go.kr/nw/enw/nw_enw_s001d.do?bbtSn=713596&mid=mda700",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_01.html",
+        "sha256": "43e67f0d7971c784bd79df18bd9079b31a9f8fd6f14effdd7658dc3aa8a2f362",
+        "bytes": 220907
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:안마사",
+      "catalog": {
+        "id": "NP:안마사",
+        "family": "national_professional",
+        "name": "안마사",
+        "managing_body": "시각장애특수학교 또는 지정 수련기관",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025773703",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "법령은 지정 교육 또는 수련과 시도지사의 자격 인정을 규정합니다. 확인한 조문에는 전국 공통 시험 날짜가 없습니다.",
+        "status_label": "교육과 인정 절차 확인"
+      },
+      "official_basis": "의료법 제82조는 지정 학교 교육 또는 2년 이상 수련 뒤 시도지사의 자격인정을 요구한다.",
+      "source": {
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025773703",
+        "final_url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025773703",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_02.html",
+        "sha256": "985cb9922fc4a1196d68fbd76fda94e1cd42255e668e9d88f8556046673be736",
+        "bytes": 19865
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:어린이집원장",
+      "catalog": {
+        "id": "NP:어린이집원장",
+        "family": "national_professional",
+        "name": "어린이집원장",
+        "managing_body": "한국영유아보육·교육진흥원",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://chrd.childcare.go.kr/ctis/content/cnt_intro_06.jsp",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "공식 자격 안내는 학력과 경력 등의 요건을 서류로 심사하는 발급 방식을 설명합니다. 이 자료에는 공통 시험 날짜가 없습니다.",
+        "status_label": "자격 심사 방식"
+      },
+      "official_basis": "한국영유아보육·교육진흥원은 신청 서류와 결격사유를 확인해 자격요건을 심사하고 발급한다.",
+      "source": {
+        "url": "https://chrd.childcare.go.kr/ctis/content/cnt_intro_06.jsp",
+        "final_url": "https://chrd.childcare.go.kr/ctis/content/cnt_intro_06.jsp",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_03.html",
+        "sha256": "9f16a84519404eb7b3ef86a58dac805bbb1544d3e454c62274f27a86911fcb77",
+        "bytes": 27009
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:의료사회복지사",
+      "catalog": {
+        "id": "NP:의료사회복지사",
+        "family": "national_professional",
+        "name": "의료사회복지사",
+        "managing_body": "수련기관(대한의료사회복지사협회)",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "사회복지사업법은 사회복지사 1급 취득 후 지정기관 수련을 통해 이 영역별 자격을 부여한다고 규정합니다. 사회복지사 1급 국가시험 날짜를 이 자격의 시험일로 옮기지 않습니다.",
+        "status_label": "지정 수련기관 확인"
+      },
+      "official_basis": "사회복지사업법 제11조는 사회복지사 1급 국가시험과 의료사회복지사 지정기관 수련을 별도 단계로 구분한다.",
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
+        "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_04.html",
+        "sha256": "f19dca3c3a11357609af653b2cabacb010b46654d58b864016f558f6d2437917",
+        "bytes": 17687
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:정신건강간호사",
+      "catalog": {
+        "id": "NP:정신건강간호사",
+        "family": "national_professional",
+        "name": "정신건강간호사",
+        "managing_body": "국립정신건강센터",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+        "status_label": "수련 후 자격 신청"
+      },
+      "official_basis": "국립정신건강센터는 지정기관 수련 또는 해당 경력에 따라 정신건강전문요원 자격증을 신청하도록 안내한다.",
+      "source": {
+        "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "final_url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_05.html",
+        "sha256": "75f1c38ca407ab0f5ed78ca6cda7fdb5d7590746b0f372f0c3f3049c884284f2",
+        "bytes": 9369
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:정신건강작업치료사",
+      "catalog": {
+        "id": "NP:정신건강작업치료사",
+        "family": "national_professional",
+        "name": "정신건강작업치료사",
+        "managing_body": "국립정신건강센터",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "국립정신건강센터의 공식 안내는 지정 수련 또는 해당 경력을 거친 뒤 자격을 신청하는 절차를 설명합니다. 이 페이지에는 공통 시험 날짜가 없습니다.",
+        "status_label": "수련 후 자격 신청"
+      },
+      "official_basis": "국립정신건강센터는 지정기관 수련 또는 해당 경력에 따라 정신건강전문요원 자격증을 신청하도록 안내한다.",
+      "source": {
+        "url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "final_url": "https://www.ncmh.go.kr/ncmh/board/openDataPoplView.do?board_id=ncmh_OPEN_BOARD_DATA&menu_cd=07_02&no=166",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_05.html",
+        "sha256": "75f1c38ca407ab0f5ed78ca6cda7fdb5d7590746b0f372f0c3f3049c884284f2",
+        "bytes": 9369
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:종자관리사",
+      "catalog": {
+        "id": "NP:종자관리사",
+        "family": "national_professional",
+        "name": "종자관리사",
+        "managing_body": "국립종자원, 산림청 국립산림품종관리센터",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1021657079",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "법령은 관련 자격과 경력에 따른 종자관리사 등록 요건을 규정합니다. 공식 종자원 정기교육 공고는 기존 등록자 대상 교육으로 신규 자격시험일이 아닙니다.",
+        "status_label": "자격요건과 등록 확인"
+      },
+      "official_basis": "종자산업법 시행령 제12조는 별도 종자관리사 시험이 아닌 관련 국가기술자격과 종자업무 경력을 자격기준으로 규정한다.",
+      "source": {
+        "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1021657079",
+        "final_url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1021657079",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_06.html",
+        "sha256": "a346920e388eb3b4775f6b19537759d41a36deb09d8d9d38f572d962f51449ed",
+        "bytes": 17038
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:철도운행안전관리자",
+      "catalog": {
+        "id": "NP:철도운행안전관리자",
+        "family": "national_professional",
+        "name": "철도운행안전관리자",
+        "managing_body": "한국철도운전기술협회",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=64665",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "철도안전법 시행령은 인정된 교육기관의 교육훈련 수료를 자격요건으로 규정합니다. 확인한 조문에는 전국 공통 시험일이 없습니다.",
+        "status_label": "인정 교육기관 일정 확인"
+      },
+      "official_basis": "철도안전법 시행령 제60조는 인정 교육훈련기관의 교육 수료와 자격부여 신청을 규정한다.",
+      "source": {
+        "url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=64665",
+        "final_url": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=64665",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_07.html",
+        "sha256": "043f8232cf849959ae4b6e605389e81d51fef50ca7e8d17bc2e611751bc33b5b",
+        "bytes": 19354
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:평생교육사",
+      "catalog": {
+        "id": "NP:평생교육사",
+        "family": "national_professional",
+        "name": "평생교육사",
+        "managing_body": "평생교육기관, 국가평생교육진흥원(자격관리)",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "national_secondhalf_display_notes_20261125.json",
+      "existing_note": {
+        "url": "https://lledu.nile.or.kr/issue/application/",
+        "label": "공식 출처",
+        "kind": "official_notice",
+        "note": "국가평생교육진흥원 안내는 교육과 실습을 이수한 기관을 통한 자격증 신청 절차를 설명합니다. 이 페이지에는 공통 시험일이 없습니다.",
+        "status_label": "이수 기관 통해 신청"
+      },
+      "official_basis": "국가평생교육진흥원은 관련 과목과 실습을 이수한 기관을 통해 자격증을 신청하도록 안내한다. 자격증 신청일정은 시험일이 아니다.",
+      "source": {
+        "url": "https://lledu.nile.or.kr/issue/application/",
+        "final_url": "https://lledu.nile.or.kr/issue/application/",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_08.html",
+        "sha256": "77979262177f2643718aca7bb7852930bf1964197e5cf8b2142bc25538cb8888",
+        "bytes": 30063
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    },
+    {
+      "qualification_id": "NP:데이터거래사",
+      "catalog": {
+        "id": "NP:데이터거래사",
+        "family": "national_professional",
+        "name": "데이터거래사",
+        "managing_body": "한국AI데이터산업협회",
+        "status": null,
+        "exam_event_count": 0,
+        "qnet_catalog_map_count": 0
+      },
+      "existing_note_file": "non_qnet_schedule_sources_firsthalf_20261125.json",
+      "existing_note": {
+        "url": "https://datatrade.kodia.kr/board/boardDetail.do?boardTy=1&no=BOD_00000895",
+        "label": "공식 출처",
+        "kind": "issuer_exam_guide",
+        "note": "데이터거래사 공식 공고는 교육 접수 일정. 교육 일정과 자격 검정일을 혼동하지 않음.",
+        "status_label": "기관별 교육, 평가 확인"
+      },
+      "official_basis": "데이터산업법 제23조는 해당 경력·자격 기준을 충족하고 교육받은 전문가의 등록을 규정한다.",
+      "source": {
+        "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1017658309",
+        "final_url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1017658309",
+        "http_status": 200,
+        "raw_file": "raw/no_common_exam_next_20261206_child/official_09.html",
+        "sha256": "576bef9d9b801baa767ec803c54248fdb402fc04af14f605fc117869d8ca7d7a",
+        "bytes": 16353
+      },
+      "proposed_date_state": "no_common_exam",
+      "proposed_status_label": "공통 시험일 없음",
+      "date_insertion": null
+    }
+  ],
+  "held": {
+    "NP:한국어교원": "일부 경로의 서류심사 회차와 선행 검정 경로를 한 상태로 묶을 수 없다.",
+    "NP:박물관·미술관학예사": "준학예사 시험 경로가 있어 공통 시험일 없음으로 단정하지 않는다.",
+    "NP:축산물품질평가사": "법정 자격시험이 있어 다음 시험일 미공개 상태를 유지한다.",
+    "NP:직업능력개발훈련교사": "여러 자격 취득 경로와 과정별 평가를 더 확인할 때까지 보류한다."
+  },
+  "rule": "교육·수련기관의 과정 평가, 발급 신청일, 선행 자격의 시험일은 해당 자격의 공통 시험일로 저장하지 않는다."
+}

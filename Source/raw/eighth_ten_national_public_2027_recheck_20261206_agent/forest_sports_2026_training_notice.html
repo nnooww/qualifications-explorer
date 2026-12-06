@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+<meta name="keywords" content="산림교육원" />
+<meta name="description" content="지속가능한 산림을 디자인하는 미래인재 양성" />
+<meta name="_csrf" content="fdcd2d09-0fe1-4a7c-b1db-8c98e60e3fac"/>
+<meta name="_csrf_header" content="X-CSRF-TOKEN"/>
+<meta property="og:title" content="산림청 - 산림교육원">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="산림청 - 산림교육원">
+<meta property="og:description" content="지속가능한 산림을 디자인하는 미래인재 양성">
+<meta property="og:url" content="https://fotilms.forest.go.kr/main.do">
+<meta property="og:image" content="https://fotilms.forest.go.kr/images/common/logo3.png">
+<meta property="og:image:width" content="950">
+<meta property="og:image:height" content="500">
+<title>산림청 - 산림교육원</title>
+<link rel="shortcut icon" href="/images/favicon.ico">
+<link rel="stylesheet" href="/css/default.css?20260818" />
+<link rel="stylesheet" href="/css/sub.css?20260818_4" />
+<link rel="stylesheet" href="/css/layout.css?20260804" />
+<!--[if lt IE 9]><script src="/js/html5shiv.js"></script><![endif]-->
+<script src="/js/jquery-3.7.1.min.js"></script>
+<script src="/js/jquery-migrate-3.5.2.min.js"></script>
+
+<link rel="stylesheet" href="/js/jquery-ui-1.13.3/jquery-ui.min.css">
+<script src="/js/jquery-ui-1.13.3/jquery-ui.min.js"></script>
+<script type="text/javascript" src="/js/jquery.form-4.3.0.js"></script>
+<script type="text/javascript" src="/js/spin.min.js"></script>
+<script type="text/javascript" src="/tinymce/tinymce.min.js"></script>
+<script type="text/javascript" src="/tinymce/tinymce-custom.js"></script>
+
+<script src="/js/common.js?20260630"></script>
+<script src="/js/data/HashMap.js"></script>
+<script type="text/javascript">
+var contextPath = "";
+//ajax csrf settings
+(function($) {
+    $.ajaxPrefilter(function(options, originalOptions, jqXHR) {
+        var token = $("meta[name='_csrf']").attr("content");
+        var header = $("meta[name='_csrf_header']").attr("content");
+        
+        if(!!token) {
+            jqXHR.setRequestHeader(header, token);
+        }
+    });
+    
+    var systemMessage = '';
+    if(systemMessage && systemMessage.length > 0) {
+        alert(systemMessage);
+    }
+}(jQuery));
+
+//console log cross browser
+window.console = window.console || {log:function(){}};
+
+</script>
+
+<script type="text/javascript">
+// 새창 띄우기
+function openwin(url) {
+    window.open(url,'_blank','toolbar=0, menubar=0, location=0, directories=0, status=0, scrollbars=yes, resizable=0, fullscreen=1'); 
+}
+
+</script>
+</head>
+
+<body class="sub_bg">
+
+	<!-- skip_navigation s -->
+	<div id="skip_nav"><a href="#container">본문 바로가기</a><a href="#gnb">메뉴 바로가기</a><a href="#footer">페이지 하단 바로가기</a></div>
+	<!-- skip_navigation e -->
+	
+    <div id="wrap">
+    <script type="text/javascript" src="https://weblog.forest.go.kr/wlo/js/wl6.js"></script>
+<script type="text/javascript">
+    var contextPath = "";
+    $(document).ready(function () {
+        loadGnbMenu(); // 최상단슬라이딩메뉴
+        $("#btn_logout a, #btn_logout_mo a").on("click", function (e) {
+            e.preventDefault();
+            if (confirm("로그아웃 하시겠습니까?")) {
+                $("#logoutForm").attr('action', contextPath + '/j_spring_security_logout').submit();
+            }
+        });
+    });
+    function fnLogin() {
+        var userId = $("#userId").val();
+        var pwd = $("#userPwd").val();
+        if (userId == "") {
+            alert('이메일을 입력해주세요!');
+            $('#userId').focus();
+            return false;
+        }
+        if (pwd.length == 0) {
+            alert('패스워드를 입력해주세요!');
+            $('#userPwd').focus();
+            return false;
+        }
+        $('#loginForm').submit();
+    }
+    $(function () {
+        $("#userId").keypress(function (e) {
+            if (e.keyCode == 13) {
+                fnLogin();
+            }
+        });
+        $("#userPwd").keypress(function (e) {
+            if (e.keyCode == 13) {
+                fnLogin();
+            }
+        });
+    });
+    function goMenu(url, param, trgt) {
+    	if(url == 'https://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do'
+    			&& param == 'mn=NKFS_05_01_01&cmsId=FC_000121') {
+    		if(!confirm("산림청 민원센터로 연결됩니다.")) return;	
+    	}
+    	
+    	if(url=='https://forest.nhi.go.kr/') {
+    		if(!confirm("나라배움터는 별도의 회원가입 및 로그인이 필요합니다.")) return;
+    	}
+    	
+        if (typeof param == 'undefined' || param == "null") 
+            param = "";
+        
+        $("#goForm").attr("action", "" + url);
+        if (param != '') {
+            var paramInputs = [];
+            var params = param.split('&');
+            for (var idx in params) {
+                var p = params[idx];
+                var d = p.split('=');
+                if (d.length == 2) {
+                    $("#goForm").append($('<input type="hidden" name="' + d[0] + '" value="' + d[1] + '" />'));
+                }
+            }
+        }
+        if (trgt == 'Y') {
+            $("#goForm").attr("target", "_blank");
+        } else {
+            $("#goForm").attr("target", "");
+        }
+        $("#goForm").submit();
+        $("#goForm").empty();
+    }
+    function loadGnbMenu() {
+        $.ajax({
+            url: contextPath + "/menu/gnbList.do",
+            type: "POST",
+            dataType: "json",
+            success: function (data) {
+                getGnbMenuPC(data);
+                $('#gnb a:contains("수료증 및 영수증 출력 방법")').html('수료증 및 영수증<br>출력 방법');
+                $('#gnb a:contains("생활관신청 및 교육비 납부 방법")').html('생활관신청 및 교육비<br>납부 방법');
+                getGnbMenuMobile(data);
+                initGnbUI();
+            },
+            error: function (jqXHR, textStatus, errorThrown) {
+                console.log(errorThrown);
+                initGnbUI();
+            }
+        });
+    }
+    function initGnbUI() { // mMenu()가 .blind 를 prepend 하므로 1회만 호출할 것
+        gnb(); // 상단 메뉴
+        mMenu(); // 모바일 메뉴
+    }
+    function getGnbMenuPC(data) { // gnb_menu 구성 (PC)
+                if (data.menuList) {
+                    var menuCode = data.menuCode.substring(0, 2);
+                    var $makeMenuDOM;
+                    var group_idx = 0;
+                    $.each(data.menuList, function (index, entry) {
+                    	var sel_menu;
+                        if (entry.menu_code == menuCode) {
+                            sel_menu = "on";
+                        } else {
+                            sel_menu = "";
+                        }
+                        if (entry.menu_level == '1') {
+                        	group_idx++;
+                            
+                            $makeMenuDOM = $(document.createElement('li'))
+                            	.attr({'class': 'depth_1'})
+                            	.append($(document.createElement('a'))
+									.attr({
+                                		'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+                                		, 'class': sel_menu})
+                            		.append($(document.createElement('span')).text(entry.menu_nm_korean)))
+                           		.append($(document.createElement('div'))
+									.attr('class','group group_' + group_idx)
+									.append(                           
+										$(document.createElement('div'))
+											.attr('class','summary')
+											.append(
+												$(document.createElement('strong'))
+													.attr('class','sumry_ti')
+													.text(entry.menu_nm_korean))
+											.append(
+												$(document.createElement('div'))
+													.attr('class','sumry_pt')
+													.html('지속가능한 산림을 디자인하는<br>미래인재 양성')))
+									.append(
+										$(document.createElement('ul'))
+			                            	.attr({'id': 'tm_' + group_idx + 'th', 'class': 'depth_2'})));
+                            
+							$("#gnb .gnb_group").append($makeMenuDOM.clone());
+                            $makeMenuDOM = undefined;
+                        } else if (entry.menu_level == '2') {
+                            var $last1MenuLi = $("#gnb .gnb_group > li:last > .group > ul");
+                            
+                            $makeMenuDOM = $(document.createElement('li'))
+                           		.append($(document.createElement('a'))
+                           			.attr({
+                                       	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+                                   	}).text(entry.menu_nm_korean))
+								.append($(document.createElement('ul'))
+									.attr('class', 'depth_3'));
+                            
+                            $last1MenuLi.append($makeMenuDOM.clone());
+                            $makeMenuDOM = undefined;
+                        } else if (entry.menu_level == '3') {
+                        	if(!entry.menu_code.startsWith('07')) {
+	                        	var $last1MenuLi = $("#gnb .gnb_group > li:last > .group > ul > li:last > ul");
+	                        	
+	                        	$makeMenuDOM = $(document.createElement('li'))
+	                       		.append($(document.createElement('a'))
+	                       			.attr({
+	                                   	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+	                               	}).text(entry.menu_nm_korean));
+	                        
+		                        $last1MenuLi.append($makeMenuDOM.clone());
+		                        $makeMenuDOM = undefined;
+                        	}
+						}
+                    });
+                }
+    }
+    function getGnbMenuMobile(data) { // gnb_menu 구성 (모바일)
+                if (data.menuList) {
+                    var menuCode = data.menuCode.substring(0, 2);
+                    var $makeMenuDOM;
+                    $.each(data.menuList, function (index, entry) {
+                    	var sel_menu;
+                        if (entry.menu_code == menuCode) {
+                            sel_menu = "on";
+                        } else {
+                            sel_menu = "";
+                        }
+                        if (entry.menu_level == '1') {
+                            $makeMenuDOM =  $(document.createElement('li'))
+                            	.append($(document.createElement('a'))
+                            		.attr('href', 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');')
+                            		.attr('class', sel_menu)
+                            		.text(entry.menu_nm_korean));
+                        
+                        	$("#mMenu_list").append($makeMenuDOM.clone());
+                        	$makeMenuDOM = undefined;
+                        } else if (entry.menu_level == '2') {
+							var $last1MenuUl = $("#mMenu_list > li:last > ul");
+							if($last1MenuUl.length==0) {
+								$("#mMenu_list > li:last")
+									.append($(document.createElement('ul')));
+								$last1MenuUl = $("#mMenu_list > li:last > ul");
+							}
+                            
+							$makeMenuDOM =  $(document.createElement('li'))
+								.append($(document.createElement('a'))
+									.attr('href', 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');')
+									.attr('class', sel_menu)
+									.text(entry.menu_nm_korean));
+
+							$last1MenuUl.append($makeMenuDOM.clone());
+							$makeMenuDOM = undefined;
+                        } else if (entry.menu_level == '3') {
+							var $last1MenuUl = $("#mMenu_list > li:last > ul > li:last > ul");
+							if($last1MenuUl.length==0) {
+								$("#mMenu_list > li:last > ul > li:last")
+									.append($(document.createElement('ul')));
+								$last1MenuUl = $("#mMenu_list > li:last > ul > li:last > ul");
+							}
+                            
+							$makeMenuDOM =  $(document.createElement('li'))
+								.append($(document.createElement('a'))
+									.attr('href', 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');')
+									.attr('class', sel_menu)
+									.text(entry.menu_nm_korean));
+
+							$last1MenuUl.append($makeMenuDOM.clone());
+							$makeMenuDOM = undefined;
+                        } 
+                    });
+                }
+    }
+    function fnSearch() {
+    	var totalSearchText = $('#totalSearchText').val();    	
+    	if(totalSearchText == '' || totalSearchText == '테더 손대손 환전' || totalSearchText == '테더 손대손') {
+    		$('#totalSearchText').val('');
+    		alert(totalSearchText);
+    		return;
+    	}
+    	location.href='/search/totalSearch.do?searchText='+encodeURI(totalSearchText);
+    };
+</script>
+    
+
+    
+<!-- 로그아웃폼 -->
+<form id="logoutForm" name="logoutForm" action="/prtcpnt/board/commonBoardDataView.do?bbs_code=1&amp;ntt_sn=1498" method="post"><div>
+<input type="hidden" name="_csrf" value="fdcd2d09-0fe1-4a7c-b1db-8c98e60e3fac" />
+</div></form><!-- 메뉴 클릭 이동폼 -->
+<form id="goForm" name="goForm" action="/prtcpnt/board/commonBoardDataView.do?bbs_code=1&amp;ntt_sn=1498" method="get"></form><!-- 통합검색폼 -->
+<form id="searchForm" name="searchForm" action="/prtcpnt/board/commonBoardDataView.do?bbs_code=1&amp;ntt_sn=1498" method="get"></form><!-- 전자정부표시 -->
+		<div class="top_line_bnr">
+			<div class="top_link_wrap">
+				<div class="inner">
+					<input type="hidden" name="isinternal3" value="N">
+					<input type="hidden" name="isinternal2" value="N">
+					<div class="top_flag_wrap">
+					<p class="top_flag_in"><img src="/images/common/header_flag.png" alt="태극기">이 누리집은 대한민국 공식 전자정부 누리집입니다.</p>
+					<!--<button class="top_flag_info" id="top_flag" onclick="fntopFlag();">
+					공식 누리집 확인방법
+					<span>열기</span>
+					</button>-->
+					</div>
+				</div>
+			</div>
+			<!--<div class="chk_nuri_addr_bnr" style="display:none;" id="chk_nuri">
+				<div class="inner">
+				<strong>공식 누리집 주소 확인하기</strong>
+				<p>
+				go.kr 주소를 사용하는 누리집은 대한민국 정부기관이 관리하는 누리집입니다. <br>
+				이 밖에 or.kr 또는 .kr등 다른 도메인 주소를 사용하고 있다면 아래 URL에서 도메인 주소를 확인해 보세요. <br>
+				<a href="https://uiux.egovframe.go.kr/search.do" target="_blank" title="새창으로">운영중인 공식 누리집보기</a>
+				</p>
+				</div>
+			</div>-->
+		</div>
+		<script>
+
+		function fntopFlag(){
+			document.getElementById("top_flag").classList.toggle('on');
+			
+			var topid = document.getElementById("chk_nuri");
+			
+			if(topid.style.display === 'none' || topid.style.display === '' ) {
+				topid.style.display = 'block';
+			} else {
+				topid.style.display = 'none';
+			}
+		}
+
+		</script>
+		<!-- // 전자정부표시 -->
+
+
+
+<!-- header s -->
+<header id="header">
+	<!-- gnb s -->
+	<div class="top_Wrap">
+		<div class="inner">
+				<form id="loginForm" name="loginForm" action="/check_login" method="post">
+					
+					
+					<a href="http://www.forest.go.kr" title="새창" target="_blank" class="ut_top_btn"><img src="/images/common/logo_gov_wt.png" alt="산림청"></a>
+					
+					
+					<ul class="gnb">	
+	
+						<li>
+						<div class="util_search">
+							<input type="search" autocomplete="off" name="totalSearchText" id="totalSearchText" value="" title="검색어를 입력하세요" placeholder="검색어를 입력하세요." onkeydown="if(event.keyCode==13) {fnSearch(); return false;}">
+                			<a href="javascript:fnSearch()"><img src="/images/main/search.png" alt="검색하기"></a>
+                		</div>
+						</li>
+						<li><a href="/login.do">로그인</a></li>
+						<li><a href="/userJoinStep1.do">회원가입</a></li>
+						<li class="gnb_last"><a href="/userInfoFind.do">아이디/패스워드찾기</a></li>				
+						<li class="gnb_input"><input type="text" id="userId" name="userId" placeholder="아이디" title="아이디를 입력하세요"></li>
+						<li class="gnb_input"><input type="password" id="userPwd" name="userPwd" placeholder="비밀번호" title="비밀번호를 입력하세요"></li>
+						<li class="gnb_btn"><button type="button" onclick="fnLogin();" class="gnb_btn">로그인</button></li>
+					</ul>    
+				</form>
+				</div>
+			</div>
+	<!-- gnb e -->
+
+	<!--local navigation bar -->
+	<div id="animate">
+		<div id="overflow">
+			<div class="layout">
+				<h1 class="logo">
+					<a href="/"> 
+					<img src="/images/common/logo.png" alt="산림청 산림교육원">
+					</a>
+				</h1>
+				<div class="util">
+
+					<div class="util_sitemap">
+						<!-- 변경 필요 -->
+	
+					</div>
+					<a class="mMenu_btn"> <img
+						src="/images/common/util_sitemap_button.png" alt="모바일 메뉴 열고 닫기"></a>
+				</div>
+			</div>
+			<nav id="gnb" tabindex="-1">
+				
+
+  
+				<ul class="gnb_group">
+				
+
+				<!-- 메뉴 목록 -->
+				</ul>
+			</nav>
+		</div>
+		
+		
+		
+		
+		
+		
+		
+		
+		<div class="gnb_close">
+			<a href="#"> <span>메뉴닫기</span> </a>
+		</div>
+	</div>
+	<!--local navigation bar -->
+
+	
+	
+	
+</header>     
+   
+<!-- navigation s 모바일메뉴-->   
+<nav id="mMenu" style="display: none; right: 0px;">
+	<div class="mMenu_top">
+		<a href="/kfsweb/kfs/subIdx/Index.do?mn=UFHI" class="mMenu_logo">
+			<img src="/images/common/logo.png" alt="산림청 산림교육원">
+		</a>
+	</div>
+	<div class="mMenu_mem">
+		<!-- navigation inner s -->
+		<div class="inner">
+					<div class="m_top_Wrap mdis">
+						<ul>						
+							<li><a href="/login.do" class="box1">로그인</a></li>
+						  	<li><a href="/userJoinStep1.do" class="box2">회원가입</a></li>						
+						</ul>
+
+					</div>
+					<ul class="top1menu clearfix"></ul>
+				</div>
+			<!-- navigation inner e -->
+	</div>
+
+	<ul class="mMenu_list" id="mMenu_list">
+	<!-- 메뉴 목록 -->
+	</ul>
+	<a href="#" class="mMenu_close">메뉴 닫기</a>
+</nav><!-- container s -->    
+    <section id="container">
+    	<h1 class="skip">본문내용</h1>
+	    <!-- subcontents s -->
+	    <div class="subCont">
+			<!-- s_visualArea s -->    
+			<script type="text/javascript">
+var contextPath = "";
+$(document).ready(function () {
+    getLocationMenu(); //교육비전 및 핵심가치 정보
+});
+
+function getLocationMenu() { // location_menu 가져오기
+	$.ajax({
+		url : contextPath+"/menu/menuNavi.do",
+		type : "POST",
+		dataType : "json",
+		async : false,        
+		success : function(location_data) {
+			 
+			if(location_data) {
+				var selected_menu_code_arr = new Array();
+				$.each(location_data, function (loc_index, loc_entry) {
+					selected_menu_code_arr[loc_entry.menu_level] = loc_entry.menu_code;
+            	});
+				
+			    $.ajax({
+			        url: contextPath + "/menu/gnbLocationList.do",
+			        type: "POST",
+			        dataType: "json",
+			        async: false,
+			        success: function (data) {
+			            if (data.menuList) {
+			                //var menuCode = data.menuCode.substring(0, 2);
+
+							$.each(data.menuList, function (index, entry) {
+			                	
+			                    var selected_menu_code = selected_menu_code_arr[entry.menu_level];
+			                    var idx = entry.menu_level-1;
+			                    var $level_menu = $('ul.location_menu > li:eq(' + idx + ')');
+		                    	if($level_menu.length==0) {
+			                		$('ul.location_menu').append($(document.createElement('li')));
+			                		$level_menu = $('ul.location_menu > li:eq(' + idx + ')');
+			                	}
+		                    	var $level_menu_ul = $('ul.location_menu > li:eq(' + idx + ') > ul');
+		                    	if($level_menu_ul.length==0) {
+		                    		$level_menu.append($(document.createElement('ul')));
+		                    		$level_menu_ul = $('ul.location_menu > li:eq(' + idx + ') > ul');
+		                    	}
+			                    
+			                    if (entry.menu_level == '1') {
+			                    	
+			                    	if(entry.menu_code==selected_menu_code) {
+			                    		$level_menu.prepend($(document.createElement('a'))
+											.attr({
+					                           	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                           	})
+					                        .text(entry.menu_nm_korean));
+			                    	} else {
+				                    	$level_menu_ul.append($(document.createElement('li'))
+			                    			.append($(document.createElement('a'))
+												.attr({
+					                            	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                            	})
+					                        	.text(entry.menu_nm_korean)));
+			                    	}
+
+			                    } else if (entry.menu_level == '2') {
+			                    	if(typeof selected_menu_code == "undefined" || 
+			                    			selected_menu_code.substring(0,2)!=entry.menu_code.substring(0,2) ||
+			                    			entry.menu_code=='0709') return true;
+			                        
+			                    	if(entry.menu_code==selected_menu_code) {
+			                    		$level_menu.prepend($(document.createElement('a'))
+											.attr({
+					                           	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                           	})
+					                        .text(entry.menu_nm_korean));
+			                    	} else {
+				                    	$level_menu_ul.append($(document.createElement('li'))
+			                    			.append($(document.createElement('a'))
+												.attr({
+					                            	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                            	})
+					                        	.text(entry.menu_nm_korean)));
+			                    	}
+			                    } else if (entry.menu_level == '3') {
+			                    	if(typeof selected_menu_code == "undefined" || 
+			                    			selected_menu_code.substring(0,4)!=entry.menu_code.substring(0,4)) return true;
+			                    	
+			                    	//기타서비스 중복메뉴 제외
+			                        var dup_continue = false;
+			                    	$level_menu_ul.children('li').each(function () {
+			                    		
+			                    		if($(this).children('a').text() == entry.menu_nm_korean ||
+			                    				$level_menu.children('a').text() == entry.menu_nm_korean) {
+			                    			dup_continue = true;
+			                    			return false;
+			                    		}
+			                    	});
+			                    	if(dup_continue == true) return true;
+			                    	//기타서비스 중복메뉴 제외
+			                    	
+			                    	if(entry.menu_code==selected_menu_code) {
+			                    		$level_menu.prepend($(document.createElement('a'))
+											.attr({
+					                           	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                           	})
+					                        .text(entry.menu_nm_korean));
+			                    	} else {
+				                    	$level_menu_ul.append($(document.createElement('li'))
+			                    			.append($(document.createElement('a'))
+												.attr({
+					                            	'href': 'javascript:goMenu(\'' + entry.menu_url + '\',\'' + entry.menu_param + '\',\'' + entry.popup_at + '\');'
+					                            	})
+					                        	.text(entry.menu_nm_korean)));
+			                    	}
+								}
+			                });
+							
+							location_menu();
+			            }
+			        },
+			        error: function (jqXHR, textStatus, errorThrown) {
+			            console.log(errorThrown);
+			        }
+			    });
+			}
+		},
+		error : function(jqXHR, textStatus, errorThrown) {
+		   console.log(errorThrown);
+		}
+	});
+}
+
+</script>
+
+
+
+<!--  location start -->
+	
+	<div id="location_wrap">
+        <div class="bgC"></div>
+        <div class="layout">
+            <a href="/" class="home" title="홈">홈으로</a>
+            <ul class="location_menu">
+            </ul>
+            <ul class="loc_BtnArea">
+                <li>
+                
+                <a href="#" id="print" class="print" onclick="window.print();">프린트하기</a>
+                
+                </li>
+            </ul>
+
+            
+
+        </div>
+    </div>
+	
+	<!--  location end -->
+
+
+<!-- main title -->
+			<!-- s_visualArea e -->
+					
+	    	<div class="sconArea">
+			    <script type="text/javascript">
+var contextPath = "";
+$(document).ready(function () {
+    getLeftMenu(); //좌측슬라이딩메뉴
+    //메뉴 보정
+    $('#lnb a:contains("생활관신청 및 교육비 납부 방법")').html('생활관신청 및 교육비<br>납부 방법');
+    $('#lnb a:contains("수료증 및 영수증 출력 방법")').html('수료증 및 영수증<br>출력 방법');
+    
+    lnbMenu();
+});
+
+function getLeftMenu(){ //좌측슬라이딩메뉴
+    // gnb_menu 가져오기
+    
+    //var orgHtml = $(".lnbArea").html();
+    
+    $.ajax({
+        	url : contextPath+"/menu/gnbLeftList.do",
+          	type : "POST",
+          	dataType : "json",
+          	async : false,
+          	success : function(data) {
+        	 
+			if(data) {
+				
+				var menuList = data.menuList;
+				var menuCode = data.menuCode;
+				
+				$('#menu_code').val(menuCode);
+
+				$.each(JSON.parse(JSON.stringify(menuList)), function(index, entry) {
+                	 
+					if (entry.menu_level == '1') {                          
+						$("#lnb nav").html($(document.createElement('h2')).attr('class','it').text(entry.menu_nm_korean));
+						
+					} else if (entry.menu_level == '2') {
+						var $last1MenuLi = $("#lnb nav");
+						if($last1MenuLi.find(".lnb_listArea").length == 0) {                         
+							$last1MenuLi.append("<ul class='lnb_listArea'>");
+						}
+						if(entry.popup_yn == "Y") {
+						    $makeMenuDOM = $(document.createElement('a'))
+						    	.attr({'href':'javascript:goMenu(\''+entry.menu_url+'\',\''+entry.menu_param+'\',\''+entry.popup_at+'\');'})
+						    	.text(entry.menu_nm_korean).append($(document.createElement('span')).attr('class','arr'));
+						} else {
+						    $makeMenuDOM = $(document.createElement('a'))
+						    	.attr({'href':'javascript:goMenu(\''+entry.menu_url+'\',\''+entry.menu_param+'\',\''+entry.popup_at+'\');'})
+						    	.text(entry.menu_nm_korean).append($(document.createElement('span')).attr('class','arr'));
+						}
+
+						if(entry.menu_code == menuCode.substring(0,4)){
+							$makeMenuDOM.addClass('ov');
+                        	$last1MenuLi.children('ul').append($(document.createElement('li')).attr({'class':'lnb_depth_1'}).append($makeMenuDOM.clone()));
+						}else{
+							$last1MenuLi.children('ul').append($(document.createElement('li')).attr({'class':'lnb_depth_1'}).append($makeMenuDOM.clone()));
+						}                         
+						$makeMenuDOM = undefined;
+						
+					} else if (entry.menu_level == '3') {
+						var $last1MenuLi = $("#lnb nav > ul > li:last.lnb_depth_1");
+						if($last1MenuLi.find(".lnb_listArea").length == 0) {
+							$last1MenuLi.append("<ul class='lnb_listArea'>");
+						}
+						$last1MenuLi.find(".lnb_listArea").addClass('lnb_depth_2');
+						if(entry.popup_yn == "Y") {
+						    $makeMenuDOM = $(document.createElement('a')).attr({'href':'javascript:goMenu(\''+entry.menu_url+'\',\''+entry.menu_param+'\',\''+entry.popup_at+'\');'}).html('<span class="bull"></span>'+entry.menu_nm_korean);
+						} else {
+						    $makeMenuDOM = $(document.createElement('a')).attr({'href':'javascript:goMenu(\''+entry.menu_url+'\',\''+entry.menu_param+'\',\''+entry.popup_at+'\');'}).html('<span class="bull"></span>'+entry.menu_nm_korean);
+						}	
+                        if(entry.menu_code == menuCode){
+
+							$last1MenuLi.children('ul').append($(document.createElement('li')).attr({'class':'sel_menu'}).append($makeMenuDOM.clone()));
+						}else{
+							$last1MenuLi.children('ul').append($(document.createElement('li')).append($makeMenuDOM.clone()));
+						}
+						$makeMenuDOM = undefined;
+					}
+					
+				});
+				 
+			}
+		},
+		error : function(jqXHR, textStatus, errorThrown) {
+			console.log(errorThrown);
+		}
+	});
+	
+	
+    //$(".sconArea .lnbArea").append(orgHtml);
+    
+    
+    
+
+}
+
+
+
+</script>
+
+
+
+<div id="lnb" style="height:2045px">
+       
+		<nav>
+		
+        <h2 class="it">교육안내 </h2>
+            
+            
+            
+            
+				<!--전체 ul-->
+                <ul>
+                
+
+
+					<!-- 3 depth 있는 경우 -->
+
+                    <li class="lnb_depth_1"><a href="/kfsweb/kfi/kfs/cms/cmsView.do?cmsId=FC_003128&amp;mn=UFHI_01_02_01">교육계획<span class="arr"></span></a>
+    							
+    						
+
+
+                            <ul class="lnb_depth_2" style="">
+                                
+										<!-- 2레벨 단노드 -->                                          
+										<li><a href="/kfsweb/kfi/kfs/cms/cmsView.do?cmsId=FC_003128&amp;mn=UFHI_01_02_01"><span class="bull"></span>연간계획</a></li>
+										 <!-- 2레벨 단노드 -->
+
+                                        <li><a href="/kfsweb/kfi/kfs/cms/cmsView.do?cmsId=FC_003129&amp;mn=UFHI_01_02_02"><span class="bull"></span>월별계획</a></li>
+                                         <!-- 2레벨 단노드 -->
+
+                                        <li><a href="/kfsweb/cop/bbs/selectBoardList.do?bbsId=BBSMSTR_1153&amp;mn=UFHI_01_02_03"><span class="bull"></span>과정별계획</a></li>
+                                                                                          
+                                                
+							</ul>
+                    </li>
+					
+					<!-- 3 depth 있는 경우 끝 -->
+                        
+
+                    
+                        
+                        
+                    <!-- 3 depth 없음 -->
+                            
+                                
+                    <li class="lnb_depth_1"><a href="/kfsweb/kfi/kfs/cms/cmsView.do?mn=UFHI_01_04&amp;cmsId=FC_003131" class="empty">교육과정자료</a><span class="arr" style="display: none;"></span></li>
+                                
+                                
+       
+                    <!-- 3 depth 없음 -->
+                            
+
+
+
+                        
+                    
+                
+                </ul>
+				<!--전체 ul 끝-->
+            
+        </nav>
+        
+		<button type="button" class="lnb_toggle on">닫기</button>
+
+</div>
+
+<!-- left menu -->
+			    <div id="container_wrap" class="scontentsArea">
+			    	<script type="text/javascript">
+var contextPath = "";
+$(document).ready(function () {
+    getNaviNm(); //네비메뉴 > 최상단제목, cation에 추가
+    getManager(); //담당자 정보 하드코딩
+    getNaviMenu(); //타이틀
+});
+
+function getNaviNm() { //네비최상위제목
+    $.ajax({        
+          url : contextPath+"/menu/ajax/getMenuNm.do",
+          type : "POST",
+          dataType : "text",
+          async : false,          
+          success : function(data) {
+              if(data) {
+                   $(".locaArea").html('<h3>'+data+'</h3>');
+                   $(".bbsList table caption").text(data + " " + $(".bbsList table caption").text())
+              }
+          },
+          error : function(jqXHR, textStatus, errorThrown) {
+              console.log(errorThrown);
+          }
+    });
+    
+}
+
+function getNaviMenu(){ //네비메뉴 > 산림교육소개 > 교익비전 및 핵심가치
+    $.ajax({
+        url : contextPath+"/menu/menuNavi.do",
+        type : "POST",
+        dataType : "json",
+        async : false,        
+        success : function(data) {
+            if(data) {
+            	var titleArr = [];
+                $.each(data, function(index, entry) {
+                    titleArr.push(entry.menu_nm_korean);
+                });
+                titleArr.push('산림청 - 산림교육원');
+                document.title = titleArr.join('>');
+            }
+        },
+        error : function(jqXHR, textStatus, errorThrown) {
+           console.log(errorThrown);
+        }
+      });
+  
+}
+
+function getManager(){ //담당자 정보 표시 하드코딩
+	var managers = {
+			 "/introduce/intro1.do":"교육기획과 안수용 031-570-7315"
+			,"/introduce/intro2.do":"교육기획과 안수용 031-570-7315"
+			,"/introduce/intro3.do":"교육기획과 안수용 031-570-7315"
+		    ,"/introduce/intro4.do":"교육기획과 안수용 031-570-7315"
+		    ,"/introduce/intro5.do":"교육기획과 안수용 031-570-7315"
+			,"/introduce/intro6.do":"교육기획과 장우형 031-570-7322"
+			,"/introduce/intro7.do":"교육기획과 안수용 031-570-7315"	    
+			,"/introduce/intro8.do":"교육기획과 장우형 031-570-7322"	      
+			,"/introduce/intro9.do":"교육기획과 장우형 031-570-7322"	 
+			,"/introduce/intro10.do":"교육기획과 장우형 031-570-7322"	 	
+			,"/introduce/intro11.do":"교육기획과 안수용 031-570-7315"	 				
+			,"/eduinfo/eduAnnualInfo.do":"산림재난안전교육과 이승환 031-570-7413"	 
+			,"/eduinfo/eduMonthlyInfo.do":"산림재난안전교육과 이승환 031-570-7413"	 
+			,"/eduinfo/eduProcessInfo.do":"산림재난안전교육과 이승환 031-570-7413"
+			
+			,"/manual/manual1.do":"산림재난안전교육과 박민규 031-570-7332"
+			,"/manual/manual2.do":"산림재난안전교육과 박민규 031-570-7332"
+			,"/manual/manual3.do":"산림재난안전교육과 박민규 031-570-7332"
+			,"/manual/manual4.do":"교육기획과 안수용 031-570-7315"
+			,"/manual/manual5.do":"산림재난안전교육과 박민규 031-570-7332"
+			,"/manual/manual6.do":"산림재난안전교육과 이승환 031-570-7413"	 
+			,"/manual/manual7.do":"산림재난안전교육과 이승환 031-570-7413"	 
+		    ,"/manual/manual8.do":"산림재난안전교육과 이승환 031-570-7413"
+			,"/manual/manual9.do":"산림재난안전교육과 이승환 031-570-7413"	 
+		    ,"/manual/manual10.do":"산림재난안전교육과 이승환 031-570-7413" 	 
+					
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=1":"교육기획과 안수용 031-570-7315"	 
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=9":"산림재난안전교육과 이승환 031-570-7413"
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=10":"산림재난안전교육과 이승환 031-570-7413"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=11":"교육기획과 조영롱 031-570-7323"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=12":"산림재난안전교육과 이승환 031-570-7413"
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=13":"교육기획과 안수용 031-570-7315"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=14":"교육기획과 안수용 031-570-7315"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=15":"교육기획과 조영롱 031-570-7323"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=16":"교육기획과 조경미 031-570-7314"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=17":"교육기획과 조영롱 031-570-7323"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=18":"교육기획과 안수용 031-570-7315"	
+			,"/prtcpnt/board/commonBoardDataList.do?bcd=19":"교육기획과 이경희 031-570-7302"	
+			,"/notice/notice1.do":"교육기획과 조영롱 031-570-7323"	
+			,"/notice/notice2.do":"교육기획과 조영롱 031-570-7323"	
+			,"/notice/notice3.do":"산림재난안전교육과 박민규 031-570-7332"
+			
+			,"/userJoinStep1.do":"산림재난안전교육과 박민규 031-570-7332"
+			,"/userJoinStep2.do":"산림재난안전교육과 박민규 031-570-7332"	
+			,"/userJoinStep3.do":"산림재난안전교육과 박민규 031-570-7332"	
+			,"/userJoinStep4.do":"산림재난안전교육과 박민규 031-570-7332"	
+			,"/login.do":"산림재난안전교육과 박민규 031-570-7332"	
+			,"/userInfoFind.do":"산림재난안전교육과 박민규 031-570-7332"	
+			,"/main/siteMap.do":"산림재난안전교육과 박민규 031-570-7332"	
+			
+	};
+	
+	var currentUrl = location.pathname + location.search; // "/path/file.do?param=1"
+	var currentPath = location.pathname;                  // "/path/file.do"
+
+	for (var url in managers) {
+	    if (url.indexOf("?") > -1) {
+	        if (currentUrl === url) {
+	            addManager(managers[url]);
+	            break;
+	        }
+	    } else {
+	        if (currentPath.indexOf(url) > -1) {
+	            addManager(managers[url]);
+	            break;
+	        }
+	    }
+	}
+}
+
+function addManager(name) {
+    var orgHtml = $(".locaArea").html();
+    $(".locaArea").html(
+        orgHtml + '<div class="locaText">관련문의<span>ㅣ</span> ' + name + '</div>'
+    );
+}
+</script>
+
+<div id="navigation" class="locaArea"></div>
+
+<!-- main navi --> 
+			    	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+<script>
+function fnList() { //쓸 예정
+	$('#listForm').attr('action', contextPath+'/prtcpnt/board/commonBoardDataList.do?bcd=1').submit();
+}
+
+function fnFileDownload(path, physiclFileNm, fileName) {
+	
+	$('#downloadForm #path').val(path);
+	$('#downloadForm #physiclFileNm').val(physiclFileNm);
+	$('#downloadForm #fileName').val(fileName);
+	$('#downloadForm').attr('action', contextPath+'/common/fileDownload.do').submit();
+
+}
+
+function fnModify() {
+	$('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataModify.do').submit();
+}
+
+function fnAnswerModify() { //아직안씀
+	//$('#ntt_sn','#form').val();
+	$('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataModify.do').submit();
+}
+
+function fnDelete() { //사용
+	if(!confirm('삭제 하시겠습니까?')) return;
+	$('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataDelete.do').submit();
+	
+}
+
+function fnAnswer() { //아직안씀
+    $('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataRegist.do').submit();
+}
+
+function fnPrev(key) { //아직안씀
+	if(key && key.length > 0) {
+	    $('#ntt_sn','#form').val(key);
+        $('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataView.do').submit();
+	}
+}
+
+function fnNext(key) { //아직안씀
+	if(key && key.length > 0) {
+	    $('#ntt_sn','#form').val(key);
+	    $('#form').attr('action', contextPath+'/prtcpnt/board/commonBoardDataView.do').submit();
+	}
+}
+</script>
+
+<!-- 첨부파일 다운로드 폼 -->
+<form id="downloadForm" name="downloadForm" method="get">
+    <input type="hidden" id="path" name="path" />
+    <input type="hidden" id="physiclFileNm" name="physiclFileNm" />
+    <input type="hidden" id="fileName" name="fileName" />
+</form>
+
+<!-- 목록 페이징 정보 저장 및 이동용 폼 -->
+<form id="listForm" name="listForm" action="/prtcpnt/board/commonBoardDataView.do?bbs_code=1&amp;ntt_sn=1498" method="get">
+    <!-- search form data start -->
+    
+    <!-- search form data end -->
+    <input type="hidden" name="bcd" value="1" />
+</form>
+
+<!-- 답변 수정 삭제 이동용 폼 -->
+<form id="form" name="form" action="/prtcpnt/board/commonBoardDataView.do?bbs_code=1&amp;ntt_sn=1498" method="get">
+    <input id="ntt_sn" name="ntt_sn" type="hidden" value="1498"/>
+    <!-- search form data start -->
+    <input type="hidden" name="searchMap['firstIndex']" value="1" /><input type="hidden" name="searchMap['recordCountPerPage']" value="10" /><input type="hidden" name="searchMap['pageIndex']" value="1" /><input type="hidden" name="searchMap['pageUnit']" value="10" /><input type="hidden" name="searchMap['pageSize']" value="10" /><input type="hidden" name="searchMap['lastIndex']" value="1" /><input type="hidden" name="searchMap['searchYear']" value="2026" /><input type="hidden" name="searchMap['searchYear2']" value="2026" />
+    <!-- search form data end -->
+    
+    <input type="hidden" name="bbs_code" value="1" />
+</form>
+
+<div class="bbsList view"> <!-- <div class="bbsList view"> -->
+    
+    <div class="titleArea">
+        <h2 class="title">제2기 산림레포츠지도사양성과정 및 산림일자리이해과정 추가모집 안내</h2>
+        <ul class="info">
+            <li>김세미</li>
+            <li>조회 : 225</li>
+            <li>등록일 : 2026-07-16</li>
+        </ul>
+    </div>
+    
+    
+    
+    
+    
+    <!-- 첨부파일 -->
+    <div class="fileBox">
+	    
+			
+	        
+	            <p>첨부파일 없음</p>
+	        
+	    
+    </div>
+    
+    
+    
+    
+    
+    <!-- //첨부파일 -->
+    
+    <div class="detail_content"> <!-- 글내용 -->
+        <div class="mgb15">
+            <p><p>2026년 제2기산림레포츠지도사양성과정 및 산림일자리이해과정 교육운영계획을 아래 및 붙임과 같이 알려드립니다.<br><br>ㅇ 신청기한 : 2026. 7. 1.(금) 09:00 ~ 7. 23.(목) 23시 59분까지<br>ㅇ 신청방법: 산림교육원 홈페이지에서 본인이 직접 신청</p>
+<p>&nbsp;</p>
+<p>[제2기 산림레포츠지도사양성과정]</p>
+<p>ㅇ 교육기간: 2026. 8.24.(월) ~ 9. 11.(금)(10일)<br>ㅇ 교육방법: 1주 산림교육원 대면교육+ 2주 국립속초등산학교 대면교육</p>
+<p>&nbsp;</p>
+<p>[산림일자리이해과정]</p>
+<p>ㅇ 교육기간: 2026. 8.20.(목) (1일)<br>ㅇ 교육방법: 실시간온라인교육</p>
+<p><br>ㅇ 선발통보 : 휴대폰 문자발송<br>&nbsp;* 원활한 문자발송을 위해 회원가입 시 정확한 핸드폰 번호를 입력해 주시기 바랍니다.</p></p>
+        </div>
+    </div>
+</div> <!-- <div class="bbsList view"> -->
+<div class="btnBox_fr pd">
+	
+	
+    <button class="btn nor btn-white" onclick="fnList();"><span>목록</span></button>
+</div>
+</div>
+		    </div>	
+		</div>
+	    <!-- subcontents e -->
+	    
+    </section>
+    <p class="hrBlank"></p>
+    <!-- container e -->
+
+	<!-- footer s -->
+    <script type="text/javascript">
+function fnSiteMap(){
+    var popMap    = new HashMap();
+    var param     = new HashMap();
+
+    var sendUrl = contextPath + "/siteMap.do";
+    
+    popMap.put("sendUrl"  ,sendUrl);
+    popMap.put("title"    ,"사이트맵"); 
+    popMap.put("width"    ,"1000");
+    //popMap.put("top"      ,"0");
+    popMap.put("heightTF", false);
+    popMap.put("param"   ,param);
+    
+    siteMapPopup(popMap);
+    
+    $(".ui-dialog-titlebar").remove();
+    //$(".ui-dialog").addClass("opacity07");
+}
+
+function fnSiteMapClose(){
+    if ($("#window_popup").dialog("isOpen") == true) {
+        $("#window_popup").dialog("close");
+    }
+}
+
+function fnBannLink(){
+    var val = $('select[name="goOthsite"]').val();
+    if(val != ""){
+        window.open(val,"_blank");
+    } else {
+        alert("이동하실 유관기관 및 관련사이트를 선택해주세요.");
+    }
+}
+</script>
+
+<div id="footer">
+        
+        <div class="f_top">
+            <div class="layout">
+
+                <ul class="content_link">
+					<li><a target="_blank" title="새창" href="http://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_07_01&amp;cmsId=FC_000134">누리집이용방법</a></li>
+					<li><a target="_blank" title="새창" href="http://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_07_02&amp;cmsId=FC_000131">이용약관</a></li>
+					<li class="info"><a target="_blank" title="새창" href="https://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_07_03_04&amp;cmsId=FC_003583">개인정보처리방침</a></li>
+					<li><a target="_blank" title="새창" href="https://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_07_03_03&amp;cmsId=FC_000375">영상정보처리기기 운영·관리 방침</a></li>
+					<li><a target="_blank" title="새창" href="http://www.forest.go.kr/kfsweb/kfi/kfs/cms/cmsView.do?mn=NKFS_07_04&amp;cmsId=FC_000133">뷰어프로그램</a></li>
+					<li><a target="_self" title="현재창" href="/introduce/intro11.do">찾아오시는길</a></li>
+					<li><a target="_blank" title="새창" href="http://www.forest.go.kr/kfsweb/cop/bbs/selectBoardList.do?bbsId=BBSMSTR_1018&amp;mn=NKFS_07_05">누리집 오류신고</a></li>
+					<li><a target="_self" title="현재창" href="/introduce/intro5.do">직원찾기</a></li>
+					<li><a target="_self" title="현재창" href="/main/siteMap.do">사이트맵</a></li>
+                </ul>
+
+                <div class="site_link">
+                    
+                    <div class="link_item">
+                        <strong class="ti"><a href="#">소속기관 바로가기 <img src="/images/common/site_link_more.png" alt="열고 닫기"></a></strong>
+                        <ul>
+							<li><a title="새창" target="_blank" href="http://fhi.forest.go.kr">산림교육원</a></li>
+							<li><a title="새창" target="_blank" href="http://fao.forest.go.kr">산림항공본부</a></li>
+							<li><a title="새창" target="_blank" href="http://nfsv.forest.go.kr">국립산림품종관리센터</a></li>
+							<li><a title="새창" target="_blank" href="http://north.forest.go.kr">북부지방산림청</a></li>
+							<li><a title="새창" target="_blank" href="http://east.forest.go.kr">동부지방산림청</a></li>
+							<li><a title="새창" target="_blank" href="http://south.forest.go.kr">남부지방산림청</a></li>
+							<li><a title="새창" target="_blank" href="http://center.forest.go.kr">중부지방산림청</a></li>
+							<li><a title="새창" target="_blank" href="http://west.forest.go.kr">서부지방산림청</a></li>
+							<li><a title="새창" target="_blank" href="http://nifos.forest.go.kr">국립산림과학원</a></li>
+							<li><a title="새창" target="_blank" href="http://kna.forest.go.kr">국립수목원</a></li>
+							<li><a title="새창" target="_blank" href="http://huyang.forest.go.kr">국립자연휴양림관리소</a></li>
+                        </ul> 
+                    </div>
+
+                    <div class="link_item">
+                        <strong class="ti"><a href="#">관련누리집 바로가기 <img src="/images/common/site_link_more.png" alt="열고 닫기"></a></strong>
+                        <ul>
+							<li><a title="새창" target="_blank" href="http://www.nature.go.kr/">국가생물종지식정보</a></li>
+							<li><a title="새창" target="_blank" href="http://www.nature.go.kr/kpni/index.do">국가표준식물목록</a></li>
+							<li><a title="새창" target="_blank" href="http://www.forest.go.kr/newkfsweb/kfs/idx/SubIndex.do?orgId=fgis&amp;mn=KFS_03_08_01">산림공간정보서비스</a></li>
+							<li><a title="새창" target="_blank" href="http://ftis.forest.go.kr/">산림과학기술서비스</a></li>
+							<li><a title="새창" target="_blank" href="http://fec.forest.go.kr">산림사업법인</a></li>
+							<li><a title="새창" target="_blank" href="http://mtweather.nifos.go.kr/">산악기상정보시스템</a></li>
+							<li><a title="새창" target="_blank" href="http://forestfire.nifos.go.kr/main.action">산불위험예보시스템</a></li>
+                            <li><a title="새창" target="_blank" href="http://sansatai.forest.go.kr/">산사태정보시스템</a></li>
+                            <li><a title="새창" target="_blank" href="http://www.forest.go.kr/newkfsweb/kfs/idx/SubIndex.do?orgId=fli&amp;mn=KFS_03_08_02">산지정보시스템</a></li>
+							<li><a title="새창" target="_blank" href="http://www.forestinfo.or.kr/">임산물유통정보</a></li>
+							<li><a title="새창" target="_blank" href="http://ob.forest.go.kr">퇴직공무원커뮤니티</a></li>
+							<li><a title="새창" target="_blank" href="http://fbiz.forest.go.kr">산림사업용역관리시스템</a></li>
+							<li><a title="새창" target="_blank" href="http://www.forest.go.kr/newkfsweb/kfs/idx/SubIndex.do?orgId=nmm&amp;mn=KFS_37">국립산악박물관</a></li>
+							<li><a title="새창" target="_blank" href="http://www.kofpi.or.kr">한국임업진흥원</a></li>
+							<li><a title="새창" target="_blank" href="http://www.fowi.or.kr">한국산림복지진흥원</a></li>
+							<li><a title="새창" target="_blank" href="https://www.bdna.or.kr">국립백두대간수목원 </a></li>
+							<li><a title="새창" target="_blank" href="https://kfpm.forest.go.kr">목재자원관리시스템 </a></li>
+							<li><a title="새창" target="_blank" href="http://www.komount.kr">한국등산트레킹지원센터 </a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="layout">
+
+            <address>
+
+
+                <div>산림청 산림교육원</div><span class="div">/</span>
+                <div>대표자 : 원장 최은형</div><span class="div">/</span>
+                <!--<div>등록번호(사업자번호) : 132-83-04169</div><span class="div">/</span>-->
+                <div>우)12006 경기도 남양주시 진접읍 장현천로 197</div><span class="div">/</span>
+                <div>대표전화 : 031-570-7300</div><span class="div">/</span>
+                <div>FAX : 031-570-7317</div>
+                
+	            <br>			
+				
+			<div class="bod_list faq">
+				
+			
+			
+				
+							
+								<br>
+								<ul>			
+									<li>
+										<a href="#" onclick="jQuery('#155361').toggle(); return false;">▶ 교육 담당자 세부 연락처(클릭)</a>
+									</li>
+								</ul>
+								<br>
+							
+							
+		
+							
+					
+							<div id="155361" class="element_detail" style="display: none;">
+								<div class="faq_answer">
+									<table>
+									
+												
+												
+												<tbody>
+													
+													<tr>
+														<td>전문역량교육</td>
+														<td>임산물재배교육 등 임업후계자 양성, 산림레포츠, 산림치유, 관련 교육과정 문의</td>
+														<td>031-570-7432</td>
+													</tr>
+													<tr>
+														<td>산림보호교육</td>
+														<td>산불, 산사태, 병해충, 산림재난, 가로수기술자 관련 교육과정 문의</td>
+														<td>031-570-7422</td>
+													</tr>
+													<tr>
+														<td rowspan="2">기타 문의</td>
+														<td>교육 수료증, 영수증 발급 방법 문의</td>
+														<td>031-570-7443</td>
+													</tr>
+													<tr>
+														<td>산림교육원 홈페이지(시스템) 사용 문의</td>
+														<td>070-4693-4486</td>
+														
+													</tr>
+												</tbody>
+									</table>
+									
+								</div>
+							</div>
+						
+
+						
+
+						
+					
+			
+			</div>
+            <br>
+			
+			
+			</address>
+			
+
+			
+            <span class="copyright">COPYRIGHT ⓒ 2016 산림청. ALL RIGHTS RESERVED</span>
+            <script>
+            	function fn_copy_clipboard(obj) {
+					var t = document.createElement("textarea");
+					document.body.appendChild(t);
+					t.value = $(obj).text();
+					t.select();
+					document.execCommand('copy');
+					document.body.removeChild(t);
+					alert("복사 되었습니다.");
+				}
+            	
+            </script>
+
+        </div>
+</div>
+
+
+<button type="button" class="top" id="go-top" style="position: fixed; bottom: 20px; z-index: 999; left: 50%; margin-left: 710px; display: inline-block;">TOP</button>
+    
+
+<!-- footer e -->
+    
+<div id="window_popup"></div>
+<div id="window_popup_search"></div>
+<div class="spin" id="spin"></div>
+<script>
+//accessibility
+$('#container,#nav_gnb').attr('tabindex','0');
+</script>
+</div>
+</body>
+</html>

@@ -370,12 +370,22 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
 })
 NO_COMMON_EXAM_QUALIFICATIONS = frozenset({
     "NP:국외여행인솔자",
+    "NP:데이터거래사",
     "NP:도시농업관리사",
     "NP:보육교사",
     "NP:사서",
+    "NP:아이돌봄사",
+    "NP:안마사",
+    "NP:어린이집원장",
+    "NP:의료사회복지사",
     "NP:장례지도사",
+    "NP:정신건강간호사",
     "NP:정신건강사회복지사",
     "NP:정신건강임상심리사",
+    "NP:정신건강작업치료사",
+    "NP:종자관리사",
+    "NP:철도운행안전관리자",
+    "NP:평생교육사",
     "NP:학교사회복지사",
 })
 
