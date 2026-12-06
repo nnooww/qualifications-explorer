@@ -1,0 +1,33 @@
+{
+  "checked_at_kst": "2026-12-06T12:27:36+09:00",
+  "qualification_id": "NP:보세사",
+  "board_url": "https://www.customs.go.kr/kcs/na/ntt/selectNttList.do?bbsId=1364&mi=2895",
+  "search_method": "POST",
+  "search_form": {
+    "bbsId": "1364",
+    "mi": "2895",
+    "currPage": "1",
+    "listCo": "50",
+    "searchType": "sj",
+    "searchValue": "보세사"
+  },
+  "raw_path": "raw/customs_bonded_notice_search_20261206_agent.html",
+  "sha256": "3ec5f5db0c9d3711accd0bef0afc6bf90ebe2838186b5e746ccd6e546bb63d68",
+  "finding": {
+    "total_matches": 27,
+    "latest_two": [
+      {
+        "title": "2026년도 보세사 자격시험 합격자 공고",
+        "posted_on": "2026.08.12"
+      },
+      {
+        "title": "2026년도 보세사 자격시험 시행계획 공고",
+        "posted_on": "2026.04.01"
+      }
+    ],
+    "year_2027_notice_count": 0
+  },
+  "display_status_label": "일정 공개 안됨",
+  "future_exam_date_inferred": false,
+  "limitation": "This is an official board search as of the snapshot date, not proof no later announcement will appear."
+}

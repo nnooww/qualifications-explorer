@@ -74,6 +74,7 @@ QUALIFICATION_SOURCE_FILES = (
     ROOT / "private_fda_schedule_note_20261204.json",
     ROOT / "private_kait_ai_common_schedule_note_20261206_agent.json",
     ROOT / "national_six_display_notes_20261206_agent.json",
+    ROOT / "private_icqa_video_2027_note_20261206.json",
     *PRIVATE_SOURCE_FILES[1:],
 )
 
@@ -346,7 +347,16 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:언어재활사",
     "NP:작업치료사",
     "NP:환경교육사",
+    "NP:위생사",
+    "NP:전문간호사",
+    "NP:보세사",
+    "NP:임상영양사",
+    "NP:기록물관리전문요원",
+    "NP:주택관리사",
     "P:2008-0506",
+    "P:2008-0212",
+    "P:2008-0213",
+    "P:2021-002652",
     "P:2008-0118",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
     "PUBLIC:ged-elementary",

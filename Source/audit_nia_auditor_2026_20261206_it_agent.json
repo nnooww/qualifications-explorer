@@ -1,0 +1,86 @@
+{
+  "checked_at_kst": "2026-12-06",
+  "qualification_id": "P:2008-0506",
+  "registration_number": "2008-0506",
+  "qualification_name": "정보시스템감리사",
+  "issuer": "한국지능정보사회진흥원",
+  "classification": "국가공인 민간자격",
+  "official_sources": [
+    {
+      "role": "2026 제27회 시행공고와 상세 일정",
+      "url": "https://auditor.nia.or.kr/front/guide/bbsView.do?nttSn=2064&bbsSn=4",
+      "raw_path": "raw/nia_auditor_2026_notice_20261206_it_agent.html",
+      "sha256": "3dd9a344e05e4c9a2393365a0f8cff96fc95b5114ac200094cdb63fe62c203f2",
+      "attachment_raw_path": "raw/nia_auditor_2026_notice_20261206_it_agent.pdf",
+      "attachment_sha256": "a1302b034789a33333ed777b72fae00a1bfcadf0babcb5239eeb0188c96cdb55",
+      "attachment_download": "POST https://auditor.nia.or.kr/cmmn/cmmnFileDown.do fileIemSn=s46wPe8dO/FQm46USNKzAw=="
+    },
+    {
+      "role": "등록번호, 발급기관, 2017~2024 연도별 취득자 수",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=661",
+      "raw_path": "raw/pqi_auditor_2008_0506_20261206_it_agent.html",
+      "sha256": "75913bc9190846a3eb870d3d29454047e0f959e07f8b024782b29146d32219c6"
+    },
+    {
+      "role": "2001~2016 누적 배출 793명",
+      "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=58289",
+      "raw_path": "raw/mois_auditor_2017_793_20261206_it_agent.html",
+      "sha256": "517cb5250ed0993accb1a76c0d2d85a2046aeca268516349e64e46e423186a24"
+    },
+    {
+      "role": "2001~2018 누적 배출 875명 교차 검증",
+      "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?bcIdx=20999&cbIdx=90549",
+      "raw_path": "raw/nia_auditor_2019_875_20261206_it_agent.html",
+      "sha256": "39c0ced6de295161d09f273c9ded483ac0d9abca15b16bfa10d12112e0853115"
+    }
+  ],
+  "acquisition_threshold": {
+    "requirement": "누적 고유 취득자 1000명 초과",
+    "mois_cumulative_through_2016": 793,
+    "nia_cumulative_through_2018": 875,
+    "pqi_annual_acquisitions_2019_to_2024": {
+      "2019": 45,
+      "2020": 39,
+      "2021": 45,
+      "2022": 37,
+      "2023": 51,
+      "2024": 43
+    },
+    "pqi_2019_to_2024_total": 260,
+    "official_count_combination": 1135,
+    "independent_crosscheck": "MOIS 793 + PQI 2017~2024 342 = 1135; NIA 875 + PQI 2019~2024 260 = 1135",
+    "unique_people_verified": false,
+    "reason_for_hold": "공식 자료가 연도 간 재취득·재발급 중복을 배제한다고 명시하지 않아 1,135를 고유 인원으로 단정할 수 없음",
+    "decision": "시험 일정 DB 반영 보류"
+  },
+  "verified_2026_exam_candidates": [
+    {
+      "stage": "필기시험",
+      "registration_start": "2026-03-30",
+      "registration_end": "2026-04-09",
+      "exam_date": "2026-04-25",
+      "exam_start_time": "10:00",
+      "preliminary_score_and_pass_announcement": "2026-05-26",
+      "final_written_pass_announcement": "2026-06-08",
+      "location": "한양과학기술고등학교",
+      "pdf_pages": [1, 2, 3, 4]
+    },
+    {
+      "stage": "면접전형",
+      "registration_start": null,
+      "registration_end": null,
+      "exam_date": "2026-06-25",
+      "exam_start_time": "10:00",
+      "result_date": null,
+      "location": "한국지능정보사회진흥원 서울사무소",
+      "pdf_page": 5,
+      "result_note": "첨부 시행공고에 면접 결과 발표일 미기재"
+    }
+  ],
+  "other_official_2026_dates": {
+    "theory_training": "2026-07-13~2026-07-17",
+    "practical_training": "2026-08-17~2026-08-22",
+    "note": "교육 기간이며 개별 평가 시험일은 공고하지 않아 시험 이벤트로 취급하지 않음"
+  },
+  "future_2027": "확인한 공식 2026 공고에 2027 시험 날짜가 없어 추정하지 않음"
+}

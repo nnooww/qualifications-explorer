@@ -1,0 +1,750 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+<script type="text/javascript" src="/js/nia_kor/snsFunc.js"></script>
+<script type="text/javaScript">
+//<!CDATA[[
+$(document).ready(function(){
+    var title = document.title;
+
+    var bbs_title, menu_title;
+    
+    menu_title = $('#menu_title').text();
+
+    if(menu_title == "AI활용사례"){
+    	$('#topCase').hide();
+    }
+    
+    
+    
+        
+        
+          bbs_title = "[보도자료] NIA, 2019년도 정보시스템감리사 자격검정 실시";
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+    
+        
+        
+    
+    
+
+    if( title.indexOf("|") > 0){
+        var arr = title.split('|');
+        title = arr[0] + " > " + bbs_title + " | " + arr[1];
+        document.title = title;
+        }
+    
+    var data = { "@context": "http://www.schema.org", 
+            "@type": "WebPage", 
+            "name": $('#menu_title').text() + " - " + bbs_title ,
+            "url": window.location.href, 
+            "description": bbs_title + " 상세보기", 
+            "publisher": {
+                "@type": "WebSite",
+                "name": "NIA 한국지능정보사회진흥원"
+            }
+    };
+    var script = document.createElement('script'); 
+    script.type = "application/ld+json"; 
+    script.innerHTML = JSON.stringify(data); 
+    document.getElementsByTagName('head')[0].appendChild(script);
+
+});
+//고시/공고, 공지 코드 값.
+var deptCode = "";
+//이전글 다음글
+function doPrevNext(cbIdx, bcIdx){
+    /* document.bbsFVo.cbIdx.value = cbIdx; */
+    /* document.bbsFVo.bcIdx.value = bcIdx; */
+    if("" != deptCode ){
+        document.bbsFVo.action = "/site/nia_kor/ex/bbs/View.do?cbIdx="+cbIdx+"&bcIdx="+bcIdx+"&deptCode="+deptCode;
+    }else{
+        document.bbsFVo.action = "/site/nia_kor/ex/bbs/View.do?cbIdx="+cbIdx+"&bcIdx="+bcIdx;
+    }
+    document.bbsFVo.action = "/site/nia_kor/ex/bbs/View.do?cbIdx="+cbIdx+"&bcIdx="+bcIdx;
+    document.bbsFVo.submit();
+}
+
+//목록
+function doBbsFList(cbIdx){
+    /* document.bbsFVo.cbIdx.value = cbIdx; */
+    if("" != deptCode ){
+        document.bbsFVo.action = "/site/nia_kor/ex/bbs/List.do?cbIdx="+cbIdx+"&deptCode="+deptCode;
+    }else{
+        document.bbsFVo.action = "/site/nia_kor/ex/bbs/List.do?cbIdx="+cbIdx;
+    }
+    document.bbsFVo.submit();
+}
+
+//첨부파일 미리보기
+function goPreview(bcIdx, cbIdx, fileNo) {
+    document.previewForm.cbIdx.value = cbIdx;
+    document.previewForm.bcIdx.value = bcIdx;
+    document.previewForm.fileNo.value = fileNo;
+    document.previewForm.action = '/site/nia_kor/ex/preview.do';
+    document.previewForm.submit();
+}
+
+//권한 체크
+//  function doBoardAuthorChk(gbn){
+//       $.ajax({
+//          type: "GET",
+//          url: "/site/seocho/ex/bbs/BoardAuthorChkAx.do",
+//          data : {"gbn" : gbn},
+//          dataType : "json",
+//          success:function(data){
+//              if(!data.flag){
+//                  if( data.msg != null && data.msg != "" ){
+//                      alert(data.msg);
+//                  }
+//                  if( data.returnUrl != null && data.returnUrl != "" ){
+//                      location.href = data.returnUrl;
+//                  }else{
+//                     return;
+//                 }
+//              }
+//           },
+//          error: function(xhr,status,error){
+//              alert(status);
+//          }
+//       });
+
+//  }
+//]]>
+</script>
+<!-- 첨부파일 미리보기 form -->
+<form id="previewForm" name="previewForm" target="_blank" method="post">
+    <input type="hidden" id="cbIdx" name="cbIdx"/>
+    <input type="hidden" id="bcIdx" name="bcIdx"/>
+    <input type="hidden" id="fileNo" name="fileNo"/>
+</form>
+<div class="detail_type01" id="sub_contentsArea2">
+    
+    <div class="tit_area">
+        
+            
+                
+                
+                    
+                    
+                    [보도자료] NIA, 2019년도 정보시스템감리사 자격검정 실시
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+            
+                
+                
+            
+        
+    </div>
+    <div class="write_area">
+        <span class="src">
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                <em>2019.04.29</em>
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                <em>조회수 1437</em>
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+        </span>
+        <span class="writer">
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                <em>박채영</em>
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                <em>총무홍보팀</em>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+            
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            
+        
+        </span>
+    </div>
+    
+    <div class="fileNew_area">
+        <ul>
+            
+                
+                    <li>
+                        <span class="file_nm"><a href="/common/board/Download.do?bcIdx=20999&cbIdx=90549&fileNo=1" title="다운로드">(보도자료)_NIA,_2019년도_정보시스템감리사_자격검정_실시.hwp</a> 
+                        
+                        </span>
+                        <span class="file_btn">
+                            
+                            <a href="https://www.nia.or.kr/common/board/Download.do?bcIdx=20999&cbIdx=90549&fileNo=1" title="다운로드">
+                                <span class="icon_download">
+                                    
+                                    <span class="hiddenTxt">(보도자료)_NIA,_2019년도_정보시스템감리사_자격검정_실시.hwp-다운로드</span>
+                                </span>
+                            </a>
+                            
+                            
+                                <a href="javascript:goPreview('20999','90549','1');" title="새창으로 첨부파일 미리보기">
+                                    <span class="icon_preview">
+                                        
+                                        <span class="hiddenTxt">(보도자료)_NIA,_2019년도_정보시스템감리사_자격검정_실시.hwp-미리보기</span>
+                                    </span>
+                                </a>
+                            
+                        </span>
+                    </li>
+                
+            
+        </ul>
+    </div>
+    <div class="con_area">
+        
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                    <div>
+                            <div style="text-align: center;"><strong><span style="font-size:26px;">2019년도 정보시스템감리사 자격검정 실시</span><br /><span style="font-size:22px;">- 5월14일부터 10일간 원서접수, 6월 15일 필기시험 예정 -</span></strong></div> <br /><span style="font-size:14px;">(공인번호 제2015-01호)</span><br /> <br /><span style="font-size:16px;">□ <strong>한국정보화진흥원(원장 문용식, 이하 NIA)</strong>은 오는 6월 15일(토)에 국가공인민간자격인「정보시스템감리사」를 선발하는 2019년 감리사 자격검정 필기시험을 실시한다고 밝혔다.<br /> <br />○ 정보시스템감리사는 자격기본법에 의하여 발급되는 국가공인 민간자격으로, 자격증을 취득할 경우, 각종 정보화사업의 감리업무에 수석감리원으로 종사할 수 있으며, 정보화사업 품질제고에 핵심적 역할을 수행하게 된다.<br /> <br />□ 자격검정은 필기, 면접, 교육 등 3단계로 실시하며, 필기 및 면접전형을 통해 약40명의 IT전문가를 선발하고, 이들을 대상으로 정보시스템 감리 이론 및 실습교육을 거쳐 최종합격자를 선정한다.<br /> <br />○ 필기시험은 감리 및 사업관리, 소프트웨어공학, 데이터베이스, 시스템구조, 보안 등 5과목으로 구성되어 있다.<br /> <br />○ 응시원서는 2019년 5월 14일(화)부터 5월 23일(목)까지 감리사 자격검정 홈페이지(<a href="http://auditor.nia.or.kr">http://auditor.nia.or.kr</a>)를 통하여 접수하며, 응시자격 및 시험출제 분야 등 자세한 사항도 확인 가능하다.<br /> <br />□ 한편, NIA는 행정안전부로부터 정보시스템감리사 자격발급을 공인받아 2001년부터 지난해까지 19차례에 걸쳐 총 875명의 감리사를 배출했다.<br /> <br />□ <strong>NIA 문용식 원장</strong>은 “정보시스템감리사 자격증의 지속적인 지원과 실행을 통해 국가 정보화사업의 품질향상과 정보시스템 감리제도 정착에 견인차 역할을 수행하겠다”고 밝혔다. <끝><br /> </span><br /> 
+
+
+
+
+
+
+
+
+                    </div>
+                    <br/><br/><br/>
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+
+            
+                
+                
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+
+                
+                
+            
+        
+    </div>
+    <div class="sns_area">
+        <a href="javascript:twitterOpen('[보도자료] NIA, 2019년도 정보시스템감리사 자격검정 실시');" class="sns_t" title="트위터로 현재글 공유 새창 바로가기">
+            <span class="icon_twitter"></span><span class="hiddenTxt">트위터</span>
+        </a>
+        <a href="javascript:facebookOpen('[보도자료] NIA, 2019년도 정보시스템감리사 자격검정 실시')" class="sns_f" title="페이스북으로 현재글 공유 새창 바로가기">
+            <span class="icon_facebook"></span><span class="hiddenTxt">페이스북</span>
+        </a>
+        <a href="javascript:googlePlusOpen()" class="sns_g" title="구글 플러스로 현재글 공유 새창 바로가기">
+            <span class="icon_google"></span><span class="hiddenTxt">구글 플러스</span>
+        </a>
+        <a href="/site/nia_kor/common/Print.do" class="sns_p" target="_blank" title="현재 페이지 인쇄">
+            <span class="icon_printer"></span><span class="hiddenTxt">인쇄</span>
+        </a>
+    </div>
+</div>
+
+
+<div class="buttonArea_type01">
+    <button type="button" class="medium theme_b" onclick="doBbsFList('90549', '20999');return false;">목록</button>
+</div>
+
+<form id="bbsFVo" name="bbsFVo" action="/site/nia_kor/ex/bbs/View.do?bcIdx=20999&amp;cbIdx=90549" method="post">
+    
+    
+    <input id="searchKey" name="searchKey" type="hidden" value=""/>
+    <input id="pageIndex" name="pageIndex" type="hidden" value="1"/>
+    <input id="tgtTypeCd" name="tgtTypeCd" type="hidden" value=""/>
+    <input id="mode" name="mode" type="hidden" value=""/>
+    <input id="parentSeq" name="parentSeq" type="hidden" value="0"/>
+    <input id="answerDepth" name="answerDepth" type="hidden" value="0"/>
+    <input id="answerStep" name="answerStep" type="hidden" value="0"/>
+    <input id="deptCode" name="deptCode" type="hidden" value=""/>
+    <input id="fileMaxSize" name="fileMaxSize" type="hidden" value="50"/>
+    <input id="orderbyDiv" name="orderbyDiv" type="hidden" value="date"/>
+</form>
+
+<div class="view_pn">
+    <ul class="view_next">
+        
+        
+            
+            <li>
+                <a href="javascript:" onclick="doPrevNext('90549', '21002');return false;">
+                    <i class="ion-chevron-up"><em>다음글</em></i>
+                    <span class="subject">
+                        [보도자료] NIA, 지능정보사회 법제도 포럼 창립
+                    </span>
+                </a>
+            </li>
+            
+            
+        
+        
+        
+            
+            <li>
+                <a href="javascript:" onclick="doPrevNext('90549', '20995');return false;">
+                    <i class="ion-chevron-down"><em>이전글</em></i>
+                    <span class="subject">
+                        [보도자료] NIA-서울디지털대학교 MOU체결
+                    </span>
+                </a>
+            </li>
+            
+            
+        
+    </ul>
+</div>
+

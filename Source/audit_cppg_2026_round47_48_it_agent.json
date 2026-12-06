@@ -1,0 +1,64 @@
+{
+  "checked_at_kst": "2026-12-06T12:31:07+09:00",
+  "imported": true,
+  "qualification_id": "P:2010-0516",
+  "registration_number": "2010-0516",
+  "pqi_2025_acquirers": 1133,
+  "official_calendar_url": "https://cpptest.or.kr/new/privacy/cpp3.php",
+  "official_notice_urls": {
+    "47": "https://cpptest.or.kr/new/board/noticeView.php?b_idx=188",
+    "48": "https://cpptest.or.kr/new/board/noticeView.php?b_idx=191"
+  },
+  "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=28532",
+  "source_hashes": {
+    "calendar": {
+      "path": "raw/cppg_2026_calendar_20261206_it_agent.html",
+      "sha256": "83d8feb85e17b9e1a7b1f24b38748b93daa1ade424dfa3f4955023ceabc191a4"
+    },
+    "47": {
+      "path": "raw/cppg_2026_round47_20261206_it_agent.html",
+      "sha256": "2c5a72f1e8310e96ae4da69fcdcf6adbcebac9d099503bdb04128a540dd9e41a"
+    },
+    "48": {
+      "path": "raw/cppg_2026_round48_20261206_it_agent.html",
+      "sha256": "dfbfab7764fc444b17f0df56963b29069a687bfcedf45cd3443b3b8bf779d850"
+    },
+    "pqi": {
+      "path": "raw/cppg_pqi_2010_0516_20261206_it_agent.html",
+      "sha256": "24797fd820e16e5504618fe9fe241d8fe91b755b3eead362bbf7b4019167ee0f"
+    }
+  },
+  "historical_rounds": [
+    {
+      "round": 47,
+      "registration_start": "2026-02-11",
+      "registration_end": "2026-04-01",
+      "exam_date": "2026-04-12",
+      "result_date": "2026-04-29",
+      "region": "서울, 대전, 부산",
+      "calendar_cells": [
+        "2026.4.12",
+        "2026.2.11 ~ 2026.4.1",
+        "서울, 대전, 부산",
+        "2026.4.29"
+      ],
+      "notice_url": "https://cpptest.or.kr/new/board/noticeView.php?b_idx=188"
+    },
+    {
+      "round": 48,
+      "registration_start": "2026-06-24",
+      "registration_end": "2026-08-12",
+      "exam_date": "2026-08-23",
+      "result_date": "2026-09-09",
+      "region": "서울, 대전, 부산",
+      "calendar_cells": [
+        "2026.8.23",
+        "2026.6.24 ~ 2026.8.12",
+        "서울, 대전, 부산",
+        "2026.9.9"
+      ],
+      "notice_url": "https://cpptest.or.kr/new/board/noticeView.php?b_idx=191"
+    }
+  ],
+  "future_2027_limit": "Official CPPG calendar and notice list show no 2027 sitting; no date extrapolated."
+}

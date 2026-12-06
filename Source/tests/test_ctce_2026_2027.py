@@ -41,7 +41,7 @@ class Ctce2026And2027Tests(unittest.TestCase):
 
     def test_saved_source_counts_and_pinned_hashes(self) -> None:
         with closing(sqlite3.connect(ctce.ROOT / "catalog.sqlite3")) as connection:
-            for key, expected_count in (("annual", 19), ("cdt_2026", 1), ("adt_2026", 1)):
+            for key, expected_count in (("annual", 19), ("cdt_2026", 1), ("adt_2026", 2)):
                 source = ctce.SOURCES[key]
                 count = connection.execute(
                     "SELECT COUNT(*) FROM exam_event WHERE source_id=?", (source["id"],)

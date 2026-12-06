@@ -1,0 +1,48 @@
+{
+  "checked_at_kst": "2026-12-06T12:35:36+09:00",
+  "qualification_id": "NP:임상영양사",
+  "finding": "The official exam schedule page says the next exam schedule will be announced later; notice-title searches for 2027 and round 16 found no clinical dietitian exam notice.",
+  "schedule_page": {
+    "url": "https://www.kidee2011.or.kr/php/03_test_2.php",
+    "raw_path": "raw/kidee_clinical_dietitian_schedule_20261206_agent.html",
+    "sha256": "2ca662b5ba03f8234d4f3a7aac755447114eabdb975ab519a8880ce8b3a47a5c",
+    "size_bytes": 16871,
+    "quoted_official_statement": "다음 시험일정은 추후 본 홈페이지를 통해 공지될 예정입니다."
+  },
+  "official_notice_title_searches": [
+    {
+      "url": "https://www.kidee2011.or.kr/board/index.php?boardid=hz_board_notice&mode=list&cat_no=&sWhere=subject&search_str=2027",
+      "raw_path": "raw/kidee_clinical_dietitian_notice_2027_search_20261206_agent.html",
+      "sha256": "93147ba4ae64127f0fbe117ffe64d2cfe42dc23dc8a1e5343f4a826ec18fa273",
+      "size_bytes": 15493,
+      "search_params": {
+        "boardid": "hz_board_notice",
+        "mode": "list",
+        "cat_no": "",
+        "sWhere": "subject",
+        "search_str": "2027"
+      },
+      "result_titles": [
+        "[구인/구직] 2027년도 수련(인턴)과정 교육생 모집",
+        "[공고] 2027년도 임상영양사 교육기관 지정 및 교육생 정원 변경 신청 공고"
+      ]
+    },
+    {
+      "url": "https://www.kidee2011.or.kr/board/index.php?boardid=hz_board_notice&mode=list&cat_no=&sWhere=subject&search_str=%EC%A0%9C16%ED%9A%8C",
+      "raw_path": "raw/kidee_clinical_dietitian_notice_round16_search_20261206_agent.html",
+      "sha256": "9480be8c935d940adb95ff4a280cb480f10b245d9ad8ca7061fb7eee9b34bf84",
+      "size_bytes": 14497,
+      "search_params": {
+        "boardid": "hz_board_notice",
+        "mode": "list",
+        "cat_no": "",
+        "sWhere": "subject",
+        "search_str": "제16회"
+      },
+      "result_titles": []
+    }
+  ],
+  "display_status_label": "일정 공개 안됨",
+  "future_exam_date_inferred": false,
+  "limitation": "Only the official schedule page and notice titles were checked at the snapshot time; a later announcement may change the status."
+}

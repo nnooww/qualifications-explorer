@@ -1,0 +1,341 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+ <html xmlns="https://www.w3.org/1999/xhtml">
+ <head>
+ <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+ <meta http-equiv="Content-Script-Type" content="text/javascript" />
+ <meta http-equiv="Content-Style-Type" content="text/css" />
+ <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+ <title>(재)한국영양교육평가원</title>
+ 
+ <link rel="stylesheet" href="/css/ui-lightness/jquery-ui-1.8.6.custom.css" type="text/css" />
+ <link rel="stylesheet" href="/css/thickbox.css" type="text/css" />
+ <link rel="stylesheet" href="/css/default.css?t=20261206" type="text/css" />
+
+ <script type="text/javascript" src="/js/jquery-1.6.1.min.js"></script>
+ <script type="text/javascript" src="/js/jquery-ui-1.8.6.custom.min.js"></script>
+ <script type="text/javascript" src="/js/jquery.form.js"></script>
+ <script type="text/javascript" src="/js/thickbox.js"></script>
+ <script type="text/javascript" src="/js/jquery.ba-dotimeout.js"></script>
+
+ <script type="text/javascript" src="/js/packed.js"></script>
+ <script type="text/javascript" src="/js/js_rolling.js" charset="utf-8"></script>
+ <script type="text/javascript" src="/js/common.js" charset="utf-8"></script>
+
+<style type="text/css">
+#quick_menu{
+	margin-top:150px;
+	padding-top:2px;
+
+	position: fixed;
+	width:150px;
+	margin-right:20px;
+
+	border: #d4dbe1 3px solid;
+}
+
+#quick_menu ul li{
+	padding-top: 15px;
+	height:15px;
+	padding-right:15px;
+	font-size:13px;
+	letter-spacing:-2px;
+	font-weight:bold;
+	padding-left:8px;
+}
+</style>
+
+		<script type="text/javascript">
+	<!--
+	$(document).ready(function(){
+		changeTabId();
+		changeTabPw();
+	});
+	//-->
+	</script>
+	
+ </head>
+ <body>
+  <!-- wrap -->
+  <div id="wrap">
+
+	<!-- header -->
+   	<div id="headerN">
+	  <div class="Bbox">
+		<p class="rnb_icon">
+		<a href="/php/main.php"><img src="../image/rnb_1.gif" width="27" height="27" alt="홈으로" /></a><a href="mailto:kidee7@naver.com"><img src="../image/rnb_2.gif" width="26" height="27" alt="메일보내기" /></a><a href="javascript:window.external.AddFavorite('https://www.kidee2011.or.kr','한국영양교육평가원');"><img src="../image/rnb_3.gif" width="26" height="27" alt="즐겨찾기추가" /></a>
+		</p>
+		<h1><a href="/php/main.php"><img src="../image/logo.jpg" width="423" height="67" alt=""/></a></h1>
+		<span class="lnb">ㆍ<a href="/php/main.php">홈</a>
+		
+					ㆍ<a href="/php/login.php">로그인</a>
+			ㆍ<a href="/php/join.php">회원가입</a>
+				
+		ㆍ<a href="/php/sitemap.php">사이트맵</a></span>
+	  </div>
+
+		<!-- gnb -->
+		<div id="gnbN">
+			<ul id="gnbmenuN">
+				<li><a href="/php/01_about_1.php"><img src="../image/gnb_menu1_n.gif" alt="평가원소개" /></a></li>
+				<li><a href="/php/02_edu_1.php"><img src="../image/gnb_menu2_n.gif" alt="임상영양사교육기관" /></a></li>
+				<li><a href="/php/03_test_1.php"><img src="../image/gnb_menu3_n.gif" alt="임상영양사" /></a></li>
+				<li><a href="/php/04_confirm_1.php"><img src="../image/gnb_menu4_n.gif" alt="영양사교육평가인증" /></a></li>
+				<li><a href="/board/index.php?boardid=hz_board_notice&mode=list"><img src="../image/gnb_menu5_n.gif" alt="커뮤니티" /></a></li>
+			</ul>
+		</div>
+		<div id="subGnbN">
+			<div id="subGnbNInner">
+				<ul>
+					<li>
+						<dl>
+							<dd><a href="/php/01_about_1.php">인사말</a></dd>
+							<dd><a href="/php/01_about_2.php">설립목적 및 연혁</a></dd>
+							<dd><a href="/php/01_about_3.php">정관</a></dd>
+							<dd><a href="/php/01_about_4.php">주요사업</a></dd>
+							<dd><a href="/php/01_about_5.php">조직 및 기능</a></dd>
+							<dd><a href="/php/01_about_6.php">오시는길</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dd><a href="/php/02_edu_1.php">사업 목적 및 현황</a></dd>
+							<dd><a href="/php/02_edu_2.php">임상영양사 교육기관 지정 안내</a></dd>
+							<dd><a href="/php/02_edu_3.php">임상영양사 교육기관 평가안내</a></dd>
+							<dd><a href="/php/02_edu_4.php">임상영양사 교육기관 목록</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dd><a href="/php/03_test_1.php">임상영양사란?</a></dd>
+							<dd><a href="/php/03_test_2.php">시험일정 및 응시안내</a></dd>
+							<dd><a href="/php/03_test_3.php">시험출제기준 및 시간표</a></dd>
+							<dd><a href="/php/03_test_4.php">임상영양사자격시험 접수하기</a></dd>
+							<dd><a href="/php/03_test_7.php">합격자발표 및 자격증발급안내</a></dd>
+							<dd><a href="/php/03_test_5.php">임상영양사전문연수교육(CPD)</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dd><a href="/php/04_confirm_1.php">사업 목적 및 현황</a></dd>
+							<dd><a href="/php/04_confirm_2.php">평가인증 안내</a></dd>
+							<dd><a href="/php/04_confirm_3.php">결과활용 방안</a></dd>
+							<dd><a href="/php/04_confirm_4.php">평가인증 현황</a></dd>
+						</dl>
+					</li>
+					<li>
+						<dl>
+							<dd><a href="/board/index.php?boardid=hz_board_notice&mode=list">공지사항</a></dd>
+							<dd><a href="/board/index.php?boardid=hz_board_news&mode=list">평가원소식</a></dd>
+							<dd><a href="/board/index.php?boardid=hz_board_data&mode=list">자료실</a></dd>
+							<dd><a href="/board/index.php?boardid=hz_board_qna&mode=list">도서구매 안내</a></dd>
+							<dd><a href="/php/05_commu_4.php">자주하는 질문</a></dd>
+							<dd><a href="/board/index.php?boardid=hz_board_qnac&mode=list">질문과 답변</a></dd>
+							<dd><a href="/board/index.php?boardid=hz_board_free&mode=list">자유게시판</a></dd>
+						</dl>
+					</li>
+				</ul>
+			</div>
+		</div>
+	<script type="text/javascript">//initNavigation(0); //하단으로 이동..</script>
+	</div>
+	<!--header END-->
+
+	<!-- container -->
+	<div id="container">
+
+	<!-- left Quick start -->
+	  <div id="quick_left">
+		<!-- login -->
+	<div id="login">
+	<form method="post" action="https://www.kidee2011.or.kr/php/login_process.php" name="loginForm_" onsubmit="return CheckLoginForm_(this);">
+	<input type="hidden" name="Login" value="Login">
+	<fieldset id="" class="login_box">
+	<legend>로그인</legend>
+		<p><input type="text" class="id_box" title="아이디" name="ID" id="ID_" onblur="FillField(this);" onfocus="ClearField(this);" /></p>
+		<p><input type="password" class="id_box" title="비밀번호" name="Pass" id="Pass_" onblur="FillField_(this);" onfocus="ClearField_(this);" /></p>
+		<p><input type="submit" class="bt_login" title="로그인" value="" name="btnLogin" style="cursor:pointer;" /></p>
+		<p class="find_IdPw"><a href="/php/join.php">회원가입</a>ㆍ<a href="/php/find.php">아이디/비밀번호찾기</a></p>
+	</form>
+	</fieldset>
+	</div>
+		<!--leftMenu-->
+		<div id="leftMenu">
+			<ul>
+				<li><a href="03_test_1.php"><img src="../image/03menu_off_01.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_01.gif" width="170" height="25" alt="" class="left_on" /></a></li>
+				<li><a href="03_test_2.php"><img src="../image/03menu_on_02.gif" width="170" height="25" alt="" class="" /></a></li>
+				<li><a href="03_test_3.php"><img src="../image/03menu_off_03.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_03.gif" width="170" height="25" alt="" class="left_on" /></a></li>
+				<li><a href="03_test_4.php"><img src="../image/03menu_off_04.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_04.gif" width="170" height="25" alt="" class="left_on" /></a></li>
+				<li><a href="03_test_7.php"><img src="../image/03menu_off_07.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_07.gif" width="170" height="25" alt="" class="left_on" /></a></li>
+				<li><a href="03_test_5.php"><img src="../image/03menu_off_09.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_09.gif" width="170" height="25" alt="" class="left_on" /></a></li>
+				
+				<!-- <li><a href="03_test_7.php"><img src="../image/03menu_off_07.gif" width="170" height="25" alt="" class="left_off" /><img src="../image/03menu_on_07.gif" width="170" height="25" alt="" class="left_on" /></a></li> -->
+			</ul>
+						<!--
+			<div id="quick_menu">
+				<ul>
+					<li><a href="/board/index.php?boardid=hz_board_data&mode=list&cat_no=1">- 일반 자료실</a></li>
+					<li><a href="/board/index.php?boardid=hz_board_data&mode=list&cat_no=2">- 시험 자료실</a></li>
+					<li><a href="/board/index.php?boardid=hz_board_data&mode=list&cat_no=3">- 임상영양사 교육기관</a></li>
+					<li><a href="/board/index.php?boardid=hz_board_data&mode=list&cat_no=4">- 영양사 교육기관</a></li>
+				</ul>
+			</div>
+			-->
+			
+			<!-- 2022-12-02 퀵메뉴 추가 -->
+			<div id="quick_menu_img">
+				<img src="../image/left_quick_menu.png" alt="퀵메뉴" usemap="#Map">
+				<map name="Map">
+				  <area shape="rect" coords="9,33,78,76" href="../board/index.php?boardid=hz_board_data&mode=list">
+				  <area shape="rect" coords="82,33,157,76" href="../board/index.php?boardid=hz_board_qna&mode=list">
+				</map>
+			</div>		</div>
+	  </div><!-- left Quick END -->
+
+	<!-- contents start -->
+	  <div id="contentsSub">
+		<p><img src="../image/title/03title.gif" width="798" height="85" alt=""/></p>
+		<p class="title_sub"><img src="../image/title/03title_2.gif" width="255" height="30" alt=""/> <span class="location">홈 &lt; 임상영양사 &lt; 시험일정 및 응시안내</span></p>
+		<div class="board">
+			
+			<p><img src="../image/title/03_2_1.gif" width="400" height="26" border="0" alt=""></p>
+			<p style="height:10px;"></p>
+			
+						<table cellpadding="0" cellspacing="0" class="sub2_2b" summary="" >
+				<caption>시험일정 및 응시자격</caption>
+				<colgroup>
+					<col width="150" bgcolor="#f0f0f0"/><col width=""/><col width=""/>
+				</colgroup>
+				<thead>
+					<tr>
+						<th></th>
+						<th>일 정</th>
+						<th>비 고</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td>응시자격 사전심의</td>
+						<td colspan=2 rowspan=5 align="center">
+
+							지금은 접수기간이 아닙니다.<br><br>
+
+							※ 다음 시험일정은 추후 본 홈페이지를 통해 공지될 예정입니다.
+							
+						</td>
+					</tr>
+					<tr>
+						<td>응시 원서 접수</td>
+					</tr>
+					<tr>
+						<td>응시표 출력기간</td>
+					</tr>
+					<tr>
+						<td>시험일</td>
+					</tr>
+					<tr>
+						<td>합격자발표 예정일</td>
+					</tr>
+				</tbody>
+			</table><br/>
+						<p class="fc_red" style="margin-bottom:3px;">※ 임상영양사 자격시험에 대한 상세 안내는 다음의 "시험 시행계획 공고"를 반드시 확인하시기 바랍니다. </p>
+			<ul class="sub2_2a">
+			<!-- 관리자페이지 추가 부분 S -->
+				<li><a href="/php/download.php?no=7" class="bt"><strong>시험 시행계획 공고</strong></a> &nbsp;&nbsp;
+			<!-- 관리자페이지 추가 부분 E -->
+				<span class="bold_s">* 파일이 정상적으로 열리지 않으실 경우 PDF 뷰어를 설치하세요. <a href="/php/down/AdbeRdr810_ko_KR.msi"><img src="../image/pdf.gif" width="60" height="16" border="0" alt=""></a></span>
+				</li>
+			</ul><br/>
+
+			<p><img src="../image/title/03_2_2.gif" width="400" height="26" border="0" alt=""></p>
+			<p><strong>임상영양사 시험은 다음 각 호중 하나에 해당되는 자가 응시 할 수 있다.</strong></p>
+			<ul class="list_number">
+				<li>보건복지부장관이 지정한 임상영양사 교육기관에서 해당 교육과정을 수료하고, 1년 이상의 영양사로서의 실무경력이 있는 자 <br/>
+				(단, 임상영양사 교육기관에 입학하기 위해서는  영양사 면허 소지하여야 하므로, 임상영양사 자격시험에 응시하고자 하는 자도 반드시 영양사 면허가 있어야 한다.)</li>
+				<li>외국의 임상영양사 자격이 있는 사람 중 보건복지부장관이 인정하는 자 (단, 한국의 영양사 면허가 있어야 한다.)</li>
+				<li>2012년 3월27일이전에 (사)대한영양사협회의 민간 임상영양사 자격을 취득하여, 그 자격을 유지한 자</li>
+			</ul><br/>
+			<p><img src="../image/title/03_1_3.gif" width="400" height="26" border="0" alt=""></p>
+			<div class="box01">
+			<p><strong>국민영양관리법 시행규칙</strong></p>
+			<p class="fc_red">제23조(임상영양사의 자격기준)</p>
+			임상영양사가 되려는 사람은 다음 각 호의 어느 하나에 해당하는 사람으로서 보건복지부장관이 실시하는 임상영양사 자격시험에 합격하여야 한다.<br/>
+			<ul class="list_number">
+				<li> 제24조에 따른 임상영양사 교육과정 수료와 보건소•보건지소, 의료기관, 집단급식소 등 보건복지부장관이 정하는 기관에서 1년 이상 영양사로서의 실무경력을 충족한 사람</li>
+				<li> 외국의 임상영양사 자격이 있는 사람 중 보건복지부장관이 인정하는 사람</li>
+			</ul>
+			<!-- [시행일 : 2012.3.27] 제23조 --><br/>
+
+			<p class="fc_red">제29조(임상영양사 자격시험의 응시자격 및 응시절차)</p>
+			<ul class="list_number">
+				<p>① 임상영양사 자격시험에 응시할 수 있는 사람은 제23조 각 호의 어느 하나에 해당하는 사람으로 한다.</p>
+				<p>② 임상영양사 자격시험에 응시하려는 사람은 별지 제14호서식의 임상영양사 자격시험 응시원서를 임상영양사 자격시험관리기관의 장에게 제출하여야 한다.</p>
+			</ul>
+			<!-- [시행일 : 2012.3.27] 제29조 --><br/>
+			<p><strong>부 칙</strong></p>
+			<p class="fc_red">제4조(임상영양사 자격인정에 관한 특례)</p>
+			<ul class="list_number">
+				<p>① 법률 제10191호 국민영양관리법 부칙 제5조에서 임상영양사 자격인정기준을 완화하여 적용하는 영양사는 2012년 3월 27일 이전에 사단법인 대한영양사협회의 장으로부터 임상영양사 자격을 취득한 사람으로 한다.<br/>
+				<p>② 제1항에 따른 영양사는 제23조 및 제29조제1항에도 불구하고 임상영양사 자격시험에 응시할 수 있다.<br/>
+			</ul>
+			</div>
+
+
+		</div><!-- board END -->
+
+	  </div><!--contents END-->
+	</div><!--container END-->
+  </div><!--wrap END-->
+
+	<!-- footer -->
+	<p><img src="../image/blank.gif" width="1" height="30" alt="여백"/></p>
+	<div id="footer">
+	  <div class="f_box">
+		<ul class="f_menu">
+			<li><a href="/php/main.php"><img src="../image/fmenu_01.gif" width="34" height="20" alt="홈"/></a></li>
+			<li><a href="/php/01_about_6.php"><img src="../image/fmenu_02.gif" width="53" height="20" alt="오시는길"/></a></li>
+			<li><a href="/php/clause.php"><img src="../image/fmenu_03.gif" width="53" height="20" alt="이용약관"/></a></li>
+			<li><a href="/php/privacy.php"><img src="../image/fmenu_04.gif" width="101" height="20" alt="개인정보취급방침"/></a></li>
+		</ul>
+		<script language="JavaScript"> 
+		<!-- 
+		function namosw_goto_byselect(sel, targetstr) 
+	  { 
+		var index = sel.selectedIndex; 
+		if (sel.options[index].value != '') { 
+			if (targetstr == 'blank') { 
+			window.open(sel.options[index].value, 'win1'); 
+			} else { 
+			var frameobj; 
+			if (targetstr == '') targetstr = 'self'; 
+			if ((frameobj = eval(targetstr)) != null) 
+				frameobj.location = sel.options[index].value; 
+			} 
+		} 
+	  } 
+
+// --> 
+</script>
+		<select name="" title="" class="gohead" select size="1" onchange="namosw_goto_byselect(this, 'blank')">
+			<option value="" selected="selected">관련사이트 바로가기-------------</option>
+			<option value="http://www.mohw.go.kr/">보건복지부</option>
+			<option value="http://www.dietitian.or.kr/">대한영양사협회</option>
+			<option value="http://www.mest.go.kr/">교육부</option>
+			<option value="http://www.kcue.or.kr/">한국대학교육협의회</option>
+			<option value="http://www.kcce.or.kr:8080/">한국전문대학교육협의회</option>
+			<option value="http://fnprof.or.kr/">전국대학교 식품영양학과 교수협의회 </option>
+			<!-- <option value="http://www.kpafn.net/">한국식품영양관련학과 교수협의회</option> -->
+			<option value="http://www.kns.or.kr/">한국영양학회</option>
+			<option value="http://www.korscn.or.kr/">한국임상영양학회</option>
+			<option value="http://www.kspen.org/">한국정맥경장영양학회</option>
+		</select>
+		<address><img src="../image/f_logo.gif" alt=""/><img src="../image/fadd.gif" alt="주소"/></address>
+	  </div>
+	</div>
+
+<!-- 액션 -->
+<iframe name="catIframe" style="display:none;"></iframe>
+<script type="text/javascript">initNavigation(3);</script>
+
+	<!--footer END-->
+ </body>
+</html>

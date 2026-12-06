@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10">
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<title>(사)한국정보통신자격협회</title>
+<link rel="stylesheet" href="/css/cn/default.css?ver=161020">
+<link rel="stylesheet" href="/css/cn/responsive.css?ver=161020">
+<link rel="shortcut icon" href="https://www.icqa.or.kr/favicon.ico">
+<!--[if lte IE 8]>
+<script src="https://exam.icqa.or.kr:443/cn/js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var cn_url       = "https://exam.icqa.or.kr:443/cn";
+var cn_bbs_url   = "https://exam.icqa.or.kr:443/cn/bbs";
+var cn_is_member = "";
+var cn_is_admin  = "";
+var cn_is_mobile = "";
+var cn_bo_table  = "";
+var cn_sca       = "";
+var cn_editor    = "";
+var cn_cookie_domain = "";
+var ajax_url     = cn_url + '/server/';
+</script>
+<script src="https://exam.icqa.or.kr:443/cn/js/jquery-1.8.3.min.js"></script><script src="https://exam.icqa.or.kr:443/cn/js/script.js"></script><script type="text/javascript" src="/opt/jquery/jquery.form.min.js"></script><script src="https://exam.icqa.or.kr:443/cn/js/jquery.menu.js?ver=161020"></script>
+<script src="https://exam.icqa.or.kr:443/cn/js/common.js?ver=161020"></script>
+<script src="https://exam.icqa.or.kr:443/cn/js/wrest.js?ver=161020"></script>
+</head>
+<body>
+<script>
+    $(function () {
+        function tab(e, num){
+            var num = num || 0;
+            var menu = $(e).children();
+            var con = $(e + '_con').children();
+            var select = $(menu).eq(num);
+            var i = num;
+            select.addClass('active');
+            con.eq(num).show();
+
+            menu.off().on('click', function(){
+                if(select!==null){
+                    select.removeClass("active");
+                    con.eq(i).hide();
+                }
+
+                select = $(this);
+                i = $(this).index();
+
+                select.addClass('active');
+                con.eq(i).show();
+            });
+        }
+        tab('.tab1', 0);
+    });
+</script>
+<!-- 상단 시작 { -->
+<div id="hd" class="header">
+    <div class="hd_menu">
+        <div class="wrap">
+            <a href="/cn/page/sitemap" class="bg">사이트맵</a>
+            <ul class="gnb">
+                                    <li><a href="https://exam.icqa.or.kr:443/cn/register">회원가입</a></li>
+                    <li><a href="https://exam.icqa.or.kr:443/cn/login"><b>로그인</b></a></li>
+                            </ul>
+        </div>
+    </div>
+    <h1 id="hd_h1">(사)한국정보통신자격협회</h1>
+
+    <div id="skip_to_container"><a href="#container">본문 바로가기</a></div>
+
+    
+    <div class="nav">
+        <div class="wrap">
+            <div class="logo">
+                <a href="https://exam.icqa.or.kr:443/cn"><img src="/images/cn/logo.png" alt="(사)한국정보통신자격협회"></a>
+            </div>
+            <a class="open"><img src="/images/cn/open_ic.png" alt="open"><span>MENU</span></a>
+            <link rel='stylesheet' href='https://exam.icqa.or.kr:443/cn/extend/menu.extend.css'><div id='slideshow'><div class='w768 slidemenu_tit'>전체메뉴<a class='back'><img src='/images/cn/close_ic.png'/></a></div><ul class='lnb'><li><a href=# target=_self class='snb_depth1'>기관소개<img src='/images/cn/add_ic.png'/></a><ul class='snb'><li><a href=/cn/content/greeting target=_self>인사말</a></li><li><a href=/cn/content/info target=_self>협회소개</a></li><li><a href=/cn/content/business target=_self>주요사업</a></li><li><a href=/cn/page/configuration target=_self>조직구성</a></li><li><a href=/cn/content/map target=_self>오시는 길</a></li></ul></li><li><a href=# target=_self class='snb_depth1'>자격안내<img src='/images/cn/add_ic.png'/></a><ul class='snb'><li><a href=/cn/page/pc target=_self>PC정비사</a></li><li><a href=/cn/page/network target=_self>네트워크관리사</a></li><li><a href=/cn/page/sh target=_self>지능형홈관리사</a></li><li><a href=/cn/page/vi target=_self>영상정보관리사</a></li><li><a href=/cn/page/internet target=_self>인터넷보안전문가</a></li><li><a href=/cn/page/sa target=_self>인터넷보안관리사</a></li><li><a href=/cn/page/mobile target=_self>모바일로보틱스</a></li></ul></li><li><a href=# target=_self class='snb_depth1'>원서접수<img src='/images/cn/add_ic.png'/></a><ul class='snb'><li><a href=/cn/page/accept target=_self>개인접수</a></li><li><a href=/cn/content/org target=_self>단체일괄접수</a></li></ul></li><li><a href=# target=_self class='snb_depth1'>합격안내<img src='/images/cn/add_ic.png'/></a><ul class='snb'><li><a href=/cn/page/pass target=_self>합격자 조회</a></li><li><a href=/cn/page/result target=_self>단체결과확인</a></li></ul></li><li><a href=# target=_self class='snb_depth1'>고객지원<img src='/images/cn/add_ic.png'/></a><ul class='snb'><li><a href=/cn/board/notice target=_self>공지사항</a></li><li><a href=/cn/board/news target=_self>정보마당</a></li><li><a href=/cn/board/news?sca=뉴스레터 target=_self>뉴스레터</a></li><li><a href=/cn/board/news?sca=연계교육과정 target=_self>연계교육과정</a></li><li><a href=/cn/board/news?sca=채용정보 target=_self>채용정보</a></li><li><a href=/cn/content/license_use target=_self>자격활용현황</a></li><li><a href=/cn/faq target=_self>FAQ</a></li><li><a href=/cn/qalist target=_self>1:1 문의</a></li><li><a href=/cn/board/dataroom target=_self>자료실</a></li><li><a href=/cn/board/delay target=_self>환불안내(신청)</a></li><li><a href=/cn/board/complain target=_self>이의신청</a></li><li><a href=/cn/page/mil target=_self>군장병안내</a></li><li><a href=/cn/page/repair target=_self>보수교육</a></li></ul></li></ul></div>        </div>
+        <div class="snb_bg">
+            <div class="wrap">
+                <img src="/images/cn/snb_bg.png">
+            </div>
+        </div>
+    </div>
+</div>
+<!-- } 상단 끝 -->
+<style>
+    #mask {position:absolute; left:0; top:0; z-index:999; background-color:rgba(0,0,0,0.7); display:none;}
+</style>
+<div id="mask"></div>
+<!-- 콘텐츠 시작 { -->
+<div id="wrapper">
+                    <div class='sub_history'><div class='wrap'><ul class='hist_depth1'><li><a href='/'>홈</a></li><li><a href='#'>자격안내</a></li><li class='active'><a href='#none'>영상정보관리사 ▼</a><ul class='hist_depth2'><li><a href='/cn/page/pc'>PC정비사</a></li><li><a href='/cn/page/network'>네트워크관리사</a></li><li><a href='/cn/page/sh'>지능형홈관리사</a></li><li><a href='/cn/page/vi'>영상정보관리사</a></li><li><a href='/cn/page/internet'>인터넷보안전문가</a></li><li><a href='/cn/page/sa'>인터넷보안관리사</a></li><li><a href='/cn/page/mobile'>모바일로보틱스</a></li></ul></li></ul></div></div>        <div class="container">
+        <div class="wrap">
+            <div class='sub_nav'><h3>자격안내</h3><ul class='depth_1'><li class=''>
+                <a href='/cn/page/pc'>PC정비사</a></li><li class=''>
+                <a href='/cn/page/network'>네트워크관리사</a></li><li class=''>
+                <a href='/cn/page/sh'>지능형홈관리사</a></li><li class='active'>
+                <a href='/cn/page/vi'>영상정보관리사</a></li><li class=''>
+                <a href='/cn/page/internet'>인터넷보안전문가</a></li><li class=''>
+                <a href='/cn/page/sa'>인터넷보안관리사</a></li><li class=''>
+                <a href='/cn/page/mobile'>모바일로보틱스</a></li></ul>            <div class="quick_link">
+                <ul>
+                    <li class="quick_tit"><img src="/images/cn/link_ic.png" alt="quickMenu"><span>Quick Menu</span></li>
+                    <li><a href="/cn/page/accept"><img src="/images/cn/quick_link_1.png" alt="원서접수"><span>원서접수</span></a></li>
+                    <li><a href="/cn/page/pass"><img src="/images/cn/quick_link_2.png" alt="합격조회"><span>합격조회</span></a></li>
+                    <li><a href="/cn/faq"><img src="/images/cn/quick_link_3.png" alt="FAQ"><span>FAQ</span></a></li>
+                    <li><a href="/cn/member_confirm?url=https://exam.icqa.or.kr:443/cn/register_form"><img src="/images/cn/quick_link_4.png" alt="마이페이지"><span>마이페이지</span></a></li>
+                </ul>
+            </div>
+        </div>
+<style>
+    #modalLayer{display:none; position:relative;}
+    #modalLayer .modalContent{width:1000px; height:70%; padding:20px; border:1px solid #ccc; position:fixed; left:50%; top:20%; z-index:11; background:#fff;overflow-y: scroll;}
+    #modalLayer .modalContent button{position:absolute; right:0; top:0; cursor:pointer;}
+</style>
+<!-- 콘텐츠영역(시작) -->
+<div class="sub_cont">
+    <h3 class="title_type1">영상정보관리사<span>언제나 먼저 생각하고 함께하는 ICQA가 되겠습니다.</span></h3>
+    <div class="cont_type1">
+        <ul class="tabmenu_type1 tab1">
+            <li class="li_first active"><a>시험소개</a></li>
+            <li><a>시험일정</a></li>
+            <li><a>기타안내</a></li>
+        </ul>
+        <div class="tab1_con">
+            <div>
+                <h4 class="title_type2">검정개요</h4>
+                <div class="cont_type2">
+                    <h5 class="title_type3">개요 및 검정기준</h5>
+                    <p>영상정보관리사란, 영상정보처리기기(CCTV, 드론영상 등)에서 수집되는 영상정보를 관리 및 보호하고, 지능형 영상정보관제시스템을 모니터링‧운용할 수 있는 관제능력에 대한 자격이다.</p>
+                    <table class="table_type1 mt10">
+                        <colgroup>
+                            <col style="width: 20%;"/>
+                            <col style="width: 70%;"/>
+                        </colgroup>
+                        <thead>
+                        <tr>
+                            <th>자격명칭</th>
+                            <th class="border_r0">검정기준</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td class="center">영상정보관리사</td>
+                            <td class="border_r0">영상정보처리기기에서 수집되는 영상정보의 관리 및 보호에 필요한 지식과 기술을 바탕으로 영상정보를 모니터링하고 보호할 수 있는 이론적, 실무적 능력의 유무를 평가한다.</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <ul class="list_type3 mt20">
+                        <li><strong>자격의 종류 : </strong>공인민간자격 <span class="red">– 2024년 11월 28일 국가공인 자격 획득</span></li>
+                        <li><strong>등록번호 : </strong>2021-002652</li>
+                        <li><strong>공인번호 : </strong>개인정보보호위원회 제2024-01호</li>
+                        <li><strong>등급별 정보 : </strong>등급없음(공인민간자격)</li>
+                        <li><strong>자격발급기관 : </strong>한국정보통신자격협회</li>
+                    </ul>
+                    <a href="https://www.pqi.or.kr/inf/qul/infQulList.do" target="_blank" class="link_type1 link_blue mt10">민간자격정보서비스(www.pqi.or.kr)</a>
+                </div>
+                <h4 class="title_type2">검정요강</h4>
+                <div class="cont_type2">
+                    <h5 class="title_type3">응시자격</h5>
+                    <table class="table_type1">
+                        <colgroup>
+                            <col style="width: 20%;"/>
+                            <col style="width: 70%;"/>
+                        </colgroup>
+                        <tbody>
+                        <tr>
+                            <th rowspan="2">응시자격</th>
+                            <td class="border_r0">
+                                <ul class="list_type2">
+                                    <li>제한 없음</li>
+                                </ul>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <h5 class="title_type3 mt20">검정과목 / 문항 수 / 제한시간</h5>
+                    <table class="table_type1">
+                        <colgroup>
+                            <col style="width: 30%;"/>
+                            <col style="width: 70%;"/>
+                        </colgroup>
+                        <tbody>
+                        <tr>
+                            <th>필기검정</th>
+                            <td class="border_r0">40문항이 출제되며, 40분의 제한시간을 둔다.</td>
+                        </tr>
+                        <tr>
+                            <th>실기검정</th>
+                            <td class="border_r0">1 SET(13문항)가 출제되며, 40분의 제한시간 내에 지시된 사항을 수행해야 한다.</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <table class="table_type1 mt20">
+                        <colgroup>
+                            <col style="width: 12%;"/>
+                            <col style="width: 12%;"/>
+                            <col style="width: 14%;"/>
+                            <col style="width: 29%;"/>
+                            <col style="width: 10%;"/>
+                            <col style="width: 10%;"/>
+                            <col style="width: 13%;"/>
+                        </colgroup>
+                        <thead>
+                        <tr>
+                            <th>등급</th>
+                            <th>검정방법</th>
+                            <th>검정과목</th>
+                            <th>주요내용</th>
+                            <th>문항수</th>
+                            <th>제한시간</th>
+                            <th class="border_r0">유형</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td rowspan="16" class="center bold blue">등급없음</td>
+                            <td rowspan="16" class="center bold">필기/실기<br />(통합형)</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4" class="center">영상정보<br/> 관리일반</td>
+                            <td>관제업무 파악하기</td>
+                            <td rowspan="15" class="center">필기: <br />40문항<br /><br />실기:<br />13문항</td>
+                            <td rowspan="15" class="center">필기:<br />40분<br /><br />실기:<br />40분</td>
+                            <td rowspan="15" class="border_r0 center">필기: 택일<br /><br />실기: 작업/<br />서술/선택/<br/>분석형</td>
+                        </tr>
+                        <tr>
+                            <td>관련법령 및 규정 파악하기</td>
+                        </tr>
+                        <tr>
+                            <td>관제보안 파악하기</td>
+                        </tr>
+                        <tr>
+                            <td>관제역량 유지하기</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="4" class="center">영상정보<br/>관제시스템</td>
+                            <td>IT인프라시스템 운영환경 및 관리하기</td>
+                        </tr>
+                        <tr>
+                            <td>영상정보처리기기 상태 확인 및 관리하기</td>
+                        </tr>
+                        <tr>
+                            <td>관제솔루션 상태 확인 및 관리하기</td>
+                        </tr>
+                        <tr>
+                            <td>장애조치하기</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="7" class="center">영상정보<br/>관리실무</td>
+                            <td>관제솔루션 기능 파악 및 설정하기</td>
+                        </tr>
+                        <tr>
+                            <td>관제기법 적용하기</td>
+                        </tr>
+                        <tr>
+                            <td>표출정보 분석 및 활용하기</td>
+                        </tr>
+                        <tr>
+                            <td>긴급 및 특이 상황 대응하기</td>
+                        </tr>
+                        <tr>
+                            <td>모니터링 결과 보고하기</td>
+                        </tr>
+                        <tr>
+                            <td>자료 관리하기</td>
+                        </tr>
+                        <tr>
+                            <td>관계기관(부서) 업무 지원하기</td>
+                        </tr>
+                        <tr>
+                            <td colspan="7" class="border_r0 center bold" style="color: #2a00ff">
+                                ※ 필기검정과 실기검정의 샘플 문항과 출제기준은 <a href="/cn/board/dataroom">[고객지원] → [자료실]</a> 참고<br />
+                                ※ 필/실기 통합형 검정으로 실기 후 쉬는 시간 없이 필기 진행
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4 class="title_type2">합격기준</h4>
+                <div class="cont_type2">
+                    <table class="table_type1">
+                        <colgroup>
+                            <col style="width: 12%;"/>
+                            <col style="width: 20%;"/>
+                            <col style="width: 36%;"/>
+                            <col style="width: 36%;"/>
+                        </colgroup>
+                        <thead>
+                        <tr>
+                            <th rowspan="2">등급</th>
+                            <th rowspan="2">검정방법</th>
+                            <th colspan="2" class="border_r0">합격검정기준</th>
+                        </tr>
+                        <tr>
+                            <th>만점</th>
+                            <th class="border_r0">합격점수</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td rowspan="3" class="center">등급없음</td>
+                            <td class="center">필기</td>
+                            <td class="center">100점</td>
+                            <td class="border_r0 center">40점 이상</td>
+                        </tr>
+                        <tr>
+                            <td class="center">실기</td>
+                            <td class="center">100점</td>
+                            <td class="border_r0 center">40점 이상</td>
+                        </tr>
+                        <tr>
+                            <td class="center">합계</td>
+                            <td class="center">200점</td>
+                            <td class="border_r0 center">120점 이상</td>
+                        </tr>
+                        <tr>
+                            <td colspan="4" class="border_r0 center bold" style="color: #2a00ff">
+                                ※ 해당 회차 시험에 한해, 필기와 실기 각각 100점 만점기준으로 각 과목 40점 이상을 득점하고,<br/>
+                                두 과목 평균이 60점 이상인 경우 합격으로 인정됨
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <h4 class="title_type2">검정료</h4>
+                <div class="cont_type2">
+                    <table class="table_type1">
+                        <colgroup>
+                            <col style="width: 20%;"/>
+                            <col style="width: 30%;"/>
+                            <col style="width: 50%;"/>
+                        </colgroup>
+                        <thead>
+                        <tr>
+                            <th>등급</th>
+                            <th>검정료</th>
+                            <th class="border_r0">입금방법</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td rowspan="2" class="center">등급없음</td>
+                            <td class="center">75,000원</td>
+                            <td rowspan="2" class="center border_r0">무통장입금, 신용카드, 온라인이체</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <a href="/cn/bbs/faq?fm_id=1&fa_id=5" class="link_type1 mt10">환불안내 바로가기</a>
+                </div>
+            </div>
+            <div>
+                <h4 class="title_type2">시험일정</h4>
+                <div class="cont_type2">
+                    <table class="table_type1">
+                        <colgroup>
+                            <col style="width: 17%;"/>
+                            <col style="width: 7%;"/>
+                            <col style="width: 8%;"/>
+                            <col style="width: 18%;"/>
+                            <col style="width: 15%;"/>
+                            <col style="width: 15%;"/>
+                            <col style="width: 30%;"/>
+                        </colgroup>
+                        <thead>
+                        <tr>
+                            <th>회수</th>
+                            <th>등급</th>
+                            <th>과목</th>
+                            <th>접수기간</th>
+                            <th>수검일자</th>
+                            <th>합격발표</th>
+                            <th class="border_r0">검정예정지역</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="center">2026년 제01회</td>
+                                <td class="center">-</td>
+                                <td class="center">통합</td>
+                                <td class="center">2026-02-03~<br/>2026-02-06</td>
+                                <td class="center">2026-03-08</td>
+                                <td class="center">2026-03-17</td>
+                                <td class="border_r0">서울,인천,수원,대전,대구,부산,광주</td>
+                            </tr>
+                            <tr>
+                                <td class="center">2026년 제02회</td>
+                                <td class="center">-</td>
+                                <td class="center">통합</td>
+                                <td class="center">2026-05-19~<br/>2026-05-22</td>
+                                <td class="center">2026-06-21</td>
+                                <td class="center">2026-06-30</td>
+                                <td class="border_r0">서울,인천,수원,대전,대구,부산,광주,제주</td>
+                            </tr>
+                            <tr>
+                                <td class="center">2026년 제03회</td>
+                                <td class="center">-</td>
+                                <td class="center">통합</td>
+                                <td class="center">2026-08-04~<br/>2026-08-07</td>
+                                <td class="center">2026-09-13</td>
+                                <td class="center">2026-09-22</td>
+                                <td class="border_r0">서울,인천,수원,대전,대구,부산,광주</td>
+                            </tr>
+                            <tr>
+                                <td class="center">2026년 제04회</td>
+                                <td class="center">-</td>
+                                <td class="center">통합</td>
+                                <td class="center">2026-11-03~<br/>2026-11-06</td>
+                                <td class="center">2026-12-06</td>
+                                <td class="center">2026-12-15</td>
+                                <td class="border_r0">서울,인천,수원,대전,대구,부산,광주,제주</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p class="blue mt5">※ 지원한 검정지역에 해당종목 접수인원이 20명 미만인 경우 검정지역이 변경되거나 시험이 취소될 수 있습니다.</p>
+                </div>
+            </div>
+            <div>
+                <h4 class="title_type2">기타안내</h4>
+                <div class="cont_type2">
+                    <ul class="list_type1">
+                        <li><strong>검정 원서 접수방법 : </strong>인터넷 접수 -> 원서접수 기간동안 가능</li>
+                        <li><strong>검정 장소 : </strong>검정일 1주일 전 홈페이지에 공고</li>
+                        <li><strong>합격자 발표 : </strong>검정일정 참조</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="modalLayer">
+                <div class="modalContent">
+                    <div class="close right">
+                        <a class="btn_type1">닫기</a>
+                    </div>
+                    <h3 class="title_type2">1급 필기 응시 인정 자격</h3>
+                    <div class="cont_type2">
+                        <table class="table_type1">
+                            <thead>
+                            <tr>
+                                <th>국가자격</th>
+                                <th>전기분야</th>
+                                <th>전자분야</th>
+                                <th>통신분야</th>
+                                <th>정보처리분야</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <th>기술사</th>
+                                <td>건축전기설비기술사<br />발송배전기술사<br />전기철도기술사<br />전기응용기술사<br />철도신호기술사</td>
+                                <td>공업계측제어기술사<br />전자응용기술사<br />전자계산기기술사</td>
+                                <td>정보통신기술사</td>
+                                <td>정보관리기술사<br />전자계산기조직응용기술사</td>
+                            </tr>
+                            <tr>
+                                <th>기사</th>
+                                <td>전기기사<br />전기공사기사<br />전기철도기사<br />철도신호기사</td>
+                                <td>공업계측제어기사<br />반도체설계기사<br />전자기사<br />전자계산기기사</td>
+                                <td>무선설비기사<br />정보통신기사<br />방송통신기사<br />전파통신기사<br />전자파전자기사</td>
+                                <td>전자계산기조직응용기사<br />정보처리기사<br />정보보안기사</td>
+                            </tr>
+                            <tr>
+                                <th>산업기사</th>
+                                <td>전기산업기사<br />전기기기산업기사<br />전기철도산업기사<br />철도신호산업기사<br />전기공사산업기사</td>
+                                <td>공업계측제어산업기사<br />디지털제어산업기사<br />전자회로설계산업기사<br />전자계산기산업기사<br />전자산업기사</td>
+                                <td>무선설비산업기사<br />방송통신산업기사<br />전파통신산업기사<br />전파전자산업기사<br />정보통신산업기사<br />통신선로산업기사</td>
+                                <td>사무자동화산업기사<br />전자계산기조직응용산업기사<br />정보기술산업기사<br />정보처리산업기사<br />정보보안산업기사</td>
+                            </tr>
+                            <tr>
+                                <th>기능사(2년이상 경력자)</th>
+                                <td>전기공사기능사<br />전기기기기능사<br />전기철도기능사<br />철도신호기능사</td>
+                                <td>공업계측제어기능사<br />전자기기기능사<br />전자캐드기능사<br />전자계산기기능사</td>
+                                <td>무선설비기능사<br />방송통신기능사<br />전파통신기능사<br />전파전자기능사<br />정보기기운용기능사<br />통신기기기능사<br />통신선로기능사</td>
+                                <td>정보처리기능사</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 콘텐츠영역(끝) -->
+<script>
+    $(function () {
+        $(document).ready(function(){
+            var modalLayer = $("#modalLayer");
+            var modalLink = $(".modalLink");
+            var modalCont = $(".modalContent");
+            var marginLeft = modalCont.outerWidth()/2;
+            var marginTop = modalCont.outerHeight()/2;
+
+            modalLink.click(function(){
+                $(".mask").show();
+                modalLayer.fadeIn("fast");
+                modalCont.css({"margin-top" : -marginTop, "margin-left" : -marginLeft});
+                $(this).blur();
+                $(".modalContent > a").focus();
+                return false;
+            });
+
+            $(".close").click(function(){
+                modalLayer.fadeOut("fast");
+                $(".mask").hide();
+                modalLink.focus();
+            });
+        });
+    });
+</script>
+    </div>
+    </div>
+</div>
+
+<!-- } 콘텐츠 끝 -->
+
+<!-- 하단 시작 { -->
+<div class="footer">
+    <div class="ft_copy">
+        <div class="wrap">
+            <img src="/images/cn/logo_copy.png" alt="로고"/>
+            <ul>
+                <li><a href="/cn/content/info">협회소개</a></li>
+                <li><a href="https://exam.icqa.or.kr:443/cn/content/provision">이용약관</a></li>
+                <li class="border_r0"><a href="https://exam.icqa.or.kr:443/cn/content/privacy">개인정보처리방침</a></li>
+            </ul>
+            <p>
+                (우)02858  서울시 성북구 안암로5길 40 JAVA 2층   TEL : 02-7450-500    FAX : 02-7450-320<br/>
+                사업자번호 : 211-82-12247  대표자 : 한복수   E-Mail : Web_master@icqa.or.kr<br/>
+                Copyright (c) 2017 ICQA. All right reserved.
+            </p>
+        </div>
+    </div>
+</div>
+<!-- } 하단 끝 -->
+
+<script>
+$(function() {
+    // 폰트 리사이즈 쿠키있으면 실행
+    font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+<script type="text/javascript">
+    //열기 버튼 클릭 이벤트
+
+    $('.open').off().on('click', function(e) {
+        $( "#slideshow" ).animate({left: 0}, 300 );
+        var maskHeight = $(document).height();
+        var maskWidth = $(window).width();
+        $('#mask').css({'width':maskWidth,'height':maskHeight});
+        $('#mask').fadeIn();
+//slideshow의 left를 0으로 만듬 ( 300은 슬라이드이동속도 )
+    });
+    
+    //닫기 버튼 클릭 이벤트
+    $('.back').off().on('click', function(e) {
+        $( "#slideshow" ).animate({left: '-220px'}, 300 );
+        $('#mask').fadeOut();
+//slideshow의 left를 -200으로 만듬 ( 300은 슬라이드이동속도 )
+    });
+
+    //검은색 바탕 눌렀을 때도 꺼지도록 변경
+    $('#mask').off().on('click', function(e) {
+        $( "#slideshow" ).animate({left: '-220px'}, 300 );
+        $('#mask').fadeOut();
+//slideshow의 left를 -200으로 만듬 ( 300은 슬라이드이동속도 )
+    });
+
+    $(".snb_depth1").off().on('click', function () {
+        var maskWidth = $(window).width();
+        var sub = $(this).siblings("ul");
+
+        if(maskWidth <= 768) {
+            sub.parent().siblings().children("ul").slideUp(); //다른메뉴 접기
+            $(this).parent().siblings().children().children().attr("src", "/images/cn/add_ic.png"); //다른메뉴 접을 때 이미지변경
+
+            // 서브메뉴가 화면상에 보일때는 슬라이드업 아니면 다운
+            if(sub.is(":visible")){
+                $(this).children().attr("src", "/images/cn/add_ic.png"); //접힐 때 이미지변경
+                sub.slideUp();
+            }else{
+                $(this).children().attr("src", "/images/cn/revert_ic.png"); //접힐 때 이미지변경
+                sub.slideDown();
+            }
+        } else {
+            //width 값이 768이상이면
+        }
+    });
+
+    function member_leave() {  // 회원 탈퇴 tto
+        if (confirm("회원에서 탈퇴 하시겠습니까?"))
+            location.href = 'https://exam.icqa.or.kr:443/cn/member_confirm?url=member_leave.php';
+    }
+
+</script>
+<!--AI챗봇-->
+<script type="module" src="/js/mindlogic.ai.plugin.js"></script>
+<script type="module">
+    const pluginKey = "icqa-chatbot";
+    window.MLCPlugin.init(pluginKey);
+    window.MLCPlugin.open();
+    window.MLCPlugin.pushWelcomeMessage('');
+    window.MLCPlugin.pushWelcomeMessage("{keyword}");
+    window.MLCPlugin.pushNotification();
+</script>
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+</body>
+</html>

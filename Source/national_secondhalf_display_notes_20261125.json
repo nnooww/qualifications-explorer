@@ -124,8 +124,8 @@
       "url": "https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?itm_seq=21&seq=7",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "국시원에 표시된 2026년 시험일은 11월 21일로 지났습니다. 확인한 페이지에는 2027년 시험일이 없습니다.",
-      "status_label": "2027년 시험일 미공개"
+      "note": "국시원 위생사 직종별 일정표에는 2026년 11월 21일 시험과 12월 9일 합격 발표가 표시되어 있습니다. 확인한 표에는 2027년 시험일이 없습니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:의료사회복지사": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029732611",
@@ -135,11 +135,11 @@
       "status_label": "지정 수련기관 확인"
     },
     "NP:임상영양사": {
-      "url": "https://www.kidee2011.or.kr/board/uploaded/hz_board_notice/17691569161.pdf",
+      "url": "https://www.kidee2011.or.kr/php/03_test_2.php",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "공식 2026년 시험 공고의 시험일은 4월 26일로 지났습니다. 확인한 공고에는 이후 시험 날짜가 없습니다.",
-      "status_label": "다음 시험일 미공개"
+      "note": "한국영양교육평가원은 다음 시험일정을 추후 홈페이지에 공지한다고 안내합니다. 확인한 공고 목록에는 2027년 제16회 시험일이 없습니다.",
+      "status_label": "일정 공개 안됨"
     },
     "NP:자동차운전면허": {
       "url": "https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131",
@@ -188,7 +188,7 @@
       "label": "공식 출처",
       "kind": "official_notice",
       "note": "대한간호협회 공식 일정의 2026년 1차와 2차 시험은 7월 5일과 8월 23일로 지났습니다. 확인한 공식 일정에는 2027년 시험일이 없습니다.",
-      "status_label": "2027년 시험일 미공개"
+      "status_label": "일정 공개 안됨"
     },
     "NP:전문상담교사": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",
@@ -240,13 +240,13 @@
       "status_label": "자격요건과 등록 확인"
     },
     "NP:주택관리사": {
-      "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032693809",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032312819",
       "label": "공식 출처",
-      "kind": "official_notice",
-      "note": "주택관리사는 주택관리사보 자격시험 합격과 법령에 정한 실무경력을 갖춰 자격증을 발급받습니다. 주택관리사만을 위한 별도 정기시험은 없으며, 2027년 주택관리사보 시험 일정은 관련 자격에서 확인할 수 있습니다.",
+      "kind": "official_exact_exam",
+      "note": "주택관리사는 주택관리사보 시험 합격증서와 법정 실무경력을 갖춰 발급받는 자격입니다. 시험 일정은 주택관리사보에서 확인하세요.",
       "status_label": "별도 시험 없음",
       "related_qualification_id": "QN:S:9744",
-      "related_qualification_label": "주택관리사보 2027 시험 일정 보기"
+      "related_qualification_label": "주택관리사보 시험 일정 보기"
     },
     "NP:준교사": {
       "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027305327",

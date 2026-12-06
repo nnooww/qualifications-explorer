@@ -1,0 +1,56 @@
+{
+  "checked_at_kst": "2026-12-06T12:44:00+09:00",
+  "relationship": "Housing manager assistant is the examined credential; housing manager requires the assistant pass certificate plus specified practical experience.",
+  "qualification_ids": {
+    "housing_manager": "NP:주택관리사",
+    "examined_assistant": "QN:S:9744"
+  },
+  "official_evidence": [
+    {
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032312819",
+      "raw_path": "raw/law_housing_manager_article67_20261206_agent.html",
+      "sha256": "38d947b3450ec5bb233db02700bb69e9386f951fde4c0383361d5176f100e6d9",
+      "provision": "공동주택관리법 제67조 제1항 및 제2항"
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1030348837",
+      "raw_path": "raw/law_housing_manager_decree73_20261206_agent.html",
+      "sha256": "2f29743f887c6e9b3fe3d1576598f0a9b38637c1830970abe9985f6656e748fc",
+      "provision": "공동주택관리법 시행령 제73조 제1항"
+    },
+    {
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00501&jmCd=9744&jmNm=%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EC%82%AC%EB%B3%B4&jobSearch=N",
+      "raw_path": "raw/qnet_housing_manager_assistant_detail_20261206_agent.html",
+      "sha256": "bb1fa8d31dc12c5ff80322be4baeb26eec0fe83538715403859b1fb6288e2aa3",
+      "record": "Q-Net 종목코드 9744 주택관리사보"
+    }
+  ],
+  "db_exam_event_counts_at_check": {
+    "NP:주택관리사": 0,
+    "QN:S:9744": 4
+  },
+  "existing_search_alias": {
+    "qualification_id": "QN:S:9744",
+    "aliases": [
+      "주택관리사"
+    ],
+    "alias_kind": "related_qualification",
+    "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032693809"
+  },
+  "search_rank_first_two": [
+    {
+      "id": "QN:S:9744",
+      "score": -1,
+      "matched_alias": "주택관리사",
+      "matched_alias_kind": "related_qualification"
+    },
+    {
+      "id": "NP:주택관리사",
+      "score": 0,
+      "matched_alias": null,
+      "matched_alias_kind": null
+    }
+  ],
+  "safe_presentation": "Keep the credentials distinct; show the assistant's official exam first for a housing-manager search and link from the manager detail to the assistant exam.",
+  "manager_exam_date_inferred": false
+}

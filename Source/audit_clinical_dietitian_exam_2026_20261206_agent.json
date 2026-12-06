@@ -1,0 +1,40 @@
+{
+  "qualification_id": "NP:임상영양사",
+  "event_count": 1,
+  "official_notice": {
+    "url": "https://www.kidee2011.or.kr/board/uploaded/hz_board_notice/17691569161.pdf",
+    "raw_path": "raw/kidee_clinical_dietitian_exam_2026_20261206_agent.pdf",
+    "sha256": "c3ef1f1db2d836e066afc3b3e2e408bf7dbfc9ee39602b1956ab9ba957f8a7ee",
+    "pdf_page_one_based": 1,
+    "announcement_number": "한국영양교육평가원 공고 제2026-1호"
+  },
+  "cumulative_acquisition_evidence": {
+    "source_url": "https://m.korea.kr/expertWeb/resources/files/data/document_file/2017/2017%EB%85%84%20%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%20%EC%A3%BC%EC%9A%94%EC%97%85%EB%AC%B4%20%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C.pdf#page=125",
+    "raw_path": "raw/mohw_clinical_dietitian_holders_2017_20261206_agent.pdf",
+    "sha256": "db04c91d216abc10207a383271a2dfd6cd9441f5cd78b0458736d6cbbae50ff9",
+    "pdf_page_one_based": 125,
+    "label": "임상영양사 국가자격소지자 수",
+    "as_of": "2017-05",
+    "unique_holders": 4154,
+    "over_1000": true
+  },
+  "dates": {
+    "registration_start": "2026-03-04",
+    "registration_end": "2026-03-17",
+    "exam_date": "2026-04-26",
+    "result_date": "2026-05-15",
+    "exam_start_time": "12:30",
+    "admission_ticket_available_on": "2026-04-20",
+    "application_eligibility_review": "2026-02-02~2026-02-13",
+    "location": "서울지역 (세부 시험장 별도 공지)"
+  },
+  "future_date_inferred": false,
+  "note": "2026 completed cycle only; no verified 2027 clinical dietitian date stored.",
+  "imported": true,
+  "outcome": {
+    "before": 10622,
+    "after": 10623,
+    "replaced": 0,
+    "unrelated_events_unchanged": true
+  }
+}

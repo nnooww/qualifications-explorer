@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=euc-kr" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>▒▒  CPPG 개인정보관리사</title>
+    <link rel="Shortcut Icon" href="/img/ico.ico">
+    <meta name="viewport" content="width=1024">
+    <link rel="stylesheet" href="/new/css/normalize.css">
+    <link rel="stylesheet" href="/new/css/reset.css">
+    <link rel="stylesheet" href="/new/css/common.css?ver=210603">
+    <link rel="stylesheet" href="/new/css/editor.css">
+    <link rel="stylesheet" href="/new/css/kr/common.css?ver=210603">
+    <link rel="stylesheet" href="/new/css/kr/layout.css?ver=210603">
+    <link rel="stylesheet" href="/new/css/kr/content.css?ver=210603">
+    <link rel="stylesheet" href="/new/css/kr/content_renewal.css?ver=210709">
+
+    <link rel="stylesheet" href="/new/css/kr/style_bbs.css">
+    <link rel="stylesheet" href="/new/css/kr/button_bbs.css">
+
+    <link rel="stylesheet" href="/new/css/kr/main.css?ver=210603">
+    <link rel="stylesheet" href="/new/css/kr/main_2020.css?ver=210603">
+
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.3/jquery.min.js"></script>
+    <script>
+        window.jQuery || document.write('<script src="/js/vendor/jquery-1.8.3.min.js"><\/script>')
+    </script>
+    <script src="/new/js/jquery.easing.1.3.min.js"></script>
+    <script src="/new/js/jquery.scrollTo.min.js"></script>
+    <script src="/new/js/common.js?ver=210603"></script>
+    <script src="/new/js/layer_popup.js"></script>
+    <link rel="stylesheet" href="//code.jquery.com/ui/1.12.0/themes/base/jquery-ui.css">
+    <script src="//code.jquery.com/ui/1.12.0/jquery-ui.js"></script>
+    
+
+    <!-- 아이콘폰트 -->
+    <link href="//fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+
+    <!-- Slick 플러그인 -->
+    <link rel="stylesheet" type="text/css" href="/new/css/plugin/slick.css">
+    <script src="/new/js/plugin/slick.js"></script>
+
+	
+    <!-- Aos Plugin -->
+    <link rel="stylesheet" href="/new/css/kr/aos.css" />
+    <script src="/new/js/aos.js"></script>
+
+    <!-- Icon Font -->
+    <link href="//fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"><!-- google -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css"><!-- naver -->
+	
+    <!-- 이미지맵 -->
+    <script src="/new/js/jquery.rwdImageMaps.js"></script>
+   
+    <script>
+        $(document).ready(function() {
+            /* ================
+            	공지사항 리스트
+            ================*/
+            var $cmtList = $("#noticeListCon > dl"); // 코멘트 리스트
+            var $cmBtn = $(".want-more-btn a"); // 코멘트 더보기
+            var cmNum = $cmtList.size(); // 코멘트 갯수
+            var cmViewNum = 10; // 보여야하는 갯수 
+            var cmBoxNum = Math.ceil(cmNum / cmViewNum) - 1; // 코멘트 박스 갯수
+            var curListNum = 0; // 현재 박스 num
+
+            if (cmNum > cmViewNum) {
+                $cmBtn.parent(".want-more-btn").show();
+            }
+
+            // 처음 뿌려지는 댓글
+            for (var i = curListNum; i < cmViewNum; i++) {
+                $cmtList.eq(i).fadeIn();
+            }
+            // 댓글 눌렀을때
+            $cmBtn.click(function() {
+                curListNum++;
+                for (var i = cmViewNum * curListNum; i < (cmViewNum * (curListNum + 1)); i++) {
+                    $cmtList.eq(i).fadeIn();
+                }
+                if (curListNum == cmBoxNum) {
+                    $cmBtn.parent(".want-more-btn").hide();
+                }
+                return false;
+            });
+
+        });
+
+		function goList() {
+			
+			var frm = document.goForm;
+
+			frm.action="notice.php";
+			frm.submit();
+
+		}
+
+    </script>
+    
+    <script src="/new/js/nav.js"></script>
+    <script src="/new/js/content.js"></script>
+</head>
+
+<body>
+
+    <!-- user code | 사용자 코딩 -->
+    <div id="wrap">
+        <!-- header -->
+
+        <!--  ******************  TOP  ********************** -->
+		<!-- header -->
+<header id="header" class="header-new" >
+	
+	<div id="headerBanner">
+		<div class="header-banner-slide">
+							
+			<div class="slide-item2">
+				<a href="/new/privacy/cpp3.php" ><span style="background:url('/new/img/content/top_banner_016.png"></span></a>
+			</div>
+		</div>
+		<span class="banner-close"><i class="xi-close-thin"></i></span>
+	</div>
+	<div id="headerBottom">
+		<div class="area">
+			<h1 class="logo">
+				<a href="/new/">
+					<img src="/new/img/new_logo_001.png"  alt="">
+				</a>
+			</h1>
+			<div id="menuList">
+				
+				<ul class="font-square">
+											<li>
+							<a href="/new/member/login.php">로그인</a>
+						</li>
+						<li><a href="/new/member/join.php">회원가입</a></li>
+										
+					<li><a href="/new/online/receipt1.php">시험접수</a></li>
+					<li><a href="/new/myapp/inquiry.php">수검표출력</a></li>
+					<li><a href="/new/board/one.php">1:1상담</a></li>
+				</ul>
+				
+			</div>
+			
+			<div class="tel">
+				<span class="tel-num">
+					<strong>02-544-1820</strong>
+				</span>
+				<!--
+				<p class="time-info-wrap">
+					<span class="time-info">Mon ~ Fri (09:00~22:00)</span>
+					<span class="time-info">Sat ~ Sun (09:00~18:00)</span>
+				</p>
+				-->
+			</div>
+		</div>
+	</div>
+</header>
+<!-- //header -->		<!--  ******************  TOP  ********************** -->
+
+        <!--  ******************  카테고리  ********************** -->
+		<nav id="gnbVer2">
+	<ul class="gnb-list-style">
+		<li class="gnb1">
+			<a href="#">개인정보관리사(CPPG)</a>
+			<ul class="gnb-2dep" >
+				<li><a href="/new/privacy/cpp1.php">추천사</a></li>
+				<li><a href="/new/privacy/cpp2.php" >CPPG소개</a></li>
+				<li><a href="/new/privacy/cpp3.php" >시험일정</a></li>
+				<li><a href="/new/privacy/cpp4.php" >출제기준</a></li>
+				<li><a href="/new/privacy/cpp5.php" >기업 단체 응시 사례</a></li>
+				<li><a href="/new/privacy/cpp6.php" >합격생들의 말</a></li>
+				<li><a href="/new/privacy/cpp7.php" >활용현황</a></li>
+			</ul>
+		</li>
+		<li class="gnb2">
+			<a href="#">자격검정안내</a>
+			<ul class="gnb-2dep">
+				<li><a href="/new/info/info1.php">수검원서 접수관련</a></li>
+				<li><a href="/new/info/info2.php" >부정행위자 처리</a></li>
+				<li><a href="/new/info/info3.php" >합격자 관련</a></li>
+				<li><a href="/new/info/info4.php" >자격증 발급 및 관리</a></li>
+				<li><a href="/new/info/info5.php" >이의신청 및 열람</a></li>
+				<li><a href="/new/info/info6.php" >연기신청 및 환불</a></li>
+			</ul>	
+		</li>
+		<li class="gnb3">
+			<a href="#">온라인접수</a>
+			<ul class="gnb-2dep">
+				<li><a href="/new/online/inform.php">시험접수 안내</a></li>
+				<li><a href="/new/online/receipt1.php">원서접수</a></li>
+				<li><a href="/new/online/group1.php">단체접수 관리</a></li>
+			</ul>
+		</li>
+		<li class="gnb4">
+			<a href="#">나의원서관리</a>
+			<ul class="gnb-2dep">
+				<li><a href="/new/myapp/inquiry.php">접수확인 및 수검표출력</a></li>
+				<li><a href="/new/myapp/announce.php">합격자 발표</a></li>
+				<li><a href="/new/myapp/myapp1.php">연기신청</a></li>
+				<li><a href="/new/myapp/myapp2.php">환불신청</a></li>
+			</ul>
+		</li>
+		<li class="gnb5">
+			<a href="#">나의자격관리</a>
+			<ul class="gnb-2dep">
+				<li><a href="/new/cpe/cpe1.php">자격이력조회</a></li>
+				<li><a href="/new/cpe/cpe2.php">CPE란?</a></li>
+				<li><a href="/new/cpe/cpe3.php">CPE 조회 및 등록</a></li>
+				<li><a href="/new/cpe/cpe4.php">CPE 추천교육 안내</a></li>
+				<li><a href="/new/cpe/cpe5.php">자격증재발급 신청</a></li>
+				<li><a href="/new/cpe/cpe5_.php">자격증재발급 신청현황</a></li>
+			
+			</ul>
+		</li>
+		<li class="gnb6">
+			<a href="javascript:;">게시판</a>
+			<ul class="gnb-2dep">
+				<li><a href="/new/board/notice.php">공지사항</a></li>
+				<li><a href="/new/board/privacy.php">Privacy News</a></li>
+				<li><a href="/new/board/one.php">1:1상담</a></li>
+				<li><a href="/new/board/faq.php">FAQ</a></li>
+				<li><a href="/new/board/pdsDoc.php">각종서식</a></li>
+				<li><a href="/new/board/pds.php">CPPG 자료실</a></li>
+			</ul>
+		</li>
+	</ul>
+</nav>
+		<!--  ******************  카테고리  ********************** -->
+
+        <!-- //header -->
+        <!-- container -->
+        <div id="container">
+            <!-- middleArea -->
+            <div id="middleArea">
+				
+                <!-- content -->
+                <section id="content">
+                    <!-- 컨텐츠 내용 | 디자이너 -->
+                    <article id="noticeCon" class="area">
+						<h1 class="notice-tit nanum-sq">공지사항</h1>
+                        <div class="post-view" style="margin-top:70px;">
+                            <dl>
+                                <dt>[공고] 2026년 제47회 개인정보관리사 시행 안내</dt>
+                                <dt class="explanation">
+                                    <div>
+                                        <span>2026-02-02 11:06:47</span>
+                                        <span>사무국</span>
+                                    </div>
+                                </dt>
+                            </dl>
+							                            <div class="cont" style="margin-bottom:50px;">
+								<br>
+				
+				<p align="center"><span 한양신명조="" 한양신명조;="" 15pt;="" bold;="" 24px\?="" style="font-size: 16px;"><strong><span style="color: rgb(255, 0, 0);"><strong><span 한양신명조="" 한양신명조;="" 15pt;="" bold;="" 24px\?="" style="color: rgb(0, 0, 0);"><제47회 개인정보관리사 시험&nbsp;공고</span><span 24px\?="" style="color: rgb(0, 0, 0);">></span><br></strong><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&nbsp;</span></span></strong></span></p><p align="left"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">● 자격명 : 개인정보관리사(CPPG)<br>● 자격의 종류 : 등록(비공인)민간자격<br>● 등록번호 : 제2010-0516호</span></p><p align="left"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br></span></p><p align="left"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="" style="color: rgb(255, 0, 0);">(시험 문제는 시험 당일 효력이 발생하는 법령으로 출제됩니다)</span></p><p align="left"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br></span></p><p align="justify" style="line-height: 1.6;">한국CPO포럼은 개인정보보호 정책 및 대처 방법론에 대한 지식 및 능력을 평가하는 개인정보관리사(CPPG) 자격시험을 실시<span 한양신명조;="" 한양신명조\?="">하오니, 관심 있는 분들은 아래 내용을 참고하여 주시기 바랍니다.</span></p><p align="justify"></p><p align="justify"></p><p style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;=""></span><span 한양신명조="" 한양신명조;="" ?=""></span></p><span 한양신명조="" 한양신명조;="" ?=""><p style="line-height: 1.6;"><br><font color="#ff0000">※&nbsp;서울, 대전, 부산 지역에 고사장이&nbsp;개설되며, 원서 접수 시 지역을 선택하여 응시할 수 있습니다.</font></p><p style="line-height: 1.6;"><font color="#ff0000">&nbsp; &nbsp;&nbsp;</font><font color="#ff0000">단, 고사장 수용 규모에 따라 원서 접수 기간 중에 조기 마감 될 수 있음을 양해해 주시기 바랍니다.</font></p></span><p style="line-height: 1.6;"></p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><br><strong>1. 시험일시 :&nbsp;<span style="color: rgb(255, 0, 0);">2026.04.12(일)</span></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><br></p></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong>2. 입실시간 : 14:00 - 14:30</strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?="">※ 원활한 시험 진행을 위하여 입실시간 전후로는 고사장 건물 내의 출입을 제한하며,&nbsp;입실시간 이후에는 시험에 응시할 수 없음을&nbsp;양해해주시기 바랍니다. (학습을 위한 대기실은 별도로 운영되지 않습니다.)</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?=""><span 한양신명조="" 한양신명조;="" ?="">※ 입실 시간 전후에는 고사장을 개방하지 않습니다.&nbsp;</span></span></p><p><strong><br></strong></p><p><strong>3. 시험시간</strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;">&nbsp;&nbsp; - 응시자 신분확인 및 유의사항 전달&nbsp;: 14:30 - 15:00</p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;">&nbsp;&nbsp; - 문제풀이 및 답안지 작성 : 15:00&nbsp;- 17:00&nbsp;(120분)</p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p style="line-height: 1.6;"><br><strong>4. 시험지역(각 지역별 고사장은 수험표에서 확인할 수 있습니다.)</strong></p><p style="line-height: 1.6;">&nbsp; &nbsp;- 서울&nbsp;</p><p style="line-height: 1.6;">&nbsp;&nbsp; - 대전</p><p style="line-height: 1.6;">&nbsp;&nbsp; - 부산</p><p style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?="">※ 원서 접수 시 응시하고자 하는 지역을 선택하실 수 있으며, 고사장 수용 규모에 따라 지역별로 조기 마감 될 수 있습니다.</span><span 한양신명조="" 한양신명조;="" ?=""><br></span><span 한양신명조="" 한양신명조;="" ?="">※ 시험장소는 수검표와 해당 시험 전 공지되는 사항을 필히 확인해 주시기 바랍니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?=""></span><span 한양신명조="" 한양신명조;="" ?="">※ 응시자 안전과 교통 체증에 따른 입실 시간 지연으로 인한 응시자의 불이익을 사전에 방지하고자 시험장 내 자가용 출입을 금합니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?="">※&nbsp;<strong style="text-align: start;"><span style="color: rgb(255, 0, 0);">초등학교에서는 시험을 진행하지 않습니다.</span></strong></span></p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong><br></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong>5. 접수기간 :&nbsp;<span style="color: rgb(255, 0, 0);">2026.02.11(수) 00시 ~ 04.01(수) 24시</span></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?=""><span 한양신명조="" 한양신명조;="" ?="">※&nbsp;</span>접수기간 이후 추가접수 및 고사장 변경은 불가하며, 고사장 내 수용인원 초과 시 조기 마감 될 수 있습니다.</span><span 한양신명조="" 한양신명조;="" ?=""><br>※ 원서 접수 마감 시간은 시간 착오로 인해 발생되는 접수 누락자 발생을 방지하고자, 마감일 기준 24시(자정)까지 접수 및 결제가 가능합니다.&nbsp;<br></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&nbsp;&nbsp;&nbsp;<span style="color: rgb(255, 0, 0);">&nbsp;단, 응시자가 온라인 원서 접수 시 발생되는 불확실한 컴퓨터 오류 또는 응시료 결제(이체) 시 해당 은행 또는 결제사의 전산 오류등으로 인하여 접수 누락 되는 신청자의 불이익을 사전에 방지하기 위하여,&nbsp;전화 안내가 가능한 17시까지 접수하시길 권고 합니다.</span></span></p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong><br></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong>6. 접수방법 :</strong>&nbsp;온라인 접수(<a href="http://cppapp.cpptest.or.kr/%22http://www.cpptest.or.kr//%22" target="_blank">www.cpptest.or.kr</a>)<br>&#8900;<span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&nbsp;접수기간 내 홈페이지를 통하여 응시원서</span><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;="">(‘온라인 접수 → 원서접수’)</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&nbsp;작성</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>(단순 회원가입이 아닌 반드시 온라인 응시원서를 작성해야 합니다)<br></span><span 한양신명조="" 한양신명조;="" ?=""><br>※ 한국CPO포럼은 개인정보관리사 응시원서 접수 시 자격검정관리를 위한&nbsp;개인정보를 수집하고 있으며, 개인정보보호법에 따라 별도의 아낸 또는 동의 절차를 거친 후 수집하게 됩니다. 자격기본법 준수 및&nbsp;공정한 자격시험 운영을 위하여&nbsp;필수 개인정보 수집을 거부한 회원은 시험 응시가 불가능합니다.<br></span><span 한양신명조="" 한양신명조;="" ?=""><br>※&nbsp;</span><span 한양신명조="" 한양신명조;="" #ff0000;="">단체접수자의 경우,</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&nbsp;해당 단체를 등록하더라도 반드시&nbsp;개별적으로 응시원서를&nbsp;작성해야 하며, 온라인 응시원서를 작성하지 않아 시험에 응시하지 못할 경우 발생되는 문제에 대한 모든 귀책사유는 응시자에게 있습니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">- 단체 신청은 대표자(또는 담당자)는&nbsp;단체 등록시에 발급되는&nbsp;<span #ff0000?="">인증코드</span>를 소속 단체원에게 꼭 배부하여 주시기 바라며, 단체코드 미입력에 따른&nbsp;불이익(응시료 미확인)을 방지해 주시기 바랍니다.&nbsp;</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 단체접수는 한국CPO포럼의 개인정보관리사 단체접수 규정에 따라 응시자에게 응시료 할인혜택을 제공하기 위한 것으로, 단체접수 대표자(또는 담당자)는 소속 단체원의 원서 접수현황(접수, 연기, 환불)을 확인(이름, 생년월일, 연락처 일부)할 수 있습니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">-&nbsp; 단체접수를 진행하는 단체 대표자(ex : 커뮤니티의 운영자) 등은 단체접수 시 필요한 개인정보를 수집할 때에는 개인정보보호법에 의거 개인정보 수집 및 제3자 제공에 따른 동의절차를 준수할 것으로 권고하며, 미고지 및 미동의로 인하여 발생되는 문제의 모든 귀책사유는 단체 대표자에게 있습니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">- 단체접수를 위해 단체 대표자가 수집한 개인정보는 최종응시료 납입 등에 따른 원서접수 및 환불 규정 등 원서접수 및 시험응시를 위한 이용목적 달성 후 즉시 파기하시기 바랍니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">- 단체접수 코드를 외부로&nbsp;공개함에 따라,&nbsp;단체원의 임의 등록으로 인한&nbsp;관리 부재로&nbsp;접수가 누락되어&nbsp;개인이 피해를 받는 사례가 발생하였사오니 단체장께서는 단체코드를 소속 단체원의&nbsp;여부 확인 후 개별적으로 발급하시기 바랍니다.</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="" style="color: rgb(255, 0, 0);">- 인터넷 커뮤니티 카페, 학원을 통한 단체 접수 시 응시료의 이동으로 인한 피해를 방지하기 위하여 단체장의 신원을 꼭 확인 하신 후 입금하시기 바랍니다.</span></p><p style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;=""></span><span 한양신명조="" 한양신명조;="" ?=""></span></p><span 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><br><font color="#ff0000">&#8900; 개인,학생&nbsp;: 접수 기간 이내에 검정수수료 입금(신용카드 결제, 인터넷 계좌이체)이 완료되어야 정상 접수됩니다.</font><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;=""><font color="#ff0000"></font></span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;=""><font color="#ff0000">&#8900; 단체 : 접수 기간 이내에 대표자(또는 담당자) 일괄 입금(무통장 입금)이 완료되어야 정상 접수됩니다.</font></span></p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong><br></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong>7. 응시분야</strong><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>&#8900;&nbsp;CPPG (Certified Privacy Protection General / 민간자격 등록번호 : 제2010-0516호)</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong><br></strong></span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong>8. 검정기준</strong><br></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&#8900;&nbsp;CPPG (Certified Privacy Protection General) : 개인정보관리사<br></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>개인정보보호 정책 및 대처 방법론에 대한 지식 및 능력을 갖춘 인력 또는 향후 기업 또는 기관의 개인정보 관리를 희망하는 자로서, 다음의 업무능력을 보유한자</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 개인정보보호와 관련된 보안정책의 수립</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 기업/기관과 개인정보보호의 이해</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 개인정보 취급자 관리</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 관련법규에 대한 지식 및 적용</span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br></span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong>9. 응시자격 : 제한 없음</strong></span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br></span></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong>10. 시험과목(CPPG)</strong></span><span 한양신명조="" 한양신명조;="" ?=""><br></span></p></span><p style="line-height: 1.6;"></p><p align="justify" class="바탕글" 1.6pt=""></p><p align="justify" class="바탕글" 1.6pt=""></p><table border="1" cellspacing="1"><tbody><tr #f5f5f5?=""><td width="100"><p align="center" style="line-height: 1.6;"><span 12px?="">영역</span></p></td><td width="300"><p align="center" style="line-height: 1.6;"><span 12px?="">시험과목</span></p></td><td width="100"><p align="center" style="line-height: 1.6;"><span 12px?="">배점비율</span></p></td></tr><tr #ffffff?=""><td><p align="center" style="line-height: 1.6;"><span 12px?="">1</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">개인정보보호</span><span 12px?="">의 이해</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">10%</span></p></td></tr><tr #ffffff?=""><td><p align="center" style="line-height: 1.6;"><span 12px?="">2</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">개인정보보호 제도</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">20%</span></p></td></tr><tr #ffffff?=""><td><p align="center" style="line-height: 1.6;"><span 12px?="">3</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">개인정보 라이프사이클 관리</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">25%</span></p></td></tr><tr #ffffff?=""><td><p align="center" style="line-height: 1.6;"><span 12px?="">4</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">개인정보의 보호조치</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">30%</span></p></td></tr><tr #ffffff?=""><td><p align="center" style="line-height: 1.6;"><span 12px?="">5</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">개인정보 관리체계</span></p></td><td><p align="center" style="line-height: 1.6;"><span 12px?="">15%</span></p></td></tr></tbody></table><p></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><span 한양신명조="" 한양신명조;="" ?=""><font color="#ff0000">※ 세부 출제기준 : 홈페이지 > 개인정보관리사 > 출제기준</font></span></p><p align="justify" class="바탕글" 1.6pt=""></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong><br></strong></p><p align="justify" class="바탕글" 1.6pt="" style="line-height: 1.6;"><strong>11. 검정수수료(총비용=응시료)</strong><br><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">&#8900;&nbsp;CPPG : 130,000원</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>&#8900; 15명 이상 단체 접수시 수검료의 20% 할인 적용</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>&#8900; 학생 응시자 대상 수검료의 50% 할인 적용(재학증명서 또는 휴학증명서 필수)<br>&nbsp;&nbsp;&nbsp;</span><span lang="en-us" 한양신명조="" 한양신명조;="" #ff0000;="">* 방송통신대학, 사이버대학, 대학원생, 직장인 대학생 제외<br></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">※&nbsp;</span>현금영수증 발급안내</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 실시간 계좌이체는 결제 시 현금영수증이 자동 발급됩니다.<br>- 단체접수 검정수수료 입금에 대한 현금영수증은 환불자 발생에 따른 이유로 최종 접수자 정보 기준에 의해 시험일로부터 10일 이내에 자진하여 국세청에 신고되며, 신고 기간 이 후에 국세청 홈페이지에서 로그인 후 확인할 수 있습니다.(세금계산서 발급기관은 제외)<br></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">※&nbsp;</span>세금계산서 발급안내</span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><br>- 자격시험 취득에 대한 소속 기업 및 기관의 응시료 지원 혜택을 위하여 세금계산서 발급을 요청하실 경우에는 소속 단체의 사업자 등록증을&nbsp;<span 한양신명조;="" 한양신명조?="">팩스(02-516-1825) 또는 이메일<a hidefocus="" href="http://cppapp.cpptest.or.kr/%22mailto:cpp@cpoforum.or.kr/%22" target="_blank" true?="">(cpp@cpoforum.or.kr</a>)로&nbsp;</span>발송하신 후 연락주시면 현금영수증 신고 취소 후 해당 단체로 발급하고 있습니다.</span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><br></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조;="" 한양신명조?=""></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong>12.&nbsp;환불 및 연기기간</strong><br><br><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?="">&#8900;</span>&nbsp;전액(100%)환불 및 연기신청 기간 :&nbsp;<span style="color: rgb(255, 0, 0);">원서접수 마감일 익일(04월 02일)</span>&nbsp;<span style="color: rgb(255, 0, 0);">오전 11시까지</span><br></span><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?="">&#8900;</span>&nbsp;공제(50%)환불 신청 기간 :&nbsp;<span style="color: rgb(255, 0, 0);">원서접수 마감일 익일(04월 02일)</span>&nbsp;<span style="color: rgb(255, 0, 0);">오전 11시</span>&nbsp;~&nbsp;<span style="color: rgb(255, 0, 0);">시험 1일 전(04월 11일 24시)</span></span><br>&nbsp; ※&nbsp;세부 사항은 홈페이지 \'자격검정안내> 연기및 환불\'&nbsp;안내 페이지를 확인해주시기 바랍니다.&nbsp;<br><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?="">&#8900; 원서접수 기간 동안은 환불을 한 경우라도 응시자가 직접 재 접수 할 수 있습니다.</span></span></span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?="">&nbsp; ※&nbsp;원서접수 기간 이후에는 환불 신청 시, 어떠한 경우에라도 재접수는 처리해드리지 않습니다.&nbsp;</span></span></span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?=""></span></span></span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span style="color: rgb(255, 0, 0);">&#8900; 시험 접수 후 연기신청 시 다음 회차 시험인 시험에 반드시 응시해야 하며, 추가연기 및 환불이 불가능 합니다.</span></p><div style="text-align: justify;"><br></div><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?=""><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?=""><br></span></span></span></span></span></span></span></span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?=""></span></span></span><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><strong>13. 합격자발표 :&nbsp;<span style="color: rgb(255, 0, 0);">2026년 04</span><span style="color: rgb(255, 0, 0);">월 29일(수)</span>&nbsp;오전 10시 홈페이지</strong><br>※&nbsp;로그인 정보에 따라 관련 문구(합격자 정보가 없습니다.)가 표시될 수 있습니다.</span></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?="">※ 응시확인서 : 성적발표일(2026년 04월 29일,수) 이후&nbsp;<font color="#ff0000"><span style="color: rgb(0, 0, 0);">1:1 문의 게시판을 요청 주시면 이메일로 발송 드리고 있습니다</span></font></span></p><p><br></p><p align="justify" class="바탕글" 1.6pt?="" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span lang="en-us" 한양신명조;="" 한양신명조?=""><strong>14. 자격증 발송</strong><br></span><span 한양신명조;="" 한양신명조?=""><span 한양신명조;="" 한양신명조?="">&#8900;</span>&nbsp;합격자 발표일로부터 약 4주 소요<br></span><span lang="en-us" 한양신명조;="" 한양신명조?="">※ 자격증 발송은 응시자가 원서 접수 시 입력한 자격증 발송 주소지로 우체국 등기 발송 됩니다. 우체국의 등기물 취급 정책 상 부재 시 우체국의 수령 안내문 부착 후 일정기간 내에 수령확인이 안될 시 해당 등기물은 우체국에서 폐기되며, 재발급 시에는 재발급 수수료 가 부과되오니, 주소지는 평일 낮에&nbsp;<font color="#ff0000">수령 가능한 주소지(ex.직장, 학교 과사무실)</font><font color="#000000">로</font>&nbsp;입력해주시기 바랍니다.<br></span></span></p><p style="line-height: 1.6;"><span 한양신명조;="" 한양신명조?=""></span>&nbsp;</p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">※ 상기 개인정보관리사(CPPG) 자격은 자격기본법&nbsp;규정에 따라 등록한 민간자격으로,&nbsp;<u>국가로부터 인정 받은 공인자격이 아닙니다</u>.</span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><br></span></span></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">※ 민간자격&nbsp;<u>등록 및 공인 제도에 대한 상세내용은 민간자격정보서비스(</u><a>www.pqi.or.kr)의</a>&nbsp;'민간자격 소개'란을 참고하여 주십시오.</span></span></span></span></p><p align="left" style="line-height: 1.6;"></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><br></span></span></p><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">※&nbsp;</span></span>한국CPO포럼은 국가자격 및 국가공인 민간자격에 준하는 공신력 있는 시험 운영을 위해 관련 법 및 지침을 준수하고 있습니다.</span></span><p></p></span><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><br></span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">※&nbsp;자세한 사항은&nbsp;홈페이지를 참고하여 주시기&nbsp;바랍니다.<br></span><span 한양신명조;="" 한양신명조?=""><br>※&nbsp;자격관리운영기관 :</span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 기관명 : 한국CPO포럼&nbsp;</span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 대표자 : 정태명</span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 소재지 : 서울 서초구 서초중앙로 56, 블루타워 7층</span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 홈페이지 :&nbsp;<a href="http://www.cpptest.or.kr/">http://www.cpptest.or.kr</a></span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 이메일 :&nbsp;<a href="mailto:cpp@cpoforum.or.kr">cpp@cpoforum.or.kr</a></span></span></p><p align="left" style="line-height: 1.6;"><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?="">&nbsp;&nbsp;&nbsp; - 연락처 : 02-544-1820</span></span></p><div><span lang="en-us" 한양신명조="" 한양신명조;="" ?=""><span 한양신명조;="" 한양신명조?=""><br></span></span></div></span></span></span></span></span></span></span>							</div>
+							
+							<a href="javascript:goList();"><div class="list-btn b-blue">목록</div></a>
+						</div>
+	
+					</article>
+				<!-- 컨텐츠 내용 | 디자이너 -->
+				</section>
+				<!-- //content -->
+				<div class="modal-pop-bg"></div>
+				<section id="decreeContent">
+					<div id="decreeInner"></div>
+				</section>
+				
+			</div>
+		<!-- //middleArea -->
+		</div>
+		<!-- //container -->
+	
+		<!--  ******************  FOOTER  ********************** -->
+		<footer id="footer" class="homes footer-new wh-new">
+	<article id="footerWrap">
+		<div id="footerInner" class="homes clearfix">
+			<div class="footer-area clearfix">
+				<div class="footer-logo"><img src="/new/img/bottom_logo_new.png" height="35" /></div>
+				<div class="footer-info-con">
+					<div class="footer-info-box">
+						<p><b>한국CPO포럼</b><br><br>대표자 . 허성욱 | 사업자등록번호 . 211-82-16087</p>
+						<p>통신사업자번호 . 제2013-서울서초-0363호</p>
+						
+						<p class="copyright">Copyright ⓒ 2009 CPOFORUM All Right Reserved.</p>
+					</div>
+				</div>
+
+				<div class="footer-sns-con">
+					<div class="footer-about-us">
+						<p>
+							<strong>ABOUT US</strong>
+							TEL . 02-516-1823~4 <br>
+							FAX . 02-516-1825 <br>
+						    ADDR . 서울특별시 서초구 서초중앙로28길 14 진정빌딩 3층 <br><br>
+							<select name="" style="background-color:#4b4b4b; height:35px; width:150px; color:#ffffff; border:none; " onChange="window.open(this.options[this.selectedIndex].value,'_blank')">
+								<option>:::::: Family Site ::::::</option>
+								<option value="http://cpoforum.or.kr">CPOFORUM</option>
+								<option value="http://concert.or.kr">CONCERT</option>
+								<option value="http://cppf.or.kr">CPPF test</option>
+							</select>
+						</p>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+		
+	</article>
+	<article class="footer-bt">
+		<div class="footer-area clearfix">
+			<ul class="footer-menu">
+				<li><a href="javascript:;" onclick="javascript:footerlayerLoad('/new/privacy.php'); return false;"><b><div style="font-size: 16px;color:blue;">개인정보처리방침</div></b></a></li>
+				
+				<li><a href="javascript:;" onclick="javascript:footerlayerLoad('/new/agree.php'); return false;"><b><div style="font-size: 16px;">이용약관</div></a></li>
+				
+			</ul>
+			
+		</div>
+	</article>
+	<article class="footer-modal-fixed-pop-wrapper">
+		<div class="footer-modal-fixed-pop-inner">
+			<div class="modal-loading"><span class="loading"></span></div>
+			<div class="footer-modal-inner-box">
+				<div class="footer-modal-inner-content">
+					<!-- ajax 내용 -->
+				</div>
+			</div>
+		</div>
+	</article>
+	<style>
+		
+		.footer-history-modal-wrapper {
+			display:none;
+			position:fixed;
+			z-index:10001;
+			left:0;
+			top:0;
+			width:100%;
+			height:100%;
+			background:rgba(0,0,0,0.65);
+		}
+
+		.footer-history-modal {
+			position:absolute;
+			left:50%;
+			top:50%;
+			width:900px;
+			max-width:90%;
+			height:80%;
+			transform:translate(-50%, -50%);
+			background:#fff;
+			overflow-y:auto;
+			box-sizing:border-box;
+			padding:50px 30px 30px;
+		}
+
+		.footer-history-close {
+			position:absolute;
+			top:10px;
+			right:18px;
+			font-size:34px;
+			line-height:34px;
+			color:#222;
+			text-decoration:none;
+		}
+		
+	</style>
+	<article class="footer-history-modal-wrapper">
+		<div class="footer-history-modal">
+			<a href="javascript:;" class="footer-history-close">×</a>
+			<div class="footer-history-content"></div>
+		</div>
+	</article>
+	
+	
+</footer>
+<br><script src="https://jquery.com"></script>
+<script>
+    $(document).ready(function() {
+        $(document).bind("contextmenu", function(e) {
+            return false;
+        });
+    });
+	
+	
+	function privacyHistoryLayerLoad(tidx)
+	{
+		var $historyWrap = $(".footer-history-modal-wrapper");
+
+		$historyWrap.fadeIn();
+
+		$.ajax({
+			type: "POST",
+			url: "/new/privacy_history.php",
+			data: { tidx: tidx },
+			success: function(resultText) {
+				$historyWrap.find(".footer-history-content").html(resultText);
+			},
+			error: function() {
+				alert("이전 개인정보처리방침을 불러오지 못했습니다.");
+				$historyWrap.hide();
+			}
+		});
+
+		return false;
+	}
+
+	$(document).on("click", ".footer-history-close", function() {
+		$(".footer-history-modal-wrapper").fadeOut();
+		$(".footer-history-content").empty();
+		return false;
+	});
+	
+	
+</script>		<!--  ******************  FOOTER  ********************** -->
+		
+	</div>
+	<!-- //user code | 사용자 코딩 -->
+
+<form name="goForm" method="post">
+	
+	<input type="hidden" name="SearchString" value="">
+	<input type="hidden" name="SearchPart" value="">
+	<input type="hidden" name="listCheck" value="" id="listCheck">
+	<input type="hidden" name="scrollIdx" value="188" id="scrollIdx">			
+	<input type="hidden" name="listNum" value="" id="listNum">			
+</form>
+</body>
+</html>

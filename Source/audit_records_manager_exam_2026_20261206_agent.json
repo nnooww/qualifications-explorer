@@ -1,0 +1,47 @@
+{
+  "qualification_id": "NP:기록물관리전문요원",
+  "event_count": 1,
+  "official_plan": {
+    "url": "https://www.archives.go.kr/next/common/downloadBoardFile.do?board_file_seq=2&board_seq=102121",
+    "raw_path": "raw/archives_records_exam_2026_plan_20261206_agent.pdf",
+    "sha256": "53ec882b55192ab6c6e1a644363f4dd71f0468eafe5a76fed40b8cb92f115b77",
+    "pdf_page_one_based": 1,
+    "announcement_number": "행정안전부 공고 제2025-2425호"
+  },
+  "cumulative_acquisition_evidence": {
+    "source_url": "https://www.archives.go.kr/next/common/downloadBoardFile.do?board_file_seq=2&board_seq=97570#page=47",
+    "raw_path": "raw/archives_records_qualified_2019_20261206_agent.pdf",
+    "sha256": "20f823e72453521b6106acf136a9f28f8aee9b6e5ad9ba6a356c80947e64ac20",
+    "pdf_page_one_based": 47,
+    "label": "기록물관리 전문요원 자격취득 현황",
+    "as_of": "2019-08",
+    "unique_acquirers": 2383,
+    "over_1000": true,
+    "scope_note": "All routes to the qualification, not solely examination passers"
+  },
+  "final_result_evidence": {
+    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=126657",
+    "raw_path": "raw/mois_records_exam_result_2026_20261206_agent.html",
+    "sha256": "7fbee18fabc81efc73dc624ec04e30a8c19fe743f6ec0240a4440205adaa1c74",
+    "announcement_date": "2026-06-05"
+  },
+  "dates": {
+    "registration_start": "2026-03-04",
+    "registration_end": "2026-03-06",
+    "exam_date": "2026-04-25",
+    "result_date": "2026-06-05",
+    "registration_start_time": "09:00",
+    "registration_end_time": "18:00",
+    "exam_start_time": "13:00",
+    "exam_end_time": "16:05"
+  },
+  "future_date_inferred": false,
+  "note": "Completed 2026 exam only; no verified 2027 date stored.",
+  "imported": true,
+  "outcome": {
+    "before": 10624,
+    "after": 10625,
+    "replaced": 0,
+    "unrelated_events_unchanged": true
+  }
+}

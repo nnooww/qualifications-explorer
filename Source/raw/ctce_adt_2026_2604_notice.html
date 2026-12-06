@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=10,chrome=1">
+<meta name="naver-site-verification" content="6a36df3a26be8a60c592768f2b408a6fd5a33815"/>
+<meta name="keywords" content="S/W 교육 컨텐츠 연구/보급 및 강사양성, 코딩/앱 자격검정 등 안내" />
+<meta name="description" content="S/W 교육 컨텐츠 연구/보급 및 강사양성, 코딩/앱 자격검정 등 안내" />
+
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="창의융합인재교육원">
+<meta property="og:description" content="S/W 교육 컨텐츠 연구/보급 및 강사양성, 코딩/앱 자격검정 등 안내">
+<meta property="og:image" content="/images/force/top_logo_new.png">
+
+<meta property="og:url" content="http://www.ctce.or.kr/">
+<link rel="canonical" href="http://www.ctce.or.kr/">
+<title>공지사항 | 창의융합인재교육원</title>
+<link rel="shortcut icon" href="/favicon.ico?20190306" type="image/x-icon">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="/inc/css/default.css?20190806">
+<link rel="stylesheet" href="/inc/css/board.css">
+<link rel="stylesheet" href="/inc/css/force/header_inc.css">
+<link rel="stylesheet" href="/inc/css/force/left_lnb_inc.css">
+<link rel="stylesheet" href="/inc/css/force/footer_inc.css">
+<link rel="stylesheet" href="/inc/css/force/ui.totop.css">
+<link rel="stylesheet" href="/inc/css/sub.css">
+<!--[if lte IE 8]>
+<script src="/js/html5.js"></script>
+<![endif]-->
+<script src="/inc/js/jquery-1.9.1.min.js"></script>
+<script src="/inc/js/jquery.menu.js"></script>
+<script src="/inc/js/common_g.js"></script>
+<script src="/inc/js/common.js"></script>
+<script src="/inc/js/ready.js"></script>
+<script src="/inc/js/ctce.js?20190816"></script>
+<script src="/inc/js/wrest.js"></script>
+
+<meta property="og:url" content="/images/force/top_logo.png">
+
+</head>
+<body>
+
+<style>
+/* 퀵메뉴 왼쪽 오른쪽 */
+#quick_wrap			{position:relative; width:100%; margin:0 auto;}
+#quick_right		{position:absolute; right:0px; top:350px; width:126px;}
+
+.left_quick div		{padding:0 0 0 0;}
+.left_quick div a	{display:inline-block; width:114px; padding:5px 0px 5px 10px; border:1px solid #d7d7d7; margin-top:-1px; text-decoration:none; text-align:left; font-size:11px; background:#fbfbfb;}
+.left_quick div a:hover		{background:#eaeaea;}
+.left_quick div a img			{display:inline-block; margin-right:2px;}
+
+.left_quick h1		{background:#0c68ac; color:#fff; text-align:center; font-size:14px; padding:10px 0;}
+
+
+.left_quick2 div	{background:#ddd; padding:5px 2px 2px 2px;}
+.left_quick2 div a	{display:inline-block; padding:5px 0px; margin-bottom:4px; text-decoration:none; text-align:left; background:#fbfbfb;}
+.left_quick2 div a:hover		{background:#eaeaea;}
+.left_quick2 div a img			{display:inline-block; padding:0 1px;}
+
+a.quick_oc			{text-decoration:none; display:inline-block; background:#999; width:30px; height:30px; line-height:30px; text-align:center; color:#fff;}
+
+</style>
+<!-- 퀵메뉴소스 -->
+<script>
+$(function(){
+	var margin = 350;
+	//$("#quick_menu").animate({top:margin + $(window).scrollTop()},500);
+	$(window).scroll(function(){
+		$('#quick_right').stop();
+		if($(document).scrollTop() > margin){
+			$('#quick_right').animate( { top: $(document).scrollTop() + 10}, 500 );
+		}else{
+			$('#quick_right').animate( { top: margin}, 500 );
+		}
+	});
+
+	$("#quick_close").click(function(){
+		$(".left_quick").hide();
+		$(".left_quick2").show();
+		$("#quick_open").show();
+		$("#quick_right").css('width','30px');
+		
+		return false;
+	});
+	$("#quick_open").click(function(){
+		$(this).hide();
+		$(".left_quick").show();
+		$(".left_quick2").hide();
+		$("#quick_right").css('width','126px');
+		return false;
+	});
+
+});
+</script><!-- 퀵메뉴소스 end -->
+
+<div id="quick_wrap">
+	<div id="quick_right">
+		 <a href="#" id="quick_open" class="quick_oc" style="display:none;">&lt;</a> <!---->
+
+		<div class="left_quick2" style="display:none;">
+			<div class="quick_nav">
+				<a href="/exam/receive.html"><img src="/images/quick_1.png" alt="시험접수"></a>
+				<a href="/exam/receiptList.html"><img src="/images/quick_2.png" alt="접수/입금현황"></a>
+				<a href="/exam/ticketList.html"><img src="/images/quick_3.png" alt="수험표출력"></a>
+				<a href="/pass/"><img src="/images/quick_4.png" alt="합격확인"></a>
+				<a href="/pass/certiGuide.html"><img src="/images/quick_5.png" alt="자격 신청"></a>
+				<a href="/mypage/photo.html"><img src="/images/quick_6.png" alt="사진관리"></a>
+				<a href="/examguide/schedule.html"><img src="/images/quick_7.png" alt="연간일정"></a>
+				<a href="/mypage/passList.html"><img src="/images/quick_8.png" alt="마이페이지"></a>
+			</div>
+		</div>
+
+		<!-- 닫히는 영역 -->
+		<div class="left_quick">
+			<a href="#" id="quick_close" class="quick_oc">X</a><!-- 닫기버튼 -->
+			<h1>QUICK MENU</h1>
+			<div class="quick_nav">
+				<a href="/exam/receive.html"><img src="/images/quick_1.png" alt="시험접수"> 시험접수</a>
+				<a href="/exam/receiptList.html"><img src="/images/quick_2.png" alt="접수/입금현황"> 접수/입금현황</a>
+				<a href="/exam/ticketList.html"><img src="/images/quick_3.png" alt="수험표출력"> 수험표출력</a>
+				<a href="/pass/"><img src="/images/quick_4.png" alt="합격확인"> 합격확인</a>
+				<a href="/pass/certiGuide.html"><img src="/images/quick_5.png" alt="자격 신청"> 자격신청</a>
+				<a href="/mypage/photo.html"><img src="/images/quick_6.png" alt="사진관리"> 사진관리</a>
+				<a href="/examguide/schedule.html"><img src="/images/quick_7.png" alt="연간일정"> 연간일정</a>
+				<a href="/mypage/passList.html"><img src="/images/quick_8.png" alt="마이페이지"> 마이페이지</a>
+			</div>
+		</div>
+		<!-- 닫히는 영역 -->
+	</div>
+</div>
+
+<script language="JavaScript">
+<!--
+function cookieClose(idx) {
+
+	var cookieID = "popManage_" + idx;
+
+	pop_setCookie(cookieID, 1, 1);
+
+	$("#hd_pops_"+idx).hide();
+}
+//-->
+</script>
+
+
+
+<!-- 상단 시작 { -->
+<h1 id="hd_h1">창의융합인재교육원</h1>
+<div id="skip_to_container"><a href="#container_skip">본문 바로가기</a><a href="#header_t_id">주메뉴 바로가기</a></div>
+
+<!-- 팝업레이어 시작 { -->
+<div id="hd_pop">
+	<h2>팝업레이어 알림</h2>
+	<span class="sound_only">팝업레이어 알림이 없습니다.</span>
+</div>
+
+<script>
+$(function() {
+    $(".hd_pops_reject").click(function() {
+        var id = $(this).attr('class').split(' ');
+        var ck_name = id[1];
+        var exp_time = parseInt(id[2]);
+        $("#"+id[1]).css("display", "none");
+        set_cookie(ck_name, 1, exp_time, g5_cookie_domain);
+    });
+    $('.hd_pops_close').click(function() {
+        var idb = $(this).attr('class').split(' ');
+        $('#'+idb[1]).css('display','none');
+    });
+    $("#hd").css("z-index", 1000);
+});
+</script>
+<!-- } 팝업레이어 끝 --><!-- 상단 시작 { -->
+<div id="total_wrap">
+	<div id="wrap">
+
+		<div id="wrap_header">
+<style>
+.popup_top_banner_bg		{background:#f1f1f1; padding:0px 0 0 0;}
+.popup_top							{text-align:center; position:relative; padding:10px 0 20px 0;}
+ul.popup_top_banner			{margin:0; padding:0;}
+ul.popup_top_banner li	{position:relative; display:inline-block; width:198px; height:118px; margin:0 5px; background:#fff; padding:15px; border:1px solid #e1e1df; vertical-align:top;}
+ul.popup_top_banner li p	{line-height:150%;text-align:left; height:80px; overflow:hidden;}
+ul.popup_top_banner li a.t_banner_go	{position:absolute; bottom:15px; left:15px; display:block; width:65px; height:20px; line-height:22px; font-size:11px; background:#0d6fb8; color:#fff;}
+
+.popup_top_close			{width:1000px; margin:0 auto; text-align:center; padding-bottom:10px; line-height:100%;}
+.popup_top_close a.ptc_close			{display:inline-block; background:#585858; padding:2px 6px 4px 6px;}
+
+.popup_top_open				{width:1000px; margin:0 auto; height:0;position:relative;}
+.popup_top_open a.ptc_open		{position:absolute; color:#fff;top:7px; font-size:11px;}
+.open_top_popup			{display:none;}/*내용닫고 열기*/
+
+a#open_top_pop			{text-decoration:none;}
+a#open_top_pop b		{display:inline-block; background:#fff; padding:0 10px; border-radius:3em;color:#000;}
+a#open_top_pop:hover b	{background:#ddd; color:#000;}
+</style>
+
+			<div class="popup_top_banner_bg">
+			<!--여기부터 닫힘-->
+				<div class="open_top_popup">
+
+					<div class="popup_top">
+					<ul class="popup_top_banner">
+						<li><p>[안내] 앱인벤터 시험응시 시  유의사항 및 아이콘(Icon) 업로드 방법</p><a href="https://www.ctce.or.kr/customer/board.html?boardMode=view&bidx=129&bcode=4&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+						<li><p>[안내] 코딩창의개발능력 마스터(CDT MASTER) 자격</p><a href="https://www.ctce.or.kr/customer/board.html?boardMode=view&bidx=20&bcode=5&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+						<li><p>[안내] 자격발급, 반송 등기발송비 인상 안내</p><a href="https://ctce.or.kr/customer/board.html?boardMode=view&bidx=258&bcode=1&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+						<li><p>[자격시행] 제2612회 코딩창의개발능력(CDT) 정기검정 접수안내</p><a href="https://www.ctce.or.kr/customer/board.html?boardMode=view&bidx=259&bcode=1&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+						<li><p>[자격시행] 제2612(2604)회 앱창의개발능력(ADT) 정기검정 접수안내</p><a href="https://www.ctce.or.kr/customer/board.html?boardMode=view&bidx=260&bcode=1&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+						<li><p>[연간일정] 2027년도 창의융합인재교육원 자격검정</p><a href="https://www.ctce.or.kr/customer/board.html?boardMode=view&bidx=261&bcode=1&page=1&sPageRow=10&sCategory=&sopt=&sval=" class="t_banner_go">바로가기</a></li>
+					</ul>
+					</div>
+					<div class="popup_top_close"><label><input type="checkbox" id="chkchk">오늘하루 열지 않기</label> <a href="#" onclick="closeWin();return false;" class="ptc_close"><img src="/images/header/close.png"></a></div>				</div>
+				<!--여기까지 닫힘-->
+				<!-- <div class="popup_top_open"></div> -->
+			</div>
+
+<script language="javascript">
+//상단 창띄우기 시작
+if ( pop_getCookie( "popup03" ) != "done" ){ 
+	$(".open_top_popup").show();
+}else{
+	$(".open_top_popup").hide();
+}
+</script>
+<script language="JavaScript"> 
+<!-- 
+function closeWin() { 
+	if($("#chkchk").is(":checked")){
+		pop_setCookie( "popup03", "done" , 1);
+	}
+	$(".open_top_popup").slideUp("fast");
+	return false;
+}
+
+$(function(){
+	$("#open_top_pop").click(function(){
+		$(".open_top_popup").slideDown("fast");
+		return false;
+	});
+});
+// --> 
+</script>
+
+
+
+			<div class="header_home_btn" >
+				<div class="home_btn_word">
+					<a href="#" id="open_top_pop">팝업보기 ( <b>5</b> )</a> |
+					<!-- 로그인 이전 -->
+					<a href="/member/login.html?return_uri=%2Fexamguide%2Fboard.html%3Fbcode%3D1%26bidx%3D260%26boardMode%3Dview">로그인</a> |
+					<a href="/member/register.html">회원가입</a>
+					| <a href="/sitemap/">사이트맵</a>
+					| <a href="/">홈페이지 길라잡이</a>
+				</div>
+			</div>
+
+			<h1 class="header_logo"><a href="/"><img src="/images/header/top_logo_new.png" alt="창의융합인재교육원"></a></h1>
+			<div class="header_t" id="header_t_id">
+				<div class="header_gnb" >
+<style>
+/* global navigation bar */
+.gnb								{z-index:999; margin-left:30px;}
+/* gnb Common */
+.menu								{position:relative; border:0px solid red;}
+.menu:after					{content:"";display:block;clear:both; width:100%;}
+.menu .major ul						{float:left;list-style:none;margin:0;padding:0}
+.menu .major ul:after			{content:"";display:block;clear:both; width:100%;}
+.menu .major ul li						{position:relative; z-index:1; float:left}
+.menu .major ul li a					{position:relative; padding:0; color:#111; text-decoration:none !important}
+.menu .major ul li a span			{display:inline-block; margin:0 35px; padding:0px 0px 20px 0; font-size:17px !important; font-weight:600; letter-spacing:-1px;}
+.menu .major ul li:first-child a span	{}
+
+/* gnb Hover */
+.menu .major li.active{z-index:2}
+.menu .major li a:hover span,.menu .major li a:active span,.menu .major li a:focus span{color:#0d6fb8}
+.menu .major li.active a span{color:#0d6fb8;}
+/*대메뉴 포커스 효과 변경시 */
+.menu .major li.pactive a span{color:#0d6fb8;}
+.menu .major li.pactive ul.sub{display:none;}
+/*대메뉴 포커스 효과 변경시 */
+
+/* gnb 2depth */
+.menu .major ul.sub							{position:absolute; top:40px; display:none; border:0px solid #d7d7d7; border-top:2px solid #0d6fb8; background:#fff; margin:0; padding:0; text-align:center;width:100%;height:150px; padding:0 10px 10px 10px;}
+.menu .major li.drop ul.sub		{display:block;}
+.menu .major ul.sub li					{clear:both; margin:0; float:none; display:block; padding:3px 0;}
+.menu .major ul.sub li a				{color:#555; font-size:12px; line-height:150%;}
+.menu .major ul.sub li a:hover	{color:#0d6fb8;}
+
+li.gnb_sub_on									{float:none; height:0; padding:0; margin:0; top:-17px; position:absolute; }
+
+/* gnb 2depth  */
+li.m1 ul.sub{left:-10px; }
+li.m2 ul.sub{left:-10px; }
+li.m3 ul.sub{left:-10px; }
+li.m4 ul.sub{left:-10px; }
+li.m5 ul.sub{left:-10px; }
+li.m6 ul.sub{left:-10px; }
+</style>
+<script>
+	/* 메뉴 시작*/
+$(function(){
+
+	var menu = $('div.menu');
+	var major = $('div.major');
+	var li_list = major.find('>ul>li');
+
+	// 서브메뉴 보이기
+	function show_menu(){
+
+		li_list.addClass('drop');
+		$(".gnb_sub_on>span").hide();
+		major.find(">ul>li.pactive>ul>li.gnb_sub_on>span").show();
+		t = $(this);
+		li_list.removeClass('active');
+//		li_list.removeClass('pactive');
+		t.parent('li').addClass('active');
+		t.parent('li').find("ul>li.gnb_sub_on>span").show();
+	}
+
+	function show_tri() {
+
+		t = $(this);
+		t.find("li.gnb_sub_on>span").show();
+	}
+
+	function hide_tri() {
+
+		t = $(this);
+		t.find("li.gnb_sub_on>span").hide();
+		major.find(">ul>li.pactive>ul>li.gnb_sub_on>span").show();
+	}
+
+	// 서브메뉴 숨기기
+	function hide_menu(){
+		li_list.removeClass('drop');
+		li_list.removeClass('active');
+	}
+
+	li_list.find('>a').mouseover(show_menu).focus(show_menu);
+	menu.mouseleave(hide_menu);
+	li_list.find('ul.sub').mouseleave(hide_tri);
+	li_list.find('ul.sub').mouseover(show_tri);
+//	$('*:not(".menu *")').focus(hide_menu);
+
+	hide_menu();
+	/* 메뉴 끝*/
+});
+
+</script>
+					<!-- 1뎁스:시스템폰트, 2뎁스 : 시스템폰트 -->
+					<div class="gnb">
+						<div id="menu" class="menu">
+							<div class="major">
+							<ul>
+								<li class="m1 " >
+									<a href="/introduce/"><span>교육원소개</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/introduce/">인사말</a></li>
+										<li><a href="/introduce/intro.html">교육원소개</a></li>
+										<li><a href="/introduce/board.html?bcode=3">보도자료</a></li>
+										<li><a href="/introduce/map.html">찾아오시는길</a></li>
+									</ul>
+								</li>
+								<li class="m2 pactive" >
+									<a href="/examguide/"><span>자격안내</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/examguide/">자격종목소개</a></li>
+										<li><a href="/examguide/schedule.html">시험일정안내</a></li>
+										<li><a href="/examguide/attent.html">수험자 유의사항</a></li>
+										<li><a href="/examguide/delay.html">연기/환불 안내</a></li>
+										<li><a href="/examguide/organ.html">지역본부안내</a></li>
+									</ul>
+								</li>
+								<li class="m3 " >
+									<a href="/exam/"><span>시험접수</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/exam/">시험접수안내</a></li>
+										<li><a href="/exam/receive.html">시험접수</a></li>
+										<li><a href="/exam/receiptList.html">시험접수/입금현황</a></li>
+										<li><a href="/exam/ticketList.html">수험표 출력</a></li>
+										<li><a href="/exam/delayRequest.html">시험연기/환불신청</a></li>
+									</ul>
+								</li>
+								<li class="m4 " >
+									<a href="/pass/"><span>합격확인/자격신청</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/pass/">합격확인</a></li>
+										<li><a href="/pass/certiGuide.html">자격신청</a></li>
+										<li><a href="/pass/certiList.html">자격신청현황</a></li>
+										<li><a href="/pass/passCheck.html">합격확인서 발급</a></li>
+										<li><a href="/pass/certiCancel.html">자격환불신청</a></li>
+									</ul>
+								</li>
+								<li class="m5 " >
+									<a href="/customer/board.html?bcode=1"><span>고객지원</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/customer/board.html?bcode=1">공지사항</a></li>
+										<li><a href="/customer/board.html?bcode=2">홍보안내자료</a></li>
+										<li><a href="/customer/faq.html">자주하는 질문</a></li>
+										<!--li><a href="/customer/faq.html">교재안내</a></li-->
+										<li><a href="/customer/board.html?bcode=4">자료실</a></li>
+									</ul>
+								</li>
+								<li class="m6 " >
+									<a href="/mypage/passList.html"><span>마이페이지</span></a>
+									<ul class="sub"><!--sub1 -->
+										<li class="gnb_sub_on"><span><img src="/images/gnb_on.png"></span></li>
+										<li><a href="/mypage/passList.html">자격취득현황</a></li>
+										<li><a href="/mypage/confirmList.html">확인서발급</a></li>
+										<li><a href="/mypage/board.html?bcode=6">1:1문의</a></li>
+										<li><a href="/mypage/photo.html">사진관리</a></li>
+										<li><a href="/mypage/">회원정보수정</a></li>
+										<li><a href="/mypage/memberOut.html">회원탈퇴</a></li>
+									</ul>
+								</li>
+							</ul>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div><!-- wrap_header end -->
+
+<style>
+.sub_visual							{min-width:1000px; text-align:center; height:150px; margin-bottom:30px; background:url('/images/sub_visual_7.jpg') no-repeat center top;}
+.sub_visual img						{vertical-align:top;}
+</style>
+
+		<div class="sub_visual"></div>
+		<div id="wrap_sub">
+			<div class="sub_left">
+				<div class="left_lnb">
+<!-- 레프트메뉴 인클루드-->
+<style>
+.lnb_tit		{position:relative; background:#0c68ac; height:100px; margin-bottom:1px;}
+.lnb_tit h1		{color:#fff;position:absolute;left:15px;; bottom:15px; font-size:28px;}
+.new_navi		{}
+.new_navi li			{font-size:14px; border-bottom:1px solid #d7d7d7;}
+.new_navi li a			{text-decoration:none;color:#666666; text-decoration:none; display:block; text-indent:15px; padding:15px 0;}
+.new_navi li.selected a	{color:#ffffff;background:#3881b1;background-image:url('/images/leftmenu/lnb_bg.png');background-position:180px 15px;background-repeat:no-repeat;}
+/* 벡그라운드 컬러를 깔때*/
+.new_navi li a:hover	{color:#fff; background-color:#3881b1;}
+.dis_none		{display:none;}
+
+.new_navi dd				{font-size:14px; border-bottom:1px solid #d7d7d7;padding-left:20px;}
+.new_navi dd a				{text-decoration:none;color:#666666; text-decoration:none; display:block; text-indent:15px; padding:15px 0;}
+.new_navi dd.selected a		{color:#ffffff;background:#3881b1;background-image:url('/images/leftmenu/lnb_bg.png');background-position:180px 15px;background-repeat:no-repeat;}
+
+.new_navi dd a:hover	{color:#fff; background-color:#3881b1;}
+</style>
+					<div class="lnb_tit"><h1>자격안내</h1></div>
+				<ul class="new_navi">
+					<li class=""><a href="./" >자격종목소개</a></li>
+						<dl>
+						<dd class="ns_2 "><a href="./exam1.html" >> 코딩창의개발능력</a></dd>
+						<dd class="ns_2 ""><a href="./exam2.html" >> 앱창의개발능력</a></dd>
+						<dd class="ns_2 ""><a href="./exam3.html" >> 로봇창의개발능력</a></dd>
+						<dd class="ns_2 ""><a href="./exam4.html" >> 코딩지도사</a></dd>
+						<dd class="ns_2 ""><a href="./exam5.html" >> 로봇지도사</a></dd>
+						</dl>
+					<li class=""><a href="./schedule.html">시험일정안내</a></li>
+					<li class=""><a href="./attent.html">수험자 유의사항</a></li>
+					<li class=""><a href="./delay.html">연기/환불 안내</a></li>
+					<li class=""><a href="./organ.html">지역본부안내</a></li>
+				</ul>
+
+				</div>
+			</div>
+<script language="JavaScript">
+	<!--
+	function viewFile(url, w, h) {
+	
+		var popFile = window.open(url, 'popViewFile', 'top=100,left=100,width='+w+',height='+h+',scrollbars=yes,toolbar=no,menubar=no,status=no');
+		popFile.focus();
+	}
+	
+	function removeIt() {
+	
+		if(confirm("정말 삭제하시겠습니까?")) {
+	
+			var frm = document.frmDelete;
+	
+			frm.boardMode.value = "remove";
+	
+			document.frmDelete.submit();
+		}
+	}
+	
+	function writeReply(frmIdx, totalIdx) {
+	
+		var obj = document.getElementById("replyFrm_" + frmIdx);
+	
+		if(obj.style.display == "block") 
+			obj.style.display = "none";
+		else {
+	
+			for(i=0;i<totalIdx;i++) {
+	
+				document.getElementById("replyFrm_" + i).style.display = "none";
+			}
+	
+			obj.style.display = "block";
+	
+			frm = eval("document.frmComment_" + frmIdx);
+			frm.comment.focus();
+		}
+	}
+	
+	function chkReply(frmIdx) {
+	
+		var frm = eval("document.frmComment_" + frmIdx);
+	
+		if(trim(frm.comment.value) == "") {
+	
+			alert("내용을 입력하세요.");
+			frm.comment.focus();
+		}
+		else if(frm.comment.value.length <= 5) {
+	
+			alert("댓글은 5자 이상 작성해주세요.");
+			frm.comment.focus();
+		}
+		else {
+	
+			document.frmDelete.boardMode.value = "commReply";
+			document.frmDelete.cidx.value = frm.cidx.value;
+			document.frmDelete.comment.value = frm.comment.value;
+	
+			document.frmDelete.submit();
+		}
+	}
+	//-->
+</script>
+<form method="POST" name="frmDelete">
+	<input type="hidden" name="boardMode" value="">
+	<input type="hidden" name="bcode" value="1">
+	<input type="hidden" name="bidx" value="260">
+	<input type="hidden" name="sCategory" value="">
+	<input type="hidden" name="sopt" value="">
+	<input type="hidden" name="sval" value="">
+	<input type="hidden" name="page" value="">
+	<input type="hidden" name="sPageRow" value="">
+	<input type="hidden" name="cidx" value="">
+	<input type="hidden" name="comment" value="">
+</form>
+<div class="sub_content">
+	<div class="content_title">
+		<div class="title_subject">
+			공지사항		</div>
+		<div class="title_navi"><img src="/images/home.png"><span> &gt;
+				자격검정안내 &gt;
+				공지사항			</span></div>
+		<div class="clear"></div>
+	</div>
+	<div class="content_desc">
+		<div id="container_skip"></div>
+		<div id="bo_v_table">
+			공지사항		</div>
+		<!-- 게시글 보기 시작 -->
+		<div>
+			<ul class="write_info">
+								<li class="info_date">
+					2026.11.09 09:51				</li>
+				<li class="info_hit">
+					243				</li>
+			</ul>
+		</div>
+
+		<h3 class="view_subject">
+			[자격시행] 제2612(2604)회 앱창의개발능력(ADT) 정기검정 접수안내		</h3>
+		
+		<div class="view_image">
+			<h2 id="bo_v_atc_title">본문</h2>
+			<div id="bo_v_img">
+			</div>
+		</div>
+		<!-- 내용 출력 -->
+		<!-- 본문 내용 시작 { -->
+		<div id="bo_v_con">
+			<p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 자격명 : 앱창의개발능력 전문가, 1급, 2급, 3급</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 자격등록번호 : 제2016-005354호</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 응시료 : 전문가(50,000원), 1급(30,000원), 2급(25,000원), 3급(20,000원)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 환불정보 : 인터넷 원서접수 결제수수료 제외, 전체 또는 부분 등급 취소(환불) 가능</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>◦100% 환불 : 원서접수일(공식일정기준)포함 ~ 접수마감일 (18:00시)까지 환불 신청한 경우</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>◦50% 환불 : 접수마감일(18:01)부터 ~ 해당 시험일 포함 5일 전 (18:00시)까지 환불 신청한 경우</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 상세정보는 홈페이지 '마이페이지 &gt; 연기/환불 신청' 참조.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 자격증 발급비용 : 6,900원(결제이용수수료 포함)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 주관∙시행기관 : (사)창의융합인재교육원</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▪ 고객센터 : 1600-8437 (점심시간 제외 11:30 ~ 13:00)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>제2604(2612)회 앱창의개발능력 정기검정(2026년 12월 19일, 토요일) 시행 안내이오니 참고하여 주시기 바랍니다.</span></b></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>가. 시험종목 및 시험일</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 제2604(2612)회 앱창의개발능력(ADT) (2026.12.19. 토)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 소프트웨어 : 앱인벤터2</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>&nbsp;</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>나. 원서접수기간 및 안내</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 인터넷원서접수 : 2026년 11월 16일(월) 09:00시 부터 ~ 11월 23일(월) 18:00시 까지</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>2) 방문원서접수 : 해당 지역본부 문의</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>3) 지역본부 안내 : 홈페이지 '자격안내 &gt; 지역본부안내' 참조</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 시험시작 시간 (시험시작 시간 10분 전까지 입실, 지각시 응시 불가) 및 시험장 변경 불가(수험표 공고일 확인 가능)</span><br></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>· 1교시 - 09:00시, 2교시 - 10:00시, 3교시 - 11:00시, 4교시 - 12:00시, 5교시 - 13:00시, 6교시 - 14:00시</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>· 시험시간 및 시험장은 운영상황에 따라 변경될 수 있음.</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>다. 접수수정기간</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 2026년 11월 16일(월) 09:00시 부터 ~ 11월 23일(월) 18:00시 까지</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 홈페이지 '시험접수 &gt; 시험접수/입금현황'에서 가능</span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0); font-family: Arial;'>※ 입금완료 후 추가접수 : 해당 지역본부 문의</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>&nbsp;</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>라. 접수취소 및 환불신청기간</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 100% 환불 : 2026년 11월 16일(월) 09:00시 부터 ~ 11월 23일(월) 18:00시 까지</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>2) 50% 환불 : 2026년 11월 23일(월) 18:01 부터 ~ 2026년 12월 14일(월) 18:00시 까지</span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0); font-family: Arial;'>3) 시험일 포함 5일 : 취소(환불)신청불가</span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0); font-family: Arial;'>※ 전체취소가능, 부분취소가능</span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0); background-color: rgb(255, 255, 0);'><strong><span style='font-family: Arial;'>[20년 7월 정기·수시시험</span><strong><span style='font-family: Arial;'>부터 '코로나 19' 에 따른 환불은 위 규정과 동일하게 진행]</span></strong></strong></span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 홈페이지 '시험접수 &gt; 시험연기/환불신청' 또는 '고객지원 &gt; 자료실 &gt; 각종서식/문서 &gt; 연기 및 환불신청서'</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 연기 및 환불 결과는 별도로 통보되지 않습니다. 잔액을 확인해 주시기 바랍니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 환불신청서 접수결과 : 홈페이지 '시험연기/환불 신청내역 &gt; 상세보기'</span></p><table class='__se_tbl' border='0' cellspacing='0' cellpadding='0' style='border-width: 1px 1px 0px 0px; border-style: solid solid none none; border-color: rgb(204, 204, 204) rgb(204, 204, 204) currentcolor currentcolor; width: 741px; color: rgb(85, 85, 85);'><tbody><tr><td rowspan='2' colspan='1' class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 36px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;결제수단</span></strong></p></td><td rowspan='1' colspan='2' class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 400px; height: 18px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;환불방법</span></strong></p></td></tr><tr><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(201, 224, 240);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;개인</span></strong></p></td><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(255, 232, 232);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;단체</span></strong></p></td></tr><tr><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;신용카드</span></strong></p></td><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px;'><p align='center' style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>&nbsp;결제취소(승인/매입취소)</span></p></td><td rowspan='2' colspan='1' class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px;'><p align='center' style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>&nbsp;-</span></p></td></tr><tr><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;(실시간)계좌이체</span></strong></p></td><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px;'><p align='center' style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>&nbsp;접수시 사용한 계좌로 입금</span></p></td></tr><tr><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;(무통장)가상계좌</span></strong></p></td><td rowspan='2' colspan='2' class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 400px; height: 36px;'><p align='center' style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>신청한 환불계좌로 입금</span></p></td></tr><tr><td class='dext_table_border_t dext_table_border_l dext_table_border_r dext_table_border_b' style='padding: 0px; border-width: 0px; border-top-style: none; border-right-style: none; border-bottom-style: initial; border-left-style: initial; border-color: currentcolor currentcolor rgb(204, 204, 204) rgb(204, 204, 204); width: 200px; height: 20px; background-color: rgb(235, 235, 235);'><p align='center' style='margin: 0px; line-height: 2;'><strong><span style='font-family: Arial;'>&nbsp;방문접수</span></strong></p></td></tr></tbody></table><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>마. 수험표공고</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 2026년 12월 14일(월) 09:00시 부터 ~ 시험 전일(2026.12.18 금) 까지</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 홈페이지에 등록된 사진은 수험표에 적용되며, 사진은 2026년 12월 18일(금) 까지 변경가능</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 최근 6개월 이내 증명(반명함)사진으로 권장 (파일형태: jpg, gif / 사이즈:&nbsp; 300x400px / 최대용량: 500KB이하 / 해상도: 150~300dpi)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 등록된 사진과 수험자 본인이 다르거나 확인 할 수 없는 경우 실격의 사유가 됩니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>2) 조회/출력</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>홈페이지 '(개인 및 단체) 로그인 &gt; (개인 및 단체) 시험접수 &gt; 수험표 출력'</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>바. 합격자 발표</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 성적 공고 및 이의신청 기간 : 2026년 01월 08일(금) 09:00시 부터 ~ 01월 20일(목) 18:00시 까지(2주)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>2) 성적조회 확인방법 : 홈페이지 '(개인 및 단체) 로그인 &gt; 합격확인/자격신청 &gt; 합격확인'</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 불합격 : 성적 공고 기간 내 점수확인 가능</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>사. 자격증 신청 및 취득확인</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>1) 홈페이지 '합격확인/자격신청 &gt; 자격신청'</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 자격증(플라스틱카드), 합격증서(종이)은 인터넷을 통하여 신청하며, 택배 및 우편(*등기)으로 발송 드립니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 제작 기간은 입금일로 부터 약 2주 정도 소요됩니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 상세정보는 홈페이지 '합격확인/자격신청 &gt; 자격신청 &gt; 자격신청안내' 참조.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>2) 취득내역 조회</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 합격자발표 결과내용은 일부의 성적(에러)수정 및 변경(개인정보 변경 등)이 발생할 수 있으니, 반드시 최종 자격증을 배부 받을 시에 확인하시기 바랍니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 본인이 취득한 전체 조회는 홈페이지의 메인 메뉴 '마이페이지 &gt; 자격취득현황'을 클릭하시면 됩니다.</span></p><p style='margin: 0px; line-height: 2;'><b><span style='font-family: Arial;'>아. 기타사항 안내</span></b></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>* 장애인의 경우, 사전에 해당 지역본부에 연락 및 복지카드사본 제출 시 편의제공을 받으실 수 있습니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>* 복지카드사본 제출 시 주민등록번호 삭제 후 제출바랍니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>* 시험당일 수험표, 신분증 꼭 지참하여 시험시간 10분 전 입실하여 주시기 바랍니다.</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>(모든 신분증의 주민등록번호는 주민번호앞자리 또는 생년, 월, 일 표기 시 확인 가능합니다)</span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(0, 117, 200); font-family: Arial;'>&lt;신분증 범위&gt;</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 주민등록증</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 여권(유효기간 만료 전)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 운전면허증</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 장애인등록증(복지카드)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 타 국가기술자격증, 국가공인·민간자격증(사진부착, 생년월일 기재되어야 함. 사진 미부착시 수험표 사진과 본인 일치 시 가능)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 코딩창의개발능력(CDT), 앱창의개발능력(ADT)자격증</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 학생증(사진부착, 생년월일 기재되어야 함. 사진 미부착시 수험표 사진과 본인 일치 시 가능, 주민등록번호 미 기재 시 확인할 수 있는 주민등록 등. 초본 지참)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 건강보험증(주민등록번호 미 기재 시 본인임을 확인할 수 있는 주민등록 등. 초본 지참)</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>- 초등학생은 주민등록 등. 초본 및 가족관계증명서 대체가능</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>** 시험연기 시 해당 사유는 홈페이지 참조 **</span></p><p style='margin: 0px; line-height: 2;'><span style='font-family: Arial;'>※ 증빙서류 제출 시 주민등록번호 삭제 후 수험자정보(수험번호, 성명) 및 연락처를 기재하여 제출 바랍니다.&nbsp;</span></p><p style='margin: 0px; line-height: 2;'><br></p><p style='margin: 0px; line-height: 2;'><span style='background-color: rgb(255, 255, 0);'><b><span style='font-family: Arial;'>** 시험응시 시 유의사항 **</span></b></span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0);'><span style='font-family: Arial;'>*</span><b><span style='font-family: Arial;'> 본인 구글(Google) 아이디를 사용하여 응시</span></b></span></p><p style='margin: 0px; line-height: 2;'><span style='color: rgb(255, 0, 0);'><span style='font-family: Arial;'>*</span><b><span style='font-family: Arial;'> 시험응시 시 휴대폰 및 전자기기 사용 금지 [시험일 하루 전, 보안 2단계 인증 해제 후 응시(必)]</span></b></span></p>		</div>
+
+		<div class="view_btn">
+			<!--     <div style="float:left;">
+						<a href="./board.php?bo_table=64&amp;wr_id=422" title="채점문의(10회 2급시험)"><img src='/data/site/ctce_old/skin/board/bbs2/img/btn_next.gif' border='0' align='absmiddle'></a>&nbsp;    </div>
+						 -->
+			<!-- 링크 버튼 -->
+			<div style="float:right;">
+								<a href="./board.html?boardMode=list&bcode=1&page=&sPageRow=&sCategory=&sopt=&sval=">목록</a>
+							</div>
+		</div>
+
+					<div class="view_btn_ne_pr">
+									<div><span>다음글</span><a href="./board.html?boardMode=view&bidx=261" title="2027년도 창의융합인재교육원 자격검정 연간일정">
+							2027년도 창의융합인재교육원 자격검정 연간일정						</a></div>
+										<div><span>이전글</span><a href="./board.html?boardMode=view&bidx=259" title="제2612회 코딩창의개발능력(CDT) 정기검정 접수안내">
+							제2612회 코딩창의개발능력(CDT) 정기검정 접수안내						</a></div>
+								</div>
+			
+			</div><!-- content_desc end -->
+</div><!-- sub_content end -->
+<div class="clear"></div>
+</div><!-- wrap_sub end -->
+
+<script language="JavaScript">
+	// HTML 로 넘어온 <img ... > 태그의 폭이 테이블폭보다 크다면 테이블폭을 적용한다. 
+	function resize_image() {
+		var target = document.getElementsByName('target_resize_image[]');
+		var image_width = 700;
+		var image_height = 0;
+
+		for (i = 0; i < target.length; i++) {
+			// 원래 사이즈를 저장해 놓는다 
+			target[i].tmp_width = target[i].width;
+			target[i].tmp_height = target[i].height;
+			// 이미지 폭이 테이블 폭보다 크다면 테이블폭에 맞춘다 
+			if (target[i].width > image_width) {
+				target[i].style.width = image_width + "px";
+				/*
+							image_height = parseFloat(target[i].width / target[i].height) 
+							target[i].width = image_width; 
+							target[i].height = parseInt(image_width / image_height); 
+				*/
+			}
+		}
+	}
+
+	window.onload = resize_image; 
+</script>	</div>
+	<div id="wrap_footer">
+			
+<script src="/inc/js/easing.js" type="text/javascript"></script>
+<script src="/inc/js/jquery.ui.totop.min.js" type="text/javascript"></script>
+<script>
+$(function(){
+	$().UItoTop({ easingType: 'easeOutQuart' });
+});
+</script>
+<!--
+		<div class="sitemap_bg">
+			<div class="sitemap">
+			<dl>
+				<dt><a href="/introduce/">교육원소개</a></dt>
+				<dd><a href="/introduce/">인사말</a></dd>
+				<dd><a href="/introduce/intro.html.html">교육원소개</a></dd>
+				<dd><a href="/introduce/history.html">연혁</a></dd>
+				<dd><a href="/introduce/organ.html">조직안내</a></dd>
+				<dd><a href="/introduce/map.html">찾아오시는길</a></dd>
+			</dl>
+			<dl>
+				<dt><a href="/examguide/">자격검정안내</a></dt>
+				<dd><a href="/examguide/">자격종목소개</a></dd>
+				<dd><a href="/examguide/board.html?bcode=1">공지사항</a></dd>
+				<dd><a href="/examguide/board.html?bcode=2">홍보물</a></dd>
+				<dd><a href="/examguide/board.html?bcode=3">보도자료</a></dd>
+				<dd><a href="/examguide/schedule.html">연간일정</a></dd>
+			</dl>
+			<dl>
+				<dt><a href="/sp.php?p=31">개인접수</a></dt>
+				<dd><a href="/sp.php?p=31">접수안내</a></dd>
+				<dd><a href="/sp.php?p=32">접수하기</a></dd>
+				<dd><a href="/sp.php?p=33">접수내역/수정</a></dd>
+				<dd><a href="/sp.php?p=34">수험표 출력</a></dd>
+				<dd><a href="/sp.php?p=35">합격확인</a></dd>
+				<dd><a href="/sp.php?p=36">자격증 신청</a></dd>
+			</dl>
+			<dl>
+				<dt><a href="/sp.php?p=41">단체접수</a></dt>
+				<dd><a href="/sp.php?p=41">접수안내</a></dd>
+				<dd><a href="/sp.php?p=42">접수하기</a></dd>
+				<dd><a href="/sp.php?p=43">접수내역/수정</a></dd>
+				<dd><a href="/sp.php?p=44">수험표 출력</a></dd>
+				<dd><a href="/sp.php?p=45">합격 확인</a></dd>
+				<dd><a href="/sp.php?p=46">자격증 신청</a></dd>
+			</dl>
+			<dl>
+				<dt><a href="/sp.php?p=51">마이페이지</a></dt>
+				<dd><a href="/sp.php?p=51">취득내역</a></dd>
+				<dd><a href="/sp.php?p=52">자격증 신청내역</a></dd>
+				<dd><a href="/mypage/member.html">정보관리</a></dd>
+				<dd><a href="/sp.php?p=54">연기/환불신청</a></dd>
+			</dl>
+			<dl>
+				<dt><a href="/bbs/board.php?bo_table=61">고객센터</a></dt>
+				<dd><a href="/customer/faq.html">FAQ</a></dd>
+				<dd><a href="/customer/board.html?bcode=4">기출문제</a></dd>
+				<dd><a href="/customer/board.html?bcode=5">자료실</a></dd>
+				<dd><a href="/customer/board.html?bcode=6">민원신청</a></dd>
+				<dd><a href="/sp.php?p=65">홈페이지 길라잡이</a></dd>
+			</dl>
+			</div>
+		</div>
+//-->
+
+<style>
+.footer_logo { height: 25px; width:1000px; position : absolute; overflow: hidden; left: 50%; margin-left:-500px;}
+.footer_logo img { position:absolute; }
+</style>
+
+		<div style="position:relative;width:100%;height:35px; padding:10px 0 0 0;" onMouseOver="isLoc=1" onMouseOut="isLoc=0">
+			<div class="footer_logo">
+				<img src="/images/common/bot_log1.jpg?2018012201">
+				<img src="/images/common/bot_log2.jpg?2018012201">
+				<img src="/images/common/bot_log3.jpg?2018012201">
+				<img src="/images/common/bot_log4.jpg">
+				<img src="/images/common/bot_log5.jpg">
+				<img src="/images/common/bot_log6.jpg">
+			</div>
+		</div>
+<script type="text/javascript">
+var isLoc = 0;
+//client rolling banner
+window.onload = function() {
+
+	var bannerLeft=0;
+	var first=1;
+	var last;
+	var imgCnt=0;
+	var $img = $(".footer_logo img");
+	var $first;
+	var $last;
+
+	$img.each(function(){   // 5px 간격으로 배너 처음 위치 시킴
+
+		$(this).css("left",bannerLeft);
+		bannerLeft += $(this).width()+5;
+		$(this).attr("id", "banner"+(++imgCnt));  // img에 id 속성 추가
+	});
+
+	if( imgCnt > 5) { 
+
+		last = imgCnt;
+
+		setInterval(function() {
+
+			if(!isLoc) {
+
+				$img.each(function(){
+					$(this).css("left", $(this).position().left-1); // 1px씩 왼쪽으로 이동
+				});
+
+				$first = $("#banner"+first);
+				$last = $("#banner"+last);
+				if($first.position().left < -200) {    // 제일 앞에 배너 제일 뒤로 옮김
+
+					$first.css("left", $last.position().left + $last.width()+5 );
+					first++;
+					last++;
+					if(last > imgCnt) { last=1; }   
+					if(first > imgCnt) { first=1; }
+				}
+			}
+		}, 50);   //여기 값을 조정하면 속도를 조정할 수 있다.(위에 1px 이동하는 부분도 조정하면 
+	}
+};
+</script>
+		<div class="footer_site_bg">
+			<div class="footer_site_link">
+			<ul>
+				<li><a href="#null" onclick="window.open('/member/privacy.html','privacy','width=1000,height=700,scrollbars=yes')"><b>개인정보처리방침</b></a></li>
+				<li><a href="#null" onclick="window.open('/member/terms.html','terms','width=1000,height=700,scrollbars=yes')">이용약관</a></li>
+				<li><a href="/introduce/map.html">찾아오시는길</a></li>
+			</ul>
+			<!--div class="family_site">
+				<a href="#"><img src="/images/fam1.png"></a>
+				<a href="#"><img src="/images/fam2.png"></a>
+				<a href="http://createsoft.org/" target="_blank"><img src="/images/fam3.png" alt="생각이 자라는 소프트웨어"></a>
+			</div-->
+			</div>
+		</div>
+
+		<div class="footer_t">
+			<div class="footer_txt">
+				<p style="line-height:150%;">대표 : 최용섭(창의융합인재교육원)
+					<br />주소 : [본사] 경기도 시흥시 서울대학로278번길 25-18, 307호 (43호)(배곧동, 다인로얄팰리스 배곧3차)
+					<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[서울지점] 서울특별시 용산구 한남대로11길 12, 6층(한남동, 고뫄스빌딩)
+					<br />사업자등록번호 : 664-82-00076 (창의융합인재교육원)
+					<br /><b>문의전화: (국번없이) 1600-8437 | E-mail : ctce00@ctce.or.kr</b><br>
+					Copyright &copy; 2016 CTCE.OR.KR All Rights Reserved. Creative Talent Converged Education.
+				</p>
+				<div style="position:absolute;left:50%;margin:-45px 0 0 265px;"><img src="/images/foot_logo.png"></div>
+			</div>
+		</div>
+	</div><!-- wrap_footer end -->
+</div><!-- wrap end -->
+
+	
+<script>
+$(function() {
+	// 폰트 리사이즈 쿠키있으면 실행
+	font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+	var $sv_use = $(".sv_use");
+	var count = $sv_use.length;
+
+	$sv_use.each(function() {
+		$(this).css("z-index", count);
+		$(this).css("position", "relative");
+		count = count - 1;
+	});
+});
+</script>
+<![endif]-->
+
+</body>
+</html>
