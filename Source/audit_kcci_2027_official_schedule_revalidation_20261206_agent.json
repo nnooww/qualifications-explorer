@@ -1,0 +1,32 @@
+{
+  "checked_at_kst": "2026-12-06T17:42:37+09:00",
+  "scope": "2027-12-01 대한상공회의소 공식 자격검정 일정표의 정확한 종목·급수·단계·회차·접수·시험·발표일을 현재 catalog.sqlite3와 재대조",
+  "official_notice_url": "https://license.korcham.net/customer/noticeview.do?num=268906&pg=1&word=&search=",
+  "official_image_url": "https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg",
+  "official_image_raw_path": "raw/kcci_2027_examschedule01.jpg",
+  "official_image_sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469",
+  "exact_event_count_checked": 15,
+  "qualification_ids_checked": [
+    "NP:유통관리사",
+    "NP:맞춤형화장품조제관리사",
+    "LAW2026:17",
+    "LAW2026:18",
+    "LAW2026:19",
+    "LAW2026:50",
+    "LAW2026:51"
+  ],
+  "grade_scope": {
+    "NP:유통관리사": "제1회·제3회는 2·3급만, 제2회는 1·2·3급. 기존 exam_title과 raw_payload_json에 정확히 반영됨.",
+    "LAW2026:17-19": "한글속기 1·2·3급 모두 제1회 및 제2회 실기 일정에 포함됨.",
+    "LAW2026:50": "전자상거래관리사 2급만. 1급은 2027년 미시행.",
+    "LAW2026:51": "전자상거래운용사 단일등급.",
+    "NP:맞춤형화장품조제관리사": "단일등급 2회 필기."
+  },
+  "result": "15개 기존 DB event의 대상·회차·접수·시험·발표일이 공식 2027 일정표와 모두 일치함. 누락이나 변경 없음.",
+  "non_import_decisions": [
+    "컴퓨터활용능력·워드프로세서·비서·전산회계운용사 등 상시시험의 2027-01-08 최초 시험일은 종목·급수별 좌석 확정일이 아니고 지역별 시행 차이도 있으므로 개별 exam_event로 추가하지 않음.",
+    "전자상거래관리사 1급은 공식 일정표에 2027년 미시행으로 명시돼 있으며 기존 DB의 미래 event 0건과 일치함."
+  ],
+  "new_events": 0,
+  "shared_database_written": false
+}

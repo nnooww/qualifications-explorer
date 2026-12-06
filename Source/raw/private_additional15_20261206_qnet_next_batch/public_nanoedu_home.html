@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title"   content="(주)나노암산"/>
+<link rel="canonical" href="http://nanoedu.kr/">
+<meta property="og:type"   content="website"/>
+<meta property="og:site_name"  content="나노암산"/>
+<meta property="og:url"    content="nanoedu.kr"/>
+<meta property="og:description"  content="나노 주산과암산 홈페이지 입니다."/>
+<meta name="description" content="나노 주산과암산 홈페이지 입니다."/>
+<title>(주)나노암산</title>
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/css/default.css">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/skin/latest/busi006_slider/style.css?ver=171222">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/skin/latest/busi006_list/style.css?ver=171222">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/skin/latest/busi006_notice/style.css?ver=171222">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/plugins/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/plugins/owl-carousel/owl-carousel/owl.carousel.css">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/plugins/slick/slick.min.css">
+<link rel="stylesheet" href="http://www.nanoedu.kr/js/font-awesome/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:400,700&amp;subset=korean" rel="stylesheet">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/css/common.css">
+<link rel="stylesheet" href="http://www.nanoedu.kr/theme/eb_busi_006/css/style.css">
+<!--[if lte IE 8]>
+<script src="http://www.nanoedu.kr/js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "http://www.nanoedu.kr";
+var g5_bbs_url   = "http://www.nanoedu.kr/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = ".nanoedu.kr";
+</script>
+<script src="http://www.nanoedu.kr/js/jquery-1.8.3.min.js"></script>
+<script src="http://www.nanoedu.kr/js/jquery.menu.js?ver=171222"></script>
+
+<script src="http://www.nanoedu.kr/js/common.js?ver=171222"></script>
+<script src="http://www.nanoedu.kr/js/wrest.js?ver=171222"></script>
+<script src="http://www.nanoedu.kr/js/placeholders.min.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/bootstrap/js/bootstrap.min.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/jquery.bootstrap-hover-dropdown.min.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/sidebar/jquery.sidebar.min.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/owl-carousel/owl-carousel/owl.carousel.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/slick/slick.min.js"></script>
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/js/app.js"></script>
+
+</head>
+<body>
+
+<div class="wrapper">
+    
+<!-- 팝업레이어 시작 { -->
+<div id="hd_pop">
+    <h2>팝업레이어 알림</h2>
+
+<span class="sound_only">팝업레이어 알림이 없습니다.</span></div>
+
+<script>
+$(function() {
+    $(".hd_pops_reject").click(function() {
+        var id = $(this).attr('class').split(' ');
+        var ck_name = id[1];
+        var exp_time = parseInt(id[2]);
+        $("#"+id[1]).css("display", "none");
+        set_cookie(ck_name, 1, exp_time, g5_cookie_domain);
+    });
+    $('.hd_pops_close').click(function() {
+        var idb = $(this).attr('class').split(' ');
+        $('#'+idb[1]).css('display','none');
+    });
+    $("#hd").css("z-index", 1000);
+});
+</script>
+<!-- } 팝업레이어 끝 -->    <div class="header-fixed basic-layout">
+        	    <div class="header-topbar">
+	        <div class="container">
+	            <div class="row">
+	                <div class="col-md-12">
+	                    <ul class="list-inline">
+											        <li><a href="http://www.nanoedu.kr/bbs/register.php">회원가입</a></li>
+					        <li><a href="http://www.nanoedu.kr/bbs/login.php">로그인</a></li>
+                        	                    </ul>
+	                </div>
+	            </div>
+	        </div>
+	    </div>
+	    	    
+	    	    <div class="header-title">
+	        <div class="container">
+		        	            <div class="header-h2-logo text-center">
+					<a href="http://www.nanoedu.kr" class="h2-img">
+						<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/site_logo.png" alt="(주)나노암산">
+			        </a>
+	            </div>
+	        </div>
+	    </div>
+	    	    
+	    	    <div class="header-nav nav-background-light header-sticky">
+	        <div class="navbar mega-menu" role="navigation">
+	            <div class="container">
+	                <div class="menu-container">
+	                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-responsive-collapse">
+	                        <span class="sr-only">Toggle navigation</span>
+	                        <span class="fa fa-align-justify"></span>
+	                    </button>
+	                    <div class="nav-in-right">
+	                        <ul class="menu-icons-list">
+	                            <li class="menu-icons">
+	                                <i class="menu-icons-style search search-close search-btn fa fa-search"></i>
+	                            </li>
+	                        </ul>
+	                    </div>
+	                </div>
+	                <div class="menu-container">
+	                    <div class="search-open">							
+							<form name="fsearchbox" method="get" action="http://www.nanoedu.kr/bbs/search.php" onsubmit="return fsearchbox_submit(this);">
+                                <input type="hidden" name="sfl" value="wr_subject||wr_content">
+                                <input type="hidden" name="sop" value="and">
+                                <label for="sch_stx" class="sound_only"><strong>검색어 입력 필수</strong></label>
+                                <input type="text" name="stx" id="head_sch_stx" class="sch_stx form-control" maxlength="20" placeholder="전체검색... [검색어를 입력하세요]">
+                            </form>
+                            <script>
+                            function fsearchbox_submit(f)
+                            {
+                                if (f.stx.value.length < 2) {
+                                    alert("검색어는 두글자 이상 입력하십시오.");
+                                    f.stx.select();
+                                    f.stx.focus();
+                                    return false;
+                                }
+    
+                                // 검색에 많은 부하가 걸리는 경우 이 주석을 제거하세요.
+                                var cnt = 0;
+                                for (var i=0; i<f.stx.value.length; i++) {
+                                    if (f.stx.value.charAt(i) == ' ')
+                                        cnt++;
+                                }
+    
+                                if (cnt > 1) {
+                                    alert("빠른 검색을 위하여 검색어에 공백은 한개만 입력할 수 있습니다.");
+                                    f.stx.select();
+                                    f.stx.focus();
+                                    return false;
+                                }
+    
+                                return true;
+                            }
+                            </script>
+	                    </div>
+	                </div>
+	                <div class="collapse navbar-collapse navbar-responsive-collapse">
+	                    <div class="menu-container">
+	                        <ul class="nav navbar-nav">
+                                                                                            <li class=" dropdown">
+                                    <a href="#" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        나노암산소개                                    </a>
+                                                                        <a href="#" class="cate-dropdown-open dorpdown-toggle hidden-lg hidden-md" data-toggle="dropdown"></a>
+                                                                                                                                                                                                                        <ul class="dropdown-menu">
+                                                                            <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/content.php?co_id=company" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                나노암산소개                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/content.php?co_id=greeting" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                대표자인사말                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/content.php?co_id=history" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                연혁                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/content.php?co_id=map" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                찾아오시는길                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                        </ul>
+                                                                                                                                            </li>
+                                                                <li class=" dropdown">
+                                    <a href="#" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        정보마당                                    </a>
+                                                                        <a href="#" class="cate-dropdown-open dorpdown-toggle hidden-lg hidden-md" data-toggle="dropdown"></a>
+                                                                                                                                                                                                                        <ul class="dropdown-menu">
+                                                                            <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=promote" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                교구 및 홍보물                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=area" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                전국지역본부                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                        </ul>
+                                                                                                                                            </li>
+                                                                <li class=" dropdown">
+                                    <a href="#" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        검정평가&경기대회                                    </a>
+                                                                        <a href="#" class="cate-dropdown-open dorpdown-toggle hidden-lg hidden-md" data-toggle="dropdown"></a>
+                                                                                                                                                                                                                        <ul class="dropdown-menu">
+                                                                            <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                급수시험정보                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                        </ul>
+                                                                                                                                            </li>
+                                                                <li class=" dropdown">
+                                    <a href="#" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        참여마당                                    </a>
+                                                                        <a href="#" class="cate-dropdown-open dorpdown-toggle hidden-lg hidden-md" data-toggle="dropdown"></a>
+                                                                                                                                                                                                                        <ul class="dropdown-menu">
+                                                                            <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=notice" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                공지사항                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=free" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                자유게시판                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=qa" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                질문답변                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=gallery" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                갤러리                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                        </ul>
+                                                                                                                                            </li>
+                                                                <li class=" dropdown">
+                                    <a href="#" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        선생님공간                                    </a>
+                                                                        <a href="#" class="cate-dropdown-open dorpdown-toggle hidden-lg hidden-md" data-toggle="dropdown"></a>
+                                                                                                                                                                                                                        <ul class="dropdown-menu">
+                                                                            <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=t_free" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                선생님자유게시판                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=t_gallery" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                선생님 갤러리                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                                                                                                    <li class="dropdown-submenu ">
+                                            <a href="http://www.nanoedu.kr/bbs/board.php?bo_table=t_psd" target="_self">
+                                                <span class="submenu-marker"></span>
+                                                자료실                                                                                                                                            </a>
+                                                                                                                                </li>
+                                                                        </ul>
+                                                                                                                                            </li>
+                                                                <li class=" ">
+                                    <a href="http://nanoedu.kr/shop" target="_self" class="dropdown-toggle disabled" data-hover="dropdown">
+                                        쇼핑몰                                    </a>
+                                                                                                                                            </li>
+                                                                                        </ul>
+	                    </div>
+	                </div>	            </div>
+	        </div>
+	        	    </div>
+	    
+	    <div class="header-sticky-space"></div>
+	    
+	    	            <div class="ebslider-006-wrap">
+            <div class="ebslider-006-in">
+        	    <div class="container">
+        			<div class="ebslider-006">
+        				<div class="ebslider-006-item">
+        					<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/main_slider/slider_sample_1.jpg" alt="image" class="img-responsive">
+        					<div class="ebslider-006-cont">
+        						<div class="ebslider-006-cont-in">
+        							<h3>Number sense test?</h3>
+        							<h2>숫자감각 기억력</h2>
+        							<p>숫자에 강해야 부자된다 !</p>
+        						</div>
+        					</div>
+        				</div>
+        				<div class="ebslider-006-item">
+        					<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/main_slider/slider_sample_2.jpg" alt="image" class="img-responsive">
+        					<div class="ebslider-006-cont">
+        						<div class="ebslider-006-cont-in">
+        							<h3>ABACUS</h3>
+        							<h2>주판</h2>
+        							<p>“옛날 ‘주판’, 암산능력 향상시킨다”</p>
+        						</div>
+        					</div>
+        				</div>
+        				<div class="ebslider-006-item">
+        					<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/main_slider/slider_sample_3.jpg" alt="image" class="img-responsive">
+        					<div class="ebslider-006-cont">
+        						<div class="ebslider-006-cont-in">
+        							<h3>CONCENTRATING</h3>
+        							<h2>동시집중의 지도</h2>
+        							<p>무제한 속도 교육의 학습능력 확대</p>
+        						</div>
+        					</div>
+        				</div>
+        			</div>
+        		</div>
+        	</div>
+        </div>
+        <script>
+        $(window).load(function(){
+            $('.ebslider-006-in').show();
+        	$('.ebslider-006').slick({
+        		slidesToShow: 1,
+        		arrows: true,
+        		dots: true,
+        		autoplay: true,
+        		autoplaySpeed: 5000,
+        		responsive: [
+        			{
+        				breakpoint: 768,
+        				settings: {
+        					arrows: false,
+        					fade: true,
+        					cssEase: 'linear',
+        					centerPadding: '0px',
+        					slidesToShow: 1
+        				}
+        			}
+        		]
+        	});
+        });
+        </script>
+	    	    
+	            <div class="basic-body main-basic-body">
+		    		    <div class="main-layout">
+    		    <div class="basic-body-main">
+		    
+<div id="fakeloader"></div>
+
+<div class="container">
+        <div class="section-introduce">
+        <div class="row margin-bottom-30 row-m-5">
+        	<div class="col-xs-6 col-md-3 col-p-5">
+        		<div class="h2-introduce">
+        			<h2>01</h2>
+        			<h3>TEACHER<span>선생님공간</span></h3>
+        			<img class="img-responsive" src="http://www.nanoedu.kr/theme/eb_busi_006/img/introduce/introduce_1.jpg" alt="image" >
+        			<p>선생님들을 위한 공간입니다. 다양한 소식과 자료등을 열람하실 수 있습니다.</p>
+        			<div class="btn-h2-introduce"><a href="http://www.nanoedu.kr/bbs/board.php?bo_table=t_free">자세히 보기 <i class="fa fa-plus"></i></a></div>
+        		</div>
+        	</div>
+        	<div class="col-xs-6 col-md-3 col-p-5">
+        		<div class="h2-introduce">
+        			<h2>02</h2>
+        			<h3>BRANCH OFFICE<span>전국지역본부</span></h3>
+        			<img class="img-responsive" src="http://www.nanoedu.kr/theme/eb_busi_006/img/introduce/introduce_2.jpg" alt="image" >
+        			<p>나노암산 전국 지역본부를 찾아보실수 있습니다. 내가 사는 곳의 나노암산을 찾아보세요</p>
+        			<div class="btn-h2-introduce"><a href="http://www.nanoedu.kr/bbs/board.php?bo_table=area">자세히 보기 <i class="fa fa-plus"></i></a></div>
+        		</div>
+        	</div>
+        	<div class="margin-bottom-10 visible-xs visible-sm"></div>
+        	<div class="col-xs-6 col-md-3 col-p-5">
+        		<div class="h2-introduce">
+        			<h2>03</h2>
+        			<h3>INTRODUCTION<span>나노암산을 소개합니다.</span></h3>
+        			<img class="img-responsive" src="http://www.nanoedu.kr/theme/eb_busi_006/img/introduce/introduce_3.jpg" alt="image" >
+        			<p>방송에 60차례 이상 소개된 주산암산 프로그램 나노주산 암산을 소개합니다.</p>
+        			<div class="btn-h2-introduce"><a href="http://www.nanoedu.kr/bbs/content.php?co_id=company">자세히 보기 <i class="fa fa-plus"></i></a></div>
+        		</div>
+        	</div>
+        	<div class="col-xs-6 col-md-3 col-p-5">
+        		<div class="h2-introduce">
+        			<h2>04</h2>
+        			<h3>ACCEPTANCE<span>검정평가,경기대회</span></h3>
+        			<img class="img-responsive" src="http://www.nanoedu.kr/theme/eb_busi_006/img/introduce/introduce_4.jpg" alt="image" >
+        			<p>검정평가.경기대회 일정을 알려드립니다. 아울러 같이 시험 신청을 같이 하실 수 있습니다.</p>
+        			<div class="btn-h2-introduce"><a href="http://www.nanoedu.kr/bbs/board.php?bo_table=testinfo">자세히 보기 <i class="fa fa-plus"></i></a></div>
+        		</div>
+        	</div>
+        </div>
+    </div>
+    
+        <div class="bar-banner-slider margin-bottom-30 hidden-xs hidden-sm">
+        <div class="owl-navi">
+            <a class="owl-btn prev-bar-banner"><i class="fa fa-angle-left"></i></a>
+            <a class="owl-btn next-bar-banner"><i class="fa fa-angle-right"></i></a>
+        </div>
+    	<div class="owl-bar-banner">
+    		<article class="item">
+    			<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/bar_banner/bar_banner.jpg">
+    			<div class="banner-slider-text clearfix">
+    				<div class="text-left">
+    					<h5>SHOPPING MALL</h5>
+    					<p>창의적이고 두뇌 향상에 도움이 되는 교재를 만들고 있습니다.</p>
+    				</div>
+    				<div class="text-right">
+    					<p>나노암산 교재및 교구 경기대화 관련 연습문제집등을 쇼핑몰을 통하여 직접 구매하실 수 있습니다.</p>
+    					<a href="../shop/" class="btn-e btn-e-dark"><i class="fa fa-angle-right-circle"></i> 쇼핑몰 바로가기</a>
+    				</div>
+    			</div>
+    		</article>
+			<!--
+    		<article class="item">
+    			<img src="http://www.nanoedu.kr/theme/eb_busi_006/img/bar_banner/bar_banner.jpg">
+    			<div class="banner-slider-text">
+    				<div class="text-left">
+    					<h5>CREATIVE IDEA</h5>
+    					<p>배너2.</p>
+    				</div>
+    				<div class="text-right">
+    					<p>배너2</p>
+    					<a href="#" class="btn-e btn-e-dark"><i class="fa fa-angle-right-circle"></i> 자세히 보기</a>
+    				</div>
+    			</div>
+    		</article>
+			-->
+    	</div>
+    	<script>
+        	$(document).ready(function() {
+                var owl = $(".owl-bar-banner");
+                owl.owlCarousel({
+                    autoPlay : 8000,
+                    singleItem : true,
+                    slideSpeed: 300,
+                    pagination: false
+                });
+                $(".next-bar-banner").click(function(){
+                    owl.trigger('owl.next');
+                })
+                $(".prev-bar-banner").click(function(){
+                    owl.trigger('owl.prev');
+                })
+            });
+    	</script>
+    </div>
+    
+        <div class="row margin-bottom-30">
+    	<div class="col-md-6">
+    		
+<div id="carousel-webzine" class="carousel slide webzine-slide">
+	<div class="row">
+		<div class="col-md-3">
+			<div class="webzine-headline">
+				<h3><a href="http://www.nanoedu.kr/bbs/board.php?bo_table=notice">공지사항</a></h3>
+
+                <a class="left hte-carousel-control" href="#carousel-webzine" data-slide="prev">
+                    <span class="fa fa-angle-left fa-2x"></span>
+                </a>
+                <a class="right hte-carousel-control" href="#carousel-webzine" data-slide="next">
+                    <span class="fa fa-angle-right fa-2x"></span>
+                </a>
+                <i class="fa fa-tv"></i>
+            </div>
+        </div>
+
+        <div class="col-md-9">
+            <div class="carousel-inner">
+                
+								<div class="item active">
+					<p class="text-center"><i class="fa fa-minus color-grey"></i> 최신글이 없습니다.</p>
+				</div>
+							</div>
+		</div>
+	</div>
+</div>
+
+<script>
+$(function () {
+    $('.webzine-slide').carousel({ interval:10000 });
+});
+</script>    	</div>
+    	
+    	<div class="margin-bottom-30 visible-xs visible-sm"></div>
+            
+    	<div class="col-md-6">
+            
+<div id="carousel-webzine" class="carousel slide webzine-slide">
+	<div class="row">
+		<div class="col-md-3">
+			<div class="list-headline">
+				<h3><a href="http://www.nanoedu.kr/bbs/board.php?bo_table=free">자유게시판</a></h3>
+				<i class="fa fa-newspaper-o"></i>
+			</div>
+		</div>
+
+		<div class="col-md-9">
+    		<div class="latest-basic-e1">
+    			<ul class="list-unstyled">
+    			    			
+    			    				<li>
+    					<div class="col-xs-12">
+    						<i class="fa fa-minus color-grey"></i> <a href="#">게시글이 없습니다.</a>
+    					</div>
+    				</li>
+    			    			</ul>
+    		</div>
+		</div>
+	</div>
+</div>    	</div>
+    </div>
+    
+        <div class="row">
+    	<div class="col-md-4">
+    		<div class="main-solution-list">
+    			<i class="fa fa-bar-chart"></i>
+    			<h4>Free Board</h4>
+    			<a href="http://www.nanoedu.kr/bbs/board.php?bo_table=free"><p>자유롭게 세상사는 글을 올려주세요. 자유게시판은 회원님들은 위한 공간입니다.</p></a>
+    		</div>
+    		<div class="margin-bottom-10 visible-xs visible-sm"></div>
+    	</div>
+    	<div class="col-md-4">
+    		<div class="main-solution-list">
+    			<i class="fa fa-download"></i>
+    			<h4>Q&A</h4>
+    			<a href="http://www.nanoedu.kr/bbs/board.php?bo_table=qa"><p>나노암산 궁금한 부분을 여쭤보세요 신속하게 답변드리겠습니다.</p></a>
+    		</div>
+    		<div class="margin-bottom-10 visible-xs visible-sm"></div>
+    	</div>
+    	<div class="col-md-4">
+    		<div class="main-solution-list">
+    			<i class="fa fa-sitemap"></i>
+    			<h4>Gallery</h4>
+    			<a href="http://www.nanoedu.kr/bbs/board.php?bo_table=gallery"><p>관심있는 사진을 올리는 공간입니다. 많은 참여 부탁드립니다.</p></a>
+    		</div>
+    	</div>
+    </div>
+</div>
+
+<script src="http://www.nanoedu.kr/theme/eb_busi_006/plugins/fakeLoader/fakeLoader.min.js"></script>
+<script>
+$('#fakeloader').fakeLoader({
+	timeToHide:3000,
+	zIndex:"11",
+	spinner:"spinner6",
+	bgColor:"#f4f4f4",
+});
+
+$(window).load(function(){
+	$('#fakeloader').fadeOut(300);
+});
+</script>
+
+                            </div>            </div>                    </div>
+                <div class="footer-top">
+            <div class="container">
+                                
+<div class="busi006-notice-roll">
+    <span class="label label-dark">공지</span>
+    <ul>
+        
+                <li><span class="color-grey ellipsis"><i class="fa fa-exclamation-circle"></i> 출력할 최신글이 없습니다.</span></li>
+            </ul>
+</div>
+
+<script>
+$(function() {
+    var noticeRollUl = $('.busi006-notice-roll ul'),
+        noticeRollLi = noticeRollUl.append(noticeRollUl.html()).children(),
+        noticeRollHeight = $('.busi006-notice-roll').height() * -1,
+        scrollSpeed = 600,
+        timer,
+        speed = 3000 + scrollSpeed;
+
+    if (noticeRollLi.length > 2) {
+        function sliderText() {
+            var noticeRollFoucs = noticeRollUl.position().top / noticeRollHeight;
+
+            noticeRollFoucs = (noticeRollFoucs + 1) % noticeRollLi.length;
+            noticeRollUl.animate({
+                top: noticeRollFoucs * noticeRollHeight
+            }, scrollSpeed, function() {
+                if (noticeRollFoucs == noticeRollLi.length / 2) {
+                    noticeRollUl.css('top', 0);
+                }
+            });
+            timer = setTimeout(sliderText, speed);
+        }
+
+        noticeRollLi.hover(function() {
+            clearTimeout(timer);
+        }, function() {
+            timer = setTimeout(sliderText, speed);
+        });
+
+        timer = setTimeout(sliderText, speed);
+    }
+});
+</script>            </div>
+        </div>
+        <div class="footer footer-light">
+            <div class="container">
+                                <div class="header-h2-logo text-center">
+                    <a href="http://www.nanoedu.kr" class="h2-img">
+                        <img src="http://www.nanoedu.kr/theme/eb_busi_006/img/footer_logo.png">
+                    </a>
+                </div>
+
+                                <h6 class="text-center"><strong class="color-grey">관련 사이트</strong></h6>
+                <div class="owl-relation-banner">
+                    <div id="owl-relation-banner" class="owl-carousel owl-theme owl-relation-banner">
+                        <div class="item"><a href="http://cafe.daum.net/nanoamsan" target="_blank"> 나노암산 다음카페</a></div>
+                        <div class="item"><a href="http://nanoedu.kr/shop/"> 나노암산 쇼핑몰</a></div>
+                        <div class="item"><a href="https://blog.naver.com/show07083" target="_blank"> 천안나노주산암산</a></div>
+                        <div class="item"><a href="https://blog.naver.com/wlsgk04" target="_blank"> 평택나노주산암산</a></div>
+                        <div class="item"><a href="http://cafe.daum.net/Abacusacademyjeonju" target="_blank"> 전주나노주산암산</a></div>
+						<div class="item"><a href="https://nanojusan.modoo.at/" target="_blank"> 부산나노주산암산</a></div>
+                        <!--
+                        <div class="item"><a href=""> </a></div>
+                        <div class="item"><a href=""> BANNER8</a>
+                        <div class="item"><a href=""> BANNER10</a></div>
+                        <div class="item"><a href=""> BANNER11</a></div>
+                        <div class="item"><a href=""> BANNER12</a></div>
+                        <div class="item"><a href=""> BANNER13</a></div>
+                        <div class="item"><a href=""> BANNER14</a></div>
+                        <div class="item"><a href=""> BANNER15</a></div>
+                        <div class="item"><a href=""> BANNER16</a></div>
+						-->
+                    </div>
+
+                    <div class="customNavigation">
+                      <a class="btn prev"><i class="fa fa-angle-left"></i></a>
+                      <a class="btn next"><i class="fa fa-angle-right"></i></a>
+                    </div>
+                    <script>
+                        /* Footer Relation Banner */
+                        $(document).ready(function() {
+                            var owl = $("#owl-relation-banner");
+                    
+                            owl.owlCarousel({
+                                autoPlay: 10000,
+                                items : 6, //10 items above 1000px browser width
+                                itemsDesktop : [1000,5], //5 items between 1000px and 901px
+                                itemsDesktopSmall : [900,3], // betweem 900px and 601px
+                                itemsTablet: [600,2], //2 items between 600 and 0
+                                itemsMobile : false // itemsMobile disabled - inherit from itemsTablet option
+                            });
+                    
+                            // Custom Navigation Events
+                            $(".next").click(function(){
+                                owl.trigger('owl.next');
+                            })
+                            $(".prev").click(function(){
+                                owl.trigger('owl.prev');
+                            })
+                        });
+                    </script>
+                </div>
+
+                                <address class="text-center">전북 군산시 나운2동 나운안길27 강천아케이드 205호 / TEL : 063)471-0082 / FAX : 063)471-0782 </address>
+
+                                <ul class="list-inline text-center footer-info-menu">
+                    <li><a href="#">회사소개</a></li>
+                    <li><a href="#">이용약관</a></li>
+                    <li><a href="#">개인정보 취급방침</a></li>
+                    <li><a href="#">이메일 무단수집거부</a></li>
+                    <li><a href="#">오시는길</a></li>
+                </ul>
+            </div>
+
+                        <div class="copyright">
+                <div class="container">
+                    <p class="text-center">Copyright &copy; (주)나노암산. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+            </div>
+        <div class="back-to-top">
+        <i class="fa fa-angle-up"></i>
+    </div>
+</div>
+
+<div class="sidebar-left-mask sidebar-left-trigger" data-action="toggle" data-side="left"></div>
+<div class="sidebar-right-mask sidebar-right-trigger" data-action="toggle" data-side="right"></div>
+
+<script>
+$(document).ready(function() {
+    App.init();
+});
+</script>
+
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+</body>
+</html>

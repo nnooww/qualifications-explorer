@@ -1,0 +1,444 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+
+
+
+
+<html lang="ko">
+<head>
+
+
+
+
+
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<link rel="shortcut icon" href="favicon.ico" />
+
+	<link href="/curator/css/new/common.css;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" rel="stylesheet" type="text/css"/>
+	<link href="/curator/css/new/style.css;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" rel="stylesheet" type="text/css"/>
+
+	<script src="/curator/js/jquery-1.10.2.min.js;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" type="text/javascript"></script>
+	<script src="/curator/js/validEasy/jquery.validEasy.js;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" type="text/javascript"></script>
+	<script src="/curator/js/common/common.js;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" type="text/javascript"></script>
+	<script src="/curator/js/jquery.bxslider.js;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" type="text/javascript" ></script>
+	<script src="/curator/js/ui.js;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" type="text/javascript"></script>
+	
+
+
+<script src="/curator/;jsessionid=3809BA74D478311E0BD21EAE4AA7E070js/lodash.min.js" type="text/javascript"></script>
+<script src="/curator/;jsessionid=3809BA74D478311E0BD21EAE4AA7E070js/moment.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+    $.fn.serializeObject = function() {
+        "use strict"
+        var result = {}
+        var extend = function(i, element) {
+            var node = result[element.name]
+            if ("undefined" !== typeof node && node !== null) {
+                if ($.isArray(node)) {
+                    node.push(element.value)
+                } else {
+                    result[element.name] = [node, element.value]
+                }
+            } else {
+                result[element.name] = element.value
+            }
+        }
+
+        $.each(this.serializeArray(), extend)
+        return result
+    };
+
+// 	if(window.location.protocol === 'http:'){
+// 	    if (window.location.hostname !== 'localhost'
+// 				&& window.location.hostname !== 'icommtech.iptime.org') {
+// 			window.location.protocol = 'https:';
+// 		}
+// 	}
+</script>
+<title>
+박물관·미술관 학예사 자격증 및 경력인정 대상기관</title>
+<script type="text/javascript">
+$(function() {
+//	console.log("hahahahahaha");
+});
+</script>
+</head>
+<body>
+	<!-- skipNav Start -->
+    <div id="skipNav">
+        <a href="#container">본문 바로가기</a>
+        <a href="#nav">글로벌 네비게이션 바로가기</a>
+    </div>
+    <!-- skipNav End -->
+	<div id="wrap">
+	<!-- header Start -->
+	
+
+
+
+
+
+<!-- 로그인 유지 시간을 늘리기위한 처리 -->
+<script type="text/javascript">
+	/* 전역변수 */
+	var initMinute;	// 최초 설정시간(min)
+	var remainSecond;	// 남은시간(sec)
+	
+	$(document).ready(function(){
+		clearTime(60);	//세션 만료 적용 시간
+		setTimer();	//로드시 타이머 시작
+	});
+	
+	function clearTime(min){
+		initMinute = min;
+		remainSecond = min * 60;
+	}
+	function setTimer(){	// 1초 간격으로 호출 할 타이머 함수
+		// hh : mm 으로 남은시간 표기하기 위한 변수
+		var remainMinute_ = parseInt(remainSecond / 60);
+		var remainSecond_ = parseInt(remainSecond % 60);
+		
+		if(remainSecond > 0){
+			$('#timer').text(Lpad(remainMinute_,2) + ':' + Lpad(remainSecond_,2));
+			if(remainSecond < 600){	// 시간이 3분 이내로 줄어들 때 세션 시간 늘림
+				$('#timer').css('color', '#ff0000');
+			}else{
+				$('#timer').css('color', '#ffffff');
+			}
+			remainSecond--;
+			setTimeout('setTimer()',1000);
+		}else{
+			alert('로그인 시간이 만료되었습니다. 메인페이지로 이동합니다.');
+			document.location.href='/curator/main/index.do';
+			/* document.location.href='/main/index.do'; */
+		}
+	}
+	
+	function Lpad(str,len){
+		str = str+'';
+		while(str.length<len){
+			str = '0' + str;
+		}
+		return str;
+	}
+	
+	function sessionReload(){
+		$.ajax({
+		   type : 'POST',
+		   url : '/main/sessionReload.do',
+		   success : function(result) {
+			   if(result != null && result != ''){
+				   clearTime(60);
+			   }else{
+				   alert('로그인 시간이 만료되었습니다. 메인페이지로 이동합니다.');
+				   document.location.href='https://www.museum.go.kr/curator/main/index.do';
+				   /* document.location.href='/main/index.do'; */
+			   }
+		   }
+		});
+	}
+</script>
+<!-- //로그인 유지 시간을 늘리기위한 처리 -->
+
+<div id="header">
+		<!-- header_inner Start -->
+		<div id="header_inner">
+			<h1 class="logo"><a href="/curator/main/index.do">박물관·미술관 학예사 자격증 및 경력인정 대상기관</a></h1>
+			<!-- top_menu Start -->
+			<div class="top_menu">
+				<ul>
+					<li><a href="javascript:window.external.AddFavorite('https://www.museum.go.kr/curator', '박물관·미술관 학예사 자격증 및 경력인정 대상기관')"><img src="/curator/images/common/top_menu_2.gif" alt="즐겨찾기 추가" /></a></li>
+				</ul>
+			</div>
+			<!-- top_menu End -->
+		</div>
+		<!-- header_inner End -->
+		<!-- nav End -->
+		<div id="nav">
+			<!-- nav_inner End -->
+			<div id="nav_inner">
+				<h2 class="hidden">메뉴 시작</h2>
+					<ul class="dropdownmenu">
+						<li class="m1"><h3><a href="/curator/main/index.do" class="depth1">홈</a></h3></li>
+
+						<!-- 2depth -->
+						<li class="m2 menu">
+							<!-- 학예사자격증 -->
+							
+
+							<!-- 경력인정대상기관 -->
+							
+
+							<!-- 안내 -->
+							
+							<h3><a href="/curator/board/boardList.do?board_type=NOTICE" class="depth1">안내</a></h3>
+							<ul>
+								
+								
+								
+								
+								<li><a href="/curator/mypage/application/list.do?mb_no=">마이페이지</a></li>
+							</ul>
+							
+
+							<!-- 마이페이지 -->
+							
+
+							<!-- 회원가입 -->
+							
+
+							<!-- 아이디찾기 -->
+							
+
+							<!-- 비밀번호찾기 -->
+							
+
+						</li>
+						<!--// 2depth -->
+
+						<!-- 3depth -->
+						<li class="m3 menu">
+							<!-- 학예사 자격증 -->
+							
+							<!-- //학예사 자격증 -->
+
+							<!-- 경력인정대상기관 -->
+							
+							<!-- //경력인정대상기관 -->
+
+							<!-- 안내 -->
+							
+							<h3>
+								
+								
+								<a href="/curator/contents/guide.do" class="depth1">학예사 자격증 제도 안내</a>
+								
+								
+								
+							</h3>
+							<ul>
+								
+								
+								<li><a href="/curator/board/boardList.do?board_type=NOTICE">공지사항</a></li>
+								<li><a href="/curator/contents/career.do">경력인정대상기관 안내</a></li>
+								<li><a href="/curator/contents/statute.do">관련법령 안내</a></li>
+								
+								
+								
+							</ul>
+							
+							<!-- // 안내 -->
+
+							<!-- 마이페이지 -->
+							
+							<!-- //마이페이지 -->
+						</li>
+						<!--// 3depth -->
+					</ul>
+				<!-- dropdownmenu End -->
+
+				<!-- login_area Start -->
+				<div id="login_area">
+					<!-- login -->
+					
+					<!-- logout -->
+					
+					<ul>
+						<li><a href="/curator/main/index.do">로그인</a></li>
+					</ul>
+					
+				</div>
+				<!-- login_area End -->
+			</div>
+			<!-- nav_inner End -->
+		</div>
+		<!-- nav End -->
+	</div>
+
+	<!-- header End -->
+	<hr />
+	<!-- sub_container Start -->
+
+		<div id="sub_container">
+			<!-- sub_container_inner Start -->
+			<div id="sub_container_inner">
+				<h2 class="hidden">본문 시작</h2>
+				<!-- contents_area Start -->
+				<div class="contents_area">
+					<h3 class="title">학예사 자격증 제도 안내</h3>
+					<!-- line_map Start -->
+					<div class="line_map">
+						<span>&nbsp;</span>
+					</div>
+					<!-- line_map End -->
+					<!-- subArea03 Start -->
+					<div class="subArea_03">
+						<h4><img src="/curator/images/sub/sub_title_010.gif" alt="개요" /></h4>
+						<div class="tbl_wrap">
+							<table summary="개요 테이블">
+								<caption>개요 표</caption>
+								<colgroup>
+									<col style="width:189px;" />
+									<col style="width:auto;" />
+								</colgroup>
+								<tr>
+									<th>자격명칭</th>
+									<td>박물관 · 미술관 학예사</td>
+								</tr>
+								<tr>
+									<th>자격종류</th>
+									<td>1급 정학예사, 2급 정학예사, 3급 정학예사, 준학예사</td>
+								</tr>
+								<tr>
+									<th>자격부여</th>
+									<td>박물관 · 미술관 학예사 운영위원회의 심의를 거쳐 자격 부여</td>
+								</tr>
+								<tr>
+									<th rowspan="3">시행근거</th>
+									<td>박물관 및 미술관 진흥법 제6조</td>
+								</tr>
+								<tr>
+									<td>박물관 및 미술관 진흥법 시행령 제3~5조</td>
+								</tr>
+								<tr>
+									<td>박물관 및 미술관 진흥법 시행규칙 제2~4조</td>
+								</tr>
+							</table>
+						</div>
+						<h4><img src="/curator/images/sub/sub_title_011.gif" alt="등급별 자격요건" /></h4>
+						<ul>
+							<li>
+								<h5>1급 정학예사</h5>
+								<ul>
+									<li>2급 정학예사자격을 취득한 후 국ㆍ공립박물관 및 미술관 및 박물관ㆍ미술관 학예사운영위원회가 등록된 사립박물관ㆍ미술관, 등록된 대학박물관ㆍ미술관 및 외국 박물관 등의 기관 중에서 인력ㆍ시설ㆍ자료의 관리실태 및 업무실적에 대한 전문가의 실사를 거쳐 인정한 기관(이하 “경력인정대상기관”이라 한다)에서의 재직경력이 7년 이상인 자 </li>
+								</ul>
+							</li>
+							<li>
+								<h5>2급 정학예사</h5>
+								<ul>
+									<li> 3급 정학예사자격을 취득한 후 경력인정대상기관에서의 재직경력이 5년 이상인 자 </li>
+								</ul>
+							</li>
+							<li>
+								<h5>3급 정학예사</h5>
+								<ul>
+									<li>- 박사학위 취득자로서 경력인정대상기관에서의 실무경력이 1년 이상인 자</li>
+									<li>- 석사학위 취득자로서 경력인정대상기관에서의 실무경력이 2년 이상인 자</li>
+									<li>- 준학예사자격을 취득한 후 경력인정대상기관에서의 재직경력이 4년 이상인 자</li>
+								</ul>
+							</li>
+							<li>
+								<h5>준학예사</h5>
+								<ul>
+									<li>- 고등교육법의 규정에 의하여 학사학위 이상을 취득하고 준학예사시험에 합격한 자로서 경력인정대상기관에서의 실무경력이 1년 이상인 자</li>
+									<li>- 고등교육법의 규정에 의하여 3년제 전문학사학위를 취득하고 준학예사시험에 합격한 자로서 경력인정대상기관에서의 실무경력이 2년 이상인 자 </li>
+									<li>- 고등교육법의 규정에 의하여 2년제 전문학사학위 이상을 취득하고 준학예사시험에 합격한 자로서 경력인정대상기관에서의 실무경력이 3년 이상인 자 </li>
+									<li>- 학사 또는 전문학사학위를 취득하지 아니 하고 준학예사시험에 합격한 자로서 경력인정대상기관에서의 실무경력이 5년 이상인 자</li>
+								</ul>
+							</li>
+							<li>
+								<h5>실무경력 요건</h5>
+								<ul>
+									<li>경력인정대상기관에서의 실무경력<br /> (재직경력, 실습경력 및 실무연수과정 이수경력 등) </li>
+								</ul>
+							</li>
+							<li>
+								<h5>실무경력의 시기</h5>
+								<ul>
+									<li>- 최초 자격증 취득을 위한 실무경력은 학위취득시기 또는 준학예사자격시험 합격시기와 선후관계 구분이 없음 </li>
+									<li>- 학부졸업 이후의 경력부터 인정됨</li>
+								</ul>
+							</li>
+							<li>
+								<h5>실무경력기간 산정</h5>
+								<ul>
+									<li>- 3급 정학예사 : 실무경력기간은 전일제 근무(1주일 5일 이상, 오전9시~오후6시)를 기본으로 한다.<br />
+									&nbsp;&nbsp;• 단 시간제 근무의 경우 근무기간 2년과 4,000시간을 동시에 충족시켜야 한다.</li>
+									<li>- 준학예사 : 실무경력기간은 전일제 근무(1주일 5일 이상, 오전9시~오후6시)를 기본으로 한다.<br />
+									&nbsp;&nbsp;• 단 시간제 근무의 경우 근무기간 1년과 1,000시간을 동시에 충족시켜야 한다.</li>
+								</ul>
+							</li>
+							<li>
+								<h5>비고</h5>
+								<ul>
+									<li>실무경력은 재직경력ㆍ실습경력 및 실무연수과정 이수경력 등을 포함한다.</li>
+								</ul>
+							</li>
+						</ul>
+						<h4><img src="/curator/images/sub/sub_title_012.gif" alt="박물관 및 미술관 준 학예사 자격시험 시행 안내" /></h4>
+						<p class="sign">
+							<strong>―> 한국산업인력공단</strong> (<a href="http://www.q-net.or.kr" target=_new>www.q-net.or.kr/</a>) 에서 시행
+						</p>
+					</div>
+					<!-- subArea_03 End -->
+				</div>
+				<!-- contents_area End -->
+			</div>
+			<!-- sub_container_inner End -->
+		</div>
+	<!-- sub_container End -->
+	<hr />
+	<!-- footer Start -->
+	
+
+
+
+
+		<div id="footer">
+			<!-- footer_inner Start -->
+			<div id="footer_inner">
+				<h2 class="hidden">학예사 약관 및 정보 안내</h2>
+				<a href="http://www.museum.go.kr" target="_blank;" class="footer_logo_1"><img src="/curator/images/common/footerLogo.png;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" alt="국립중앙박물관 로고" /></a>
+				<!-- footer_middle Start -->
+				<div class="footer_middle">
+					<!-- util Start -->
+					<ul class="util">
+						<li class="first"><a href="/curator/main/popup_term.do" target="_blank"  title="이용약관 페이지가 새창에서 열립니다.">이용약관</a></li>
+						<li><a href="https://www.museum.go.kr/site/main/content/privacy_policy"  target="_blank"  title="개인정보처리방침 페이지가 새창에서 열립니다." style="color: #02d0af;">개인정보처리방침</a></li>
+						<li class="last"><a href="https://www.museum.go.kr/site/main/content/subway" target="_blank"  title="오시는길 페이지가 새창에서 열립니다." >오시는길</a></li>
+					</ul>
+					<!-- util End -->
+					<address>
+						04383 서울시 용산구 서빙고로 137(용산동 6가 168-6)<span class="add_div">|</span>대표 02-2077-9000<span class="add_div">|</span>담당부서 02-2077-9536 / 9531 / 9544<span class="add_div">|</span>팩스 02-2077-9917
+					</address>
+					<p class="copy">Copyright (C) 2014 by NATIONALMUSEUM OF KOREA. Allrights Reserved.</p>
+				</div>
+				<!-- footer_middle End -->
+				<a href="http://www.mcst.go.kr" target="_blank;" class="footer_logo_2"  title="문화체육관광부 홈페이지가 새창에서 열립니다." ><img src="/curator/images/common/footerLogo2.png;jsessionid=3809BA74D478311E0BD21EAE4AA7E070" alt="문화체육관광부 로고" /></a>
+			</div>
+			<!-- footer_inner End -->
+		</div>
+
+		<!-- 접속자 통계를 위한 소스 코드 추가 -->
+		
+		<!-- TAG 시작 -->
+		<script type="text/javascript">
+		//분석로그 수집 : 고정
+		var _BT_SITE = "log.kcisa.kr";
+		// 로그인사용자에 대한 정보. 로그인되었을 경우 첨부
+		//var _BT_LOGINSEG = "userid" + "_/" + "성별( 1 :남성, 2:여성, 3:기타(법인포함) )" + "_/" + "연령";
+		// 로그인 되었을 경우 해당 값을 위 예시를 참고하여 작성하여 주시기 바랍니다.
+		var _BT_LOGINSEG = "";
+
+		
+		
+		//DEBUG 용도. on 으로 되어 있으면 script 실행결과가 alert 으로 나옴
+// 		var _BT_DEBUG_ = "off";
+// 		document.write("<sc" + "ript type='text/java" + "scr" + "ipt' src='"
+// 		   + ( document.location.protocol == "https:" ? "https://" : "http://" )
+// 		   + _BT_SITE + "/tag/WebNibbler_museum_go_kr.js" + "'>");
+// 		document.write("</sc" + "ript>");
+		</script>
+		<noscript>
+		 <img src="http://log.kcisa.kr/tag/tag.jsp?site_cd=www.museum.go.kr" class="f_tag_img" alt="분석로그 이미지" />
+		 <img src='http://gtb1.acecounter.com:8080/?uid=BH4A39943863480&je=n&' class='f_tag_img' alt='분석로그 이미지' />
+		</noscript>
+		<!-- TAG 종료 -->
+	<!-- footer End -->
+	</div>
+</body>
+</html>

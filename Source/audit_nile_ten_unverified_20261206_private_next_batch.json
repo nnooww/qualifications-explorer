@@ -1,0 +1,367 @@
+{
+  "checked_at_kst": "2026-12-06T17:15:53+09:00",
+  "scope": "Ten same-issuer high-annual private registrations without saved future exams",
+  "checked_count": 10,
+  "new_importable_exam_events": 0,
+  "shared_db_modified": false,
+  "issuer_course_index": {
+    "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+    "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/issuer_course_index.html.gz",
+    "raw_sha256": "c421c5346bd04ddcb0f0ec1afd07baba4f897220886d46b8f72cf477977e553e",
+    "response_sha256": "348a553c33e86b3c3b9ebd417b24cf1a5a3821b438203a97267143c8146615a8",
+    "http_status": 200,
+    "bytes": 1003791
+  },
+  "issuer_notice_board": {
+    "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+    "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/issuer_notice_board.html",
+    "raw_sha256": "3e3e8f2a3cc06aba29f250af848fdeecbf8acffba91652c0f6d5d3399d0832d1",
+    "response_sha256": "3e3e8f2a3cc06aba29f250af848fdeecbf8acffba91652c0f6d5d3399d0832d1",
+    "http_status": 200,
+    "bytes": 51361
+  },
+  "prior_same_day_category_source": {
+    "audit": "audit_private_top15_no_future_20261206_private_high_agent.json",
+    "category_count": 23,
+    "category_raw_files": [
+      "raw/private_top15_20261206_private_high_agent/nile_category_03024.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03027.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03028.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03029.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03030.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03032.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03033.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03035.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03040.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03041.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03042.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03043.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03044.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03045.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03053.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03054.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03055.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03057.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03058.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03059.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03060.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03061.html.gz",
+      "raw/private_top15_20261206_private_high_agent/nile_category_03062.html.gz"
+    ]
+  },
+  "threshold_limit": "The PQI figures are issuer-entered 2025 grade acquisitions. This audit does not substitute them for an officially stated cumulative acquirer count.",
+  "qualification_findings": [
+    {
+      "qualification_id": "P:2017-000963",
+      "registration_number": "2017-000963",
+      "name": "원예심리상담사",
+      "registered_grades": "1급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 8536,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 8536
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42214",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2017-000963.html",
+        "raw_sha256": "41a8bfee3e6e15f4a0ea202af20bb9cace8c68d527541e05bb0c2b0a9eafb25a",
+        "response_sha256": "41a8bfee3e6e15f4a0ea202af20bb9cace8c68d527541e05bb0c2b0a9eafb25a",
+        "http_status": 200,
+        "bytes": 56739
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-003235",
+      "registration_number": "2016-003235",
+      "name": "병원행정지도관리사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 7568,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 7568
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35922",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-003235.html",
+        "raw_sha256": "438e6fb00cbefdbffbb970827694e7bea9a2dd8c559f6622fec9e925e2f89488",
+        "response_sha256": "438e6fb00cbefdbffbb970827694e7bea9a2dd8c559f6622fec9e925e2f89488",
+        "http_status": 200,
+        "bytes": 63400
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-002551",
+      "registration_number": "2016-002551",
+      "name": "안전교육지도사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 7541,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 7541
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35900",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-002551.html",
+        "raw_sha256": "d7edcc7ceba8b499a1c31c86f0944179b8d921e8b0a6a2941631252c5b105e57",
+        "response_sha256": "d7edcc7ceba8b499a1c31c86f0944179b8d921e8b0a6a2941631252c5b105e57",
+        "http_status": 200,
+        "bytes": 64310
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-002982",
+      "registration_number": "2016-002982",
+      "name": "색종이접기지도사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 7526,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 7526
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35931",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-002982.html",
+        "raw_sha256": "c9b734e35f6e59e8ab2c308d618db40aee1fb2aa99f108c5e14f065a7c3682bb",
+        "response_sha256": "c9b734e35f6e59e8ab2c308d618db40aee1fb2aa99f108c5e14f065a7c3682bb",
+        "http_status": 200,
+        "bytes": 63621
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-003205",
+      "registration_number": "2016-003205",
+      "name": "음악심리상담사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 7525,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 7525
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35901",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-003205.html",
+        "raw_sha256": "43977a10351719b34c74e247cf75f9d54360d138ed316e490517d03fc22f22f2",
+        "response_sha256": "43977a10351719b34c74e247cf75f9d54360d138ed316e490517d03fc22f22f2",
+        "http_status": 200,
+        "bytes": 64439
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2017-000681",
+      "registration_number": "2017-000681",
+      "name": "한자지도사",
+      "registered_grades": "1급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 7523,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 7523
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42087",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2017-000681.html",
+        "raw_sha256": "2bc163180d0182179d1fc3674157eac392a555fff7f48c0a10667f4ea2890247",
+        "response_sha256": "2bc163180d0182179d1fc3674157eac392a555fff7f48c0a10667f4ea2890247",
+        "http_status": 200,
+        "bytes": 56654
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-003203",
+      "registration_number": "2016-003203",
+      "name": "노인미술심리상담사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 6912,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 6912
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35929",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-003203.html",
+        "raw_sha256": "b958d473a7941e4c176d2c359835b553f32e26b405c7f56507616a1ad79c7986",
+        "response_sha256": "b958d473a7941e4c176d2c359835b553f32e26b405c7f56507616a1ad79c7986",
+        "http_status": 200,
+        "bytes": 64123
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-002983",
+      "registration_number": "2016-002983",
+      "name": "웃음건강지도사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 6854,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 6854
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35919",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-002983.html",
+        "raw_sha256": "b65253a6a6b963f63993d17b75510b0929ca0cf70af5394697e791ad2af35b49",
+        "response_sha256": "b65253a6a6b963f63993d17b75510b0929ca0cf70af5394697e791ad2af35b49",
+        "http_status": 200,
+        "bytes": 63821
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-002984",
+      "registration_number": "2016-002984",
+      "name": "캘리그라피지도사",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 6583,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 6583
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35918",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-002984.html",
+        "raw_sha256": "3c33c31376ffcbb167a9e40b4df93876f102676c860d9def64096b9ddf0b829e",
+        "response_sha256": "3c33c31376ffcbb167a9e40b4df93876f102676c860d9def64096b9ddf0b829e",
+        "http_status": 200,
+        "bytes": 64074
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    },
+    {
+      "qualification_id": "P:2016-002636",
+      "registration_number": "2016-002636",
+      "name": "커피바리스타",
+      "registered_grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "pqi_2025_largest_single_grade_acquisitions": 6583,
+      "pqi_2025_grade_rows": [
+        {
+          "grade": "1급",
+          "count": 6583
+        },
+        {
+          "grade": "2급",
+          "count": 0
+        }
+      ],
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35886",
+        "raw_path": "raw/nile_ten_exact_20261206_private_next_batch/P_2016-002636.html",
+        "raw_sha256": "ae7da996214c55ceacff4e832200266cbaeffab71e8e6ab50bbf4a05593ead3b",
+        "response_sha256": "ae7da996214c55ceacff4e832200266cbaeffab71e8e6ab50bbf4a05593ead3b",
+        "http_status": 200,
+        "bytes": 64252
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_current_issuer_course_index": false,
+      "exact_registration_in_23_linked_course_categories": false,
+      "future_saved_exam_events": 0,
+      "recommended_display_state": "아직 확인 못함",
+      "finding": "PQI verifies registration, issuer, and 2025 grade acquisitions, but its exam schedule field is blank. The current issuer course index and 23 linked categories do not list this exact registration. The issuer FAQ's individually timed online exam rule cannot be applied without an exact course match. No 2027 exam date has been verified."
+    }
+  ]
+}

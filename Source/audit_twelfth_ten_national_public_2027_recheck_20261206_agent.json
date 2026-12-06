@@ -1,0 +1,238 @@
+{
+  "captured_at_kst": "2026-12-06T17:18:41+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new future exam_event. Four rows have qualification issuance or venue-booked testing without a single nationwide exam date. Six remain unverified: five reviewed official pages show only 2026 exams/assessments, and the aggregate curator row includes a separate junior-grade Q-Net exam in 2027.",
+  "separate_qnet_junior_curator": [
+    "QN:S:9659",
+    "박물관및미술관준학예사",
+    2,
+    "2027-11-13"
+  ],
+  "kwwa_raw_reuse_reason": "Direct Python HTTPS fetch failed certificate chain validation; reused prior exact official HTML snapshot stored in the project, with hash. Search crawler independently returned the same official notice.",
+  "scope_limit": "A page showing 2026 only is not proof no other official announcement exists. A grade-specific Q-Net event does not apply to every curator grade. Keep those six rows unverified.",
+  "sources": [
+    {
+      "key": "kiat_technology_trader_2026",
+      "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?board_id=90&contents_id=cf53d83a4abc4abeb9c48d9fe2304793",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/kiat_technology_trader_2026.html",
+      "sha256": "6bb407c62f7faa8da1c7c3c4695dec59df34d3eba37f221171df5d408a15a099",
+      "bytes": 349160,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "bcdm_company_disaster_2026",
+      "url": "https://www.bcdm.or.kr/examinfo/edmApplication.asp",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/bcdm_company_disaster_2026.html",
+      "sha256": "9c3f07996a644cf54f031457ca878bfc7f8c7ac125c28b52bc67b10613ae5046",
+      "bytes": 19393,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "bcdm_disaster_specialist_2026",
+      "url": "https://bcdm.or.kr/examinfo/pdmInfo.asp",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/bcdm_disaster_specialist_2026.html",
+      "sha256": "0d97ecb4da35bad733d3e148f43dd74b56147b98f0b72fbfa86f4af52ad8a099",
+      "bytes": 17490,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "arte_arts_educator_process",
+      "url": "https://arte.or.kr/business/professionalTraining/history/intro/index.do",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/arte_arts_educator_process.html",
+      "sha256": "988798b9f92b769d2e141f32f4f282c25a076b5e8ffb4cf22671dd0d56745dca",
+      "bytes": 68098,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "museum_curator_process",
+      "url": "https://www.museum.go.kr/curator/contents/guide.do",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/museum_curator_process.html",
+      "sha256": "ee7c90ac40552fcf2b2f58331098871a934bdbe2e825810ae5d1f83327206bcf",
+      "bytes": 16572,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kwwa_pipe_manager_2026_30",
+      "url": "https://pro.kwwa.or.kr/pipe12/cs/noticeDetail/6053",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/kwwa_pipe_manager_2026_30.html",
+      "sha256": "8a2beb25c8c61fd472c8004cdb46f38df50e1d160510bc6a8abf0bc71c66b5ab",
+      "bytes": 124570,
+      "http_status": 200,
+      "access": "reused_official_snapshot_due_to_tls_certificate_chain_error",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "keep_environment_educator_2026",
+      "url": "https://www.keep.go.kr/license/cmmn/wtstPlace/practical/selectList.do?pageIndex=3",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/keep_environment_educator_2026.html",
+      "sha256": "dba5d86f0e12d6f30dd26acbb163fee55d394745c6afac81421677da8f8259e3",
+      "bytes": 57274,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "koroad_driver_exam_booking",
+      "url": "https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/koroad_driver_exam_booking.html",
+      "sha256": "a6637d2d842b6a4276a7e9afe8698414c498292530db7abf9904d692f77fc085",
+      "bytes": 100993,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kma_weather_licence_process",
+      "url": "https://www.weather.go.kr/kma/biz/biz_license01.jsp",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/kma_weather_licence_process.html",
+      "sha256": "b8bb03022ac4c1d27c666b4f4677e05177edd99b709b1bd88c40d2c984c29a39",
+      "bytes": 132013,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "moel_vocational_teacher_process",
+      "url": "https://www.moel.go.kr/faq/faqView.do?seqRepeat=390",
+      "path": "raw/twelfth_ten_national_public_2027_recheck_20261206_agent/moel_vocational_teacher_process.html",
+      "sha256": "d68ff7342352e70969bc7a2df2e5e305d490ba8f885372230091be9fe9ac28c5",
+      "bytes": 248991,
+      "http_status": 200,
+      "access": "retrieved",
+      "visible_2027_occurrences": 0
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:기술거래사",
+      "name": "기술거래사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국산업기술진흥원(한국기술거래사회)",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kiat_technology_trader_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국산업기술진흥원 2026 등록신청·심사·교육·평가 절차 안내. 2027 자격 평가 날짜는 이 공고에서 확인되지 않음."
+    },
+    {
+      "qualification_id": "NP:기업재난관리사",
+      "name": "기업재난관리사",
+      "grade": "인증분야, 실무분야, 대행분야",
+      "family": "national_professional",
+      "managing_body_at_audit": "기업재해경감협회",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "bcdm_company_disaster_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "기업재해경감협회 최신 접수표는 2026년 제51회 실무·제19회 인증 시험(11월 21일)과 12월 14일 결과만 표시. 결과일을 다음 시험일로 취급하지 않음."
+    },
+    {
+      "qualification_id": "NP:방재전문인력",
+      "name": "방재전문인력",
+      "grade": "풍수해, 지진",
+      "family": "national_professional",
+      "managing_body_at_audit": "기업재해경감협회",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "bcdm_disaster_specialist_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "협회 2026년 제66회 시험은 12월 5일, 미래 2027 시험 날짜는 게시되지 않음."
+    },
+    {
+      "qualification_id": "NP:문화예술교육사",
+      "name": "문화예술교육사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국문화예술교육진흥원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "arte_arts_educator_process",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "문화예술교육진흥원은 교육과정 이수와 자격교부 심사로 안내. 접수·심사 일정은 전국 공통 자격시험일이 아님."
+    },
+    {
+      "qualification_id": "NP:박물관·미술관학예사",
+      "name": "박물관·미술관학예사",
+      "grade": "1, 2, 3급정, 준",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립중앙박물관(미래전략담당관), 준학예사(한국산업인력공단)",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "museum_curator_process",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국립중앙박물관 자격심의·경력인정 절차. 별도의 QN:S:9659 박물관및미술관준학예사 2027 시험 날짜는 준학예사 등급에만 해당하므로 전체 학예사 행에 복사하지 않음."
+    },
+    {
+      "qualification_id": "NP:상수도관망시설운영관리사",
+      "name": "상수도관망시설운영관리사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국상하수도협회",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kwwa_pipe_manager_2026_30",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "협회 제30회 이수평가는 2026년 12월 5일 이미 시행, 합격자 발표 12월 21일. 이 날짜는 DB에 있음. 2027 평가 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:환경교육사",
+      "name": "환경교육사",
+      "grade": "1, 2, 3급",
+      "family": "national_professional",
+      "managing_body_at_audit": "국가환경교육센터(환경보전협회)",
+      "saved_events": 6,
+      "future_or_ongoing_events": 0,
+      "primary_source": "keep_environment_educator_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국가환경교육센터 실기평가 목록의 최신 확인 회차는 2026년 3급 12월 5일까지. 2027 평가 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:자동차운전면허",
+      "name": "자동차운전면허",
+      "grade": "제1종(보통연습, 대형, 보통, 소형, 특수-구난차, 특수-대형견인차, 특수-소형견인차), 제2종(보통연습, 보통, 소형), 원동기장치자전거면허",
+      "family": "national_professional",
+      "managing_body_at_audit": "도로교통공단 운전면허본부",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "koroad_driver_exam_booking",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "한국도로교통공단 공식 예약 화면은 응시 종별·과목과 시험장을 선택한 뒤 날짜를 보여주는 방식. 전국 공통 단일 시험일 없음."
+    },
+    {
+      "qualification_id": "NP:기상면허",
+      "name": "기상면허",
+      "grade": "기상예보사, 기상감정사",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국기상산업기술원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kma_weather_licence_process",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "기상청의 기상예보사·기상감정사 면허는 기존 기사 자격·경력·교육 서류로 신청하는 절차이며 자체 일괄 자격시험이 없음."
+    },
+    {
+      "qualification_id": "NP:직업능력개발훈련교사",
+      "name": "직업능력개발훈련교사",
+      "grade": "1, 2, 3급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국기술교육대학교 능력개발교육원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "moel_vocational_teacher_process",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "고용노동부는 경력·학력·자격·훈련과정 이수증 등 요건을 증빙해 자격증 발급을 신청하도록 안내. 전국 공통 자격시험일 없음."
+    }
+  ],
+  "shared_database_written": false
+}

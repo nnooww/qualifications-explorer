@@ -1,0 +1,1800 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>홈 | 한국도로교통공단 안전운전 통합민원</title>
+    <style type="text/css">
+        .bnr-close:focus {outline-offset: 1px; outline: 2px solid rgba(36, 107, 235, 0.8);}
+        .go-top{
+		    display:block;
+		    font-size: 0;
+		    text-indent: -9999px;
+		}
+    </style>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"/>
+    <meta name="author" content="KoROAD"/>
+    <meta name="robots" content="index,follow"/>
+    <meta name="google-site-verification" content="9f0ARYtarcgxt-Dxe2SjUp7vPF127VvzRK0wFWYg_Zw" />
+    <meta name="keywords" content="한국도로교통공단,안전운전통합민원,안전운전,운전면허갱신,운전면허적성검사,교통안전교육,연습면허발급,운전면허교통안전교육,운전면허발급,운전면허증재발급,운전면허재발급,2종운전면허갱신,면허증재발급,면허증갱신,운전면허증분실재발급,운전면허증분실,자동차면허증갱신,자동차면허증재발급,면허증분실,운전면허,운전면허시험장,운전면허필기시험접수,국제면허증발급,운전면허증,운전면허필기시험,운전면허기능시험,운전면허시험,2종소형면허,운전면허필기,1종보통운전면허,원동기면허,2종보통,1종보통,2종소형,운전면허벌점,도로주행,2종운전면허,운전면허학과시험,운전면허증발급,1종보통도로주행,면허증,운전면허1종보통,자동차면허시험,운전면허학과시험접수,도로주행시험,운전면허종류,면허시험,운전면허시험필기,면허취소,장내기능시험,운전면허기능,운전면허필기시험시간,2종보통면허,운전필기시험,운전면허1종,운전기능시험,1종보통면허,자동차운전면허갱신,운전면허코스,운전면허취소,1종운전면허,운전면허학과교육,운전면허실기시험,운전면허재취득,면허취소재취득,운전면허기능시험코스,1종대형면허,오토바이면허,도로교통안전교육,특별안전교육,원동기면허시험,특별교통안전교육"/>
+    <meta name="description" content="한국도로교통공단의 통합민원 서비스로 안전, 교육, 운전면허 정보와 민원을 PC 및 모바일로 제공하는 대표 포털"/>
+    <meta name="og:type" content="website"/>
+    <meta name="og:title" content="한국도로교통공단 안전운전 통합민원"/>
+    <meta name="og:description" content="한국도로교통공단의 통합민원 서비스로 안전, 교육, 운전면허 정보와 민원을 PC 및 모바일로 제공하는 대표 포털"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0 user-scalable=no">
+    <link rel="apple-touch-icon" sizes="180x180" href="/resources/img/component/favicon_180.png">
+    <link rel="icon" type="image/x-icon" href="/resources/imgs/favicon.ico"/>
+    <link rel="icon" type="image/png" sizes="512x512" href="/resources/img/component/favicon_512.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="/resources/img/component/favicon_192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/resources/img/component/favicon_32.png">
+    <link href="/resources/css/sub.css?ver=20261206171849809" rel="stylesheet" type="text/css">
+    <link href="/resources/css/style.css?ver=20261206171849809" type="text/css" rel="stylesheet">
+    <link href="/resources/css/base/swiper.min.css?ver=20261206171849809" type="text/css" rel="stylesheet">
+    <script src="/resources/js/vendor/jquery.min.js?ver=20261206171849809"></script>
+    <script src="/resources/js/vendor/swiper.min.js?ver=20261206171849809"></script>
+    <script src="/resources/js/vendor/bootstrap.min.js?ver=20261206171849809"></script>
+    <script src="/resources/js/vendor/jquery-ui.js?ver=20261206171849809"></script>
+    <script src="/resources/js/jquery.js?ver=20261206171849809"></script>
+    <script src="/resources/js/netfunnel/netfunnel.js?ver=20261206171849809" charset="UTF-8"></script>
+    <script src="/resources/js/safedrv.commonUtil.js?ver=20261206171849809"></script>
+    <script src="/resources/js/safedrv.menuUtil.js?ver=20261206171849809"></script>
+    <script src="/resources/js/safedrv.authUtil.js?ver=20261206171849809"></script>
+    <script src="/resources/js/safedrv.licnsUtil.js?ver=20261206171849809"></script>
+    <script type="module" src="/resources/anyid/app/main.js?ver=20261206171849809"></script>
+    <script src="/resources/anyid/app/api/anyidAdaptor.js?ver=20261206171849809"></script>
+    <script src="/resources/anyid/libs/cryptico/cryptico.js?ver=20261206171849809"></script>  
+    <script>let anyidAdaptor = new AnyidAdaptor({});</script>
+    <script type="text/javascript">
+        //messages code(JS)
+        var messages = {
+            err0002 : "실패 에러가 발생했습니다."
+        };
+        $(document).ready(function() {
+            
+                 var isCertTStep = "false";
+                 if(isCertTStep == "true"){
+                     fnUserAuthPassPop(); //3차 실명인증 팝업
+                 }
+            
+
+            //간편인증
+            var requsetPath = "/drvLicnsExam/selectDrvLicnsExamSchedule.do";
+            if(requsetPath.indexOf("multiAuthLogin") != "-1" || requsetPath.indexOf("login") != "-1" || requsetPath.indexOf("anyidAuthLogin") != "-1"){
+                $("#oacxDiv").css("display" , "block");
+            }else{
+                $("#oacxDiv").css("display" , "none");
+            }
+
+            //메뉴 비정상 접근시
+            
+                fnCommonReturnHomePopup("해당 메뉴는 존재하지 않습니다. 적합한 경로를 통해 접근해 주시기 바랍니다.");
+            
+
+             //세션만료 접근시
+             var logOutUrl = ""; //로그아웃 URL
+            
+
+            fnSubBannerListSecrah(); //상단 배너 조회(서브화면용)
+        });
+
+        //상단 배너 조회(서브화면용)
+        function fnSubBannerListSecrah(){
+            $.ajax({
+                url: "/selectSubBannerListAx.do",
+                type: "post",
+                success:function(data){
+                    if(data.returnMessage == 'success'){
+                          //배너가 없을경우
+                          var bannerList = '0';
+                          if(bannerList == "0"){
+                              box.classList.add('active');
+                              btn.textContent = "팝업열기";
+                              btn.classList.add('active');
+                          }
+                     }else{
+                         //SD.E.0002 실패 에러가 발생했습니다.
+                         fnCommonReturnPopup('실패 에러가 발생했습니다.');
+                     }
+                 },
+                 error:function(){
+                     //SD.E.0002 실패 에러가 발생했습니다.
+                     fnCommonReturnPopup('실패 에러가 발생했습니다.');
+                 }
+            });
+        }
+    </script>
+    
+    <style type="text/css">
+        @media (max-width: 1024px) {
+            #wrapPlace{
+               flex-wrap : wrap;
+            }
+        }
+        @media (min-width: 1024px) {
+            #wrapPlace{
+               flex-wrap : nowrap;
+            }
+            .place-addr{
+               visibility: visible;
+               display: grid;
+               grid-template-columns: 0.125fr 1fr;
+               align-items: center;
+            }
+        }
+    </style>
+
+</head>
+
+<!-- s : 컨텐츠 서브 -->
+<body>
+    <!-- s : 본문바로가기 : 웹접근성 스킵 -->
+    <div id="skip-nav">
+        <a href="#subContainer">본문 바로가기</a>
+    </div>
+    <!-- e : 본문바로가기 : 웹접근성 스킵 -->
+    <!-- s : 대한민국 누리집 -->
+    <div class="nuri-banner">
+        <div class="nuri-div">
+             <div class="nuri-text"><i class="ico-flag"></i> 이 누리집은 대한민국 공식 전자정부 누리집입니다.</div>
+        </div>
+    </div>
+    <!-- e : 대한민국 누리집 -->
+    <!-- s : top banner -->
+        
+
+
+
+
+
+
+
+
+
+<!-- s : 컨텐츠 메인 구조 > 상단 배너 script -->
+<script type="text/javascript">
+	$(document).ready(function() {
+        $("#bannerX").change(function(){
+        	//상단 배너 클릭시
+        	if($("#bannerX").is(":checked")){
+        		setCookie("mainbBannerList" ,"end", 1);
+                box.classList.add('active');
+                btn.textContent = "팝업열기";
+                btn.classList.add('active');
+        	}else{
+        		setCookie("mainbBannerList" ,"", 1);
+        	}
+        });
+
+        $("#bannerP").change(function(){
+            //상단 배너 팝업 클릭시
+            if($("#bannerP").is(":checked")){
+                setCookie("mainbBannerList" ,"end", 1);
+            }else{
+                setCookie("mainbBannerList" ,"", 1);
+            }
+        });
+
+		//상단배너 오늘하루 열지않음 쿠키값 가져오기
+	    var result = getCookie("mainbBannerList");
+		const box = document.querySelector('.top-banner-cont');
+        const btn = document.querySelector('.bnr-close');
+	    if(result == "end"){
+	        $("#bannerX").prop("checked",true);
+	        $("#bannerP").prop("checked",true);
+            box.classList.add('active');
+            btn.textContent = "팝업열기";
+            btn.classList.add('active');
+	    }else{
+            box.classList.remove('active');
+            btn.textContent = "팝업닫기";
+            btn.classList.remove('active');
+	    }
+
+	    //배너가 없을경우
+        var bannerListSize = '0';
+        var bannerList = 
+        if(bannerListSize != "0"){
+            for(var i = 0; i < bannerListSize; i++){
+                $("#ibanerTtl_" + i).html(bannerList[i].ibanerExpln);
+                $("#ibanerTtl_p" + i).html(bannerList[i].ibanerExpln);
+            }
+        }
+	});
+
+   //검색어 있을 경우 X 버튼 생성(모바일)
+   document.addEventListener("input", function(e) {
+        const searchDel = e.target.closest(".sch-input")?.querySelector(".search-del");
+        if(searchDel != null && searchDel != ""){
+            searchDel.classList.toggle("on",e.target.value.length > 0);
+        }
+    });
+</script>
+<!-- e : 컨텐츠 메인 구조 > 상단 배너 script -->
+
+<!-- s : 컨텐츠 메인 구조 > 상단 배너 -->
+    <div class="top-banner">
+        <div class="top-banner-cont">
+            <div class="swiper-container">
+	            <div class="swiper-wrapper">
+	                
+			        </div>
+                <div class="top-control" style="border-top:0px solid #ffffff;">
+                    <div class="top-control-wrap">
+                        <div class="top-close">
+                            <div class="chk-area">
+                                <div class="form-check">
+                                    <input type="checkbox" name="bannerX" id="bannerX">
+                                    <label for="bannerX">오늘 하루 열지 않기</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-control">
+                            <div class="slide-num">
+                                <span class="current">1</span>/<span class="total"></span>
+                            </div>
+                            <button type="button" class="top-play-btn">정지</button>
+                            <div class="btn-control-wrap">
+                                <button type="button" class="btn-control swiper-button-prev">이전</button>
+                                <button type="button" class="btn-control swiper-button-next">다음</button>
+                            </div>
+                            <button type="button" class="top-notice-more" data-bs-toggle="modal" data-bs-target="#noticeMore">더보기</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="top-banener-close">
+            <div><button type="button" class="bnr-close">팝업 닫기</button></div>
+        </div>
+    </div>
+<!-- e : 컨텐츠 메인 구조 > 상단 배너 -->
+
+<!-- s : 공지 팝업 -->
+	<div class="modal fade notice-modal" id="noticeMore" data-bs-backdrop="static" data-bs-keyboard="false">
+	    <div class="modal-dialog modal-ml modal-dialog-centered">
+	        <div class="modal-content">
+	            <div class="modal-body">
+	                <div class="main-notice-wrap">
+	                    <div class="btn-close-wrap">
+	                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">닫기</button>
+	                    </div>
+	                    <div class="notice-slider">
+	                        <div class="swiper-container">
+	                            <div class="swiper-wrapper">
+	                                
+	                            </div>
+	                        </div>
+	                    </div>
+	                    <div class="both">
+	                        <div class="form-check">
+	                            <input type="checkbox" name="bannerP" id="bannerP">
+                                <label for="bannerP">오늘 하루 열지 않기</label>
+	                        </div>
+	                        <button type="button" class="btn sm tertiary" data-bs-dismiss="modal">닫기</button>
+	                    </div>
+	                </div>
+	                <div class="swiper-control">
+	                    <div class="swiper-pagination"></div>
+	                    <div class="slide-num">
+	                        <span class="current">1</span>/<span class="total"></span>
+	                    </div>
+	                    <button type="button" class="notice-play-btn">재생</button>
+	                    <div class="btn-control-wrap">
+	                        <button type="button" class="btn-control swiper-button-prev">이전 공지 슬라이드</button>
+	                        <button type="button" class="btn-control swiper-button-next">다음 공지 슬라이드</button>
+	                    </div>
+	                </div>
+	            </div>
+	        </div>
+	    </div>
+	</div>
+<!-- e : 공지 팝업 -->
+    <!-- e : top banner -->
+    <div id="wrap">
+        <!-- 포탈 간편인증 Append Main Template  -->
+        <div id="oacxDiv" style="display:none;"></div>
+        <!-- s : header-->
+        
+
+
+
+
+
+
+
+
+
+
+<!-- s : 컨텐츠 메인 구조 > 상단 -->
+    <header id="header">
+        <div class="head-wrap max-w">
+            <div class="header-in">
+                <div class="head-body">
+                    <div class="inner">
+                        <div class="head-etc">
+                            <ul class="etc-ul">
+                            <li class="li">
+                                    <div class="krds-drop-wrap zoom-drop">
+                                        <button type="button" class="btn btn-txt ico-arr-down xsm drop-btn" id="zoom" title="열림">화면크기</button>
+                                        <div class="drop-menu">
+                                            <div class="drop-in">
+                                                <ul class="drop-list">
+                                                    <li><a href="#" class="item-link xlg zoom-in" title="화면크기 크게">크게</a></li>
+                                                    <li><a href="#" class="item-link xsm zoom-out" title="화면크기 작게">작게</a></li>
+                                                </ul>
+                                                <div class="drop-btm-btn">
+                                                    <button type="button" class="btn sm btn-txt ico-reset ico-before zoom-reset" title="화면크기 초기화">초기화</button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="li">
+                                    <div class="krds-drop-wrap">
+                                        <button type="button" class="btn btn-txt ico-arr-down xsm drop-btn" id="language" title="열림">Language</button>
+                                        <div class="drop-menu">
+                                            <div class="drop-in">
+                                                <ul class="drop-list">
+                                                    <li><a href="/main.do?language=ko" class="item-link" title="Language 한국어 바로가기">한국어</a></li>
+                                                    <li><a href="javascript:fnCommonMoveEngPage('/enGuide/selectEnGuide01.do','MN-EN-1110','en');" title="Language English 바로가기" class="item-link">English(영어)</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="head-in">
+                            <h1 class="logo">
+                                <a href="/main.do"><img src="/resources/img/logo.png" alt="한국도로교통공단 안전운전 통합민원"></a>
+                            </h1>
+                            <div class="right" id="btn-navi">
+                                
+                                    
+                                    <!-- [세션 : BD6DF0EF3AA1054D378E269DE4CD6F52.SafeDrv_02] -->
+                                   <script>
+                                       var sessionId = "BD6DF0EF3AA1054D378E269DE4CD6F52.SafeDrv_02";
+                                       console.log("세션 :" +sessionId);
+                                   </script>
+                                
+                                <button type="button" class="btn-navi navi-row search" name="modalPopup" data-bs-target="#modalPopupDiv"  data-bs-href="/menuManage/selectSitemapPop.do" data-bs-id="searchBtn"  data-bs-toggle="modal" title="전체메뉴">통합검색</button>
+                                <button type="button" class="btn-navi navi-row search mo"  onclick="javascript:showMobileHeaderMenuMove();" title="통합검색">통합검색</button><!--모바일용-->
+                                
+                                        <button type="button" class="btn-navi navi-row login" onclick="javascript:fnCommonMovePage('/mainManage/returnLoginHome.do','MN-PO-1900');" title="로그인">로그인</button>
+                                
+                                
+                                    
+                                    
+            
+                                        
+                                        
+                                        
+                                    
+                                
+                                <button type="button" class="btn-navi navi-row join" onclick="javascript:fnNetFunnelAction('/myPageManage/selectMyPageInfo.do', 'MN-PO-1811', 'drvMyDash');" title="마이페이지">마이페이지</button>
+                                <button type="button" class="btn-navi navi-row all-menu" name="modalPopup" data-bs-target="#modalPopupDiv"  data-bs-href="/menuManage/selectSitemapPop.do" data-bs-id="sitemapBtn"  data-bs-toggle="modal" title="전체메뉴">전체메뉴</button>
+                                <!--s : 모바일 메뉴버튼-->
+                                <div class="util">
+                                    <a href="javascript:showMobileHeaderMenu();" class="btn-navi all" id="m-gnb-open" title="메뉴열기"><span class="sr-only">메뉴열기</span></a>
+                                </div>
+                                <!--e : 모바일 메뉴버튼-->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- s : 웹 메뉴 영역 -->
+                <nav class="krds-gnb">
+                    <div class="inner">
+                        <ul class="gnb-menu">
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuGeDiv','MN-PO-1300');" title="메뉴 열기">교통안전교육</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuGeDiv"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuDtDiv','MN-PO-1100');" title="메뉴 열기">운전면허시험</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuDtDiv"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuDiDiv','MN-PO-1200');" title="메뉴 열기">운전면허증 발급</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuDiDiv"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuItDiv','MN-PO-1400');" title="메뉴 열기">강사 및 기능검정원</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuItDiv"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuEeDiv','MN-PO-1500');" title="메뉴 열기">교통안전 전문교육</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuEeDiv"></div>
+                                </div>
+                            </li>
+                            <li>
+                                <button type="button" class="gnb-main-trigger" onclick="javascript:showHeaderMenu('headerMenuEtDiv','MN-PO-1700');" title="메뉴 열기">고객센터</button>
+                                <div class="gnb-toggle-wrap">
+                                    <div class="gnb-main-list" data-has-submenu="true" id="headerMenuEtDiv"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </nav>
+                <!-- e : 웹 메뉴 영역 -->
+            </div>
+        </div>
+
+        <!--s : 모바일 네비게이션-->
+        <div id="m-gnb" class="m-gnb-wrap" aria-hidden="true">
+            <div class="m-gnb-in">
+                <div class="m-gnb-head">
+                    <div class="m-gnb-top-etc">
+                        <ul class="etc-ul">
+                            <li>
+                            <div class="krds-drop-wrap zoom-drop">
+                                <button type="button" class="btn btn-txt ico-arr-down xsm drop-btn active" title="화면크기">화면크기<span class="sr-only">닫기</span></button>
+                                <div class="drop-menu" style="display: block;">
+                                    <div class="drop-in">
+                                        <ul class="drop-list">
+                                            <li><a href="#" class="item-link xlg zoom-in" title="화면크기 크게">크게</a></li>
+                                            <li><a href="#" class="item-link xsm zoom-out" title="화면크기 작게">작게</a></li>
+                                        </ul>
+                                        <div class="drop-btm-btn">
+                                            <button type="button" class="btn sm btn-txt ico-reset ico-before zoom-reset" title="화면크기 초기화">초기화</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            </li>
+                            <li><button type="button" class="btn btn-txt chk" onclick="javascript:fnCommonMoveEngPage('/enGuide/selectEnGuide01.do','MN-EN-1110','en');" title="English 바로가기">English</button></li>
+                            <li><button type="button" class="btn btn-txt chk" onclick="javascript:fnNetFunnelAction('/myPageManage/selectMyPageInfo.do', 'MN-PO-1811', 'drvMyDash');" title="마이페이지 바로가기">마이페이지</button></li>
+                        </ul>
+                        <button type="button" class="btn btn-ico ico-close" title="전체메뉴 닫기">
+                            <span class="sr-only">전체메뉴 닫기</span>
+                        </button>
+                    </div>
+
+                    <!--s : 로그인 / 로그아웃-->
+                    
+                        
+                        
+                            
+                                <div class="m-gnb-login">
+                                    <button type="button" class="btn btn-txt ico-logout ico-before  xsm" onclick="javascript:fnNetFunnelAction('/myPageManage/selectMyPageInfo.do', 'MN-PO-1811', 'drvMyDash');"  title="로그인해주세요">로그인해주세요</button>
+                                </div>
+                            
+                            
+                            
+                            
+                        
+                    
+                    <!--e : 로그인 / 로그아웃-->
+
+                    <!--s : 모바일검색어 입력-->
+                    <div class="etc-sch">
+                        <div class="sch-input">
+                            <label for="searchMobileNm">검색어 입력</label>
+                            <input type="text" class="form-control md"  id="searchMobileNm" name="searchMobileNm" placeholder="찾고자 하는 메뉴명을 입력해주세요" style="font-size: inherit;">
+                            <a href="javascript:fnSearchMobileDel();" class="search-del"><span class="sr-only">검색어 지우기</span></a>
+                            <button type="button" class="btn btn-ico ico-sch open-modal" data-target="modal_search" onclick="javascript:fnMenuSearchMobile();" title="검색">
+                                <span class="sr-only">검색</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!--e : 모바일검색어 입력-->
+                </div>
+
+                <!--s : 모바일 사이트맵-->
+                <div class="m-gnb-body">
+                    <div class="m-gnb-menu">
+                        <div class="menu-wrap" id="mobileMenuDiv">
+                            <ul class="ul">
+                                <li><a href="#mGnb-anchor1" class="mn active">교통안전교육</a></li>
+                                <li><a href="#mGnb-anchor2" class="mn">운전면허시험</a></li>
+                                <li><a href="#mGnb-anchor3" class="mn">운전면허증 발급</a></li>
+                                <li><a href="#mGnb-anchor4" class="mn">강사 및 기능검정원</a></li>
+                                <li><a href="#mGnb-anchor5" class="mn">교통안전 전문교육</a></li>
+                                <li><a href="#mGnb-anchor6" class="mn">고객센터</a></li>
+                            </ul>
+                        </div>
+                        <div class="submenu-wrap" id="mobileSubMenuDiv">
+                            <div class="dl" id="mGnb-anchor1"></div>
+                        </div>
+                    </div>
+                    <div class="m-gnb-body-btm">
+                        <!--<a href="#" class="btn btn-txt sm">고객센터</a>-->
+                        <div id="mGnbDiv" class='ru-count'></div>
+                    </div>
+                </div>
+                <!--s : 모바일 사이트맵-->
+            </div>
+        </div>
+        <!--e : 모바일 네비게이션-->
+    </header>
+<!-- e : 컨텐츠 메인 구조 > 상단 -->
+        <!-- e // header-->
+
+        <div id="container" class="max-w">
+            <div class="inner in-between">
+                <!-- s : left-->
+                
+
+
+
+
+
+
+
+
+
+
+<!-- s : 컨텐츠 서브 구조 > 좌측 메뉴 -->
+
+
+
+    <div class="left-menu">
+         
+        <!--
+        <div class="left-banner">
+           <a href="https://www.koroad.or.kr" target="_blank" title="새창열림" style="outline-offset:7px;"><img src="/resources/img/left-banner.jpg" alt="도로 위 안전을 향한 70년 국민안전을 위한 100년 한국도로교통공단 70주년" ></a>
+        </div>
+        -->
+    </div>
+
+<!-- e : 컨텐츠 서브 구조 > 좌측 메뉴 -->
+
+<!-- s : 컨텐츠 서브 구조 > 좌측 메뉴 script -->
+    <script type="text/javascript">
+        //대메뉴 클릭
+        function fnLeftMenuChg(forcsId){
+            setTimeout(function() {
+                $(".acco-list li").each(function(){
+                    $(this).find("button").each(function(){
+                        if($(this).prop("id") == forcsId){
+                                if($(this).parent().parent().attr("class") == "li"){
+                                    $(this).attr('title', '열림');
+                                }else{
+                                    $(this).attr('title', '접기');
+                                }
+                        }else{
+                            $(this).attr('title', '열림');
+                        }
+                  });
+               });
+           }, 600);
+        }
+    </script>
+<!-- s : 컨텐츠 서브 구조 > 좌측 메뉴 script -->
+                <!-- e : left-->
+                <!-- s : contents-->
+                
+                
+                    <div class="contents">
+                        
+
+
+
+
+
+
+
+
+
+
+<!-- s : 컨텐츠 서브 구조 > 타이틀 -->
+
+    <div class="breadcrumb-wrap">
+        
+            
+            
+            
+            
+            
+            
+                <ol class="breadcrumb">
+                    <li class="home"><a href="/main.do" class="txt" id="subContainer">홈</a></li>
+                    
+                </ol>
+            
+        
+    </div>
+
+
+<!-- s : 컨텐츠 서브 구조 > 타이틀 -->
+
+<!-- s : 컨텐츠 서브 구조 > 타이틀 script -->
+<script type="text/javascript">
+    $(document).ready(function(){
+        var requsetPath = "/drvLicnsExam/selectDrvLicnsExamSchedule.do";
+        var titleNm = "시험 일정 현황";
+        var selectMenu = "";
+        var histUrl = "";
+        var currentMenuNm = "";
+
+        if(requsetPath.indexOf("organ") != "-1" || requsetPath.indexOf("bodyInspect") != "-1" || requsetPath.indexOf("adminIntrfcTest") != "-1" || requsetPath.indexOf("testSecondCheck") != "-1" || requsetPath.indexOf("authtest") != "-1") {
+            currentMenuNm = titleNm +" | 홈 | 한국도로교통공단 안전운전 통합민원";
+        }else{
+            if(selectMenu == "MN-PO-1316"  || selectMenu == "MN-PO-1312" || selectMenu == "MN-PO-1314" || selectMenu == "MN-PO-1317" ||
+               selectMenu == "MN-PO-1111"  || selectMenu == "MN-PO-1115" || selectMenu == "MN-PO-1116" ||
+                  selectMenu == "MN-PO-12111" || selectMenu == "MN-PO-1212" || selectMenu == "MN-PO-1214" || selectMenu == "MN-PO-1219" ||  selectMenu == "MN-PO-1216" || selectMenu == "MN-PO-1217" ||
+                  selectMenu == "MN-PO-1412"  || selectMenu == "MN-PO-1713" || selectMenu == "MN-PO-1714" ||
+                  selectMenu == "MN-PO-1521"  || selectMenu == "MN-PO-1522" || selectMenu == "MN-PO-1523" || selectMenu =="MN-PO-1524"  || selectMenu =="MN-PO-1117"){
+                currentMenuNm = $("#threeDepthMenuNm").val()+" | "+$("#twoDepthMenuNm").val()+" | "+$("#oneDepthMenuNm").val()+" | 홈 | 한국도로교통공단 안전운전 통합민원";
+            }else if(selectMenu == "MN-PO-1900"){
+                titleNm = "로그인";
+                currentMenuNm = titleNm +" | 홈 | 한국도로교통공단 안전운전 통합민원";
+            }else{
+                currentMenuNm = titleNm +" | "+ $("#threeDepthMenuNm").val()+" | "+$("#twoDepthMenuNm").val()+" | "+$("#oneDepthMenuNm").val()+" | 홈 | 한국도로교통공단 안전운전 통합민원";
+            }
+        }
+        document.title = currentMenuNm;
+    });
+</script>
+<!-- e : 컨텐츠 서브 구조 > 타이틀 script -->
+                        
+<script type="text/javascript" src="/resources/js/kispg/payCommon.js?v=20261206171849808"></script>
+<!-- s : 시험 일정/접수 - 시험 일정 현황 화면 -->
+	<!-- s // 페이지 타이틀 영역 -->
+	<div class="page-title-wrap" data-type="responsive">
+	    <h2 class="h-tit">시험 일정 현황</h2>
+	</div>
+	<!-- e // 페이지 타이틀 영역 -->
+
+    <form id="licnsExamForm" name="licnsExamForm" method="post">
+        <input type="hidden" id="apyexmAsrt" name="apyexmAsrt" value="" /> <!-- 응시 종별 -->
+        <input type="hidden" id="lcnsCndCd" name="lcnsCndCd" value="" /> <!-- 면허 조건 코드 -->
+        <input type="hidden" id="apyexmSbjtCd" name="apyexmSbjtCd" value="" /> <!-- 응시 과목 코드 -->
+        <input type="hidden" id="apyexmYmd" name="apyexmYmd" value="" />
+        <input type="hidden" id="onlineCd" name="onlineCd" value="" /> <!-- 접수구분 코드 -->
+        <input type="hidden" id="lcexctCd" name="lcexctCd" value="" /> <!-- 면허시험장 코드 -->
+        <input type="hidden" id="inqSe" name="inqSe" value="default" /> <!-- 조회 구분 -->
+    </form>
+
+	<!--s : step1-->
+	<div class="place-rev-step1">
+	    <div class="page-title-wrap gap-b1" data-type="responsive">
+	        <h3 class="h-tit">접수 구분<span class="step-txt">step 01.</span></h3>
+	    </div>
+	    <div class="tab-area layer">
+	        <!-- tab list -->
+	<div class="tab type-a full">
+	    <ul>
+	        <li class="active"><button type="button" style="outline-offset:7px;" class="btn-tab" value="" onclick="fnSetOnlineCd('');">시험장 방문접수</button></li>
+	        <li><button type="button" style="outline-offset:7px;" class="btn-tab" value="2" onclick="fnSetOnlineCd('2');">인터넷 접수</button></li>
+	    </ul>
+	</div>
+	<!-- //tab list -->
+	    </div>
+	</div>
+	<!--e : step1-->
+
+	<!--s : step2-->
+	<div class="place-rev-step2">
+	    <div class="page-title-wrap gap-b1" data-type="responsive">
+	        <h3 class="h-tit">응시 종별 및 과목/조건 선택<span class="step-txt">step 02.</span></h3>
+	    </div>
+	    <div class="tab-area layer">
+	        <h4 class="gap-t3">응시 종별</h4>
+	        <!-- tab list -->
+			<div class="tab type-a full col-4" id="apyexm_asrt_div">
+			    <ul id="apyexm_asrt">
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt1" onclick="fnSetAsrtCd('11');">1종 대형</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt2" onclick="fnSetAsrtCd('12');">1종 보통 </button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt3" onclick="fnSetAsrtCd('14');">1종 대형견인</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt4" onclick="fnSetAsrtCd('15');">1종 구난</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt5" onclick="fnSetAsrtCd('16');">1종 소형견인</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt6" onclick="fnSetAsrtCd('32');">2종 보통</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt7" onclick="fnSetAsrtCd('33');">2종 소형</button></li>
+			        <li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_asrt8" onclick="fnSetAsrtCd('38');">2종 원자</button></li>
+			    </ul>
+			</div>
+	    </div>
+        <!-- //tab list -->
+		<div class="tab-area layer">
+			<h4 class="gap-t3">응시 과목/조건</h4>
+			<!-- tab list -->
+			<div class="tab type-a full" id="apyexm_sbjt_div">
+			    <ul id="apyexm_sbjt">
+			    </ul>
+			</div>
+			<!-- //tab list -->
+		</div>
+	</div>
+	<!--e : step2-->
+
+	<!--s : step3-->
+	<div class="resev-guide">
+	    <div class="page-title-wrap" data-type="responsive">
+	        <h3 class="h-tit">시험장 선택<span class="step-txt">step 03.</span></h3>
+	    </div>
+	    <div id = "wrapPlace" class="wrap">
+		    <div class="test-place">
+	            <select class="form-select" id="exmLocation" title="시험장 선택" onchange="fnChangeLocation();">
+	                <option value="" selected>선택하세요</option>
+	                
+	                <option value="11">서울</option>
+	                
+	                <option value="12">부산</option>
+	                
+	                <option value="13">경기</option>
+	                
+	                <option value="14">강원</option>
+	                
+	                <option value="15">충북</option>
+	                
+	                <option value="16">충남</option>
+	                
+	                <option value="17">전북</option>
+	                
+	                <option value="18">전남광주</option>
+	                
+	                <option value="19">경북</option>
+	                
+	                <option value="20">경남</option>
+	                
+	                <option value="21">제주</option>
+	                
+	                <option value="22">대구</option>
+	                
+	                <option value="23">인천</option>
+	                
+	                <option value="25">대전</option>
+	                
+	                <option value="26">울산</option>
+	                
+	            </select>
+		    </div>
+	        <div id="placeAddrDiv" style="display:none;">
+		       <address class="place-addr"><span>주소</span> </address>
+	        </div>
+        </div>
+	    <div class="tab-area layer">
+	        <!-- tab list -->
+			<div class="tab type-a full">
+                <ul id="exmCenter">
+                </ul>
+			</div>
+            <!-- //tab list -->
+	    </div>
+	</div>
+	<!--e : step3-->
+
+	<!--s : step4-->
+	<div class="place-rev-step3">
+	    <div class="page-title-wrap" data-type="responsive">
+	        <h3 class="h-tit">날짜 선택<span class="step-txt">step 04.</span></h3>
+	    </div>
+
+	    <div class="both">
+	        <!-- s : 캘린더-->
+			<div class="datepicker-conts">
+			    <div id="datepicker"></div>
+			    <div class="calendar-legend">
+			        <ul>
+			            <li><span class="choice">선택일</span></li>
+			            <li><span class="able">선택가능</span></li>
+			            <li><span class="full">예약마감</span></li>
+			            <li><span class="disable">예약불가</span></li>
+			        </ul>
+			    </div>
+			</div>
+			<!-- e : 캘린더-->
+			<!-- s : 시간선택-->
+            <div class="date-select">
+                <div class="date-result" style="display:none;">
+                    <span class="ru-date" id="selectDateDiv"><b>선택일</b></span>
+                    <strong class="ru-num"> </strong>
+                </div>
+                <ul class="check-type-group">
+                </ul>
+            </div>
+	<!-- e : 시간선택-->
+	    </div>
+	</div>
+	<!--e : step4-->
+
+	<div class="info-box gap-t4">
+	    <h3>유의사항</h3>
+	    <ul class="info-box-list">
+	        <li>시험 시작 30분 전까지 운전면허시험장 민원실에 도착하여 응시원서 작성 또는 응시 라벨지를 부착하고 시험응시 바랍니다.(신분증 지참)
+	            <br>※ 시험장 방문 최초 접수자는 사진 3매(6개월 이내 촬영한 여권용 컬러사진(3.5cm*4.5cm))를 준비해 주시기 바랍니다.</li>
+	        <li>시험접수 확인, 변경은 안전운전통합민원 홈페이지에서 시험시작 1시간 전까지 변경 가능합니다.</li>
+	        <li>시험접수 취소는 시험일 하루 전까지만 취소 가능합니다.(시험 당일 취소는 불가)</li>
+	        <li>고객센터(1577-1120)에서는 유선으로 시험시작 1시간 전까지 시험일정 변경만 가능하며, 환불 취소는 불가능합니다.</li>
+	    </ul>
+	</div>
+
+	<div class="page-btn-wrap center">
+	    <button type="button" style="outline-offset:7px;" class="btn xlg wide next" onclick="fnCommonMovePage('/drvLicnsExam/selectDrvLicnsExamTerms.do', 'MN-PO-1132');">
+        <!-- <button type="button" style="outline-offset:7px;" class="btn xlg wide next" onclick="javascript:fnCommonDtSuspend();"> -->
+            <span>접수진행</span>
+        </button>
+	</div>
+<!-- e : 시험 일정/접수 - 시험 일정 현황 화면 -->
+
+<!-- s : 시험 일정/접수 - 시험 일정 현황 화면 script-->
+    <script type="text/javascript">
+	    var tDate = new Date();
+	    var tYear = tDate.getFullYear();
+	    var tMonth = tDate.getMonth()+1;
+	    tMonth = ("0"+tMonth).slice(-2);
+	    var tDay = tDate.getDate();
+	    tDay = ("0"+tDay).slice(-2);
+	    var getToday = ""+tYear+tMonth+tDay;
+
+        //화면 조회 시 실행
+	    $(function(){
+	        //달력 초기 셋팅
+	        fnDatepickerSetting([],[],[]);
+
+	        $("#datepicker").on("click",function(){
+	            if($("#exmCenter .active").length == 0){
+	                //공통 Alert 호출용 param
+	                var param  = {
+	                    "popUpTitle"  : "시험 일정 현황",
+	                    "popUpMsg"    : "시험장을 선택해 주시기 바랍니다."
+	                };
+	                setTimeout(function(){$("#exmCenter").focus();}, 50);
+	                //팝업호출
+	                fnCommonAlertPopup(param);
+	            }
+	        });
+	        //li 이벤트 설정
+	        layerTab();
+	    });
+
+        //접수 구분 선택
+        function fnSetOnlineCd(opt) {
+        	//접수 구분 "인터넷 접수" 선택
+        	if(opt == "2") {
+        		$("#onlineCd").val("2");
+        	} else {
+        		$("#onlineCd").val("");
+        	}
+            //응시 종별 선택 초기화
+            $("#apyexm_asrt li").removeClass('active');
+            $("#apyexmAsrt").val("");
+            //응시 과목/조건 목록 초기화
+            $("#apyexm_sbjt").html("");
+            $("#apyexmSbjtCd").val("");
+            //시험장 도시 초기화
+            $("#exmLocation").val('');
+            fnChangeLocation();
+            //시험장 목록 초기화
+            fnGetEduSchecule(getToday);
+            $("#exmCenter").html("");
+            //시험장 주소 초기화
+            var addrText = $(".place-addr").contents()[1];
+            addrText.data = "";
+            $("#placeAddrDiv").css("display" , "none");
+            //달력 초기화
+            $("#datepicker").datepicker("destroy");
+            fnDatepickerSetting([],[],[]);
+            $.datepicker._clearDate('#datepicker');
+            $("#datepicker").datepicker("refresh");
+            //선택일 초기화
+            var slctDtText = $(".ru-date").contents()[1];
+            //slctDtText.data = "";
+            $(".ru-date").html("<b>선택일</b>");
+            $(".date-result").css("display" , "none");
+            //가능 인원 초기화
+            var availCntText = $(".ru-num").contents()[0];
+            availCntText.data = "";
+            //스케줄 초기화
+            $(".check-type-group").html("");
+        }
+
+        //응시 종별 선택
+        function fnSetAsrtCd(asrt_cd) {
+            layerTab();
+            //응시 과목/조건 목록 초기화
+            $("#apyexm_sbjt").html("");
+            $("#apyexmSbjtCd").val("");
+            //시험장 도시 초기화
+            $("#exmLocation").val('');
+            fnChangeLocation();
+            //시험장 목록 초기화
+            $("#exmCenter").html("");
+            //시험장 주소 초기화
+            var addrText = $(".place-addr").contents()[1];
+            addrText.data = "";
+            $("#placeAddrDiv").css("display" , "none");
+            //달력 초기화
+            $("#datepicker").datepicker("destroy");
+            fnDatepickerSetting([],[],[]);
+            //선택일 초기화
+            var slctDtText = $(".ru-date").contents()[1];
+            //slctDtText.data = "";
+            $(".ru-date").html("<b>선택일</b>");
+            $(".date-result").css("display" , "none");
+            //가능 인원 초기화
+            var availCntText = $(".ru-num").contents()[0];
+            availCntText.data = "";
+            //스케줄 초기화
+            $(".check-type-group").html("");
+
+            var temp = '';
+            if(asrt_cd == "32"){
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt1" value="200" onclick="fnSetSbjtCd(this.value)">기능 수동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt2" value="206" onclick="fnSetSbjtCd(this.value)">기능 자동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt3" value="300" onclick="fnSetSbjtCd(this.value)">도로주행 수동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt4" value="306" onclick="fnSetSbjtCd(this.value)">도로주행 자동</button></li>';
+            }else if(asrt_cd == "38"){
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt1" value="200" onclick="fnSetSbjtCd(this.value)">기능 원동기</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt2" value="207" onclick="fnSetSbjtCd(this.value)">기능 다륜</button></li>'
+            }else if(asrt_cd == "12"){
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt1" value="200" onclick="fnSetSbjtCd(this.value)">기능 수동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt2" value="206" onclick="fnSetSbjtCd(this.value)">기능 자동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt3" value="300" onclick="fnSetSbjtCd(this.value)">도로주행 수동</button></li>'
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt4" value="306" onclick="fnSetSbjtCd(this.value)">도로주행 자동</button></li>';
+            }else{
+                temp += '<li><button type="button" style="outline-offset:7px;" class="btn-tab" id="apyexm_sbjt1" value="2" onclick="fnSetSbjtCd(this.value)">기능</button></li>'
+            }
+            $("#apyexm_sbjt").append(temp);
+            $("#apyexmAsrt").val(asrt_cd);
+        }
+
+        //응시 과목/조건 선택
+        function fnSetSbjtCd(sbjtCd) {
+            //if(id != null && id != "") $("#" + id).prop("checked" , true);
+            var apyexmSbjtCd = sbjtCd.substring(0,1);
+            var lcnsCndCd = sbjtCd.substring(1,sbjtCd.length);
+            $("#apyexmSbjtCd").val(apyexmSbjtCd);
+            $("#lcnsCndCd").val(lcnsCndCd);
+            //시험장 도시 기본 세팅
+            $("#exmLocation").val('11');
+            fnChangeLocation();
+            //선택일 초기화
+            var slctDtText = $(".ru-date").contents()[1];
+            //slctDtText.data = "";
+            $(".ru-date").html("<b>선택일</b>");
+            $(".date-result").css("display" , "none");
+            //가능 인원 초기화
+            var availCntText = $(".ru-num").contents()[0];
+            availCntText.data = "";
+            //스케줄 초기화
+            $(".check-type-group").html("");
+        }
+
+	    //지역 변경 시 실행되는 함수
+        function fnChangeLocation(){
+            var location = $("#exmLocation").val();
+            if(location == "") return;
+
+            var focusId = "";
+            if($("#apyexmAsrt").val() == '' || $("#apyexmSbjtCd").val() == ''){
+                if($("#apyexmAsrt").val() == '') {
+                	focusId = "apyexm_asrt_div";
+                } else if($("#apyexmSbjtCd").val() == '') {
+                	focusId = "apyexm_sbjt_div";
+                }
+            	//공통 Alert 호출용 param
+                var param  = {
+                        "focusId"     : focusId,
+                        "popUpTitle"  : "시험 일정 현황",
+                        "popUpMsg"    : "응시 종별 및 과목\/조건을 선택해주세요."
+                };
+                //팝업호출
+                fnCommonAlertPopup(param);
+                $("#exmLocation").val("");
+                return;
+            }
+
+            //시험장 목록 조회
+            $.ajax({
+                async:false,
+                cache:false,
+                type:"POST",
+                dataType:"json",
+                url: "/commonManage/selectAsrtExmCenterListAx.do",
+                data : {"lcnsAsrtCd": $("#apyexmAsrt").val(), "apyexmSeCd": $("#apyexmSbjtCd").val(), "ctpvCd":location},
+                success:function(data){
+                    if(data.returnMessage == "success"){
+                        //시험장 목록 초기화
+                        $("#exmCenter").html("");
+                        //주소 초기화
+                        var addrText = $(".place-addr").contents()[1];
+                        addrText.data = "";
+                        $("#placeAddrDiv").css("display" , "none");
+                        //달력 초기화
+                        $("#datepicker").datepicker("destroy");
+                        fnDatepickerSetting([],[],[]);
+                        //선택일 초기화
+                        var slctDtText = $(".ru-date").contents()[1];
+                        //slctDtText.data = "";
+                        $(".ru-date").html("<b>선택일</b>");
+                        $(".date-result").css("display" , "none");
+                        //가능 인원 초기화
+                        var availCntText = $(".ru-num").contents()[0];
+                        availCntText.data = "";
+                        //스케줄 초기화
+                        $(".check-type-group").html("");
+
+                        //시험장 selectList 에추가
+                        var centerList = data.exmCenterList;
+                        for(var i = 0;i<centerList.length;i++){
+                            var center = centerList[i];
+                            var temp = '';
+                            temp += '<li><button style="outline-offset:7px;" type="button" class="btn-tab">';
+                            temp += center.lcexctNm.replace(/(\s*)/g,"") + ' 운전면허시험장';
+                            temp += '</button><input type="hidden" name="centerAddr" value="'+center.lcexctAddr+'">';
+                            temp += '<input type="hidden" name="centerDtlCd" value="'+center.lcexctCd+'"></li>';
+                            $("#exmCenter").append(temp);
+                        }
+                        layerTab();
+                        fnBindClickCenter();
+                    }else{
+                        fnCommonReturnPopup(data.returnMessageContent);
+                    }
+                },
+                error:function(){
+                    fnCommonReturnPopup('실패 에러가 발생했습니다.');
+                }
+            });
+        }
+
+        //달력 셋팅
+        function fnDatepickerSetting(able, disable, full){
+            <!--s : datepicker setting-->
+            //선택불가,마감일 지정 샘플
+            ableDates = able;
+            disableDates = disable;
+            fullDates = full;
+
+            function isAable(date){//선택가능
+                var formattedDate = $.datepicker.formatDate('yy-mm-dd', date);
+                return ableDates.includes(formattedDate);
+            }
+            function isDisable(date){//선택불가
+                var formattedDate = $.datepicker.formatDate('yy-mm-dd', date);
+                return disableDates.includes(formattedDate);
+            }
+            function isFull(date){//마감
+                var formattedDate = $.datepicker.formatDate('yy-mm-dd', date);
+                return fullDates.includes(formattedDate);
+            }
+
+            $('#datepicker').datepicker({
+                prevText: '이전달',
+                nextText: '다음달',
+                changeMonth: true, //달선택가능
+                changeYear: true, //년도선택가능
+                showOtherMonths: false, //다른달 일자 노출
+                showMonthAfterYear: true , // 월, 년순의 셀렉트 박스를 년,월 순으로 변경
+                monthNamesShort: ['1월','2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월'],
+                minDate: "0", //최소 선택일자(-1D:하루전, -1M:한달전, -1Y:일년전)
+                maxDate: "+6M", //최대 선택일자(+1D:하루후, -1M:한달후, -1Y:일년후)
+                beforeShowDay: function(date){
+                    if(date < new Date().setHours(0,0,0,0)){
+                        return [false, 'disable'];
+                    }else if (isAable(date)){
+                        return [true, 'able'];
+                    }else if (isDisable(date)){
+                        return [false, 'disable'];
+                    }else if (isFull(date)){
+                        return [false, 'full'];
+                    }else{
+                        return [false, 'disable']; //스케줄 없는 경우 예약불가
+                    }
+                },
+                onChangeMonthYear: function(year,month){
+                	setTimeout(function(){$(".ui-state-active").removeClass("ui-state-active");},0);
+                    examYear = year;
+                    examMonth = ("0"+month).slice(-2);
+                    var examDate = ""+examYear+examMonth;
+                    fnGetEduSchecule(examDate);
+                    const tabAccText = document.createTextNode(' 선택됨');
+                    const tabAccTag = document.createElement('i');
+                    tabAccTag.setAttribute('class', 'sr-only created');
+                    tabAccTag.appendChild(tabAccText);
+                    setTimeout(function(){
+                        $("td[data-handler='selectDay']").append(tabAccTag);
+                        $(".ui-datepicker-prev").prop("href","javascript:;");
+                        $(".ui-datepicker-next").prop("href","javascript:;");
+                        var tabAccTextCal = document.createTextNode('일월화수목금토 주간 단위의 1개월 달력 표');
+                        var tabAccTagCal = document.createElement('caption');
+                        tabAccTagCal.appendChild(tabAccTextCal);
+                        $(".ui-datepicker-calendar").prepend(tabAccTagCal);
+                    }, 100);
+                    //선택일 초기화
+                    var slctDtText = $(".ru-date").contents()[1];
+                    //slctDtText.data = "";
+                    $(".ru-date").html("<b>선택일</b>");
+                    $(".date-result").css("display" , "none");
+                    //가능 인원 초기화
+                    var availCntText = $(".ru-num").contents()[0];
+                    availCntText.data = "";
+                    //스케줄 초기화
+                    $(".check-type-group").html("");
+                },
+                onSelect : function(selectDate){
+                	addYearText();
+                    //날짜 선택 시 실행
+                    selectDate = new Date(selectDate);
+                    year = selectDate.getFullYear();
+                    month = parseInt(selectDate.getMonth())+1;
+                    if(month < 10){
+                        month = "0"+month;
+                    }
+                    var date = parseInt(selectDate.getDate());
+                    if(date < 10){
+                        date = "0"+date;
+                    }
+
+                    //선택일 표시
+                    var slctDtText = $(".ru-date").contents()[1];
+                    //slctDtText.data = year+"-"+month+"-"+date;
+                    if(isNaN(year)){
+                    	$(".ru-date").html("<b>선택일</b>");
+                    }else{
+                    	$(".ru-date").html("<b>선택일</b>");
+                    	$(".ru-date").append(year+"-"+month+"-"+date);
+                    };
+
+                    //스케줄 초기화
+                    $(".check-type-group").html("");
+
+                    var innerSchdl = "";
+                    var totalCnt = 0;
+                    var totalCapa = 0;
+
+                    //스케줄 표시
+                    for(var i=0;i<scheduleList.length;i++){
+                        var schdl = scheduleList[i];
+
+                        var tempText = year+"-"+month+"-"+date;
+                        //선택한 날짜의 스케줄이 아닌 경우 넘어감
+                        //if(slctDtText.data != schdl.apyexmYmd) continue;
+                        if(tempText != schdl.apyexmYmd) continue;
+
+                        var isFull = false;
+                        var cnt = $("#onlineCd").val() == 2 ? parseInt(schdl.resCnt)+2 : parseInt(schdl.resCnt);        //예약인원
+                        var capa = parseInt(schdl.regPrnuCnt);   //정원
+
+                        if(cnt >= capa || schdl.apyexmPsbltyPrnuCnt <= 0){
+                            //예약마감
+                            isFull = true;
+                        }
+
+                        var strtTime = schdl.apyexmBgngTm;
+                        strtTime = strtTime.substr(0,2)+":"+strtTime.substr(2,4);
+                        var endTime = schdl.apyexmEndTm;
+                        endTime = endTime.substr(0,2)+":"+endTime.substr(2,4);
+
+                        if(isFull){
+                            innerSchdl += '<li class="full"><!--마감-->';
+                            innerSchdl += '<a href="javascript:;">';
+                            innerSchdl += '<span class="hour"><em>시간</em>'+strtTime+'</span>';
+                            innerSchdl += '<span class="pers">예약마감</span></a></li>';
+                        }else{
+                            innerSchdl += '<li class>';
+                            innerSchdl += '<a href="javascript:;">';
+                            innerSchdl += '<span class="hour"><em>시간</em><text name="ableTimeText">'+strtTime+'</text></span>';
+                            innerSchdl += '<span class="pers"><em>인원</em>예약인원 '+cnt+' / 정원 '+schdl.regPrnuCnt+'</span></a></li>';
+                            totalCnt += cnt;
+                            totalCapa += capa;
+                        }
+                    }
+                    $(".check-type-group").html(innerSchdl);
+                    //가능 인원 초기화
+                    var availCntText = $(".ru-num").contents()[0];
+                    var availCnt = (totalCapa-totalCnt) <= 0 ? 0 : (totalCapa-totalCnt);
+                    availCntText.data = availCnt+"명 가능";
+
+                    const tabAccText = document.createTextNode(' 선택됨');
+                    const tabAccTag = document.createElement('i');
+                    tabAccTag.setAttribute('class', 'sr-only created');
+                    tabAccTag.appendChild(tabAccText);
+
+					//선택형 버튼그룹, 접근성 재설정 (jquery.js)
+					$('.check-type-group a').on('click', function(){
+					    const active =  $(this).parent();
+					    if (active.hasClass('active')){
+					        active.removeClass('active');
+					        active[0].querySelector("i").remove();
+					    }else{
+					        $('.check-type-group li').removeClass('active');
+					        $('.check-type-group a').removeAttr('title');
+					        active.addClass('active');
+					        //선택됨 넣어주기
+					        if($(".check-type-group li i").length == 0){
+                                $(".check-type-group li").append(tabAccTag);
+                            }
+					        //$(this).attr('title', '선택됨');
+					    }
+					});
+
+					var tds = $("#datepicker td");
+					for(i=0;i<tds.length;i++){
+					      if(tds[i].querySelector("i") != null){
+					          tds[i].querySelector("i").remove();
+					      }
+					}
+
+					setTimeout(function(){
+					    $(".ui-datepicker-prev").prop("href","javascript:;");
+					    $(".ui-datepicker-next").prop("href","javascript:;");
+					    var tabAccTextCal = document.createTextNode('일월화수목금토 주간 단위의 1개월 달력 표');
+					    var tabAccTagCal = document.createElement('caption');
+					    tabAccTagCal.appendChild(tabAccTextCal);
+					    $(".ui-datepicker-calendar").prepend(tabAccTagCal);
+					    var tabAccTag2 = tabAccTag.cloneNode(true);
+					    $("td[data-handler='selectDay']").append(tabAccTag2);
+					    if(selectDate != 'Invalid Date'){
+					       $(".date-result").css("display" , "block");
+				    	   $("#selectDateDiv").attr("tabindex",-1).focus();
+					    }
+					}, 100);
+
+					if(selectDate != 'Invalid Date'){
+                        $("#selectDateDiv").attr("tabindex",-1).focus();
+                    }
+                }
+            });
+            <!--e : datepicker setting-->
+            addYearText();
+        }
+
+        //시험장 클릭 이벤트 바인딩
+        function fnBindClickCenter(){
+            //시험장 클릭 시 실행되는 함수
+            $("#exmCenter .btn-tab").bind("click",function(e){
+                //선택일 초기화
+                var slctDtText = $(".ru-date").contents()[1];
+                //slctDtText.data = "";
+                $(".ru-date").html("<b>선택일</b>");
+                $(".date-result").css("display" , "none");
+                //가능 인원 초기화
+                var availCntText = $(".ru-num").contents()[0];
+                availCntText.data = "";
+                //스케줄 초기화
+                $(".check-type-group").html("");
+
+                //시험장 주소 셋팅
+                var addr= $(this).parent().find('input[name="centerAddr"]').val();
+                var addrText = $(".place-addr").contents()[1];
+                addrText.data = addr;
+                $("#placeAddrDiv").css("display" , "block");
+
+                $("#datepicker").datepicker("setDate", null);
+                licenType = $("#carType li.active button").val();
+
+                licnExmCode = '';
+                if(addrText.data == 'undefined'){
+                    addrText.data = '';
+                    $("#placeAddrDiv").css("display" , "none");
+                }else{
+                    licnExmCode = e.currentTarget.parentElement.children.centerDtlCd.value;
+                    $("#lcexctCd").val(licnExmCode);
+                }
+                fnGetEduSchecule(getToday);
+                $("#datepicker").datepicker("refresh");
+                setTimeout(function(){$(".ui-state-active").removeClass("ui-state-active");},0);
+                $(".ui-datepicker-prev").prop("href","javascript:;");
+                $(".ui-datepicker-next").prop("href","javascript:;");
+                var tabAccTextCal = document.createTextNode('일월화수목금토 주간 단위의 1개월 달력 표');
+                var tabAccTagCal = document.createElement('caption');
+                tabAccTagCal.appendChild(tabAccTextCal);
+                $(".ui-datepicker-calendar").prepend(tabAccTagCal);
+            });
+        }
+
+        //스케줄 셋팅
+        function fnGetEduSchecule(apyexmYmd){
+        	$("#apyexmYmd").val(apyexmYmd);
+        	var formData = $("#licnsExamForm").serialize();
+            //시험장 코드
+            $.ajax({
+                async:false,
+                cache:false,
+                type:"POST",
+                dataType:"json",
+                url: "/drvLicnsExam/selectDrvLicnsExamScheduleListAx.do",
+                data : formData,
+                success:function(data){
+                    if(data.returnMessage == "success"){
+                        scheduleList = data.scheduleList;
+
+                        var ableDates = [];     //선택가능
+                        var fullDates = [];     //예약마감
+
+                        for(var i=0;i<scheduleList.length;i++){
+                            var schdl = scheduleList[i];
+
+                            var cnt = $("#onlineCd").val() == 2 ? parseInt(schdl.resCnt)+2 : parseInt(schdl.resCnt);        //예약인원
+                            var capa = parseInt(schdl.regPrnuCnt);   //정원 10
+
+                            if(cnt < capa){
+                                //예약가능
+                                ableDates.push(schdl.apyexmYmd);
+                            }else{
+                                //예약마감
+                                fullDates.push(schdl.apyexmYmd);
+                            }
+                        }
+                        //달력에 정보 셋팅
+                        fnDatepickerSetting(ableDates,[],fullDates);
+                    }else{
+                        fnCommonReturnPopup(data.returnMessageContent);
+                    }
+                },
+                error:function(){
+                    fnCommonReturnPopup('실패 에러가 발생했습니다.');
+                }
+            });
+        }
+    </script>
+<!-- e : 시험 일정/접수 - 시험 일정 현황 화면 script-->
+
+                    </div>
+                
+                <!-- e : contents-->
+            </div>
+            <div class="float-btn">
+                <a href="#container" class="go-top" aria-label="위로 이동" title="위로 이동">위로 이동</a>
+            </div>
+        </div>
+        <!-- s : footer-->
+        
+
+
+
+
+
+
+
+
+
+<style>
+	.btn-txt.sm[class*=ico-]::before, .btn-txt.sm[class*=ico-]::after {
+	    width: 1.8rem;
+	    height: 1.8rem;
+	}
+</style>
+<!-- s : 컨텐츠 메인 구조 > 하단 script -->
+<script type="text/javascript">
+    $(document).ready(function() {
+
+    });
+</script>
+<!-- e : 컨텐츠 메인 구조 > 하단 script -->
+
+<!-- s : 컨텐츠 메인 구조 > 하단 -->
+	<footer>
+	    <div class="foot-link">
+	        <div class="foot-link-wrap max-w">
+	            <div class="foot-select">
+	                <a href="javascript:;" class="sel" title="열림">운전면허시험장</a>
+	                <ul class="option">
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=61&amp;bcstIdx2=75')" title="새창으로 열림" style="height:2rem;">강남</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=61&amp;bcstIdx2=74')" title="새창으로 열림" style="height:2rem;">도봉</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=61&amp;bcstIdx2=76')" title="새창으로 열림" style="height:2rem;">강서</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=61&amp;bcstIdx2=73')" title="새창으로 열림" style="height:2rem;">서부</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=62&amp;bcstIdx2=77')" title="새창으로 열림" style="height:2rem;">부산남부</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=62&amp;bcstIdx2=78')" title="새창으로 열림" style="height:2rem;">부산북부</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=63&amp;bcstIdx2=79')" title="새창으로 열림" style="height:2rem;">대구</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=64&amp;bcstIdx2=80')" title="새창으로 열림" style="height:2rem;">인천</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&amp;bcstIdx2=81')" title="새창으로 열림" style="height:2rem;">용인</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&amp;bcstIdx2=82')" title="새창으로 열림" style="height:2rem;">안산</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=65&amp;bcstIdx2=83')" title="새창으로 열림" style="height:2rem;">의정부</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=66&amp;bcstIdx2=84')" title="새창으로 열림" style="height:2rem;">춘천</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=66&amp;bcstIdx2=85')" title="새창으로 열림" style="height:2rem;">강릉</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=66&amp;bcstIdx2=86')" title="새창으로 열림" style="height:2rem;">원주</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=66&amp;bcstIdx2=87')" title="새창으로 열림" style="height:2rem;">태백</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=67&amp;bcstIdx2=88')" title="새창으로 열림" style="height:2rem;">청주</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=67&amp;bcstIdx2=89')" title="새창으로 열림" style="height:2rem;">충주</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=67&amp;bcstIdx2=90')" title="새창으로 열림" style="height:2rem;">예산</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=68&amp;bcstIdx2=91')" title="새창으로 열림" style="height:2rem;">대전</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=69&amp;bcstIdx2=92')" title="새창으로 열림" style="height:2rem;">전북</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=69&amp;bcstIdx2=93')" title="새창으로 열림" style="height:2rem;">전남</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=69&amp;bcstIdx2=94')" title="새창으로 열림" style="height:2rem;">광양</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=70&amp;bcstIdx2=95')" title="새창으로 열림" style="height:2rem;">문경</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=70&amp;bcstIdx2=96')" title="새창으로 열림" style="height:2rem;">포항</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=70&amp;bcstIdx2=97')" title="새창으로 열림" style="height:2rem;">마산</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=71&amp;bcstIdx2=98')" title="새창으로 열림" style="height:2rem;">울산</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/content/view/MN05010523.do?bcstIdx1=72&amp;bcstIdx2=99')" title="새창으로 열림" style="height:2rem;">제주</button></li>
+
+	                </ul>
+	            </div>
+	            <div class="foot-select">
+	                <a href="javascript:;" class="sel" title="열림">tbn 교통방송</a>
+	                <ul class="option">
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=1')" title="새창으로 열림" style="height:2rem;">tbn 본부</button></li>
+                        <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=3')" title="새창으로 열림" style="height:2rem;">전남광주FM 97.3</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=2')" title="새창으로 열림" style="height:2rem;">부산FM 94.9</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=4')" title="새창으로 열림" style="height:2rem;">대구FM 103.9</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=5')" title="새창으로 열림" style="height:2rem;">대전FM 102.9</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=6')" title="새창으로 열림" style="height:2rem;">경인FM 100.5</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=7')" title="새창으로 열림" style="height:2rem;">강원FM 105.9</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=8')" title="새창으로 열림" style="height:2rem;">전북FM 102.5</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=9')" title="새창으로 열림" style="height:2rem;">울산FM 104.1</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=10')" title="새창으로 열림" style="height:2rem;">경남FM 95.5</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=11')" title="새창으로 열림" style="height:2rem;">경북FM 103.5</button></li> <!-- 2014.07.09 - 경북 추가 -->
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=12')" title="새창으로 열림" style="height:2rem;">제주FM 105.5</button></li> <!-- 2016.08.16 - 제주 추가 -->
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.tbn.or.kr/main.tbn?area_code=13')" title="새창으로 열림" style="height:2rem;">충북FM 103.3</button></li> <!-- 2021.03.05 - 충북 추가 -->
+	                </ul>
+	            </div>
+	            <div class="foot-select">
+	                <a href="javascript:;" class="sel" title="열림">시도지부</a>
+	                <ul class="option">
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=20')" title="새창으로 열림" style="height:2rem;">서울</button></li>
+                        <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=29')" title="새창으로 열림" style="height:2rem;">전남광주</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=21')" title="새창으로 열림" style="height:2rem;">부산</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=22')" title="새창으로 열림" style="height:2rem;">대구</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=23')" title="새창으로 열림" style="height:2rem;">인천</button></li>
+                        <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=27')" title="새창으로 열림" style="height:2rem;">대전·세종·충남</button></li>
+                        <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=32')" title="새창으로 열림" style="height:2rem;">울산·경남</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=24')" title="새창으로 열림" style="height:2rem;">경기</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=25')" title="새창으로 열림" style="height:2rem;">강원</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=26')" title="새창으로 열림" style="height:2rem;">충북</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=28')" title="새창으로 열림" style="height:2rem;">전북</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=31')" title="새창으로 열림" style="height:2rem;">경북</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.koroad.or.kr/main/board/8/board_list.do?bcstIdx1=60')" title="새창으로 열림" style="height:2rem;">제주</button></li>
+	                </ul>
+	            </div>
+	            <div class="foot-select">
+	                <a href="javascript:;" class="sel" title="열림">관련사이트 바로가기</a>
+	                <ul class="option">
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('http://www.police.go.kr')" title="새창으로 열림" style="height:2rem;">사이버경찰청</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('http://www.epeople.go.kr')" title="새창으로 열림" style="height:2rem;">국민신문고</button></li>
+	                    <!-- <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('http://sdgreenmom.dgweb.kr')" title="새창으로 열림" style="height:2rem;">녹색어머니 중앙회</button></li> -->
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.ncsc.go.kr:4018')" title="새창으로 열림" style="height:2rem;">국가사이버안보센터</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('http://www.utic.go.kr')" title="새창으로 열림" style="height:2rem;">도시교통정보센터</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.safetyreport.go.kr')" title="새창으로 열림" style="height:2rem;">안전신문고</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.gov.kr')" title="새창으로 열림" style="height:2rem;">정부24</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://www.nhis.or.kr')" title="새창으로 열림" style="height:2rem;">국민건강보험공단</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://taas.koroad.or.kr')" title="새창으로 열림" style="height:2rem;">교통사고분석시스템</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://library.koroad.or.kr')" title="새창으로 열림" style="height:2rem;">전자도서실</button></li>
+	                    <li><button type="button" class="btn sm btn-txt ico-go" onclick="window.open('https://trafficedu.koroad.or.kr')" title="새창으로 열림" style="height:2rem;">교통안전 교육센터</button></li>
+	                </ul>
+	            </div>
+	        </div>
+	    </div>
+	    <div class="footer-wrap max-w">
+	        <div class="foot-logo">
+	            <a href="/main.do" style="outline-offset:7px;"><img src="/resources/img/logo-gray.png" alt="한국도로교통공단 안전운전 통합민원"></a>
+	        </div>
+	        <div class="foot-info">
+	            <div class="foot-address">
+	                <address>(26466) 강원특별자치도 원주시 혁신로 2(반곡동) 한국도로교통공단</address>
+	                <p>사업자 등록번호 : 203-82-32086 한국도로교통공단 이사장 김희중</p>
+	                <p><strong>고객센터 1577-1120</strong><span> (수화상담 107) 외국어 상담(채팅) 카카오톡 「한국도로교통공단 고객센터」채널</span><p>
+	            </div>
+	            <div class="foot-cerify" style="padding-top:100px;">
+	                <span><a href="https://www.eprivacy.or.kr/front/certifiedSiteMark/certifiedSiteMarkPopup.do?certCmd=EP&certNum=2026-EP-N002" target="_blank" title="새창열림" class="btnImg" onclick="window.open(this.href,'seal','width=527, height=720, location=no, status=no, scrollbars=no'); return false;"><img style="width: 49px;height: 47px;"src="/resources/img/component/eprivacyplus_text.png" alt="개인정보보호 우수사이트(PRIVACY 인증마크)"></a></span>
+	                <span><a href="https://www.wa.or.kr/board/list.asp?BoardID=0006" target="_blank" title="새창열림" class="btnImg"><img style="width: 49px;height: 47px;"src="/resources/img/component/foot_img_certify2.png" alt="(사)한국장애인단체총연합회 한국정보접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)"></a></span>
+	            </div>
+	        </div>
+	        <!--PC-->
+	        <div class="foot-site-in" id="footSiteWeb">
+                <ul style="width:100%; display:flex;">
+                    <li style="width:10%;"><a href="https://www.koroad.or.kr/main/content/view/MN06010000.do" target="_blank" title="새창열림"><strong>개인정보처리방침</strong></a></li>
+                    <li style="padding-left:7px;width:10%;"><a href="https://www.koroad.or.kr/main/content/view/MN06020000.do" target="_blank" title="새창열림">이메일무단수집거부</a></li>
+                    <li style="padding-left:7px;width:8%;"><a href="https://www.koroad.or.kr/main/content/view/MN05040203.do" target="_blank" title="새창열림">임직원행동강령</a></li>
+                    <li style="padding-left:7px;width:9%;"><a href="javascript:fnCommonMovePage('/etGuide/selectEtGuide04.do','MN-PO-1712');" title="홈페이지 도움말 바로가기">홈페이지 도움말</a></li>
+                    <li style="padding-left:1px;width:5%;">
+                        <a href="#" class="w-link" data-bs-target="#modalPopupDiv"  data-bs-href="/menuManage/selectSitemapPop.do" data-bs-toggle="modal" data-bs-id="sitemapBtnFooter" id="sitemapBtnFooter" title="팝업 열기">사이트맵</a>
+                        <!--s: 모바일 링크-->
+                        <a href="javascript:showMobileHeaderMenuMove();" class="m-link" title="팝업 열기">사이트맵</a>
+                        <!--e: 모바일 링크-->
+                    </li>
+                    <li style="width:59%; text-align:right;">© 2026 KOROAD. All rights reserved.</li>
+                </ul>
+	        </div>
+	        <!--모바일-->
+	        <div class="foot-site-in" id="footSiteMobile">
+                <ul class="site-public">
+                    <li><a href="https://www.koroad.or.kr/main/content/view/MN06010000.do" target="_blank" title="새창열림"><strong>개인정보처리방침</strong></a></li>
+                    <li><a href="https://www.koroad.or.kr/main/content/view/MN06020000.do" target="_blank" title="새창열림">이메일무단수집거부</a></li>
+                    <li><a href="https://www.koroad.or.kr/main/content/view/MN05040203.do" target="_blank" title="새창열림">임직원행동강령</a></li>
+                    <li><a href="javascript:fnCommonMovePage('/etGuide/selectEtGuide04.do','MN-PO-1712');" title="홈페이지 도움말 바로가기">&nbsp;&nbsp;&nbsp;홈페이지 도움말</a></li>
+                    <li>
+                        <a href="#" class="w-link" data-bs-target="#modalPopupDiv"  data-bs-href="/menuManage/selectSitemapPop.do" data-bs-toggle="modal" title="팝업 열기">사이트맵</a>
+                        <!--s: 모바일 링크-->
+                        <a href="javascript:showMobileHeaderMenuMove();" class="m-link" title="팝업 열기">사이트맵</a>
+                        <!--e: 모바일 링크-->
+                    </li>
+                </ul>
+                <p>© 2026 KOROAD. All rights reserved.</p>
+            </div>
+	    </div>
+	</footer>
+<!-- e : 컨텐츠 메인 구조 > 하단 -->
+        <!-- e : footer-->
+    </div>
+
+    <!-- s : 모달팝업 -->
+    <div class="modal fade" id="modalPopupDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered" data-bs-config={backdrop:true}>
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 모달팝업 -->
+
+    <!-- s : 사진적합성결과 팝업 -->
+    <div class="modal fade" id="modalFaceResultDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered" data-bs-config={backdrop:true}>
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 사진적합성결과 팝업 -->
+
+    <!-- s : 알림팝업 -->
+    <div class="modal fade" id="modalAlertDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 알림팝업 -->
+
+    <!-- s : 확인팝업 -->
+    <div class="modal fade" id="modalConfirmDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 확인팝업 -->
+
+    <!-- s : 리턴팝업 -->
+    <div class="modal fade" id="modalReturnDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 리턴팝업 -->
+
+    <!-- s : 리턴홈팝업 -->
+    <div class="modal fade" id="modalReturnHomeDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 리턴홈팝업 -->
+
+    <!-- s : 리턴URL팝업 -->
+    <div class="modal fade" id="modalReturnUrlDiv" data-bs-backdrop="static" data-bs-keyboard="false">
+       <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+            </div>
+        </div>
+    </div>
+    <!-- e : 리턴URL팝업 -->
+
+    <!-- s : 출력폼 -->
+    <form name="ozForm" id="ozForm" method="post">
+        <input type="hidden" name="reportObj" id="reportObj"/>
+        <input type="hidden" name="isMobile" id="isMobile" value="N"/>
+    </form>
+    <!-- e : 출력폼 -->
+
+    <!-- s : 공통폼 -->
+    <form name="commonForm" id="commonForm" method="post" onsubmit="return false">
+        <input type="hidden" name="menuCd" id="menuCds" value=""/>
+        <input type="hidden" name="langFlag" id="langFlag"  value=""/>
+        <input type="hidden" name="bbscttSn" id="bbscttSns"/>
+        <input type="hidden" name="reMenuUrl" id="reMenuUrl"/>
+        <input type="hidden" name="reMenuCd" id="reMenuCd"/>
+        <input type="hidden" name="jobType" id="jobType"/>
+        <input type="hidden" name="lcnsNo" id="lcnsNos"/>
+        <input type="hidden" name="netfunnelKey" id="netfunnelKey" value="">
+        <input type="hidden" name="netfunnelYn" id="netfunnelYn" value="N">
+        <input type="hidden" name="actionId" id="actionId" value="">
+    </form>
+    <!-- e : 공통폼 -->
+
+    <!-- s : 슬라이드 스크립트-->
+    <script type="text/javascript">
+        $(function(){
+            //main accordian
+            $(".main-accro-list>li>a").click(function(){
+                $(".main-accro-list>li").removeClass("active");
+                $(this).parent("li").toggleClass("active");
+            });
+            //챗봇
+            $(".chatbot .close").click(function(){
+                $(".chat-wrap").addClass("hide");
+            });
+
+        });
+
+        //슬라이더 시작
+        function mainSlider() {
+            /****** top-banner 슬라이드 ******/
+            var topSlider = new Swiper(".top-banner .swiper-container", {
+                slidesPerView: 1,
+                spaceBetween: 0,
+                loop: false,
+                speed: 700,
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                },
+                navigation: {
+                    nextEl: ".top-banner .swiper-button-next",
+                    prevEl: ".top-banner .swiper-button-prev",
+                },
+                on: {
+                    init: function() { updatePagination(this, ".top-banner .slide-num"); },
+                    slideChange: function() { updatePagination(this, ".top-banner .slide-num"); },
+                },
+            });
+
+            /****** 공지 팝업 슬라이드 ******/
+            let notiSlider;
+            const noticeModal = document.querySelector(".notice-modal");
+
+            noticeModal.addEventListener("shown.bs.modal", function() {
+                if (!notiSlider) {
+                notiSlider = new Swiper(".notice-slider .swiper-container", {
+                    slidesPerView: 1,
+                    loop: false,
+                    speed: 700,
+                    /* 초기 정지상태로 주석처리
+                    autoplay: {
+                        delay: 3000,
+                        disableOnInteraction: false,
+                        },
+                    */
+                    pagination: {
+                        el: ".swiper-pagination",
+                    },
+                    observer: true,
+                    observeParents: true,
+                    navigation: {
+                        nextEl: ".notice-modal .swiper-button-next",
+                        prevEl: ".notice-modal .swiper-button-prev",
+                    },
+                    on: {
+                    init: function() {
+                        setTimeout(() => updatePagination(this, ".notice-modal .slide-num"), 50);
+                    },
+                    slideChange: function() {
+                        updatePagination(this, ".notice-modal .slide-num");
+                    },
+                    },
+                });
+
+                // 재생/정지
+                const btn = document.querySelector(".notice-play-btn");
+                if (btn) {
+                    let isPlaying = false;
+                    btn.textContent = "재생";
+                    btn.classList.add("play");
+
+                    btn.addEventListener("click", function () {
+                    if (!notiSlider) return;
+                    if (isPlaying) {
+                        notiSlider.autoplay.stop();
+                        btn.textContent = "재생";
+                        btn.classList.remove("pause");
+                        btn.classList.add("play");
+                    } else {
+                        notiSlider.autoplay.start();
+                        btn.textContent = "정지";
+                        btn.classList.remove("play");
+                        btn.classList.add("pause");
+                    }
+                    isPlaying = !isPlaying;
+                    });
+                }
+
+                } else {
+                notiSlider.update();
+                setTimeout(() => updatePagination(notiSlider, ".notice-modal .slide-num"), 50);
+                }
+            });
+
+            /****** 슬라이드 total 계산 ******/
+            function getRealTotal(swiper) {
+                if (!swiper || !swiper.slides) return 0;
+                if (swiper.params && swiper.params.loop) {
+                return Math.max(0, swiper.slides.length - (swiper.loopedSlides || 0) * 2);
+                }
+                return Array.from(swiper.slides).filter(s => !s.classList.contains("swiper-slide-duplicate")).length;
+            }
+
+            function updatePagination(swiper, selector) {
+                const container = document.querySelector(selector);
+                if (!container) return;
+
+                const current = (swiper && typeof swiper.realIndex === "number") ? swiper.realIndex + 1 : 1;
+                const total = getRealTotal(swiper);
+
+                const curEl = container.querySelector(".current");
+                const totEl = container.querySelector(".total");
+
+                if (curEl) curEl.textContent = current;
+                if (totEl) totEl.textContent = total;
+            }
+
+            /****** top-banner 재생/정지 버튼 ******/
+            const topBtn = document.querySelector(".top-play-btn");
+            if (topBtn) {
+                let isPlaying = true;
+                topBtn.textContent = "정지";
+                topBtn.classList.add("pause");
+
+                topBtn.addEventListener("click", function() {
+                if (isPlaying) {
+                    topSlider.autoplay.stop();
+                    topBtn.textContent = "재생";
+                    topBtn.classList.remove("pause");
+                    topBtn.classList.add("play");
+                } else {
+                    topSlider.autoplay.start();
+                    topBtn.textContent = "정지";
+                    topBtn.classList.remove("play");
+                    topBtn.classList.add("pause");
+                }
+                isPlaying = !isPlaying;
+                });
+            }
+       }
+
+        mainSlider();
+        /*슬라이더 끝*/
+
+        /*탑배너 접고 펼침*/
+        const btn = document.querySelector('.bnr-close');
+        const box = document.querySelector('.top-banner-cont');
+
+        btn.addEventListener('click', () => {
+            if (box.classList.contains('active')) {
+                //배너가 없을경우
+                var subBannerSize = '';
+                if(subBannerSize == "0"){
+                    var param  = {"popUpMsg":"알림팝업이 없습니다."};
+                    fnCommonAlertPopupReturn(param).then(function(result){
+                        if(result){
+                            $("#modalAlertDiv").modal("hide");
+                            setTimeout(function() {document.querySelector('.bnr-close').focus();}, 50);
+                            return;
+                        }
+                    });
+                    return;
+                }
+                // 닫기
+                box.classList.remove('active');
+                btn.textContent = "팝업닫기";
+                btn.classList.remove('active');
+            } else {
+                // 열기
+                box.classList.add('active');
+                btn.textContent = "팝업열기";
+                btn.classList.add('active');
+            }
+
+        });
+    </script>
+    <!-- e : 슬라이드 스크립트-->
+
+    <script defer src="/resources/js/common.js"></script>
+    
+</body>
+<!-- e : 컨텐츠 서브 -->
+</html>

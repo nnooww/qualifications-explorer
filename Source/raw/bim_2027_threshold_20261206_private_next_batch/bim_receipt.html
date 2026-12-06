@@ -1,0 +1,445 @@
+	<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="title" content="한국BIM평가원"/>
+<meta http-equiv="x-ua-Compatible" content="IE=edge">
+<meta name="description" content="BIM자격검정 시행 및 BIM 실무교육">
+<meta name="format-detection" content="telephone=no">
+<title>한국BIM평가원</title>
+<!--css-->
+<link type="text/css" rel="stylesheet" href="/html/css/common.css" />
+<link type="text/css" rel="stylesheet" href="/html/css/main.css" />
+<link type="text/css" rel="stylesheet" href="/html/css/sub.css" />
+
+<!--swiper-->
+<link rel="stylesheet" href="/common/css/swiper-bundle.min.css">
+<script src="/common/js/swiper/swiper-bundle.min.js"></script>
+
+
+<!--js-->
+<script language="javascript" type="text/javascript" src="/common/js/jquery-3.6.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/common.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/validate.js"></script>
+<script language="javascript" type="text/javascript" src="/common/tinymce/jquery.tinymce.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/tinymce/tinymce.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/malgns.js"></script>
+<script language="javascript" type="text/javascript" src="/common/cheditor/cheditor.js"></script>
+
+</head>
+	<body>
+		<div id="wrap">
+			<!-- skip_navi -->
+<div class="skip-navi">
+	<a href="#container" >본문 바로가기</a>
+	<a href="#gnb">주메뉴 바로가기</a>
+</div>
+<!-- //skip_navi-->
+
+<!-- header -->
+<header id="header" class="header">
+	<div class="header-inner">
+		<div class="header-top">
+			<div class="container">
+				<h1 class="logo"><a href="/index.jsp"><img src="../html/images/common/logo.png" alt="한국BIM교육평가원"></a></h1>
+				<ul class="util-box">
+					
+					<li><a href="../member/login.jsp">로그인</a></li>
+					<li><a href="../member/agreement.jsp">회원가입</a></li>
+					
+					
+					<li><a href="../exam/precautions.jsp">수험자 유의사항</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="header-btm">
+			<nav id="gnb" class="gnb">
+				<div class="container">
+					<ul class="dp1">
+						<li><a href="../intro/greeting.jsp" class="">기관안내</a>
+							<ul class="dp2">
+								<li><a href="../intro/greeting.jsp">인사말</a></li>
+								<li><a href="../intro/index.jsp">평가원 소개</a></li>
+								<li><a href="../intro/organize.jsp">조직구성</a></li>
+								<li><a href="../intro/location.jsp">오시는 길</a></li>
+								<li><a href="https://www.inup.co.kr/center/main/main1.jsp" target="_blank" rel="noopener noreferrer">BIM 교육센터</a></li>
+							</ul>
+						</li>
+						<li><a href="../qualification/archi.jsp" class="">자격안내</a>
+							<ul class="dp2">
+								<li><a href="../qualification/archi.jsp?area=archi01">BIM전문가 1급 (건축)</a></li>
+								<li><a href="../qualification/archi.jsp?area=archi02">BIM전문가 2급 (건축)</a></li>
+								<li><a href="../qualification/archi.jsp?area=archi03">BIM전문가 3급 (건축)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil01">BIM전문가 1급 (토목)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil02">BIM전문가 2급 (토목)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil03">BIM전문가 3급 (토목)</a></li>
+							</ul>
+						</li>
+						<li><a href="../exam/index.jsp" class="">원서접수</a>
+							<ul class="dp2">
+								<li><a href="../exam/index.jsp">시험일정</a></li>
+								<li><a href="../exam/receipt.jsp">시험접수</a></li>
+								<li><a href="../exam/receipt_check.jsp">원서접수 확인</a></li>
+								<li><a href="../exam/print.jsp">수험표 출력</a></li>
+							</ul>
+						</li>
+						<li><a href="../board/index.jsp?code=bimnotice" class="">고객지원</a>
+							<ul class="dp2">
+								<li><a href="../board/index.jsp?code=bimnotice">공지사항</a></li>
+								<li><a href="../exam/precautions.jsp">수험자 유의사항</a></li>
+								<li><a href="../board/index.jsp?code=bimfaq">자주하는 질문</a></li>
+							</ul>
+						</li>
+						<li><a href="../board/index.jsp?code=bimexam" class="">자료실</a>
+							<ul class="dp2">
+								<li><a href="../board/index.jsp?code=bimexam">시험정보</a></li>
+								<li><a href="../board/index.jsp?code=bimlearning">학습정보</a></li>
+								<li><a href="../board/index.jsp?code=bimquestion">공개문제</a></li>
+								<li><a href="../board/index.jsp?code=bimexample">자격활용사례</a></li>
+							</ul>
+						</li>
+						<li><a href="../mypage/receipt_list.jsp" class="">마이페이지</a>
+							<ul class="dp2">
+								<li><a href="../mypage/receipt_list.jsp">접수내역</a></li>
+								<li><a href="../mypage/acquire_list.jsp">취득내역</a></li>
+								<li><a href="../exam/inquire.jsp">시험결과</a></li>
+								<!-- <li><a href="../mypage/request_intro.jsp">자격증 신청</a></li> -->
+								<li><a href="../board/index.jsp?code=bimqna">1:1 문의</a></li>
+								<li><a href="../mypage/modify.jsp">회원정보관리</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="dp2-bg"></div>
+			</nav>
+		</div>
+	</div>
+</header>
+<!-- //header -->
+
+
+
+
+			<div id="container">
+				<div class="quick-list">
+	<a href="https://bim.inup.co.kr/"  target="_blank" rel="noopener noreferrer" ><img src="../html/images/common/img-quick-01.png" alt="BIM 온라인 강의 바로가기"></a>
+	<!-- <a href="#a"><img src="../html/images/common/img-quick-02.png" alt="자격증 활용현황 바로가기"></a> -->
+	<a href="javascript:void(0)" class="btn-top"><span>TOP</span></a>
+</div>
+				<div class="contents-wrap container">
+					<div class="lnb-menu">
+						<h2>원서접수</h2>
+						<ul>
+							<li class=""><a href="../exam/index.jsp">시험일정</a></li>
+							<li class="active"><a href="../exam/receipt.jsp">시험접수</a></li>
+							<li class=""><a href="../exam/receipt_check.jsp">원서접수 확인</a></li>
+							<li class=""><a href="../exam/print.jsp">수험표 출력</a></li>
+						</ul>
+					</div>
+					<div class="contents">
+						<div class="top-line">
+							<div class="title">시험접수</div>
+							<nav class="breadcrumb">
+								<ol class="breadcrumb">
+								  <li class="breadcrumb-item"><a href="/index.jsp"><i class="icon-home"></i></a></li>
+								  <li class="breadcrumb-item"><span>원서접수</span></li>
+								  <li class="breadcrumb-item"><span>시험접수</span></li>
+								</ol>
+							  </nav>
+						</div>
+						
+<div class="table-wrap">
+	<div class="tb">
+		<table>
+			<colgroup>
+				<col style="width:320px;">
+				<col>
+				<col style="width:80px;">
+				<col style="width:100px">
+				<col style="width:110px;">
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">시험명</th>
+					<th scope="col">접수기간</th>
+					<th scope="col">시험일</th>
+					<th scope="col">합격자 발표</th>
+					<th scope="col">원서접수</th>
+				</tr>
+			</thead>
+			<tbody>
+				
+				<tr>
+					<td>[2026년 수시 6회] BIM전문가 2급(건축) 수료(인천국제공항공사)</td>
+					<td>26.11.23 ~ 26.11.27</td>
+					<td>26.12.03</td>
+					<td>26.12.21</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 수시 6회] BIM전문가 2급(건축) 실기(인천국제공항공사)</td>
+					<td>26.11.23 ~ 26.11.27</td>
+					<td>26.12.03</td>
+					<td>26.12.21</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 정시 3회] BIM전문가 2급(건축) 실기(Tekla Structures)</td>
+					<td>26.10.06 ~ 26.10.09</td>
+					<td>26.11.07</td>
+					<td>26.12.10</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 정시 3회] BIM전문가 2급(건축) 실기</td>
+					<td>26.10.06 ~ 26.10.09</td>
+					<td>26.11.07</td>
+					<td>26.12.10</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 정시 3회] BIM전문가 2급(토목) 실기</td>
+					<td>26.10.06 ~ 26.10.09</td>
+					<td>26.11.07</td>
+					<td>26.12.10</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[정기 50회] BIM전문가 1급(건축) 면접</td>
+					<td>26.10.06 ~ 26.10.09</td>
+					<td>26.10.31</td>
+					<td>26.11.19</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[정기 50회] BIM전문가 1급(토목) 면접</td>
+					<td>26.10.06 ~ 26.10.09</td>
+					<td>26.10.31</td>
+					<td>26.11.19</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 수시 5회] BIM전문가 2급(토목) 필기(Bentley)</td>
+					<td>26.08.24 ~ 26.08.28</td>
+					<td>26.09.19</td>
+					<td>26.10.08</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 수시 5회] BIM전문가 2급(토목) 실기(Bentley)</td>
+					<td>26.08.24 ~ 26.08.28</td>
+					<td>26.09.19</td>
+					<td>26.10.08</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				<tr>
+					<td>[2026년 정시 3회] BIM전문가 2급(건축) 필기(Tekla Structures)</td>
+					<td>26.08.18 ~ 26.08.21</td>
+					<td>26.09.05</td>
+					<td>26.09.17</td>
+					<td>
+						
+						
+						
+						
+						
+						
+						<button type="button" class="btn btn-lightgray btn-exam">접수마감</button>
+						
+						
+						
+					</td>
+				</tr>
+				
+				
+			</tbody>	
+		</table>
+	</div>
+	<div class='page_box'><ul><li><div class='page_first_btn' title='First Page'><!----></div></li><li><div class='page_prev_btn' title='Previous 10 Pages'><!----></div></li><li><div class='page_p_btn' title='Previous Page'><!----></div></li><li class='page_margin'>&nbsp;</li><li><div class='page_number_btn_on'>1</div></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=2'><div class='page_number_btn'>2</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=3'><div class='page_number_btn'>3</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=4'><div class='page_number_btn'>4</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=5'><div class='page_number_btn'>5</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=6'><div class='page_number_btn'>6</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=7'><div class='page_number_btn'>7</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=8'><div class='page_number_btn'>8</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=9'><div class='page_number_btn'>9</div></a></li><li><div class='page_seperator'><!----></div></li><li><a href='/exam/receipt.jsp?page=10'><div class='page_number_btn'>10</div></a></li><li class='page_margin'>&nbsp;</li><li><a href='/exam/receipt.jsp?page=2' class='on'><div class='page_n_btn' title='Next Page'><!----></div></a></li><li><a href='/exam/receipt.jsp?page=11' class='on'><div class='page_next_btn' title='Next 10 Pages'><!----></div></a></li><li><a href='/exam/receipt.jsp?page=16' class='on'><div class='page_last_btn' title='Last Page'><!----></div></a></li><li style='clear:both; margin:0px; padding:0px; height:0px; border-width:0px; overflow-x:hidden; overflow-y:hidden;'></li></ul></div>
+</div>
+<script>
+function goReceipt(id) {
+	
+	alert("로그인이 필요한 서비스입니다.");
+	location.href = "/member/login.jsp?returl=https%3A%2F%2Fwww.bimkorea.or.kr%2Fexam%2Freceipt.jsp";
+	return;
+	
+
+	
+}
+</script>
+					</div>
+				</div>
+			</div>
+			<footer id="footer" class="footer">
+	<div class="foot-top">
+		<div class="container">
+			<div class="customer-center">
+				<strong class="title">고객센터</strong>
+				<p class="tel">02) 575-6144</p>	
+				<ul class="time">
+					<li><span>평일</span><p>AM 09:30 ~ PM 18:30</p></li>
+					<li><span>점심시간</span><p>PM 12:00 ~ PM 13:00</p></li>
+				</ul>
+				<p class="text-danger">토요일, 일요일 및 공휴일 휴무</p>
+			</div>
+			<div class="counsel">
+				<ul>
+					<li>
+						<a href="../board/index.jsp?code=bimqna"><img src="../html/images/common/foot-counsel-01.png" alt=""></a>
+						<span>문의하기</span>
+						<p>문의사항을 친절하게 답변드립니다.</p>
+						<a href="../board/index.jsp?code=bimqna" class="btn btn-md btn-lightgray">1:1 문의</a>
+					</li>
+					<li>
+						<a href="../board/index.jsp?code=bimfaq"><img src="../html/images/common/foot-counsel-02.png" alt=""></a>
+						<span>자주 하는 질문</span>
+						<p>궁금하신 점을 빠르게 해결하세요.</p>
+						<a href="../board/index.jsp?code=bimfaq" class="btn btn-md btn-lightgray">FAQ</a>
+					</li>
+					<li>
+						<a href="../board/index.jsp?code=bimexample" ><img src="../html/images/common/foot-counsel-03.png" alt=""></a>
+						<span>자격활용사례</span>
+						<p>BIM 전문가 활용 현황을 살펴보세요.</p>
+						<a href="../board/index.jsp?code=bimexample" class="btn btn-md btn-lightgray">자료실</a>
+					</li>
+
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="foot-btm">
+		<div class="container">
+			<img src="../html/images/common/logo.png" alt="한국BIM평가원">
+			<div class="info">
+				<div class="line link-menu">
+					<a href="../member/clause.jsp" >이용약관</a>
+					<a href="../member/privacy.jsp" style="font-weight:700;">개인정보처리방침</a>
+				</div>
+				<div class="line">
+					<span>서울특별시 서초구 마방로 10길 25 A동 1707호</span>
+				</div>
+				<div class="line">
+					<span>Tel. 02-575-6144</span><span>Copyright BIMKOREA 2014 All Rights Reserved.</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<div id="dim" class="dim"></div>
+
+		</div>
+	</body>
+	<div style="display:none;">
+		<iframe name="sysfrm" id="sysfrm" frameborder="0" width="0" height="0" src=""></iframe>
+	</div>
+</html>
+

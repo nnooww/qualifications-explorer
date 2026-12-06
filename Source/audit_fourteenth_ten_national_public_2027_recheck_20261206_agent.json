@@ -1,0 +1,236 @@
+{
+  "captured_at_kst": "2026-12-06T17:28:17+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new exact future exam date that applies to one of these qualification rows; no shared DB changes.",
+  "scope_limit": "No-date finding is limited to the cited official pages. 2025 KRIVET 'not currently administered' is not proof of legal repeal; current law and agency pages must be considered.",
+  "excluded_false_positives": [
+    "2027 목재교육전문가 양성과정 모집 is training enrollment, not the evaluation exam.",
+    "2027 한약사 exam is not 한약조제사/한약조제자격."
+  ],
+  "sources": [
+    {
+      "key": "forest_education_route",
+      "url": "https://edu.forest.go.kr/contentViewer.do?cntnsId=46&menuId=007001",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/forest_education_route.html",
+      "http_status": 200,
+      "sha256": "589049e966b2b47cac739a836c7461bd0bed6a7ad6ccd459c1fa67799383f2bf",
+      "bytes": 72209,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "forest_wood_home",
+      "url": "https://winz.forest.go.kr/usr/main.do",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/forest_wood_home.html",
+      "http_status": 200,
+      "sha256": "7312f7fa58c0092a7c9922b332520c581b404b2acda136e316265c1e29b1557c",
+      "bytes": 816987,
+      "visible_2027_occurrences": 4
+    },
+    {
+      "key": "krivet_2025_national_book",
+      "url": "https://www.krivet.re.kr/kor/sub.do?menuSn=12&pstNo=PB0000000699",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/krivet_2025_national_book.html",
+      "http_status": 200,
+      "sha256": "99640458f175970defc6f71edf962813681cc56d1696d41532180fff758dd8e1",
+      "bytes": 37333,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kuksiwon_herbal_compound",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2011/1/view.do?itm_seq=25&seq=7",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/kuksiwon_herbal_compound.html",
+      "http_status": 200,
+      "sha256": "28c515e6e7b77428590ca45c679c6cdd88974ebf3e9e59d59dbe4fee74b6c67e",
+      "bytes": 25034,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "law_aviation_types_2026",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1030999443",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/law_aviation_types_2026.html",
+      "http_status": 200,
+      "sha256": "4c29908ff8dfd037372f350049c942eb583c8772b8a967f4ea6f80ab72df8699",
+      "bytes": 14907,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "law_herbal_vendor_2026",
+      "url": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1032072495",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/law_herbal_vendor_2026.html",
+      "http_status": 200,
+      "sha256": "479842759c677f59a9faa44f923d1154fa08d3dd7ad15faef12e1c79957aed92",
+      "bytes": 19536,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "law_land_replotter",
+      "url": "https://www.law.go.kr/LSW/lsPdfPrint.do?ancYnChk=0&bylChaChk=N&efGubun=Y&efYd=20251001&joAllCheck=Y&joEfOutPutYn=on&lsiSeq=276431&mokChaChk=N",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/law_land_replotter.pdf",
+      "http_status": 200,
+      "sha256": "f393074c2304227c4422c71d94923e1309208732e072583d0733a8271eeb9584",
+      "bytes": 316985,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "ts_aviation_current",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02010200",
+      "path": "raw/fourteenth_ten_national_public_2027_recheck_20261206_agent/ts_aviation_current.html",
+      "http_status": 200,
+      "sha256": "03ff4a854dbb1a3ce2e962386052eca8d7df3271576d1e53a3c2935842020ed8",
+      "bytes": 70991,
+      "visible_2027_occurrences": 0
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:부조종사",
+      "name": "부조종사",
+      "grade": "비행기",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국교통안전공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "ts_aviation_current",
+        "law_aviation_types_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "2025 KRIVET 정보집은 현재 미시행이라 하나 2026 현행 항공안전법과 TS 안내는 부조종사를 자격·응시대상으로 유지. 법적 폐지 아님. 2027 확정 시험일 미확인."
+    },
+    {
+      "qualification_id": "NP:한약업사",
+      "name": "한약업사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "시·도",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "law_herbal_vendor_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "KRIVET은 현재 미시행이라고 하며 현행 약사법 제45조는 한약업사 허가를 유지. 법적 폐지와 달라 검색 제외 근거 아님. 다음 시·도 시험 공고 미확인."
+    },
+    {
+      "qualification_id": "NP:한약조제사",
+      "name": "한약조제사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "kuksiwon_herbal_compound"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "KRIVET은 현재 미시행이라고 하며 국시원 직종 페이지는 한약조제자격 접수·시험·발표 모두 추후공지. 2027 한약사 시험과 다른 자격. 법적 폐지로 단정하지 않음."
+    },
+    {
+      "qualification_id": "NP:항공기관사",
+      "name": "항공기관사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국교통안전공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "law_aviation_types_2026",
+        "ts_aviation_current"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "KRIVET은 현재 미시행이라고 하나 2026 항공안전법 제35조에 자격종류로 남음. TS 일반 안내의 열거에는 없음. 법적 폐지 아님, 2027 자격시험일 미확인."
+    },
+    {
+      "qualification_id": "NP:항공사",
+      "name": "항공사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국교통안전공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "law_aviation_types_2026",
+        "ts_aviation_current"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "KRIVET은 현재 미시행이라고 하나 2026 항공안전법 제35조에 자격종류로 남음. 항공사(항공항법사)를 일반 항공사 기업 또는 항공기관사와 혼동하지 않음."
+    },
+    {
+      "qualification_id": "NP:환지사",
+      "name": "환지사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "농림축산식품부",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book",
+        "law_land_replotter"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "KRIVET은 현재 미시행이라고 하나 농어촌정비법 제28조는 환지사 시험을 규정. 법적 폐지 아님, 새 시험 공고 미확인."
+    },
+    {
+      "qualification_id": "NP:수산물검사관",
+      "name": "수산물검사관",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립수산물품질관리원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book"
+      ],
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "KRIVET 정보집은 국립수산물품질관리원 입사 뒤 교육과정을 통해 자격 부여한다고 명시. 공개 모집형 전국 공통 자격시험일과 다름."
+    },
+    {
+      "qualification_id": "NP:축산물품질평가사",
+      "name": "축산물품질평가사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "축산물품질평가원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "krivet_2025_national_book"
+      ],
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "KRIVET 정보집은 축산물품질평가원 입사 뒤 교육과정을 통해 자격 부여한다고 명시. 공단 채용일을 자격시험일로 표시하지 않음."
+    },
+    {
+      "qualification_id": "NP:목재교육전문가",
+      "name": "목재교육전문가",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "지정양성기관(9곳)",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "forest_wood_home"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "목재정보서비스는 제13회 평가시험을 2026년 12월 5일로 공고했다. 2027 양성과정 모집기간(2027년 1월 3일까지)은 자격 평가시험일이 아님."
+    },
+    {
+      "qualification_id": "NP:산림교육전문가",
+      "name": "산림교육전문가",
+      "grade": "숲해설가, 유아숲지도사, 숲길등산지도사",
+      "family": "national_professional",
+      "managing_body_at_audit": "지정 양성기관(＇24.8월 기준 숲해설 32, 유아숲 19, 숲길등산 10)",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "forest_education_route"
+      ],
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "산림청 숲교육포털은 숲해설가·유아숲지도사·숲길등산지도사의 양성기관별 교육과 평가라고 안내. 기관별 일정이 달라 단일 전국 시험일 없음."
+    }
+  ],
+  "shared_database_written": false
+}

@@ -1,0 +1,161 @@
+{
+  "captured_at_kst": "2026-12-06T17:35:58+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No source-supported exact 2027 exam date for these six rows; no importer and no shared DB changes.",
+  "scope_limit": "These pages do not prove no future announcement exists elsewhere. DAPA's 2027 1급 eligibility must not be converted to an exam date. KRETA covers one railway discipline, not the full aggregate.",
+  "sources": [
+    {
+      "key": "dapa_2026_defense_manager_exam",
+      "url": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?bbsSeq=443&docSeq=58874&menuSeq=3031",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/dapa_2026_defense_manager_exam.html",
+      "http_status": 200,
+      "sha256": "33872916648f45370f6df4c771b1596cb11ef9154c7fc5ea6f9a84237fe8a2c9",
+      "bytes": 89089,
+      "visible_2027_occurrences": 0,
+      "provenance_note": null
+    },
+    {
+      "key": "dapa_2027_grade_eligibility",
+      "url": "https://www.dapa.go.kr/eduhome/defense/qualifications.jsp",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/dapa_2027_grade_eligibility.html",
+      "http_status": 200,
+      "sha256": "adebd830a84e4e8e0483c0d6fb89b64d3dc72f099beae3530e414532cfe3d18f",
+      "bytes": 17765,
+      "visible_2027_occurrences": 1,
+      "provenance_note": null
+    },
+    {
+      "key": "kidee_2026_clinical_nutrition_exam",
+      "url": "https://www.kidee2011.or.kr/board/uploaded/hz_board_notice/17691569161.pdf",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/kidee_2026_clinical_nutrition_exam.pdf",
+      "http_status": 200,
+      "sha256": "c3ef1f1db2d836e066afc3b3e2e408bf7dbfc9ee39602b1956ab9ba957f8a7ee",
+      "bytes": 342399,
+      "visible_2027_occurrences": 0,
+      "provenance_note": null
+    },
+    {
+      "key": "kna_2026_advanced_nursing_exam",
+      "url": "https://professional.hallym.ac.kr/bbs/professional/523/227982/download.do",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/kna_2026_advanced_nursing_exam.pdf",
+      "http_status": 200,
+      "sha256": "3d21f7708dc84b8c38739d8608d3da420afce2a3741b48c6a50d83d602d566dc",
+      "bytes": 370606,
+      "visible_2027_occurrences": 0,
+      "provenance_note": "대한간호협회 작성 공식 공고문의 한림대학교 보관 사본"
+    },
+    {
+      "key": "moj_2026_statement_assistant_training",
+      "url": "https://corrections.go.kr/bbs/moj/184/603872/artclView.do",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/moj_2026_statement_assistant_training.html",
+      "http_status": 200,
+      "sha256": "263359ac52526c226d521eb2cd0e51bba60ba108de7b084649a4f3d25b021f40",
+      "bytes": 27094,
+      "visible_2027_occurrences": 0,
+      "provenance_note": null
+    },
+    {
+      "key": "kreta_railway_qualification_standard",
+      "url": "https://kreta.kr/apply/qualify-standard.php",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/kreta_railway_qualification_standard.html",
+      "http_status": 200,
+      "sha256": "5a44786006c43c998c8bf6862ffabdddd4d96c4797a0ebe56069e752c7a3bf11",
+      "bytes": 46555,
+      "visible_2027_occurrences": 0,
+      "provenance_note": null
+    },
+    {
+      "key": "kimft_2026_maritime_exam",
+      "url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",
+      "path": "raw/targeted_national_public_2027_recheck_20261206_agent/kimft_2026_maritime_exam.html",
+      "http_status": 200,
+      "sha256": "05b1a937852a2f58b177c00fc6afd28bea006e3806785e75214ce9ed65b2731c",
+      "bytes": 94232,
+      "visible_2027_occurrences": 0,
+      "provenance_note": null
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:국방사업관리사",
+      "name": "국방사업관리사",
+      "grade": "무기체계(1, 2, 3급), 정보체계(1, 2, 3급)",
+      "family": "national_professional",
+      "managing_body_at_audit": "방위사업교육원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "dapa_2026_defense_manager_exam",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "방위사업청 제8회 2026년 검정은 11월 7일 2·3급 무기체계·정보체계 대상. 2027 1급 개시 가능성과 정확한 2027 시험일은 다른 문제이며, 해당 공고에 미래 날짜 없음.",
+      "secondary_sources": [
+        "dapa_2027_grade_eligibility"
+      ]
+    },
+    {
+      "qualification_id": "NP:임상영양사",
+      "name": "임상영양사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국영양교육평가원",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kidee_2026_clinical_nutrition_exam",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국영양교육평가원 공식 PDF는 2026 제15회 시행계획. 2027 제16회 날짜를 2026 일정으로부터 추정하지 않음.",
+      "secondary_sources": []
+    },
+    {
+      "qualification_id": "NP:전문간호사",
+      "name": "전문간호사",
+      "grade": "보건, 마취, 정신, 가정, 감염 관리, 산업, 응급, 노인, 중환자, 호스피스, 종양, 임상, 아동",
+      "family": "national_professional",
+      "managing_body_at_audit": "대한간호협회",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kna_2026_advanced_nursing_exam",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "대한간호협회 공식 시험표는 2026 제23회 1차·2차만 게시. 13개 분야 공통 2027 시험일 미확인.",
+      "secondary_sources": []
+    },
+    {
+      "qualification_id": "NP:진술조력인",
+      "name": "진술조력인",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "법무부",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "moj_2026_statement_assistant_training",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "법무부 공식 공고는 신규 양성교육 대상자 모집과 수료 후 자격 부여 절차. 양성교육 날짜를 전국 공통 자격시험으로 표시하지 않음.",
+      "secondary_sources": []
+    },
+    {
+      "qualification_id": "NP:철도안전전문기술자",
+      "name": "철도안전전문기술자",
+      "grade": "전기철도(특, 고, 중, 초급), 철도궤도(특, 고, 중, 초급), 철도신호(특, 고, 중, 초급), 철도차량(특, 고, 중, 초급)",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국전기철도기술협회, 한국철도신호기술협회, 한국철도시설협회, 한국철도차량엔지니어링",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kreta_railway_qualification_standard",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국전기철도기술협회는 전기철도 분야 교육 수료 시 검정시험 합격 기준을 안내. 전체 철도궤도·철도신호·철도차량 분야까지 같은 날짜로 일반화할 수 없음.",
+      "secondary_sources": []
+    },
+    {
+      "qualification_id": "NP:통신사",
+      "name": "통신사",
+      "grade": "1급(전파전자급, 전파통신급), 2급(전파전자급, 전파통신급), 3급(전파전자급, 전파통신급), 4급(전파전자급, 전파통신급)",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 4,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kimft_2026_maritime_exam",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국해양수산연수원 해기사 2026 정기·상시면접 일정은 통신사 등급/회차별 대상 확인을 요구. 2027 통신사 확정 회차 미확인.",
+      "secondary_sources": []
+    }
+  ],
+  "shared_database_written": false
+}

@@ -1,0 +1,397 @@
+{
+  "checked_at_kst": "2026-12-06T17:17:31+09:00",
+  "scope": "15 distinct high-acquirer private registrations with no saved future day",
+  "shared_database_modified": false,
+  "threshold_definition": "At least one official PQI grade-year >1,000 acquirers is a conservative lifetime lower bound, not an exact cumulative distinct-holder total.",
+  "qualification_count": 15,
+  "threshold_proven": 15,
+  "new_importable_future_events": 0,
+  "issuer_snapshots": {
+    "kita_trade_exam": {
+      "url": "https://newtradecampus.kita.net/page/user_certificate_exam1",
+      "response_url": "https://newtradecampus.kita.net/page/user_certificate_exam1",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_kita_trade_exam.html",
+      "bytes": 189546,
+      "sha256": "a899fbdd089d01a4218aa8a3c53aa4f343b3ab561fb3ecc03151de17be91746d"
+    },
+    "korcham_2027_exam_notice": {
+      "url": "https://license.korcham.net/customer/popupView.do?num=20543",
+      "response_url": "https://license.korcham.net/customer/popupView.do?num=20543",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_korcham_2027_exam_notice.html",
+      "bytes": 40157,
+      "sha256": "6e3d9f96e0a3c782144af35685f4c3c6b8b5cf33851c453840084d8f95c7f21c"
+    },
+    "kaim_hanja_calendar": {
+      "url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "response_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_kaim_hanja_calendar.html",
+      "bytes": 87786,
+      "sha256": "e7bbb0cb20609522c79774a8895451c9c8c975f175aa04eb60f3be5e1924928c"
+    },
+    "fp_qualification_home": {
+      "url": "https://cyber.fpkorea.com/main/index.jsp",
+      "response_url": "https://cyber.fpkorea.com/main/index.jsp",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_fp_qualification_home.html",
+      "bytes": 29429,
+      "sha256": "7959c3f2f4aee78515b1271cdabb77b6b4d81a9da788254ece81df5087128177"
+    },
+    "hanjin_license": {
+      "url": "https://www.hanjinsabre.com/Education/License",
+      "response_url": "https://www.hanjinsabre.com/Education/License",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_hanjin_license.html",
+      "bytes": 107707,
+      "sha256": "a7c147a971a6d8d11aa5b7c3ffec764adfd20e4c47bbc44b70e225927b0f8698"
+    },
+    "psa_freediving_courses": {
+      "url": "https://www.psaifreediving.com/services-4",
+      "response_url": "https://www.psaifreediving.com/services-4",
+      "status": 200,
+      "raw_path": "raw/private_diverse15_20261206_qnet_next_batch/issuer_psa_freediving_courses.html",
+      "bytes": 825846,
+      "sha256": "dd653bb977140fa425887dcf6fcc3f5c6d60a0207432eb2b21fa80a6afdde5f2"
+    }
+  },
+  "qualifications": [
+    {
+      "id": "P:2008-0013",
+      "name": "국제무역사",
+      "grades": "1급,2급",
+      "issuer": "한국무역협회",
+      "registration_number": "2008-0013",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=24",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0013.html",
+      "pqi_sha256": "4eb1244c4dc7b05abd930718f0cdc0d562d4a635857319ffa822837cf38ff862",
+      "max_single_grade_year": {
+        "year": 2021,
+        "grade": "1급",
+        "acquirers": 3256
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "checked_issuer_schedule_no_2027_round",
+        "official_url": "https://newtradecampus.kita.net/page/user_certificate_exam1",
+        "finding": "The issuer's checked exam page ends with the 2026-11-28 round 67. No 2027 round was verified on this page; an older round is not repeated into 2027.",
+        "existing_audit": "audit_private_2027_publication_state_20261206_private_high_agent.json"
+      }
+    },
+    {
+      "id": "P:2008-0218",
+      "name": "무역영어",
+      "grades": "1급,2급,3급",
+      "issuer": "대한상공회의소",
+      "registration_number": "2008-0218",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=370",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0218.html",
+      "pqi_sha256": "f6c54ffcdf5453302c0b75d305e703f968ff6d5cd616d5d65e15d5c83d6bc1c6",
+      "max_single_grade_year": {
+        "year": 2021,
+        "grade": "1급(공인)",
+        "acquirers": 4741
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "venue_specific_rolling_exam",
+        "official_url": "https://license.korcham.net/customer/popupView.do?num=20543",
+        "finding": "The official 2027 notice gives May, August and November Sundays for grade 1, with venue-specific openings. It does not establish a single qualification-wide exam day.",
+        "existing_audit": "audit_finance_private_2027_recheck_agent.json"
+      }
+    },
+    {
+      "id": "P:2008-0280",
+      "name": "한자어능력",
+      "grades": "1급,2급,3급,4급,5급,6급,7급,8급",
+      "issuer": "사단법인 한국정보관리협회",
+      "registration_number": "2008-0280",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=446",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0280.html",
+      "pqi_sha256": "c207f0f63f226256d9566320aaa1d6ea82b7d1f8d90c9d19339fdc28d5c61f04",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "8급",
+        "acquirers": 2880
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "checked_issuer_schedule_no_2027_round",
+        "official_url": "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+        "finding": "The issuer's checked calendar lists only four 2026 rounds, ending on 2026-11-21. No 2027 exam date was verified there.",
+        "existing_audit": "audit_private_2027_publication_state_20261206_private_high_agent.json"
+      }
+    },
+    {
+      "id": "P:2008-0429",
+      "name": "신용관리사",
+      "grades": "등급없음",
+      "issuer": "신용정보협회",
+      "registration_number": "2008-0429",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=584",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0429.html",
+      "pqi_sha256": "e1a441034d3b02a292f93d28fd7e72d307435c3d8f8b391e11409afae2e04a4a",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "등급없음(공인)",
+        "acquirers": 2040
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "issuer_future_notice_unverified",
+        "official_url": "https://www.cica.or.kr",
+        "finding": "The issuer's current full exam board could not be verified. A third-party 2027 forecast is not an official exam date.",
+        "existing_audit": "audit_finance_private_2027_recheck_agent.json"
+      }
+    },
+    {
+      "id": "P:2020-004171",
+      "name": "은퇴설계전문가(ARPS)",
+      "grades": "단일등급",
+      "issuer": "사단법인한국에프피협회",
+      "registration_number": "2020-004171",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=72120",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2020-004171.html",
+      "pqi_sha256": "1af4004b2fadac220e040a6c6e20f8569325eb06af8825e79b99df89f8cc20e8",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "단일등급",
+        "acquirers": 2325
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "official_exam_application_not_public_calendar",
+        "official_url": "https://cyber.fpkorea.com/main/index.jsp",
+        "finding": "Issuer home identifies registration 2020-004171 and links a separate ARPS exam application area. No public exact future day was verified. An old course page with another registration number was excluded."
+      }
+    },
+    {
+      "id": "P:2021-005427",
+      "name": "연금상담전문가",
+      "grades": "단일등급",
+      "issuer": "사단법인한국에프피협회",
+      "registration_number": "2021-005427",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=88704",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2021-005427.html",
+      "pqi_sha256": "9137aa30caead9fe2e931769aa44fa56cd497e341f4bdd62e660d3dc01cd58a0",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "단일등급",
+        "acquirers": 1842
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "official_exam_application_not_public_calendar",
+        "official_url": "https://cyber.fpkorea.com/main/index.jsp",
+        "finding": "Issuer home identifies registration 2021-005427 and links a separate CPE exam application area. No public exact future day was verified."
+      }
+    },
+    {
+      "id": "P:2008-0033",
+      "name": "병원행정사",
+      "grades": "등급없음",
+      "issuer": "(사)대한병원행정관리자협회",
+      "registration_number": "2008-0033",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=68",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0033.html",
+      "pqi_sha256": "75bcd5e9cb1f92b8904dc05ca1a266a05f3195a16501fffc54af523227139545",
+      "max_single_grade_year": {
+        "year": 2021,
+        "grade": "등급없음(공인)",
+        "acquirers": 2418
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "issuer_future_notice_unverified",
+        "official_url": "https://www.kcha.or.kr",
+        "finding": "The association's 2026 exam notice does not establish a 2027 date; the complete current issuer board was not verified.",
+        "existing_audit": "audit_private_2027_publication_state_20261206_private_high_agent.json"
+      }
+    },
+    {
+      "id": "P:2018-002754",
+      "name": "국제선항공예약",
+      "grades": "1급,2급",
+      "issuer": "한진세이버(주)",
+      "registration_number": "2018-002754",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51784",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2018-002754.html",
+      "pqi_sha256": "1c5ab44b8d0d58225890f59a49efd7c91e9c95bdb7e0f5b1bf11068d7fb4a7a1",
+      "max_single_grade_year": {
+        "year": 2019,
+        "grade": "1급",
+        "acquirers": 4629
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "course_linked_evaluation_no_common_day_verified",
+        "official_url": "https://www.hanjinsabre.com/Education/License",
+        "finding": "Issuer identifies the exact qualification, and course pages link assessment to training. Course starts are not a centrally fixed exam day."
+      }
+    },
+    {
+      "id": "P:2008-0389",
+      "name": "건강보험사",
+      "grades": "등급없음",
+      "issuer": "(사)대한병원행정관리자협회",
+      "registration_number": "2008-0389",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=69",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2008-0389.html",
+      "pqi_sha256": "e3b573ed4ad84e99bf5b123a645236da796587e5b0f4dc14981455bbbc84c0c0",
+      "max_single_grade_year": {
+        "year": 2018,
+        "grade": "등급없음",
+        "acquirers": 1394
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "issuer_future_notice_unverified",
+        "official_url": "https://www.kcha.or.kr",
+        "finding": "The 2026-11-08 sitting is past. No 2027 issuer exam day was verified; previous-year dates were not repeated.",
+        "existing_audit": "audit_finance_private_2027_recheck_agent.json"
+      }
+    },
+    {
+      "id": "P:2025-001566",
+      "name": "프리다이빙",
+      "grades": "유스프리다이버,오픈워터유스프리다이버,프리다이버,오픈워터프리다이버,어드밴스드프리다이버,마스터프리다이버,프리다이빙강사,프리다이빙응급처치,프리다이빙응급처치강사",
+      "issuer": "피에스에이 코리아",
+      "registration_number": "2025-001566",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=123760",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2025-001566.html",
+      "pqi_sha256": "70aab2ad35d82957dd802a5eaf8eacca9d9afc106fd38dd97825dcf5566ef0f2",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "프리다이버",
+        "acquirers": 3871
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "training_and_skill_assessment_no_common_day_verified",
+        "official_url": "https://www.psaifreediving.com/services-4",
+        "finding": "Issuer course and assessment materials did not publish a centrally fixed exam day for the registered grades."
+      }
+    },
+    {
+      "id": "P:2021-005939",
+      "name": "알파인스키지도자",
+      "grades": "레벨1,레벨2,레벨3,시니어레벨2",
+      "issuer": "사단법인 대한스키스노보드협회",
+      "registration_number": "2021-005939",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=88303",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2021-005939.html",
+      "pqi_sha256": "847de0fcd1be4ce73ddec4f2fbe8a160239697f18fa397564be076a64cb4bfd7",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "레벨1",
+        "acquirers": 2534
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "qualification_specific_future_round_unverified",
+        "official_url": "https://ski.sports.or.kr/",
+        "finding": "The association site was checked for a 2027 Alpine ski instructor certification round. General ski event dates were not treated as a qualification exam."
+      }
+    },
+    {
+      "id": "P:2019-003839",
+      "name": "임산부운동처방사",
+      "grades": "단일등급",
+      "issuer": "(주)맘스",
+      "registration_number": "2019-003839",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=65048",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2019-003839.html",
+      "pqi_sha256": "07205ceb87e55d12e24ab06aa1c437b55f44cd2d5de6ece4c6297ce380ece146",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "단일등급",
+        "acquirers": 2226
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "training_dates_excluded",
+        "official_url": "https://momsbodycare.com",
+        "finding": "2027 PEC training course dates found via issuer-related publicity are not a separately verified qualification exam day. No examination date was imported."
+      }
+    },
+    {
+      "id": "P:2017-001915",
+      "name": "퍼스널컬러컨설턴트",
+      "grades": "1급",
+      "issuer": "한국자격검정진흥원",
+      "registration_number": "2017-001915",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42085",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2017-001915.html",
+      "pqi_sha256": "c43db6942fd293cd9947d50821f41f57d824e931497ac01466deb707c3f8f54e",
+      "max_single_grade_year": {
+        "year": 2022,
+        "grade": "1급",
+        "acquirers": 8536
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "registered_course_not_matched",
+        "official_url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding": "The checked public course list did not identify this exact registration. Dates for other training courses were excluded."
+      }
+    },
+    {
+      "id": "P:2014-2881",
+      "name": "병원서비스코디네이터",
+      "grades": "등급없음",
+      "issuer": "한국서비스인증협회",
+      "registration_number": "2014-2881",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=11789",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2014-2881.html",
+      "pqi_sha256": "ad28f68922a57c53eef92236d832bec6371737089aa94ae9c919ccec1e990116",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "등급없음",
+        "acquirers": 1642
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "issuer_future_notice_unverified",
+        "official_url": "https://www.kservicecs.com",
+        "finding": "The issuer's current public exam area could not be fully verified; no 2027 exam date was imported."
+      }
+    },
+    {
+      "id": "P:2018-001749",
+      "name": "요양병원코디네이터",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2018-001749",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=52920",
+      "pqi_raw_path": "raw/private_diverse15_20261206_qnet_next_batch/2018-001749.html",
+      "pqi_sha256": "069fb0e61ebfa7e26a3c8b74585ffc86c66f307564638f66812a0b56702837c9",
+      "max_single_grade_year": {
+        "year": 2022,
+        "grade": "1급",
+        "acquirers": 7568
+      },
+      "threshold_over_1000_proven": true,
+      "count_policy": "One reported grade in one year; no summation across grades/years",
+      "issuer_review": {
+        "status": "registered_course_not_matched",
+        "official_url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+        "finding": "The checked education-provider list did not identify this exact registration, so other course dates were excluded."
+      }
+    }
+  ]
+}

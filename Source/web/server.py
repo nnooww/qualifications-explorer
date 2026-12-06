@@ -317,6 +317,10 @@ CHECKED_NO_DATE_SOURCE_KINDS = frozenset({
 # next schedule is unpublished. These exact qualifications have a checked
 # official notice or exam page explicitly covering the missing future date.
 CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
+    "NP:연구실안전관리사",
+    "NP:스마트농업관리사",
+    "P:2021-004248",
+    "P:2013-0972",
     "NT:기사:프레스금형기사",
     "NT:산업기사:궤도장비정비산업기사",
     "NT:산업기사:제품디자인산업기사",

@@ -1,0 +1,2008 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+	
+
+	<meta charset="UTF-8" />
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" >
+	<meta name="format-detection" content="telephone=no">
+
+	<link rel="shortcut icon" href="/images/favicon/favicon.ico" type="image/x-icon" />
+	<link rel="icon" href="/images/favicon/favicon.ico" type="image/x-icon" />
+
+	<meta name="description" content="경정, 미사경정공원, 경륜경정총괄본부, 경정가이드, 경주일정, 종합경주, 경주출주표, 경주결과, 경주배당률, 경주현황, 심판판정, 통계데이터, 선수조회, 선수전적비교, 신인선수, 선수현황, 순위정보, 상금정보, 경정영상관, 경주동영상, 경정뉴스, 경정인사이트, 대상경정방송, 모의베팅, 예상과 후기, 문화교실, 신고센터, 순위예측, 희망길벗, 경정훈련원 ">
+	<meta name="keywords" content="KBOAT, 미사경정공원, 경정, 스포츠, 경주, 일정, 출주표, 배당률, 베팅, 경정선수">
+	<meta name="author" content="경륜경정총괄본부">
+	<meta property="og:title" content="KCYCLE 경정 - KSPO">
+	<meta property="og:description" content="경정, 미사경정공원, 경륜경정총괄본부, 경정가이드, 경주일정, 종합경주, 경주출주표, 경주결과, 경주배당률, 경주현황, 심판판정, 통계데이터, 선수조회, 선수전적비교, 신인선수, 선수현황, 순위정보, 상금정보, 경정영상관, 경주동영상, 경정뉴스, 경정인사이트, 대상경정방송, 모의베팅, 예상과 후기, 문화교실, 신고센터, 순위예측, 희망길벗, 경정훈련원">
+	<meta property="og:image" content="/images/favicon/favicon.ico">
+	<meta property="og:url" content="https://www.kboat.or.kr/">
+
+	<title>KBOAT 경정</title>
+
+	<link rel="stylesheet" href="https://cast.kcycle.or.kr/kboat/common/css/swiper.css">
+	<link rel="stylesheet" href="https://cast.kcycle.or.kr/kboat/common/css/style.css?time=172806"/> 
+	<link rel="stylesheet" href="https://cast.kcycle.or.kr/kboat/common/css/component.css?time=172806"/>
+	<link rel="stylesheet" href="https://cast.kcycle.or.kr/kboat/common/css/module.css" />
+
+	<script type="text/javascript" src="https://cast.kcycle.or.kr/kboat/common/js/swiper.min.js"></script>
+	<script type="text/javascript" src="https://cast.kcycle.or.kr/kboat/common/js/common.js?time=172806"></script>
+
+	<!-- rMateChartH5 -->
+	<link rel="stylesheet" href="/static/rMateChartH5/css/rMateChartH5.css"/>
+
+	<script type="text/javascript" src="/static/js/jquery/jquery-3.7.0.min.js"></script>
+	<script type="text/javascript" src="/static/js/jquery/jquery.i18n.properties.min.js"></script>
+	<script type="text/javascript" src="/static/js/jquery/printThis.js"></script>
+
+	<!-- rMateChartH5 -->
+	<script language="javascript"  src="/static/rMateChartH5/rMateChartH5License.js"></script>
+	<script type="text/javascript" src="/static/rMateChartH5/rMateChartH5.js"></script>
+
+	<script type="text/javascript" src="/static/js/common-fn.js"></script>
+	<script type="text/javascript" src="/static/js/common-fetch.js"></script>
+	<script type="text/javascript" src="/static/js/common-validator.js"></script>
+
+	<script type="text/javascript" src="/static/js/common-member.js"></script>
+	<script type="text/javascript" src="/static/js/common-race.js"></script>
+	<script type="text/javascript" src="/static/js/common-racer.js"></script>
+	<script type="text/javascript" src="/static/js/common-video.js"></script>
+	<!-- rMateChartH5 custom -->
+	<script type="text/javascript" src="/static/js/common-chart.js"></script>
+
+	<script type="text/javascript">
+		let alertMessage = null;
+		if(alertMessage) {
+			alert(alertMessage);
+		}
+	</script>
+	<style>
+		pre {
+			white-space: pre-wrap;
+			max-width: 100%;
+		}
+	</style>
+
+</head>
+<body>
+	<div class="skip">
+		<a class="quickBtn" href="#container">본문바로가기</a>
+	</div>
+
+	<!-- 로딩영역 -->
+	<div class="loading">
+	<div class="modSmPopup" style="z-index: 9999">
+		<div class="popupDim">딤영역</div>
+		<div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+			<div class="popupContainer">
+				<div class="popupContArea">
+					<div class="popCont">
+						<!-- 팝업 컨텐츠 영역 -->
+						<div class="popImage">
+							<div class="imgMc"><img src="/images/contents/loading_boat.png" alt="로딩이미지 캐릭터"></div>
+						</div>
+
+						<div class="popTitle">
+							<h2>잠시만 기다려주세요!</h2>
+							<p>페이지를 불러오는 중입니다!</p>
+						</div>
+						<!-- //팝업 컨텐츠 영역 -->
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+	<!-- ./로딩영역 -->
+
+	<div class="wrap">
+		<div class="lytLayout">
+			<div class="layoutArea">
+
+				<!-- 상단영역 -->
+				<div class="layoutTop">
+					<!-- TOP -->
+					<div class="cptHeader">
+						
+	<div class="quickArea">
+		<div class="quickBox">
+			<ul class="guickMenuGroup">
+				<li class="item"><a href="https://www.speedon.or.kr" target="_blank" rel="noopener noreferrer">스피드온</a></li>
+				<li class="item"><a href="https://www.kcycle.or.kr" target="_blank" rel="noopener noreferrer">KCYCLE</a></li>
+				<li class="item"><a href="https://www.kspo.or.kr/kspo/main/main.do" target="_blank" rel="noopener noreferrer">국민체육진흥공단</a></li>
+				<li class="item"><a href="https://rsup.net/kspo" target="_self">원격지원</a></li>
+				<li class="item"><a href="https://eng.krace.or.kr" target="_self">ENG</a></li>
+				<li class="item">
+					<span class="txt">화면크기</span>
+					<button type="button" class="btnView minus" onclick="zoomView('minus');">작게</button>
+					<span class="viewPer">100%</span>
+					<button type="button" class="btnView plus" onclick="zoomView('plus');">크게</button>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="headArea">
+		<div class="headBox">
+			<div class="logoBox">
+				<button tyle="button" href="javascript: void(0)" onclick="fnMoveTo(&#39;/main&#39;)">
+					<svg xmlns="http://www.w3.org/2000/svg" width="138" height="26" viewBox="0 0 138 26" fill="none" class="logo">
+						<g clip-path="url(#clip0_1035_23381)">
+							<path d="M36.1666 0H30.5601C28.2759 0 26.4071 0.776438 25.3617 1.65973L11.8145 11.3759C12.8957 7.35836 13.9625 3.40493 14.8791 0H10.9624C8.53505 0 6.7593 0.733699 6.33684 2.09425L0 25.6296H3.90235C6.37265 25.6296 8.17704 24.8745 8.55653 23.4712V23.4855C9.337 20.5721 10.1962 17.3808 11.0698 14.154L18.9031 23.8986C19.6693 24.846 20.507 25.6296 23.2781 25.6296H29.264L19.0463 13.0214L36.1666 0Z" fill="#6F6F71"></path>
+							<path d="M134.005 7.159C135.809 7.159 137.048 6.14037 137.298 5.21434L137.993 2.84229H116.19C113.72 2.84229 111.922 3.59735 111.536 5.00064L110.898 7.15187H121.338H121.324L116.44 25.5015H118.195C120.636 25.5015 122.412 24.7678 122.827 23.393C123.443 21.1135 126.236 10.5141 127.145 7.14475H133.997L134.005 7.159Z" fill="#6F6F71"></path>
+							<path d="M78.5698 2.52173H77.4098C70.8295 2.52173 64.3208 6.77433 62.6238 12.9716L61.915 15.5502C60.2108 21.7404 64.3781 26.0001 70.9656 26.0001H72.1255C78.713 26.0001 85.2145 21.7404 86.9186 15.5502L87.6275 12.9716C89.3317 6.77433 85.1644 2.52173 78.5769 2.52173H78.5698ZM81.4554 13.8834L81.2048 14.7952C79.9803 19.2615 76.3214 21.6762 73.3141 21.6762H72.1828C69.1826 21.6762 66.8412 19.2615 68.0728 14.7952L68.3234 13.8834C69.5478 9.42419 73.2067 7.0094 76.214 7.0094H77.3454C80.3455 7.0094 82.6798 9.42419 81.4554 13.8834Z" fill="#6F6F71"></path>
+							<path d="M59.9174 9.68758C60.6693 6.13306 58.292 2.91333 54.1176 2.91333H43.1982C40.7852 2.91333 39.0166 3.63991 38.5798 4.99333L32.959 25.6936H49.1269C53.4302 25.6936 56.8313 24.0624 57.9483 19.8454C58.5283 17.6372 57.5474 15.3435 56.3301 14.5172C58.2992 13.6837 59.4234 11.9528 59.9031 9.68045L59.9174 9.68758ZM52.8216 19.1259C52.4779 20.3868 51.1389 21.4125 49.6353 21.4125H39.661L41 16.4191H50.9026C52.3776 16.4191 53.2082 17.7084 52.8144 19.1259H52.8216ZM54.8265 9.95114C54.4828 11.2191 52.9075 12.1451 51.6473 12.1451H42.1599L43.4846 7.19443H52.8431C54.6761 7.19443 55.1773 8.69032 54.8336 9.95114H54.8265Z" fill="#6F6F71"></path>
+							<path d="M105.757 20.9069L106.745 23.9058C107.11 25.017 108.006 25.6653 109.652 25.6653H112.882L105.134 2.84937H102.241C100.587 2.84937 99.3774 3.41923 98.5396 4.70142L85.2358 25.6653H88.1716C89.4103 25.6653 91.007 25.302 91.8376 23.9699L101.576 8.62635L104.175 16.3124H102.392C100.065 16.3124 99.0767 17.0674 98.2103 18.4921L96.6994 20.8784H105.75" fill="#6F6F71"></path>
+						</g>
+						<defs>
+							<clipPath id="clip0_1035_23381">
+								<rect width="138" height="26" fill="white"></rect>
+							</clipPath>
+						</defs>
+					</svg>
+				</button>
+			</div>
+			<ul class="myMenuGroup">
+				
+				<li class="item ico01">
+					<a href="javascript: void(0)" class="myLink" onclick="fnToggleIntgSearch()">통합검색</a>
+				</li>
+				<li class="item ico02">
+					<a href="/clinic/introduce" class="myLink">희망길벗</a>
+					<div class="myMenuArea">
+						<div class="myMenuBox">
+							<ul class="menuBox">
+								<li class="subItem">
+									<a href="/clinic/introduce">희망길벗 소개</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/history">희망길벗 연혁</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/talk">도박중독의 이해</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/selfdiagnosis">자가진단</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/faq">도박중독 FAQ</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/program">프로그램 안내</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/relatedsite">관련사이트</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/counsel">상담안내</a>
+								</li>
+								<li class="subItem">
+									<a href="/clinic/achive">희망길벗 아카이브</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</li>
+				<li class="item ico03">
+					<a href="/member/login" class="myLink">로그인</a>
+				</li>
+				<li class="item ico04">
+					<a href="/member/join" class="myLink">회원가입</a>
+				</li>
+				
+			</ul>
+		</div>
+	</div>
+
+	<!-- GNB -->
+	<div class="gnbArea">
+		<div class="gnbBox">
+			<ul class="depth1Group">
+				<li class="depth1Menu active">
+					<a href="/guide/about/introduce" class="depth1Name" target="_self">경정 가이드</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu active">
+									<a href="/guide/about/introduce" class="depth2Name" target="_self">경정 알아보기</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/guide/about/introduce" class="depth3Name" target="_self">경정안내</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/about/basic" class="depth3Name" target="_self">경정기초정보</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/about/raceprogress" class="depth3Name" target="_self">경주진행과정</a>
+										</li>
+										<li class="depth3Menu active">
+											<a href="/guide/about/components" class="depth3Name" target="_self">경정구성요소</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/guide/enjoy/ticketpurchase" class="depth2Name" target="_self">경정 즐겨보기</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/guide/enjoy/ticketpurchase" class="depth3Name" target="_self">경주권 구매 가이드</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/enjoy/racecard" class="depth3Name" target="_self">출주표 보는법</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/enjoy/dividendrateboard" class="depth3Name" target="_self">배당률 보는법</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/enjoy/ticketrefund" class="depth3Name" target="_self">경주권 환급·환불</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/guide/learn/racerule" class="depth2Name" target="_self">경정 지식쌓기</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/guide/learn/racerule" class="depth3Name" target="_self">경정시행규칙</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/learn/racetactics" class="depth3Name" target="_self">경정전법</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/learn/judgeequip" class="depth3Name" target="_self">심판판정</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/learn/dictionary" class="depth3Name" target="_self">경정용어사전</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/guide/learn/relatedlaw" class="depth3Name" target="_self">경륜·경정 관련법 안내</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/guide/predictpaper" class="depth2Name" target="_self">경정예상지</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="javascript: fnOpenWinPopup(&#39;모의베팅&#39;, &#39;/guide/mockbet&#39;)" class="depth2Name" target="_self">모의베팅</a>
+									
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/race/schedule" class="depth1Name" target="_self">경정 정보</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu">
+									<a href="/race/schedule" class="depth2Name" target="_self">경주일정</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/info" class="depth2Name" target="_self">종합경주정보</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/card/decision" class="depth2Name" target="_self">경주출주표</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/card/decision" class="depth3Name" target="_self">확정출주표</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/card/undecided" class="depth3Name" target="_self">미확정출주표</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/card/practice" class="depth3Name" target="_self">지정연습출주표</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/record/race" class="depth2Name" target="_self">모터/보트 정보</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/record/race" class="depth3Name" target="_self">경주기록</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/record/repair" class="depth3Name" target="_self">정비기록</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/result/general" class="depth2Name" target="_self">경주결과</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/dividendrate/final" class="depth2Name" target="_self">경주배당률</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/dividendrate/final" class="depth3Name" target="_self">최종배당률</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/dividendrate/decision" class="depth3Name" target="_self">확정배당률</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/state/breakingnews" class="depth2Name" target="_self">경주현황</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/state/breakingnews" class="depth3Name" target="_self">경주속보</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/state/news" class="depth3Name" target="_self">경주소식</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/state/inspect" class="depth3Name" target="_self">확정검사기록</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/judge/photo" class="depth2Name" target="_self">심판판정</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/judge/photo" class="depth3Name" target="_self">스타트/착순사진</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/judge/blackbox" class="depth3Name" target="_self">심판/심의방송</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/race/stats/dividendrate" class="depth2Name" target="_self">통계데이터</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/race/stats/dividendrate" class="depth3Name" target="_self">배당률 통계</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/stats/sales" class="depth3Name" target="_self">매출액 통계</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/stats/highdividend" class="depth3Name" target="_self">고배당 순위</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/race/stats/course" class="depth3Name" target="_self">코스별 승률</a>
+										</li>
+									</ul>
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/racer/info" class="depth1Name" target="_self">경정 선수</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu">
+									<a href="/racer/info" class="depth2Name" target="_self">선수조회</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/racer/compare" class="depth2Name" target="_self">선수전적비교</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/racer/state/synthesis" class="depth2Name" target="_self">선수현황</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/racer/state/synthesis" class="depth3Name" target="_self">종합현황</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/sanction" class="depth3Name" target="_self">제재선수</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/injury" class="depth3Name" target="_self">부상선수</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/absence" class="depth3Name" target="_self">기타결장</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/startviolation" class="depth3Name" target="_self">출발위반 현황</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/arrangepend" class="depth3Name" target="_self">연도별 주선보류 현황</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/state/specialpromotion" class="depth3Name" target="_self">특별승강급</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/racer/ranking/total" class="depth2Name" target="_self">순위정보</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/racer/ranking/total" class="depth3Name" target="_self">전체성적순위</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/ranking/winaccrued" class="depth3Name" target="_self">다승순위</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/racer/prize/pymtinfo" class="depth2Name" target="_self">상금정보</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/racer/prize/pymtinfo" class="depth3Name" target="_self">상금지급정보</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/racer/prize/ranking" class="depth3Name" target="_self">상금순위</a>
+										</li>
+									</ul>
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/broadcast/videoroom" class="depth1Name" target="_self">경정 영상관</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu">
+									<a href="/broadcast/videoroom" class="depth2Name" target="_self">경정 영상관</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/broadcast/racevideo" class="depth2Name" target="_self">경주동영상</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/broadcast/kboatnews" class="depth2Name" target="_self">경정뉴스</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/broadcast/insite" class="depth2Name" target="_self">경정 인사이트</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/broadcast/grand" class="depth2Name" target="_self">대상경정방송</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/broadcast/judgevideo" class="depth2Name" target="_self">심판판정영상설명회</a>
+									
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/customerplaza/predictreview" class="depth1Name" target="_self">고객광장</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu">
+									<a href="/customerplaza/predictreview" class="depth2Name" target="_self">예상과 후기</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/culture" class="depth2Name" target="_self">문화교실</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/notice" class="depth2Name" target="_self">공지사항</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="https://www.kspo.or.kr/kspo/main/contents.do?menuNo=200244" class="depth2Name" target="_blank">고객헌장</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/voc" class="depth2Name" target="_self">고객의 소리</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/faq" class="depth2Name" target="_self">자주묻는질문</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/event/info" class="depth2Name" target="_self">행사안내</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/customerplaza/event/info" class="depth3Name" target="_self">이벤트</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/customerplaza/eventracer" class="depth3Name" target="_self">인기선수 이벤트경주 투표</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/report/guide" class="depth2Name" target="_self">경륜경정 신고센터</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/customerplaza/report/guide" class="depth3Name" target="_self">신고센터 안내</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/customerplaza/report/lostticket" class="depth3Name" target="_self">분실경주권 신고</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/customerplaza/report/cheater" class="depth3Name" target="_self">부정행위자 신고</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/customerplaza/report/malfeasant" class="depth3Name" target="_self">경륜·경정 불법 현장 신고</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/customerplaza/report/illegalsite" class="depth3Name" target="_self">경륜·경정 불법 사이트 신고</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="https://www.kspo.or.kr/kspo/serviceCenter/reportCenter/list.do?menuNo=200013" class="depth3Name" target="_blank">부조리 신고센터</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="https://www.kspo.or.kr/kspo/serviceCenter/reportCenter/list.do?menuNo=200013" class="depth3Name" target="_blank">예산낭비 신고센터</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/customerplaza/terms/use" class="depth2Name" target="_self">약관</a>
+									
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/company/press" class="depth1Name" target="_self">총괄본부</a>
+					<div class="depth2Area">
+						<div class="depth2Box">
+							<ul class="depth2Group">
+								<li class="depth2Menu">
+									<a href="/company/press" class="depth2Name" target="_self">보도자료</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/company/bi" class="depth2Name" target="_self">BI소개</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/company/branch" class="depth2Name" target="_self">지사안내</a>
+									
+								</li>
+								<li class="depth2Menu">
+									<a href="/company/park/introduce" class="depth2Name" target="_self">미사경정공원</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/company/park/introduce" class="depth3Name" target="_self">경정공원 소개</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/park/facility" class="depth3Name" target="_self">시설안내</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/park/direction" class="depth3Name" target="_self">오시는길</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/company/trainingcenter/introduce" class="depth2Name" target="_self">경정훈련원</a>
+									<ul class="depth3Group">
+										<li class="depth3Menu">
+											<a href="/company/trainingcenter/introduce" class="depth3Name" target="_self">경정훈련원 소개</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/trainingcenter/loadmap" class="depth3Name" target="_self">선수 로드맵</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/trainingcenter/curriculum" class="depth3Name" target="_self">교육과정 안내</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/trainingcenter/cadet" class="depth3Name" target="_self">후보생 졸업현황</a>
+										</li>
+										<li class="depth3Menu">
+											<a href="/company/trainingcenter/direction" class="depth3Name" target="_self">오시는 길</a>
+										</li>
+									</ul>
+								</li>
+								<li class="depth2Menu">
+									<a href="/company/reservedseat" class="depth2Name" target="_self">지정좌석실</a>
+									
+								</li>
+							</ul>
+							<div class="bnBox">
+								<div class="imgBox">
+									<img src="/images/thum/thum_head.png" alt="메뉴 대표 이미지">
+								</div>
+								<div class="textBox">
+									<p>나를 지키는 구매상한선 준수,<br>즐거운 여가의 시작!</p>
+								</div>
+<!--								<div class="moreBox">-->
+<!--									<a href="#">자세히보기</a>-->
+<!--								</div>-->
+							</div>
+						</div>
+					</div>
+				</li>
+				<li class="depth1Menu">
+					<a href="/rankingpredict" class="depth1Name" target="_self">순위예측</a>
+					
+				</li>
+				
+			</ul>
+			<button type="button" class="allMenu" onclick="fnToggleSiteMap()">전체메뉴</button>
+		</div>
+	</div>
+
+	<!-- All Menu -->
+	<div class="allMenuWrap">
+		
+	</div>
+
+	<div id="logoutTime" class="modAlertPopup"> <!-- class - on : 팝업오픈 -->
+		<div class="popupDim">딤영역</div>
+		<div class="popupArea">
+			<div class="popupInMotion">
+				<div class="popupContainer">
+					<div class="popupContArea">
+						<button class="btnPopClose" onclick="closePopup('logoutTime');">닫기</button>
+						<div class="popCont">
+							<!-- 팝업 컨텐츠 영역 -->
+							<p class="alertDt">
+								고객님의 안전한 개인정보보호를 위해 로그인 후<br> 30분간 사용이 없으실 경우 자동으로 로그아웃 됩니다.
+								로그아웃을 원하시지 않으시면 [로그인 연장]을 <br>클릭해주세요
+							</p>
+							<!-- //팝업 컨텐츠 영역 -->
+						</div>
+						<!-- 팝업 하단 영역 -->
+						<div class="popBtm">
+							<button type="button" class="btn gLine" onclick="fnMember.logout()">로그아웃</button>
+							<button type="button" class="btn Primary" onclick="fnMember.session.refresh(); closePopup('logoutTime');">로그인 연장</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<input type="hidden" id="activeMenu" value="/guide/about/components">
+
+	<script type="text/javascript">
+		const activeMenu = document.querySelector("#activeMenu");
+		const BASE_URL = activeMenu ? activeMenu.value : "";
+
+		const fnRace   = new fnCmmRace(BASE_URL);
+		const fnRacer  = new fnCmmRacer(BASE_URL);
+
+		async function fnToggleSiteMap() {
+			const fragment = document.querySelector(".allMenuWrap");
+			if(fragment.children.length == 0) {
+				const result = await fnFetch.get("/cmm/menu/sitemap?path=" + BASE_URL);
+				$(fragment).replaceWith(result);
+
+				all1MenuAction();
+				document.querySelector("body").style.cssText = "height:100%; min-height:100%; overflow:hidden !important;";
+			}
+		}
+	</script>
+
+					</div>
+					<!-- ./TOP -->
+					<!-- 퀵메뉴 -->
+					<div class="cptQuickMenu ">
+						
+	<div class="quickHead">
+		<div class="headTit">나의 활동지수</div>
+		
+		<a href="/member/login" class="linkLogin">로그인</a> <!-- 로그아웃 시 노출 -->
+	</div>
+	<ul class="quickBtns">
+		<li class="quickItem">
+			
+			<a class="quickIco ico01" href="/race/card/decision">경주출주표</a>
+		</li>
+		<li class="quickItem">
+			
+			<a class="quickIco ico02" href="/broadcast/racevideo">경주동영상</a>
+		</li>
+		<li class="quickItem">
+			
+			<a class="quickIco ico03" href="/race/result/general">경주결과</a>
+		</li>
+		<li class="quickItem">
+			
+			<a class="quickIco ico04" href="/race/dividendrate/final">경주배당률</a>
+		</li>
+		<li class="quickItem">
+			
+			<a class="quickIco ico05" href="/customerplaza/predictreview">예상과후기</a>
+		</li>
+		<li class="quickItem">
+			
+			<a class="quickIco ico13" href="https://m.speedon.or.kr/appdown.html">스피드온설치</a>
+		</li>
+
+	</ul>
+	<button type="button" class="btnTop">TOP</button>
+
+					</div>
+					<!-- ./퀵메뉴 -->
+				</div>
+				<!-- ./상단영역 -->
+
+				<!-- 통합검색영역 -->
+				
+	<script type="text/javascript">
+		//상단 검색창 활성화 토글
+		async function fnToggleIntgSearch() {
+			const intgSearch = document.querySelector("#intg-search");
+			if(intgSearch) {
+				if(intgSearch.style.display == "none") {
+					intgSearch.style.display = "block";
+					intgSearch.classList.add("on");
+					document.documentElement.classList.add('fixScroll');
+
+					document.querySelector("#keyword").focus();
+
+					try {
+						//최근검색어 + 인기검색어
+						const result = await fnFetch.get("/search/integrated/keyword/recent-popular");
+						const fragment = document.querySelector(".keywordRecentPopular");
+						$(fragment).replaceWith(result);
+
+						const len = $(result).find(".swiper-slide").length;
+						if(len > 0) {
+							new Swiper('.schStxSlide', {
+								slidesPerView: 'auto',
+								freeMode: true,
+								loop: true,
+								navigation: {
+									prevEl: ".schStxSlidePage .prev",
+									nextEl: ".schStxSlidePage .next",
+								},
+							});
+						}
+					} catch (e) {
+						console.error(e);
+					}
+				} else {
+					intgSearch.style.display = "none";
+					intgSearch.classList.remove("on");
+					document.documentElement.classList.remove('fixScroll');
+				}
+			}
+		}
+
+		//키워드 자동 완성
+		async function fnKewordAutoComplete(_this) {
+			try {
+				const schBox = _this.closest(".schBox");
+				const schBoxRel = schBox.querySelector(".schBoxRel");
+				schBoxRel.style.display = "none";
+
+				const keyword = _this.value;
+				if(!keyword) {
+					return;
+				}
+
+				schBoxRel.style.display = "block";
+
+				const formData = new FormData();
+				formData.append("query", keyword);
+				const result = await fnFetch.post("/search/integrated/keyword/auto-complete", formData);
+
+				$(schBoxRel).empty();
+				if(result.length == 0) {
+					schBoxRel.style.display = "none";
+				} else {
+					schBoxRel.style.display = "block";
+					$(schBoxRel).append(result);
+				}
+			} catch (e) {
+				console.error(e);
+			}
+		}
+
+		//키워드 검색
+		function fnKewordSearch(keyword) {
+			if(!keyword) {
+				keyword = document.querySelector("#keyword").value;
+			}
+			if(!keyword) {
+				alert("검색어를 입력해주세요.");
+				document.querySelector("#keyword").focus();
+				return;
+			}
+			fnMoveTo("/search/integrated?query=" + keyword);
+		}
+
+		//최근검색어 단일 삭제
+		async function fnRemoveMyKeyword(flag, keyword) {
+			try {
+				const formData = new FormData();
+				formData.append("query", keyword);
+
+				const url = fnGetUrl("/search/integrated/keyword/recent/delete", flag);
+				const result = await fnFetch.post(url, formData);
+				const fragment = document.querySelector(".keywordRecent" + flag);
+				$(fragment).replaceWith(result);
+
+				const len = $(result).find(".swiper-slide").length;
+				if(len > 0) {
+					new Swiper('.schStxSlide', {
+						slidesPerView: 'auto',
+						freeMode: true,
+						loop: true,
+						navigation: {
+							prevEl: ".schStxSlidePage .prev",
+							nextEl: ".schStxSlidePage .next",
+						},
+					});
+				}
+			} catch (e) {
+				console.error(e);
+			}
+		}
+
+		//최근검색어 전체 삭제
+		async function fnRemoveAllMyKeyword(flag) {
+			try {
+				const url = fnGetUrl("/search/integrated/keyword/recent/delete-all", flag);
+				const result = await fnFetch.post(url);
+				const fragment = document.querySelector(".keywordRecent" + flag);
+				$(fragment).replaceWith(result);
+
+				const len = $(result).find(".swiper-slide").length;
+				if(len > 0) {
+					new Swiper('.schStxSlide', {
+						slidesPerView: 'auto',
+						freeMode: true,
+						loop: true,
+						navigation: {
+							prevEl: ".schStxSlidePage .prev",
+							nextEl: ".schStxSlidePage .next",
+						},
+					});
+				}
+			} catch (e) {
+				console.error(e);
+			}
+		}
+	</script>
+	<div class="cptSchHd" id="intg-search" style="display: none">
+		<div class="mView">
+			<div class="mTit">통합검색</div>
+			<button type="button" class="mSchHdClose" onclick="fnToggleIntgSearch()"></button>
+		</div>
+		<div class="schDim"></div>
+		<button type="button" class="schHdClose" onclick="fnToggleIntgSearch()"></button>
+		<div class="cptArea">
+			<div class="inCont">
+				<h2><b>찾으시는 정보</b>를<span class="blk"></span> 입력해주세요.</h2>
+				<div class="schBox">
+					<input type="text" class="schFrmIpt" placeholder="검색어를 입력하세요." title="검색어" id="keyword" oninput="fnKewordAutoComplete(this)" maxlength="30" onkeypress="if(event.keyCode==13){fnKewordSearch(); return false;}" autocomplete="off">
+					<button type="button" class="schFrmIptBtn" onclick="fnKewordSearch();">검색</button>
+					<div class="schBoxRel" style="display: none">
+						
+					</div>
+				</div>
+				<div class="keywordRecentPopular">
+					<div class="comSchStx keywordRecent1">
+						<div class="schStx">
+							<div class="schTit">
+								<h3>최근 검색어</h3>
+								 <!-- 20241127 수정 -->
+							</div>
+
+							<div class="schStxRst">
+								
+								<p class="noStxRst">최근 검색어가 없습니다.</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="comPopularStx keywordPopular">
+						<div class="schStx">
+							<div class="schTit">
+								<h3>인기 검색어</h3>
+								<div class="ri time"></div>
+							</div>
+							<div class="schStxRst">
+								
+								<p class="noStxRst">인기 검색어가 없습니다.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+				<!-- ./통합검색영역 -->
+
+				<!-- 중단영역 -->
+				<div class="layoutContainer" id="container">
+					<!-- 서브 콘텐츠 영역 -->
+					<div class="layoutSubCont">
+						<!-- 서브 탑 (타이틀) -->
+						
+	<div class="cptSubTop bg01">
+		<div class="subTopArea">
+			<ul class="location">
+				<li class="item"><a href="/main">홈</a></li>
+				<li class="item">
+					<a href="/guide/about/introduce">경정 가이드</a>
+				</li>
+				<li class="item">
+					<a href="/guide/about/introduce">경정 알아보기</a>
+				</li>
+				
+			</ul>
+			<div class="subTitle">
+				<a href="/guide/about/components">
+					<h1>경정구성요소</h1>
+				</a>
+			</div>
+			<div class="subText">
+				
+					<p>알면 알수록 재미가 두배!<br/><b>경정이 어떻게 구성되어 있는지 알아봐요.</b></p>
+				
+				
+			</div>
+			<ul class="addFunc">
+				<li class="item print">
+					<button type="button" class="btnPrint" onclick="fnPrint();">프린트</button>
+				</li>
+				<li class="item share">
+					<button type="button" class="btnShare" onclick="fnClipboard();">공유</button>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+						<!-- ./서브 탑 (타이틀) -->
+
+						<!-- 서브 컨텐츠 (내용) -->
+						
+    <div class="layoutContArea">
+
+        <div class="comSubInfo">
+            <h2 class="infoTit">빠른 스피드! 예측불가 경정을 더 자세히 알아봐요. </h2>
+            <p class="info">경정은 여러가지 변수가 작용하여 예측하기 힘든 결과가 나오기도 해요. 타 스포츠보다 추리해야할 요소가 많은 경정 경기를 이해하기 유용한 정보들을 안내드려요.</p>
+        </div>
+
+        <div class="modTab">
+            <div class="tabMenuGroup tabSwiper toMob">
+                <ul class="tabMenu swiper-wrapper">
+                    <li class="tabItem swiper-slide">
+                        <button type="button" class="tabName on" title="탭메뉴">경정장</button>
+                    </li> <!-- addClass - on : 메뉴 선택됨 -->
+                    <li class="tabItem swiper-slide">
+                        <button type="button" class="tabName" title="탭메뉴">선수</button>
+                    </li>
+                    <li class="tabItem swiper-slide">
+                        <button type="button" class="tabName" title="탭메뉴">심판</button>
+                    </li>
+                    <li class="tabItem swiper-slide">
+                        <button type="button" class="tabName" title="탭메뉴">모터보트</button>
+                    </li>
+                </ul>
+            </div>
+            <div class="tabDirection">
+                <div class="tabBtn alignL">
+                    <button type="button" class="prev">이전</button>
+                </div>
+                <div class="tabBtn alignR">
+                    <button type="button" class="next">다음</button>
+                </div>
+            </div>
+            <div class="tabContianer">
+                <div class="tabCont on"><!-- addClass - on : 컨텐츠 노출 -->
+                    <!-- 탭 컨텐츠1 -->
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>경주시설 및 장비</h2>
+                            </div>
+
+                            <div class="comImgBox">
+                                <div class="imgWrap">
+                                    <img alt="경정 경주시설 및 장비 이미지." src="/images/contents/cont21_01_01_04_001.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptOrderGuide col3">
+                        <div class="guideArea">
+                            <div class="comTitH2">
+                                <h2>한눈에 보는 경주장</h2>
+                            </div>
+
+                            <div class="imgGuide noLine"> <!--class 'noLine' : 상단 구분선 없음 -->
+                                <ul class="guideGroup">
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="센터폴 사진" src="/images/contents/cont21_01_01_04_002.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">01</span> <!--class 'round' : 원형 마크 넘버링-->
+                                            <span class="txt">센터폴</span>
+                                        </p>
+                                        <p class="desc">출발과 도착을 확인하는 기준이 되는 중심 기둥</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="표지폴 사진" src="/images/contents/cont21_01_01_04_003.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">02</span>
+                                            <span class="txt">표지폴</span>
+                                        </p>
+                                        <p class="desc">수면상 위치를 표시하는 기둥으로 5m, 45m,80m, 100m로 구분</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="표지판 사진" src="/images/contents/cont21_01_01_04_004.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">03</span>
+                                            <span class="txt">표지판</span>
+                                        </p>
+                                        <p class="desc">출발지점의 위치를 확인해주는 표시로 5m, 45m,85m, 100m, 150m 구분</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="턴마크 사진" src="/images/contents/cont21_01_01_04_005.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">04</span>
+                                            <span class="txt">턴마크</span>
+                                        </p>
+                                        <p class="desc">선회 지정을 표시(지름110cm, 높이95cm)</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="공중선 사진" src="/images/contents/cont21_01_01_04_006.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">05</span>
+                                            <span class="txt">공중선</span>
+                                        </p>
+                                        <p class="desc">표지폴(판)5m, 45m, 표지폴 80m와 표지판 85m를 연결한 것으로 선수가 출발지점의 위치를 확인하는 중요한 표시.
+                                            80m와 표지판 85m를 연결한 이유는 내측과 외측 선수간 순간속도와 거리오차 등을 환산하여 설치한 것</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="대시계 사진" src="/images/contents/cont21_01_01_04_007.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">06</span>
+                                            <span class="txt">대시계</span>
+                                        </p>
+                                        <p class="desc">플라잉스타트 방식의 경주를 하기 위한 출발 신호용 시계 (2분전 표시등, 1분침, 12초침으로 구성)</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="체커등 사진" src="/images/contents/cont21_01_01_04_008.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">07</span>
+                                            <span class="txt">체커등</span>
+                                        </p>
+                                        <p class="desc">출발 약 15초전 및 결승선 도착시 교차점멸하는 신호 장치</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="삼색신호등 사진" src="/images/contents/cont21_01_01_04_009.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">08</span>
+                                            <span class="txt">삼색신호등</span>
+                                        </p>
+                                        <div class="comBasicList">
+                                            <ul class="listGroup">
+                                                <li class="item">
+                                                    <span class="lineTit">최종주회 신호등(녹색): </span>
+                                                    <span class="lineTxt">최종 1주회가 남았을 때 점등</span>
+                                                </li>
+                                                <li class="item">
+                                                    <span class="lineTit">실격ㆍ결장 표시등(적색): </span>
+                                                    <span class="lineTxt">실격정 발생시 점등</span>
+                                                </li>
+                                                <li class="item">
+                                                    <span class="lineTit">경주중지 신호등(황색): </span>
+                                                    <span class="lineTxt">경주 중지시 점등</span>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="스톱등 사진" src="/images/contents/cont21_01_01_04_010.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">09</span>
+                                            <span class="txt">스톱등</span>
+                                        </p>
+                                        <p class="desc">경기 중지시 점등</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="경기 중지시 점등 사진" src="/images/contents/cont21_01_01_04_011.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">10</span>
+                                            <span class="txt">경기 중지시 점등</span>
+                                        </p>
+                                        <p class="desc">실격ㆍ결장 호정에 붉은색 경고등이 점등하는 신호장치</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="정상출발표시등 사진" src="/images/contents/cont21_01_01_04_012.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">11</span>
+                                            <span class="txt">(온라인/플라잉스타트)</span>
+                                        </p>
+                                        <p class="desc">정상출발시 <b class="tBlue2">‘O’ (청색)</b> 표시 / 출발사고시 <b class="tRed">‘X’ (적색)</b> 표시</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="위험신호등 사진" src="/images/contents/cont21_01_01_04_013.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">12</span>
+                                            <span class="txt">위험신호등</span>
+                                        </p>
+                                        <p class="desc">경주사고(전복, 낙수 등) 발생 시 점멸(적/황)하는 신호장치</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="항주지시등 사진" src="/images/contents/cont21_01_01_04_014.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">13</span>
+                                            <span class="txt">항주지시등</span>
+                                        </p>
+                                        <p class="desc">위험신호등 점등시 경주중인 모터보트의 항주방향을 지시하는 신호장치</p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="출발지시등 사진" src="/images/contents/cont21_01_01_04_015.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">14</span>
+                                            <span class="txt">출발지시등</span>
+                                        </p>
+                                        <p class="desc">시동, 출주, 정지를 선수들에게 전달하기 위해 계류장 출발피트에 설치되는 지시등 </p>
+                                    </li>
+                                    <li class="guideItem">
+                                        <div class="imgArea">
+                                            <img alt="정상표시등 (온라인스타트) 사진" src="/images/contents/cont21_01_01_04_016.png">
+                                        </div>
+                                        <p class="tit">
+                                            <span class="num round">15</span>
+                                            <span class="txt">정상표시등 (온라인스타트)</span>
+                                        </p>
+                                        <p class="desc">정상출발시 <b class="tGreen">‘●’ (녹색)</b> 표시 / 비정상출발시 <b class="tRed">‘●’ (적색)</b> 표시</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tabCont">
+                    <!-- 탭 컨텐츠2 -->
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>경정선수</h2>
+                            </div>
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    선수는 국민체육진흥공단이 실시하는 자격시험에 합격해야 등록이 가능합니다.
+                                </p>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>선수등록</h3>
+                            </div>
+                            <div class="comBasicTxt space">
+                                <p class="txt">
+                                    경정선수는 경정선수 후보생 선발시험을 통과한 후 경정선수 양성교육과정을 수료한 후 경륜ㆍ경정법에 의한 소정의 시험을 통과해야 경정선수로 등록할 수 있습니다. <br/>
+                                    <span class="tMint">후보생 선발 응시자격:연령 만 18세~33세 미만 남녀, 175cm 이하, 68kg 이하, 양안 나안시력0.8이상으로 색맹이 아닌자</span>
+                                </p>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>자격시험 대상</h3>
+                            </div>
+                            <div class="comBasicList space">
+                                <ul class="listGroup">
+                                    <li class="item">경정훈련원에 입소하여 선수양성교육을 이수한 자</li>
+                                    <li class="item">등록된 경정선수로 선수등록 유효기간(2년)만료 1월이내 재등록자</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>검정과목</h3>
+                            </div>
+                            <div class="comBasicTxt space">
+                                <p class="txt">필기시험, 실기시험, 면접 및 신체검사</p>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>등록기간</h3>
+                            </div>
+                            <div class="comBasicTxt space">
+                                <p class="txt">2년</p>
+                            </div>
+                            <div class="comTitH3">
+                                <h3>선수상금</h3>
+                            </div>
+                            <div class="comBasicTxt space">
+                                <p class="txt">경주에 출전한 선수는 경주종류 및 착순 순위에 따라 상금이 차등 지급됩니다. 상금종류로는 일반경주, 대상경주, 특별경주 상금이 있으며, 그외에도 출전상금, 출전준비상금 등이 있습니다.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptCol3Section">
+                        <div class="sectArea">
+
+                            <div class="comTitH2">
+                                <h2>경정선수복</h2>
+                            </div>
+
+                            <ul class="sectGroup">
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="경주용 유니폼(상의) 참고 사진" src="/../images/contents/cont21_01_01_04_017.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>경주용 유니폼(상의)</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">
+                                            겉감은 폴리에스터, 안감은 파라-아라미드로 선수의 상체를 보호하고 선수별로 6가지 바탕색을 근간으로 점퍼모양의 유니폼으로 제작하여 후면에는 고객들이 선수를 쉽게 알아보도록 "배번"을 부착하였습니다. <br/>
+                                            <span class="tMint">컬러 : 흰색(1번), 흑색(2번), 적색(3번), 청색(4번), 황색(5번), 녹색(6번)</span>
+                                        </p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="경주용 유니폼(하의) 참고 사진" src="/../images/contents/cont21_01_01_04_018.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>경주용 유니폼(하의)</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">수상커버 속에 입으며 전체적으로 파라-아라미드 2겹으로 구성되어 있으나 중요부분(허리 등)은 3겹으로 제작되어 있으므로 사고시의 충격 및 프로펠러에 의한 손상으로 부터 선수의 하체를 보호합니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="방수복 참고 사진" src="/../images/contents/cont21_01_01_04_019.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>방수복</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">물이 많이 튀는 경주이므로 기능성 나일론 또는 동등 이상의 원단을 사용하며 고방수, 발수, 투습 기능이 있습니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="장갑 참고 사진" src="/../images/contents/cont21_01_01_04_020.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>장갑</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">겉감은 가죽을 사용하여 선수의 모터보트 조작에 불편이 없도록 활동성을 확보하고, 핸들조작에 따른 미끄럼을 방지하며, 안감은 파라-아라미드 섬유로 보강하여 선수의 손에 대한 안전을 확보하였습니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="손목밴드, 팔보호밴드, 양말 참고 사진" src="/../images/contents/cont21_01_01_04_021.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>손목밴드, 팔보호밴드, 양말</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">선수손목 및 팔, 발을 보호하도록 파라-아라미드 소재로 하였으며 착용 후에도 밴드가 늘어나지 않고 원형대로 유지 하도록 신축성 있게 제작하였습니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="경정화 참고 사진" src="/../images/contents/cont21_01_01_04_022.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>경정화</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">충돌 및 사고에 대비하여 선수의 발과 발목을 보호하는 신발로서 바닥에는 미끄럼방지 고무를 사용하고 티타늄판 1겹, 파라-아라미드 3겹과 우레탄 깔창 1겹을 사용하였으며, 발 윗부분은 티타늄판, 파라-아라미드 2겹과 네오프렌 방수원단을 사용하여 안전을 확보하였습니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="구명동의 참고 사진" src="/../images/contents/cont21_01_01_04_023.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>구명동의</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">에폭시 수지와 폴리에틸렌 섬유를 사용하여 진공성형 공법으로 성형된 재료로 제작하여 외부로부터의 충격에 대해 신체를 보호하고 낙수 등으로 물에 빠졌을 경우에 거의 수직으로 서서 익사를 방지하는 역할을 합니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="팔보호대(암프로텍터) 참고 사진" src="/../images/contents/cont21_01_01_04_024.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>팔보호대(암프로텍터)</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">겉감은 천연가죽, 안감은 파라-아라미드 섬유, 고밀도 N.B.R, 적층 유리섬유 등을 사용하여 선수의 왼쪽 손등에서 팔꿈치까지 보호하도록 제작하여 선수의 안전을 확보하였습니다.</p>
+                                    </div>
+                                </li>
+                                <li class="sectItem">
+                                    <div class="comImgWrap">
+                                        <div class="imgGroup">
+                                            <div class="imgArea">
+                                                <img alt="헬멧 참고 사진" src="/../images/contents/cont21_01_01_04_025.png">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="comTitH3 mgH">
+                                        <h3>헬멧</h3>
+                                    </div>
+
+                                    <div class="comBasicTxt space">
+                                        <p class="txt">한국공업규격(KS규격) 승차용안전모 3종(풀페이스형)의 구조일반의 규격에 적합한 것으로 머리에 오는 외부충격을 완화하는 보호장구입니다. 안전모의 내부에는 착용자의 머리에 상처를 입힐 염려가 있는 단단한 물체가 없도록 제조되었고, 물에 빠졌을 경우에는 어떤 각도에서도 떠오르도록 제작하여 안전성을 확보하였습니다.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="tabCont">
+                    <!-- 탭 컨텐츠3 -->
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>경정 심판</h2>
+                            </div>
+
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    경정 심판은 침착, 냉정하고 엄정하게 확고한 신념을 가지고 경정경주규칙을 적용하여 경주 출발부터 진행, 순위확정 판정까지 경주진행의 전반을 총괄 운영합니다. <br/>
+                                    경주규칙에 저촉될 수 있는 행위를 한 선수에 대한 판정은 그 행위가 어떻게 발생하였는가의 원인, 그 행위가 어떻게 진행되었는가의 과정, 그 행위가 경주 및 다른 선수에게 어떠한 영향을 미쳤는가의 결과 등에 대해 충분히 규명, 심리하여 종합적인 판단으로 판정을 하게 됩니다.
+                                </p>
+                            </div>
+                            <div class="comImgWrap col3">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img alt="경정 심판을 진행 중인 모습1" src="/../images/contents/cont21_01_01_04_026.png">
+                                    </div>
+                                    <div class="imgArea">
+                                        <img alt="경정 심판을 진행 중인 모습2" src="/../images/contents/cont21_01_01_04_027.png">
+                                    </div>
+                                    <div class="imgArea">
+                                        <img alt="경정 심판을 진행 중인 모습3" src="/../images/contents/cont21_01_01_04_028.png">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptMission">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>심판미션</h2>
+                            </div>
+
+                            <ul class="mssnGroup">
+                                <li class="mssnItem">
+                                    <dl>
+                                        <dt>
+                                            <span class="num">1</span>
+                                            <b>신속하고 정확한 심판판정</b>
+                                        </dt>
+                                        <dd>원인/경과/결과를 토대로 위반행위에 대하여 충분히 규명 심의하여 신속하고 정확하게 판정</dd>
+                                    </dl>
+                                </li>
+                                <li class="mssnItem">
+                                    <dl>
+                                        <dt>
+                                            <span class="num">2</span>
+                                            <b>심판전문성 강화</b>
+                                        </dt>
+                                        <dd>주간 · 월간 직무교육 , 비상훈련, 세미나, 전문가 초청 교육 등을 통한 심판 역량 강화</dd>
+                                    </dl>
+                                </li>
+                                <li class="mssnItem">
+                                    <dl>
+                                        <dt>
+                                            <span class="num">3</span>
+                                            <b>고객중심 운영</b>
+                                        </dt>
+                                        <dd>일일명예심판, 심판판정설명회, 심판 판정 가이드 제작 등을 통해 경주 운영과 심판판정에 대한 정확하고 투명한 설명</dd>
+                                    </dl>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>심판의 구성(업무 배정)</h2>
+                            </div>
+
+                            <div class="comImgBox">
+                                <div class="pcView">
+                                    <img alt="심판장 - 중앙심판 - 부심판장-진행심판-신호원-착순원-기록원-게시원 / 코너심판-1코너 심판-2코너 심판" src="/images/contents/cont21_01_01_04_029.png">
+                                </div>
+                                <div class="mView">
+                                    <img alt="심판장 - 중앙심판 - 부심판장-진행심판-신호원-착순원-기록원-게시원 / 코너심판-1코너 심판-2코너 심판" src="/images/contents/cont21_01_01_04_029_m.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>심판의 역할</h2>
+                            </div>
+
+                            <div class="comContTable">
+                                <div class="tableArea">
+                                    <table class="basic">
+                                        <caption>심판의 역할 표 : 심판 구분 별 역할을 포함한 표</caption>
+                                        <colgroup>
+                                            <col style="width:120px;">
+                                            <col style="width:auto;">
+                                        </colgroup>
+                                        <tbody>
+                                        <tr>
+                                            <th class="lineR">심판장</th>
+                                            <td class="left">중앙심판 심판운영, 소개항주 및 경주 중 규칙위반행위를 감시판정하며 플라잉 및 순위 판정</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">부심판장</th>
+                                            <td class="left">경주상황을 감시 기록하고 위반행위 심의 판정 및 심판장 유고 시 직무대행</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">진행심판</th>
+                                            <td class="left">경주진행, 대시계 및 외부신호장비 작동 상태 확인, 순위확정표출</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">신호원</th>
+                                            <td class="left">소개항주타임 및 주회별 랩타임 측정, 주회수고지</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">착순원</th>
+                                            <td class="left">출발위반 및 도착순위 판정</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">기록원</th>
+                                            <td class="left">경주성적 및 판정사항을 경주운영시스템에 입력 관리</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">게시원</th>
+                                            <td class="left">내부정보표시관 및 레이스진행모니터링시스템 운영</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">코너심판</th>
+                                            <td class="left">턴마크 부근의 규칙위반행위 감시</td>
+                                        </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>심판 등록제</h2>
+                            </div>
+
+                            <div class="comBasicList">
+                                <ul class="listGroup">
+                                    <li class="item">심판은 국민체육진흥공단이 실시하는 자격시험에 합격해야 등록이 가능합니다. 경정 심판이 되기 위해서는 국민체육진흥공단에서 실시하는 경정심판 교육을 이수한 후 경정심판 등록시험을 거쳐야 합니다. </li>
+                                    <li class="item">경정심판교육은 3-6개월 과정으로 진행되며 경정관련법규, 조종·정비실기, 심판지식·실무에 관한 사항을 교육받게 되며, 지원하기 위한 응시자격은 모집 1개월 전에 구체적인 자격요건이 공지됩니다.</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>자격시험 대상</h3>
+                            </div>
+
+                            <div class="comBasicList space">
+                                <ul class="listGroup">
+                                    <li class="item">경정훈련원에 입소 또는 주관하여 심판양성교육을 이수한 자</li>
+                                    <li class="item">등록된 경정심판으로 심판등록 유효기간(2년)만료 1개월이내 재등록자</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>검정과목</h3>
+                            </div>
+
+                            <div class="comBasicList space">
+                                <ul class="listGroup">
+                                    <li class="item">필기시험, 실기시험, 면접 및 신체검사</li>
+                                </ul>
+                            </div>
+
+                            <div class="comTitH3">
+                                <h3>등록기간</h3>
+                            </div>
+
+                            <div class="comBasicList space">
+                                <ul class="listGroup">
+                                    <li class="item">2년</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tabCont">
+                    <!-- 탭 컨텐츠4 -->
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>경정레이스의 꽃, 모터보트</h2>
+                            </div>
+
+                            <div class="comFloatImg">
+                                <div class="imgArea">
+                                    <img alt="경주중인 모터보트의 사진" src="/images/contents/cont21_01_01_04_030.png">
+                                </div>
+                                <div class="descArea">
+                                    <p class="desc">푸른 수면 위에 하얀 물보라를 뿌리며 달리는 경정 경주는 보트 외부에 모터를 단 1인승 모터보트를 사용합니다. 보트와 모터의 정비는 전문 정비사가 담당하게 되며 선수들 은 경기 전 추첨을 통해 보트와 모터를 배정 받게 됩니다.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>보트 설계와 제작</h2>
+                            </div>
+
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    100% 국내 기술로 이루어졌으며 저중심 설계를 원칙으로 선박의 안정성을 높였습니다. 모터 역시 일부 기성부품을 활용하여 경정 경주에 필수적인 마그넷 시스템과 순간 추진력 및 스피드를 대폭 향상 시킨 프로펠러 등 국산 모델을 자체 개발함으로써 소형선박부문의 독자적인 노하우 보유와 관련 장비 산업발전에 크게 이바지하였습니다.
+                                </p>
+                            </div>
+                            <div class="comImgWrap col3">
+                                <div class="imgGroup">
+                                    <div class="imgArea">
+                                        <img alt="보트를 설계하고 제작하는 모습1" src="/../images/contents/cont21_01_01_04_031.png">
+                                    </div>
+                                    <div class="imgArea">
+                                        <img alt="보트를 설계하고 제작하는 모습2" src="/../images/contents/cont21_01_01_04_032.png">
+                                    </div>
+                                    <div class="imgArea">
+                                        <img alt="보트를 설계하고 제작하는 모습3" src="/../images/contents/cont21_01_01_04_033.png">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>경정에서 사용하는 모터보트</h2>
+                            </div>
+
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    국민체육진흥공단의 계약절차를 거쳐 선정된 업체가 제작한 국산 모터보트입니다. 보트는 버치 합판과 멜란티 합판을 주로 사용하여 고강도, 경량화를 이룩하였고, 박진감 있고 흥미로운 경주를 위해 보트의 성능을 최적화하였습니다.<br/>
+                                    50년이 넘은 역사를 자랑하는 일본 경정 보트와 견주어도 손색이 없을 만큼 조종성과 안정성이 우수합니다. 또한 선박의 구조강도와 복원성 측면에서도 상당히 우수하게 개발된 보트입니다.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>모터보트의 구조</h2>
+                            </div>
+
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    주요 장비로는 방향을 조절하는 운전대와 속도조절 장치인 스로틀레버,선수를 보호하기 위한 카울링과 소프트바우 등으로 구성되어 있습니다.
+                                </p>
+                            </div>
+
+                            <div class="comImgBox">
+                                <div class="imgWrap">
+                                    <img alt="보트의 구조 설명. 소프트바우, 스로틀레버, 정기, 카울링, 모터 등을 설명한 이미지" src="/images/contents/cont21_01_01_04_034.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>모터의 구조</h2>
+                            </div>
+
+                            <div class="comBasicTxt">
+                                <p class="txt">
+                                    배기량 403cc 2사이클 2기통 엔진으로, 추진동력을 만들어 내는 파워 유니트와 추진동력을 회전운동으로 변환, 전달하는 로우어 유니트로 구성되어 있습니다.
+                                </p>
+                            </div>
+
+                            <div class="comImgBox">
+                                <div class="imgWrap">
+                                    <img alt="보트의 구조 설명. 핸들, 파워유닛(엔진본체, 카브레터, 연료통 등), 로우 유닛(스턴브라켓, 기어케이스, 프로펠러 등)" src="/images/contents/cont21_01_01_04_035.png">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cptSection">
+                        <div class="sectArea">
+                            <div class="comTitH2">
+                                <h2>모터보트의 사양</h2>
+                            </div>
+
+                            <div class="comContTable">
+                                <div class="tableArea">
+                                    <table class="basic">
+                                        <caption>모터보트의 사양 표 : 전장, 너비, 보트 중량 등의 보트 사양을 포함한 표</caption>
+                                        <colgroup>
+                                            <col style="width:120px;">
+                                            <col style="width:auto;">
+                                        </colgroup>
+                                        <tbody>
+                                        <tr>
+                                            <th class="lineR">전장</th>
+                                            <td class="left">2,770mm(소프트바우 제외)</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">너비</th>
+                                            <td class="left">1,320mm</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">보트중량</th>
+                                            <td class="left">75.5kg</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">주기관</th>
+                                            <td class="left">32마력 outboard drive</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">승선인원</th>
+                                            <td class="left">1명</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">연료탱크용적</th>
+                                            <td class="left">2,300ml</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">모터중량</th>
+                                            <td class="left">43kg</td>
+                                        </tr>
+                                        <tr>
+                                            <th class="lineR">속력</th>
+                                            <td class="left">약 40노트(75km/h)</td>
+                                        </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+						<!-- ./서브 컨텐츠 (내용) -->
+
+						<!-- 서브 바텀 (담당자) -->
+						
+	<script type="text/javascript">
+		//담당자 이메일 폼 팝업
+		async function fnEmailFormPopup() {
+
+			fnOpenWinPopup('emailPopup', '', {width : 600});
+
+			const form = document.querySelector("#email-frm");
+			form.method = "POST";
+			form.action = "/cmm/manager/email/form";
+			form.target = "emailPopup";
+			form.submit();
+
+		}
+	</script>
+
+	<div class="cptSubBtm">
+		<div class="subBtmArea">
+			<div class="subBtmBox">
+				<dl class="manager">
+					<dt>담당자</dt>
+					<dd><span>경정기획팀</span></dd>
+				</dl>
+				<ul class="btmList">
+					<li class="phone">031-790-8304</li>
+					<!-- <li class="email"><a href="javascript: void(0)" onclick="fnEmailFormPopup()">이메일 보내기</a></li>  --><!-- 이메일 전송 작업시 email노출 제거 -->
+				</ul>
+				<form id="email-frm" name="email-frm" method="post" onsubmit="return false;" style="display: none;">
+					<input type="hidden" id="rcvrNm" name="rcvrNm" value="경정기획팀">
+					<input type="hidden" id="rcvrEml" name="rcvrEml" value="bluechip@kspo.or.kr">
+				</form>
+			</div>
+		</div>
+	</div>
+
+						<!-- ./서브 바텀 (담당자) -->
+					</div>
+					<!-- ./서브 콘텐츠 영역 -->
+				</div>
+				<!-- ./중단영역 -->
+
+				<!-- 하단영역 -->
+				<div class="layoutFooter">
+					
+	<div class="cptFooter">
+		<div class="footArea">
+			<div class="siteArea">
+				<ul class="siteGroup">
+					<li class="item">
+						<button type="button" class="depth1Btn">신고센터 안내</button> <!--class 'on' : 버튼 열림--> <!--20241214 a > button 변경, class 추가-->
+						<ul class="depth2Group">
+							<li class="depth2Item"><a href="/customerplaza/report/lostticket" class="depth2Link">분실경주권 신고</a></li>
+							<li class="depth2Item"><a href="/customerplaza/report/cheater" class="depth2Link">부정행위자 신고</a></li>
+							<li class="depth2Item"><a href="/customerplaza/report/malfeasant" class="depth2Link">불법행위자 신고</a></li>
+							<li class="depth2Item"><a href="/customerplaza/report/illegalsite" class="depth2Link">불법사이트 신고</a></li>
+							<li class="depth2Item"><a href="https://www.kspo.or.kr/kspo/serviceCenter/reportCenter/list.do?menuNo=200013" class="depth2Link newW" target="_blank" title="새창열림">부조리 신고센터</a></li>
+							<li class="depth2Item"><a href="https://www.kspo.or.kr/kspo/serviceCenter/reportCenter/list.do?menuNo=200013" class="depth2Link newW" target="_blank" title="새창열림">예산낭비 신고센터</a></li>
+						</ul>
+					</li>
+					<li class="item">
+						<button type="button" class="depth1Btn">패밀리사이트</button>
+						<ul class="depth2Group">
+							<li class="depth2Item"><a href="https://www.parktel.co.kr" class="depth2Link newW" target="_blank" title="새창열림">서울올림픽파크텔</a></li>
+							<li class="depth2Item"><a href="https://www.ecolian.or.kr" class="depth2Link newW" target="_blank" title="새창열림">에콜리안골프장</a></li>
+							<li class="depth2Item"><a href="https://www.sports.re.kr" class="depth2Link newW" target="_blank" title="새창열림">한국스포츠정책과학원</a></li>
+							<li class="depth2Item"><a href="https://www.ksponco.or.kr" class="depth2Link newW" target="_blank" title="새창열림">한국체육산업개발(주)</a></li>
+							<li class="depth2Item"><a href="https://comm.krace.or.kr" class="depth2Link newW" target="_blank" title="새창열림">경륜·경정선수커뮤니티</a></li>							
+						</ul>
+					</li>
+					<li class="item">
+						<button type="button" class="depth1Btn">연관사이트</button>
+						<ul class="depth2Group">
+							<li class="depth2Item"><a href="https://www.spo1.or.kr" class="depth2Link newW" target="_blank" title="새창열림">스포원</a></li>
+							<li class="depth2Item"><a href="https://www.lepopark.or.kr" class="depth2Link newW" target="_blank" title="새창열림">창원레포츠파크</a></li>
+							<li class="depth2Item"><a href="https://singo.ngcc.go.kr" class="depth2Link newW" target="_blank" title="새창열림">사행산업통합감독위원회 불법사행산업감시신고센터</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+
+			<div class="addressArea">
+				<div class="logoGroup">
+					<div class="logoBox">
+						<svg xmlns="http://www.w3.org/2000/svg" width="107" height="20" viewBox="0 0 107 20" fill="none">
+							<g clip-path="url(#clip0_1035_14137)">
+								<path d="M27.8204 0H23.5077C21.7507 0 20.3132 0.59726 19.509 1.27671L9.08804 8.75068C9.91974 5.66027 10.7404 2.61918 11.4454 0H8.4326C6.56542 0 5.19946 0.564384 4.8745 1.61096L0 19.7151H3.00181C4.90203 19.7151 6.29003 19.1342 6.58195 18.0548V18.0658C7.18231 15.8247 7.84326 13.3699 8.51522 10.8877L14.5409 18.3836C15.1302 19.1123 15.7746 19.7151 17.9062 19.7151H22.5108L14.651 10.0164L27.8204 0Z" fill="#00458D"></path>
+								<path d="M103.081 5.50707C104.469 5.50707 105.422 4.72351 105.614 4.01118L106.149 2.18652H89.377C87.4768 2.18652 86.0943 2.76735 85.7968 3.8468L85.3066 5.50159H93.3372H93.3261L89.5698 19.6167H90.9192C92.7974 19.6167 94.1633 19.0523 94.4828 17.9947C94.9565 16.2413 97.1046 8.08789 97.8041 5.49611H103.075L103.081 5.50707Z" fill="#00458D"></path>
+								<path d="M60.4384 1.93994H59.5462C54.4844 1.93994 49.4777 5.21117 48.1723 9.9783L47.627 11.9619C46.3162 16.7235 49.5218 20.0002 54.589 20.0002H55.4813C60.5486 20.0002 65.5498 16.7235 66.8606 11.9619L67.4059 9.9783C68.7168 5.21117 65.5112 1.93994 60.4439 1.93994H60.4384ZM62.6581 10.6797L62.4653 11.381C61.5235 14.8167 58.709 16.6742 56.3956 16.6742H55.5254C53.2176 16.6742 51.4165 14.8167 52.3638 11.381L52.5566 10.6797C53.4985 7.24953 56.313 5.392 58.6263 5.392H59.4966C61.8044 5.392 63.6 7.24953 62.6581 10.6797Z" fill="#00458D"></path>
+								<path d="M46.0903 7.45217C46.6686 4.71792 44.84 2.24121 41.6289 2.24121H33.2293C31.3732 2.24121 30.0127 2.80012 29.6767 3.84121L25.353 19.7645H37.7899C41.1001 19.7645 43.7164 18.5097 44.5756 15.2659C45.0218 13.5672 44.2672 11.8029 43.3308 11.1672C44.8455 10.5261 45.7102 9.19464 46.0793 7.44669L46.0903 7.45217ZM40.632 14.7124C40.3676 15.6823 39.3376 16.4713 38.1809 16.4713H30.5084L31.5384 12.6303H39.1558C40.2905 12.6303 40.9294 13.622 40.6264 14.7124H40.632ZM42.1742 7.65491C41.9098 8.63025 40.698 9.34258 39.7287 9.34258H32.4307L33.4496 5.53436H40.6485C42.0585 5.53436 42.4441 6.68505 42.1797 7.65491H42.1742Z" fill="#00458D"></path>
+								<path d="M81.3516 16.0823L82.1117 18.3892C82.3926 19.2439 83.0811 19.7426 84.3479 19.7426H86.8319L80.8724 2.19189H78.6472C77.3749 2.19189 76.444 2.63025 75.7996 3.61655L65.5659 19.7426H67.8242C68.777 19.7426 70.0053 19.4631 70.6442 18.4385L78.135 6.63573L80.1343 12.5481H78.7629C76.9728 12.5481 76.2127 13.1289 75.5462 14.2248L74.3841 16.0604H81.3461" fill="#00458D"></path>
+							</g>
+							<defs>
+								<clipPath id="clip0_1035_14137">
+									<rect width="106.154" height="20" fill="white"></rect>
+								</clipPath>
+							</defs>
+						</svg>
+					</div>
+				</div>
+				<div class="addressGroup">
+					<div class="alignL">
+						<div class="adressBox">
+							<div class="adressLine"><span>(12900) 경기도 하남시 미사대로 505 (신장동)</span><span><b>02-2067-5000</b> (유료)</span><span><b>080-008-5000</b> (무료)</span></div>
+							<div class="adressLine"><span class="mr5"><b>경정경주결과 ARS 031-790-8000</b></span><span>(유료, 수~목 09시~18시/ 금~일 10시~19시, 이외시간 ARS 자동연결)</span></div>
+						</div>
+					</div>
+					<div class="alignR">
+						<ul class="sns">
+							<li class="inst"><a href="https://www.instagram.com/kspokrace" target="_blank" title="인스타그램 바로가기">instagram</a></li>
+							<li class="utube"><a href="https://www.youtube.com/user/kspokrace" target="_blank" title="유튜브 바로가기">youtube</a></li>
+<!--							<li class="sx"><a href="https://twitter.com/ksporace" target="_blank" title="트위터 바로가기">x</a></li>-->
+							<li class="fb"><a href="https://www.facebook.com/kspokrace" target="_blank" title="페이스북 바로가기">facebook</a></li>
+							<li class="blog"><a href="https://blog.naver.com/kcyclerace" target="_blank" title="네이버 블로그 바로가기">blog</a></li>
+						</ul>
+						<ul class="ciGroup">
+							<li class="ci">
+								<img src="/images/common/ci_footer_AI_NIA_2026.png" style="width:80%; height:80%" alt="AI윤리">
+							</li>
+							<li class="ci">
+								<a href="https://www.spo1.or.kr/main/main.do" target="_blank" title="새창열림"><img src="/images/common/ci_footer_spo1.png" alt="SPO1 스포원"></a>
+							</li>
+							<li class="ci">
+								<a href="https://www.lepopark.or.kr/main/" target="_blank" title="새창열림"><img src="/images/common/ci_footer_reports.png" alt="창원레포츠파크"></a>
+							</li>
+							<li class="ci">
+								<a href="https://singo.ngcc.go.kr/singo/portal/main.do" target="_blank" title="새창열림"><img src="/images/common/ci_footer_supervisory.png" alt="사행산업통합감독위원회 불법사행산업감시신고센터"></a>
+							</li>
+						</ul>
+					</div>
+				</div>
+				<ul class="menuGroup">
+					<li class="item"><a href="https://www.kspo.or.kr/kspo/privacy/privacyPolicy/privacy_policy.do?menuNo=200438" target="_blank">개인정보처리방침</a></li>
+					<li class="item"><a href="/customerplaza/terms/use">이용약관</a></li>
+					<li class="item"><a href="/customerplaza/terms/reproduction">자료무단복제금지</a></li>
+					<li class="item"><a href="/customerplaza/terms/winticket">경륜·경정 승자투표약관</a></li>
+					<li class="item"><a href="/customerplaza/terms/ecard">그린카드(전자카드) 서비스 이용약관</a></li>
+					<li class="item"><a href="/customerplaza/terms/copyright">저작권 정책</a></li>
+					<li class="item"><a href="/cmm/guide/healthy-bet">건전 베팅가이드</a></li>
+					<li class="item"><a href="/company/park/direction">오시는 길</a></li>
+				</ul>
+				<div class="copyGroup">
+					<span class="copy">© KBOAT. All rights reserved.</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+				</div>
+				<!-- ./하단영역 -->
+			</div>
+		</div>
+	</div>
+
+	<section>
+		<div class="popup">
+	<div class="modPopup lg"> <!-- class - on : 팝업오픈, md : middle,  lg : large -->
+		<div class="popupDim">딤영역</div>
+		<div class="popupArea"> <!-- style - 너비값(width), 높이값(height) : 팝업 너비 및 높이 지정 -->
+			<div class="popupInMotion">
+				<div class="popupContainer">
+					<div class="popupContArea">
+						<button type="button" class="btnPopClose" onclick="fnCloseModalPopup(false);">닫기</button>
+						<div class="popTitle"></div>
+						<div class="popCont">
+							<!-- 팝업 컨텐츠 영역 -->
+							<!-- //팝업 컨텐츠 영역 -->
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="modMdPopup"> <!-- class - on : 팝업오픈, md : middle,  lg : large -->
+		<div class="popupDim">딤영역</div>
+		<div class="popupArea">
+			<div class="popupInMotion">
+				<div class="popupContainer">
+					<div class="popupContArea">
+						<button type="button" class="btnPopClose" onclick="fnCloseModalPopup(true);">닫기</button>
+						<div class="popTitle"></div>
+						<div class="popCont">
+							<!-- 팝업 컨텐츠 영역 -->
+							<!-- //팝업 컨텐츠 영역 -->
+						</div>
+						<!-- 팝업 하단 영역 -->
+						<div class="popBtm">
+							<div class="comBtnGroup">
+								<div class="alignC">
+									<div class="btnBox">
+										<button type="button" class="btn lg gLine pcW180" name="cancelBtn" onclick="fnCloseModalPopup(true);" style="display: none; margin: 0 auto;">취소</button>
+										<button type="button" class="btn lg Primary pcW180" name="PopupBtn" onclick="fnCloseModalPopup(true);" style="margin: 0 auto" >확인</button>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>
+	</section>
+
+</body>
+</html>

@@ -1,0 +1,439 @@
+{
+  "checked_at_kst": "2026-12-06T17:27:10+09:00",
+  "scope": "15 additional distinct active private qualifications with PQI single-grade-year acquirers >1000",
+  "qualification_count": 15,
+  "threshold_proven": 15,
+  "new_importable_future_events": 0,
+  "shared_database_modified": false,
+  "count_policy": "No grade/year summation; one named grade-year or a sole ungraded annual row.",
+  "kpga_public_notice_search": {
+    "title_2027_total": 0,
+    "content_2027_total": 2,
+    "content_hit_titles": [
+      "표준교재 개정판 발간 예정에 따른 기존 교재 판매 중단 안내",
+      "[홍보/제휴] 공식 스폰서 본흑염소·능이삼계탕 – 솥밥 신메뉴 출시 및 협회 회원 식사 10% 할인 안내"
+    ],
+    "latest_instructor_notice": [
+      {
+        "created_at": "2026-11-24",
+        "title": "2026년 1급지도자 자격검정 합격자 연수 세부일정표"
+      },
+      {
+        "created_at": "2026-11-11",
+        "title": "2026년도 1급지도자 합격자 연수 알림"
+      },
+      {
+        "created_at": "2026-09-04",
+        "title": "2026년도 1급지도자 자격검정 합격자 알림"
+      }
+    ]
+  },
+  "official_and_provider_public_pages": {
+    "korcham_2027_notice": {
+      "url": "https://license.korcham.net/customer/popupView.do?num=20543",
+      "response_url": "https://license.korcham.net/customer/popupView.do?num=20543",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_korcham_2027_notice.html",
+      "bytes": 40157,
+      "sha256": "6e3d9f96e0a3c782144af35685f4c3c6b8b5cf33851c453840084d8f95c7f21c"
+    },
+    "nanoedu_home": {
+      "url": "http://www.nanoedu.kr/",
+      "response_url": "http://www.nanoedu.kr/",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_nanoedu_home.html",
+      "bytes": 40866,
+      "sha256": "e8b72d9d3efcac4415665b2b5a9a44dd1fd286a9ec05abe833cda33b69be6a12"
+    },
+    "bookplays_home": {
+      "url": "http://www.bookplays.com/main/?load_popup=1",
+      "response_url": "http://www.bookplays.com/main/?load_popup=1",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_bookplays_home.html",
+      "bytes": 28109,
+      "sha256": "5b89eb06ff84eed3dca40b5bab305eba90fbf4980f5147ffef721f45f7a52882"
+    },
+    "kpga_2027_title_search": {
+      "url": "https://www.kpga7330.com/api/notifications?page=1&limit=10&keyword=2027&type=title",
+      "response_url": "https://www.kpga7330.com/api/notifications?page=1&limit=10&keyword=2027&type=title",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_kpga_2027_title_search.json",
+      "bytes": 90,
+      "sha256": "663d83cd728953704c47e816ebd482bbf36d51aefd668a3b6d681ade763923ba"
+    },
+    "kpga_2027_content_search": {
+      "url": "https://www.kpga7330.com/api/notifications?page=1&limit=10&keyword=2027&type=content",
+      "response_url": "https://www.kpga7330.com/api/notifications?page=1&limit=10&keyword=2027&type=content",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_kpga_2027_content_search.json",
+      "bytes": 664,
+      "sha256": "8707f21de3a904c318da050460665a1b1e480b679a1433202664bcab42f644ea"
+    },
+    "kpga_instructor_notices": {
+      "url": "https://www.kpga7330.com/api/notifications?page=1&limit=30&keyword=%EC%A7%80%EB%8F%84%EC%9E%90&type=title",
+      "response_url": "https://www.kpga7330.com/api/notifications?page=1&limit=30&keyword=%EC%A7%80%EB%8F%84%EC%9E%90&type=title",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_kpga_instructor_notices.json",
+      "bytes": 12307,
+      "sha256": "d68eb7c451964bd2a23886677de7614627393c711ff3d3828ad9b8504675ed31"
+    },
+    "kapo_home": {
+      "url": "https://www.kapo100.org/",
+      "response_url": "https://www.kapo100.org/",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_kapo_home.html",
+      "bytes": 111363,
+      "sha256": "1bb5616c1ff58bbe9eb7a4d2cccc1c149d9594573d300714cabad4e4bc8b0234"
+    },
+    "pet_management_provider": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=501",
+      "response_url": "https://www.korea-edu.net/home/curriculum/info.php?item=501",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_pet_management_provider.html",
+      "bytes": 146390,
+      "sha256": "2869c996b759653cbcf896c0de3d62b2253fd4bba10b3c013dcfa5cb88eef28a"
+    },
+    "pet_behavior_provider": {
+      "url": "https://korea-license.com/home/curriculum/info.php?item=502",
+      "response_url": "https://korea-license.com/home/curriculum/info.php?item=502",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_pet_behavior_provider.html",
+      "bytes": 78576,
+      "sha256": "83cb69c7cf9dcfc95dc13c8b8c9f5d9f752f4ebe850da777a056179703fcf4f3"
+    },
+    "pet_funeral_provider": {
+      "url": "https://www.v-q.co.kr/home/curriculum/info.php?item=557",
+      "response_url": "https://www.v-q.co.kr/home/curriculum/info.php?item=557",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_pet_funeral_provider.html",
+      "bytes": 115816,
+      "sha256": "b9af28fbe38d3a8f21cc17cd790fb43a5417c1b79604b0eeeffc0dc048a30ee9"
+    },
+    "silver_hospital_provider": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+      "response_url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_silver_hospital_provider.html",
+      "bytes": 140338,
+      "sha256": "ac352b039f56570e7abdbb2d151de2e24f6e853668d808b420e8651beb5670e8"
+    },
+    "hospital_service_provider": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+      "response_url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_hospital_service_provider.html",
+      "bytes": 140163,
+      "sha256": "ece2122f013981da619d86753a83e89d5f87fce4e97a06006cea6f973793049b"
+    },
+    "hospital_reception_provider": {
+      "url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+      "response_url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+      "status": 200,
+      "raw_path": "raw/private_additional15_20261206_qnet_next_batch/public_hospital_reception_provider.html",
+      "bytes": 140345,
+      "sha256": "8aadc5190160b010f42795e6d0f1a4d77976811ae081da63b0c91da79e0db761"
+    }
+  },
+  "qualifications": [
+    {
+      "id": "P:2008-0221",
+      "name": "상공회의소한자",
+      "grades": "1급,2급,3급,4급,5급,6급,7급,8급,9급",
+      "issuer": "대한상공회의소",
+      "registration_number": "2008-0221",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=373",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2008-0221.html",
+      "pqi_sha256": "056b8083d7a65fe6b734b81bac411c81d8d9b8e8958c9062b4c0b849b825445e",
+      "max_single_grade_year": {
+        "year": 2008,
+        "grade": "3급(공인)",
+        "acquirers": 32185
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "venue_specific_rolling_exam",
+        "finding": "The issuer's 2027 notice describes year-round, venue-specific openings; no nationwide fixed day."
+      }
+    },
+    {
+      "id": "P:2018-001151",
+      "name": "주산암산검정자격증",
+      "grades": "15급,14급,13급,12급,11급,10급,9급,8급,7급,6급,5급,4급,3급,2급,1급,1단,2단,3단,4단,5단,6단,7단,8단,9단,10단,11단,12단,13단,14단,15단",
+      "issuer": "사단법인한국나노주산암산교육협회",
+      "registration_number": "2018-001151",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=53063",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2018-001151.html",
+      "pqi_sha256": "eb0b015a653babde52f9278f27473f33d376fb2660d5f51522133d3c62068bda",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "15급",
+        "acquirers": 1022
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "issuer_schedule_unverified",
+        "finding": "PQI's schedule field is empty. The issuer home does not establish a 2027 qualification exam day."
+      }
+    },
+    {
+      "id": "P:2017-001391",
+      "name": "반려동물관리사",
+      "grades": "1급",
+      "issuer": "한국반려동물자격협회",
+      "registration_number": "2017-001391",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42692",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-001391.html",
+      "pqi_sha256": "127971fbe2024d0b54561be67ee64f2edb9043b317861a7db40fe9162e579ce9",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "1급",
+        "acquirers": 1021
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider names the exact registration and issuer and describes an online exam; no fixed common day."
+      }
+    },
+    {
+      "id": "P:2017-002050",
+      "name": "반려동물행동교정사",
+      "grades": "1급",
+      "issuer": "한국반려동물자격협회",
+      "registration_number": "2017-002050",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=43809",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-002050.html",
+      "pqi_sha256": "df0fc30d46d0897e0fe53fc743c2716ab0aa0257d529b74fc9affc49a574ce63",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "1급",
+        "acquirers": 1022
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider names the exact registration and issuer and describes an online exam; no fixed common day."
+      }
+    },
+    {
+      "id": "P:2017-004414",
+      "name": "반려동물장례지도사",
+      "grades": "1급",
+      "issuer": "한국반려동물자격협회",
+      "registration_number": "2017-004414",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47244",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-004414.html",
+      "pqi_sha256": "9960b982c0a5aa181b4bb20c150e63e4187eaf710790a69a0cf3def2c3d876a4",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "1급",
+        "acquirers": 1002
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider names the exact registration and issuer and describes an online exam; no fixed common day."
+      }
+    },
+    {
+      "id": "P:2018-005340",
+      "name": "초등책놀이지도사",
+      "grades": "전문가,1급,2급,3급",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "registration_number": "2018-005340",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59363",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2018-005340.html",
+      "pqi_sha256": "f872909c87d27a50a21b7a7f368ddf2bc38912c44342077d160728bb3f90d15b",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "2급",
+        "acquirers": 1652
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "issuer_course_guide",
+        "finding": "Issuer page is a qualification course guide, not a dated qualification exam announcement."
+      }
+    },
+    {
+      "id": "P:2019-000525",
+      "name": "책놀이지도사",
+      "grades": "전문가급,1급,2급,3급",
+      "issuer": "사단법인 한국책놀이지도사협회",
+      "registration_number": "2019-000525",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59316",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2019-000525.html",
+      "pqi_sha256": "daff6d1c64894e0ea2454a80e761a22c49959521ebea80e14483bcc02649ebfc",
+      "max_single_grade_year": {
+        "year": 2019,
+        "grade": "3급",
+        "acquirers": 2140
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "issuer_course_guide",
+        "finding": "Issuer page is a qualification course guide, not a dated qualification exam announcement."
+      }
+    },
+    {
+      "id": "P:2016-002714",
+      "name": "심리복지상담사",
+      "grades": "1급,2급",
+      "issuer": "한국자격검정진흥원",
+      "registration_number": "2016-002714",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35912",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2016-002714.html",
+      "pqi_sha256": "d0d98a9154a21bf3d8432a9aff2ce6bcead0647030e856ea8da3377bc734aaf1",
+      "max_single_grade_year": {
+        "year": 2017,
+        "grade": "1급",
+        "acquirers": 9123
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "registered_course_not_matched",
+        "finding": "Checked course listing did not establish an exam date for this exact registration."
+      }
+    },
+    {
+      "id": "P:2017-001038",
+      "name": "병원CSLeaders(관리사)",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2017-001038",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42083",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-001038.html",
+      "pqi_sha256": "9e98bd5e2f430d1bdd849d696c53328e76e9ba692c0e8e0526c3cb057180a331",
+      "max_single_grade_year": {
+        "year": 2024,
+        "grade": "1급",
+        "acquirers": 7458
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "registered_course_not_matched",
+        "finding": "Checked course listing did not establish an exam date for this exact registration."
+      }
+    },
+    {
+      "id": "P:2017-004205",
+      "name": "요양병원보험심사청구사",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2017-004205",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=47181",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-004205.html",
+      "pqi_sha256": "531f57ae1df263fbf36b470ef9275fc390a7c4537c61548de610272f04068cd8",
+      "max_single_grade_year": {
+        "year": 2022,
+        "grade": "1급",
+        "acquirers": 8522
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "registered_course_not_matched",
+        "finding": "Checked course listing did not establish an exam date for this exact registration."
+      }
+    },
+    {
+      "id": "P:2018-004718",
+      "name": "파크골프지도자",
+      "grades": "2급,1급",
+      "issuer": "사단법인 대한파크골프협회",
+      "registration_number": "2018-004718",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57748",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2018-004718.html",
+      "pqi_sha256": "f9161067ad5ec704f1ea920230030c2002ffae250f27cddf3c47f672d746d1a0",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "2급",
+        "acquirers": 7687
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "official_2027_notice_not_found",
+        "finding": "Issuer's public notice API has no title match for 2027; current instructor notices are for 2026. Other sports qualification dates are excluded."
+      }
+    },
+    {
+      "id": "P:2017-002251",
+      "name": "실버병원코디네이터",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2017-002251",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=44042",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-002251.html",
+      "pqi_sha256": "67975e9538bf06227a3da799d0522a86577c6afc9c06af8b4fe4ce87fc3342fd",
+      "max_single_grade_year": {
+        "year": 2025,
+        "grade": "1급",
+        "acquirers": 7952
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider's exact course describes an individual online exam; course dates are not a common exam day."
+      }
+    },
+    {
+      "id": "P:2017-001040",
+      "name": "병원서비스매니저",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2017-001040",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42033",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-001040.html",
+      "pqi_sha256": "9e6b8571339ffa1119c1f816fd3317886f1de065621907e3a29cb235ca564b6f",
+      "max_single_grade_year": {
+        "year": 2022,
+        "grade": "1급",
+        "acquirers": 9354
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider's exact course describes an individual online exam; course dates are not a common exam day."
+      }
+    },
+    {
+      "id": "P:2017-003360",
+      "name": "병원진료접수매니저",
+      "grades": "1급",
+      "issuer": "한국병원코디네이터협회",
+      "registration_number": "2017-003360",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=45686",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2017-003360.html",
+      "pqi_sha256": "304056edc4ffc500a17aa1707e5738bd105b8d121d9f8de0fe55c01a41cbee89",
+      "max_single_grade_year": {
+        "year": 2020,
+        "grade": "1급",
+        "acquirers": 7523
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "provider_online_exam",
+        "finding": "The provider's exact course describes an individual online exam; course dates are not a common exam day."
+      }
+    },
+    {
+      "id": "P:2012-1381",
+      "name": "정리수납전문가",
+      "grades": "2급,1급,강사2급,강사1급,실습강사",
+      "issuer": "한국정리수납협회",
+      "registration_number": "2012-1381",
+      "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=5895",
+      "pqi_raw_path": "raw/private_additional15_20261206_qnet_next_batch/pqi_2012-1381.html",
+      "pqi_sha256": "ea03f33eb432f5d3a712b9788517a02fc30edf38ec86a99e95f74216502f870d",
+      "max_single_grade_year": {
+        "year": 2016,
+        "grade": "2급",
+        "acquirers": 9132
+      },
+      "threshold_over_1000_proven": true,
+      "issuer_review": {
+        "status": "individual_or_local_exam",
+        "finding": "Issuer home links education by location and a separate exam login; no nationally fixed day was verified."
+      }
+    }
+  ]
+}

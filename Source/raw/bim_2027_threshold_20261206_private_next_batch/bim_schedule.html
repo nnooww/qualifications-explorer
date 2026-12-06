@@ -1,0 +1,695 @@
+	<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="title" content="한국BIM평가원"/>
+<meta http-equiv="x-ua-Compatible" content="IE=edge">
+<meta name="description" content="BIM자격검정 시행 및 BIM 실무교육">
+<meta name="format-detection" content="telephone=no">
+<title>한국BIM평가원</title>
+<!--css-->
+<link type="text/css" rel="stylesheet" href="/html/css/common.css" />
+<link type="text/css" rel="stylesheet" href="/html/css/main.css" />
+<link type="text/css" rel="stylesheet" href="/html/css/sub.css" />
+
+<!--swiper-->
+<link rel="stylesheet" href="/common/css/swiper-bundle.min.css">
+<script src="/common/js/swiper/swiper-bundle.min.js"></script>
+
+
+<!--js-->
+<script language="javascript" type="text/javascript" src="/common/js/jquery-3.6.3.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/common.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/validate.js"></script>
+<script language="javascript" type="text/javascript" src="/common/tinymce/jquery.tinymce.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/tinymce/tinymce.min.js"></script>
+<script language="javascript" type="text/javascript" src="/common/js/malgns.js"></script>
+<script language="javascript" type="text/javascript" src="/common/cheditor/cheditor.js"></script>
+
+</head>
+	<body>
+		<div id="wrap">
+			<!-- skip_navi -->
+<div class="skip-navi">
+	<a href="#container" >본문 바로가기</a>
+	<a href="#gnb">주메뉴 바로가기</a>
+</div>
+<!-- //skip_navi-->
+
+<!-- header -->
+<header id="header" class="header">
+	<div class="header-inner">
+		<div class="header-top">
+			<div class="container">
+				<h1 class="logo"><a href="/index.jsp"><img src="../html/images/common/logo.png" alt="한국BIM교육평가원"></a></h1>
+				<ul class="util-box">
+					
+					<li><a href="../member/login.jsp">로그인</a></li>
+					<li><a href="../member/agreement.jsp">회원가입</a></li>
+					
+					
+					<li><a href="../exam/precautions.jsp">수험자 유의사항</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="header-btm">
+			<nav id="gnb" class="gnb">
+				<div class="container">
+					<ul class="dp1">
+						<li><a href="../intro/greeting.jsp" class="">기관안내</a>
+							<ul class="dp2">
+								<li><a href="../intro/greeting.jsp">인사말</a></li>
+								<li><a href="../intro/index.jsp">평가원 소개</a></li>
+								<li><a href="../intro/organize.jsp">조직구성</a></li>
+								<li><a href="../intro/location.jsp">오시는 길</a></li>
+								<li><a href="https://www.inup.co.kr/center/main/main1.jsp" target="_blank" rel="noopener noreferrer">BIM 교육센터</a></li>
+							</ul>
+						</li>
+						<li><a href="../qualification/archi.jsp" class="">자격안내</a>
+							<ul class="dp2">
+								<li><a href="../qualification/archi.jsp?area=archi01">BIM전문가 1급 (건축)</a></li>
+								<li><a href="../qualification/archi.jsp?area=archi02">BIM전문가 2급 (건축)</a></li>
+								<li><a href="../qualification/archi.jsp?area=archi03">BIM전문가 3급 (건축)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil01">BIM전문가 1급 (토목)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil02">BIM전문가 2급 (토목)</a></li>
+								<li><a href="../qualification/civil.jsp?area=civil03">BIM전문가 3급 (토목)</a></li>
+							</ul>
+						</li>
+						<li><a href="../exam/index.jsp" class="">원서접수</a>
+							<ul class="dp2">
+								<li><a href="../exam/index.jsp">시험일정</a></li>
+								<li><a href="../exam/receipt.jsp">시험접수</a></li>
+								<li><a href="../exam/receipt_check.jsp">원서접수 확인</a></li>
+								<li><a href="../exam/print.jsp">수험표 출력</a></li>
+							</ul>
+						</li>
+						<li><a href="../board/index.jsp?code=bimnotice" class="">고객지원</a>
+							<ul class="dp2">
+								<li><a href="../board/index.jsp?code=bimnotice">공지사항</a></li>
+								<li><a href="../exam/precautions.jsp">수험자 유의사항</a></li>
+								<li><a href="../board/index.jsp?code=bimfaq">자주하는 질문</a></li>
+							</ul>
+						</li>
+						<li><a href="../board/index.jsp?code=bimexam" class="">자료실</a>
+							<ul class="dp2">
+								<li><a href="../board/index.jsp?code=bimexam">시험정보</a></li>
+								<li><a href="../board/index.jsp?code=bimlearning">학습정보</a></li>
+								<li><a href="../board/index.jsp?code=bimquestion">공개문제</a></li>
+								<li><a href="../board/index.jsp?code=bimexample">자격활용사례</a></li>
+							</ul>
+						</li>
+						<li><a href="../mypage/receipt_list.jsp" class="">마이페이지</a>
+							<ul class="dp2">
+								<li><a href="../mypage/receipt_list.jsp">접수내역</a></li>
+								<li><a href="../mypage/acquire_list.jsp">취득내역</a></li>
+								<li><a href="../exam/inquire.jsp">시험결과</a></li>
+								<!-- <li><a href="../mypage/request_intro.jsp">자격증 신청</a></li> -->
+								<li><a href="../board/index.jsp?code=bimqna">1:1 문의</a></li>
+								<li><a href="../mypage/modify.jsp">회원정보관리</a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+				<div class="dp2-bg"></div>
+			</nav>
+		</div>
+	</div>
+</header>
+<!-- //header -->
+
+
+
+
+			<div id="container">
+				<div class="quick-list">
+	<a href="https://bim.inup.co.kr/"  target="_blank" rel="noopener noreferrer" ><img src="../html/images/common/img-quick-01.png" alt="BIM 온라인 강의 바로가기"></a>
+	<!-- <a href="#a"><img src="../html/images/common/img-quick-02.png" alt="자격증 활용현황 바로가기"></a> -->
+	<a href="javascript:void(0)" class="btn-top"><span>TOP</span></a>
+</div>
+				<div class="contents-wrap container">
+					<div class="lnb-menu">
+						<h2>원서접수</h2>
+						<ul>
+							<li class="active"><a href="../exam/index.jsp">시험일정</a></li>
+							<li class=""><a href="../exam/receipt.jsp">시험접수</a></li>
+							<li class=""><a href="../exam/receipt_check.jsp">원서접수 확인</a></li>
+							<li class=""><a href="../exam/print.jsp">수험표 출력</a></li>
+						</ul>
+					</div>
+					<div class="contents">
+						<div class="top-line">
+							<div class="title">시험일정</div>
+							<nav class="breadcrumb">
+								<ol class="breadcrumb">
+								  <li class="breadcrumb-item"><a href="/index.jsp"><i class="icon-home"></i></a></li>
+								  <li class="breadcrumb-item"><span>원서접수</span></li>
+								  <li class="breadcrumb-item"><span>시험일정</span></li>
+								</ol>
+							  </nav>
+						</div>
+						
+<div class="exam-schedule">
+	<div class="sub-title p-0">시험일</div>
+	<div class="sub-title-bk p-0">2027년도 시험일정</div>
+	<p style="margin-top:14px;">▣ 정기검정 총 3회</p>
+	<div class="tb">
+		<table>
+			<caption>2027년도 시험일정</caption>
+			<thead>
+				<tr>
+					<th scope="col" colspan="2">구분</th>
+					<th scope="col" colspan="3">필기시험</th>
+					<!-- <th scope="col" rowspan="2">응시자격서류제출<br>(필기합격자결정)</th> -->
+					<th scope="col" colspan="3">실기시험</th>
+				</tr>
+				<tr>
+					<th scope="col">등급</th>
+					<th scope="col">회차</th>
+					<th scope="col">원서접수</th>
+					<th scope="col">시험시행</th>
+					<th scope="col">합격발표</th>
+					<th scope="col">원서접수</th>
+					<th scope="col">시험시행</th>
+					<th scope="col">합격발표</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td rowspan="3" class="bg">1급</td>
+					<td>51회</td>
+					<td>2027-01-12 ~ <br>2027-01-15</td>
+					<td>2027-01-30</td>
+					<td>2027-02-11</td>
+					<td>2027-02-23 ~ <br>2027-02-26</td>
+					<td>2027-03-20</td>
+					<td>2027-04-08</td>
+				</tr>
+				<tr>
+					<td>52회</td>
+					<td>2027-05-10 ~ <br>2027-05-14</td>
+					<td>2027-05-29</td>
+					<td>2027-06-10</td>
+					<td>2027-06-29 ~ <br>2027-07-02</td>
+					<td>2027-07-24</td>
+					<td>2027-08-12</td>
+				</tr>
+				<tr class="sort-line">
+					<td>53회</td>
+					<td>2027-09-07 ~ <br>2027-09-10</td>
+					<td>2027-09-25</td>
+					<td>2027-10-07</td>
+					<td>2027-10-19 ~ <br>2027-10-22</td>
+					<td>2027-11-13</td>
+					<td>2027-12-02</td>
+				</tr>
+				<tr>
+					<td rowspan="3" class="bg">2급</td>
+					<td>27년<br>1회</td>
+					<td>2027-01-12 ~ <br>2027-01-15</td>
+					<td>2027-01-30</td>
+					<td>2027-02-11</td>
+					<td>2027-02-23 ~ <br>2027-02-26</td>
+					<td>2027-03-27</td>
+					<td>2027-04-29</td>
+				</tr>
+				<tr>
+					<td>27년<br>2회</td>
+					<td>2027-05-10 ~ <br>2027-05-14</td>
+					<td>2027-05-29</td>
+					<td>2027-06-10</td>
+					<td>2027-06-29 ~ <br>2027-07-02</td>
+					<td>2027-07-31</td>
+					<td>2027-09-02</td>
+				</tr>
+				<tr>
+					<td>27년<br>3회</td>
+					<td>2027-09-07 ~ <br>2027-09-10</td>
+					<td>2027-09-25</td>
+					<td>2027-10-07</td>
+					<td>2027-10-19 ~ <br>2027-10-22</td>
+					<td>2027-11-20</td>
+					<td>2027-12-23</td>
+				</tr>
+				<!--
+				<tr>
+					<td rowspan="6" class="bg">3급</td>
+					<td rowspan="2">24년<br>1회</td>
+					<td>건축</td>
+					<td rowspan="6" colspan="3">3급은<br>필기·실기 통합 시행</td>
+					<td rowspan="6"></td>
+					<td rowspan="2">2023-03-13~<br>2023-03-16</td>
+					<td rowspan="2">2023-04-08</td>
+					<td rowspan="2">2023-05-11</td>
+				</tr>
+				<tr>
+					<td class="bor-r">토목</td>
+				</tr>
+				<tr>
+					<td rowspan="2">24년<br>2회</td>
+					<td>건축</td>
+					<td rowspan="2">2023-07-10~<br>2023-07-13</td>
+					<td rowspan="2">2023-08-05</td>
+					<td rowspan="2">2023-09-07</td>
+				</tr>
+				<tr>
+					<td class="bor-r">토목</td>
+				</tr>
+				<tr>
+					<td rowspan="2">24년<br>3회</td>
+					<td>건축</td>
+					<td rowspan="2">2023-10-23~<br>2023-10-26</td>
+					<td rowspan="2">2023-11-18</td>
+					<td rowspan="2">2023-12-21</td>
+				</tr>
+				<tr>
+					<td class="bor-r">토목</td>
+				</tr> -->
+			</tbody>
+		</table>
+
+		<div class="info">
+			<!--p>※  합격자 발표는 본 평가원 홈페이지 합격조회 메뉴를 참조 하시기 바랍니다.</p-->
+			<p>※  3급 자격은 현재 개발중으로 추후 별도 공지 예정입니다.</p>
+		</div>
+	</div>
+
+	<div class="sub-title-bk">시험장소 및 시험시간</div>
+	<div class="txt">평가원 홈페이지 공지사항의 각 시험별 안내 공지사항 참조</div>
+	<div class="sub-title-bk">검정수수료</div>
+	<div class="tb">
+		<table>
+			<caption>검정수수료</caption>
+			<colgroup>
+				<col width="33.333%" />
+				<col width="33.333%" />
+				<col width="33.333%" />
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">구분</th>
+					<th scope="col">1차 필기 시험</th>
+					<th scope="col">2차 실기 시험</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>BIM전문가 1급</td>
+					<td>50,000원</td>
+					<td>150,000원</td>
+				</tr>
+				<tr>
+					<td>BIM전문가 2급</td>
+					<td>25,000원</td>
+					<td>60,000원</td>
+				</tr>
+				<tr>
+					<td>BIM전문가 3급</td>
+					<td colspan="2">60,000원</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+	<div class="sub-title">응시자격 및 주요내용</div>
+	<div class="sub-title-bk p-0" id="eligibility">응시자격 기준</div>
+	<div class="tb">
+		<table>
+			<caption>응시자격 기준</caption>
+			<colgroup>
+				<col style="width:22%" />
+				<col/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">구분</th>
+					<th scope="col">응시자격</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1급</td>
+					<td class="tl">
+						1급의 응시자격은 다음 각 호의 어느 하나에 해당된 자로 한다.
+						<ul>
+							<li>① BIM전문가 2급 취득 후 동일 및 유사 직무분야에서 2년 이상 실무에 종사한 자</li>
+							<li>② BIM전문가 2급 취득 후 “BIM자격위원회”에서 인증하는 BIM전문가 1급 수준의 교육 이수 또는 자격을 갖춘 자</li>
+							<li>③ 4년제 이상의 대학 관련학과 졸업자 등으로서 졸업 후 동일 및 유사 직무분야에서 2년 이상 실무에 종사한 자</li>
+							<li>④ 2년제 이상의 전문대학 관련학과 졸업자 등으로서 졸업 후 동일 및 유사 직무분야에서 4년 이상 실무에 종사한 자</li>
+							<li>⑤ 동일 및 유사 직무분야에서 6년 이상 실무에 종사한 자</li>
+						</ul>
+					</td>
+				</tr>
+				<tr>
+					<td>2급</td>
+					<td class="tl">
+						2급 응시자격은 다음 각 호의 어느 하나에 해당된 자로 한다.
+						<ul>
+							<li>① 2년제 또는 3년제의 전문대학 관련학과 졸업자</li>
+							<li>② 4년제 이상의 대학 관련학과 졸업자 및 졸업예정자</li>
+							<li>③ 동일 및 유사 직무 분야의 2년 이상 실무 종사한 자</li>
+							<li>④ 외국에서 동일한 종목에 해당하는 자격을 취득한 자</li>
+							<li>⑤ “BIM자격위원회”에서 인증하는 BIM전문가 2급 수준의 교육 이수 또는 자격을 갖춘 자</li>
+						</ul>
+					</td>
+				</tr>
+				<tr>
+					<td>3급</td>
+					<td>응시자격 없음</td>
+				</tr>
+			</tbody>
+		</table>
+		<div class="info">
+			<ul>
+				<li>1. “관련학과”란 건축분야, 토목분야, 플랜트분야, 도시계획분야, 실내 인테리어 분야 등 BIM 관련 교과목이 운영되는 관련학과를 말한다.</li>
+				<li>2. 관련학과의 해당유무 또는 실무경력의 인정, 기타 응시자격 등에 대한 사항은 학회에서 결정한다.</li>
+				<li>3. 학회에서 주관 또는 인증하는 교육의 기준은 학회에서 결정한다.</li>
+				<li>4. “졸업자” 및 “졸업예정자”의 기준은 국가기술자격 기준에 따른다.</li>
+				<li>5. “동일 및 유사 직무 분야”란 BIM 업무 관련성이 있는 직무 분야를 말한다.</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="sub-title-bk">자격등급 및 직무내용</div>
+	<div class="tb">
+		<table>
+			<caption>자격등급 및 직무내용</caption>
+			<colgroup>
+				<col style="width:22%" />
+				<col/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">자격등급</th>
+					<th scope="col">자격소지자의 직무 내용</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1급</td>
+					<td class="tl">
+						건축, 토목 프로젝트의 BIM 업무 수행 계획을 수립하고 이에 따라 단계별, 분야별 업무 프로세스 설정, 정보의 구축 및 교환 정의, 참여자간의 협업 및 커뮤니케이션을 통하여 프로젝트 협업 전반을 조율하며 프로젝트를 관리하는 업무를 수행한다.
+					</td>
+				</tr>
+				<tr>
+					<td>2급</td>
+					<td class="tl">
+						건축, 토목 프로젝트의 BIM 업무 수행 계획에 따라 단계별, 분야별 업무 프로세스에 따른 BIM Model 구축 및 활용과 관련된 실무를 담당한다. 이를 통해 협업 및 커뮤니케이션 등 참여자 간 조율을 지원하는 실무를 수행한다.
+					</td>
+				</tr>
+				<tr>
+					<td>3급</td>
+					<td class="tl">
+						건축, 토목 프로젝트의 BIM 업무 수행 계획에 따라 단계별, 분야별로 BIM Model 활용과 BIM Model로부터 다양한 정보 조회 업무가 가능하며, BIM전문가를 지원하고, BIM 관련 협업 및 커뮤니케이션 실무를 수행한다.
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<div class="sub-title-bk">검정기준</div>
+	<div class="tb">
+		<table>
+			<caption>검정기준</caption>
+			<colgroup>
+				<col style="width:22%" />
+				<col/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">자격등급</th>
+					<th scope="col">검정기준</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1급</td>
+					<td class="tl">
+						‘BIM전문가(건축, 토목) 1급’은 건축, 토목 프로젝트의 BIM 업무 수행 계획 수립이 가능하며, 이에 따라 단계별, 분야별 업무 프로세스 설정, 정보의 구축 및 교환 정의, 참여자간의 협업 및 커뮤니케이션을 종합적으로 운용할 수 있는 건축, 토목 프로젝트 프로젝트 관리에 관한 실무 역량을 갖춘 자.
+
+					</td>
+				</tr>
+				<tr>
+					<td>2급</td>
+					<td class="tl">
+						‘BIM전문가(건축, 토목) 2급’은 건축, 토목 프로젝트의 BIM 업무 수행 계획에 따라 단계별, 분야별 업무 프로세스에 따른 BIM Model 구축 및 활용이 가능하며, 이를 통해 협업 및 커뮤니케이션 등 참여자 간 조율 지원이 가능한 기본 역량을 갖춘 자.
+					</td>
+				</tr>
+				<tr>
+					<td>3급</td>
+					<td class="tl">
+						‘BIM전문가(건축, 토목) 3급’은 건축, 토목 프로젝트의 BIM 업무 수행 계획에 따라 단계별, 분야별로 BIM Model 활용과 BIM Model로부터 다양한 정보 조회 업무가 가능하며, BIM전문가를 지원하고, BIM 관련 협업 및 커뮤니케이션 실무를 수행하는 역량을 갖춘 자
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+
+	<div class="sub-title-bk">검정방법 및 합격기준</div>
+	<div class="tb">
+		<table>
+			<caption>검정방법 및 합격기준</caption>
+			<colgroup>
+				<col style="width:22%" />
+				<col style="width:23%" />
+				<col/>
+				<col/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">자격등급</th>
+					<th scope="col">검정방법</th>
+					<th scope="col">검정시험형태</th>
+					<th scope="col">합격기준</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td rowspan="2">1급</td>
+					<td>필기시험</td>
+					<td>객관식 + 주관식</td>
+					<td>100점 만점 중에 70점 이상</td>
+				</tr>
+				<tr>
+					<td>실기시험<br>(면접시험)</td>
+					<td>면접구술형</td>
+					<td >100점 만점 중에 70점 이상</td>
+				</tr>
+				<tr>
+					<td rowspan="2">2급</td>
+					<td>필기시험</td>
+					<td>객관식</td>
+					<td>100점 만점 중에 60점 이상</td>
+				</tr>
+				<tr>
+					<td>실기시험<br>(작업형)</td>
+					<td>작업형</td>
+					<td>100점 만점 중에 60점 이상</td>
+				</tr>
+				<tr>
+					<td rowspan="2">3급</td>
+					<td>필기시험</td>
+					<td rowspan="2">필기·실기 통합형</td>
+					<td>100점 만점 중에 60점 이상</td>
+				</tr>
+				<tr>
+					<td >실기시험<br>(작업형)</td>
+					<td >100점 만점 중에 60점 이상</td>
+				</tr>
+			</tbody>
+		</table>
+		<div class="info">
+			<ul>
+				<li>1. 응시자는 등급별로 모든 단계의 합격기준을 통과해야만 합격한다.</li>
+				<li>2. 팬데믹 등 사회적 문제로 대면 시험이 어려운 경우에는 비대면 시험으로 대체 가능하다.</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="sub-title">BIM전문가 검정과목의 주요 내용은 과목별 출제기준에 따른다.</div>
+	<ul class="link-box">
+		<li><a href="../html/exam/BIM전문가(건축) 검정기준 및 출제기준(2024).pdf" target="_blank" class="btn btn-md ">건축 출제기준 상세보기</a></li>
+		<li><a href="../html/exam/BIM전문가 2급(토목) 출제기준(2026).pdf" target="_blank" class="btn btn-md">토목 출제기준 상세보기</a></li>
+	</ul>
+
+
+	<div class="sub-title-bk">건축, 토목 자격검정 및 주요내용</div>
+	<div class="tb">
+		<table>
+			<caption>건축 · 토목 자격검정 및 주요내용</caption>
+			<colgroup>
+				<col style="width:22%" />
+				<col />
+				<col />
+				<col style="width:44%"/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">자격등급</th>
+					<th scope="col">검정방법</th>
+					<th scope="col">시험시간</th>
+					<th scope="col">검정과목</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td rowspan="2">1급</td>
+					<td>1차<br> 필기시험<br />(50문항)</td>
+					<td>60분</td>
+					<td class="tl">
+						1. BIM 기반 프로젝트 운용 일반사항<br>
+						2. BIM 기반 설계 및 코디네이션 프로세스<br>
+						3. BIM 기반 공정관리 및 코디네이션 프로세스<br>
+						4. BIM 저작 도구 일반사항
+					</td>
+				</tr>
+				<tr>
+					<td>2차<br>면접시험</td>
+					<td>약 15분 내외<br />(1명당)</td>
+					<td  class="tl">
+						1. BIM 프로젝트 운용하기
+					</td>
+				</tr>
+				<tr>
+					<td rowspan="2">2급</td>
+					<td>1차<br>필기시험<br />(50문항)</td>
+					<td>60분</td>
+					<td  class="tl">
+						1. BIM 일반사항<br>
+						2. BIM 모델링 일반사항<br>
+						3. BIM 모델링 구축 및 활용 일반사항<br>
+						4. BIM 데이터 납품 일반사항
+					</td>
+				</tr>
+				<tr>
+					<td>2차<br>실기시험</td>
+					<td>120분</td>
+					<td  class="tl">1. BIM 모델 구축 및 운용</td>
+				</tr>
+				<tr>
+					<td rowspan="2">3급</td>
+					<td>필기시험</td>
+					<td rowspan="2">120분</td>
+					<td  class="tl">
+						1. BIM 일반사항<br>
+						2. BIM 모델링 일반사항<br>
+						3. BIM 성과물 작성<br>
+						4. BIM 데이터 활용
+					</td>
+				</tr>
+				<tr>
+					<td>실기시험</td>
+					<td  class="tl">5. BIM 모델 운용</td>
+				</tr>
+			</tbody>
+		</table>
+		<div class="info" >
+			<p>※ 1급 면접 시험 시 BIM 실무 경력에 의한 면접이 진행되오니 실무경력을 상세히 기술하여 주시기 바랍니다.</p>
+			<p>※ 3급은 필기·실기 통합형 검정으로 필기와 실기를 같이 진행합니다.</p>
+		</div>
+	</div>
+	<div class="sub-title">시험접수</div>
+	<p class="txt">본 평가원 홈페이지에서 원서접수 메뉴를 이용해 주세요.</p>
+	<div class="sub-title">접수취소 및 환불 규정</div>
+	<div class="tb">
+		<table>
+			<caption>접수취소 및 환불 규정</caption>
+			<colgroup>
+				<col style="width:25%" />
+				<col style="width:25%"/>
+				<col style="width:25%"/>
+				<col style="width:25%"/>
+			</colgroup>
+			<thead>
+				<tr>
+					<th scope="col">환불적용률</th>
+					<th scope="col">100% 환불</th>
+					<th scope="col">50% 환불</th>
+					<th scope="col">비고</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>필기시험</td>
+					<td>원서접수기간 내</td>
+					<td>시험실시 1주일(7일) 전까지</td>
+					<td rowspan="2">
+						환불가능 기간 이후에는<br>취소 및 환불 불가
+					</td>
+				</tr>
+				<tr>
+					<td>실기시험</td>
+					<td>원서접수기간 내</td>
+					<td class="bor-r">시험실시 2주일(14일) 전까지</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+	<div class="sub-title">문의 : 02)575-6144</div>
+</div>
+
+					</div>
+				</div>
+			</div>
+			<footer id="footer" class="footer">
+	<div class="foot-top">
+		<div class="container">
+			<div class="customer-center">
+				<strong class="title">고객센터</strong>
+				<p class="tel">02) 575-6144</p>	
+				<ul class="time">
+					<li><span>평일</span><p>AM 09:30 ~ PM 18:30</p></li>
+					<li><span>점심시간</span><p>PM 12:00 ~ PM 13:00</p></li>
+				</ul>
+				<p class="text-danger">토요일, 일요일 및 공휴일 휴무</p>
+			</div>
+			<div class="counsel">
+				<ul>
+					<li>
+						<a href="../board/index.jsp?code=bimqna"><img src="../html/images/common/foot-counsel-01.png" alt=""></a>
+						<span>문의하기</span>
+						<p>문의사항을 친절하게 답변드립니다.</p>
+						<a href="../board/index.jsp?code=bimqna" class="btn btn-md btn-lightgray">1:1 문의</a>
+					</li>
+					<li>
+						<a href="../board/index.jsp?code=bimfaq"><img src="../html/images/common/foot-counsel-02.png" alt=""></a>
+						<span>자주 하는 질문</span>
+						<p>궁금하신 점을 빠르게 해결하세요.</p>
+						<a href="../board/index.jsp?code=bimfaq" class="btn btn-md btn-lightgray">FAQ</a>
+					</li>
+					<li>
+						<a href="../board/index.jsp?code=bimexample" ><img src="../html/images/common/foot-counsel-03.png" alt=""></a>
+						<span>자격활용사례</span>
+						<p>BIM 전문가 활용 현황을 살펴보세요.</p>
+						<a href="../board/index.jsp?code=bimexample" class="btn btn-md btn-lightgray">자료실</a>
+					</li>
+
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="foot-btm">
+		<div class="container">
+			<img src="../html/images/common/logo.png" alt="한국BIM평가원">
+			<div class="info">
+				<div class="line link-menu">
+					<a href="../member/clause.jsp" >이용약관</a>
+					<a href="../member/privacy.jsp" style="font-weight:700;">개인정보처리방침</a>
+				</div>
+				<div class="line">
+					<span>서울특별시 서초구 마방로 10길 25 A동 1707호</span>
+				</div>
+				<div class="line">
+					<span>Tel. 02-575-6144</span><span>Copyright BIMKOREA 2014 All Rights Reserved.</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</footer>
+<div id="dim" class="dim"></div>
+
+		</div>
+	</body>
+	<div style="display:none;">
+		<iframe name="sysfrm" id="sysfrm" frameborder="0" width="0" height="0" src=""></iframe>
+	</div>
+</html>
+

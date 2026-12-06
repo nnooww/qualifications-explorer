@@ -123,11 +123,11 @@
       "note": "2026년 11월 25일 공식 안내에서 지역, 교육기관 또는 개인별 응시 방식이 확인됐습니다. 공통 시험일이 없거나 공개되지 않아 응시 가능한 회차를 해당 기관에서 확인해야 합니다."
     },
     "P:2013-0972": {
-      "url": "https://www.kofa.co.kr",
-      "label": "발급기관 공식 확인 경로",
-      "kind": "provider_access_limited",
-      "status_label": "공개 페이지 재확인 필요",
-      "note": "2026년 11월 25일 공식 출처 조사에서 향후 시험일을 확인하지 못했고, 11월 28일 이 페이지의 공개 응답도 얻지 못했습니다. 시험 미시행을 뜻하지 않으므로 발급기관의 최신 공고를 확인해야 합니다."
+      "url": "http://kofa.co.kr/php/board.php?board=notice",
+      "label": "발급기관 공식 공지",
+      "kind": "official_notice",
+      "status_label": "일정 공개 안됨",
+      "note": "2026년 12월 6일 발급기관 공지에서 등록번호 2013-0972 커피바리스타의 마지막 확인 시험일은 12월 4일이었고, 이후 확정 회차는 게시되지 않았습니다. 새로운 공고가 나오면 날짜를 다시 확인해야 합니다."
     },
     "P:2013-1581": {
       "url": "http://www.ma.or.kr/bbs/board.php?bo_table=e1",
@@ -193,11 +193,11 @@
       "note": "2026년 11월 25일 공식 출처 조사에서 향후 시험일을 확인하지 못했고, 11월 28일 이 페이지의 공개 응답도 얻지 못했습니다. 시험 미시행을 뜻하지 않으므로 발급기관의 최신 공고를 확인해야 합니다."
     },
     "P:2014-6226": {
-      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=660",
-      "label": "발급기관 공식 확인 경로",
-      "kind": "issuer_home",
-      "status_label": "자격별 공고 확인 필요",
-      "note": "2026년 11월 25일 발급기관의 공개 자료에서 이 등록번호의 향후 시험일을 확인하지 못했습니다. 11월 28일 공식 페이지의 접근 상태를 재확인했습니다. 시험 미시행을 뜻하지 않으며, 새 공고는 발급기관에서 확인해야 합니다."
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?CONTENTS_NO=1&MENU_ID=660",
+      "label": "커피지도사 2급 공식 시행규정",
+      "kind": "academic_assessment",
+      "status_label": "교육기관별 평가",
+      "note": "발급기관의 커피지도사 2급 규정은 등록번호 2014-6226과 인증 교육기관의 교육, 평가 절차를 명시합니다. 평가일은 본인이 등록한 교육기관에서 확인해야 하며, 바리스타 정기시험일을 이 자격에 적용하지 않습니다."
     },
     "P:2015-000456": {
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=22240",
@@ -376,10 +376,10 @@
     },
     "P:2017-001041": {
       "url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
-      "label": "교육 제공처의 동명 과정 안내",
-      "kind": "provider_access_limited",
-      "status_label": "교육처 온라인 시험 안내",
-      "note": "교육 제공처의 동명 과정에는 온라인 시험 안내가 있지만 공개 목록에서 현재 개설과 이 등록번호의 일치 여부를 확인하지 못했습니다. 공통 시험일도 게시되지 않았습니다. 발급기관의 응시 대상을 따로 확인해야 합니다."
+      "label": "병원원무행정사 운영 과정",
+      "kind": "on_demand_exam",
+      "status_label": "과정별 온라인 시험",
+      "note": "운영 과정은 공백을 정리하면 등록번호 2017-001041인 병원원무행정사와 발급기관 한국병원코디네이터협회를 명시합니다. 온라인 수강 후 개인별 온라인 시험을 안내하며, 공통 확정 시험일은 없습니다."
     },
     "P:2017-001042": {
       "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
@@ -473,11 +473,11 @@
       "note": "2026년 12월 6일 발급기관의 공지사항과 자격증강좌현황을 확인했습니다. 초등책놀이지도사의 공개 날짜는 교육 과정의 운영기간이며, 확인한 페이지에는 해당 자격의 시험일 공고가 없습니다. 개별 과정의 평가일은 발급기관 또는 운영기관에 확인해야 합니다."
     },
     "P:2018-005392": {
-      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=2060",
+      "url": "https://www.kca-coffee.org/cms/FrCon/index.do?CONTENTS_NO=1&MENU_ID=2060",
       "label": "홈카페마스터 공식 시행규정",
-      "kind": "issuer_course_guide",
-      "status_label": "과정별 평가 확인",
-      "note": "발급기관의 홈카페마스터 규정과 등록번호를 확인했습니다. 2026년 11월 28일 공개 페이지에는 개별 시험일이 없어 본인이 등록한 과정의 평가일을 확인해야 합니다."
+      "kind": "academic_assessment",
+      "status_label": "교육기관별 평가",
+      "note": "발급기관의 홈카페마스터 규정은 등록번호 2018-005392와 인증 교육기관의 교육, 평가 절차를 명시합니다. 평가일은 본인이 등록한 교육기관에서 확인해야 하며, 다른 커피 자격의 정기시험일을 이 자격에 적용하지 않습니다."
     },
     "P:2019-000525": {
       "url": "http://www.bookplays.com/main/?skin=22.html",
@@ -546,9 +546,9 @@
       "url": "http://www.icba.co.kr/default/mp3/mp3_sub2.php?com_schedule_year=2026&com_schedule_month=12&sub=02",
       "label": "발급기관 공식 검정 달력",
       "kind": "issuer_calendar",
-      "status_label": "확인한 달력에 시험일 없음",
-      "calendar_checked_period": "2026년 12월부터 2027년 4월까지",
-      "note": "2026년 12월 6일 발급기관 공식 검정 달력에서 2026년 12월부터 2027년 4월까지 시험 항목이 표시되지 않았습니다. 별도 접수 경로 및 그 이후 일정은 확인하지 못했습니다. 시험 미시행을 뜻하지 않습니다."
+      "status_label": "일정 공개 안됨",
+      "calendar_checked_period": "2026년 12월부터 2027년 12월까지",
+      "note": "2026년 12월 6일 발급기관 공식 검정 달력의 2027년 1월부터 12월까지 시험 항목이 표시되지 않았습니다. 이는 시험 미시행 확정이 아니며 새 공고가 나오면 다시 확인해야 합니다."
     },
     "P:2021-004929": {
       "url": "https://skiprope.co.kr",

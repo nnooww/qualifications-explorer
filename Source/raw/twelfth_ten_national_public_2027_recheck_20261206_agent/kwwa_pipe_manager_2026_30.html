@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<!-- templates/layout/layout.html -->
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    
+    
+
+    <!-- 참고 : Controller 거치는 페이지일 경우 사용하는 방식 -->
+    <!-- jQuery 먼저 로드 -->
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery.min.js?v=20250314"></script>
+
+    <!-- jQuery UI 추가 -->
+    <link rel="stylesheet"
+          href="https://pro.kwwa.or.kr/css/common/jquery-ui.css?v=20250314" />
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery-ui.js?v=20250314"></script>
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery.ui.monthpicker.js?v=20250314"></script>
+
+    <!-- 그 외 공통 JS -->
+    <script src="https://pro.kwwa.or.kr/js/common/ui.js?v=20250314"></script>
+    <script src="https://pro.kwwa.or.kr/js/common/common.js?v=20250314"></script>
+
+    <!-- 참고 : 정적 페이지에서 사용하는 방식 -->
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="https://pro.kwwa.or.kr/css/common/common.css?v=20250314">
+
+    
+    <title>공지사항 | 고객지원 | 한국상하수도협회 - 한국상하수도협회 국가전문자격</title>
+
+    <meta property="og:title" content="한국상하수도협회 국가전문자격"/>
+    <meta property="og:description" content="한국상하수도협회 국가전문자격 사이트 상수도관망시설운영관리사 정수시설운영관리사 양성과정 검정형"/>
+    <meta charset="UTF-8"/>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content=""/>
+    <meta property="og:image" content=""/>
+    <meta name="format-detection" content="telephone=no"/>
+    
+
+</head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF2LF8VBML"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BF2LF8VBML');
+</script>
+<body data-type="pipe12">
+
+<div id="wrap" class="wrap">
+    <a href="#container" id="skipTop" class="skipTo">본문 바로가기</a>
+
+    <div>
+    <div class="side_dim" style="display: none"></div>
+    <!-- header(s) -->
+    <header id="header" class="header" data-type="pipe12">
+        <div class="rside">
+            <div class="button_box">
+                <a href="/pipe12"
+                   class="btn_primary_sm active"
+                   onpointerdown="return fastGo('/pipe12')" onclick="return false;">
+                    상수도관망시설운영관리사
+                </a>
+
+                <!--    <a href="/puri12"
+                       th:class="${type}=='puri12' ? 'btn_primary_sm active' : 'btn_primary_sm'"
+                       onpointerdown="return fastGo('/puri12')" onclick="return false;">
+                        정수시설운영관리사
+                    </a>-->
+
+                <a href="/puri3"
+                   class="btn_primary_sm"
+                   onpointerdown="return fastGo('/puri3')" onclick="return false;">
+                    정수시설운영관리사 3급
+                </a>
+            </div>
+        </div>
+
+        <div class="lyinner">
+            <div class="inner_header">
+                <h1 class="logo">
+                    <a href="/pipe12">
+                        <!-- puri12 전용 -->
+                        
+
+                        <!-- 그 외 (pipe12, puri3 등) -->
+                        
+                            <em>상하수도 국가전문자격 양성과정</em>
+                            <span>
+                                <strong>상수도관망시설</strong> 운영관리사
+                                
+                            </span>
+                        
+                    </a>
+
+                    
+                </h1>
+                <div class="utility">
+                    <div class="box">
+                        <button type="button" class="btn_allsearch">
+                            검색
+                            <span class="hidden">검색창 열기</span>
+                        </button>
+                        <a href="/pipe12/login/loginPage" class="btn_login">로그인</a>
+                        <a href="/pipe12/join/step1" class="btn_join">회원가입</a>
+
+                        <!-- 로그인 상태에서 사용자 이름 표시 -->
+                        
+                        
+                    </div>
+
+                    <div class="box_utility">
+                        <a href="/pipe12/myPage/alarmService" class="btn_outline_sm">알림서비스 신청</a>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="btn_hamburger sideOpen"><span class="hidden">주요 서비스 메뉴 펼치기</span></button>
+        </div>
+
+        <!-- search(s) -->
+        <div id="allSearchBox" class="allsearch" style="display: none">
+            <div class="inner">
+                <div class="allsearch_wrap">
+                    <label for="searchstring" class="hidden">검색어 입력</label>
+                    <div class="form_item">
+                        <div class="inp">
+                            <input type="text" id="searchstring" placeholder="검색어를 입력해 주세요" autocomplete="off"/>
+                            <button type="button" class="btn_reset"><span class="hidden">입력 내용 지우기</span></button>
+                        </div>
+                    </div>
+                    <button type="button" class="btn_search" id="metaSearch"><span class="hidden">검색</span></button>
+                </div>
+                <div class="tag_area" id="rcmTagArea">
+                    <a href="javascript:;" class="tag"
+                       data-kw="자격증 발급">자격증 발급</a><a href="javascript:;" class="tag"
+                       data-kw="실무교육">실무교육</a><a href="javascript:;" class="tag"
+                       data-kw="계정이전">계정이전</a>
+                </div>
+                <button type="button" class="btn_allsearch_close"><span class="hidden">통합검색 닫기</span></button>
+            </div>
+        </div>
+        <!--// search(e) -->
+
+        <!-- gnb(s) -->
+        <div class="nav_area">
+            <div class="inner">
+                <nav id="gnb" class="gnb">
+                    <ul class="depth1">
+                        <li>
+                            <a href="javascript:;">자격&middot;과정안내</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/info">자격증개요</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/process">취득방법 및
+                                            절차</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/requirements">요건
+                                            및 결격사유</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/diagnosis">취득가능여부<br/>자가진단</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">양성교육</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduGuide">교육내용 및 이수기준</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduFee">교육비 안내</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduApply">교육신청</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/applyStatus">신청현황 조회</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/lectureRoom">강의실 입장</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/certificateIssue">수료증 발급</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">평가시험</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/evlGuide">평가안내</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/evlTestList">평가시험 신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/rcptPrstList">접수현황 조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/passYnList">합격조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/opnnSbmsn">의견제출</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">실무교육 </a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/realWork/handin">서류제출</a></li>
+                                    <li>
+                                        <a href="/pipe12/realWork/confirm">실무교육 확인조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/realWork/completion">이수증 발급</a>
+                                    </li>
+                                    <!--   <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/handin')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">서류제출</a></li>
+                                       <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/confirm')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">실무교육 확인조회</a></li>
+                                       <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/completion')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">이수증 발급</a>
+                                       </li>-->
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">자격증발급</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <!-- <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/process')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격증 발급절차</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/documents')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">제출서류안내</a>
+                                     </li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/apply')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격증 발급신청</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/status')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">발급현황 조회</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/confirmation')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격취득 확인서 발급</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/verification')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">진위여부 조회</a></li>-->
+                                    <li>
+                                        <a href="/pipe12/certification/process">자격증 발급절차</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/documents">제출서류안내</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/certification/apply">자격증 발급신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/status">신청현황 조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/confirmation">자격취득 확인서
+                                            발급</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/verification">진위여부
+                                            조회</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">마이페이지</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/myPage/myEdu/myNurtureEduList">나의 교육과정</a>
+                                    </li>
+                                    <li role="none">
+                                        <a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/myPage/qualification/issuedList">자격증 신청현황</a>
+                                        <!--<a href="#" class="coming-soon">자격증 발급현황</a>-->
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/myPage/qna/list">문의현황</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/alarmService">알림서비스신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/confirmIssue">확인서 발급내역</a></li>
+                                    <!--<a href="#" class="coming-soon">확인서 발급내역</a></li>-->
+                                    <!--<li th:class="${#httpServletRequest.getRequestURI().contains('/myPage/myBilling')} ? 'on' : ''">-->
+                                    <!--<a th:href="@{|/${type}/myPage/myBilling|}">영수증,계산서 발급</a></li>-->
+                                    <li>
+                                        <a href="/pipe12/myPage/member/edit">회원정보수정</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/member/withdraw">회원탈퇴</a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="on">
+                            <a href="javascript:;">고객지원</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li><a href="/pipe12/cs/notice">공지사항</a></li>
+                                    <li><a href="/pipe12/cs/dataRoom">자료실</a></li>
+                                    <li><a href="/pipe12/cs/faq">자주묻는 질문과<br/>답변</a></li>
+                                    <li><a href="/pipe12/cs/recruit">채용공고</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <!--// gnb(e) -->
+    </header>
+    <!--// header(e) -->
+    <form id="metaSearchFormHdr" action="/pipe12/sc/metaSearch" method="post" style="display:none"
+          autocomplete="off"><input type="hidden" name="keyword" id="metaKeyword" autocomplete="off"> </form>
+    <script src="/js/common/jquery/jquery-2.2.4.min.js"></script>
+    <script src="/js/common/common.js"></script>
+    <script src="/js/header/header.js"></script>
+</div>
+
+    <div id="container" class="container">
+        <div class="lyinner">
+            <!-- aside(s): 조건부 렌더링 -->
+            <aside id="aside" class="aside">
+                <div class="aside" role="navigation">
+    <!--- 자격,과정안내 -->
+    <div class="lnb_wrap menuitem-01"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">자격&middot;과정안내</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-01" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/info" role="menuitem">자격증개요</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/process" role="menuitem">취득방법
+                        및 절차</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/requirements" role="menuitem">요건
+                        및 결격사유</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/diagnosis" role="menuitem">
+                        취득가능여부 자가진단
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!---// 자격,과정안내 -->
+
+    <!-- 양성교육 -->
+    <div class="lnb_wrap menuitem-02"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">양성교육</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-02" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduGuide" role="menuitem">교육내용
+                        및 이수기준</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduFee" role="menuitem">교육비
+                        안내</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduApply" role="menuitem">교육신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/applyStatus" role="menuitem">신청현황
+                        조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/lectureRoom" role="menuitem">강의실
+                        입장</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/certificateIssue" role="menuitem">수료증 발급</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 양성교육 -->
+
+    <!-- 평가시험 -->
+    <div class="lnb_wrap menuitem-03"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">평가시험</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+            <ul id="lnb-03" class="lnb depth1" role="menubar">
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/evlGuide" role="menuitem">평가안내</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/evlTestList" role="menuitem">평가시험
+                        신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/rcptPrstList" role="menuitem">접수현황
+                        조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/passYnList" role="menuitem">합격조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/opnnSbmsn" role="menuitem">의견제출</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 평가시험 -->
+
+    <!-- 실무교육 -->
+    <div class="lnb_wrap menuitem-04"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">실무교육</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-04" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/realWork/handin" role="menuitem">서류제출</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/realWork/confirm" role="menuitem">실무교육
+                        확인조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/realWork/completion" role="menuitem">이수증
+                        발급</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 실무교육 -->
+
+    <!-- 자격증발급 -->
+    <div class="lnb_wrap menuitem-05"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">자격증발급</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-05" class="lnb depth1" role="menubar">
+                <!-- 자격증 발급절차 -->
+                <li role="none">
+                    <a href="/pipe12/certification/process" role="menuitem">자격증
+                        발급절차</a>
+                </li>
+                <!-- 제출서류안내 -->
+                <li role="none">
+                    <a href="/pipe12/certification/documents" role="menuitem">제출서류안내</a>
+                </li>
+                <!-- 자격증 발급신청 -->
+                <li role="none">
+                    <a href="/pipe12/certification/apply" role="menuitem">자격증
+                        발급신청</a>
+                </li>
+                <!-- 발급현황 조회 -->
+                <li role="none">
+                    <a href="/pipe12/certification/status" role="menuitem">신청현황
+                        조회</a>
+                </li>
+                <!-- 자격취득 확인서 발급 -->
+                <li role="none">
+                    <a href="/pipe12/certification/confirmation" role="menuitem">자격취득
+                        확인서 발급</a>
+                </li>
+                <!-- 진위여부 조회 -->
+                <li role="none">
+                    <a href="/pipe12/certification/verification" role="menuitem">진위여부
+                        조회</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 자격증발급 -->
+
+    <!-- 마이페이지 -->
+    <div class="lnb_wrap menuitem-06"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">마이페이지</h2>
+        </div>
+
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on" -->
+                <li role="none">
+                    <!-- 개발적용 시  aria-expanded="false"로 변경해주세요. -->
+                    <!-- 활성화 : (depth2가 있는경우만 해당) aria-expanded="true" // 비활성화 시 aria-expanded="false" -->
+
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="site-select-my1"
+                       aria-expanded="false">나의 교육과정</a>
+                    <!-- 개발적용 시  style="display: none;, aria-hidden="true"로 변경해주세요. -->
+                    <!-- aria-controls값과 id값 동일적용 -->
+                    <ul class="depth2" id="site-select-my1" role="menu" aria-hidden="true"
+                        style="display: none;">
+                        <!-- 활성화 : li요소에 class "on" -->
+                        <li role="none">
+                            <!-- 개발적용 시 현재 위치 페이지에 aria-current="page" 추가해주세요. -->
+                            <a href="/pipe12/myPage/myEdu/myNurtureEduList" role="menuitem" aria-current="page">양성과정</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/myEvlTestList" role="menuitem">평가시험</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/satisfactionSurvey" role="menuitem">만족도조사</a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li role="none">
+
+                    <a href="javascript:;" role="menuitem"
+                       aria-haspopup="true"
+                       aria-controls="lnb-qualification" aria-expanded="false">
+                        자격증 신청현황
+                    </a>
+
+                    <ul class="depth2" id="lnb-qualification" role="menu"
+                        style="display:none" aria-hidden="true">
+                        <li role="none">
+                            <a href="/pipe12/myPage/qualification/issuedList" role="menuitem">발급내역</a>
+                            <!--<a href="#" class="coming-soon" role="menuitem">발급내역</a>-->
+                        </li>
+                    </ul>
+                </li>
+
+                <li role="none">
+                    <a href="/pipe12/myPage/qna/list">문의현황</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/alarmService">알림서비스 신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/confirmIssue">확인서 발급내역</a>
+                    <!--<a href="#" class="coming-soon">확인서 발급내역</a>-->
+                </li>
+<!--                <li role="none"-->
+<!--                    th:class="${#httpServletRequest.getRequestURI().contains('/myPage/myBilling')} ? 'on' : ''">-->
+<!--                    <a th:href="@{|/${type}/myPage/myBilling|}">영수증, 계산서 발급</a>-->
+<!--                </li>-->
+                <li role="none">
+                    <a href="/pipe12/myPage/member/edit">회원정보수정</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/member/withdraw">회원탈퇴</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 마이페이지 -->
+
+    <!-- 고객지원 -->
+    <!--    <div class="lnb_wrap menuitem-07" style="display: none">-->
+    <div class="lnb_wrap menuitem-07"
+         style="display: block;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">고객지원</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-07" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none" class="on">
+                    <a href="/pipe12/cs/notice">공지사항</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/dataRoom">자료실</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/faq">자주 묻는 질문과 답변</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/recruit" role="menuitem">채용공고</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 고객지원 -->
+
+    <!-- 통합검색 -->
+    <div class="lnb_wrap menuitem-08"  style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">통합검색</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="javascript:void(0)" onclick="openAllSearch()">검색</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- 서비스 -->
+    <div class="lnb_wrap menuitem-09" style="display: none;" >
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">이용안내</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/terms/use" role="menuitem">서비스 이용약관</a>
+                </li>
+                <li role="none">
+                    <!-- 협회 개인정보처리방침 통합 개정(2026.08.26)으로 대표홈페이지 링크로 대체 -->
+                    <!--<a th:href="@{|/${type}/terms/privacy|}" role="menuitem">개인정보처리방침</a>-->
+                    <a href="https://www.kwwa.or.kr/kr/fmenu/privacy.do" role="menuitem" target="_blank" rel="noopener">개인정보처리방침</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+            </aside>
+
+            <!-- contents(s): 본문 영역 -->
+            <section id="contents" class="contents">
+    <!-- breadcrumb(s) -->
+    <div>
+    <nav class="breadcrumb_wrap" aria-label="현재 경로">
+        <ol class="breadcrumb">
+            <li><a href="/pipe12" class="txt">홈</a></li>
+            <li><a href="javascript:;" class="txt">고객지원</a></li>
+            <li><span>공지사항</span></li>
+        </ol>
+    </nav>
+    <div class="page_title">
+        <h2 class="tit">공지사항</h2>
+    </div>
+</div>
+    <!--// breadcrumb(e) -->
+
+    <!-- section(s) -->
+    <div class="section">
+        <!-- board -->
+        <div class="board_area">
+            <!-- board_view -->
+            <div class="board_view">
+                <div class="head">
+                    <div class="badge_sec">
+                        <!-- 카테고리만 표시 (값 있을 때만) -->
+                        <span class="data_badge1">시험</span>
+                    </div>
+
+                    <div class="tit_sec">
+                        <div class="tit">제30회 상수도관망시설운영관리사 양성과정 이수평가 실시 계획 공고</div>
+                        <div class="side">
+                            <div class="info">
+          <span>
+            등록일:
+            <span>2026-11-13</span>
+          </span>
+                                <span>
+            조회:
+            <span>1209</span>
+          </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cont">
+                    <!-- 첨부파일 -->
+                    <div class="add_file" style="display:flex; gap:1rem">
+                        <strong style="white-space: nowrap; font-size: var(--font-size-sm)">첨부파일</strong>
+                        <div class="b_box" >
+                            <button type="button" class="btn_download" data-atch="12994" data-seq="1">[공지] 제30회 상수도관망시설운영관리사 양성과정 이수평가 시행계획.pdf</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="no-common">
+                    <!-- common.css 미적용 영역 -->
+                    <p><p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); text-align: center;"><span style="box-sizing: border-box; font-size: 20pt; font-weight: 700;">제30회 상수도관망시설운영관리사 양성과정 이수평가 시행계획 공고</span><span class="se-zws-run" style="box-sizing: border-box;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">「수도법」제25조의2 및 동법 시행령 제44조의1항에 따른 상수도관망시설운영관리사 양성과정의 제30회 이수평가 시행계획을 다음과 같이 공고합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); text-align: right;"><span style="box-sizing: border-box; font-size: 14pt;">2026년&nbsp;11월&nbsp;13일</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); text-align: right;"><span style="box-sizing: border-box; font-size: 14pt;">한국상하수도협회장</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); text-align: right;"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">1. 평가개요</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 응시자격 : 상수도관망시설운영관리사 양성과정 집체교육을 수료한 자</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 평가과목 및 평가시간</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt; color: rgb(255, 0, 0);">시험장 입실시간 : 오전 8:30 ~ 9:30 (입실시간 경과시 응시불가)</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); font-size: 13.3px;"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><img src="https://promng.kwwa.or.kr/file/image/eyJhbGciOiJIUzI1NiJ9.eyJhdGNoRmlsZU5vIjoxMDgyMywic2VxIjoxLCJpYXQiOjE3ODU0Nzk3MzN9.1zAkn1D3wBzpCH0rJWyWaUVZDdDd-axuMlWo1bX2U30" style="box-sizing: border-box; border: 0px solid rgb(0, 0, 0); vertical-align: bottom; width: 565px; height: 361.997px;" alt=""></span></p>
+<p class="0" style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); font-size: 13.3px;"><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; color: rgb(255, 0, 0);"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 시험방법 : 지필시험 (OMR카드 사용)</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 평가(시험)장소</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><br></span></p>
+<table style="border-collapse: collapse; table-layout: fixed; border-width: medium; border-style: none; border-color: currentcolor;">
+<tbody>
+<tr>
+<td style="width: 98px; height: 38px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">지역</span></p></td>
+<td style="width: 155px; height: 38px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">장소</span></p></td>
+<td style="width: 366px; height: 38px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">주소</span></p></td>
+</tr>
+<tr>
+<td style="width: 98px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">서울</span></p></td>
+<td style="width: 155px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">서울선린중학교</span></p></td>
+<td style="width: 366px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="line-height: 170%; margin-left: 107px; text-indent: -80.8pt; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">서울특별시 용산구 원효로</span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">97</span><span style="font-family: 한양중고딕; font-size: 13pt;">길 </span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">33-4</span></p></td>
+</tr>
+<tr>
+<td style="width: 98px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">부산</span></p></td>
+<td style="width: 155px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">부산여명중학교</span></p></td>
+<td style="width: 366px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">부산 동래구 여고로 </span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">52</span><span style="font-family: 한양중고딕; font-size: 13pt;">번길 </span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">9</span></p></td>
+</tr>
+<tr>
+<td style="width: 98px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">광주</span></p></td>
+<td style="width: 155px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">광주치평중학교</span></p></td>
+<td style="width: 366px; height: 32px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; font-size: 13pt;">남광주통합특별시 서구 화정로</span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">21</span><span style="font-family: 한양중고딕; font-size: 13pt;">번길 </span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">5</span></p></td>
+</tr>
+</tbody>
+</table>
+<p><br></p>
+<p class="0"><span style="font-family: 한양중고딕; letter-spacing: -1pt; font-size: 13pt;"></span><span style="font-family: 한양중고딕; font-size: 13pt;"></span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">※ </span><span style="font-family: 한양중고딕; font-size: 13pt;">시험장소는 홈페이지에서 원서접수 시 응시자가 직접 선택</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;"><br></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 합격 기준 : 전 과목 40점 이상, 전체 평균점수가 60점 이상인 자</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 과목 중 40점 미만 점수가 있는 경우 과락</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 18pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">2. 시험일정</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; letter-spacing: -0.75px; background-color: rgb(255, 255, 255); font-size: 13.3px;"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><br></span></p>
+<table style="border-collapse: collapse; table-layout: fixed; border-width: medium; border-style: none; border-color: currentcolor;">
+<tbody>
+<tr>
+<td style="width: 297px; height: 24px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: -1.3pt; font-size: 13pt;">응시원서 접수</span></p></td>
+<td style="width: 134px; height: 24px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: -1.3pt; font-size: 13pt;">평가시험</span></p></td>
+<td style="width: 187px; height: 24px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); background: rgb(217, 217, 217); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: -1.3pt; font-size: 13pt;">합격자 발표</span></p></td>
+</tr>
+<tr>
+<td style="width: 297px; height: 45px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">11. 16.(</span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">월</span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">) 10:00 </span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">～ </span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">11. 22.(</span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">일</span><span style="font-family: 한양중고딕; letter-spacing: -1.2pt; font-weight: bold; font-size: 13pt;">) 24:00</span></p></td>
+<td style="width: 134px; height: 45px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">12. 5.(</span><span style="font-family: 한양중고딕; font-size: 13pt;">토</span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">)</span></p></td>
+<td style="width: 187px; height: 45px; padding: 1px 6px; border-width: 1px; border-style: solid; border-color: rgb(0, 0, 0); vertical-align: middle;">
+<p class="0" style="line-height: 130%; text-align: center; word-break: keep-all;"><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">12. 21.(</span><span style="font-family: 한양중고딕; font-size: 13pt;">월</span><span style="font-family: 한양중고딕; letter-spacing: 0pt; font-size: 13pt;">) 14:00</span></p></td>
+</tr>
+</tbody>
+</table>
+<p><br></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;"><br></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">3. 응시원서 접수</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 접수방법 : 홈페이지를 통한 온라인 신청</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 자격 홈페이지(pro.kwwa.or.kr)에 로그인하여 평가시험 &ndash; 평가시험 신청 메뉴에서 접수</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 재응시료 납부 (이전 시험에 불합격하여 재응시하는 경우만 해당)</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 재응시료 : 25,000원</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 납부방법 : 카드결제, 간편 계좌이체, 가상계좌 중 선택</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 응시료는 접수기간 내 납부 필요, 접수기간이 지난 경우 납입불가</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 시험접수시 즉시 결제를 권장함</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 응시표 확인</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 접수완료 후 응시표를 출력하여 응시정보(응시번호, 응시지역, 기타 유의사항 등)를 확인</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 응시표의 내용 중 이상이 있는 경우 협회로 문의 요망</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 접수 후 응시표는 홈페이지에서 재출력(열람)이 가능</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 접수취소 : 시험응시 접수취소는 접수 기간 내에만 가능</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 홈페이지 접속 후 로그인하여 시험 접수현황에서 취소</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 본인 취소 시 자동환불과 함께 즉시 취소 처리됨 (단 가상계좌는 실제 환불까지 1~3일 소요)</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;- 접수기간 중인 경우 취소 후에도 다시 재신청이 가능</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">4. 강의 재수강(복습) 제공</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 대상 : 제30회 이수평가 응시자</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 제공기간 : 시험 접수일부터 합격자 발표일까지</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 강의 복습 서비스는 응시자의 시험 대비 학습지원을 위해 무료로 제공하는 서비스로 수강하지 않아도 무방함</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">5. 문제 이의신청</span><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;"> </span><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">접수</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 접수기간 : 2026. 12.&nbsp;5.(토)</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt;">~&nbsp;12.&nbsp;8.(화)</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 접수방법 : 홈페이지 로그인 후 평가시험 - 의견제출 메뉴 이용</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 접수된 이의신청 내용에 대해서는 검토를 통해 채점에 반영, 단 신청자에게 검토결과를 회신하지 않음</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">6. 합격자 발표</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 발 표 일 : 2026. 12.&nbsp;21.(월),</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt;">14:00</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 확인방법 : 홈페이지 로그인</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt;">후 평가시험 - 합격조회 메뉴 이용</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">7. 응시자 안내 및 유의사항</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 응시원서 또는 제출서류 등의 허위작성, 위&middot;변조, 기재오기&middot;누락, 사전안내 미확인, 연락불능 등의 이유에 의한 불이익은 응시자 본인의 책임입니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 특히 응시자 연락처를 정확히 기입하며, 문자&middot;알림톡 등의 안내사항을 필히 확인하여야 함</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 응시자는 시험장 위치, 교통편 등을 사전에 확인하며,</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt; color: rgb(255, 0, 0);">시험당일 입실 마감시간까지 신분증, 컴퓨터용 사인펜을 지참하여 해당 시험실의 지정된 좌석에 착석</span><span style="box-sizing: border-box; font-size: 14pt;">하여야 합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt; color: rgb(255, 0, 0);">본인 신분증을 지참하지 않은 경우 시험응시(입실) 불가</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt; color: rgb(255, 0, 0);">입실 마감인 9시 30분까지 입실하여야 함(시험장 현관 통과 기준)</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;※ 응시표는 필수 지참물 아님, 소지여부와 상관없이 시험응시 가능</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 응시자의 본인확인을 위한 신분증 종류는 아래표와 같으며, 모든 신분증은 유효기간 내의 것만 인정됩니다.</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><img src="https://promng.kwwa.or.kr/file/image/eyJhbGciOiJIUzI1NiJ9.eyJhdGNoRmlsZU5vIjo1MzgzLCJzZXEiOjEsImlhdCI6MTc2NDkyNDQzNH0.XyJaikxz0PCnGoTrXJIOPnkxr5irIsXdFqOppr0O1pY" style="box-sizing: border-box; border: 0px solid rgb(0, 0, 0); vertical-align: bottom; resize: none; width: 561px; height: 264px;" alt=""></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 본인에게 배정된 시험장이 아닌 다른 시험장이나 지정된 시험실 좌석 이외의 장소에서는 응시할 수 없습니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 시험시간 안내는 송출되는 안내방송을 기준으로 하며, 시험장에 비치되어 있는 시계, 감독관의 시간 안내는 단순 참고사항입니다.&nbsp;</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 평가시험 중 전자&middot;통신기기를 비롯한 불허물품 소지가 적발되는 경우 부정행위로 처리되므로 사전에 필히 제출하여야 합니다.</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><img src="https://promng.kwwa.or.kr/file/image/eyJhbGciOiJIUzI1NiJ9.eyJhdGNoRmlsZU5vIjo1Mzg1LCJzZXEiOjEsImlhdCI6MTc2NDkyNDQ3OH0.6c9hxlULZ2nT560RAU99MFI0rABHY8XCLd7vQKhSv98" style="box-sizing: border-box; border: 0px solid rgb(0, 0, 0); vertical-align: bottom; resize: none; width: 558px; height: 295.992px;" alt=""></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp; &nbsp;※ 모든 종류의 계산기도 소지 불가함</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp; &nbsp;※ 휴대전화&middot;스마트기기는 감독관 지시에 따라 전원을 끄고 제출해야 함</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp; &nbsp;※ 소지금지 물품을 소지&middot;착용하다가 적발될 경우 사용여부와 관계없이 당해 시험을 정지(퇴실) 및 무효처리하며 부정행위로 처리함</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 마지막 교시의 시험시간의 1/2 경과 후부터 중도퇴실이 가능하며, 중도퇴실 시 지체없이 시험장 밖으로 이동합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 시험 중 휴식시간에 시험장 외부로의 출입은 금지됩니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 시험장 내로 텀블러, 병물을 제외한 음료는 반입할 수 없습니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o</span><span style="box-sizing: border-box; font-size: 14pt;"> </span><span style="box-sizing: border-box; font-size: 14pt; color: rgb(255, 0, 0);">모든 시험장은 차량출입 및 주차가 불가능합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 응시 수수료는 정해진 규정 이외에는 환불받을 수 없습니다.</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">8. 부정행위 규정 및 준수사항</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 다음과 같이 부정행위를 할 때에는 시험은 무효가 되며, 그 시험 시행일로부터 3년간 시험응시가 제한됩니다.</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><img src="https://promng.kwwa.or.kr/file/image/eyJhbGciOiJIUzI1NiJ9.eyJhdGNoRmlsZU5vIjo1Mzg2LCJzZXEiOjEsImlhdCI6MTc2NDkyNDUyNH0.Lw9xVsspAPRap3911B0KU8XzzSb12jOPfmMN0wvovDg" style="box-sizing: border-box; border: 0px solid rgb(0, 0, 0); vertical-align: bottom; resize: none; width: 558.984px; height: 334.992px;" alt=""></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">o 응시자 준수사항을 위반한 사람은 해당 시험 정지(퇴실) 및 무효 처리(0점) 됩니다.&nbsp;</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-drawing-object-wrapper se-image" style="box-sizing: border-box; vertical-align: baseline; display: inline-block;"><img src="https://promng.kwwa.or.kr/file/image/eyJhbGciOiJIUzI1NiJ9.eyJhdGNoRmlsZU5vIjo1Mzg3LCJzZXEiOjEsImlhdCI6MTc2NDkyNDU1MH0.vh6HWYOyIHvY56810OnTe1QuEm37iFWBtNfCNzgTf5Q" style="box-sizing: border-box; border: 0px solid rgb(0, 0, 0); vertical-align: bottom; resize: none; width: 558px; height: 295.992px;" alt=""></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">9. 지필시험 유의사항</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 12pt;">&nbsp;</span><span style="box-sizing: border-box; font-size: 14pt;">o 객관식 답안지 작성 유의사항 &nbsp;</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 답안지 작성 시 마킹착오로 인한 불이익은 전적으로 응시자에게 책임이 있습니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- OMR 답안지의 경우 컴퓨터용 검은색 사인펜으로만 작성하여야 하며, 연필, 붉은색 사인펜 등의 필기구를 사용해 작성한 답은 0점 처리되오니 불이익을 당하지 않도록 유의하시기를 바랍니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 수정액, 수정테이프는 사용할 수 없으며, 사용한 경우 해당 문제는 오답 처리됩니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 답안은 문제마다 요구하는 가장 적합하거나 가까운 답 1개만을 선택하여 기입해야 합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 답안지에 특정인임을 암시하거나 답안과 관련 없는 특수한 표시를 한 경우 답안지 전체를 채점하지 않으며 0점 처리합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 답안지 교체는 가능하나, 교체로 인한 마킹시간 부족 등으로 인한 불이익은 전적으로 응시자에게 있으니 주의하시기를 바랍니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp; &nbsp;※ 상수도관망시설운영관리사는 평가종료 10분 전까지, 정수시설운영관리사는 평가종료 5분 전까지 답안지 교체가 가능</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 감독관 확인란에 서명이 없는 답안지는 무효 처리됩니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 평가시간이 종료되면 즉시 답안 작성을 멈춰야 하며, 시험 종료 이후 계속 답안을 작성(마킹)하거나 감독관의 답안 제출 지시에 불응할 때는 채점 대상에서 제외(0점 처리)될 수 있습니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 채점은 전산 자동 판독 결과에 따르므로 답안지 유의사항을 지키지 않거나 응시생의 부주의(마킹누락, 마킹착오 등)로 판독불능, 중복판독 등이 발생할 경우 응시생의 책임으로 이의제기를 하더라도 받아들여지지 않습니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 문제책 관련 유의사항</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제책은 시험 종료 후 낙서, 절취 등의 훼손 없이 제출하여야 합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제책을 수령하는 즉시 본인이 응시한 등급이 맞는지 확인하며, 총 면수, 문제번호, 인쇄상태, 중복&middot;누락된 페이지 여부 등을 확인합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제책 확인이 완료된 후 문제책 표지에 본인의 응시번호와 성명을 기재합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제책에 이상이 없는지 확인 후 시험 시작 전까지 문제지를 덮어두어야 하며, 시험 시작 전 문제지를 펼치는 행위는 부정행위로 간주 됩니다.&nbsp;</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;o 기타사항</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제책은 시험일로부터 1년간, 답안지는 시험일로부터 5년간 보관합니다.</span><br style="box-sizing: border-box;"></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">&nbsp;&nbsp;- 문제와 답안(채점기준 포함)은 관련 법령(공공기관의 정보공개에 관한 법률 제9조1항5호)에 따라 공개하지 않습니다.</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 14pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span class="se-zws-run" style="box-sizing: border-box; font-size: 12pt;"><br style="box-sizing: border-box;"></span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 18pt; font-weight: 700;">10. 문의</span></p>
+<p style="box-sizing: border-box; margin: 0px; padding: 0px; word-break: keep-all; color: rgb(85, 85, 85); font-family: '맑은 고딕', 'Malgun Gothic', 'Nanum Gothic', 나눔고딕, Helvetica, 'Apple SD Gothic Neo', sans-serif, serif; font-size: 14px; letter-spacing: -0.75px; background-color: rgb(255, 255, 255);"><span style="box-sizing: border-box; font-size: 14pt;">□ 문의처 : 02-3156-7881</span></p></p>
+                </div>
+                
+                <BR />
+                <BR />
+                <BR />
+                <!--// board_view -->
+
+                <!-- 목록 버튼: 파라미터 없이 복귀 -->
+                <div class="page_btn_area">
+                    <div class="rside">
+                        <a href="javascript:;" class="btn_primary_lg" onclick="goBackOrList()">목록</a>
+                    </div>
+                </div>
+                <script>
+                    (function () {
+                        var type = "pipe12";
+                        var id   = 6053;
+                        if (type && id) {
+                            sessionStorage.setItem('lastNotice', JSON.stringify({ type:String(type), id:String(id), t:Date.now() }));
+                        }
+                    })();
+
+                    function goBackOrList(){
+                        var t = document.body.getAttribute('data-type') || '';
+                        location.href = '/' + t + '/cs/notice';
+                    }
+                </script>
+
+                <!--// section(e) -->
+                <script src="/js/notice/fileDownload.js"></script>
+            </div>
+        </div>
+</section>
+        </div>
+        <!--모바일 메뉴 /side.html에 메뉴 다 넣기 ==> 원래 .lyinner 안에 있었지만 거기에 넣어두면 웹사이트가 깨짐-->
+        <aside id="side" class="side">
+            <div id="sideGnb" class="side_gnb" aria-hidden="true">
+    <div class="side_nav_wrap">
+        <div class="global_link">
+            <div class="utility">
+                <a href="/pipe12/login/loginPage" class="btn_login">로그인</a>
+                <a href="/pipe12/join/step1" class="btn_join">회원가입</a>
+                
+
+                
+            </div>
+            <!-- <div class="btn_area">
+                <a href="javascript:;" class="btn_warmblue_sm">상수도관망시설운영관리사<span class="ico_arrow"></span></a>
+                <a href="javascript:;" class="btn_warmblue_sm">정수시설운영관리사 1급/2급<span class="ico_arrow"></span></a>
+            </div> -->
+
+            <div class="rside">
+                <a href="/pipe12/" class="btn_primary_mo active">상수</a>
+                <!--<a th:href="@{/puri12/}" class="btn_primary_mo"  th:classappend="${type} == 'puri12' ? 'active' : ''">정수 1급/2급</a>-->
+                <a href="/puri3/" class="btn_primary_mo">정수 3급</a>
+            </div>
+
+        </div>
+        <nav class="side_nav" role="navigation" aria-label="글로벌 내비게이션">
+            <ul id="moGnb" class="mo_gnb depth1" role="menubar">
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu1"
+                       aria-expanded="false">
+                        자격&middot;과정안내
+                    </a>
+                    <ul id="menu1" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/certificateGuide/info" role="menuitem">자격증개요</a></li>
+                        <li role="none"><a href="/pipe12/certificateGuide/process" role="menuitem">취득방법 및 절차</a></li>
+                        <li role="none"><a href="/pipe12/certificateGuide/requirements" role="menuitem">요건 및 결격사유</a></li>
+                        <li role="none">
+                            <a href="/pipe12/certificateGuide/diagnosis"  role="menuitem">취득가능여부<br />자가진단</a>
+                        </li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu2" aria-expanded="false">양성교육</a>
+                    <ul id="menu2" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduGuide" role="menuitem">교육내용 및 이수기준</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduFee" role="menuitem">교육비 안내</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduApply" role="menuitem">교육신청</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/applyStatus" role="menuitem">신청현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/lectureRoom" role="menuitem">강의실 입장</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/certificateIssue" role="menuitem">수료증 발급</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu3" aria-expanded="false">평가시험</a>
+                    <ul id="menu3" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/evaluationTest/evlGuide" role="menuitem">평가안내</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/evlTestList" role="menuitem">평가시험 신청</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/rcptPrstList" role="menuitem">접수현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/passYnList" role="menuitem">합격조회</a></li>
+                        <!--                        <li role="none"><a href="#" role="menuitem">합격조회</a></li>-->
+                        <li role="none"><a href="/pipe12/evaluationTest/opnnSbmsn" role="menuitem">의견제출</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu4" aria-expanded="false">실무교육 </a>
+                    <ul id="menu4" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/realWork/handin" role="menuitem">서류제출</a></li>
+                        <li role="none"><a href="/pipe12/realWork/confirm" role="menuitem">실무교육 확인조회</a></li>
+                        <li role="none"><a href="/pipe12/realWork/completion" role="menuitem">이수증 발급</a></li>
+
+                        <!-- <li role="none"><a href="#" role="menuitem">서류제출</a></li>
+                         <li role="none"><a href="#" role="menuitem">실무교육 확인조회</a></li>
+                         <li role="none"><a href="#" role="menuitem">이수증 발급</a></li>-->
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu5" aria-expanded="false">자격증발급</a>
+                    <ul id="menu5" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/certification/process" role="menuitem">자격증 발급절차</a></li>
+                        <li role="none"><a href="/pipe12/certification/documents" role="menuitem">제출서류안내</a></li>
+                        <li role="none"><a href="/pipe12/certification/apply" role="menuitem">자격증 발급신청</a></li>
+                        <li role="none"><a href="/pipe12/certification/status" role="menuitem">신청현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/certification/confirmation" role="menuitem">자격취득 확인서 발급</a></li>
+                        <li role="none"><a href="/pipe12/certification/verification" role="menuitem">진위여부 조회</a></li>
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격증 발급절차</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">제출서류안내</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격증 발급신청</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">발급현황 조회</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격취득 확인서 발급</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">진위여부 조회</a></li>-->
+                    </ul>
+                </li>
+                <!-- 활성화 : li요소에 class "on" -->
+                <li class="on" role="none">
+                    <!-- 개발적용 시  aria-expanded="false"로 변경해주세요. -->
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu6" aria-expanded="false">마이페이지</a>
+                    <!-- 개발적용 시  style="display: none;, aria-hidden="true"로 변경해주세요. -->
+                    <!-- aria-controls값과 id값 동일적용 -->
+                    <ul id="menu6" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <!-- 활성화 : li요소에 class "on" -->
+                        <li role="none">
+                            <a role="menuitem" style="pointer-events: none;" >나의 교육과정</a>
+                            <ul class="depth3" role="menu">
+                                <!-- 활성화 : li요소에 class "on" -->
+                                <li role="none"><a href="/pipe12/myPage/myEdu/myNurtureEduList" role="menuitem">양성과정</a></li>
+                                <li role="none"><a href="/pipe12/myPage/myEdu/myEvlTestList" role="menuitem">평가시험</a></li>
+                                <!--                                <li role="none"><a href="#" role="menuitem">평가시험</a></li>-->
+                                <li role="none"><a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a></li>
+                                <li role="none"><a href="/pipe12/myPage/myEdu/satisfactionSurvey" role="menuitem">만족도 조사</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li role="none">
+                            <a role="menuitem" aria-expanded="false" style="pointer-events: none;">자격증 신청현황</a>
+                            <ul role="menu" class="depth3">
+                                <li>
+                                    <!--<a href="#" role="menuitem">발급내역</a>-->
+                                    <a href="/pipe12/myPage/qualification/issuedList" role="menuitem">발급내역</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li role="none"><a href="/pipe12/myPage/qna/list" role="menuitem">문의현황</a></li>
+                        <li role="none"><a href="/pipe12/myPage/alarmService" role="menuitem">알림서비스 신청</a></li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/confirmIssue" role="menuitem">확인서 발급내역</a>
+                            <!--<a href="#" role="menuitem">확인서 발급내역</a>-->
+                        </li>
+                        <!--                        <li role="none"><a th:href="@{|/${type}/myPage/myBilling|}" role="menuitem">영수증, 계산서 발급</a></li>-->
+                        <li role="none"><a href="/pipe12/myPage/member/edit">회원정보수정</a></li>
+                        <li role="none"><a href="/pipe12/myPage/member/withdraw">회원탈퇴</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu7" aria-expanded="false">고객지원</a>
+                    <ul id="menu7" role="menu" class="depth2" aria-hidden="false" style="display: none">
+                        <li role="none"><a href="/pipe12/cs/notice" role="menuitem">공지사항</a></li>
+                        <li role="none"><a href="/pipe12/cs/dataRoom" role="menuitem">자료실</a></li>
+                        <li role="none">
+                            <a href="/pipe12/cs/faq" role="menuitem">자주묻는 질문과<br />답변</a>
+                        </li>
+                        <li role="none"><a href="/pipe12/cs/recruit" role="menuitem">채용공고</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    
+                </li>
+            </ul>
+
+        </nav>
+        <button type="button" class="btn_side_close sideClose"><span class="hidden">주요 서비스 메뉴 접기</span></button>
+
+
+    </div>
+
+</div>
+        </aside>
+    </div>
+
+    <footer id="footer" class="footer">
+        <div>
+    <div class="lyinner">
+        <!-- foot_service -->
+        <div class="foot_service">
+            <div class="link_policy">
+                <a href="/pipe12/terms/use">이용약관</a>
+                <!-- 협회 개인정보처리방침 통합 개정(2026.08.26)으로 대표홈페이지 링크로 대체 -->
+                <!--<a th:href="@{|/${type}/terms/privacy|}">개인정보처리방침</a>-->
+                <a href="https://www.kwwa.or.kr/kr/fmenu/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a>
+                <a href="/pipe12/cs/faq">FAQ</a>
+                <a href="https://939.co.kr/kwwa91" target="_blank" rel="noopener">원격지원</a>
+            </div>
+            <div class="relation_info">
+
+                
+                <div class="select_layer">
+                    <button type="button" class="select_tit" aria-expanded="false" aria-controls="familySite">Family Site</button>
+                    <!-- 그 외 타입 -->
+                    <div id="familySite" class="select_box" style="display: none">
+                        <ul>
+                            <li><a href="https://www.kwwa.or.kr/" target="_blank" title="새 창 열림">한국상하수도협회</a></li>
+                            <li><a href="https://edu.kwwa.or.kr" target="_blank" title="새 창 열림">물산업인재교육원</a></li>
+                            <li><a href="http://www.waterkorea.kr/" target="_blank" title="새 창 열림">WATER KOREA</a></li>
+                            <li><a href="http://sps.kbiz.or.kr/portal/default/kbizMain.page" target="_blank" title="새 창 열림">단체표준인증</a></li>
+                            <li><a href="http://www.tapwater.or.kr/" target="_blank" title="새 창 열림">수돗물홍보협의회</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="select_layer">
+                    <button type="button" class="select_tit" aria-expanded="false" aria-controls="relatedSite">관련 기관 바로가기</button>
+                    <div id="relatedSite" class="select_box" style="display: none">
+                        <ul>
+                            <li>
+                                <a href="https://www.me.go.kr" target="_blank" title="새 창 열림">기후에너지환경부</a>
+                            </li>
+                            <li>
+                                <a href="https://www.hrdkorea.or.kr" target="_blank" title="새 창 열림">한국산업인력공단</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--// foot_service -->
+        <!-- foot_info -->
+        <div class="foot_info">
+            <div class="kwwa_logo"><span class="hidden">한국상하수도협회</span></div>
+            <div class="contact_area">
+                <address>(07379) 서울특별시 영등포구 대림로 244(대림동) | 대표자명 : 유정복 | 사업자번호 : 110-82-09245</address>
+                <div class="cs">
+                    <strong>상수도관망시설운영관리사</strong>
+                    <p>교육·이수평가 문의: <a href="tel:02-3156-7881">02-3156-7881</a>
+                    <p>자격증 발급 문의: <a href="tel:02-3156-7883">02-3156-7883</a></p>
+                </div>
+            </div>
+            <p class="copyright">Copyright(c) 2025 Korea Water and Wastewater Works Association All rights reserved.</p>
+        </div>
+        <!--// foot_info -->
+    </div>
+</div>
+    </footer>
+</div>
+<div>
+    <div id="wrap" class="wrap">
+        <div class="layerFix alertPopup" id="cellPhoneValidationPop" style="display: none" tabindex="0">
+            <div class="layer_wrap">
+                <div class="head">
+                    <strong class="tit">상하수도 국가전문자격시스템</strong>
+                </div>
+                <div class="cont">
+                    <div class="alert_msg">
+                        <div class="msg completion">인증이 완료되었습니다.</div>
+                    </div>
+                </div>
+                <div class="foot">
+                    <div class="btn_area">
+                        <button type="button" id="popupConfirmBtn" class="btn_primary_md layer_close">확인</button>
+                    </div>
+                </div>
+                <button class="btn_close layer_close"><span class="hidden">계정확인 닫기</span></button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="layerFix alertPopup" role="dialog" aria-modal="true" id="alertPopUnified" style="display: none" tabindex="0">
+    <div class="layer_wrap">
+        <div class="head">
+            <strong class="tit">상하수도 국가전문자격시스템</strong>
+        </div>
+        <div class="cont">
+            <div class="alert_msg">
+                <div class="msg" id="alertPopupCodeMessage">메시지 코드</div>
+                <div class="txt" id="alertPopupDetailMessage">상세 메시지</div>
+            </div>
+        </div>
+        <div class="foot">
+            <div class="btn_area" id="alertPopupButtons">
+                <!-- 성공용 버튼 -->
+                <div class="lside">
+                    <button type="button" class="btn_primary_md layer_close" id="alertPopupConfirmBtn">확인</button>
+                </div>
+                <div class="rside" id="alertPopupCancelWrap">
+                    <button type="button" class="btn_outline_md layer_close" id="alertPopupCancelBtn">취소</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

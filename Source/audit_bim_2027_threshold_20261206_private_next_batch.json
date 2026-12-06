@@ -1,0 +1,277 @@
+{
+  "checked_at_kst": "2026-12-06T17:37:40+09:00",
+  "scope": "Two distinct registered BIM credentials with an exact 2027 issuer calendar but no verified lifetime acquirer threshold",
+  "checked_count": 2,
+  "future_issuer_grade_rounds": [
+    {
+      "grade": "1급",
+      "round": "51회",
+      "written_application": "2027-01-12 ~ 2027-01-15",
+      "written_exam": "2027-01-30",
+      "written_result": "2027-02-11",
+      "practical_application": "2027-02-23 ~ 2027-02-26",
+      "practical_exam": "2027-03-20",
+      "practical_result": "2027-04-08"
+    },
+    {
+      "grade": "1급",
+      "round": "52회",
+      "written_application": "2027-05-10 ~ 2027-05-14",
+      "written_exam": "2027-05-29",
+      "written_result": "2027-06-10",
+      "practical_application": "2027-06-29 ~ 2027-07-02",
+      "practical_exam": "2027-07-24",
+      "practical_result": "2027-08-12"
+    },
+    {
+      "grade": "1급",
+      "round": "53회",
+      "written_application": "2027-09-07 ~ 2027-09-10",
+      "written_exam": "2027-09-25",
+      "written_result": "2027-10-07",
+      "practical_application": "2027-10-19 ~ 2027-10-22",
+      "practical_exam": "2027-11-13",
+      "practical_result": "2027-12-02"
+    },
+    {
+      "grade": "2급",
+      "round": "27년 1회",
+      "written_application": "2027-01-12 ~ 2027-01-15",
+      "written_exam": "2027-01-30",
+      "written_result": "2027-02-11",
+      "practical_application": "2027-02-23 ~ 2027-02-26",
+      "practical_exam": "2027-03-27",
+      "practical_result": "2027-04-29"
+    },
+    {
+      "grade": "2급",
+      "round": "27년 2회",
+      "written_application": "2027-05-10 ~ 2027-05-14",
+      "written_exam": "2027-05-29",
+      "written_result": "2027-06-10",
+      "practical_application": "2027-06-29 ~ 2027-07-02",
+      "practical_exam": "2027-07-31",
+      "practical_result": "2027-09-02"
+    },
+    {
+      "grade": "2급",
+      "round": "27년 3회",
+      "written_application": "2027-09-07 ~ 2027-09-10",
+      "written_exam": "2027-09-25",
+      "written_result": "2027-10-07",
+      "practical_application": "2027-10-19 ~ 2027-10-22",
+      "practical_exam": "2027-11-20",
+      "practical_result": "2027-12-23"
+    }
+  ],
+  "issuer_schedule_source": {
+    "url": "https://www.bimkorea.or.kr/exam/index.jsp",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_schedule.html",
+    "sha256": "55c257a173ee94fc32701c9afe114f24de829191a46134653e9653d4311f4514",
+    "bytes": 24749
+  },
+  "issuer_notice_source": {
+    "url": "https://www.bimkorea.or.kr/board/read.jsp?code=bimnotice&id=11630",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_notice.html",
+    "sha256": "2f8a0439edd6cd6f7d0ef5f64d77205b56eb7a1deb99bbb27b4ae72041065cb9",
+    "bytes": 10147
+  },
+  "issuer_intro_legacy_cumulative_source": {
+    "url": "https://www.bimkorea.or.kr/intro/index.jsp",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_intro.html",
+    "sha256": "9f5ba763e7d2934f320a8a025f3f1df47d316f703ffb35c21c715f85b7fbd305",
+    "bytes": 12738
+  },
+  "issuer_greeting_field_split_source": {
+    "url": "https://www.bimkorea.or.kr/intro/greeting.jsp",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_greeting.html",
+    "sha256": "6eed1d9c3100fb84b87a3cb8a7b13565cb65686652f4a230994eb006c4552d8b",
+    "bytes": 10589
+  },
+  "issuer_registration_summary_source": {
+    "url": "https://www.bimkorea.or.kr/bimedu/qualification.jsp",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_registration_summary.html",
+    "sha256": "c689b9257febf1bb480896e406fd627446acaa519b78c220439b76642f5fb10a",
+    "bytes": 8553
+  },
+  "issuer_2026_receipt_field_examples_source": {
+    "url": "https://www.bimkorea.or.kr/exam/receipt.jsp",
+    "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_receipt.html",
+    "sha256": "a712f673940dbee88800de2a5dcd809b9230afb89191e480b612bf8471289690",
+    "bytes": 15461
+  },
+  "qualification_findings": [
+    {
+      "qualification_id": "P:2022-005510",
+      "registration_number": "2022-005510",
+      "name": "BIM전문가(건축)",
+      "issuer": "사단법인 한국비아이엠학회",
+      "joint_issuer": "(주)한솔아카데미",
+      "registered_grades": "1급,2급,3급",
+      "scheduled_grades": [
+        "1급",
+        "2급"
+      ],
+      "third_grade_status": "개발 중, 2027 schedule absent",
+      "pq_i_reported_years": [
+        2023,
+        2024
+      ],
+      "pqi_reported_acquirer_rows": [
+        {
+          "year": 2024,
+          "grade": "1급",
+          "exam_count": 3,
+          "applicants": 13,
+          "examinees": 13,
+          "acquirers": 7
+        },
+        {
+          "year": 2024,
+          "grade": "2급",
+          "exam_count": 5,
+          "applicants": 975,
+          "examinees": 824,
+          "acquirers": 229
+        },
+        {
+          "year": 2024,
+          "grade": "3급",
+          "exam_count": 0,
+          "applicants": 0,
+          "examinees": 0,
+          "acquirers": 0
+        },
+        {
+          "year": 2023,
+          "grade": "1급",
+          "exam_count": 3,
+          "applicants": 16,
+          "examinees": 14,
+          "acquirers": 9
+        },
+        {
+          "year": 2023,
+          "grade": "2급",
+          "exam_count": 4,
+          "applicants": 773,
+          "examinees": 606,
+          "acquirers": 245
+        },
+        {
+          "year": 2023,
+          "grade": "3급",
+          "exam_count": 0,
+          "applicants": 0,
+          "examinees": 0,
+          "acquirers": 0
+        }
+      ],
+      "sum_of_reported_year_grade_acquirers": 490,
+      "official_cumulative_acquirers_over_1000_verified": false,
+      "threshold_reason": "PQI only displays 2023/2024 year-grade rows here; 2025/2026 and an official lifetime cumulative count are absent. The issuer's approximately 1,800 lifetime figure is explicitly for the pre-2023 BIM운용전문가 system and cannot be assigned to this separate registration. The partial sum cannot prove a lifetime total below or above 1,000.",
+      "schedule_scope_note": "The 2027 schedule page explicitly describes its 1급 and 2급 criteria as BIM전문가(건축, 토목). The issuer's 2026 receipt list displays both fields separately; the 2027 calendar table itself lists grade-level rounds without field-specific rows.",
+      "recommended_action": "Hold import pending issuer/PQI proof that this exact registration has over 1,000 cumulative acquirers; verify that the shared grade calendar applies to this field.",
+      "new_importable_exam_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99651",
+        "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/pqi_arch.html",
+        "sha256": "392c41743b0962095274a841095b91dd6d47643e9453b0bd37324b38a7714902",
+        "bytes": 57859
+      },
+      "issuer_qualification_source": {
+        "url": "https://www.bimkorea.or.kr/qualification/archi.jsp",
+        "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_arch.html",
+        "sha256": "e54814553c76dec9ef51c59e9a9115d62da07691c6b57b286461abef7bef5b26",
+        "bytes": 21265
+      }
+    },
+    {
+      "qualification_id": "P:2023-000709",
+      "registration_number": "2023-000709",
+      "name": "BIM전문가(토목)",
+      "issuer": "사단법인 한국비아이엠학회",
+      "joint_issuer": "(주)한솔아카데미",
+      "registered_grades": "1급,2급,3급",
+      "scheduled_grades": [
+        "1급",
+        "2급"
+      ],
+      "third_grade_status": "개발 중, 2027 schedule absent",
+      "pq_i_reported_years": [
+        2023,
+        2024
+      ],
+      "pqi_reported_acquirer_rows": [
+        {
+          "year": 2024,
+          "grade": "1급",
+          "exam_count": 3,
+          "applicants": 65,
+          "examinees": 64,
+          "acquirers": 27
+        },
+        {
+          "year": 2024,
+          "grade": "2급",
+          "exam_count": 3,
+          "applicants": 913,
+          "examinees": 702,
+          "acquirers": 148
+        },
+        {
+          "year": 2024,
+          "grade": "3급",
+          "exam_count": 0,
+          "applicants": 0,
+          "examinees": 0,
+          "acquirers": 0
+        },
+        {
+          "year": 2023,
+          "grade": "1급",
+          "exam_count": 3,
+          "applicants": 95,
+          "examinees": 94,
+          "acquirers": 40
+        },
+        {
+          "year": 2023,
+          "grade": "2급",
+          "exam_count": 3,
+          "applicants": 1044,
+          "examinees": 840,
+          "acquirers": 446
+        },
+        {
+          "year": 2023,
+          "grade": "3급",
+          "exam_count": 0,
+          "applicants": 0,
+          "examinees": 0,
+          "acquirers": 0
+        }
+      ],
+      "sum_of_reported_year_grade_acquirers": 661,
+      "official_cumulative_acquirers_over_1000_verified": false,
+      "threshold_reason": "PQI only displays 2023/2024 year-grade rows here; 2025/2026 and an official lifetime cumulative count are absent. The issuer's approximately 1,800 lifetime figure is explicitly for the pre-2023 BIM운용전문가 system and cannot be assigned to this separate registration. The partial sum cannot prove a lifetime total below or above 1,000.",
+      "schedule_scope_note": "The 2027 schedule page explicitly describes its 1급 and 2급 criteria as BIM전문가(건축, 토목). The issuer's 2026 receipt list displays both fields separately; the 2027 calendar table itself lists grade-level rounds without field-specific rows.",
+      "recommended_action": "Hold import pending issuer/PQI proof that this exact registration has over 1,000 cumulative acquirers; verify that the shared grade calendar applies to this field.",
+      "new_importable_exam_events": 0,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99520",
+        "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/pqi_civil.html",
+        "sha256": "03577f065bf1051e7af171a9db1bea465568fb9e5a75cdf0b1b6d4d8f3f97c46",
+        "bytes": 57908
+      },
+      "issuer_qualification_source": {
+        "url": "https://www.bimkorea.or.kr/qualification/civil.jsp",
+        "raw_path": "raw/bim_2027_threshold_20261206_private_next_batch/bim_civil.html",
+        "sha256": "2d64cb03c58323edbe167175ef16e58d7ae3b1e614f8c2c18ef80aee777fb3b1",
+        "bytes": 21260
+      }
+    }
+  ],
+  "new_importable_exam_events": 0,
+  "shared_db_modified": false
+}

@@ -1,0 +1,380 @@
+
+
+
+<!DOCTYPE html>
+
+<html lang="ko-KR">
+<head>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=2, user-scalable=yes">
+<meta name="format-detection" content="telephone=no">
+<title>방위사업교육원 홈페이지 입니다.</title>
+<!-- 내부 CSS 링크 -->
+<link rel="stylesheet" href="/eduhome/css/swiper.min.css">
+<link rel="stylesheet" href="/eduhome/css/default.css">
+<link rel="stylesheet" href="/eduhome/css/common.css">
+
+<link rel="stylesheet" href="/eduhome/css/contents.css">
+
+<!-- 내부 jQuery -->
+<script src="/eduhome/js/jquery-1.10.2.js"></script>
+<script src="/eduhome/js/gnb.js"></script>
+<!--[if lt IE 9]>
+<script src="/eduhome/js/html5shiv.js"></script>
+<script src="/eduhome/js/respond.min.js"></script>
+<![endif]-->
+</head>
+
+<body role="document">
+	<div class="skip-contents">
+		<a href="#content">본문 바로가기</a>
+	</div>
+	<div class="container">
+<!-- header -->
+		
+
+		<header id="header" class="header" role="banner">
+			<div class="header-content clearfix">
+				<h1 class="logo">
+					<a href="/eduhome/index.do"><img src="/eduhome/images/common/logo.png" alt="방위사업교육원 로고"></a>
+				</h1>
+				<!-- GNB(pc) -->
+				<nav id="gnb" role="navigation" class="clearfix">
+					<ul class="clearfix">
+						<li><a href="/eduhome/curriculum/basic.jsp" >교육과정</a></li>
+						<li><a href="/eduhome/defense/defense-manager.jsp" class="on">국방사업관리사</a></li>
+						<li><a href="/eduhome/guide/noticeList.do" >교육안내</a></li>
+						<li><a href="/eduhome/intro/greeting.jsp" >교육원소개</a></li>
+					</ul>
+				</nav>
+				<!-- 전체메뉴 버튼 -->
+				<div class="all-menu">
+					<button type="button" class="sitemap-line-btn" title="전체메뉴" onclick="document.getElementById('full-down-menu').style.display='block'"><em>전체메뉴</em><span class="line line1"></span><span class="line line2"></span><span class="line line3"></span></button>
+					<!-- 모바일메뉴 버튼 -->
+					<button type="button" class="m-menu-line-btn nav-open-btn" title="모바일메뉴열기"><em>모바일메뉴열기</em><span class="line line1"></span><span class="line line2"></span><span class="line line3"></span></button>
+				</div>
+			</div>
+			<!-- 사이트맵 -->
+			
+			<div id="full-down-menu" class="full-down-menu">
+				<div class="gnb-full">
+					<button type="button" onclick="document.getElementById('full-down-menu').style.display='none'">닫기</button>
+					<ul class="clearfix">
+						<li>
+							<strong>교육과정</strong>
+							<ul>
+								<li><a href="/eduhome/curriculum/basic.jsp"><span>기본교육</span></a></li>
+								<li><a href="/eduhome/curriculum/level1.jsp"><span>전문교육</span></a></li>
+								<li><a href="/eduhome/curriculum/training-schedule.jsp"><span>연간일정교육</span></a></li>
+							</ul>
+						</li>
+						<li>
+							<strong>국방사업관리사</strong>
+							<ul>
+								<li><a href="/eduhome/defense/defense-manager.jsp"><span>국방사업관리사 소개</span></a></li>
+								<li><a href="/eduhome/defense/qualifications.jsp"><span>응시자격</span></a></li>
+								<li><a href="/eduhome/defense/subject.jsp"><span>검정과목</span></a></li>
+							</ul>
+						</li>
+						<li>
+							<strong>교육안내</strong>
+							<ul>
+								<li><a href="/eduhome/guide/noticeList.do"><span>공지사항</span></a></li>
+								<li><a href="/eduhome/guide/faq.jsp"><span>자주묻는질문</span></a></li>
+							</ul>
+						</li>
+						<li>
+							<strong>교육원소개</strong>
+							<ul>
+								<li><a href="/eduhome/intro/greeting.jsp"><span>인사말</span></a></li>
+								<li><a href="/eduhome/intro/history.jsp"><span>연혁</span></a></li>
+								<li><a href="/eduhome/intro/organization.jsp"><span>조직도</span></a></li>
+								<li><a href="/eduhome/intro/mission.jsp"><span>미션 및 비전</span></a></li>
+								<li><a href="/eduhome/intro/facility.jsp"><span>시설정보</span></a></li>
+								<li><a href="/eduhome/intro/video.jsp"><span>홍보영상</span></a></li>
+								<li><a href="/eduhome/intro/map.jsp"><span>오시는길</span></a></li>
+							</ul>
+						</li>
+					</ul>
+				</div>
+			</div>
+			<!-- GNB(mobile) -->
+			<nav id="m-gnb">
+				<div id="gnbBox">
+					<a href="/eduhome/index.do">홈</a>
+				</div>
+				<ul id="navigation">
+					<li class="gnb1"><a href="#">교육과정</a>
+						<ul class="gnb-2dep">
+							<li><a href="/eduhome/curriculum/basic.jsp">기본교육</a></li>
+							<li><a href="/eduhome/curriculum/level1.jsp">전문교육</a>
+								<ul class="gnb-3dep">
+									<li><a href="/eduhome/curriculum/level1.jsp">- Level 1</a></li>
+									<li><a href="/eduhome/curriculum/level2.jsp">- Level 2</a></li>
+									<li><a href="/eduhome/curriculum/level3.jsp">- Level 3</a></li>
+								</ul>
+							</li>
+							<li><a href="/eduhome/curriculum/training-schedule.jsp">연간교육일정</a></li>
+						</ul>
+					</li>
+					<li class="gnb2"><a href="#">국방사업관리사</a>
+						<ul class="gnb-2dep">
+							<li><a href="/eduhome/defense/defense-manager.jsp">국방사업관리사 소개</a></li>
+							<li><a href="/eduhome/defense/qualifications.jsp">응시자격</a></li>
+							<li><a href="/eduhome/defense/subject.jsp">검정과목</a></li>
+						</ul>
+					</li>
+					<li class="gnb3"><a href="#">교육안내</a>
+						<ul class="gnb-2dep">
+							<li><a href="/eduhome/guide/noticeList.do">공지사항</a></li>
+							<li><a href="/eduhome/guide/faq.jsp">자주묻는질문</a></li>
+						</ul>
+					</li>
+					<li class="gnb4"><a href="#">교육원소개</a>
+						<ul class="gnb-2dep">
+							<li><a href="/eduhome/intro/greeting.jsp">인사말</a></li>
+							<li><a href="/eduhome/intro/history.jsp">연혁</a></li>
+							<li><a href="/eduhome/intro/organization.jsp">조직도</a></li>
+							<li><a href="/eduhome/intro/mission.jsp">미션 및 비전</a></li>
+							<li><a href="/eduhome/intro/facility.jsp">시설정보</a></li>
+							<li><a href="/eduhome/intro/video.jsp">홍보영상</a></li>
+							<li><a href="/eduhome/intro/map.jsp">오시는길</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+		</header>
+		<div class="hgroup">
+			<div class="hgroup-message clearfix">
+				<h2 class="title">
+					<strong>국방사업관리사</strong>
+				</h2>
+				<div class="navi"><img src="/eduhome/images/common/navi-home.png" alt="홈"><span>국방사업관리사</span><img src="/eduhome/images/common/navi-arrow.png" alt=""><strong>응시자격</strong></div>
+			</div>
+		</div>
+<!-- body -->
+		<div id="content" class="body">
+			<!-- Local Navigation -->
+			
+			<div class="lnb">
+
+				
+				<div class="vNav">
+					<ul>
+						<li ><a href="/eduhome/defense/defense-manager.jsp"><span>국방사업관리사 소개</span></a></li>
+						<li class="active"><a href="/eduhome/defense/qualifications.jsp"><span>응시자격</span></a></li>
+						<li ><a href="/eduhome/defense/subject.jsp"><span>검정과목</span></a></li>
+					</ul>
+				</div>
+				
+			</div>
+			<!-- 해당화면 콘텐츠 -->
+			<section class="sub-content">
+				<article>
+					<h2 class="sub-title">
+						<strong>응시자격</strong>
+					</h2>
+					
+					<div class="navi-share">
+						<ul class="share clearfix">
+							<li><button type="button" class="print" onclick="javascript:printArea()">인쇄</button></li>
+						</ul>
+					</div>
+					<div class="defense qualifications">
+						<h3>군인사법 시행규칙 ('21.5.14 개정)</h3>
+						<p class="guide-scroll"><img src="/eduhome/images/contents/fingers-rnl.png" alt="좌우 드래그하기"><span>테이블을 좌우로 드래그 하시면 내용을 보실 수 있습니다.</span></p>
+						<div class="table-scroll">
+							<div class="default nocaption">
+								<table>
+								<caption>응시자격(시행규칙 별표3) 상세 테이블</caption>
+								<colgroup>
+									<col style="width:10%">
+									<col style="width:75%">
+									<col style="width:15%">
+								</colgroup>
+								<thead>
+									<tr>
+										<th>등급</th>
+										<th>응시자격(시행규칙 별표3)</th>
+										<th>시행시기</th>
+									</tr>
+								</thead>
+								<tbody>
+									<tr>
+										<th>1급</th>
+										<td>
+											방위사업청 방위사업교육원장이 정하는 교육과정을 이수하고, 국방사업관리사 2급 자격증 취득 후 8년 이상의 실무경력이 있는 사람
+										</td>
+										<td class="text-align-center">2027년 ~</td>
+									</tr>
+									<tr>
+										<th>2급</th>
+										<td>
+											방위사업청 <mark>방위사업교육원장이 정하는 교육과정</mark>을 이수하고,<br>
+											<mark style="text-decoration:none">- ('21.1.1. ~) 방위사업교육원의 '무기체계사업관리 일반과정' 또는 방위사업교육원의 사업관련 직무과정</mark><br>
+											<mark style="text-decoration:none">- (~ '20.12.31.) 국방대학교의 '무기체계사업관리 기본과정' 또는 방위사업청의 사업관련 직무과정</mark><br>
+											국방사업관리사 3급 자격증 취득 후 3년 이상의 실무경력이 있는 사람
+										</td>
+										<td class="text-align-center"><mark style="text-decoration:none">2022년 ~</mark></td>
+									</tr>
+									<tr>
+										<th>3급</th>
+										<td>
+											다음 각 호의 어느 하나에 해당하는 사람일 것<br>
+											1. 방위사업청 <mark>방위사업교육원장이 정하는 교육과정</mark>을 이수한 사람<br>
+											<mark style="text-decoration:none">- ('21.1.1. ~') 방위사업교육원의 '무기체계사업관리 일반과정', '정보체계사업관리 일반과정'을 이수한 사람</mark><br>
+											<mark style="text-decoration:none">- (~ '20.12.31.) 국방대학교의 '무기체계사업관리 기본과정', '정보체계사업관리 기본과정'을 이수한 사람</mark><br>
+											2. 국방사업관리 분야 석사학위를 취득한 사람<br>
+											3. 국내 또는 외국의 국방사업관리 실무 자격증을 취득한 지 5년 이내인 사람
+										</td>
+										<td class="text-align-center">2018년 ~</td>
+									</tr>
+								</tbody>
+								</table>
+							</div>
+						</div>
+						<h3>제출서류</h3>
+						<div class="doc"><strong>(공통) 개인정보활용동의서, 반명함판 사진</strong></div>
+						<div class="document clearfix">
+							<div class="doc-lv3">
+								<h3>
+									<strong>3급 지원자 / 택1</strong>
+									<span>지원자고자 하는 응시자격 기준에 따른 증빙서류</span>
+								</h3>
+								<ul class="list-dot">
+									<li>교육과정 수료증명서</li>
+									<li>국방사업관리 분야 석사 학위증명서</li>
+									<li>국방사업관리 실무 자격증</li>
+								</ul>
+							</div>
+							<div class="doc-lv2">
+								<h3>
+									<strong>2급 지원자 / 전체</strong>
+									<span>다음의 증빙서류</span>
+								</h3>
+								<ul class="list-dot">
+									<li>국방사업관리사 자격증(자격취득연도 2018년 이후 국가자격증)</li>
+									<li>교육과정 수료증명서</li>
+									<li>실무경력증명서</li>
+								</ul>
+							</div>
+						</div>
+						<div class="notice">
+							<span><img src="/eduhome/images/contents/notice-blue.png" alt="알림"></span>
+							<span>국방사업관리사 자격검정시스템(https://license.kpc.or.kr/qplus/cdpm)을 통한 인터넷 접수만 가능(회원가입)</span>
+						</div>
+						<h3>응시편의 제공</h3>
+						<div class="summary">
+							<ul class="dotlist">
+								<li>장애인 및 기타 응시편의 요청자의 경우 <mark>원서접수 시 장애 및 기타 응시편의 제공 요청란에 표시</mark>하고, 관련 증빙서류를 원서접수 마감 후 5일 이내에 시행기관에 등기우편으로 제출</li>
+							</ul>
+						</div>
+						<h3>응시자 유의사항</h3>
+						<div class="summary">
+							<ul class="dotlist">
+								<li>응시자는 검정 당일 13:00까지(검정시작 30분전) 해당 시험실의 지정된 좌석에 앉아 시험감독관의 안내에 따라야 한다. (11:30 시험장/시험실 개방)</li>
+								<li>응시자는 수험표와 본인임을 증명하는 신분증을 지참하여야 하며, 신원확인 제한 시 시험에 응시할 수 없다.</li>
+							</ul>
+							<div class="check">
+								<img src="/eduhome/images/contents/check.png" alt="체크사항">
+								<span>
+									신분증 인정범위 : ①주민등록증(주민등록증발급 신청확인서) ②기간만료 전 여권 ③운전면허증 ④장애인등록증(복지카드)(생년월일이 표기된 것) ⑤공무원증(장교 &middot; 부사관 &middot; 군무원신분증 포함) ⑥국가유공자증<br>
+									상기 기재된 신분증 외에는 신분증으로 인정하지 않으며, 신분증 미지참에 따른 불이익은 응시자 본인 책임(신분증 미소지자는 퇴실 조치)
+								</span>
+							</div>
+							<ul class="dotlist">
+								<li>컴퓨터용 흑색 사인펜은 본인이 지참하여야 하며, 불량 컴퓨터용 사인펜 사용으로 발생하는 모든 문제(득점 불인정 등)는 응시자 본인에게 책임이 있다.</li>
+								<li>검정시간 중 통신, 계산 및 검색 기능이 있는 일체의 전자기기(휴대전화, 태블릿PC, 스마트워치, 이어폰, 스마트밴드, 전자담배, 전자계산기, 전자사전, 디지털카메라, MP3플레이어, DMB플레이어 등)를 소지할 수 없다.</li>
+								<li>응시자는 검정 시행 전까지 시험장 위치 및 교통편, 이동소요시간 등을 확인하여야 한다.</li>
+								<li>검정시간 중에는 화장실을 이용할 수 없으며, 검정 종료시까지 퇴실할 수 없다.</li>
+							</ul>
+							<div class="check">
+								<img src="/eduhome/images/contents/check.png" alt="체크사항">
+								<span>
+									배탈/설사 등 불가피하게 시험을 중단하여야 하는 경우에는 화장실을 이용할 수 있으나, 시험실 재입실은 불가
+								</span>
+							</div>
+							<ul class="dotlist">
+								<li>부정행위를 한 경우에는 해당시험을 무효로 하고, 이미 합격한 경우에는 군인사법시행규칙 83조의10 제1항에 따라 자격을 취소한다.</li>
+								<li>시험당일 시험장에는 응시자 이외에는 출입할 수 없으며, 외부차량의 출입 및 주차는 금지된다.</li>
+							</ul>
+						</div>
+					</div>
+				</article>
+			</section>
+		</div>
+<!-- footer -->
+		
+		<footer class="footer" role="contentinfo">
+			<!-- 유관기관사이트 로고 -->
+			<section class="edu-related">
+				<article>
+					<div class="swiper-container related">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide related-logo"><a role="button" href="https://www.dapa.go.kr/dapa/main.do" target="_blank" title="새창에서열림"><img src="/eduhome/images/main/logo-dapa.png" alt="방위사업청"></a></div>
+							<div class="swiper-slide related-logo"><a role="button" href="https://dapa-edu.nhi.go.kr" target="_blank" title="새창에서열림"><img src="/eduhome/images/main/logo-nhi.png" alt="방위사업청 나라배움터"></a></div>
+							<div class="swiper-slide related-logo"><a role="button" href="https://www.kndu.ac.kr" target="_blank" title="새창에서열림"><img src="/eduhome/images/main/logo-kndu.png" alt="국방대학교"></a></div>
+							<div class="swiper-slide related-logo"><a role="button" href="https://www.mnd.go.kr" target="_blank" title="새창에서열림"><img src="/eduhome/images/main/logo-mnd.png" alt="대한민국 국방부"></a></div>
+						</div>
+					</div>
+					<!-- Add Arrows -->
+					<div class="swiper-button-prev swiper-button-prev1" title="이전"></div>
+					<div class="swiper-button-next swiper-button-next1" title="다음"></div>
+				</article>
+			</section>
+			<!-- 주소 -->
+			<div class="footer-content clearfix">
+				<div class="fl-left">
+					<h1><img src="/eduhome/images/common/logo-footer.png" alt="방위사업교육원"></h1>
+					<div class="address">
+						(04353) 서울특별시 용산구 용산2가동 두텁바위로 54-99<span></span>문의처 : 02-2079-1543
+						<p class="copyright">Copyright &copy; 2022 Defense Acquisition Program Training Institute. All rights reserved.</p>
+					</div>
+				</div>
+			</div>
+			<a role="button" href="#" class="to-top-btn">위로이동</a>
+		</footer>
+<!-- Swiper JS -->
+<script src="/eduhome/js/swiper.min.js"></script>
+<!-- Initialize Swiper -->
+<script>
+	// 유관기관로고
+	var related = new Swiper('.related', {
+		navigation: {
+			nextEl: '.swiper-button-next1',
+			prevEl: '.swiper-button-prev1'
+		},
+		slidesPerView: 4,
+		spaceBetween: 25,
+		breakpoints: {
+			1024: {
+				spaceBetween: 15
+			},
+			970: {
+				slidesPerView: 3,
+				spaceBetween: 10
+			},
+			550: {
+				slidesPerView: 2,
+				spaceBetween: 10
+			},
+			400: {
+				slidesPerView: 1,
+				spaceBetween: 10
+			}
+		}
+	});
+</script>		
+	</div>
+<!-- jquery -->
+<script src="/eduhome/js/default.js"></script>
+<script>
+	jQuery.skipNav('.skip-contents');
+	$(function() {
+		// placeholder
+		$('input, textarea').placeholder();
+	});
+</script>
+</body>
+</html>		

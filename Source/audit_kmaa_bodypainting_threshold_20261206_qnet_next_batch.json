@@ -1,0 +1,77 @@
+{
+  "checked_at_kst": "2026-12-06T17:39:25+09:00",
+  "qualification_id": "P:2013-1509",
+  "name": "바디페인팅",
+  "grade": "1급",
+  "issuer": "사단법인한국분장예술인협회",
+  "registration_number": "2013-1509",
+  "official_2027_practical_dates": [
+    "2027-01-09",
+    "2027-03-13",
+    "2027-05-08",
+    "2027-07-03",
+    "2027-08-21",
+    "2027-10-30"
+  ],
+  "pqi_annual_grade_counts": [
+    {
+      "year": 2019,
+      "grade": "1급",
+      "reported_acquirers": 115
+    },
+    {
+      "year": 2018,
+      "grade": "1급",
+      "reported_acquirers": 194
+    },
+    {
+      "year": 2017,
+      "grade": "1급",
+      "reported_acquirers": 170
+    },
+    {
+      "year": 2016,
+      "grade": "1급",
+      "reported_acquirers": 172
+    },
+    {
+      "year": 2015,
+      "grade": "1급",
+      "reported_acquirers": 237
+    },
+    {
+      "year": 2014,
+      "grade": "1급",
+      "reported_acquirers": 225
+    },
+    {
+      "year": 2013,
+      "grade": "1급",
+      "reported_acquirers": 220
+    }
+  ],
+  "largest_single_grade_year_count": 237,
+  "sum_of_annual_counts_not_unique_people": 1333,
+  "official_unique_cumulative_acquirers": null,
+  "over_1000_unique_cumulative_proven": false,
+  "decision": "hold_schedule_until_official_unique_cumulative_count_is_verified",
+  "existing_future_event_count": 0,
+  "imported_events": 0,
+  "sources": {
+    "calendar.html": {
+      "url": "https://www.kmaa.or.kr/main/qexa/qexa1.php",
+      "raw_path": "raw/kmaa_bodypainting_2027_qnet_next_batch/calendar.html",
+      "sha256": "a0f7c4cd5216d26ec8393d24f9374563dc4451323b189e97d2c034fd53f0dbc3"
+    },
+    "identity.html": {
+      "url": "https://www.kmaa.or.kr/main/qexa/qexa11.php",
+      "raw_path": "raw/kmaa_bodypainting_2027_qnet_next_batch/identity.html",
+      "sha256": "db4724e431379514a1f8076a6e7a52936fc51c984c06019b3016adab78789beb"
+    },
+    "pqi.html": {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=9287",
+      "raw_path": "raw/kmaa_bodypainting_2027_qnet_next_batch/pqi.html",
+      "sha256": "ad32cb043e4a209afd7307128149a92f8dca5af1d524075ba36acf9e2c781f38"
+    }
+  }
+}

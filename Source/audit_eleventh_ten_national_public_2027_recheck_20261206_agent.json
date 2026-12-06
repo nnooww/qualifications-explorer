@@ -1,0 +1,222 @@
+{
+  "captured_at_kst": "2026-12-06T17:11:28+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new future exam event. Three KPC exam pages explicitly show no scheduled exam; one agriculture page and six Kuksiwon role pages show 2026 dates only.",
+  "kpc_training_not_exam": "The 2027 research-lab safety training notice is a post-qualification education plan, not a 2027 certificate examination.",
+  "scope_limit": "Some Kuksiwon role pages link general 2027 announcements for other occupations; no future date was attributed to the reviewed exact qualifications.",
+  "sources": [
+    {
+      "key": "kpc_lab_safety_exam",
+      "url": "https://license.kpc.or.kr/nasec/qplus/main.do?qtype=qplus&qcertiCode=LSM",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kpc_lab_safety_exam.html",
+      "sha256": "037e4663ee4de902927ab2192fc3ae742bf88e7d4ac30604fb94d10f66ab9de8",
+      "bytes": 41771,
+      "http_status": 200,
+      "visible_2027_occurrences": 1
+    },
+    {
+      "key": "kpc_smart_farming_exam",
+      "url": "https://license.kpc.or.kr/nasec/qplus/main.do?qtype=qplus&qcertiCode=SFM",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kpc_smart_farming_exam.html",
+      "sha256": "f21073b793830f3de33aab0b3e223afa3d1dda099713c9789cc3fdd14048ad9f",
+      "bytes": 46823,
+      "http_status": 200,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kpc_korean_sign_exam",
+      "url": "https://license.kpc.or.kr/nasec/qplus/main.do?qtype=qplus&qcertiCode=KSLT",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kpc_korean_sign_exam.html",
+      "sha256": "0d3a53a26524623c1f9a01447c8e832e3289db197317248d09c3b88e48ff0361",
+      "bytes": 30676,
+      "http_status": 200,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "agrohealing_exam_notice",
+      "url": "https://www.agrohealing.go.kr/ps/application/testPblanc.do",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/agrohealing_exam_notice.html",
+      "sha256": "9c716cbb9421de9cf843b037117f2b105434eda63219c2bcab3734e9a0311c4f",
+      "bytes": 113600,
+      "http_status": 200,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kuksiwon_hygienist",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2021/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_hygienist.html",
+      "sha256": "73db29fe0b45eca300d48445af0cbf94d65f03fc8818507aa565e847552ddb77",
+      "bytes": 26616,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    },
+    {
+      "key": "kuksiwon_health_info",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2018/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_health_info.html",
+      "sha256": "c1e590521d9065530ee6e6825840069dab1195d2be0a40dd58a275806704e70e",
+      "bytes": 29590,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    },
+    {
+      "key": "kuksiwon_occupational",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2015/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_occupational.html",
+      "sha256": "cfd593e82c4ead4e7b7e28c173d7e685cfc69dedf30f23de9a14526481b8ca07",
+      "bytes": 26636,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    },
+    {
+      "key": "kuksiwon_dental_tech",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2016/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_dental_tech.html",
+      "sha256": "76c111bf615604e1f11126ae23d1332639a07826506e4654ed0b669711645917",
+      "bytes": 27162,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    },
+    {
+      "key": "kuksiwon_speech",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2024/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_speech.html",
+      "sha256": "ffe0c799d47437a404b23fdc663a96e5e896b528faf7ecd1eb919acaefa1c6c4",
+      "bytes": 26262,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    },
+    {
+      "key": "kuksiwon_paramedic",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2022/1/view.do?seq=7",
+      "path": "raw/eleventh_ten_national_public_2027_recheck_20261206_agent/kuksiwon_paramedic.html",
+      "sha256": "d71110b31c05dbbb165e1d628c8f740e7db144045c740cccf1e4a624063ab4f6",
+      "bytes": 27186,
+      "http_status": 200,
+      "visible_2027_occurrences": 2
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:연구실안전관리사",
+      "name": "연구실안전관리사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국생산성본부",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kpc_lab_safety_exam",
+      "recommended_ui_status": "일정 공개 안됨",
+      "evidence_and_scope": "KPC 자격시험 페이지는 '시험일정 없음'으로 표시. 같은 화면의 2027년 자료는 교육훈련 시행계획이며 자격시험 날짜가 아님."
+    },
+    {
+      "qualification_id": "NP:스마트농업관리사",
+      "name": "스마트농업관리사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국농업기술진흥원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kpc_smart_farming_exam",
+      "recommended_ui_status": "일정 공개 안됨",
+      "evidence_and_scope": "KPC 자격시험 페이지는 '시험일정 없음'으로 표시. 최신 공지에는 2026년 제2회 발급·발표만 있음."
+    },
+    {
+      "qualification_id": "NP:한국수어교원",
+      "name": "한국수어교원",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립국어원(특수언어진흥과), 한국수어교육능력검정시험(한국생산성본부)",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kpc_korean_sign_exam",
+      "recommended_ui_status": "일정 공개 안됨",
+      "evidence_and_scope": "KPC 한국수어교육능력 검정시험 페이지는 '시험일정 없음'으로 표시. 이 시험은 한국수어교원 2급 취득 경로 중 하나이며 개인 자격심사 날짜와 구별."
+    },
+    {
+      "qualification_id": "NP:치유농업사",
+      "name": "치유농업사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국농업기술진흥원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "agrohealing_exam_notice",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "치유농업ON 자격시험 공고 페이지는 2026년 1·2급 공고 자료를 제공. 2027년 회차 날짜는 이 페이지에서 확인되지 않음."
+    },
+    {
+      "qualification_id": "NP:위생사",
+      "name": "위생사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 28,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_hygienist",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 직종별 시험정보의 본 시험일정은 2026년 11월 21일과 12월 9일 발표. 2027 언급은 다른 직종 공지사항."
+    },
+    {
+      "qualification_id": "NP:보건의료정보관리사",
+      "name": "보건의료정보관리사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 28,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_health_info",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 본 시험일정은 2026년 12월 5일 시행, 12월 23일 발표. 2027 언급은 다른 직종 공지사항."
+    },
+    {
+      "qualification_id": "NP:작업치료사",
+      "name": "작업치료사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 29,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_occupational",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 본 시험일정은 2026년 12월 5일 시행, 12월 23일 발표. 2027 언급은 다른 직종 공지사항."
+    },
+    {
+      "qualification_id": "NP:치과기공사",
+      "name": "치과기공사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 28,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_dental_tech",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 본 시험일정은 2026년 회차. 2027 언급은 다른 직종 공지사항."
+    },
+    {
+      "qualification_id": "NP:언어재활사",
+      "name": "언어재활사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_speech",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 본 시험일정은 2026년 12월 5일 시행, 12월 23일 발표. 2027 언급은 다른 직종 공지사항."
+    },
+    {
+      "qualification_id": "NP:응급구조사",
+      "name": "응급구조사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_paramedic",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 본 시험일정은 2026년 1·2급 실기 및 필기. 2027 언급은 다른 직종 공지사항."
+    }
+  ],
+  "shared_database_written": false
+}

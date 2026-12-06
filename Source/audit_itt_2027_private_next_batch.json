@@ -1,0 +1,25 @@
+{
+  "checked_at_kst": "2026-12-06",
+  "scope": "2027 ITT 통번역시험 공식 연간 공고와 DB의 ITT 등록민간자격 연결 가능성",
+  "official_notice_url": "https://itt.or.kr/sbMn.php?brdActDrct=v&brdMssngr=d2xicmQ9d2F5bGFrZV9pZCZpZHdsX2JvYXJkU2V0X2RhdGE9MTgyODQmc3RhcnRQYWdlPSZsaXN0Tm89JnRhYmxlPXdsX2JvYXJkU2V0X2RhdGEmY29kZT1uZXdzMCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPQ%3D%3D%5E%7C%5E&idwl_menu_sub=441&pgNm=news0",
+  "notice_published_on": "2026-12-04",
+  "notice_raw_path": "raw/itt_2027_private_next_batch/itt_2027_notice.html",
+  "notice_image_path": "raw/itt_2027_private_next_batch/itt_2027_notice.png",
+  "rounds": [
+    {"round": "85", "registration_start": "2026-12-21", "registration_end": "2027-01-15", "exam_date": "2027-01-30", "result_date": "2027-02-19"},
+    {"round": "86", "registration_start": "2027-02-22", "registration_end": "2027-03-12", "exam_date": "2027-03-27", "result_date": "2027-04-14"},
+    {"round": "87", "registration_start": "2027-04-19", "registration_end": "2027-05-14", "exam_date": "2027-05-29", "result_date": "2027-06-16"},
+    {"round": "88", "registration_start": "2027-06-21", "registration_end": "2027-07-16", "exam_date": "2027-07-31", "result_date": "2027-08-04"},
+    {"round": "89", "registration_start": "2027-08-09", "registration_end": "2027-09-10", "exam_date": "2027-09-25", "result_date": "2027-10-15"},
+    {"round": "90", "registration_start": "2027-10-18", "registration_end": "2027-11-12", "exam_date": "2027-11-27", "result_date": "2027-12-15"}
+  ],
+  "candidate_qualification_ids": ["P:2017-005590", "P:2017-005589", "P:2012-0821", "P:2012-0822"],
+  "pqi_examples": [
+    {"registration_number": "2017-005590", "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48066", "raw_path": "raw/itt_2027_private_next_batch/pqi_itt_business_translation_en.html", "acquirer_evidence": "조회된 내용이 없습니다"},
+    {"registration_number": "2012-0822", "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=6613", "raw_path": "raw/itt_2027_private_next_batch/pqi_itt_professional_interpretation_en.html", "acquirer_evidence": "공개된 연도별 표에서 단일 등급, 단일 연도 1,000명 초과를 확인하지 못함"}
+  ],
+  "decision": "보류",
+  "reason": "연간 공고는 ITT 통번역시험 전체 일정만 표시해 개별 자격 등록번호, 언어, 등급의 해당 여부를 명시하지 않는다. 현재 조회한 PQI 수치만으로 해당 개별 자격의 누적 취득자 1,000명 초과도 증명되지 않는다. 전체 ITT 응시자 누계를 개별 자격 취득자 수로 사용할 수 없다.",
+  "new_exam_events": 0,
+  "shared_db_modified": false
+}

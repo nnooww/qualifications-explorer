@@ -1,0 +1,221 @@
+{
+  "captured_at_kst": "2026-12-06T17:28:08+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new exact future exam date that applies to one of these qualification rows; no shared DB changes.",
+  "scope_limit": "No-date finding is limited to the cited official pages. 2025 KRIVET 'not currently administered' is not proof of legal repeal; current law and agency pages must be considered.",
+  "excluded_false_positives": [
+    "KIMFT home announces a 2027 수산질병관리사 exam, which is a different qualification."
+  ],
+  "sources": [
+    {
+      "key": "busan_mof_rescue_crew",
+      "url": "https://busan.mof.go.kr/ko/page.do?menuIdx=4646",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/busan_mof_rescue_crew.html",
+      "http_status": 200,
+      "sha256": "33acca66b203555592810e17ddea91b718d72291488e4d07886ce936103f2e9d",
+      "bytes": 473770,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kboat_racer_judge",
+      "url": "https://www.kboat.or.kr/guide/about/components",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kboat_racer_judge.html",
+      "http_status": 200,
+      "sha256": "9c17b4150568050811097f4f102c05df69801732882f473781c1fa9f282b837f",
+      "bytes": 105286,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kcycle_candidate_32",
+      "url": "https://kcycle.or.kr/customerplaza/notice/26041",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kcycle_candidate_32.html",
+      "http_status": 200,
+      "sha256": "0ecdeee0d2c6aae29d444ed39c4a299e28eb71ead72659fc9a7b30b4173be660",
+      "bytes": 57120,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kcycle_racer_roadmap",
+      "url": "https://kcycle.or.kr/company/trainingcenter/loadmap",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kcycle_racer_roadmap.html",
+      "http_status": 200,
+      "sha256": "d179361d67f4e2cb69a52ae5ebf6068e58a07eb7155b16b29495041ea2ac1a9e",
+      "bytes": 70862,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kimft_annual_2026",
+      "url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kimft_annual_2026.html",
+      "http_status": 200,
+      "sha256": "05b1a937852a2f58b177c00fc6afd28bea006e3806785e75214ce9ed65b2731c",
+      "bytes": 94232,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kimft_home_notice",
+      "url": "https://lems.seaman.or.kr/main.do",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kimft_home_notice.html",
+      "http_status": 200,
+      "sha256": "64d428ea5f05081cc135d9149e4e39bb37122d631f1a413c537e6d59ceb2bc7f",
+      "bytes": 52750,
+      "visible_2027_occurrences": 1
+    },
+    {
+      "key": "kimft_surface_ship",
+      "url": "https://lems.seaman.or.kr/Lems/SurfaceShip/selectSurfaceShipView.do",
+      "path": "raw/thirteenth_ten_national_public_2027_recheck_20261206_agent/kimft_surface_ship.html",
+      "http_status": 200,
+      "sha256": "f9b5b904e9a0dd6868a25212a09eb2460a279c55813440a610ea8850130122bf",
+      "bytes": 52119,
+      "visible_2027_occurrences": 0
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:경주선수",
+      "name": "경주선수",
+      "grade": "경륜, 경정",
+      "family": "national_professional",
+      "managing_body_at_audit": "서울올림픽기념국민체육진흥공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kcycle_racer_roadmap",
+        "kcycle_candidate_32",
+        "kboat_racer_judge"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "경륜·경정은 후보생 선발 뒤 교육을 수료하고 별도 선수 등록 자격시험을 치른다. 2026년 제32기 경륜 후보생 선발을 선수 자격시험으로 취급하지 않음. 새 자격시험일 확인 못함."
+    },
+    {
+      "qualification_id": "NP:경주심판",
+      "name": "경주심판",
+      "grade": "경륜, 경정",
+      "family": "national_professional",
+      "managing_body_at_audit": "서울올림픽기념국민체육진흥공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kboat_racer_judge"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "경정은 심판양성교육 뒤 심판 등록시험을 치른다. 공식 안내에 다음 등록시험 날짜가 없음."
+    },
+    {
+      "qualification_id": "NP:고속구조정조종사",
+      "name": "고속구조정조종사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "지방해양수산청",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "busan_mof_rescue_crew"
+      ],
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "부산지방해양수산청 안내상 구명정 자격과 고속구조정 교육과정 이수로 자격증을 신청. 교육일은 별도 전국 자격시험일이 아님."
+    },
+    {
+      "qualification_id": "NP:구명정조종사",
+      "name": "구명정조종사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "지방해양수산청",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "busan_mof_rescue_crew"
+      ],
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "부산지방해양수산청 안내상 승무경력 또는 구명정 교육과 승무경력으로 자격증을 신청. 독립된 전국 공통 자격시험일을 공고하지 않음."
+    },
+    {
+      "qualification_id": "NP:산지경매사",
+      "name": "산지경매사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국해양수산연수원 2026 연간일정의 산지경매사 표는 일자가 비어 있음. 2027 공고도 확인되지 않아 미래 시험일 미입력."
+    },
+    {
+      "qualification_id": "NP:선박조리사",
+      "name": "선박조리사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026",
+        "kimft_home_notice"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "2026 선박조리사 일정과 합격공고만 확인. 2027 자격시험일은 해당 공식 자료에 없음."
+    },
+    {
+      "qualification_id": "NP:수면비행선박조종사",
+      "name": "수면비행선박조종사",
+      "grade": "중형, 소형",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026",
+        "kimft_surface_ship"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "해기사 연간일정은 해당 직종을 상시 CBT 시험 대상으로 구분하나 2027 회차별 대상과 날짜는 확인되지 않음."
+    },
+    {
+      "qualification_id": "NP:운항사",
+      "name": "운항사",
+      "grade": "1, 2, 3, 4급",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "해기사 정기·상시면접 대상에 운항사가 포함된다. 현재 연간표는 2026년까지이고 2027 확정 회차는 확인되지 않음."
+    },
+    {
+      "qualification_id": "NP:의료관리자",
+      "name": "의료관리자",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "의료관리자 2026년 연간 필기시험은 11월 14일까지. 공식 연간표에 2027 날짜가 없음."
+    },
+    {
+      "qualification_id": "NP:전자기관사",
+      "name": "전자기관사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국해양수산연수원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_sources": [
+        "kimft_annual_2026"
+      ],
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "해기사 직종에는 해당하나 2026 연간표의 개별 회차 시행대상은 공고마다 다름. 전 직종 공통 날짜를 전자기관사 일정으로 복사하지 않음."
+    }
+  ],
+  "shared_database_written": false
+}

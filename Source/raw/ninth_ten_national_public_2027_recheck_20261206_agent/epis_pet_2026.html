@@ -1,0 +1,1375 @@
+
+
+
+
+
+
+
+
+
+
+
+<!-- custom el -->
+
+<!-- custom el -->
+ <!-- COMMON TAG LIBS -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+    <meta name="Author" content="">
+    <meta name="Keywords" content="">
+    <meta name="Description" content="">
+    <meta property="og:title" content="">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="/pet/images/home/kor/user/common/head_logo.png">
+    <meta property="og:url" content="url">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="Expires" content="-1">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Cache-Control" content="No-Cache">
+	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>반려동물 행동지도사  [자격시험 일정]</title>
+	
+	<link href="/pet/images/common/favicon.ico" rel="shortcut icon" type="image/x-icon" >   <!-- FAVICON -->
+	
+	
+
+<!-- common -->
+<link rel="stylesheet" type="text/css" href="/pet/css/cmmn/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/cmmn/calendar.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/cmmn/select2.min.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/cmmn/action-loader.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/cmmn/layer_popup.css">
+<!-- common -->
+
+<!-- user -->
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/reset.css">
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/xeicon@2.3.3/xeicon.min.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/animate.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/print.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/slick.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/jquery.mCustomScrollbar.min.css">
+<!-- <link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/style.css"> -->
+
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/common.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/comm_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/input_form.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/input_form_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/board.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/board_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/header.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/header_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/footer.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/footer_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/search_bar.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/search_bar_respond.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/sub_top.css">
+<link rel="stylesheet" type="text/css" href="/pet/css/home/kor/user/sub_top_respond.css">
+<!-- user -->
+
+	
+
+<!-- common -->
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery-3.5.1.min.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery-ui.custom.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery-migrate-1.4.1.min.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery.PrintArea.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/jquery/jquery.timepicker.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/select2.min.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/common_datepicker.js"></script>
+<script type="text/javascript" src="/pet/js/cmmn/common_util.js"></script>
+<!-- common -->
+
+<!-- editor -->
+<script type="text/javascript" src="/pet/resources/editor/SmartEditor2/js/HuskyEZCreator.js" charset="utf-8"></script>
+<script type="text/javascript" src="/pet/js/home/kor/user/common.js"></script>
+<script type="text/javascript" src="/pet/js/home/kor/user/slick.min.js"></script>
+<script type="text/javascript" src="/pet/js/home/kor/user/jquery.mCustomScrollbar.concat.min.js"></script>
+<script type="text/javascript" src="/pet/js/home/kor/user/snsShare.js"></script>
+<!-- editor -->
+
+<!-- user -->
+
+
+<script type="text/javascript" src="/pet/js/cmmn/webfont.js"></script>
+<script type="text/javascript">
+	WebFont.load({
+	    // For google fonts
+	    google: {
+	        families: ['Open Sans']
+	    },
+	    // For early access or custom font
+	    custom: {
+	        families: ['Pretendard', 'GmarketSans'],
+	        urls: ['/pet/css/home/kor/user/Pretendard.css', '/pet/css/home/kor/user/GmarketSans.css']
+	    }
+	});
+	
+	/* 브라우저 체크 (IE) */
+	var ua = navigator.userAgent.toLowerCase();
+	if( ua.indexOf( 'msie' ) != -1 || ua.indexOf( 'trident' ) != -1 ) {
+		var version = 11;
+		ua = /msie ([0-9]{1,}[\.0-9]{0,})/.exec( ua );
+		if( ua )
+		{
+			version = parseInt( ua[ 1 ] );
+		}
+		var classNames = '';
+		classNames += ' is-ie';
+		classNames += ' ie' + version;
+		for( var i = version + 1; i <= 11; i++ ) {
+			classNames +=  ' lt-ie' + i;
+		}
+		document.getElementsByTagName( 'html' )[ 0 ].className += classNames;
+	}
+	
+	$(document).ready(function() {
+		$('form').on('submit', function(event) {
+			show_loader();
+			
+			if($(this).attr('id') != 'cmmnFileDownForm' && $(this).attr('action').indexOf('.do') != -1) $(this).attr('method', 'get');
+		});
+	});
+	
+	function fn_menu_move(url, menuPath) {
+		if(menuPath) $('#userMenuForm').find('#menuPath').val(menuPath);
+		else $('#userMenuForm').find('#menuPath').remove();
+		
+		$('#userMenuForm').attr('action', url);
+		$('#userMenuForm').submit();
+	}
+	
+	function fn_cmmn_page(pageNo) {
+		$('#pageIndex').val(pageNo);
+		$('#cmmnForm').attr('action', "/pet/home/kor/M114193664/contents.do");
+		$('#cmmnForm').submit();
+	}
+
+	function fn_cmmn_search() {
+		$('#pageIndex').val('1');
+		$('#cmmnForm').attr('action', "/pet/home/kor/M114193664/contents.do");
+		$('#cmmnForm').submit();
+	}
+	
+	function fn_cmmn_page2(pageNo) {
+		$('#pageIndex2').val(pageNo);
+		$('#cmmnForm').attr('action', "/pet/home/kor/M114193664/contents.do");
+		$('#cmmnForm').submit();
+	}
+
+	function fn_cmmn_search2() {
+		$('#pageIndex2').val('1');
+		$('#cmmnForm').attr('action', "/pet/home/kor/M114193664/contents.do");
+		$('#cmmnForm').submit();
+	}
+	
+	function fn_logout() {
+		fn_cmmn_ajax('/pet/common/logout.ajax', false, {}, 'json', function(res, code) {
+			switch (code) {
+				case 200: location.href = '/pet/'; break;
+				case 400: alert(res.msg); break;
+				case 500: alert('서버 통신 오류입니다.\n관리자에게 문의해주세요.'); break;
+			}
+		});
+	}
+</script>
+<!-- user -->
+	
+	
+		
+		
+			<link rel="stylesheet" href="/pet/css/home/kor/user/sub.css" type="text/css">
+			<link rel="stylesheet" href="/pet/css/home/kor/user/sub_respond.css" type="text/css">
+			
+			<script type="text/javascript" src="/pet/js/home/kor/user/sub.js"></script>
+		
+	
+</head>
+<body>
+<form id="cmmnFileDownForm" name="cmmnFileDownForm" method="post"><input type="hidden" id="uniqueKey" name="uniqueKey"/></form>
+<form id="userMenuForm" name="userMenuForm" method="get"><input type="hidden" id="menuPath" name="menuPath"/></form>
+<!-- wrapper -->
+<div class="wrapper">
+	<header>
+
+
+
+
+
+
+
+
+
+
+<!-- custom el -->
+
+<!-- custom el -->
+ <!-- COMMON TAG LIBS -->
+
+<div class="header head_style2">
+    <dl class="skip_navi">
+        <dt class="hide"><strong>바로가기 메뉴</strong></dt>
+        <dd><a href="#real_contents">본문 바로가기</a></dd>
+        <dd><a href="#gnb">주메뉴 바로가기</a></dd>
+    </dl>
+
+    <div class="gnb_header">
+		<div class="header_inner">
+			<div class="header_top_cont2">
+				<div class="container">
+					<div class="header_rg">
+						<div class="member_list_area">
+							<ul class="list">
+<!-- 								<li class="icon04"> -->
+<!-- 									<a href="/pet/evaluation/kor/main.do" class="btn"><span class="text">시험평가</span></a> -->
+<!-- 								</li> -->
+							
+								
+								<li class="icon04">
+									<a href="/pet/home/kor/M254840981/service/login/index.do" class="btn"><span class="text">로그인</span></a>
+								</li>
+								<li class="icon01">
+									<a href="https://apms.epis.or.kr/home/kor/service/signup/index.do?menuPos=30" target="_blank" title="새창 열림"  class="btn"><span class="text">회원가입</span></a>
+									<!-- <a href="/pet/home/kor/M860728481/service/membership/index.do" class="btn"><span class="text">회원가입</span></a> -->
+								</li>
+								
+								
+							
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="gnb_cont_area2 com_head_gnb head_style2">
+				<div class="container">
+					<div class="logo_area">
+						<a href="/pet/" class="logo" title="메인으로 이동">
+							<img src="/pet/images/home/kor/user/header/logo.png" alt="반려동물행동지도사">
+						</a>
+					</div>
+					<div class="gnb_area">
+						<ul id="gnb" class="gnb">
+						
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M659971359');" class="sitemap_tit"><span class="text">자격정보</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M368428730/contents.do');">자격시험 개요</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M158094663/contents.do');">자격시험 과목</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M853198019/contents.do');">응시자 유의사항</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M006636847');" class="sitemap_tit"><span class="text">시험정보</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M114193664/contents.do');">자격시험 일정</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M688443118/contents.do');">자격시험 절차</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M086641144/contents.do');">응시자 안내사항</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M446480519');" class="sitemap_tit"><span class="text">원서접수</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M242406944/contents.do');">원서접수 안내</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M683015992/contents.do');">인정신분증 범위 및 기타 안내</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M970829868/contents.do');">장애유형별 편의 제공 안내</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M408191011/certification/apply/index.do');">원서접수 신청</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M671267441');" class="sitemap_tit"><span class="text">자격증 발급</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M654480827/contents.do');">자격증 발급안내</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M069572780/contents.do');">자격증 발급</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M069455161/certification/change/index.do');">자격증 변경발급</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M399150384/certification/confirm/index.do');">자격증 진위확인</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M966703751/certification/returned/index.do');">자격증 반납신청</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M742421301');" class="sitemap_tit"><span class="text">고객지원</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M493592525/board.do');">공지사항</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M217181081/board.do');">법령정보</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M210902350/board.do');">서식자료</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M495842935/board.do');">FAQ</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M183610883/board.do');">자료실</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li class="none" >
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M269699039');" class="sitemap_tit"><span class="text">서비스</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M860728481/service/membership/index.do');">회원가입</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M254840981/service/login/index.do');">로그인</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M514423825/service/find/index.do');">아이디,비밀번호 찾기</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M132811832/contents.do');">개인정보처리방침</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li class="none" >
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M315211906/contents.do');">이메일무단수집거부</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+							
+							
+								
+								
+								
+									
+										
+										
+									
+								
+							
+							
+							<li  menu_delete="Y">
+								<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M188687957');" class="sitemap_tit"><span class="text">마이페이지</span></a>
+								<div class="sub_gnb_area">
+									<div class="container">
+										<div class="title_area">
+											<div class="title_cont">
+												<div class="title"></div>
+											</div>
+										</div>
+										<ul class="sub_gnb">
+										
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M547224853/mypage/apply/index.do');">원서 접수내역</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M951603543/mypage/result/index.do');">시험 응시결과</a>
+											</li>
+										
+										
+										
+											
+												
+												
+												
+													
+														
+														
+													
+												
+											
+								
+											<li  menu_delete="Y">
+												<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M653253728/mypage/info/index.do');">회원정보 관리</a>
+											</li>
+										
+										
+										</ul>
+									</div>
+								</div>
+							</li>
+						
+						</ul>
+					</div>
+					<div class="head_btn_area pc">
+						<button type="button" class="sitemap_btn" title="전체메뉴 보기 열기"><img src="/pet/images/home/kor/user/header/sitemap_icon.png" alt="전체보기 아이콘"></button>
+					</div>
+					<div class="head_btn_area m">
+						<button type="button" class="m_gnb_btn"><img src="/pet/images/home/kor/user/header/sitemap_icon.png" alt="전체메뉴 아이콘"></button>
+					</div>
+				</div>
+				<div class="gnb_bg"></div>
+			</div>
+		</div>
+    </div>
+
+	<div class="sitemap_wrap">
+		<div class="container">
+			<ul class="sitemap clearfix">
+			</ul>
+            <button type="button" class="sitemap_close"><img src="/pet/images/home/kor/user/header/sitemap_close_icon.png" alt="닫기"></button>
+		</div>
+	</div>
+
+	<div class="m_gnb_wrap">
+		<div class="m_gnb_top">
+			<div class="member_list_area">
+				<ul class="list">
+<!-- 				
+					<li class="icon04">
+						<a href="/pet/evaluation/kor/main.do" class="btn"><span class="text">시험평가</span></a>
+					</li>
+-->
+				
+					
+					<li class="icon01">
+						<a href="https://apms.epis.or.kr/home/kor/service/signup/index.do?menuPos=30" title="새창 열림"><span class="text">회원가입</span></a>
+						<!-- <a href="/pet/home/kor/M860728481/service/membership/index.do" class="btn"><span class="text">회원가입</span></a> -->
+					</li>
+					<li class="icon04">
+						<a href="/pet/home/kor/M254840981/service/login/index.do" class="btn"><span class="text">로그인</span></a>
+					</li>
+					
+					
+				
+				</ul>
+			</div>
+			<button type="button" class="m_gnb_close" title="모바일 사이트맵 닫기"></button>
+		</div>
+		<div class="m_gnb">
+			<ul class="item_list">
+			</ul>
+		</div>
+	</div>
+	<div class="overlay"></div>
+</div></header>
+	
+	
+		
+		
+			<div class="sub_top">
+
+
+
+
+
+
+
+
+
+
+<!-- custom el -->
+
+<!-- custom el -->
+ <!-- COMMON TAG LIBS -->
+
+<div class="sub_top_cont_area">
+	<div class="sub_top_menu_area style2">
+		<div class="container">
+			<ul class="menu_list_area">
+				<li class="home"><a href="/pet/" class="link_btn"><img src="/pet/images/home/kor/user/sub_top/home_icon.png" alt="홈으로"></a></li>
+				
+				
+					
+					
+						
+						
+							
+								
+								
+							
+						
+					
+					<li class="menu1" >
+						<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/folder.act', 'M006636847');" class="link_btn">
+							시험정보
+						</a>
+					</li>
+				
+					
+					
+						
+						
+							
+								
+								
+							
+						
+					
+					<li class="menu2" >
+						<a href="javascript:void(0);" onClick="fn_menu_move('/pet/home/kor/M114193664/contents.do');" class="link_btn fw_b">
+							자격시험 일정
+						</a>
+					</li>
+				
+			</ul>
+			<div class="sns_print_area">
+				<ul class="list">
+					<li class="sns">
+						<a href="#" class="btn" title="sns 리스트 팝업 노출"></a>
+						<ul class="sub_share_box">
+							<li class="facebook"><a href="#" onclick="SnsShare.fbShare(document.location.href); return false;" title="페이스북 로그인 새창 열림"><i class="xi-facebook"></i><span class="hide">페이스북으로 공유</span></a></li>
+							<li class="twitter"><a href="#" onclick="SnsShare.twShare(document.title, document.location.href); return false;" title="트위터 로그인 새창 열림"><i class="xi-twitter"></i><span class="hide">트위터로 공유</span></a></li>
+							<li class="kakaostory"><a href="#" onclick="SnsShare.storyShare(document.location.href); return false;" title="카카오스토리 로그인 새창 열림"><i class="xi-kakaostory"></i><span class="hide">카카오스토리로 공유</span></a></li>
+							<li class="blog"><a href="#" onclick="SnsShare.blogShare(document.title, document.location.href); return false;" title="네이버블로그 로그인 새창 열림"><i class="xi-naver-square"></i><span class="hide">네이버블로그로 공유</span></a></li>
+						</ul>
+					</li>
+					<li class="print">
+						<a href="#" class="btn" title="프린트 팝업 노출"></a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script type="text/javascript">
+	$(".sns_print_area li.sns > a").click(function() {
+		if($(this).next(".sub_share_box").is(":hidden")) {
+			$(".sub_share_box:visible").hide();
+			$(this).next(".sub_share_box").show();
+		} else $(this).next(".sub_share_box").hide();
+		
+		return false;
+	});
+
+	$(".sns_print_area li.print > a").click(function() {
+		window.print();
+		return false;
+	});
+</script></div>
+			<div id="real_contents" class="contents">
+				<div class="container">
+					<div class="sub_cont">
+						
+<form id="cmmnForm" name="cmmnForm" action="/pet/home/kor/M114193664/contents.do" method="post">
+<input type="hidden" name="title" value="[시험정보] - [자격시험 일정]"/>
+<input type="hidden" id="board_code" name="board_code" value="VFE3875O"/>
+
+
+	
+	
+		<div class="sub_com_list_area sty2">
+						<ul class="list">
+							<li>
+								<div class="title_area">
+									<div class="title">반려동물행동지도사 자격시험 연간 일정</div>
+								</div>
+								<div class="sub_com_cont">
+									<div class="com_text_list_area">
+										<ul class="list">
+											<li>
+												<div class="com_table_cont_area">
+													<table class="table_area">
+														<caption>시험등급, 1차(필기) 시험공고,  1차(필기) 원서접수, 1차(필기) 시험, 2차(실기) 시험공고 및 원서접수, 2차(실기) 시험, 서류검토 및 최종합격자 발표 내용이 담겨있는 표</caption>
+														<colgroup>
+															<col style="width: 20%;">
+															<col style="width: 20%;">
+															<col style="width: 20%;">
+															<col style="width: 20%;">
+															<col style="width: 20%;">
+                                                                                                                        <col style="width: 20%;">
+															<col style="width: 20%;">
+														</colgroup>
+														<thead>
+															<tr>
+																<th class="bg2">시험등급</th>
+																<th class="bg2">1차(필기) 시험공고</th>
+																<th class="bg2">1차(필기) 원서접수</th>
+																<th class="bg2">1차(필기) 시험</th>
+																<th class="bg2">2차(실기) 시험공고 및 원서접수</th>
+	                                                                                                                        <th class="bg2">2차(실기) 시험</th>
+																<th class="bg2">서류검토 및 최종합격자 발표</th>
+															</tr>
+														</thead>
+														<tbody>
+															<tr>
+                                                                                                                                <td>1급 및 2급</td>
+                                                                                                                                <td>5월 29일</td>
+																<td>7월 1일 ~ 7월 10일</td>
+																<td>9월 5일</td>
+																<td>9월 15일 ~ 9월 22일</td>
+																<td>10월 10일 ~</td>
+																<td>12월 말 예정</td>
+															</tr>
+														</tbody>
+													</table>
+												</div>
+												<div class="list_area">
+													<ul class="list2">
+														<li class="blue">* 반려동물행동지도사 자격시험의 시행일정은 변동될 수 있음</li>
+														<li class="blue">* 1차(필기) 시험 불합격 시 2차(실기) 시험 응시 불가</li>
+													</ul>
+												</div>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</li>
+							<li>
+								<div class="title_area">
+									<div class="title">반려동물행동지도사 자격시험 회차별 일정</div>
+								</div>
+								<div class="sub_com_cont">
+									<div class="com_text_list_area">
+										<ul class="list">
+											<li>
+												<div class="com_table_cont_area">
+													<table class="table_area">
+														<caption>응시시험, 시험 구분, 접수기간, 시험일자, 응시료, 구분 내용이 담겨있는 표</caption>
+														<colgroup>
+															<col style="width: auto;">
+															<col style="width: 16%;">
+															<col style="width: 25%;">
+															<col style="width: 23%;">
+															<col style="width: 15%;">
+														</colgroup>
+														<thead>
+															<tr>
+																<th class="bg2">응시시험</th>
+																<th class="bg2">시험 구분
+
+</th>
+																<th class="bg2">접수기간</th>
+																<th class="bg2">시험일자</th>
+																<th class="bg2">응시료</th>
+															<th class="bg2">구분</th></tr>
+														</thead>
+														<tbody>
+															<tr>
+																<td rowspan="2">2026년도 제2회 반려동물행동지도사 1급
+
+</td>
+																<td>1차(필기) 시험
+
+</td>
+																<td>2026. 7. 1.(수) 10시 ~ 7. 10.(금) 14시
+
+<br></td>
+																<td>2026. 9. 5.(토) <br> 14:00~16:00 <br>
+ * 입실마감 : 13:30(필기시험실 기준)
+
+</td>
+																<td><span class="gray">50,000원
+
+</span></td>
+<td></td>
+															</tr>
+															<tr>
+																<td>2차(실기) 시험
+
+</td>
+																<td>2026. 9. 15.(화) 10시 ~ 9. 22.(화) 14시
+
+</td>
+																<td>2026. 10. 10.(토) ~ <br> * 입실마감 : 시험시간 30분 전(실기현장등록처 기준)
+
+<br></td>
+																<td>150,000원</td>
+																<td><span class="gray"></span></td>
+															</tr>
+															<tr>
+																<td rowspan="2">2026년도 제3회 반려동물행동지도사 2급
+
+</td>
+																<td>1차(필기) 시험
+
+</td>
+																<td>2026. 7. 1.(수) 10시 ~ 7. 10.(금) 14시
+
+<br></td>
+																<td>2026. 9. 5.(토) <br> 14:00~16:00 <br>
+ * 입실마감 : 13:30(필기시험실 기준)
+
+</td>
+																<td><span class="gray">50,000원
+
+</span></td>
+<td></td>
+															</tr>
+															<tr>
+																<td>2차(실기) 시험
+
+</td>
+																<td>2026. 9. 15.(화) 10시 ~ 9. 22.(화) 14시
+
+</td>
+																<td>2026. 10. 10.(토) ~ <br> * 입실마감 : 시험시간 30분 전(실기현장등록처 기준)
+
+<br></td>
+																<td>150,000원</td>
+																<td><span class="gray"></span></td>
+															</tr>
+															</tbody>
+													</table>
+												</div>
+											</li>
+										</ul>
+									</div>
+								</div>
+							</li>
+						</ul>
+					</div>
+	
+
+	
+</form>
+
+					</div>
+				</div>
+			</div>
+		
+	
+	
+	
+
+
+
+
+
+
+
+
+
+
+<!-- custom el -->
+
+<!-- custom el -->
+ <!-- COMMON TAG LIBS -->
+
+<div id="footer" class="footer">
+	<form name="frm1">
+	<input name="wrkr_no" type="text" class="hide" value="1388206514"/>
+	</form>
+	<div class="foot_btm">
+		<div class="container">
+			<div class="ft_left_box">
+				<div class="ft_link">
+					<ul class="list">
+						<li><a href="https://epis.or.kr/home/kor/M923494796/contents.do" target="_blank" title="새창 열림">개인정보처리방침</a></li>
+						<li><a href="/pet/home/kor/M315211906/contents.do">이메일무단수집거부</a></li>
+						<li><a href="#" class="sitemap_btn">사이트맵</a></li>
+					</ul>
+				</div>
+				<div class="m_site_box">
+					<div class="baro_box">
+						<button type="button" class="site_btn">관련 사이트 바로가기
+							<div class="arr_btn"><span class="hide">관련사이트 열기</span></div>
+						</button>
+						<ul class="site_link">
+							
+								<li><a href="https://www.epis.or.kr"  title="새창 열림">농림수산식품교육문화정보원</a></li>
+							
+								<li><a href="https://www.mafra.go.kr/sites/home/index.do"  title="새창 열림">농림축산식품부</a></li>
+							
+						</ul>
+					</div>
+				</div>
+				<div class="txt_list_box">
+					<div class="text_list_area">
+						<ul class="list">
+							<li class="mg_1">농림수산식품교육문화정보원 | 사업자번호: 138-82-06514 | 대표자: 윤동진 | 우편번호: 30148 | 주소: 세종특별자치시 국책연구원5로 19(반곡동 772-3)</li>
+							<li class="mg_1"><span class="fw">자격시험 관련 문의처 : 02-6274-0229</span></li>
+							<!--li class="mg_1">통신판매신고번호 : 제 2024-세종-0298호 <a href="javascript:void(0);" class="ft_link" onclick="onopen();" title="새창 열림">사업자정보확인</a></li-->
+							<!-- <li class="mg_1"><span class="fw">원서접수 문의 : 070-5129-1835</span> (평일 09:00~18:00 / 점심시간(12:00~13:00) 및 공휴일 제외)</li> -->
+						</ul>
+					</div>
+				</div>
+				<div class="copy">Copyright (c) 2015 EPIS All rights Reserved.</div>
+			</div>
+			<div class="ft_right_box">
+				<div class="logo_list_area">
+					<ul class="list">
+						<li><a href="https://www.mafra.go.kr/sites/home/index.do" class="ft_logo img01" title="새 창 열림" target="_blank"><img src="/pet/images/home/kor/user/footer/img01.jpg" alt="농림축산식품부"></a></li>
+						<li><a href="https://www.epis.or.kr" class="ft_logo img02" title="새 창 열림" target="_blank"><img src="/pet/images/home/kor/user/footer/img02.jpg" alt="농림수산식품교육문화정보원"></a></li>
+					</ul>
+				</div>
+				<div class="site_box">
+					<div class="baro_box">
+						<button type="button" class="site_btn">관련 사이트 바로가기
+							<div class="arr_btn"><span class="hide">관련사이트 열기</span></div>
+						</button>
+						<ul class="site_link">
+							
+									<li><a href="https://www.epis.or.kr"  title="새 창 열림" target="_blank">농림수산식품교육문화정보원</a></li>
+							
+									<li><a href="https://www.mafra.go.kr/sites/home/index.do"  title="새 창 열림" target="_blank">농림축산식품부</a></li>
+							
+						</ul>
+					</div>
+					<a class="move_top">TOP</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script language="JavaScript">
+function onopen()
+{
+var url =
+"http://www.ftc.go.kr/bizCommPop.do?wrkr_no="+frm1.wrkr_no.value;
+window.open(url, "bizCommPop", "width=750, height=700;");
+}
+
+</script>
+	
+	
+</div>
+<!--// wrapper -->
+	<div id="action_loader_mask"></div>
+	<img id="action_loader" src="/pet/images/cmmn/action-loader.gif" alt="loading" style="display: none;"/>
+	<script type="text/javascript" src="/pet/js/cmmn/common_site.js"></script>
+</body>
+</html>

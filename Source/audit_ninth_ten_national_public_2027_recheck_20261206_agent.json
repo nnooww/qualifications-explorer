@@ -1,0 +1,231 @@
+{
+  "captured_at_kst": "2026-12-06T17:01:34+09:00",
+  "as_of_date": "2026-12-06",
+  "decision": "No new future exam_event imported. Nine exact qualifications show only 2026 schedule/notice on reviewed official pages; bus-driver examination uses applicant venue/date reservation.",
+  "scope_limit": "Absence of 2027 on these pages is not proof no other official notice exists. Keep unverified status unless broader official notice search confirms absence.",
+  "sources": [
+    {
+      "key": "rda_livestock_2026_final",
+      "url": "https://www.rda.go.kr/board/board.do?dataNo=100000812840&mode=view&prgId=nei_ancmttEntry",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/rda_livestock_2026_final.html",
+      "sha256": "ee799a2fec281e74b58d53449ddd99f5c8bf7925bdee7fe21666827d802dbde3",
+      "bytes": 183297,
+      "http_status": 200,
+      "visible_2026_occurrences": 14,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kuksiwon_nurse_aide_2026",
+      "url": "https://www.kuksiwon.or.kr/subcnt/c_2028/1/view.do?seq=7&itm_seq=26",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/kuksiwon_nurse_aide_2026.html",
+      "sha256": "4c3ba988d501203c919fec9ed37cb0b58002176e55011892ed3e55cd7fa9b229",
+      "bytes": 28552,
+      "http_status": 200,
+      "visible_2026_occurrences": 12,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "kspo_health_exercise_2026",
+      "url": "https://sqms.kspo.or.kr/info/schedPlan.kspo?QF_GRADE_CD=HEXM",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/kspo_health_exercise_2026.html",
+      "sha256": "c18767a695dd6fb1a5765547eacf8706e57b9f97eac5ae412e142f2feedab217",
+      "bytes": 78722,
+      "http_status": 200,
+      "visible_2026_occurrences": 27,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "energy_architect_2026",
+      "url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/energy_architect_2026.html",
+      "sha256": "1d938fbf9350dbcf6e6a424c58d8920c4cfe43ac3a1b4fcb548fe23d30493d30",
+      "bytes": 13262,
+      "http_status": 200,
+      "visible_2026_occurrences": 1,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "archives_records_2026",
+      "url": "https://www.archives.go.kr/next/newrecordsMngPro/recordsMngProInfo.do",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/archives_records_2026.html",
+      "sha256": "14875510c18954d9da84322fd5deff1b894c6d067b74f2f75dc3fb5d3a0d4346",
+      "bytes": 76107,
+      "http_status": 200,
+      "visible_2026_occurrences": 7,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "ntok_stage_2026",
+      "url": "https://www.ntok.go.kr/staff/examguide/examschedule",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/ntok_stage_2026.html",
+      "sha256": "d2b7bbced162dd786ccdcbffbe05ed05f473e9993f318f40cac0c1a65277554a",
+      "bytes": 102290,
+      "http_status": 200,
+      "visible_2026_occurrences": 14,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "epis_pet_2026",
+      "url": "https://apms.epis.or.kr/pet/home/kor/M114193664/contents.do",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/epis_pet_2026.html",
+      "sha256": "bc6b56c61e07a8b5ceaaf5bdf574e519ce01e2428abf3b9a520391cbfde26b7d",
+      "bytes": 39387,
+      "http_status": 200,
+      "visible_2026_occurrences": 10,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "ts_bus_exam",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050200",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/ts_bus_exam.html",
+      "sha256": "035b82128b69385b65296a709fd020dc8a1bba4704fac290506d6337ad8f322f",
+      "bytes": 69456,
+      "http_status": 200,
+      "visible_2026_occurrences": 0,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "scourt_scrivener_2026",
+      "url": "https://exam.scourt.go.kr/wex/EXSuperSvl?cmd=ex100.EX100s02Cmd&bbsid=bbs&list=3416&root=103123&parent=0&depth=0&counter=5608&allRow=3293",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/scourt_scrivener_2026.html",
+      "sha256": "86bce61781f15629eee9453bd3108806c2c325c0c73e9b2f40fc7ad962d29c2f",
+      "bytes": 15694,
+      "http_status": 200,
+      "visible_2026_occurrences": 1,
+      "visible_2027_occurrences": 0
+    },
+    {
+      "key": "customs_bonded_2026",
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1364&mi=2895&nttSn=10159866&nttSnUrl=74f6f6742f6801c26f4e542e63ee976a",
+      "path": "raw/ninth_ten_national_public_2027_recheck_20261206_agent/customs_bonded_2026.html",
+      "sha256": "74cab2e5e41e0d6af2adf1865c0386c5eb4474a336feba6b50bd3f1918d17380",
+      "bytes": 85089,
+      "http_status": 200,
+      "visible_2026_occurrences": 11,
+      "visible_2027_occurrences": 0
+    }
+  ],
+  "targets": [
+    {
+      "qualification_id": "NP:가축인공수정사",
+      "name": "가축인공수정사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "시·도 또는 농촌진흥청 국립축산과학원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "rda_livestock_2026_final",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "2026년 최종합격자 공고까지 확인. 2027년 면허시험 날짜는 이 공식 자료에 없음."
+    },
+    {
+      "qualification_id": "NP:간호조무사",
+      "name": "간호조무사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국보건의료인국가시험원",
+      "saved_events": 28,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kuksiwon_nurse_aide_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국시원 직종별 시험정보는 2026년 상·하반기 기간제 시험만 표시. 2027년 일정 미확인."
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "name": "건강운동관리사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "서울올림픽기념국민체육진흥공단",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "kspo_health_exercise_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국민체육진흥공단의 연간일정계획은 2026년도. 2027년 필기·실기 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "name": "건축물에너지평가사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국에너지공단",
+      "saved_events": 2,
+      "future_or_ongoing_events": 0,
+      "primary_source": "energy_architect_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "한국에너지공단의 제12회 일정은 2026년도. 2027년 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:기록물관리전문요원",
+      "name": "기록물관리전문요원",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "국가기록원",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "archives_records_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국가기록원 자격증 시험안내는 2026년도 날짜를 표시. 2027년 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "name": "무대예술전문인",
+      "grade": "무대기계(1, 2, 3급), 무대음향(1, 2, 3급), 무대조명(1, 2, 3급)",
+      "family": "national_professional",
+      "managing_body_at_audit": "국립중앙극장",
+      "saved_events": 10,
+      "future_or_ongoing_events": 0,
+      "primary_source": "ntok_stage_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "국립중앙극장 자격검정 시험일정은 2026년도 제28회. 2027년 제29회 미공개."
+    },
+    {
+      "qualification_id": "NP:반려동물행동지도사",
+      "name": "반려동물행동지도사",
+      "grade": "1, 2급",
+      "family": "national_professional",
+      "managing_body_at_audit": "농림수산식품교육문화정보원",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "epis_pet_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "농정원 자격정보시스템은 2026년도 제2·3회 일정만 표시. 2026년 최종합격 전 누적 취득자 1,000명 초과 증빙도 보류."
+    },
+    {
+      "qualification_id": "NP:버스운전자격",
+      "name": "버스운전자격",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국교통안전공단",
+      "saved_events": 0,
+      "future_or_ongoing_events": 0,
+      "primary_source": "ts_bus_exam",
+      "recommended_ui_status": "공통 시험일 없음",
+      "evidence_and_scope": "교통안전공단은 통합홈페이지에서 날짜·시험장을 확인해 예약하도록 안내. 전국 단일 회차 날짜를 만들 수 없음."
+    },
+    {
+      "qualification_id": "NP:법무사",
+      "name": "법무사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "법원행정처",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "scourt_scrivener_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "법원 시험정보에서 2026년도 공고를 확인. 2027년도 공고 날짜 미확인."
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "name": "보세사",
+      "grade": "없음",
+      "family": "national_professional",
+      "managing_body_at_audit": "한국관세물류협회",
+      "saved_events": 1,
+      "future_or_ongoing_events": 0,
+      "primary_source": "customs_bonded_2026",
+      "recommended_ui_status": "아직 확인 못함",
+      "evidence_and_scope": "관세청 2026년도 시험 시행계획 공고 확인. 2027년도 날짜 미확인."
+    }
+  ],
+  "shared_database_written": false
+}

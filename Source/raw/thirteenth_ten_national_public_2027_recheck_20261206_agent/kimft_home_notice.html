@@ -1,0 +1,982 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html  lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<title>한국해양수산연수원 국가자격시험</title>
+<link href="/css/egovframework/koexam/main.css?ver=20190710" rel="stylesheet" type="text/css">
+<script src="/js/egovframework/koexam/merge.js"></script>
+<script type="text/javascript">
+    var bannerTimer;
+    var bannerIndex;
+    var bannerLength;
+    var isBannerPlay = false;
+    
+	function getCookie(name) {
+		var nameOfCookie = name + "=";
+		var x = 0;
+		while (x <= document.cookie.length) {
+			var y = (x + nameOfCookie.length);
+			if (document.cookie.substring(x, y) == nameOfCookie) {
+				if ((endOfCookie = document.cookie.indexOf(";", y)) == -1)
+					endOfCookie = document.cookie.length;
+				return unescape(document.cookie.substring(y, endOfCookie));
+			}
+			x = document.cookie.indexOf(" ", x) + 1;
+			if (x == 0)
+				break;
+		}
+		return "";
+	}
+    
+	function setCookie(name, value, expiredays) {
+		var todayDate = new Date();
+		todayDate.setDate(todayDate.getDate() + expiredays);
+		document.cookie = name + "=" + escape(value) + "; path=/; expires=" + todayDate.toGMTString() + ";";
+	}
+	
+	function closePop(){
+		if (document.frm.pop.checked){
+			setCookie("popname", "done", 1);
+		}
+		$("#system_pop").hide();
+	}
+    
+    $(document).ready(function() {
+    	
+// 		var today = new Date();
+		
+// 		var year = '2019';
+// 		var month = '10';
+// 		var day = '20';
+// 		var hours = '14';
+// 		var minutes = '0';
+// 		var date = new Date(year, month-1, day, hours, minutes);
+		
+// 		if(today.getTime() <= date.getTime()){
+// 			if (getCookie("popname") != "done") {
+// 				$("#system_pop").show();
+// 			}
+// 		}
+    	
+        //알림판 초기화
+        fnBannerInit();
+       
+	           
+      //점검팝업
+	    var popupCheckParam1 = {
+	    		cookieName :  'popupCheck1'
+		    	, url : '/popup/popup20211102.jsp'
+		    	, target : 'mainPop1'
+		    	, width : 747
+			    , height : 715
+		    	, limitDate : new Date("2030/11/30 18:00")
+	    };
+	    popupOpen(popupCheckParam1);
+	   	    
+	    var popupCheckParam5 = {
+	    		cookieName :  'popupCheck5'
+		    	, url : '/popup/popup20220519.jsp'
+		    	, target : 'mainPop5'
+		    	, width : 669
+			    , height : 670
+		    	, limitDate : new Date("2030/11/05 18:00")
+	    };
+	    popupOpen(popupCheckParam5);
+	    
+	    var popupCheckParam2 = {
+	    		cookieName :  'popupCheck2'
+		    	, url : '/popup/popup20261109.jsp'
+		    	, target : 'mainPop3'
+		    	, width : 780
+			    , height : 895
+		    	, limitDate : new Date("2026/11/09 23:59")
+	    };
+	    popupOpen(popupCheckParam2);
+	    
+	    var popupCheckParam3 = {
+	    		cookieName :  'popupCheck3'
+		    	, url : '/popup/popup20261019.jsp'
+		    	, target : 'mainPop2'
+		    	, width : 620
+			    , height : 920
+		    	, limitDate : new Date("2026/11/20 23:59")
+	    };
+	    popupOpen(popupCheckParam3);
+        
+        //시험일정 달력 생성
+        var toDate = new Date();
+        var toYear = toDate.getFullYear();
+        var toMonth = toDate.getMonth();
+        $('#calTitle').append(toYear + ". " + ((toMonth+1).toString().length == 1? "0" + (toMonth+1) : (toMonth+1)));
+        fnCalBodyCreate(toYear, Number(toMonth)+1);
+        
+        chromeCheck();
+    });
+    
+    //크롬 브라우저 체크
+	function chromeCheck(){
+		var agt = navigator.userAgent.toLowerCase();
+		if (agt.indexOf("chrome") != -1){
+			//alert('접속하신 브라우저는 크롬입니다. \r크롬 브라우저에서는 결제모듈이 지원되지 않습니다. \r익스플로러(IE) 브라우저로 원서접수 부탁드립니다. \r(결제 외 기능은 크롬에서도 이용하실 수 있습니다.)');
+			//alert('접속하신 브라우저는 크롬 브라우저입니다.\n결제를 위해서 인터넷익스플로러(IE)에서 이용해 주시기 바랍니다.');
+		}
+	}
+    
+    //알림판 초기화
+    function fnBannerInit(){
+        bannerIndex = 0;
+        bannerLength = $('.banner').children().length;
+        fnBannerPlay();        
+    }
+    
+    //알림판 시작
+    function fnBannerPlay(){
+        if(isBannerPlay == false){
+            isBannerPlay = true;
+	        bannerTimer = setInterval(function(){
+	            $('.ctl_list').children().removeClass('on');
+	            $('.ctl_list').children().eq(bannerIndex).addClass('on');
+	            $('.banner').children().hide();
+	            $('.banner').children().eq(bannerIndex++).show();
+	            
+	            if(bannerIndex == bannerLength){
+	                bannerIndex = 0;
+	            }
+	            },5000);
+        }
+    }
+    
+    //알림판 정지 
+    function fnBannerStop(){
+        isBannerPlay = false;
+        clearInterval(bannerTimer);    
+    }
+    
+    //알림판 선택
+    function fnBannerSelect(selectIndex){
+        $('.banner').children().hide();
+        $('.banner').children().eq(selectIndex).show();
+        $('.ctl_list').children().removeClass('on');
+        $('.ctl_list').children().eq(selectIndex).addClass('on');
+        
+        bannerIndex = selectIndex;
+    }
+    
+    // 공지사항 탭
+    function fnNoticeTab(tabId){
+        $('.tab_menu').children().find('a').removeClass('on');
+        $('.tab_menu').find('#' + tabId + '_HEAD').addClass('on');
+        $('[id^=T_]').hide();
+        $('#T_' + tabId + '_VIEW').show();
+    }
+    
+    //공지사항 상세
+    function fnNoticeDetail(bbsSubSeq){
+        $('form[name=NoticeForm]').find('#bbsSubSeq').val(bbsSubSeq);
+        fnActionPage('5','0','1','NoticeForm');
+    }
+    
+    //공지사항 더보기
+    function fnNoticeMore(){
+        var searchBbsCategory = "";
+        var tabId = $('.tab_menu').find('a.on').attr('id');
+        if(tabId == "tab01_HEAD"){
+            searchBbsCategory = "NSH";    
+        }
+        else if(tabId == "tab02_HEAD"){
+            searchBbsCategory = "NMD";
+        }
+        else if(tabId == "tab03_HEAD"){
+            searchBbsCategory = "NDC";
+        }
+        else if(tabId == "tab04_HEAD"){
+            searchBbsCategory = "NPS";
+        }
+        else if(tabId == "tab05_HEAD"){
+            searchBbsCategory = "NES";
+        }
+        $('form[name=NoticeForm]').find('#searchBbsCategory').val(searchBbsCategory);
+        fnActionPage('5','0','0','NoticeForm');
+    }
+  
+    //나의 시험정보 조회    
+    function fnMyExamPop(){
+        var isLogin = $('#isLogin').val();
+        if(isLogin == "false"){
+            alert("사용자인증을 해야 조회할 수 있습니다.");
+            return;
+        }
+        
+        if(fn_IsNull($('#myExamYear').val())){            
+            alert("연도는 필수항목입니다.");
+            $('#myExamYear').focus();
+            return;
+        }
+        else if(fn_IsNull($('#myExamName').val())){
+            alert("이름은 필수항목입니다.");
+            $('#myExamName').focus();
+            return;
+        }        
+        else if(fn_IsNull($('#myBirthday').val())){
+            alert("생년월일은 필수항목입니다.");
+            $('#myBirthday').focus();
+            return;
+        }        
+        else if(fn_IsNull($('#myApplyNo').val()) && fn_IsNull($('#myTel1').val())){
+            alert("휴대폰번호와 응시번호 중 하나는 필수항목입니다.");
+            $('#myTel1').focus();
+            return;
+        }
+        var hintCnt = 0;
+        $('#myExamYear').val().substr(0,2) == "예)" ? hintCnt++ : "";
+        $('#myExamName').val().substr(0,2) == "예)" ? hintCnt++ : "";
+        $('#myBirthday').val().substr(0,2) == "예)" ? hintCnt++ : "";
+        $('#myApplyNo').val().substr(0,2) == "예)" ? hintCnt++ : "";
+        $('#myTel1').val().substr(0,2) == "예)" ? hintCnt++ : "";
+        
+        if(hintCnt > 0){
+            alert("올바르게 입력되지 않은 값이 있습니다. 예시를 지워주세요");
+            return;
+        }        
+        
+        $('form[name=myExamForm]').find('#examYear').val($('#myExamYear').val());
+        $('form[name=myExamForm]').find('#pname').val($('#myExamName').val());
+        $('form[name=myExamForm]').find('#tel1').val($('#myTel1').val());
+        $('form[name=myExamForm]').find('#birthday').val($('#myBirthday').val());
+        $('form[name=myExamForm]').find('#applyNo').val($('#myApplyNo').val());
+        
+        window.open("","MyExamPop","width=700, height=400, menubar=no,status=yes,scrollbars=yes");
+        $('form[name=myExamForm]').attr('target','MyExamPop').attr('action', "/main/selectExamInfoPop.do").submit();
+    }
+    
+    //해기사시험 최고득점자 안내    
+    function fnMyExamRankingPop(){
+        window.open("","MyExamPop","width=700, height=485, menubar=no,status=yes,scrollbars=yes");
+        $('form[name=myExamForm]').attr('target','MyExamPop').attr('action', "/main/selectExamRankingPop.do").submit();
+    }
+    
+    
+    //나의 시험정보 조회 엔터처리
+    function fnExamKeyEvent(){
+        if(event.keyCode == 13){
+            fnMyExamPop();
+        }
+    }
+    
+    //전국시험장안내
+    var popObj;
+    function examSiteMapPopup(site)
+    {
+        if(popObj != undefined)
+            popObj.close();
+        popObj = window.open("/SInformation/ExamSite/selectExamSiteView.do?site=" + site,"examSiteMap","width=825, height=815, menubar=no,status=no,scrollbars=no");
+    }
+    
+    //클리어
+    function fnClear(obj)
+	{
+        if(obj.style.color == "gray" && obj.value.substr(0,2) == "예)")
+			obj.value = "";
+		obj.style.color = "#000000"; 
+	}
+    
+    //승무경력 이동
+    function fnCareerPage(idx, tabIdx){
+        $('form[name=careerForm]').find('#tabIdx').val(tabIdx);
+        fnActionPage('0',idx,'0','careerForm');         
+    }
+    
+	// 브라우저 다운로드
+	function fnBrowserDownload(index) {
+		$('form[name=hiddenHeaderForm]').attr('target', '').attr('action', '/BrowserDownload/' + index + '.do').submit();
+	}
+	
+</script>
+</head>
+<body>
+    <form name="myExamForm" method="post">
+        <input type="hidden" id="examYear" name="examYear"/>
+        <input type="hidden" id="pname" name="pname"/>
+        <input type="hidden" id="tel1" name="tel1"/>
+        <input type="hidden" id="birthday" name="birthday"/>
+        <input type="hidden" id="applyNo" name="applyNo"/>
+    </form>
+    <form name="NoticeForm" method="post">
+        <input type="hidden" id="bbsSubSeq" name="bbsSubSeq"/>
+        <input type="hidden" id="searchBbsCategory" name="searchBbsCategory"/>        
+    </form>
+    <form name="careerForm" method="post">
+        <input type="hidden" id="tabIdx" name="tabIdx"/>
+    </form>
+	<div id="wrap">
+		
+
+<script type="text/javascript">
+	document.oncontextmenu=function(){return false;}
+</script>
+<script type="text/javascript">
+    function show_Allmenu(){
+    	$('#Allmenu').toggle();
+    }
+</script>
+<script>
+	(function(h,o,u,n,d) { 
+		h=h[d]=h[d]||{q:[],onReady:function(c){h.q.push(c)}} 
+		d=o.createElement(u);d.async=1;d.src=n 
+		n=o.getElementsByTagName(u)[0];n.parentNode.insertBefore(d,n) 
+	})(window,document,'script','/js/watchall-rum.js','WA_RUM') 
+	WA_RUM.onReady(function() { 
+		WA_RUM.init({ 
+			applicationId: 'a3813b85-87b2-430c-934f-2ae1c8e656c7', 
+			clientToken: '14d0e5c6a0106ba9e554fc955ea97029', 
+			site: 'https://lems.seaman.or.kr/rum', 
+			service: '국가자격시험홈페이지', 
+			trackInteractions: true,
+			sampleRate: 100,
+			allowedTracingOrigins : [/http:\/\/.*/],
+		})
+	})
+</script>
+
+
+
+<!-- skipnavigation -->
+<div id="skipnavigation">
+	<ul>
+		<li><a href="#contents">본문 바로가기</a></li>
+		<li><a href="#GNB">주요메뉴 바로가기</a></li>
+	</ul>
+</div>
+<!-- //skipnavigation -->
+
+
+<div id="Allmenu">
+	<div class="box_wrap">
+		<div class="box_top"></div>
+		<div class="box">
+			<div class="title">전체메뉴</div>
+			<a href="#GNB" onclick="show_Allmenu();return false" class="btn_close">닫기</a>
+			
+			<div class="menu_wrap">
+				<ul class="depth_1">
+					<li class="m_01"><span class="title_1depth">자격정보</span>
+						<ul class="depth_2">
+							<li class="sm_01"><span class="title_depth_2">해기사</span>
+	                 			<ul class="depth_3">
+		                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('0','0','0','');return false">해기사란?</a></li>
+		                            <li class="ssm2"><a href="#a" onclick="fnActionPage('0','2','0','');return false">시험응시절차</a></li>
+		                            <li class="ssm3"><a href="#a" onclick="fnActionPage('0','3','0','');return false">항해사</a></li>
+		                            <li class="ssm4"><a href="#a" onclick="fnActionPage('0','4','0','');return false">기관사</a></li>
+		                            <li class="ssm5"><a href="#a" onclick="fnActionPage('0','5','0','');return false">통신사</a></li>
+		                            <li class="ssm6"><a href="#a" onclick="fnActionPage('0','6','0','');return false">소형선박조종사</a></li>
+		                            <li class="ssm7"><a href="#a" onclick="fnActionPage('0','8','0','');return false">운항사</a></li>
+		                            <li class="ssm8"><a href="#a" onclick="fnActionPage('0','9','0','');return false">전자기관사</a></li>
+		                            <li class="ssm9"><a href="#a" onclick="fnActionPage('0','11','0','');return false">수면비행선박조종사</a></li>
+		                            <li class="ssm10"><a href="#a" onclick="fnActionPage('0','10','0','');return false">면허발급안내</a></li>
+		                        </ul>
+	               			</li>
+	               			<li class="sm_02"><span class="title_depth_2">선박안전관리사</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('8','0','0','');return false">선박안전관리사란?</a></li>
+	                                <li class="ssm2"><a href="#a" onclick="fnActionPage('8','1','0','');return false">시험과목</a></li>
+	                                <li class="ssm3"><a href="#a" onclick="fnActionPage('8','2','0','');return false">시험응시절차</a></li>
+	                                <li class="ssm4"><a href="#a" onclick="fnActionPage('8','3','0','');return false">자격증발급안내</a></li>
+	                      		</ul>
+	               			</li>
+	               			<li class="sm_03"><span class="title_depth_2">의료관리자</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('1','0','0','');return false">의료관리자란?</a></li>
+		                            <li class="ssm2"><a href="#a" onclick="fnActionPage('1','2','0','');return false">시험응시절차</a></li>
+		                            <li class="ssm3"><a href="#a" onclick="fnActionPage('1','3','0','');return false">자격취득방법</a></li>
+		                            
+		                            <li class="ssm5"><a href="#a" onclick="fnActionPage('1','5','0','');return false">자격증발급안내</a></li>
+	                     		</ul>
+	               			</li>
+	               			<li class="sm_04"><span class="title_depth_2">수산질병관리사</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('2','0','0','');return false">수산질병관리사란?</a></li>
+	                                <li class="ssm2"><a href="#a" onclick="fnActionPage('2','2','0','');return false">시험과목</a></li>
+	                                <li class="ssm3"><a href="#a" onclick="fnActionPage('2','3','0','');return false">시험응시절차</a></li>
+	                                <li class="ssm4"><a href="#a" onclick="fnActionPage('2','4','0','');return false">면허발급안내</a></li>
+	                     		</ul>
+	               			</li>
+	               			<li class="sm_05"><span class="title_depth_2">선박조리사</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('6','0','0','');return false">선박조리사란?</a></li>
+	                                <li class="ssm2"><a href="#a" onclick="fnActionPage('6','1','0','');return false">시험과목</a></li>
+	                                <li class="ssm3"><a href="#a" onclick="fnActionPage('6','2','0','');return false">시험응시절차</a></li>
+	                                <li class="ssm4"><a href="#a" onclick="fnActionPage('6','3','0','');return false">면허발급안내</a></li>
+	                      		</ul>
+	               			</li>
+	               			<li class="sm_05"><span class="title_depth_2">산지경매사</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('7','0','0','');return false">산지경매사란?</a></li>
+	                                <li class="ssm2"><a href="#a" onclick="fnActionPage('7','1','0','');return false">시험과목</a></li>
+	                                <li class="ssm3"><a href="#a" onclick="fnActionPage('7','2','0','');return false">시험응시절차</a></li>
+	                                <li class="ssm4"><a href="#a" onclick="fnActionPage('7','3','0','');return false">면허발급안내</a></li>
+	                      		</ul>
+	               			</li>
+	               			<li class="sm_06"><span class="title_depth_2">도선수습생 및 도선사</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('9','0','0','');return false">도선사란?</a></li>
+	                                <li class="ssm2"><a href="#a" onclick="fnActionPage('9','1','0','');return false">시험과목</a></li>
+	                                <li class="ssm3"><a href="#a" onclick="fnActionPage('9','2','0','');return false">시험응시절차</a></li>
+	                                <li class="ssm4"><a href="#a" onclick="fnActionPage('9','3','0','');return false">면허발급안내</a></li>
+	                      		</ul>
+	               			</li>
+	               			
+	               			<li class="sm_07"><span class="title_depth_2">연간시험일정</span>
+	               				<ul class="depth_3">
+	                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('0','1','0','');return false">연간시험일정표</a></li>
+	                      		</ul>
+	               			</li>
+	               		</ul>
+	               	</li>
+	               	<li class="m_02"><span class="title_1depth">원서접수</span>
+                    	<ul class="depth_2">
+			            	<li class="sm_01"><a href="#a" onclick="fnActionPage('5','1','0','');return false">원서접수 안내</a></li>
+							<li class="sm_02"><a href="#a" onclick="fnActionPage('Etc','1','0','');return false">원서접수 신청</a></li>
+							<li class="sm_03"><a href="#a" onclick="fnActionPage('3','0','0','');return false">원서접수 현황</a></li>
+			            </ul>
+                    </li>
+                    <li class="m_03"><span class="title_1depth">합격자발표</span>
+                    	<ul class="depth_2">
+			            	<li class="sm_01"><a href="#a" onclick="fnActionPage('3','1','0','');return false">시험응시이력 및 결과</a></li>
+                           	<li class="sm_02"><a href="#a" onclick="fnActionPage('3','2','1','');return false">합격정보</a></li>
+                           	<li class="sm_03"><a href="#a" onclick="fnActionPage('3','3','0','');return false">합격증발급</a></li>
+			            </ul>
+                    </li>
+                    <li class="m_04"><span class="title_1depth">문제 및 답안공개</span>
+                    	<ul class="depth_2">
+			            	<li class="sm_01"><a href="#a" onclick="fnActionPage('4','0','0','');return false">정기시험 (가)답안 공개</a></li>
+                            <li class="sm_02"><a href="#a" onclick="fnActionPage('4','1','0','');return false">이의신청</a></li>
+                            <li class="sm_03"><a href="#a" onclick="fnActionPage('4','2','0','');return false">정기시험 최종답안 공개</a></li>
+                            <li class="sm_04"><a href="#a" onclick="fnActionPage('4','3','0','');return false">기출문제</a></li>
+			            </ul>
+                    </li>
+                    <li class="m_05"><span class="title_1depth">고객마당</span>
+                    	<ul class="depth_2">
+			            	<li class="sm_01"><a href="#a" onclick="fnActionPage('5','0','0','');return false">공지사항</a></li>
+                            <!-- <li class="sm_02"><a href="#a" onclick="fnActionPage('5','1','0','');return false">인터넷접수절차안내</a></li> -->
+                            <li class="sm_02"><a href="#a" onclick="fnActionPage('5','2','0','');return false">시험장안내</a></li>
+                            <li class="sm_03"><a href="#a" onclick="fnActionPage('5','3','0','');return false">자료실</a></li>
+                            <li class="sm_04"><a href="#a" onclick="fnActionPage('5','5','0','');return false">자주묻는 질문</a></li>
+			            </ul>
+                    </li>
+                    <li class="m_06"><span class="title_1depth">마이페이지</span>
+                    	<ul class="depth_2">
+			            	<li class="sm_01"><a href="#a" onclick="alert('준비중입니다');return false">나의정보관리</a></li>
+			            </ul>
+                    </li>
+                    <li class="m_07"><a href="#a" class="title_1depth" onclick="fnActionPage('Etc','0','2','');return false">로그인</a></li>
+                    <li class="m_08"><a href="https://www.seaman.or.kr/portal/contents.do?mId=0701000000" target="_blank" title="새창" class="title_1depth">개인정보처리방침</a></li>
+               	</ul>
+               	<div class="btn_area"><a href="#GNB" onclick="show_Allmenu()" class="btn_blue_large">전체메뉴 닫기</a></div>
+			</div>
+		</div><!-- //box -->
+		
+		<div class="box_bottom"></div>
+	</div>
+</div>
+
+<header id="header">
+    <nav class="topmenu">
+    	<div id="GNB_TOP">
+	        <h1>
+	            <a href="#a" onclick="fnActionPage('Etc','0','0','')">
+	                <img src="/images/egovframework/koexam/common/h1_logo_1.png" alt="한국해양수산연수원 국가자격시험">
+	            </a>
+	        </h1>
+	        <ul class="right_menu">
+				
+				    
+				    
+				    
+				    
+				
+	        	
+	        	<li class="m2"><a href="https://www.seaman.or.kr">한국해양수산연수원</a></li>
+	        	<li class="m4"><a href="#Allmenu" onclick="show_Allmenu()" id="GNB_before">전체메뉴</a></li>   
+	        	<li class="m5"><a href="https://www.alime.or.kr">선원정보알림e</a></li>
+	        </ul>
+	    </div>
+	    
+		<script type="text/javascript">
+			// 결제수단선택 시 radio 숨기고 체크
+			/*
+			var depth_2_a = $('#GNB > ul > li >a');
+			$(document).ready(function() {
+				$('#GNB > ul > li >a').bind('mouseover focus click', function() {
+					$(depth_2_a).removeClass('on');
+					$(this).addClass('on');
+					$(depth_2_a).next().css('display', 'none');	
+					$(this).next().css('display', 'block');		
+				});
+			});*/
+		</script>
+		
+        <div id="GNB">
+            <ul id="m99">
+                <li class="m01"><a href="#a">자격정보</a>					
+                    <div class="SubMN Sub01" id="sub01" style="display:none">
+                    	<div class="subnm_wrap">
+                    		<ul class="sub_group">
+                    			<li class="sm_01"><span class="depth_2">해기사</span>
+                    				<ul class="sub_list">
+			                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('0','0','0','');return false">해기사란?</a></li>
+			                            
+			                            <li class="ssm2"><a href="#a" onclick="fnActionPage('0','2','0','');return false">시험응시절차</a></li>
+			                            <li class="ssm3"><a href="#a" onclick="fnActionPage('0','3','0','');return false">항해사</a></li>
+			                            <li class="ssm4"><a href="#a" onclick="fnActionPage('0','4','0','');return false">기관사</a></li>
+			                            <li class="ssm5"><a href="#a" onclick="fnActionPage('0','5','0','');return false">통신사</a></li>
+			                            <li class="ssm6"><a href="#a" onclick="fnActionPage('0','6','0','');return false">소형선박조종사</a></li>
+			                            <!-- 잠정중단 -->
+										<!-- <li><a class="link_point" onclick="fnActionPage('0','7','0','')">수면비행선박조종사</a></li> -->
+			                            <li class="ssm7"><a href="#a" onclick="fnActionPage('0','8','0','');return false">운항사</a></li>
+			                            <li class="ssm8"><a href="#a" onclick="fnActionPage('0','9','0','');return false">전자기관사</a></li>
+			                            <li class="ssm9" style="width:23%;"><a onclick="fnActionPage('0','11','0','');return false">수면비행선박조종사</a></li>
+			                            <li class="ssm10"><a href="#a" onclick="fnActionPage('0','10','0','');return false">면허발급안내</a></li>
+			                        </ul>
+                    			</li>
+                    			<li class="sm_02"><span class="depth_2">선박안전관리사</span>
+		               				<ul class="sub_list">
+		                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('8','0','0','');return false">선박안전관리사란?</a></li>
+		                                <li class="ssm2"><a href="#a" onclick="fnActionPage('8','1','0','');return false">시험과목</a></li>
+		                                <li class="ssm3"><a href="#a" onclick="fnActionPage('8','2','0','');return false">시험응시절차</a></li>
+		                                <li class="ssm4"><a href="#a" onclick="fnActionPage('8','3','0','');return false">자격증발급안내</a></li>
+		                      		</ul>
+	               				</li>
+                    			<li class="sm_03"><span class="depth_2">의료관리자</span>
+                    				<ul class="sub_list">
+			                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('1','0','0','');return false">의료관리자란?</a></li>
+	                                    
+	                                    <li class="ssm2"><a href="#a" onclick="fnActionPage('1','2','0','');return false">시험응시절차</a></li>
+	                                    <li class="ssm3"><a href="#a" onclick="fnActionPage('1','3','0','');return false">자격취득방법</a></li>
+	                                    
+	                                    <li class="ssm5"><a href="#a" onclick="fnActionPage('1','5','0','');return false">자격증발급안내</a></li>
+			                        </ul>
+                    			</li>
+                    			<li class="sm_04"><span class="depth_2">수산질병관리사</span>
+                    				<ul class="sub_list">
+			                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('2','0','0','');return false">수산질병관리사란?</a></li>
+	                                    
+	                                    <li class="ssm2"><a href="#a" onclick="fnActionPage('2','2','0','');return false">시험과목</a></li>
+	                                    <li class="ssm3"><a href="#a" onclick="fnActionPage('2','3','0','');return false">시험응시절차</a></li>
+	                                    <li class="ssm4"><a href="#a" onclick="fnActionPage('2','4','0','');return false">면허발급안내</a></li>
+			                        </ul>
+                    			</li>
+                    			<li class="sm_05"><span class="depth_2">선박조리사</span>
+                    				<ul class="sub_list">
+			                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('6','0','0','');return false">선박조리사란?</a></li>
+	                                    <li class="ssm2"><a href="#a" onclick="fnActionPage('6','1','0','');return false">시험과목</a></li>
+	                                    <li class="ssm3"><a href="#a" onclick="fnActionPage('6','2','0','');return false">시험응시절차</a></li>
+	                                    <li class="ssm4"><a href="#a" onclick="fnActionPage('6','3','0','');return false">면허발급안내</a></li>
+			                        </ul>
+                    			</li>
+                    			<li class="sm_06"><span class="depth_2">산지경매사</span>
+		               				<ul class="sub_list">
+		                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('7','0','0','');return false">산지경매사란?</a></li>
+		                                <li class="ssm2"><a href="#a" onclick="fnActionPage('7','1','0','');return false">시험과목</a></li>
+		                                <li class="ssm3"><a href="#a" onclick="fnActionPage('7','2','0','');return false">시험응시절차</a></li>
+		                                <li class="ssm4"><a href="#a" onclick="fnActionPage('7','3','0','');return false">면허발급안내</a></li>
+		                      		</ul>
+	               				</li>
+	               				<li class="sm_08"><span class="depth_2">도선수습생 및 도선사</span>
+		               				<ul class="sub_list">
+		                      			<li class="ssm1"><a href="#a" onclick="fnActionPage('9','0','0','');return false">도선사란?</a></li>
+		                                <li class="ssm2"><a href="#a" onclick="fnActionPage('9','1','0','');return false">시험과목</a></li>
+		                                <li class="ssm3"><a href="#a" onclick="fnActionPage('9','2','0','');return false">시험응시절차</a></li>
+		                                <li class="ssm4"><a href="#a" onclick="fnActionPage('9','3','0','');return false">면허발급안내</a></li>
+		                      		</ul>
+	               			</li>
+                    			<li class="sm_07"><span class="depth_2">연간시험일정</span>
+                    				<ul class="sub_list">
+			                        	<li class="ssm1"><a href="#a" onclick="fnActionPage('0','1','0','')">연간시험일정표</a></li>
+			                        </ul>
+                    			</li>
+                    		</ul>
+                        </div>
+                        
+                        <div class="all_menu_wrap">
+                        	<div class="all_menu">찾으시는 메뉴가 없다면 전체메뉴 버튼을 클릭해보세요. <a href="#Allmenu" onclick="show_Allmenu()" class="btn_all_menu">전체메뉴</a></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="m02"><a href="#a">원서접수</a>
+                    <div  class="SubMN Sub02" id="sub02" style="display:none">
+						<div class="subnm_wrap">
+							<ul class="sub_list">
+						    	<li class="sm_01"><a href="#a" onclick="fnActionPage('5','1','0','');return false">원서접수 안내</a></li>
+								<li class="sm_02"><a href="#a" onclick="fnActionPage('Etc','1','0','');return false">원서접수 신청</a></li>
+								<li class="sm_03"><a href="#a" onclick="fnActionPage('3','0','0','');return false">원서접수 현황</a></li>
+								<li class="quick_mn">
+									<a href="#a" onclick="fnActionPage('Etc','0','2','');return false" class="btn_confirm">사용자인증</a><a href="#a" onclick="fnActionPage('Etc','0','3','');return false" class="btn_myinfo">나의 정보관리</a>
+								</li>
+							</ul>
+						</div>
+						
+						<div class="all_menu_wrap">
+                        	<div class="all_menu">찾으시는 메뉴가 없다면 전체메뉴 버튼을 클릭해보세요. <a href="#Allmenu" onclick="show_Allmenu()" class="btn_all_menu">전체메뉴</a></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="m03"><a href="#a">합격자발표</a>
+                    <div  class="SubMN Sub03" id="sub03" style="display:none">
+						<div class="subnm_wrap">
+							<ul class="sub_list">
+                            	<li class="sm_01"><a href="#a" onclick="fnActionPage('3','1','0','');return false">시험응시이력 및 결과</a></li>
+                            	<li class="sm_02"><a href="#a" onclick="fnActionPage('3','2','1','');return false">합격정보</a></li>
+                            	<li class="sm_03"><a href="#a" onclick="fnActionPage('3','3','0','');return false">합격증발급</a></li>
+                            	<li class="quick_mn">
+									<a href="#a" onclick="fnActionPage('Etc','0','2','');return false" class="btn_confirm">사용자인증</a><a href="#a" onclick="fnActionPage('Etc','0','3','');return false" class="btn_myinfo">나의 정보관리</a>
+								</li>
+                            </ul>
+                    	</div>
+                    	
+                    	<div class="all_menu_wrap">
+                        	<div class="all_menu">찾으시는 메뉴가 없다면 전체메뉴 버튼을 클릭해보세요. <a href="#Allmenu" onclick="show_Allmenu()" class="btn_all_menu">전체메뉴</a></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="m04"><a href="#a">문제 및 답안공개</a>
+                    <div  class="SubMN Sub04" id="sub04" style="display:none">
+                        <div class="subnm_wrap">
+                        	<ul class="sub_list">
+	                            <li class="sm_01"><a href="#a" onclick="fnActionPage('4','0','0','');return false">정기시험 (가)답안 공개</a></li>
+	                            <li class="sm_02"><a href="#a" onclick="fnActionPage('4','1','0','');return false">이의신청</a></li>
+	                            <li class="sm_03"><a href="#a" onclick="fnActionPage('4','2','0','');return false">정기시험 최종답안 공개</a></li>
+	                            <li class="sm_04"><a href="#a" onclick="fnActionPage('4','3','0','');return false">기출문제</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="all_menu_wrap">
+                        	<div class="all_menu">찾으시는 메뉴가 없다면 전체메뉴 버튼을 클릭해보세요. <a href="#Allmenu" onclick="show_Allmenu()" class="btn_all_menu">전체메뉴</a></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="m05"><a href="#a">고객마당</a>
+                    <div  class="SubMN Sub05" id="sub05" style="display:none">
+                        <div class="subnm_wrap">
+                        	<ul class="sub_list s06">
+	                            <li class="sm_01"><a href="#a" onclick="fnActionPage('5','0','0','');return false">공지사항</a></li>
+	                            <!-- <li class="sm_02"><a href="#a" onclick="fnActionPage('5','1','0','');return false">인터넷접수절차안내</a></li> -->
+	                            <li class="sm_03"><a href="#a" onclick="fnActionPage('5','2','0','');return false">시험장안내</a></li>
+	                            <li class="sm_04"><a href="#a" onclick="fnActionPage('5','3','0','');return false">자료실</a></li>
+	                            <li class="sm_05"><a href="#a" onclick="fnActionPage('5','5','0','');return false">자주묻는 질문</a></li>
+                        	</ul>
+                        </div>
+                        
+                        <div class="all_menu_wrap">
+                        	<div class="all_menu">찾으시는 메뉴가 없다면 전체메뉴 버튼을 클릭해보세요. <a href="#Allmenu" onclick="show_Allmenu()" class="btn_all_menu">전체메뉴</a></div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
+<form name="hiddenHeaderForm" method="post">
+    <input type="hidden" id="forcePc" name="forcePc" value="NO">
+</form>
+<input type="hidden" id="isLogin" name="isLogin" value="false">
+<input type="hidden" id="loginName" name="loginName" value="">
+
+
+
+		<div id="container">
+			<div class="container_wrap">
+				<div class="contwrap" id="contents">
+					<div class="inner_top">
+						<!-- 원서접수 -->
+						<div id="application">
+							<h2>원서접수</h2>
+							<ul class="menu_group">
+								<li class="m1"><a href="#a" onclick="fnActionPage('Etc','1','0','');return false">원서 접수</a></li>
+								<li class="m2"><a href="#a" onclick="fnActionPage('3','0','0','');return false">접수확인 및 취소</a></li>
+								<li class="m3"><a href="#a" onclick="fnActionPage('3','0','0','');return false">응시표 출력</a></li>
+							</ul>
+						</div>
+						
+						<!-- 결과확인 -->
+						<div id="result">
+							<h2>결과확인</h2>
+							<ul class="menu_group">
+								<li class="m1"><a href="#a" onclick="fnActionPage('4','2','0','');return false">최종답안공개</a></li>
+								<li class="m2"><a href="#a" onclick="fnActionPage('3','2','1','');return false">합격자발표</a></li>
+								<li class="m3"><a href="#a" onclick="fnActionPage('3','1','0','');return false">나의 합격조회</a></li>
+								<li class="m4"><a href="#a" onclick="fnActionPage('3','3','0','');return false">합격증 발급</a></li>
+							</ul>
+						</div>
+						
+						<!-- 우측메뉴영역 -->
+						<div id="menu_section">
+							<ul class="favorites">
+								
+								    
+								    	<li class="m1"><a onclick="fnActionPage('Etc','0','2','')">본인<br />인증</a></li>
+								    
+								    
+								
+								<li class="m2"><a href="#a" onclick="fnActionPage('Etc','0','3','');return false">나의<br />정보관리</a></li>
+								<li class="m3"><a href="#a" onclick="fnActionPage('5','1','0','');return false">접수<br />도우미</a></li>
+								<li class="m4"><a href="#a" onclick="fnActionPage('5','2','0','');return false">전국<br />시험장안내</a></li>
+							</ul>
+							
+							<div class="test_schedule">
+								<a href="#a" onclick="fnActionPage('0','1','0','');return false">
+									<span class="title">연간시험일정</span>
+									당년도 자격시험일정을 확인해보세요.
+								</a>
+							</div>
+							
+							<div class="career">
+								<h2>면허를 위한 승무경력</h2>
+								<ul class="menu_group">
+									<li class="m1"><a href="#a" onclick="fnCareerPage('3','3');return false"><span>항해사</span></a></li>
+									<li class="m2"><a href="#a" onclick="fnCareerPage('4','3');return false"><span>기관사</span></a></li>
+									<li class="m3"><a href="#a" onclick="fnCareerPage('5','2');return false"><span>통신사</span></a></li>
+									<li class="m4"><a href="#a" onclick="fnCareerPage('6','3');return false"><span>소형선박조종사</span></a></li>
+									<li class="m5"><a href="#a" onclick="fnCareerPage('8','3');return false"><span>운항사</span></a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="inner_bottom_1">
+					<div class="inner_bottom">
+						<!-- 알림판 -->			
+						<div class="banner_wrap">
+							<div class="clip"></div>
+							<div class="ctl">
+								<div class="ctl_list">
+				                    
+				                        
+				                            
+					                            
+						                            
+						                                
+						                            
+						                            
+					                            
+				                            <button type="button" class="on" onclick="fnBannerSelect('0')"><span>1, 2급 항해사 및 기관사 면접시험 기출문제 공개 안내</span></button>
+				                            
+					                            
+						                            
+						                            
+						                                
+						                            
+					                            
+				                            <button type="button" class="" onclick="fnBannerSelect('1')"><span>면허발급 절차안내</span></button>
+				                            
+				                        
+				                    
+								</div>
+								
+									<span class="ctl_play">
+										<button class="stop" style="display: inline;" type="button" onclick="fnBannerStop()">
+											<span>일시정지</span>
+										</button>
+										<button class="play" style="display: inline;" type="button" onclick="fnBannerPlay()">
+		                                    <span>재생</span>
+		                                </button>
+									</span>
+								
+							</div>
+							<div class="banner">
+							    
+							      
+							          
+							              
+							                  
+							                      <a href="https://lems.seaman.or.kr/CInformation/Archives/selectArchivesList.do" target="_blank" >
+							                      	<img class="banner_img" src="/koexam/cmm/file/fileDownload/FILE_NO0000000238069.do" alt="세계최고의해양수산전문인력양성기관한국해양수산연수원">
+							                      </a>
+							                  
+							                  
+							              
+							          
+							              
+							                  
+							                      <a href="http://lems.seaman.or.kr/CInformation/Notice/selectNoticeDetail.do?bbsSeq=BBS_SEQ0001&bbsSubSeq=BSUB_0000000733" target="_blank" style="display: none;">
+							                      	<img class="banner_img" src="/koexam/cmm/file/fileDownload/FILE_NO0000000211635.do" alt="세계최고의해양수산전문인력양성기관한국해양수산연수원">
+							                      </a>
+							                  
+							                  
+							              
+							          
+							      
+							      
+							    
+							   <!-- //알림판 -->
+							</div>
+							<!-- 선원 고용(채용)정보처 -->
+	 						<div class="center"></div>
+							<!-- 선원 고용(채용)정보처 -->
+						</div>
+						
+						
+						<!-- 접수일정알림 -->			
+						<div id="schedule_board">
+							<div class="sangsi_test">
+								<h2>필기시험 접수일정</h2>
+<!-- 								<div class="btn_group"><a href="#a" class="prev">이전</a><a href="#a" class="next on">다음</a></div> -->
+								<div class="test_date banner_sangsi">
+									<ul>
+										
+									</ul>
+								</div>
+							</div>
+							<div class="jungi_test">
+								<h2>정기시험 접수일정</h2>
+<!-- 								<div class="btn_group"><a href="#a" class="prev">이전</a><a href="#a" class="next on">다음</a></div> -->
+								<div class="test_date banner_jungi">
+									<ul>
+										
+									</ul>
+								</div>
+							</div>
+						</div>
+						<!-- //알림판 -->
+											
+						<!-- 공지사항 -->
+		                <div id="notice">
+		                	<h2>공지사항</h2>
+		                	<a href="#a" class="btn_more" onclick="fnActionPage('5','0','0','');return false">더보기</a>
+	                        <ul class="list">
+	                             
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002933');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">시행공고</span>2026년 임시 제31회~제32회 해기사시험 시행 변경 공고(강릉)</a></div>
+	                                         <div class="date">2026.12.02</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002929');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">일반</span>시험장 내 전자·통신기기 등 소지품 반입 불가 안내</a></div>
+	                                         <div class="date">2026.11.23</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002928');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">합격공고</span>2026년 제6회 선박조리사 자격시험 합격자 공고문</a></div>
+	                                         <div class="date">2026.11.19</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002916');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">수산질병관리사</span>2027년 제24회 수산질병관리사 국가시험 시행 공고</a></div>
+	                                         <div class="date">2026.10.28</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002913');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">합격공고</span>2026년도 임시 제1회 선박조리사 자격시험 합격자 공고</a></div>
+	                                         <div class="date">2026.10.22</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002911');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">합격공고</span>2026년도 도선수습생 전형시험(필기) 합격자 공고</a></div>
+	                                         <div class="date">2026.10.21</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002907');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">일반</span>2026년도 도선수습생 필기 전형시험 시험실 및 응시자 유의사항 안내</a></div>
+	                                         <div class="date">2026.10.12</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002904');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">시행공고</span>2026년 임시 제1회 선박조리사 자격시험 시행 공고(안)</a></div>
+	                                         <div class="date">2026.10.10</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002897');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">시행공고</span>2026년 상시면접 제4회 해기사시험 시행 공고</a></div>
+	                                         <div class="date">2026.09.18</div>
+	                                     </li>  
+	                                 
+	                                     <li>
+	                                         <div class="title"><a href="#a" onclick="fnNoticeDetail('BSUB_0000002373');return false">
+	                                         	<!-- <span class="sihang">시</span><span class="sujil">수</span>--><span class="uiryo">해기사</span>★상시필기 접수 매뉴얼(모바일버전/PC버전)★</a></div>
+	                                         <div class="date">2022.04.21</div>
+	                                     </li>  
+	                                 
+	                             
+	                        </ul>
+		                </div>
+		                <!-- //공지사항 --> 
+		                          
+					</div></div><!-- end : inner_bottom -->
+										
+				</div><!-- end : contwrap -->
+			</div><!-- end : container_wrap -->
+		</div><!-- end : container -->
+		
+	<table width="" border="0" cellpadding="0" cellspacing="0" id="system_pop" style="position: absolute; top: 100px; left: 100px; display: none; z-index: 999;">
+		<tbody>
+			<tr>
+				<td><img src="/popup/system.png" width="100%" height="100%" border="0"/></td>
+			</tr>
+			<tr>
+				<td height="30" align="right" bgcolor="#000000">
+					<table border="0" cellpadding="0" cellspacing="2">
+						<form name="frm" method="post" actin="">
+							<tbody>
+								<tr>
+									<td><input class="PopupCheck" type="checkbox" name="pop" onclick="javascript:closePop();"></td>
+									<td style="font-size: 11px;color: #FFFFFF;">1일동안 이 창을 열지 않음</td>
+								</tr>
+							</tbody>
+						</form>
+					</table>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+		
+		
+		
+<footer id="footer">
+    <div class="site_info">
+    	<ul class="cs_center">
+    		<li class="m1">교육 및 시험문의<span class="strong">콜센터 <span class="color_org">1899-3600</span></span></li>
+    		<li class="m2">해외에서 거실 때<span class="strong"><span class="color_blue">+82-51-624-4521</span></span></li>
+    		<li class="m3">상담가능시간<span class="strong">평일 오전 9시~오후6시</span></li>
+    	</ul>
+    	<ul class="cs_menu">
+    		<li class="m1"><a href="#a" onclick="fnActionPage('5','3','0','');return false">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;자료실</a></li>
+    		<li class="m2"><a href="#a" onclick="fnActionPage('5','5','0','');return false">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FAQ</a></li>
+    	</ul>
+    </div>
+    <div class="copyright_wrap">
+<!-- 	    <div class="copyright" onclick="location.href='http://www.seaman.or.kr'" style="cursor: pointer;"> -->
+	    <div class="copyright" style="cursor: pointer;">
+	    	<ul class="bottom_menu">
+	    		<li class="m0" onclick="location.href='http://www.seaman.or.kr'" style="cursor: pointer;"></li>
+	    		<li>
+			    	<ul class="bottom_menu">
+			    		<li class="m1"><a style="font-size:15px;color:blue;font-weight:bold" href="https://www.seaman.or.kr/portal/contents.do?mId=0701000000" target="_blank" title="새창">개인정보 처리방침</a></li>
+			    		<li class="m1"><a href="http://www.seaman.or.kr/portal/contents.do?mId=0703000000" target="_blank">&nbsp;&nbsp;이용약관</a></li>
+			    		<li class="m2"><a href="http://get.adobe.com/kr/reader/" target="_blank">뷰어다운로드</a></li>
+			    	</ul>
+			    	<p class="address">(49111) 부산광역시 영도구 해양로 367(동삼동)   Copyrights(c) SEAMAN, All Rights Reserved.</p>
+	    		</li>
+	    	</ul>
+	    </div>
+	</div>
+</footer>
+
+	</div>
+</body>
+</html>

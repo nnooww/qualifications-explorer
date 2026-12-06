@@ -1,0 +1,1422 @@
+
+		        <meta http-equiv='Content-Type' content='text/html; charset=euc-kr'>
+       <STYLE TYPE='text/css'>
+            body,td,input,div,form,select,textarea,pre{/*font-size:9pt; font-family:굴림,Tahoma; word-break:break-all;*/}
+            form{margin:0; padding:0;}
+            a,label{cursor:pointer;}
+            A:link{text-decoration:none; color:#0077ff;}
+            A:visited{text-decoration:none; color:#0077ff;}
+            A:hover{text-decoration:none; color:#FF5005;}
+        </STYLE>
+				<script type="text/javascript"> 
+		// 컬러색상표 열기
+		function TnTEditDivOpen(divid,scltop,sclleft,returnvol){
+		 TnTcol_Mode = returnvol;
+		 var DIV_ID = eval(divid);
+		 if(DIV_ID.opened){
+		  DIV_ID.opened = false;
+		  DIV_ID.style.visibility = 'hidden';
+		 }
+		 else{
+		  DIV_ID.opened = true;
+		  it_evt_x=(this_browser=='n')? mouseDN_X :  event.clientX;
+		  it_evt_y=(this_browser=='n')? mouseDN_Y :  event.clientY;
+		  DIV_ID.style.left = it_evt_x + document.body.scrollLeft + parseInt(sclleft)
+		  DIV_ID.style.top = it_evt_y + document.body.scrollTop - parseInt(scltop)
+		  DIV_ID.style.visibility = 'visible';
+		 }
+		}
+		</script>
+        <!-- ■ 자바스크립트 삽입됨 -->
+        
+	<script language='javascript'>
+		this_url		="board.php?board=notice";
+		this_skin	="./skin_board/a_standard";
+		is_Admin	="";
+		is_Member="";
+		is_Category="";
+		TnTimgurl="./img";
+		shop_this_skin="./skin_shop/standard";
+		shop_url="/php/board.php?board=notice&command=shop";
+		TnTpopupeffect="";
+	</script>
+
+
+			<script type='text/javascript' src='./skin_board/a_standard/b_script/main_script.js'></script>
+			<script type='text/javascript' src='./skin_board/a_standard/iwindow/create_iwindow.js'></script>
+		<script type='text/javascript' src='./skin_shop/standard/css_javascript/shop_default.js'></script>
+<script type='text/javascript' src='./skin_shop/standard/css_javascript/shop_public.js'></script>
+<link  href='./skin_shop/standard/css_javascript/shop_public.css' rel='stylesheet' type='text/css'>
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta name="description" content="한국관광음식문화협회" />
+		<meta name="keywords" content="한국관광음식문화협회"  />
+		<meta name="classification" content="한국관광음식문화협회">
+		<link rel="canonical" href="http://kofa.co.kr">
+
+		<meta property="og:type" content="website">
+		<meta property="og:title" content="한국관광음식문화협회">
+		<meta property="og:description" content="한국관광음식문화협회">
+		<meta property="og:image" content="http://www.kofa.co.kr/php/logo.png"/>
+		<meta property="og:url" content="http://www.kofa.co.kr"/>
+
+		<meta http-equiv="Cache-Control" content="No-Cache">
+		<meta http-equiv="Pragma" content="No-Cache">
+		<meta http-equiv="content-type" content="text/html; charset=euc-kr">
+		<meta http-equiv="imagetoolbar" content="no">
+		<meta name="viewport" content="width=1200" />
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+
+		<title>한국관광음식문화협회</title>
+
+		<style type="text/css"><!--@import url("./skin/script/link.css");--></style>
+		<script language="javascript" src="./skin/script/all.js"></script>
+		<script language="javascript" src="./skin/script/flash.js"></script>
+
+		<script language="javascript" src="./skin/script/autoframe.js"></script>
+		<script language="javascript" src="./skin/script/png.js"></script>
+		<script src="./skin/script/Popup.js"></script>
+		<script src="./skin/script/bookmark.js"></script>
+		<script src="./skin/script/roolover.js"></script>
+		<script src="./skin/script/zoom.js"></script>
+		<script language="javascript" src="./skin/script/scroll.js"></script>
+		<script src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
+		<script src="./skin/animate/js/jquery.anchor.js" type="text/javascript"></script>
+		<link rel="StyleSheet" href="./skin/script/layer.css" type="text/css"  media="screen">
+		<style>@import url(http://fonts.googleapis.com/earlyaccess/nanumbrushscript.css);</style>
+		<style>@import url(http://fonts.googleapis.com/earlyaccess/nanummyeongjo.css);</style>
+		<style>@import url(http://fonts.googleapis.com/earlyaccess/nanumgothic.css);</style>
+		<style>@import url(http://fonts.googleapis.com/earlyaccess/nanumgothiccoding.css);</style>
+		<style>@import url(http://fonts.googleapis.com/earlyaccess/nanumpenscript.css);</style>
+
+		
+		<script language=JavaScript>
+			function s_menu1on() {submenu01.style.display = "block"; navi01.style.color = "#e20000";} function s_menu1off() {submenu01.style.display = "none"; navi01.style.color = "";}
+			function s_menu2on() {submenu02.style.display = "block"; navi02.style.color = "#e20000";} function s_menu2off() {submenu02.style.display = "none"; navi02.style.color = "";}
+			function s_menu3on() {submenu03.style.display = "block"; navi03.style.color = "#e20000";} function s_menu3off() {submenu03.style.display = "none"; navi03.style.color = "";}
+			function s_menu4on() {submenu04.style.display = "block"; navi04.style.color = "#e20000";} function s_menu4off() {submenu04.style.display = "none"; navi04.style.color = "";}
+			function s_menu5on() {submenu05.style.display = "block"; navi05.style.color = "#e20000";} function s_menu5off() {submenu05.style.display = "none"; navi05.style.color = "";}
+		</script>
+	</head>
+
+<body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0">
+
+<div class="wrap" id="top">
+
+	<div class="top_contents">
+		<div class="topbtn">
+			<div class="centerdiv relative">
+				<div class="selectbtn">
+					<ul>
+						<li><img src="skin/images/topbtn_aon.jpg" border="0"></li>
+						<li><a href="./app_main.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746"><img src="skin/images/topbtn_b.jpg" border="0"></a></li>
+					</ul>
+				</div>
+				<div class="customer">031.753.0138</div>
+			</div>
+		</div>
+		<div class="centerdiv relative">
+			<div class="logo">
+				<a href="./main.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746"><img src="skin/images/logo.jpg" border="0"></a>
+			</div>
+			<div class="navi">
+				<ul>
+					<li class="on relative">
+						<div class="submenu" id="submenu03" onMouseover="s_menu3on();" onMouseout="s_menu3off();">
+														<ul>
+								<li class="on"><a href="./board.php?board=notice&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">공지사항</a></li>
+								<li class=""><a href="./board.php?board=photo&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">포토갤러리</a></li>
+								<li class=""><a href="./board.php?board=board&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">게시판</a></li>
+							</ul>						</div>
+						<a id="navi03" onMouseover="s_menu3on();" onMouseout="s_menu3off();" href="./board.php?board=notice&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">커뮤니티</a>
+					</li>
+					<li class=" relative">
+						<div class="submenu" id="submenu02" onMouseover="s_menu2on();" onMouseout="s_menu2off();">
+														<ul>
+								<li class="on"><a href="./sub0201.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">자격검정사업</a></li>
+								<li class=""><a href="./sub0202.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">학술연구사업</a></li>
+								<li class=""><a href="./sub0203.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">주요행사</a></li>
+							</ul>						</div>
+						<a id="navi02" onMouseover="s_menu2on();" onMouseout="s_menu2off();" href="./sub0201.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">주요사업</a>
+					</li>
+					<li class=" relative">
+						<div class="submenu" id="submenu01" onMouseover="s_menu1on();" onMouseout="s_menu1off();">
+														<ul>
+								<li class="on"><a href="./sub0101.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">인사말</a></li>
+								<li class=""><a href="./sub0102.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">소개</a></li>
+								<li class=""><a href="./sub0103.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">목적</a></li>
+								<li class=""><a href="./sub0104.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">연혁</a></li>
+								<li class=""><a href="./sub0105.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">조직도</a></li>
+								<li class=""><a href="./sub0106.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">오시는길</a></li>
+							</ul>						</div>
+						<a id="navi01" onMouseover="s_menu1on();" onMouseout="s_menu1off();" href="./sub0101.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">협회소개</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="subimages subimg03">
+		<div class="centerdiv relative">
+			<div class="title_k">커뮤니티</div>
+			<div class="title_e">Community</div>
+		</div>
+	</div>
+
+	<div class="subcontents subbg0301">
+		<div class="submenugroup">
+			<div class="centerdiv relative">
+			<div class="shadowimg">&nbsp;</div>
+				<div class="submenu">
+												<ul>
+								<li class="on"><a href="./board.php?board=notice&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">공지사항</a></li>
+								<li class=""><a href="./board.php?board=photo&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">포토갤러리</a></li>
+								<li class=""><a href="./board.php?board=board&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">게시판</a></li>
+							</ul>				</div>
+								<div class="subnav">
+					<ul>
+						<li class="firstli"><img src="skin/images/homeimg.png" border="0"></li>
+						<li>Home</li>
+						<li>Community</li>
+						<li class="lastli">공지사항</li>
+					</ul>
+				</div>			</div>
+		</div>
+		<div class="subbody">
+			<div class="centerdiv relative">
+				<div class="text">
+					<div class="text_table">
+         <!-- ■ 보드 - 본문글 삽입됨 -->
+         
+         <!-- ■ 보드 - 글목록 삽입됨 -->
+         
+
+
+
+<!-- ★ 글목록 테이블 CSS -->
+<style type='text/css'>
+
+	A.subjectColor:link		{font-size:13px; text-decoration:none; color:#000000;} /*글제목: 읽지 않은 글 */
+	A.subjectColor:visited	{font-size:13px; text-decoration:none; color:#000000;} /*글제목: 읽은 글 */
+	A.subjectColor:hover	{font-size:13px; text-decoration:none; color:#bb0000;} /*글제목: 마우스OVER */
+
+	#mainIndexTable td{} /*글목록 전체 <td>*/
+	.head_td			{height:30px; /*color:#888888; font:normal 11px 돋움;*/ color:#555555; font-size:13px; font-family:"나눔고딕"; font-weight:600; border-width:0; background-image:url(./skin_board/a_standard/b_img/attrib/th_bg3.gif);}
+	.head_td img	{border-width:0;}	.head_td a:link,a:visited{color:#333333;}
+	.list_default		{padding-left:2px;}
+	.list_check		{text-align:center; width:20px;}
+	.list_no				{text-align:center; font-family:'Nanum Gothic','나눔고딕'; font-size:13px; padding:10px 0;}
+	.list_subject		{width:; word-break:break-all; padding-left:2px;font-family:'Nanum Gothic','나눔고딕'; font-size:13px; padding:10px 0;}
+	.font_repcnt		{color:#278BE9; font-size:7pt; font-family:Tahoma,돋움;}
+	.list_name			{text-align:center; font-family:'Nanum Gothic','나눔고딕'; font-size:13px; padding:10px 0;}
+	.list_date			{text-align:center;font-family:'Nanum Gothic','나눔고딕'; font-size:13px; padding:10px 0;; width:80px;}
+	.list_hit				{text-align:center; font-size:11px; font-family:Tahoma,돋움; color:#555555; width:30;}
+	.list_category	{text-align:center; letter-spacing:-1; padding:0 2 0 1;}
+	.list_other		{text-align:center;}
+	.list_wr_add		{text-align:center;font-family:'Nanum Gothic','나눔고딕'; font-size:13px; padding:10px 0;} /*입력란 추가 생성한 <td>*/
+	.list_hr_tr			{display:;}
+	.list_hr_line		{height:1; background-color:#F4f3f1; padding:0; }
+	.list_photo		{background-color:#ffffff; border:0px solid #f0f0f0; cursor:pointer; width:80px;;}
+	.list_thumbnail	{background-color:#ffffff; border:0px solid #f0f0f0; cursor:pointer; width:80px;;}
+	.font8pt			{font-size:11px; font-family:돋움; color:#666666;}
+	.page_number	{color:#444444; font-size:11px; font-family:Tahoma,돋움; border:1px solid #dddddd; background-color:#ffffff; padding:0 2 0 3; margin:0 2 0 2;} /*글목록 페이지 번호*/
+	#opennumber{border-bottom:2px solid #F0C2A4;} /*본문출력 상태인 글제목엔 밑줄찍~*/
+	#mainbutton_td img{margin-left:0px;} /* 하단 메인버튼*/
+</style>
+
+
+	<!--- ★ 보드설정→[2-30] "전체 상단에 내용 삽입" --->
+	 
+
+	<!--- ★ [보드설정]→[4-30] "글목록 상단에 내용 삽입" --->
+	
+
+<div id='mainIndexDiv' style="width:100%; padding:0;">
+
+		<!-- ★ 좌.상단 TOOL BAR(도구모음) & 버튼(각 버튼별 출력 여부는 보드설정-[4-20]에서 설정함) -->
+		<table border=0 cellpadding=0 cellspacing=0 width='100%'>
+			<tr>
+				<td valign=bottom style='padding:0 0 1 15;'>
+			</td>
+				<td align=right>
+									</td>
+			</tr>
+		</table>
+
+
+		<!-- ★ 글목록 Main -->
+		<table id='mainIndexTable' cellpadding=0  cellspacing=0 width='100%' border=0>
+			<tbody style='background-color:#ffffff;'>
+			<tr align=center style='color:#555555;'>
+<td class=head_td width='3px' style='border-left:1px solid #CFCFCF;'><span style='font-size:1px;'>&nbsp;</span></td>
+<td class=head_td><nobr><span class=list_no>No.</span></nobr></td>
+<td class=head_td align=center><nobr>제목</nobr></td>
+<td class=head_td>작성일</td>
+<td class=head_td width='3px' style='border-right:1px solid #CFCFCF;'><span style='font-size:1px;'>&nbsp;</span></td>
+</tr>
+
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		256	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=299&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber299> 제 26-CBS-63 커피바리스타2급 실기 시험 안내(2026.12.4)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-12-02</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		255	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=298&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber298> 제 26-CBS-57 커피바리스타2급 실기 시험 안내(2026.11.10</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-11-06</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		254	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=297&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber297> 제 26-CBAS-04 커피바리스타1급 실기 시험 안내2026.10.24</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-10-21</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		253	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=296&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber296> 제 26-CBAS-03 커피바리스타1급 실기 시험 안내(2026.10.8</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-10-06</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		252	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=295&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber295> 제 26-CBS-54 커피바리스타2급 실기 시험 안내(2026.9.29)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-09-28</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		251	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=294&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber294> 제 26-CBAS-02 커피바리스타1급 실기 시험 안내(2026.9.23</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-09-21</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		250	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=293&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber293> 제 26-CBS-52 커피바리스타2급 실기 시험 안내(2026.9.11)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-09-09</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		249	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=292&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber292> 제 26-CBS-51 커피바리스타2급 실기 시험 안내(2026.9.5)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-09-02</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		248	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=291&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber291> 제 26-CBS-43 커피바리스타2급 실기 시험 안내(2026.8.14)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-08-11</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		247	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=290&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber290> 제 26-CBS-32 커피바리스타2급 실기 시험 안내(2026.7.9)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-07-06</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		246	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=289&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber289> 제 26-CBS-33 커피바리스타2급 실기 시험 안내(2026.7.4)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-07-01</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		245	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=288&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber288> 제 26-CBS-31 커피바리스타2급 실기 시험 안내(2026.6.30)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-06-29</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		244	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=287&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber287> 제 26-CBS-29 커피바리스타2급 실기 시험 안내(2026.6.20)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-06-16</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		243	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=286&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber286> 제 26-CBAS-01 커피바리스타1급 실기 시험 안내(2026.6.8)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-06-05</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		242	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=285&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber285> 제 26-CBS-27 커피바리스타2급 실기 시험 안내(2026.6.2)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-29</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		241	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=284&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber284> 제 26-CBS-24 커피바리스타2급 실기 시험 안내(2026.5.30)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-28</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		240	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=283&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber283> 제 26-CBS-23 커피바리스타2급 실기 시험 안내(2026.5.21)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-18</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		239	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=282&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber282> 제 26-CBS-20 커피바리스타2급 실기 시험 안내(2026.5.13)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-12</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		238	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=281&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber281> 제 26-CBS-18 커피바리스타2급 실기 시험 안내(2026.5.14)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-11</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		237	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=280&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber280> 제 26-CBS-17 커피바리스타2급 실기 시험 안내(2026.5.13)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-05-11</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		236	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=279&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber279> 제 26-CBS-13 커피바리스타2급 실기 시험 안내(2026.4.20)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-04-16</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		235	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=278&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber278> 제 26-CBS-12 커피바리스타2급 실기 시험 안내(2026.4.14)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-04-13</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		234	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=277&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber277> 제 26-CBS-09 커피바리스타2급 실기 시험 안내(2026.3.17)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-03-16</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		233	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=276&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber276> 제 767회 커피바리스타2급 실기 시험 안내(2026.1.22)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2026-01-21</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		232	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=275&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber275> 제 764회 커피바리스타2급 실기 시험 안내(2025.12.24)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-12-22</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		231	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=274&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber274> 제 760회 커피바리스타2급 실기 시험 안내(2025.12.19)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-12-16</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		230	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=273&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber273> 제 759회 커피바리스타2급 실기 시험 안내(2025.12.13)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-12-12</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		229	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=272&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber272> 제 51회 커피바리스타1급 실기 시험 안내(2025.12.3)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-12-01</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		228	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=271&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber271> 제 756회 커피바리스타2급 실기 시험 안내(2025.12.3)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-12-01</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+
+	<tr onMouseOver=this.style.backgroundColor='#f9f9f9' onMouseOut=this.style.backgroundColor='' height='30' >
+
+
+	<td width="1px">
+
+	</td>
+
+
+	<td class=list_no><nobr>
+		227	</td>
+
+
+<td class=list_subject>
+
+	<a href='board.php?board=notice&command=body&no=270&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=subjectColor><span id=opennumber270> 제 75회 핸드드립마스터 실기 시험 안내(2025.11.20)</a>
+</td>
+
+
+
+	<td class=list_date>
+		<nobr>2025-11-19</nobr>
+	</td>
+
+
+	<td width="1px">
+
+	</td>
+
+</tr>
+
+
+	<tr class=list_hr_tr>
+		<td colspan="5" class=list_hr_line></td>
+	</tr>
+
+		</table>
+
+
+		<!-- ★ 글목록 하단-->
+		<table border=0 cellspacing=0 cellpadding=5 width='100%' style='margin-top:10px;'>
+			<tr>
+				<td id='mainbutton_td'>
+
+					
+				</td>
+				<td align=right valign=top>
+									</td>
+			</tr>
+			<tr>
+				<td colspan=2 align=center>
+						<a href='board.php?board=notice&no=&command=list&page=1&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#ff5500>1</font></a><a href='board.php?board=notice&no=&command=list&page=2&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>2</font></a><a href='board.php?board=notice&no=&command=list&page=3&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>3</font></a><a href='board.php?board=notice&no=&command=list&page=4&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>4</font></a><a href='board.php?board=notice&no=&command=list&page=5&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>5</font></a><a href='board.php?board=notice&no=&command=list&page=6&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>6</font></a><a href='board.php?board=notice&no=&command=list&page=7&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>7</font></a><a href='board.php?board=notice&no=&command=list&page=8&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>8</font></a><a href='board.php?board=notice&no=&command=list&page=9&PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746' class=page_number><font color=#555555>9</font></a> <!-- 페이지 번호 ..[1][2][3] -->
+				</td>
+			</tr>
+		</table>
+
+				<!--★ 로그인 상태 표시 아이콘-->
+				
+</div>
+
+
+
+	<!--- ★ [보드설정]→[4-31] "글목록 하단에 내용 삽입" --->
+	
+	<!--- ★ 보드설정→"[2-31] 전체 하단에 내용 삽입 " --->
+	 
+
+<!------------------------------  글목록 전체구성 끝 --------------------------------------------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+
+<span id='TnTindexListMany' style='display:none'>30</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+		<div class="bottom relative">
+		<div class="footerbtn">
+			<div class="centerdiv relative">
+				<div class="btngroup btn_l">
+					<ul>
+						<li><a href="./sub0101.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">협회소개</a></li>
+						<li><a href="./sub0106.htm?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746">찾아오시는길</a></li>
+					</ul>
+				</div>
+				<div class="btngroup btn_r">
+					<ul>
+						<li><a href="#top" class="anchorLink">Top ▲</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<div class="centerdiv relative">
+			<div class="logo"><img src="./skin/images/footer_logo.jpg" border="0"></div>
+			<div class="copyright">
+				<p>사업자등록번호 : 144-82-00271&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;경기도 성남시 중원구 갈마치로 302 우림 라이온스밸리 5차 412호(우편물 발송주소 : 경기도 성남시 분당구 성남대로 926번길 12 금탑프라자 202호)<br>대표문의전화 : 031.753.0138&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;팩스 : 031.629.5959&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;이메일 : kofaa@naver.com<br>
+				입금계좌안내 : 기업은행 341-070626-01-011(한국관광음식문화협회)<br>
+				Copyrightⓒ <a href="./admin.php?PHPSESSID=fa5b089e09ec5ea1e857343fbe2d8746" target="_blank">KOFA.</a> all rights Reserved.</p>
+			</div>
+		</div>
+	</div>
+</div>
+
+</body>
+
+</html>

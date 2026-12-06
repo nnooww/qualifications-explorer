@@ -1,0 +1,258 @@
+{
+  "checked_at_kst": "2026-12-06T17:21:57+09:00",
+  "scope": "Ten distinct high-annual issuer-registered private credentials with no saved future exam",
+  "checked_count": 10,
+  "new_importable_exam_events": 0,
+  "shared_db_modified": false,
+  "threshold_limit": "PQI 2025 grade acquisitions prioritize review but do not replace an official cumulative acquirer count.",
+  "issuer_index_source": {
+    "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+    "raw_path": "raw/nile_next_ten_20261206_private_next_batch/issuer_index.html",
+    "sha256": "348a553c33e86b3c3b9ebd417b24cf1a5a3821b438203a97267143c8146615a8",
+    "bytes": 1003791,
+    "http_status": 200
+  },
+  "issuer_notices_source": {
+    "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+    "raw_path": "raw/nile_next_ten_20261206_private_next_batch/issuer_notices.html",
+    "sha256": "83f375b0b2c868f9037fb0608220ef13f9660fbe78aa4a56c852b8ded8b3d2c5",
+    "bytes": 53299,
+    "http_status": 200
+  },
+  "prior_same_day_linked_category_count": 23,
+  "prior_same_day_category_audit": "audit_private_top15_no_future_20261206_private_high_agent.json",
+  "qualification_findings": [
+    {
+      "qualification_id": "P:2019-002049",
+      "registration_number": "2019-002049",
+      "name": "인지행동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 6587,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=62126",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2019_002049.html",
+        "sha256": "d8a5bb374e04301b5b81b26308547049bd06aaf677ce3d1c601023328b82adfc",
+        "bytes": 55726,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 1,
+      "current_exact_course_source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=612",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/course_2019_002049.html",
+        "sha256": "c97b5724ed8a9ea445708a09709b7815c7deb54920556fcbbd15d08d691b200e",
+        "bytes": 96965,
+        "http_status": 200
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The issuer currently lists this exact registration and offers a candidate-paced online exam, without a shared future exam day."
+    },
+    {
+      "qualification_id": "P:2016-003209",
+      "registration_number": "2016-003209",
+      "name": "미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 5771,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35887",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003209.html",
+        "sha256": "9debc74b7d1df3b972382faa3f9ef4c8e382eb73acefc4c305f6e64db499a9de",
+        "bytes": 64461,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003206",
+      "registration_number": "2016-003206",
+      "name": "아동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 5698,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35898",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003206.html",
+        "sha256": "e95c51506174e416b1546c2a57a34796ca360122bbbaa76f6a9fe86ecc25b82d",
+        "bytes": 64466,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003204",
+      "registration_number": "2016-003204",
+      "name": "아동청소년심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 5369,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35914",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003204.html",
+        "sha256": "5bdc28138ac2ea30f393046fd494148d4d00140b1dcbef4aba12ea3a5c2141a6",
+        "bytes": 63665,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 1,
+      "current_exact_course_source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=670",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/course_2016_003204.html",
+        "sha256": "ec9b19bc00b2d529900b4b7054cc460430e55cf6bbc675733fe2a91ec62e9f74",
+        "bytes": 97246,
+        "http_status": 200
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The issuer currently lists this exact registration and offers a candidate-paced online exam, without a shared future exam day."
+    },
+    {
+      "qualification_id": "P:2016-003234",
+      "registration_number": "2016-003234",
+      "name": "병원진료접수매니저",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 5363,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35924",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003234.html",
+        "sha256": "9ed7f401472fe3d305a6b7999dca470815ab462da609ba288068387b51301aea",
+        "bytes": 57398,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003207",
+      "registration_number": "2016-003207",
+      "name": "아동미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 5298,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35897",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003207.html",
+        "sha256": "06fd37a1728d30aae79f41bbe37fea0e3f4844faf4be3f1587654f1104335c92",
+        "bytes": 64406,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003208",
+      "registration_number": "2016-003208",
+      "name": "노인심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 5239,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35890",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003208.html",
+        "sha256": "dfea104f00409fa46d686aade37fd9aabcfca63559ab9b4d1bf61359c39e73da",
+        "bytes": 64457,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003237",
+      "registration_number": "2016-003237",
+      "name": "병원코디네이터",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 4321,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35883",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003237.html",
+        "sha256": "249d017f1967406e5eb47362d3d6f0241a73627caece4b93bc34968c784e5db7",
+        "bytes": 57379,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-003210",
+      "registration_number": "2016-003210",
+      "name": "심리분석사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 4230,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35879",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_003210.html",
+        "sha256": "b224f1621c335e6dfb1dbb90e18325cae762c508989363944bea179a1128fb22",
+        "bytes": 63309,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    },
+    {
+      "qualification_id": "P:2016-002635",
+      "registration_number": "2016-002635",
+      "name": "아동요리지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_largest_single_grade_acquisitions": 3698,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35899",
+        "raw_path": "raw/nile_next_ten_20261206_private_next_batch/pqi_2016_002635.html",
+        "sha256": "cb417bf983a1103ccfb26a6a15cb1eab8b2422999786ec4304b76ad02830c3ef",
+        "bytes": 63745,
+        "http_status": 200
+      },
+      "pqi_exam_schedule_field": "",
+      "exact_registration_in_issuer_course_index": false,
+      "linked_category_matches": 0,
+      "current_exact_course_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "PQI verifies the current registration, but neither the checked issuer course index nor its 23 linked category pages lists this exact registration. No date or exam mode can be assigned."
+    }
+  ]
+}

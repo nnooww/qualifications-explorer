@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />  
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" /> 
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />  
+  <script type="text/javascript">
+        /* 화면 디스플레이 설정 코드 전역변수 선언
+        * - 브라우저 JS는 서버 세션을 직접 읽을 수 없으므로 JSP에서 세션값을 렌더링해서 winodw 전역변수로 내려준다.
+        * - 이 코드는 common.js 보다 먼저 선언되어야 한다.
+        * */
+        window.APP_THEME_INFO = {
+            // 로그인 여부
+            isLogin : false,
+            // 사용자 화면 디스플레이 설정 코드 (300001:라이트모드, 300002:다크모드, 300003:시스템모드)
+            scrnStngCd : ''
+        };
+        var kakaoKey = '7d9effab87b9126df39695ca304bba41';
+    </script>        
+  <script type="text/javascript" src="/LSW/assets/js/jquery-3.7.1.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-ui.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/swiper.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common.js?Time=1796545694412"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/CookieUtil.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/jquery-custom.js?Time=1796545694412"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery-ui_2017.js"></script>  
+  <script type="text/javascript">
+    //링크 체크
+    var webRoot = '/LSW';
+    var isAsGubun = "IS";
+    var layerDiv = ".layerPop > .inner .cont .bodySideContent";
+
+    function isOutUrl(url){
+        if(!url) return false;
+        url = url.trim();
+        if(url.indexOf('/LSW') === 0) return false;
+        if(url.indexOf('blob')>-1) return false;
+        if(url.charAt(0) === '/') return false;
+        if(/^https?:\/\//i.test(url)) return false;
+        if(url.indexOf('www.') === 0) return false;
+        if(/^(javascript|#)/i.test(url)) return false;
+        return true;
+    }
+
+    function resolveUrl(url){
+        return isOutUrl(url) ? webRoot + '/' + url : url;
+    }
+
+    function checkP(url){
+        if(!url) return false;
+        return /Info|Proc/i.test(url);
+    }
+    
+    (function (){
+        let originalOpen = window.open;
+
+        //window.open
+        window.open = function(url,name,specs){
+            let resolved = resolveUrl(url);
+
+            if(checkP(resolved) && !specs){
+                specs ='width=1000px,height=800px';
+            }else if(checkP(resolved)){
+            }
+            if(url.includes('listShowYn=Y')){
+                resolved = resolved.replace('listShowYn=Y','listShowYn=N')
+            }
+            return originalOpen.call(window,resolved , name, specs);
+        };
+
+        let originalSubmit = HTMLFormElement.prototype.submit;
+
+        HTMLFormElement.prototype.submit = function(){
+
+            let action = this.getAttribute('action');
+            if(action && isOutUrl(action)){
+                this.setAttribute('action',resolveUrl(action))
+            }
+            return originalSubmit.call(this);
+        }
+
+        let originalXhrOpen = XMLHttpRequest.prototype.open;
+        XMLHttpRequest.prototype.open = function(method,url){
+            arguments[1] = resolveUrl(url);
+            return originalXhrOpen.apply(this,arguments);
+        }
+
+    })();
+
+    //ajax
+    $.ajaxPrefilter(function (options){
+        options.url = resolveUrl(options.url);
+    });
+
+    //a태그 herf
+    $(document).on('click','a[href]',function(e){
+        let href = $(this).attr('href');
+
+/*
+        //view가 infoP호출이면 가로챔
+        if(checkP(href)){
+            e.preventDefault();
+            window.open(setListShowYn(resolveUrl(href)),'_blank','width=1000px,height=800px');
+        }
+*/
+
+        if(isOutUrl(href)){
+            e.preventDefault();
+            let newHref = resolveUrl(href);
+            let target = $(this).attr('target');
+
+            if(target === '_blank'){
+                window.open(newHref,'_blank','width=1000px,height=800px');
+            }else{
+                window.location.href = newHref;
+            }
+        }
+    })
+
+    $(document).on('submit','form',function(e){
+       let $form = $(this);
+       let action  = $form.attr('action');
+
+       if(checkP(action) && $form.attr('target') ==='_blank'){
+           e.preventDefault();
+           let popupName = 'popup_'+Date.now();
+           window.open('',popupName,'width=1000px,height=800px');
+           $form.attr('action',resolveUrl(action));
+           $form.attr('target',popupName);
+
+           let $listShowYn = $('<input>', {type : 'hidden', name:'listShowYn',value:'N'});
+           $form.append($listShowYn);
+           $form[0].submit();
+           $listShowYn.remove();
+           return;
+       }
+
+       if(isOutUrl(action)){
+           $form.attr('action',resolveUrl(action));
+       }
+    })
+
+</script>
+  <link rel="shortcut icon" type="text/css" href="/LSW/assets/images/ico_favorites.ico" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/common.css?Time=1796545694412" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/swiper.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery-ui.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/jquery.mCustomScrollbar.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/layout.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/contents.css?Time=1796545694412" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/dark.css" />
+  <link rel="stylesheet" type="text/css" href="/LSW/assets/css/style.css" />
+  <style type="text/css">
+        form { display:contents }
+    </style>
+  <title>국가법령정보센터 | 조문정보</title>
+ </head>  
+ <body id="bodyId"> 
+  <!-- loading --> 
+  <div class="loading" role="status" aria-label="로딩 중" style="display:none;"> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+   <span aria-hidden="true"></span> 
+  </div> 
+  <!-- // loading --> 
+  <!-- 2026-09-23 --> 
+  <!-- skipNav --> 
+  <dl id="skipNav"> 
+   <dt>
+    바로가기 메뉴
+   </dt> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewCont()">본문 바로가기</a>
+   </dd> 
+   <dd>
+    <a href="javascript:void(0)" onclick="fn_skipToViewAside()">목록 바로가기</a>
+   </dd> 
+  </dl> 
+  <!-- //skipNav -->     
+  <style>
+		@media screen and (max-width: 768px){
+			.bodySideContent .sideArea{
+				display: none;
+			}
+		}
+	</style> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-3.7.1.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery-ui.min.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/swiper.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/jquery-custom.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/common-ex.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/common/xmlHttpUtil.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/ls.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/lsLink.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/lsJo.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/lsPopLayer.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/lsOutPutJoNew.js?Time=1796545694413"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/jquery/jquery.print.js"></script> 
+  <script type="text/javascript" src="/LSW/assets/js/ls/lumLsLinkPop.js"></script>   
+  <script>
+	var webRoot = "/LSW";
+</script>  
+  <!-- viewer --> 
+  <div class="bodySideContent" style="display: block;" data-brl-use="PH"> 
+   <!-- viewerHeader --> 
+   <div class="viewerHeader"> 
+    <h2>조문정보</h2> 
+   </div> 
+   <!--// viewerHeader --> 
+   <!-- viewerCont --> 
+   <div class="viewerCont sideType case off"> 
+    <!-- sideArea --> 
+    <div class="sideArea"> 
+     <!-- sideBot --> 
+     <div class="sideBot"> 
+      <!-- searchResult --> 
+      <div class="searchResult"> 
+       <!-- listBox --> 
+       <div class="listBox caseSel"> 
+        <a href="javascript:void(0);" onclick="$('#linkedJoContent').scrollTop(0);"> <p style="color: #1E2124;font-weight: 700; font-size: 17px;" class="deactive sideTitle" id="ls001783" title="약사법"> 약사법<br /> <span class="subtit1_1" style="color: #175CD3; font-size: 13px;"> [시행 2026. 11. 27.] [법률 제21692호, 2026. 5. 26., 일부개정] </span> </p> </a> 
+        <ul class="sub-menu"> 
+         <li class="rlatJoLi"> <a href="javascript:;" id="jo98079861:0045:00" onclick="f_autoScroll(this);" title="제45조 의약품 판매업의 허가"><strong>제45조 의약품 판매업의 허가</strong></a> </li> 
+        </ul> 
+       </div> 
+       <!--/ listBox --> 
+      </div> 
+      <!--/ searchResult --> 
+     </div> 
+     <!-- // sideBot --> 
+    </div> 
+    <!-- // sideArea --> 
+    <button type="button" class="btnTogSide">사이드 영역 닫기</button> 
+    <div class="contArea"> 
+     <!-- betweenTop --> 
+     <div class="betweenTop"> 
+      <!-- searchArea --> 
+      <div class="searchArea"> 
+       <input type="text" id="bdySearch" title="법령내 검색어" maxlength="10" onkeydown="onKeyDown();" value="" placeholder="법령내 검색어를 입력하세요." /> 
+       <button type="button" id="keywordSch" onclick="joBdySearch()" class="btn btnSm">검색</button> 
+      </div> 
+      <!-- // searchArea --> 
+      <!-- viewerTopBtn --> 
+      <div class="btnArea viewerTopBtn"> 
+       <button type="button" class="btnBotPop" data-id="viewPopBtn6">선택</button> 
+       <!-- mPop --> 
+       <div class="mPop" pop-title="선택하세요" data-id="viewPopBtn6"> 
+        <!-- inner --> 
+        <div class="inner"> 
+         <!-- btnArea --> 
+         <div class="btnArea"> 
+          <button type="button" id="bdySaveBtn" data-save-type="infoSaveLayer" onclick="fn_layer('infoSaveLayer', this, '200');" class="btn btnSm btnWhite"><img alt="" src="/LSW/assets/images/viewer/ico0104.svg" />저장</button> 
+          <button type="button" id="bdyPrintBtn" title="인쇄" onclick="lsLinkCommonPrint('');" class="btn btnSm btnWhite"><img alt="" src="/LSW/assets/images/viewer/ico0105.svg" />프린트</button> 
+         </div> 
+         <!--/ btnArea --> 
+        </div> 
+        <!--/ inner --> 
+       </div> 
+       <!-- // mPop --> 
+      </div> 
+      <!-- // viewerTopBtn --> 
+     </div> 
+     <!-- // betweenTop --> 
+     <div class="viewwrap rvsViewwrap" id="linkedJoContent" style="overflow: hidden; height: 562px;"> 
+      <!-- 법령명 --> 
+      <div id="conTop" class="cont_top"> 
+       <a id="top"></a> 
+       <h2 id="001783"> 약사법 </h2> 
+       <div class="ct_sub"> 
+        <span>[시행 2026. 11. 27.] [법률 제21692호, 2026. 5. 26., 일부개정]</span> 
+        <img src="/LSW/assets/images/viewer/btn_allArticle.svg" alt="전체조문보기" onclick="window.open('/LSW/lsInfoP.do?lsiSeq=286219')" /> 
+       </div> 
+      </div> 
+      <!-- 조문정보 --> 
+      <a name="J45:0" id="J45:0"></a> 
+      <div class="pgroup"> 
+       <ul class="lawico01"> 
+       </ul> 
+       <div class="lawcon"> 
+        <p class="pty1_p4"> <span class="bl"> <label for="Y004500" id="J98079861:0045:00"> 제45조(의약품 판매업의 허가) </label> </span> ①<a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035648683','JO','');" href="javascript:;">제44조</a> 제2항 제2호에 따른 한약업사 및 의약품도매상이 되려는 자는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116507');" href="javascript:;">보건복지부령</a>이 정하는 바에 따라 시장ㆍ군수ㆍ구청장의 허가를 받아야 한다. 허가 받은 사항을 변경할 경우에도 또한 같다. <span class="sfon">&lt;개정 2008. 2. 29., 2010. 1. 18., 2011. 6. 7.&gt;</span> </p>
+        <p class="pty1_de2_1">② 제1항에 따라 허가를 받으려는 한약업사 또는 의약품 도매상은 다음 각 호의 구분과 같이 시설을 갖추어야 한다. <span class="sfon">&lt;개정 2011. 3. 30., 2014. 3. 18., 2015. 1. 28.&gt;</span> </p> 
+        <p class="pty1_de2h">1. 한약업사는 영업소와 그 밖에 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116510');" href="javascript:;">대통령령</a>으로 정하는 기준에 맞는 시설 </p> 
+        <p class="pty1_de2h">2. 의약품 도매상은 영업소와 창고 및 그 밖에 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116511');" href="javascript:;">대통령령</a>으로 정하는 기준에 맞는 시설. 이 경우 창고의 면적은 165제곱미터 이상이어야 한다. 다만, 수입의약품ㆍ시약ㆍ원료의약품만을 취급하는 경우에는 창고의 면적이 66제곱미터 이상이어야 하고, 동물용의약품만을 취급하는 경우에는 창고의 면적이 33제곱미터 이상이어야 하며, 한약ㆍ의료용고압가스 및 방사성의약품만을 취급하는 경우에는 창고의 면적기준을 적용하지 아니한다. </p> 
+        <p class="pty1_de2_1">③제1항에 따른 한약업사는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116512');" href="javascript:;">보건복지부령</a>이 정하는 지역에 한정하여 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116513');" href="javascript:;">대통령령</a>으로 정하는 한약업사시험에 합격한 자에게 허가한다. <span class="sfon">&lt;개정 2008. 2. 29., 2010. 1. 18.&gt;</span> </p> 
+        <p class="pty1_de2_1">④제1항에 따라 허가를 받은 한약업사는 환자가 요구하면 기존 한약서에 실린 처방 또는 한의사의 처방전에 따라 한약을 혼합 판매할 수 있다. </p> 
+        <p class="pty1_de2_1">⑤제1항에 따라 허가를 받은 의약품 도매상은 약사를 두고 업무를 관리하게 하여야 하며, 한약 도매상은 다음 각 호의 어느 하나에 해당하는 자를 두고 업무를 관리하게 하여야 한다. 다만, 의약품 도매상 자신이 약사로서 업무를 직접 관리하거나, 한약 도매상이 다음 각 호의 어느 하나에 해당한 자로서 업무를 직접 관리하는 경우에는 그러하지 아니하다. <span class="sfon">&lt;개정 2008. 2. 29., 2010. 1. 18.&gt;</span> </p> 
+        <p class="pty1_de2h">1. 약사 </p> 
+        <p class="pty1_de2h">2. 한약사 </p> 
+        <p class="pty1_de2h">3. 한약업사 </p> 
+        <p class="pty1_de2h">4. <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('286219','0045','00','010102','DEG','보건복지부장관이 인정하는','4796');">보건복지부장관이 인정하는</a> 대학의 한약 관련 학과를 졸업한 자 </p> 
+        <p class="pty1_de2_1">⑥ 의약품 도매상 및 한약 도매상은 제5항에 따라 업무를 관리하는 자를 두려는 경우에는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116514');" href="javascript:;">보건복지부령</a>으로 정하는 바에 따라 시장ㆍ군수ㆍ구청장에게 신고하여야 한다. 이 경우 시장ㆍ군수ㆍ구청장은 그 내용을 검토하여 이 법에 적합하면 신고를 수리하여야 한다. <span class="sfon">&lt;신설 2011. 6. 7., 2019. 1. 15.&gt;</span> </p> 
+        <p class="pty1_de2_1">⑦제1항에 따른 허가의 기준, 조건 및 관리에 필요한 사항은 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('116515');" href="javascript:;">보건복지부령</a>으로 정한다. <span class="sfon">&lt;개정 2008. 2. 29., 2010. 1. 18., 2011. 6. 7.&gt;</span> </p> 
+        <p class="pty1_de2_1">⑧ 제5항에도 불구하고 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('141206');" href="javascript:;">보건복지부령</a>으로 정하는 요건을 갖춘 다른 의약품 도매상에 의약품의 보관ㆍ배송 등 유통관리 업무를 위탁하는 경우에는 제5항에 따른 업무관리자를 두지 아니할 수 있다. 다만, 이 경우 해당 유통관리 업무를 위탁받는 자는 <a title="팝업으로 이동" class="link" onclick="javascript:fncLsPttnLinkPop('141205');" href="javascript:;">보건복지부령</a>으로 정하는 바에 따라 제5항에 따른 업무관리자를 두어야 한다. <span class="sfon">&lt;신설 2015. 12. 29.&gt;</span> </p> 
+        <p></p> 
+       </div> 
+      </div> 
+      <!-- 조문정보 --> 
+     </div> 
+    </div> 
+   </div> 
+   <!--// viewerCont --> 
+  </div> 
+  <div class="layerType layerPop" id="infoSaveLayer"> 
+   <div class="inner"> 
+    <!-- cont --> 
+    <div class="cont"> 
+     <form id="infoSaveForm" name="infoSaveForm" target="_self" action=""> 
+      <fieldset> 
+       <legend>파일형식 선택</legend> 
+       <input type="hidden" name="saveExt" value="" /> 
+       <input type="hidden" name="lsJoLnkSeq" value="1032072495" /> 
+       <!-- checkboxWrap --> 
+       <div class="checkboxWrap caseCol"> 
+        <div class="checkbox"> 
+         <input type="radio" class="radio" name="fileType" id="FileSaveHwp" checked="checked" value="hwp" style="margin-left:50px" /> 
+         <label for="FileSaveHwp">HWP</label> 
+        </div> 
+        <div class="checkbox"> 
+         <input type="radio" class="radio" name="fileType" id="FileSavePdf" value="pdf" /> 
+         <label for="FileSavePdf">PDF</label> 
+        </div> 
+       </div> 
+       <!-- // checkboxWrap --> 
+      </fieldset> 
+     </form> 
+    </div> 
+    <!-- // cont --> 
+    <div class="btnBottom right"> 
+     <button class="btn btnWhite btnSm" type="button" onclick="fn_layer_close(this)">취소</button> 
+     <button id="lsSaveBtn" class="btn btnInBlue btnSm" type="button" onclick="saveContent();">저장</button> 
+    </div> 
+   </div> 
+  </div> 
+  <!--/ viewer --> 
+  <script type="text/javascript" src="/LSW/assets/js/common/hrefRemove.js"></script>  
+  <script type="text/javascript">
+//<![CDATA[
+	 /* jstl 변수를 스크립트에서 사용하기위해 html태그 뒤에 스크립트를 선언 */	 
+	var lsSearchObj = new LsSearchObj();
+
+	if ((typeof Range !=="undefined") && !Range.prototype.createContextualFragment){
+		Range.prototype.createContextualFragment = function(html){
+			var frag = document.createDocumentFragment(),
+			div = document.createElement("div");
+			frag.appendChild(div);
+			div.outerHTML = html;
+			return frag;
+		};
+	}
+	
+	function onKeyDown(){
+		if(event.keyCode == 13){
+			joBdySearch();
+		}
+	}
+
+	function joBdySearch() {
+		var schKey = el("bdySearch");
+		var chkMode = "down";
+
+		if (schKey == null || schKey.value == "") {
+			alert("검색키워드를 입력하세요");
+			el("bdySearch").focus();
+
+		} else {
+			bodyInfoRSearch('linkedJoContent');
+		}
+	}
+	//]]>
+</script>  
+  <script type="text/javascript" src="/LSW/assets/js/common/hrefRemove.js"></script>  
+ </body>
+</html>

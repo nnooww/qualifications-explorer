@@ -1,0 +1,304 @@
+{
+  "checked_at_kst": "2026-12-06T17:33:02+09:00",
+  "scope": "Ten distinct private qualifications with 2025 high-grade counts and no saved future exam",
+  "checked_count": 10,
+  "new_importable_exam_events": 0,
+  "shared_db_modified": false,
+  "threshold_limit": "PQI 2025 annual grade acquisitions prioritize inspection but are not an official cumulative acquirer count; no annual substitute was used.",
+  "nile_index_source": {
+    "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+    "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/nile_index.html",
+    "sha256": "348a553c33e86b3c3b9ebd417b24cf1a5a3821b438203a97267143c8146615a8",
+    "http_status": 200,
+    "bytes": 1003791
+  },
+  "nile_notice_source": {
+    "url": "https://nile-edu.net/home/customer/notice_list.php?board_key=0",
+    "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/nile_notices.html",
+    "sha256": "feb5e13d52dc5036c16d26f948d720e9cd1471eda9a8a2003c4182b307926b34",
+    "http_status": 200,
+    "bytes": 53200
+  },
+  "prior_same_day_nile_category_count": 23,
+  "prior_same_day_nile_category_audit": "audit_private_top15_no_future_20261206_private_high_agent.json",
+  "qualification_findings": [
+    {
+      "qualification_id": "P:2022-005386",
+      "registration_number": "2022-005386",
+      "name": "병원동행매니저",
+      "issuer": "주식회사 미래사회교육재단",
+      "registered_grades": "단일등급",
+      "pqi_2025_largest_single_grade_acquisitions": 12024,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=99129",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2022_005386.html",
+        "sha256": "41754edb7abddf43d92dd7a5a187015d6470c617038dd55034ecfa9d17ec7d77",
+        "http_status": 200,
+        "bytes": 53231
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "issuer",
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2022_005386.html",
+        "sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+        "http_status": 200,
+        "bytes": 58081
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the PQI registration and issuer and describes an online exam, but no shared future exam date."
+    },
+    {
+      "qualification_id": "P:2024-005509",
+      "registration_number": "2024-005509",
+      "name": "통합생활지도사",
+      "issuer": "주식회사 미래사회교육재단",
+      "registered_grades": "단일등급",
+      "pqi_2025_largest_single_grade_acquisitions": 12000,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=119811",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2024_005509.html",
+        "sha256": "6af65652631d7e169e4b5d9b185e47915c9ed856704165bbd5aa8a83c46c39dd",
+        "http_status": 200,
+        "bytes": 52919
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "issuer",
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2024_005509.html",
+        "sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+        "http_status": 200,
+        "bytes": 59287
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the PQI registration and issuer and describes an online exam, but no shared future exam date."
+    },
+    {
+      "qualification_id": "P:2018-000166",
+      "registration_number": "2018-000166",
+      "name": "요양병원관리사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 8524,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=51196",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2018_000166.html",
+        "sha256": "6d1450596ef6533744a91191eb8b4fc356b0c40929f1bb6788f6a4bf39615c9a",
+        "http_status": 200,
+        "bytes": 55788
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "training_operator",
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2018_000166.html",
+        "sha256": "1070d35e9abfb405051f9fce6d405509f6976882c6f2e731039e71852eae65f4",
+        "http_status": 200,
+        "bytes": 140634,
+        "registration_number_as_printed": "2018 - 000166",
+        "registration_match": "whitespace-normalized from course qualification detail",
+        "issuer_named_on_page": "한국병원코디네이터협회"
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the qualification, grade and registration with spaces around the hyphen; after whitespace normalization it matches PQI. It names the issuer and describes an online exam, but no shared future exam date. The training operator is not treated as the issuer."
+    },
+    {
+      "qualification_id": "P:2019-002047",
+      "registration_number": "2019-002047",
+      "name": "독서심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 7691,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=62135",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2019_002047.html",
+        "sha256": "51fbf0d158a48fd3bae095fc2b5c954ee9888d090fec309878a6b9544c0d1fdd",
+        "http_status": 200,
+        "bytes": 54927
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "issuer",
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=611",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2019_002047.html",
+        "sha256": "095a2a59b8674e8022bd1c7192dda6a6a430c53e64df97b2e54d9a483b0ba5a6",
+        "http_status": 200,
+        "bytes": 97057,
+        "registration_number_as_printed": "2019 - 002047",
+        "registration_match": "whitespace-normalized from course qualification detail",
+        "issuer_named_on_page": "한국자격검정진흥원"
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the qualification, grade and registration with spaces around the hyphen; after whitespace normalization it matches PQI. It names the issuer and describes an online exam, but no shared future exam date. The training operator is not treated as the issuer."
+    },
+    {
+      "qualification_id": "P:2017-001044",
+      "registration_number": "2017-001044",
+      "name": "병원행정관리사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 7524,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42031",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2017_001044.html",
+        "sha256": "38a6042198e1de12b454c0b3a740b90a758826fae29e25e7d746b11a303b6e80",
+        "http_status": 200,
+        "bytes": 56331
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "training_operator",
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2017_001044.html",
+        "sha256": "142bc7a091546a443d34000679f191c5e3dc32bfbfd772785a213f672b502ab9",
+        "http_status": 200,
+        "bytes": 139450,
+        "registration_number_as_printed": "2017 - 001044",
+        "registration_match": "whitespace-normalized from course qualification detail",
+        "issuer_named_on_page": "한국병원코디네이터협회"
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the qualification, grade and registration with spaces around the hyphen; after whitespace normalization it matches PQI. It names the issuer and describes an online exam, but no shared future exam date. The training operator is not treated as the issuer."
+    },
+    {
+      "qualification_id": "P:2017-001042",
+      "registration_number": "2017-001042",
+      "name": "병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 4823,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42034",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2017_001042.html",
+        "sha256": "12116ddb7a268ef08b6aa292b962c673c6ac1bf24cb3a686b5210c27ffa90a62",
+        "http_status": 200,
+        "bytes": 55989
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "training_operator",
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=393",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2017_001042.html",
+        "sha256": "bb43e1a362efd6db9b96b3403cb08f1d3112e8916ae53458bf8355a4eb979546",
+        "http_status": 200,
+        "bytes": 140618,
+        "registration_number_as_printed": "2017 - 001042",
+        "registration_match": "whitespace-normalized from course qualification detail",
+        "issuer_named_on_page": "한국병원코디네이터협회"
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the qualification, grade and registration with spaces around the hyphen; after whitespace normalization it matches PQI. It names the issuer and describes an online exam, but no shared future exam date. The training operator is not treated as the issuer."
+    },
+    {
+      "qualification_id": "P:2017-001041",
+      "registration_number": "2017-001041",
+      "name": "병원원무행정사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 4236,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=42081",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2017_001041.html",
+        "sha256": "c01e15c5e2a115c9364778fd7c2bcc3e3c2c275f3c76d602c1d0f8fb5a1bd6c5",
+        "http_status": 200,
+        "bytes": 55641
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "training_operator",
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=602",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2017_001041.html",
+        "sha256": "03d017186175c7cfa9809d1b0eb31de8ddc9886d325d4e85d434f7609b620bc6",
+        "http_status": 200,
+        "bytes": 141321,
+        "registration_number_as_printed": "2017 - 001041",
+        "registration_match": "whitespace-normalized from course qualification detail",
+        "issuer_named_on_page": "한국병원코디네이터협회"
+      },
+      "recommended_display_state": "과정별 온라인 시험",
+      "future_importable_exam_events": 0,
+      "finding": "The course page names the qualification, grade and registration with spaces around the hyphen; after whitespace normalization it matches PQI. It names the issuer and describes an online exam, but no shared future exam date. The training operator is not treated as the issuer."
+    },
+    {
+      "qualification_id": "P:2016-003236",
+      "registration_number": "2016-003236",
+      "name": "병원서비스매니저",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_largest_single_grade_acquisitions": 2698,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=35884",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2016_003236.html",
+        "sha256": "9c9e10766e81e3020ea7d4a1dcc315790a3d8077758224b8c5027d12b33ca9c0",
+        "http_status": 200,
+        "bytes": 57417
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": null,
+      "recommended_display_state": "아직 확인 못함",
+      "future_importable_exam_events": 0,
+      "finding": "The issuer's current index and 23 linked categories omit this exact registration; the generic FAQ cannot establish its current exam mode or date."
+    },
+    {
+      "qualification_id": "P:2018-005392",
+      "registration_number": "2018-005392",
+      "name": "홈카페마스터",
+      "issuer": "사단법인한국커피협회",
+      "registered_grades": "단일등급",
+      "pqi_2025_largest_single_grade_acquisitions": 1580,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=59074",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2018_005392.html",
+        "sha256": "141690a19a7266e4b703cb36508495dbe7de29f7a236dcf3b8b11a324f28421f",
+        "http_status": 200,
+        "bytes": 56536
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "issuer_scheme",
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?CONTENTS_NO=1&MENU_ID=2060",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2018_005392.html",
+        "sha256": "77d1849ecc189610203ab4ead9cfae95163a0157c73c002090cde1ef557c2f73",
+        "http_status": 200,
+        "bytes": 104308
+      },
+      "recommended_display_state": "교육기관별 평가",
+      "future_importable_exam_events": 0,
+      "finding": "The issuer describes an accredited-education assessment pathway, not a shared future exam round. Class days and separate barista exam calendars are excluded."
+    },
+    {
+      "qualification_id": "P:2014-6226",
+      "registration_number": "2014-6226",
+      "name": "커피지도사",
+      "issuer": "사단법인한국커피협회",
+      "registered_grades": "2급",
+      "pqi_2025_largest_single_grade_acquisitions": 1219,
+      "pqi_source": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=21630",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/pqi_2014_6226.html",
+        "sha256": "8c3b01ba9c9fae1e7159ffbb8822deefc2b709d7bbc1aec706af737afba43797",
+        "http_status": 200,
+        "bytes": 58455
+      },
+      "pqi_exam_schedule_field": "",
+      "course_or_scheme_source": {
+        "role": "issuer_scheme",
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?CONTENTS_NO=1&MENU_ID=660",
+        "raw_path": "raw/private_remaining_ten_20261206_private_next_batch/course_2014_6226.html",
+        "sha256": "38dfb2b8a760e633cd4dbe9c47e5e25fc97169f39a3b1cc7a0313fd0b7ceb86a",
+        "http_status": 200,
+        "bytes": 127635
+      },
+      "recommended_display_state": "교육기관별 평가",
+      "future_importable_exam_events": 0,
+      "finding": "The issuer describes an accredited-education assessment pathway, not a shared future exam round. Class days and separate barista exam calendars are excluded."
+    }
+  ]
+}

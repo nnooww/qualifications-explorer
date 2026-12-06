@@ -1,0 +1,4167 @@
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<meta name="viewport" content="width=device-width, user-scalable=yes">
+<meta name="robots" content="all">
+<meta name="keywords" content="기상청-주요업무, 정보공개, 국민참여, 디지털간행물, 기상청뉴스, 기관소개 안내">
+<meta name="description" content="기상청-주요업무, 정보공개, 국민참여, 디지털간행물, 기상청뉴스, 기관소개 안내">
+<meta name="author" content="기상청">
+<meta name="classification" content="기상청">
+
+
+
+<title>기상예보사 및 기상감정사 면허제도 &gt; 기상산업진흥 &gt; 주요업무 &gt; 기상청</title>
+
+<link rel="apple-touch-icon-precomposed" href="/kma/resources/images/common/favicon.ico">
+<link rel="shortcut icon" href="/kma/resources/images/common/favicon.ico">
+
+<link rel="stylesheet" type="text/css" href="/kma/resources/css/jquery-ui.css">
+<link rel="stylesheet" type="text/css" href="/kma/resources/css/common.css">
+<link rel="stylesheet" type="text/css" href="/kma/resources/css/media.css">
+<link rel="stylesheet" type="text/css" href="/kma/resources/css/captcha.css">
+
+<!-- 디지털 정부 ui/ux 가이드라인 적용  -->
+<link rel="stylesheet" type="text/css" href="/kma/resources/css/krds.css" /> 
+<script src="/kma/resources/js/krds.min.js"></script>
+
+<script src="/kma/resources/js/jquery-1.11.3.min.js"></script>
+<script src="/kma/resources/js/jquery-ui.js"></script>
+<script src="/kma/resources/js/common.js"></script>
+<script src="/kma/resources/js/clipboard.min.js"></script>
+<script src="https://developers.kakao.com/sdk/js/kakao.min.js"></script>
+
+<script>
+
+/* 개발서버 KaKao init 중지 */
+if(window.Kakao && !Kakao.isInitialized()) Kakao.init('2e1186b8d91f899fa948ec951d8642ed');
+function kakaoSendLink(title, url) {
+	Kakao.Link.sendDefault({
+		objectType: 'feed',
+		content: {
+			title: title,
+			description: '기상청',
+			imageUrl: 'https://www.kma.go.kr/iphone-shortcut.png',
+			imageWidth:1200,
+			imageHeight:675,
+			link: {
+				mobileWebUrl: url,
+				webUrl: url
+			}
+		},
+		buttons: [
+		{
+			title: '자세히 보기',
+			link: {
+			mobileWebUrl: url,
+			webUrl: url
+			}
+		}
+		]
+	});
+}
+
+function shareTo(type) {
+	var title = document.title;
+	var url = window.location.href;
+	if(type == "facebook") {
+		window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURI(url));	
+	} else if(type == "X") {
+		window.open('https://x.com/intent/tweet?text=' + title + '&url=' + encodeURI(url));	
+	} else if(type == "kakao") {
+		kakaoSendLink(title, url);
+	}
+}
+
+$(function(){
+	// 기존 탭 영역 설정
+	$("#container").ready(function(){
+		var tabIndex = $('#container .tab_wrap .tab a').length;
+		if(tabIndex > 5) {
+			var potion = 100 / tabIndex;
+			$('#container .tab_wrap .tab a').css({'min-width' : '0', 'width' : potion + '%'});
+		}
+	});
+
+	$('.loc_box .share_box > .inbox > a[data-to]').on('click', function(e) {
+		e.preventDefault();
+		shareTo($(this).attr('data-to'));
+	});
+	
+	// 클립보드 기능 공통 설정
+	if(typeof ClipboardJS !== 'undefined') {
+		$('.tt.clipboard').attr('data-clipboard-text', window.location.href);
+		var clipboard = new ClipboardJS('.tt.clipboard');
+		
+		clipboard.on('success', function(e) { 
+			alert('주소가 복사되었습니다.');
+			e.clearSelection(); 
+		});
+		clipboard.on('error', function(e) {
+			alert('복사에 실패했습니다.');
+		});
+	}
+}); 
+</script>
+
+	
+	
+	<meta name="decorator" content="kma-sub-nonav" />
+	
+
+</head>
+<body>
+	<div id="body_wrap">
+			
+	<div id="krds-masthead">
+		<div class="eg-nuri-top">
+			<span>이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+		</div>
+	</div>
+	
+	<div class="skip_nav">
+		<a href="#gnavi">메인메뉴 바로가기</a>
+		<a href="#container">본문 바로가기</a>
+	</div>
+	<header id="krds-header">
+	<!-- 헤더 컨텐츠 영역  -->
+	<div class="header-in">
+		<!-- 헤더 상단 기타메뉴 -->
+		<div class="header-container">
+			<div class="inner">
+				<div class="header-utility">
+					<div class="eg-area main">
+						<span>"하늘을 친구처럼, 국민을 하늘처럼"</span>
+					</div>
+					<div class="wrap_slogan">
+		   	         	<a class="none" href="https://www.korea.kr/govVision/" target="_blank" title="이재명 정부 123 국정과제 새창 열림">
+			           		<img src="/kma/resources/images/common/go_slogan.png" alt="국민이 주인인 나라, 함께 행복한 대한민국">
+		                 </a> 
+			        </div>
+					<ul class="utility-list">
+						<li>	
+							<a class="krds-btn small text allMenuToggle" href="javascript:void(0);" >사이트맵</a>
+							<!-- 사아트맵 -->
+							<div class="allMenu">
+								<div class="allMenuCont">
+									<ul class="allMenuList">
+										
+										
+										<li>
+											<div class="site_d1">
+												<h2>정보공개</h2>
+											</div>
+											<div class="con">
+												
+												
+												<div class="lh">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">행정정보공개</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/public/adm/system_01.jsp" class="aml_d3">정보공개제도</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/adm/system_01.jsp">- 제도안내</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/system_02.jsp">- 처리절차</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/system_03.jsp">- 이의신청</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/system_04.jsp">- 담당자</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/system_05.jsp">- 수수료</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/system_06.jsp">- 비공개정보기준</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/rnd.jsp" class="aml_d3">연구·용역정보</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/adm/rnd.jsp">- 연구·용역정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/policy_research.jsp">- 정책연구</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/budget_02.jsp" class="aml_d3">예산·재정정보</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/adm/budget_01.jsp">- 예산개요</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/budget_02.jsp">- 예산·결산 정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/budget_03.jsp">- 월별 수입징수현황</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/budget_04.jsp">- 월별 지출집행현황</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/info_list.jsp" class="aml_d3">공문서 정보</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/assembly.jsp" class="aml_d3">국회 관련 정보</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/data.jsp" class="aml_d3">공공데이터 개방</a>
+															
+														
+														
+														
+														
+														
+															<a href="https://www.open.go.kr/com/main/mainView.do" class="aml_d3">행정정보공개청구</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/regulation.jsp" class="aml_d3">규제 개혁</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/activeadm_01.jsp" class="aml_d3">적극 행정</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">사전정보공개</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/public/adm/open01_00.jsp" class="aml_d3">사전공개</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_01.jsp">- 기상정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_02.jsp">- 기후 통계정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_03.jsp">- 태풍 황사정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_04.jsp">- 지진 화산정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_05.jsp">- 기상관측정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_06.jsp">- 재정계약정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_07.jsp">- 행정감시정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/adm/open01_08.jsp">- 공공사무정보</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/adm/open02.jsp" class="aml_d3">사전정보공표목록</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">청렴정보공개</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/public/integrity_01.jsp" class="aml_d3">청렴자료공개</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/integrity_01.jsp">- 반부패·청렴현황</a></li>
+																
+																
+																
+																<li><a href="/kma/public/integrity_02.jsp">- 감사정보</a></li>
+																
+																
+																
+																<li><a href="/kma/public/integrity_03.jsp">- 입찰·계약 현황</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/clean_policy_01.jsp" class="aml_d3">정책실명제</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/clean_policy_01.jsp">- 실명제 대상 목록</a></li>
+																
+																
+																
+																<li><a href="/kma/public/clean_policy_02.jsp">- 국민신청 실명제</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/public/integrity_04.jsp" class="aml_d3">업무추진비</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/public/integrity_04.jsp">- 청장</a></li>
+																
+																
+																
+																<li><a href="/kma/public/integrity_04_02.jsp">- 차장</a></li>
+																
+																
+																
+																<li><a href="/kma/public/integrity_04_03.jsp">- 국실</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+											</div>
+										</li>
+										
+										
+										
+										<li>
+											<div class="site_d1">
+												<h2>참여·소통</h2>
+											</div>
+											<div class="con">
+												
+												
+												<div class="lh">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">참여</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/exp/guide.jsp" class="aml_d3">체험학습</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/exp/guide.jsp">- 체험학습 안내</a></li>
+																
+																
+																
+																<li><a href="/kma/exp/programs.jsp">- 체험학습 신청</a></li>
+																
+																
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/citizen/preview.jsp" class="aml_d3">기상청 견학</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/citizen/museum.jsp" class="aml_d3">박물관·과학관</a>
+															
+														
+														
+														
+														
+														
+															<a href="https://www.kma.go.kr/kids/index.jsp" class="aml_d3">어린이 기상교실</a>
+															
+														
+														
+														
+														
+														
+															<a href="https://www.kma.go.kr/eqk_pub" class="aml_d3">지진과학관</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">소통</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/citizen/minwon_01.jsp" class="aml_d3">민원·상담</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/citizen/minwon_01.jsp">- 민원(국민신문고)</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/minwon_02.jsp">- 110채팅상담(권익위)</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/minwon_03.jsp">- 131기상콜센터(날씨상담)</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/citizen/minwon_04.jsp" class="aml_d3">기상민원</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/citizen/rop_ombudsman.jsp" class="aml_d3">제안·신고</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/citizen/rop_ombudsman.jsp">- 청렴옴부즈만</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/rop_proposal.jsp">- 국민제안</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/rop_ebudget.jsp">- 부패신고센터</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/award.jsp">- 특별성과 추천 제보</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/citizen/hearing.jsp" class="aml_d3">토론</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/citizen/hearing.jsp">- 정책토론</a></li>
+																
+																
+																
+																<li><a href="/kma/citizen/discuss.jsp">- 자유토론</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+											</div>
+										</li>
+										
+										
+										
+										<li>
+											<div class="site_d1">
+												<h2>알림·자료</h2>
+											</div>
+											<div class="con">
+												
+												
+												<div class="lh">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">알림</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/news/notice.jsp" class="aml_d3">공지사항</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/photo.jsp" class="aml_d3">포토뉴스</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/press_01.jsp" class="aml_d3">보도자료</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/news/press_01.jsp">- 본청</a></li>
+																
+																
+																
+																<li><a href="/kma/news/press_02.jsp">- 소속기관(각 지방청)</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/news/press_response.jsp" class="aml_d3">보도설명</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/hr.jsp" class="aml_d3">인사소식</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/innovation.jsp" class="aml_d3">혁신사례</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/majorAchievement.jsp" class="aml_d3">국정성과</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">채용</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/news/recruit.jsp" class="aml_d3">채용정보</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/recruitSystem.jsp" class="aml_d3">기상청 채용시스템</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">자료</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/news/law_01.jsp" class="aml_d3">법령정보</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/news/law_01.jsp">- 소관법령</a></li>
+																
+																
+																
+																<li><a href="/kma/news/law_02.jsp">- 훈령 예규</a></li>
+																
+																
+																
+																<li><a href="/kma/news/law_03.jsp">- 고시</a></li>
+																
+																
+																
+																<li><a href="/kma/news/law_04.jsp">- 입법예고</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/news/pub.jsp" class="aml_d3">기상간행물</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/photoExhibition.jsp" class="aml_d3">기상기후 사진전</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/news/disasterpreventionvideo.jsp" class="aml_d3">재해예방 영상</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+											</div>
+										</li>
+										
+										
+										
+										<li>
+											<div class="site_d1">
+												<h2>기관소개</h2>
+											</div>
+											<div class="con">
+												
+												
+												<div class="lh">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">기상청 소개</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/org/intro_vision.jsp" class="aml_d3">기상청 안내</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/org/intro_vision.jsp">- 임무·이상</a></li>
+																
+																
+																
+																<li><a href="/kma/org/intro_history.jsp">- 연혁</a></li>
+																
+																
+																
+																<li><a href="/kma/org/intro.jsp">- 기상청 홍보</a></li>
+																
+																
+																
+																<li><a href="/kma/org/intro_mi.jsp">- 기상청 문양</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/org/chief/about_01.jsp" class="aml_d3">청장 소개</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/org/chief/about_01.jsp">- 청장 인사말</a></li>
+																
+																
+																
+																<li><a href="/kma/org/chief/about_02.jsp">- 주요약력</a></li>
+																
+																
+																
+																<li><a href="/kma/org/chief/about_03.jsp">- 일정365</a></li>
+																
+																
+																
+																<li><a href="/kma/org/chief/about_04.jsp">- 청장과의 대화</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/org/deputy.jsp" class="aml_d3">차장 소개</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/org/chief/generation_01.jsp" class="aml_d3">역대 기관장</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/org/chief/generation_01.jsp">- 역대청장</a></li>
+																
+																
+																
+																<li><a href="/kma/org/chief/generation_02.jsp">- 역대차장</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														
+														
+															<a href="/kma/org/system/org_chart.jsp" class="aml_d3">조직·업무안내</a>
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															
+															<ul class="aml_d4">
+																
+																
+																<li><a href="/kma/org/system/org_chart.jsp">- 조직도</a></li>
+																
+																
+																
+																<li><a href="/kma/org/system/org_affiliated.jsp">- 소속·산하기관</a></li>
+																
+																
+																
+																<li><a href="/kma/org/system/org_staff.jsp">- 업무안내</a></li>
+																
+																
+																
+																<li><a href="/kma/org/location.jsp">- 찾아오시는 길</a></li>
+																
+																
+															</ul>
+															
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+												
+												<div class="lc">
+													<a href="javascript:void(0);" class="aml_d2" tabindex="-1">주요업무</a>
+													<div class="wrap">
+													
+														<div >
+														
+														
+														
+															<a href="/kma/org/introduce.jsp" class="aml_d3">기상업무 소개</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/org/plan01.jsp" class="aml_d3">중기발전계획</a>
+															
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														</div>
+													
+														<div class="r">
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+														
+															<a href="/kma/org/plan02.jsp" class="aml_d3">주요업무계획</a>
+															
+														
+														
+														
+														
+														
+															<a href="/kma/org/perf.jsp" class="aml_d3">성과관리</a>
+															
+														
+														
+														
+														</div>
+													
+													</div>
+												</div>
+												
+												
+											</div>
+										</li>
+										
+										
+									</ul>
+									<!-- //.allMenuList -->
+								</div>
+								<!-- //.allMenuCont -->
+							</div>
+							<!-- // 사이트맵 -->
+					
+						</li>
+						<li>
+							<div class="krds-drop-wrap">
+								<button type="button" class="krds-btn small text drop-btn">
+									<i class="svg-icon ico-global"></i>
+									Language <i class="svg-icon ico-toggle"></i>
+								</button>
+								<div class="drop-menu">
+									<div class="drop-in">
+										<ul class="drop-list">
+											<li><a href="https://www.kma.go.kr/neng/index.do" target="_blank" title="새창열림">English</a></li>
+											<li><a href="https://www.kma.go.kr/nchn/index.do" target="_blank" title="새창열림">中文</a></li>
+											<li><a href="https://www.kma.go.kr/njpn/index.do" target="_blank" title="새창열림">日本語</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</li>
+					</ul>
+				</div>
+				<div class="header-branding">
+					<h2 class="logo">
+						<a href="/kma/">
+							<span class="sr-only">기상청</span>
+						</a>
+					</h2>
+					<div class="header-actions">
+						<div class="sch_form_group krds-input">
+							<form name="global_sch_form" action="/kma/sch/search.jsp" method="get">
+								<label for="global_sch_q">검색어</label>
+								<input type="search" id="global_sch_q"  name="q" placeholder="검색어를 입력하세요.">
+								<input type="submit" id="global_sch_go" name="go" value="검색">
+							</form>
+						</div>	
+						<button type="button" class="btn-navi navi-row sch open-modal" title="통합검색 레이어" data-target="popTotalSch" tabindex="0">통합검색</button>
+						<button type="button" class="btn-navi all" aria-controls="mobile-nav">전체메뉴</button>
+					</div>
+					
+				</div>
+			</div>
+		</div>
+		<!-- //헤더 상단 기타메뉴 -->
+		
+		<!-- 메인메뉴 : 데스크탑 -->
+		
+
+
+
+<!-- S : GNB -->
+<!-- 메인메뉴 : 데스크탑 -->
+<nav class="krds-main-menu">
+	<div class="inner"  id="gnavi">
+		<ul class="gnb-menu">
+		
+			<li>
+			<button type="button" class="gnb-main-trigger" data-trigger="gnb" data-href="/kma/public/adm/system_01.jsp">정보공개</button>
+			<!-- gnb-toggle-wrap -->
+				<div class="gnb-toggle-wrap">
+					<!-- gnb-main-list -->
+					<div class="gnb-main-list" data-has-submenu="true">
+						<ul>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">행정정보공개</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">행정정보공개</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/public/adm/system_01.jsp">정보공개제도</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/adm/system_01.jsp" target="_self">- 제도안내</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/system_02.jsp" target="_self">- 처리절차</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/system_03.jsp" target="_self">- 이의신청</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/system_04.jsp" target="_self">- 담당자</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/system_05.jsp" target="_self">- 수수료</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/system_06.jsp" target="_self">- 비공개정보기준</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/rnd.jsp">연구·용역정보</a>
+														
+															
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/adm/rnd.jsp" target="_self">- 연구·용역정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/policy_research.jsp" target="_self">- 정책연구</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/budget_02.jsp">예산·재정정보</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/adm/budget_01.jsp" target="_self">- 예산개요</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/budget_02.jsp" target="_self">- 예산·결산 정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/budget_03.jsp" target="_self">- 월별 수입징수현황</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/budget_04.jsp" target="_self">- 월별 지출집행현황</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/info_list.jsp">공문서 정보</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/assembly.jsp">국회 관련 정보</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/data.jsp">공공데이터 개방</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="https://www.open.go.kr/com/main/mainView.do">행정정보공개청구</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/regulation.jsp">규제 개혁</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/activeadm_01.jsp">적극 행정</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">사전정보공개</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">사전정보공개</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/public/adm/open01_00.jsp">사전공개</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_01.jsp" target="_self">- 기상정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_02.jsp" target="_self">- 기후 통계정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_03.jsp" target="_self">- 태풍 황사정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_04.jsp" target="_self">- 지진 화산정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_05.jsp" target="_self">- 기상관측정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_06.jsp" target="_self">- 재정계약정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_07.jsp" target="_self">- 행정감시정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/adm/open01_08.jsp" target="_self">- 공공사무정보</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/adm/open02.jsp">사전정보공표목록</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">청렴정보공개</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">청렴정보공개</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/public/integrity_01.jsp">청렴자료공개</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/integrity_01.jsp" target="_self">- 반부패·청렴현황</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/integrity_02.jsp" target="_self">- 감사정보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/integrity_03.jsp" target="_self">- 입찰·계약 현황</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/clean_policy_01.jsp">정책실명제</a>
+														
+															
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/clean_policy_01.jsp" target="_self">- 실명제 대상 목록</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/clean_policy_02.jsp" target="_self">- 국민신청 실명제</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/public/integrity_04.jsp">업무추진비</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/public/integrity_04.jsp" target="_self">- 청장</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/integrity_04_02.jsp" target="_self">- 차장</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/public/integrity_04_03.jsp" target="_self">- 국실</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+						</ul>
+					</div>
+					<!-- //gnb-main-list -->
+				</div>
+				<!-- //gnb-toggle-wrap -->
+				
+		</li>		
+		
+			<li>
+			<button type="button" class="gnb-main-trigger" data-trigger="gnb" data-href="/kma/exp/guide.jsp">참여·소통</button>
+			<!-- gnb-toggle-wrap -->
+				<div class="gnb-toggle-wrap">
+					<!-- gnb-main-list -->
+					<div class="gnb-main-list" data-has-submenu="true">
+						<ul>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">참여</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">참여</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/exp/guide.jsp">체험학습</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/exp/guide.jsp" target="_self">- 체험학습 안내</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/exp/programs.jsp" target="_self">- 체험학습 신청</a></li>
+																	
+																	
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/citizen/preview.jsp">기상청 견학</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+														
+													</li>
+													
+												
+											
+												
+											
+												
+													<li><a href="/kma/citizen/museum.jsp">박물관·과학관</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="https://www.kma.go.kr/kids/index.jsp">어린이 기상교실</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="https://www.kma.go.kr/eqk_pub">지진과학관</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">소통</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">소통</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/citizen/minwon_01.jsp">민원·상담</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/citizen/minwon_01.jsp" target="_self">- 민원(국민신문고)</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/minwon_02.jsp" target="_self">- 110채팅상담(권익위)</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/minwon_03.jsp" target="_self">- 131기상콜센터(날씨상담)</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/citizen/minwon_04.jsp">기상민원</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/citizen/rop_ombudsman.jsp">제안·신고</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/citizen/rop_ombudsman.jsp" target="_self">- 청렴옴부즈만</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/rop_proposal.jsp" target="_self">- 국민제안</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/rop_ebudget.jsp" target="_self">- 부패신고센터</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/award.jsp" target="_self">- 특별성과 추천 제보</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/citizen/hearing.jsp">토론</a>
+														
+															
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/citizen/hearing.jsp" target="_self">- 정책토론</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/citizen/discuss.jsp" target="_self">- 자유토론</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+						</ul>
+					</div>
+					<!-- //gnb-main-list -->
+				</div>
+				<!-- //gnb-toggle-wrap -->
+				
+		</li>		
+		
+			<li>
+			<button type="button" class="gnb-main-trigger" data-trigger="gnb" data-href="/kma/news/notice.jsp">알림·자료</button>
+			<!-- gnb-toggle-wrap -->
+				<div class="gnb-toggle-wrap">
+					<!-- gnb-main-list -->
+					<div class="gnb-main-list" data-has-submenu="true">
+						<ul>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">알림</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">알림</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/news/notice.jsp">공지사항</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/photo.jsp">포토뉴스</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/press_01.jsp">보도자료</a>
+														
+															
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/news/press_01.jsp" target="_self">- 본청</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/news/press_02.jsp" target="_self">- 소속기관(각 지방청)</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/press_response.jsp">보도설명</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/hr.jsp">인사소식</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/innovation.jsp">혁신사례</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/majorAchievement.jsp">국정성과</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">채용</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">채용</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/news/recruit.jsp">채용정보</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/recruitSystem.jsp">기상청 채용시스템</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">자료</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">자료</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/news/law_01.jsp">법령정보</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/news/law_01.jsp" target="_self">- 소관법령</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/news/law_02.jsp" target="_self">- 훈령 예규</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/news/law_03.jsp" target="_self">- 고시</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/news/law_04.jsp" target="_self">- 입법예고</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/pub.jsp">기상간행물</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/photoExhibition.jsp">기상기후 사진전</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/news/disasterpreventionvideo.jsp">재해예방 영상</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+						</ul>
+					</div>
+					<!-- //gnb-main-list -->
+				</div>
+				<!-- //gnb-toggle-wrap -->
+				
+		</li>		
+		
+			<li>
+			<button type="button" class="gnb-main-trigger" data-trigger="gnb" data-href="/kma/org/intro_vision.jsp">기관소개</button>
+			<!-- gnb-toggle-wrap -->
+				<div class="gnb-toggle-wrap">
+					<!-- gnb-main-list -->
+					<div class="gnb-main-list" data-has-submenu="true">
+						<ul>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">기상청 소개</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">기상청 소개</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/org/intro_vision.jsp">기상청 안내</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/org/intro_vision.jsp" target="_self">- 임무·이상</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/intro_history.jsp" target="_self">- 연혁</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/intro.jsp" target="_self">- 기상청 홍보</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/intro_mi.jsp" target="_self">- 기상청 문양</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/chief/about_01.jsp">청장 소개</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/org/chief/about_01.jsp" target="_self">- 청장 인사말</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/chief/about_02.jsp" target="_self">- 주요약력</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/chief/about_03.jsp" target="_self">- 일정365</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/chief/about_04.jsp" target="_self">- 청장과의 대화</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/deputy.jsp">차장 소개</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/chief/generation_01.jsp">역대 기관장</a>
+														
+															
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/org/chief/generation_01.jsp" target="_self">- 역대청장</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/chief/generation_02.jsp" target="_self">- 역대차장</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/system/org_chart.jsp">조직·업무안내</a>
+														
+															
+															
+																
+															
+																
+															
+																
+															
+																
+															
+															
+																<ul class="aml_d4">
+																	
+																	
+																	<li><a href="/kma/org/system/org_chart.jsp" target="_self">- 조직도</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/system/org_affiliated.jsp" target="_self">- 소속·산하기관</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/system/org_staff.jsp" target="_self">- 업무안내</a></li>
+																	
+																	
+																	
+																	<li><a href="/kma/org/location.jsp" target="_self">- 찾아오시는 길</a></li>
+																	
+																	
+																</ul>
+															
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+								<li>
+									<button type="button" class="gnb-sub-trigger" data-trigger="gnb">주요업무</button>
+									<!-- gnb-sub-list -->
+									<div class="gnb-sub-list">
+										<div class="gnb-sub-content">
+											<h2 class="sub-title">주요업무</h2>
+											<ul>
+											
+												
+													<li><a href="/kma/org/introduce.jsp">기상업무 소개</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/plan01.jsp">중기발전계획</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/plan02.jsp">주요업무계획</a>
+														
+													</li>
+													
+												
+											
+												
+													<li><a href="/kma/org/perf.jsp">성과관리</a>
+														
+													</li>
+													
+												
+											
+												<!-- <li><button type="button">Last depth</button></li> -->
+											</ul>
+										</div>
+									</div>
+									<!-- //gnb-sub-list -->
+								</li>
+							
+						</ul>
+					</div>
+					<!-- //gnb-main-list -->
+				</div>
+				<!-- //gnb-toggle-wrap -->
+				
+		</li>		
+		
+		</ul>
+		<a href="https://www.weather.go.kr/w/index.do" class="weather-img" target="_blank" title="새창열림">  
+			<span>
+				<img src="/kma/resources/images/common/icon_weather_nuri.png" alt="날씨누리" title="새창열림">
+			</span>
+		</a>
+	</div>
+</nav>
+<!-- //메인메뉴 : 데스크탑 -->
+<!-- S : GNB -->
+
+</div>
+	<!-- //헤더 컨텐츠 영역  -->
+	
+	<!-- 메인메뉴 : 모바일 -->
+	<div id="mobile-nav" class="krds-main-menu-mobile">
+		<div class="gnb-wrap">
+			<!-- gnb-header -->
+			<div class="gnb-header">
+				<!-- gnb-utils -->
+				<div class="gnb-utils">
+					<ul class="utility-list">
+						<li>
+							<div class="krds-drop-wrap">
+								<button type="button" class="krds-btn small text drop-btn">
+								<i class="svg-icon ico-global"></i>
+									Language <i class="svg-icon ico-toggle"></i>
+								</button>
+								<div class="drop-menu">
+									<div class="drop-in">
+										<ul class="drop-list">
+											<li><a href="https://www.kma.go.kr/neng/index.do" target="_blank" title="새창열림">English</a></li>
+											<li><a href="https://www.kma.go.kr/nchn/index.do" target="_blank" title="새창열림">中文</a></li>
+											<li><a href="https://www.kma.go.kr/njpn/index.do" target="_blank" title="새창열림">日本語</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li><a href="https://www.weather.go.kr/w/index.do" class="weather-img" target="_blank" title="새창열림">날씨누리 </a>  </li>
+					</ul>
+				</div>
+				<!-- //gnb-utils -->
+			</div>
+			<!-- //gnb-header -->
+			
+			<!-- gnb-body -->
+			<div class="gnb-body">
+				<!-- gnb-menu -->
+				<div class="gnb-menu">
+					<div class="menu-wrap">
+						<ul>
+							
+							
+								
+									
+									<li>
+										<a href="#mGnb-anchor1" class="gnb-main-trigger ">정보공개</a>
+									</li>
+								
+							
+								
+									
+									<li>
+										<a href="#mGnb-anchor2" class="gnb-main-trigger ">참여·소통</a>
+									</li>
+								
+							
+								
+									
+									<li>
+										<a href="#mGnb-anchor3" class="gnb-main-trigger ">알림·자료</a>
+									</li>
+								
+							
+								
+									
+									<li>
+										<a href="#mGnb-anchor4" class="gnb-main-trigger ">기관소개</a>
+									</li>
+								
+							
+						</ul>
+					</div>
+					<div class="submenu-wrap">
+						
+						
+						
+							
+							<div class="gnb-sub-list" id="mGnb-anchor1">
+								<h2 class="sub-title">정보공개</h2>
+								<ul>
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">행정정보공개</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">정보공개제도</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">정보공개제도</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/adm/system_01.jsp" >제도안내</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/system_02.jsp" >처리절차</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/system_03.jsp" >이의신청</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/system_04.jsp" >담당자</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/system_05.jsp" >수수료</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/system_06.jsp" >비공개정보기준</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">연구·용역정보</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">연구·용역정보</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/adm/rnd.jsp" >연구·용역정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/policy_research.jsp" >정책연구</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">예산·재정정보</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">예산·재정정보</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/adm/budget_01.jsp" >예산개요</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/budget_02.jsp" >예산·결산 정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/budget_03.jsp" >월별 수입징수현황</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/budget_04.jsp" >월별 지출집행현황</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/adm/info_list.jsp"  class="depth3-trigger ">공문서 정보</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/adm/assembly.jsp"  class="depth3-trigger ">국회 관련 정보</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/adm/data.jsp"  class="depth3-trigger ">공공데이터 개방</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="https://www.open.go.kr/com/main/mainView.do"  class="depth3-trigger ">행정정보공개청구</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/regulation.jsp"  class="depth3-trigger ">규제 개혁</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/activeadm_01.jsp"  class="depth3-trigger ">적극 행정</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">사전정보공개</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">사전공개</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">사전공개</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_01.jsp" >기상정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_02.jsp" >기후 통계정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_03.jsp" >태풍 황사정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_04.jsp" >지진 화산정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_05.jsp" >기상관측정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_06.jsp" >재정계약정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_07.jsp" >행정감시정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/adm/open01_08.jsp" >공공사무정보</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/public/adm/open02.jsp"  class="depth3-trigger ">사전정보공표목록</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">청렴정보공개</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">청렴자료공개</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">청렴자료공개</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/integrity_01.jsp" >반부패·청렴현황</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/integrity_02.jsp" >감사정보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/integrity_03.jsp" >입찰·계약 현황</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">정책실명제</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">정책실명제</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/clean_policy_01.jsp" >실명제 대상 목록</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/clean_policy_02.jsp" >국민신청 실명제</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">업무추진비</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">업무추진비</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/public/integrity_04.jsp" >청장</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/integrity_04_02.jsp" >차장</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/public/integrity_04_03.jsp" >국실</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+								</ul>
+							</div>
+						
+						
+						
+							
+							<div class="gnb-sub-list" id="mGnb-anchor2">
+								<h2 class="sub-title">참여·소통</h2>
+								<ul>
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">참여</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">체험학습</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">체험학습</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/exp/guide.jsp" >체험학습 안내</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/exp/programs.jsp" >체험학습 신청</a></li>
+																			
+																			
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">기상청 견학</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">기상청 견학</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														
+														
+														<li>
+															<a href="/kma/citizen/museum.jsp"  class="depth3-trigger ">박물관·과학관</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="https://www.kma.go.kr/kids/index.jsp"  class="depth3-trigger ">어린이 기상교실</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="https://www.kma.go.kr/eqk_pub"  class="depth3-trigger ">지진과학관</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">소통</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">민원·상담</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">민원·상담</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/citizen/minwon_01.jsp" >민원(국민신문고)</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/minwon_02.jsp" >110채팅상담(권익위)</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/minwon_03.jsp" >131기상콜센터(날씨상담)</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/citizen/minwon_04.jsp"  class="depth3-trigger ">기상민원</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">제안·신고</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">제안·신고</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/citizen/rop_ombudsman.jsp" >청렴옴부즈만</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/rop_proposal.jsp" >국민제안</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/rop_ebudget.jsp" >부패신고센터</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/award.jsp" >특별성과 추천 제보</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">토론</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">토론</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/citizen/hearing.jsp" >정책토론</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/citizen/discuss.jsp" >자유토론</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+								</ul>
+							</div>
+						
+						
+						
+							
+							<div class="gnb-sub-list" id="mGnb-anchor3">
+								<h2 class="sub-title">알림·자료</h2>
+								<ul>
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">알림</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="/kma/news/notice.jsp"  class="depth3-trigger ">공지사항</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/photo.jsp"  class="depth3-trigger ">포토뉴스</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">보도자료</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">보도자료</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/news/press_01.jsp" >본청</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/news/press_02.jsp" >소속기관(각 지방청)</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/press_response.jsp"  class="depth3-trigger ">보도설명</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/hr.jsp"  class="depth3-trigger ">인사소식</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/innovation.jsp"  class="depth3-trigger ">혁신사례</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/majorAchievement.jsp"  class="depth3-trigger ">국정성과</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">채용</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="/kma/news/recruit.jsp"  class="depth3-trigger ">채용정보</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/recruitSystem.jsp"  class="depth3-trigger ">기상청 채용시스템</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">자료</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">법령정보</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">법령정보</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/news/law_01.jsp" >소관법령</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/news/law_02.jsp" >훈령 예규</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/news/law_03.jsp" >고시</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/news/law_04.jsp" >입법예고</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/pub.jsp"  class="depth3-trigger ">기상간행물</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/photoExhibition.jsp"  class="depth3-trigger ">기상기후 사진전</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/news/disasterpreventionvideo.jsp"  class="depth3-trigger ">재해예방 영상</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+								</ul>
+							</div>
+						
+						
+						
+							
+							<div class="gnb-sub-list" id="mGnb-anchor4">
+								<h2 class="sub-title">기관소개</h2>
+								<ul>
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">기상청 소개</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">기상청 안내</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">기상청 안내</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/org/intro_vision.jsp" >임무·이상</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/intro_history.jsp" >연혁</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/intro.jsp" >기상청 홍보</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/intro_mi.jsp" >기상청 문양</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">청장 소개</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">청장 소개</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/org/chief/about_01.jsp" >청장 인사말</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/chief/about_02.jsp" >주요약력</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/chief/about_03.jsp" >일정365</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/chief/about_04.jsp" >청장과의 대화</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/org/deputy.jsp"  class="depth3-trigger ">차장 소개</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">역대 기관장</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">역대 기관장</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/org/chief/generation_01.jsp" >역대청장</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/chief/generation_02.jsp" >역대차장</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="#"  class="depth3-trigger has-depth4">조직·업무안내</a>
+															
+															
+																<div class="depth4-wrap">
+																	<div class="depth4-head">
+																		<button type="button" class="krds-btn icon trigger-prev">
+																			<span class="sr-only">이전화면</span>
+																			<i class="svg-icon ico-angle left"></i>
+																		</button>
+																		<button type="button" class="krds-btn icon trigger-close">
+																			<span class="sr-only">전체메뉴 닫기</span>
+																			<i class="svg-icon ico-popup-close"></i>
+																		</button>
+																	</div>
+																	<div class="depth4-body">
+																		<h3 class="sub-title">조직·업무안내</h3>
+																		<ul class="depth4-ul">
+																			
+																			
+																				<li><a href="/kma/org/system/org_chart.jsp" >조직도</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/system/org_affiliated.jsp" >소속·산하기관</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/system/org_staff.jsp" >업무안내</a></li>
+																			
+																			
+																			
+																				<li><a href="/kma/org/location.jsp" >찾아오시는 길</a></li>
+																			
+																			
+																		</ul>
+																	</div>
+																</div>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+										
+											<li>
+												<a href="#" class="gnb-sub-trigger has-depth3">주요업무</a>
+												
+												<div class="depth3-wrap">
+													<ul>
+														
+														
+														<li>
+															<a href="/kma/org/introduce.jsp"  class="depth3-trigger ">기상업무 소개</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/org/plan01.jsp"  class="depth3-trigger ">중기발전계획</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/org/plan02.jsp"  class="depth3-trigger ">주요업무계획</a>
+															
+														</li>
+														
+														
+														
+														<li>
+															<a href="/kma/org/perf.jsp"  class="depth3-trigger ">성과관리</a>
+															
+														</li>
+														
+														
+													</ul>
+												</div>
+												
+											</li>
+										
+									
+								</ul>
+							</div>
+						
+						
+						
+						
+						
+						
+					</div>
+				</div>
+				<!-- //gnb-menu -->
+			</div>
+			<!-- //gnb-body -->
+			
+			<!-- gnb-close -->
+			<button type="button" class="krds-btn medium icon" id="close-nav">
+				<span class="sr-only">전체메뉴 닫기</span>
+				<i class="svg-icon ico-popup-close"></i>
+			</button>
+			<!-- //gnb-close -->
+		</div>
+	</div>
+	<!-- //메인메뉴 : 모바일 -->
+
+</header>
+<!-- S : GNB -->
+
+<div class="modal-wrap">
+    <!-- 모달 : 통합 검색 -->
+    <div id="popTotalSch" class="krds-modal fade " data-type="full" aria-labelledby="tit_total_sch" role="dialog">
+      <!-- modal-dialog -->
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <!-- modal title -->
+          <div class="modal-header sr-only">
+            <h2 id="tit_total_sch" class="modal-title">통합검색</h2>
+          </div>
+          <!-- //modal title -->
+          <!-- modal contents -->
+          <div class="modal-conts">
+            <!-- 통합검색 -->
+            <div class="pop-total-serch-wrap">
+              <!-- 통합검색 정보입력 영역 -->
+              <div class="search-total-top">
+                <!-- 검색어 타이틀 -->
+                <div class="search-tit">
+                  <label for="search-total-input-id">검색어를 입력해주세요</label>
+                </div>
+                <!-- //검색어 타이틀 -->
+
+                <!-- 검색어 입력 폼 -->
+                <div class="sch-form-wrap vert">
+                  <div class="sch-input">
+                  <form name="global_sch_form" action="/kma/sch/search.jsp" method="get">
+                    <input type="search" class="krds-input xlarge" id="search-total-input-id" placeholder="검색어를 입력해주세요." name="q">
+                    <button type="submit" class="krds-btn icon xlarge ico-search">
+                      <span class="sr-only">검색</span>
+                      <i class="svg-icon ico-sch"></i>
+                    </button>
+                  </form>
+                  </div>
+                </div>
+                <!-- //검색어 입력 폼 -->
+              </div>
+              <!-- //통합검색 정보입력 영역 -->
+
+            </div>
+            <!-- //통합검색 -->
+          </div>
+          <!-- //modal contents -->
+          <!-- close button -->
+          <button type="button" class="krds-btn xlarge icon btn-close close-modal">
+            <span class="sr-only">닫기</span>
+            <i class="svg-icon ico-popup-close"></i>
+          </button>
+          <!-- //close button -->
+        </div>
+      </div>
+      <!-- //modal-dialog -->
+      <div class="modal-back in"></div>
+    </div>
+    <!-- //모달 : 통합 검색 -->
+
+  </div>
+
+		<!-- //메인메뉴 : 데스크탑 -->
+	
+
+		<div id="sub_wrap" style="display: block;">
+			
+	<!-- content :Start -->
+	<div class="contents">
+		
+		<h3 class="bull1 mgt15 fw_b_i">개념</h3>
+		<ul class="li_type4 li_gap10 mgt10">
+			<li>기상산업의 특성상 기상산업에 종사하고자 하는 자의 전문성이 요구되며, 특히 기상개념예보와 기상현상의 감정 등은 사회적으로 매우 중요한 영향을 미쳐 수요자의 이해관계와 직결됨</li>
+			<li>이에 전문지식과 기술이 요구되는 기상예보 및 기상감정 업무에 대한 공신력을 높이고 기상산업현장에서 필요로 하는 전문인력 수요를 충족하기 위함</li>
+			<li>기상업무는 <strong>국민의 생명과 재산에 직·간접적인 피해</strong>를 줄 수 있으며 국민경제 활동과 밀접한 관련이 있으므로 전문인력이 전담토록 하고, <strong>기상정보의 정확성과 신뢰성 확보</strong>를 위해 전문적 능력을가진 기상예보사 및 기상감정사 <strong>면허제도를 도입한 것은 우리나라 기상산업발전을 위해 필요한 제도임.</strong></li>
+		</ul>
+		<div class="gap50"></div>
+		<h3 class="bull1 mgt15 fw_b_i">관련 법적 근거</h3>
+		<ul class="li_type4 li_gap10 mgt10">
+			<li>『기상산업진흥법』제18조(기상예보사 등의 면허), 제19조(기상예보사 등의 결격사유), 제20조(면허의 취소·정지 등), 제26조(벌칙)</li>
+			<li>『기상산업진흥법 시행령』제12조(기상분야자격), 제13조(기상관련분야), 제14조(면허를 받기 위한 교육과정), 제15조(면허의 취득), 제16조(면허증 재발급), 제17조(면허 수수료)</li>
+			<li>『기상산업진흥법 시행규칙』제9조(면허 교육), 제10조(면허의 신청), 제11조(면허증 재발급 신청), 제12조(면허 수수료), 제13조(보수교육)</li>
+		</ul>
+		<div class="gap50"></div>
+		<h3 class="bull1 mgt15 fw_b_i">업무범위</h3>
+		<p class="mgt10">기상예보사는 기상예보업의 등록기준에 인력으로 활용되며, 기상감정사는 기상감정업의 등록기준의 인력으로 확보토록 하고 또한 면허자는 기상사업자의 기상인력으로 포함되어 있음.</p>
+		<ul class="li_type4 li_gap10 mgt10">
+			<li><strong>기상예보사</strong> : 기상현상에 관하여 관측된 결과를 바탕으로 미래의 기상상태를 예상하는 업무를 담당</li>
+			<li><strong>기상감정사</strong> : 기상현상에 관한 관측된 결과를 바탕으로 특정 지점의 기상현상에 추정하거나 그 기상현상이 특정사건에 미친 영향의 정도를 판단하는 업무를 담당</li>
+			<div class="mgt10">
+			<a href="https://www.kmiti.or.kr/kr/contents/service_01_04/view.do" class="btn_midium btn_blue width-md-100" target="_blank" title="새창 열림">기상감정 등 더 알아보기</a>
+			</div>
+		</ul>
+
+		<div class="gap50"></div>
+		<h3 class="bull1 mgt15 fw_b_i">면허 취득기준</h3>
+		<div class="tbl_wrap tbl_swipe tbl_align_c">
+			<table class="table_information">
+				<caption>기상예보사 및 기상감정사면허제도 면허 취득기준 안내 표입니다.</caption>
+				<colgroup>
+					<col style="width:40%">
+					<col>
+				</colgroup>
+				<thead>
+					<tr>
+						<th scope="col"></th>
+						<th scope="col">취 득 자 격</th>
+					</tr>
+				</thead>
+				<tbody class="align_center">
+					<tr>
+						<td class="vm">기상예보사</td>
+						<td class="tal_l_i">1. 기상예보기술사 취득한 자<br>2. 기상기사 자격 취득 후, 기상 관련 분야 2년 이상 경력자<br>3. 기상기사 자격 취득 후, 기상예보사 면허를 받기위한 교육과정 140시간 이수자</td>
+					</tr>
+					<tr>
+						<td class="vm">기상감정사</td>
+						<td class="tal_l_i">1. 기상감정기사 자격 취득 후, 기상 관련 분야 2년 이상 경력자<br>2. 기상감정기사 자격 취득 후, 기상감정사 면허를 받기위한 교육과정 140시간 이수자</td>
+					</tr>
+				</tbody>
+			</table>
+		</div>
+
+		<p class="mgt10">※ 비고: "기상 관련 분야"란 기상청, 국공립 연구기관, 「국군조직법」에 따른 국군, 「고등교육법」 제2조 제1호에 따른 대학, 기상사업자(기상장비업의 등록을 한 자는 제외한다), 법 제16조에 따른 기상정보지원기관(이하 "기상정보지원기관"이라 한다) 또는 법 제17조 제1항에 따른 한국기상산업기술원의 기상관측, 기상예보, 응용기상 또는 기상연구 업무를 말한다.</p>
+
+		<div class="gap50"></div>
+		<h3 class="bull1 mgt15 fw_b_i">면허절차</h3>
+		<ul class="li_type6 pdl10">
+			<li>
+				① 면허 발급(재발급) 신청 제출서류 (기상서비스정책과 접수 / 처리기한 5일)
+
+				<div class="tbl_wrap tbl_swipe tbl_align_c">
+					<table class="table_information">
+						<caption>기상예보사(기상감정사) 면허 신청 관련 서류 준비를 안내하는 표입니다.</caption>
+						<colgroup>
+							<col style="width:30%">
+							<col style="width:70%">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col">구분</th>
+								<th scope="col">구 비 서 류</th>
+							</tr>
+						</thead>
+						<tbody class="align_center">
+							<tr>
+								<td rowspan="6" class="vm">발급</td>
+								<td class="tal_l_i">
+									1. 면허신청서
+									<a href="../../down/phenosys/phenosys_application_3.hwp" class="btn_small btn_blue" title="다운로드창 열림">면허신청서.HWP</a>
+									<p class="pdl10">※ 수수료(수입인지) : 5천원<br/>
+									- 방법: 우체국 등 직접구매 또는 인터넷 전자수입인지<br/>
+									- 신청 서류 확인 후, 수입인지 납부 및 제출(유선안내)
+									</p>
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									2. 증명사진 2장 또는 jpg파일 (최근 6개월 이내 탈모 정면 상반신 사진, 3.5㎝×4.5㎝)
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									3. 국가기술자격증 사본
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									4. 기상 관련 분야 증명서류 (해당자)<br>
+									<p class="pdl10">- 경력증명서, 4대보험가입증명서, 연구과제참여확인서 등</p>
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									5. 한국기상산업기술원 기상면허 교육 수료증 (해당자)<br>
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									6. 결격사유 조회용 정보
+									<a href="../../down/phenosys/phenosys_application_4_5.hwp" class="btn_small btn_blue" title="다운로드창 열림">결격사유 조회용 정보.HWP</a>
+									<p class="pdl10">- 신청인의 성명/주민등록번호</p>
+								</td>
+							</tr>
+							<tr>
+								<td rowspan="4" class="vm">재발급</td>
+								<td class="tal_l_i">
+									1. 재발급신청서
+									<a href="../../down/phenosys/phenosys_application_re_1.hwp" title="다운로드창 열림">재발급신청서.HWP</a>
+									<p class="pdl10">※ 수수료(수입인지) 첨부 : 2천원(우체국 등 직접구매 또는 인터넷 전자수입인지)</p>
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									2. 증명사진 원본 또는 jpg파일 (최근 6개월 이내 탈모 정면 상반신 사진, 3.5㎝×4.5㎝)
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									3. 면허증 기재사항의 변경을 증명할 수 있는 서류
+								</td>
+							</tr>
+							<tr>
+								<td class="tal_l_i">
+									4. 구(舊)면허증(해당자에 한함)
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</li>
+			<li>② 접수처
+				<ul class="li_type2 pdl10">
+					<li>방문 및 우편 : 대전광역시 서구 청사로 189 정부대전청사 1동 14층 기상서비스정책과</li>
+					<li>FAX : 042-489-6027</li>
+					<li>전자우편 : kmamipd@korea.kr</li>
+					<!--<li>전자민원 : 정부24(www.gov.kr)</li>-->
+				</ul>
+			</li>
+			<li>③ 심사 및 발급
+				<ul class="li_type2 pdl10">
+					<li>제출서류 심사 후 면허증 발급 (우편발송)</li>
+				</ul>
+			</li>
+			<li>④ 문의 전화번호 : 042-481-7458
+			</li>
+		</ul>
+		<div class="gap50"></div>
+		<h3 class="bull1 mgt15 fw_b_i">의무사항</h3>
+		<ul class="li_type4 pdl10">
+			<li>면허 취득 후 매 5년이 지나는 날부터 1년 이내에 보수(補修)교육을 받아야 함</li>
+			<li>면허증을 다른 사람에게 빌려 주어서는 아니 됨</li>
+			<li>면허자가 아닌 사람은 기상예보사 또는 기상감정사라는 명칭을 사용하지 못함</li>
+		</ul>
+
+	</div><!-- //#contents -->
+
+		</div>
+		
+	
+	<!-- footer -->
+	<footer id="krds-footer">
+	  <div class="foot-quick">
+	    <div class="inner">
+	      <div class="f_con_mid">
+			<ul>
+				<li>
+					<a href="javascript:void(0);" title="열기">소속기관</a>
+					<ul class="link_list" style="display: none;">
+						<li><a href="http://www.kma.go.kr/metropolitan/html/main/index.jsp" target="_blank" title="새창열림">수도권기상청</a></li>
+						<li><a href="http://www.kma.go.kr/busan/html/main/index.jsp" target="_blank" title="새창열림">부산지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/gwangju/html/main/index.jsp" target="_blank" title="새창열림">광주지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/gangwon/html/main/index.jsp" target="_blank" title="새창열림">강원지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/daejeon/html/main/index.jsp" target="_blank" title="새창열림">대전지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/daegu/html/main/index.jsp" target="_blank" title="새창열림">대구지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/jeju/html/main/index.jsp" target="_blank" title="새창열림">제주지방기상청</a></li>
+						<li><a href="http://www.kma.go.kr/cheongju/html/main/index.jsp" target="_blank" title="새창열림">청주기상지청</a></li>
+						<li><a href="http://www.kma.go.kr/jeonju/html/main/index.jsp" target="_blank" title="새창열림">전주기상지청</a></li>
+						<li><a href="http://www.kma.go.kr/nmc/html/main/index.jsp" target="_blank" title="새창열림">수치예보센터</a></li>
+						<li><a href="http://www.kma.go.kr/mhi" target="_blank" title="새창열림">기상기후인재개발원</a></li>
+						<li><a href="http://nmsc.kma.go.kr" target="_blank" title="새창열림">국가기상위성센터</a></li>
+						<li><a href="http://amo.kma.go.kr" target="_blank" title="새창열림">항공기상청</a></li>
+						<li><a href="http://www.nims.go.kr/" target="_blank" title="새창열림">국립기상과학원</a></li>
+						<li><a href="http://radar.kma.go.kr" target="_blank" title="새창열림">기상레이더센터</a></li>
+						<li><a href="http://www.kma.go.kr/super" target="_blank" title="새창열림">국가기상슈퍼컴퓨터센터</a></li>									
+					</ul>
+					<span class="arr"><span class="sr-only">소속기관 목록 펼치기</span></span>
+				</li>
+				<li><a href="javascript:void(0);" title="열기">방재유관기관</a>
+					<ul class="link_list" style="display: none;">
+						<li><a href="http://119.seoul.go.kr/" target="_blank" title="새창열림">서울종합방재센터</a></li>
+						<li><a href="http://www.ndmi.go.kr" target="_blank" title="새창열림">국립재난안전연구원</a></li>
+						<li><a href="http://www.hrfco.go.kr/" target="_blank" title="새창열림">한강홍수통제소</a></li>
+						<li><a href="http://www.mois.go.kr/frt/a01/frtMain.do" target="_blank" title="새창열림">중앙재난안전대책본부</a></li>
+						<li><a href="http://www.airkorea.or.kr" target="_blank" title="새창열림">대기오염도실시간공개</a></li>
+						<li><a href="http://www.wamis.go.kr" target="_blank" title="새창열림">국가수자원관리종합정보시스템</a></li>	
+						<li><a href="http://d.kbs.co.kr" target="_blank" title="새창열림">KBS재난포털</a></li>	
+					</ul>
+					<span class="arr"><span class="sr-only">방재유관기관 목록 펼치기</span></span>
+				</li>
+				<li><a href="javascript:void(0);" title="열기">주요행정기관</a>
+					<ul class="link_list" style="display: none;">
+						<li><a href="http://www.president.go.kr/" target="_blank" title="새창열림">대한민국 대통령실</a></li>
+						<li><a href="http://www.opm.go.kr/" target="_blank" title="새창열림">국무총리실</a></li>
+						<li><a href="http://www.bai.go.kr/" target="_blank" title="새창열림">감사원</a></li>
+						<li><a href="http://www.nis.go.kr/" target="_blank" title="새창열림">국가정보원</a></li>
+						<li><a href="http://www.kcc.go.kr/" target="_blank" title="새창열림">방송미디어통신위원회</a></li>
+						<li><a href="http://www.humanrights.go.kr/" target="_blank" title="새창열림">국가인권위원회</a></li>
+						<li><a href="http://www.ftc.go.kr/" target="_blank" title="새창열림">공정거래위원회</a></li>
+						<li><a href="http://www.fsc.go.kr/" target="_blank" title="새창열림">금융위원회</a></li>
+						<li><a href="http://www.acrc.go.kr/" target="_blank" title="새창열림">국민권익위원회</a></li>
+						<li><a href="http://nas.na.go.kr/" target="_blank" title="새창열림">국회사무처</a></li>
+						<li class="devide"><a href="javascript:void(0);" title="[ 19부 ]">[ 19부 ]</a></li>
+						<li><a href="http://www.moef.go.kr/" target="_blank" title="새창열림">기획재정부</a></li>
+						<li><a href="http://www.msit.go.kr/" target="_blank" title="새창열림">과학기술정보통신부</a></li>
+						<li><a href="http://www.moe.go.kr/" target="_blank" title="새창열림">교육부</a></li>
+						<li><a href="http://www.mofat.go.kr" target="_blank" title="새창열림">외교부</a></li>
+						<li><a href="http://www.unikorea.go.kr/" target="_blank" title="새창열림">통일부</a></li>
+						<li><a href="http://www.moj.go.kr/" target="_blank" title="새창열림">법무부</a></li>
+						<li><a href="http://www.mnd.go.kr/" target="_blank" title="새창열림">국방부</a></li>
+						<li><a href="http://www.mois.go.kr/" target="_blank" title="새창열림">행정안전부</a></li>
+						<li><a href="http://www.mpva.go.kr/" target="_blank" title="새창열림">국가보훈부</a></li>
+						<li><a href="http://www.mcst.go.kr/" target="_blank" title="새창열림">문화체육관광부</a></li>
+						<li><a href="http://www.mafra.go.kr/" target="_blank" title="새창열림">농림축산식품부</a></li>
+						<li><a href="http://motir.go.kr" target="_blank" title="새창열림">산업통상부</a></li>
+						<li><a href="http://www.mohw.go.kr/" target="_blank" title="새창열림">보건복지부</a></li>
+						<li><a href="http://www.me.go.kr/" target="_blank" title="새창열림">기후에너지환경부</a></li>
+						<li><a href="http://www.moel.go.kr/" target="_blank" title="새창열림">고용노동부</a></li>
+						<li><a href="http://www.mogef.go.kr/" target="_blank" title="새창열림">성평등가족부</a></li>
+						<li><a href="http://www.molit.go.kr/" target="_blank" title="새창열림">국토교통부</a></li>
+						<li><a href="http://www.mof.go.kr/" target="_blank" title="새창열림">해양수산부</a></li>
+						<li><a href="http://www.smba.go.kr/" target="_blank" title="새창열림">중소벤처기업부</a></li>
+						<li class="devide"><a href="javascript:void(0);" title="[ 5처 ]">[ 5처 ]</a></li>		
+						<li><a href="http://www.mpm.go.kr" target="_blank" title="새창열림">인사혁신처</a></li>
+						<li><a href="http://www.moleg.go.kr/" target="_blank" title="새창열림">법제처</a></li>
+						<li><a href="http://www.mfds.go.kr/" target="_blank" title="새창열림">식품의약품안전처</a></li>			
+						<li><a href="http://www.moip.go.kr/" target="_blank" title="새창열림">지식재산처</a></li>
+						<li><a href="http://kostat.go.kr/" target="_blank" title="새창열림">국가데이터처</a></li>
+						<li class="devide"><a href="javascript:void(0);" title="[ 18청 ]">[ 18청 ]</a></li>
+						<li><a href="http://www.nts.go.kr/" target="_blank" title="새창열림">국세청</a></li>
+						<li><a href="http://www.customs.go.kr/" target="_blank" title="새창열림">관세청</a></li>
+						<li><a href="http://www.pps.go.kr/" target="_blank" title="새창열림">조달청</a></li>									
+						<li><a href="http://oka.go.kr/" target="_blank" title="새창열림">재외동포청</a></li>
+						<li><a href="http://www.spo.go.kr/" target="_blank" title="새창열림">검찰청</a></li>
+						<li><a href="http://www.mma.go.kr/" target="_blank" title="새창열림">병무청</a></li>
+						<li><a href="http://www.dapa.go.kr/" target="_blank" title="새창열림">방위사업청</a></li>
+						<li><a href="http://www.police.go.kr/" target="_blank" title="새창열림">경찰청</a></li>
+						<li><a href="http://www.nfa.go.kr/nfa/" target="_blank" title="새창열림">소방청</a></li>
+						<li><a href="http://www.khs.go.kr" target="_blank" title="새창열림">국가유산청</a></li>
+						<li><a href="http://www.rda.go.kr/" target="_blank" title="새창열림">농촌진흥청</a></li>
+						<li><a href="http://www.forest.go.kr/" target="_blank" title="새창열림">산림청</a></li>									
+						<li><a href="http://www.kdca.go.kr" target="_blank" title="새창열림">질병관리청</a></li>							
+						<li><a href="http://www.kma.go.kr/" target="_blank" title="새창열림">기상청</a></li>
+						<li><a href="http://www.naacc.go.kr/" target="_blank" title="새창열림">행정중심복합도시건설청</a></li>
+						<li><a href="http://www.saemangeum.go.kr/" target="_blank" title="새창열림">새만금개발청</a></li>	
+						<li><a href="http://www.kcg.go.kr" target="_blank" title="새창열림">해양경찰청</a></li>
+						<li><a href="http://kasa.go.kr" target="_blank" title="새창열림">우주항공청</a></li>
+					</ul>
+					<span class="arr"><span class="sr-only">주요행정기관 목록 펼치기</span></span>
+				</li>					
+				<li><a href="javascript:void(0);" title="열기">기상관련단체</a>
+					<ul class="link_list" style="display: none;">
+						<li><a href="http://www.kmiti.or.kr" target="_blank" title="새창열림">한국기상산업기술원</a></li>
+						<li><a href="http://www.apcc21.org" target="_blank" title="새창열림">APEC기후센터</a></li>
+						<li><a href="http://www.kiaps.org" target="_blank" title="새창열림">차세대수치예보모델개발사업단</a></li>
+					</ul>
+					<span class="arr"><span class="sr-only">기상관련단체 목록 펼치기</span></span>
+				</li>
+				<li><a href="javascript:void(0);" title="열기">외국 기상청</a>
+					<ul class="link_list" style="display: none;">
+						<li><a href="http://www.weather.gov/" target="_blank" title="새창열림">미국</a></li>
+						<li><a href="http://www.jma.go.jp" target="_blank" title="새창열림">일본</a></li>
+						<li><a href="http://www.cma.gov.cn" target="_blank" title="새창열림">중국</a></li>
+						<li><a href="http://www.metoffice.gov.uk/" target="_blank" title="새창열림">영국</a></li>
+						<li><a href="http://www.meteofrance.com" target="_blank" title="새창열림">프랑스</a></li>
+						<li><a href="http://www.wmo.int" target="_blank" title="새창열림">세계기상기구WMO</a></li>
+					</ul>
+					<span class="arr"><span class="sr-only">외국 기상청 목록 펼치기</span></span>
+				</li>
+			</ul>
+		</div>
+	    </div>
+	  </div>
+	  <div class="inner">
+	    <div class="f-logo">
+	      <span class="sr-only">기상청</span>
+	    </div>
+	    <div class="f-cnt">
+	      <div class="f-info">
+	        <ul class="info-cs">
+	          <li><strong class="strong w1">기상콜센터 </strong><span class="more-info">국번없이 131 (유료, 365일, 24시간)</span></li>
+	          <li><strong class="strong w2">정부민원안내 콜센터</strong><span class="more-info">국번없이 110 (무료, 평일 9시~18시)</span></li>
+	          <li><span>대전</span><span class="more-info">(35208) 대전광역시 서구 청사로 189 정부대전청사 1동 11~14층 (042)481-7500</span></li>
+	          <li><span>서울</span><span class="more-info dfl">(07062) 서울특별시 동작구 여의대방로 16길 61 <em>(02)2181-0900</em></span></li>
+	        </ul>
+	      </div>
+	
+	      <div class="f-link">
+	        <div class="link-go">
+	          <a href="/kma/guide/siteinfo.jsp" class="krds-btn medium text">이용안내 <i class="svg-icon ico-angle right"></i></a>
+	          <a href="/kma/guide/faq.jsp" class="krds-btn medium text">자주 묻는 질문<i class="svg-icon ico-angle right"></i></a>
+	          <a href="/kma/org/system/org_chart.jsp" class="krds-btn medium text">전화번호 <i class="svg-icon ico-angle right"></i></a>
+	          <a href="/kma/org/system/org_staff.jsp" class="krds-btn medium text">부서 직원 찾기 <i class="svg-icon ico-angle right"></i></a>
+	        </div>
+	       
+	      </div>
+	    </div>
+	
+	    <div class="f-btm">
+	      <div class="f-btm-text">
+	        <div class="f-menu">
+	          <a href="/kma/guide/privacy.jsp" class="point">개인정보처리방침</a>
+	          <a href="/kma/guide/copyright.jsp" class="pc">저작권보호 및 정책</a>
+	          <a href="/kma/guide/accessibility.jsp">웹접근성</a>
+			  <a href="/kma/guide/feedback.jsp">누리집 오류 건의</a>
+			  <a href="/kma/guide/viewer.jsp">문서보기 프로그램 내려받기</a>
+	        </div>
+	        <p class="f-copy">Copyright © 2025 KMA. All Rights RESERVED</p>
+	      </div>
+	      <div class="f-mark">
+				<div class="logo-wrap">
+					<a href="http://www.wa.or.kr/board/list.asp?BoardID=0006" target="_blank" title="새창열림">
+						<img src="/kma/resources/images/common/f_3rd_1_26.png" alt="(사)한국장애인단체총연합회 한국정보접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)" height="47">
+					</a>
+				</div>
+			</div>
+	    </div>
+	  </div>
+	</footer>
+	<!-- //footer -->
+
+
+	</div>
+</body>
+</html>
