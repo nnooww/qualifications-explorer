@@ -1,0 +1,456 @@
+{
+  "checked_at_kst": "2026-12-06T15:44:06+09:00",
+  "cutoff": "2026-12-06",
+  "scope": "Top 15 no-future registered private qualifications with PQI 2025 highest individual-grade acquirers >1000, read-only catalog query",
+  "pqi_prior_detail_audit": "audit_pqi_73_no_future_schedule_fields_20261206_private_high_agent.json",
+  "new_future_exam_events": 0,
+  "category_count_checked_for_nile_issuer": 23,
+  "nile_course_index": {
+    "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+    "status": 200,
+    "raw_path": "raw/private_top15_20261206_private_high_agent/nile_course_index.html.gz",
+    "raw_sha256": "348a553c33e86b3c3b9ebd417b24cf1a5a3821b438203a97267143c8146615a8",
+    "bytes": 1003791
+  },
+  "nile_category_sources": [
+    {
+      "category": "전문가과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03040",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03040.html.gz",
+      "raw_sha256": "9fc4860dca7768d8a8e8e0af3b230bcddea46d4067260ee656eedc5287bb913d",
+      "bytes": 853637
+    },
+    {
+      "category": "안전과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03035",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03035.html.gz",
+      "raw_sha256": "0e20789ef4bf54b3a5584c563a3d90ff234b960d25a24c9874e24951a7f2ce75",
+      "bytes": 191246
+    },
+    {
+      "category": "운동과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03058",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03058.html.gz",
+      "raw_sha256": "26551d5b89d36f86fba66711ba9962a12415f700f03333ec516545d479fe9852",
+      "bytes": 219054
+    },
+    {
+      "category": "병원과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03028",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03028.html.gz",
+      "raw_sha256": "d7b635b48215fbf7e06faaf40abde5a575f2a1f2f6d8a45a997d1e6a81b58afc",
+      "bytes": 199934
+    },
+    {
+      "category": "지자체과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03059",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03059.html.gz",
+      "raw_sha256": "c4903f31efeade430ca352c7743b337341a9a6922be68c301ecf68de195ffa5e",
+      "bytes": 108637
+    },
+    {
+      "category": "심리과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03027",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03027.html.gz",
+      "raw_sha256": "9e0690bd788717861759d0e5932a03db2547856b87ff5a9e045b4e3267e0be85",
+      "bytes": 439122
+    },
+    {
+      "category": "아동과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03041",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03041.html.gz",
+      "raw_sha256": "351f61ee3cfd66550a55cb51979a41d6dcbf51b23b14de3219b85b643c85af36",
+      "bytes": 301130
+    },
+    {
+      "category": "AI과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03062",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03062.html.gz",
+      "raw_sha256": "53e1f335dd33c518b52bfe0f763cefeaf54708e6036e23d8fe1a3aa0954ee9bf",
+      "bytes": 210288
+    },
+    {
+      "category": "실버과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03030",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03030.html.gz",
+      "raw_sha256": "c2da84ab2c0d7557f157b866ea967aff40551910eded7343d8b7a3b60c65d45e",
+      "bytes": 274332
+    },
+    {
+      "category": "반려과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03045",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03045.html.gz",
+      "raw_sha256": "616592d472967582fc32c11ceab038836877de5a20bc20ed5e60b4ab6e0b9e6d",
+      "bytes": 228082
+    },
+    {
+      "category": "강사과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03032",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03032.html.gz",
+      "raw_sha256": "f44af63e243406cb89546ab8252498f48b2accd8ec94f68789ffaae5ebe56e1c",
+      "bytes": 355942
+    },
+    {
+      "category": "방과후과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03029",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03029.html.gz",
+      "raw_sha256": "97a344faeca389296c923afe53e1027b59aae8a242a1786ae2ed2b7692604f91",
+      "bytes": 246005
+    },
+    {
+      "category": "부동산과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03043",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03043.html.gz",
+      "raw_sha256": "94b6bbd370f998c0db3b5c4674893a1d076103215734cd2444cfccf00f8068c4",
+      "bytes": 209289
+    },
+    {
+      "category": "커피과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03033",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03033.html.gz",
+      "raw_sha256": "c315fc2042969409fe92d435a17d8c07eeb87ea2e5709a6b1d19975436f1462b",
+      "bytes": 219018
+    },
+    {
+      "category": "산업과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03053",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03053.html.gz",
+      "raw_sha256": "1ac40861dda568481f2a4f5d8abc9b2e919a63ac9f91f9785ed91170d2d452d6",
+      "bytes": 154031
+    },
+    {
+      "category": "IT과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03024",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03024.html.gz",
+      "raw_sha256": "0f5c1ed7f72dc7cf9fce730f3e86f9e813193182fb0086036e0ecfb428fa9995",
+      "bytes": 210070
+    },
+    {
+      "category": "공부과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03042",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03042.html.gz",
+      "raw_sha256": "43ddedd9f659fed6fec23208fa59387850196b878eac0e241b837ecbd100e4aa",
+      "bytes": 172220
+    },
+    {
+      "category": "공예과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03057",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03057.html.gz",
+      "raw_sha256": "1b47a86baabf523cd1b0c5a44562e20ac7c80bd975d28b443de71cd240882f72",
+      "bytes": 227768
+    },
+    {
+      "category": "뷰티과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03060",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03060.html.gz",
+      "raw_sha256": "f8fd0fd3743bdecefdb9d1cd4288e6d9cf95a088647845260173c2faf029c540",
+      "bytes": 190986
+    },
+    {
+      "category": "취업과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03054",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03054.html.gz",
+      "raw_sha256": "91db78b41d2b84841f614724e801f68be75c7fa4e593220868107de922a23068",
+      "bytes": 144701
+    },
+    {
+      "category": "인문과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03044",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03044.html.gz",
+      "raw_sha256": "477fbd74b7991f8578009610c9749eaa530bc15400e99d8e0f49b24492a784c3",
+      "bytes": 135629
+    },
+    {
+      "category": "마케팅과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03061",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03061.html.gz",
+      "raw_sha256": "f4e81a9aad886f43dc547caa045b3b1bbb705183531b58a07980551daf925d48",
+      "bytes": 201103
+    },
+    {
+      "category": "항공과정",
+      "url": "https://nile-edu.net/home/order/enroll.php?clc=03055",
+      "status": 200,
+      "raw_path": "raw/private_top15_20261206_private_high_agent/nile_category_03055.html.gz",
+      "raw_sha256": "56e41c30647c55cf7098de1c09bc3835a04fb1103839f6870bce5c5095c55a16",
+      "bytes": 98835
+    }
+  ],
+  "caveat": "The 23 Nile categories are those linked on the checked issuer index; other direct category URLs may exist. An absent course or notice in the checked public pages is not proof that no exam exists. Course durations, sample certificate dates, and post-pass training were not imported as exam dates.",
+  "qualifications": [
+    {
+      "rank": 1,
+      "qualification_id": "P:2008-0118",
+      "name": "한자실력급수",
+      "issuer": "(사)한자교육진흥회",
+      "registered_grades": "사범,1급,2급,3급,준3급,4급,준4급,5급,준5급,6급,7급,8급",
+      "pqi_2025_highest_single_grade_acquirers": 16897,
+      "result": "past_calendar_only",
+      "finding": "The published schedule ends with round 126 on 2026-11-21; result 2026-12-17. No later exam row was shown.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.hanja114.org/common/intro/examInfoList.do",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/hanja114_exam_schedule.html",
+        "raw_sha256": "c5869479fcbfc42904350264e6690b9bfca2f37c36397f61b094f26fa46bd460",
+        "bytes": 26932
+      }
+    },
+    {
+      "rank": 2,
+      "qualification_id": "P:2020-005716",
+      "name": "커피관리바리스타",
+      "issuer": "사단법인한국커피협회",
+      "registered_grades": "3급",
+      "pqi_2025_highest_single_grade_acquirers": 15176,
+      "result": "institution_assessment",
+      "finding": "The exact 3rd-grade registration has course-based written/practical assessment through accredited schools. The 1st/2nd-grade public calendar has a different registration number.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.kca-coffee.org/cms/FrCon/index.do?MENU_ID=690",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/kca_coffee_barista_grade3.html",
+        "raw_sha256": "c5e2918b4592de1ee6fc7e07747508e76d8b690bd2f0fc7ed4fe50e75b3e1eee",
+        "bytes": 104454
+      }
+    },
+    {
+      "rank": 3,
+      "qualification_id": "P:2022-005386",
+      "name": "병원동행매니저",
+      "issuer": "주식회사 미래사회교육재단",
+      "registered_grades": "단일등급",
+      "pqi_2025_highest_single_grade_acquirers": 12024,
+      "result": "individual_online_exam",
+      "finding": "The exact registration's issuer page says enrollment is continuous and assessment is online; 60 days is the personal course window, not an exam date.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=84",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/miraepass_hospital_companion.html",
+        "raw_sha256": "c0151709dd1b6ad2e27af968214714d6215adb7d619bd7f4bdf93f994649ee4d",
+        "bytes": 58081
+      }
+    },
+    {
+      "rank": 4,
+      "qualification_id": "P:2024-005509",
+      "name": "통합생활지도사",
+      "issuer": "주식회사 미래사회교육재단",
+      "registered_grades": "단일등급",
+      "pqi_2025_highest_single_grade_acquirers": 12000,
+      "result": "individual_online_exam",
+      "finding": "The exact registration's issuer page says enrollment is continuous and assessment is online; 60 days is the personal course window, not an exam date.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.miraepass.co.kr/info_lect/regular_pro_view.asp?lect_idx=125",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/miraepass_integrated_life_instructor.html",
+        "raw_sha256": "97e8bedfbe202cbdc6386d0d02060ebac948e70576a0357d83455ba51230c28d",
+        "bytes": 59287
+      }
+    },
+    {
+      "rank": 5,
+      "qualification_id": "P:2017-000963",
+      "name": "원예심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 8536,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    },
+    {
+      "rank": 6,
+      "qualification_id": "P:2018-000166",
+      "name": "요양병원관리사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 8524,
+      "result": "individual_online_exam",
+      "finding": "The operator page identifies the exact registration and issuer, with personal online assessment and no common exam date.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/korea_edu_nursing_hospital_manager.html",
+        "raw_sha256": "1d6892760169694d3090124d23ecae97dd764e8ebec1ac8bb0513decda2079b9",
+        "bytes": 140634
+      }
+    },
+    {
+      "rank": 7,
+      "qualification_id": "P:2017-002251",
+      "name": "실버병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 7952,
+      "result": "individual_online_exam",
+      "finding": "The operator page identifies the exact registration and issuer, with personal online assessment and no common exam date.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/korea_edu_silver_hospital_coordinator.html",
+        "raw_sha256": "94448c0662e0843f4842f81f69d4bb71b1de11db6470c8c8e3054d8ca8d61097",
+        "bytes": 140338
+      }
+    },
+    {
+      "rank": 8,
+      "qualification_id": "P:2019-002047",
+      "name": "독서심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 7691,
+      "result": "individual_online_exam",
+      "finding": "An exact-registration issuer course was found in the psychology category. It uses personal online assessment, with no common future exam date.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=611",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/nile_reading_psychology_counselor.html",
+        "raw_sha256": "095a2a59b8674e8022bd1c7192dda6a6a430c53e64df97b2e54d9a483b0ba5a6",
+        "bytes": 97057
+      }
+    },
+    {
+      "rank": 9,
+      "qualification_id": "P:2018-004718",
+      "name": "파크골프지도자",
+      "issuer": "사단법인 대한파크골프협회",
+      "registered_grades": "2급,1급",
+      "pqi_2025_highest_single_grade_acquirers": 7687,
+      "result": "official_notices_no_new_exam",
+      "finding": "The official notice title search returned zero 2027 results; recent instructor notices are completed 2026 assessments or post-pass training, not future exams.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.kpga7330.com/api/notifications?page=1&limit=100&keyword=2027&type=title",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/kpga_2027_notice_titles.json",
+        "raw_sha256": "df4ad9a56c3d48c328cdcbae9a472d9a484e9b32828238be907fcfb1d1bec2fd",
+        "bytes": 91
+      }
+    },
+    {
+      "rank": 10,
+      "qualification_id": "P:2016-003235",
+      "name": "병원행정지도관리사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 7568,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    },
+    {
+      "rank": 11,
+      "qualification_id": "P:2016-002551",
+      "name": "안전교육지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 7541,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    },
+    {
+      "rank": 12,
+      "qualification_id": "P:2016-002982",
+      "name": "색종이접기지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 7526,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    },
+    {
+      "rank": 13,
+      "qualification_id": "P:2016-003205",
+      "name": "음악심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 7525,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    },
+    {
+      "rank": 14,
+      "qualification_id": "P:2017-001044",
+      "name": "병원행정관리사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 7524,
+      "result": "individual_online_exam",
+      "finding": "The current course page names the exact registration and issuer, and says assessment is online. Its current source note understates this identity match.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=392",
+        "status": 200,
+        "raw_path": "raw/private_top15_20261206_private_high_agent/korea_edu_hospital_administration_manager.html",
+        "raw_sha256": "efcff9eec36db8a0d24e2c931dbc7ac9806a9ff45f15ad028539ca7707756e2e",
+        "bytes": 139450
+      }
+    },
+    {
+      "rank": 15,
+      "qualification_id": "P:2017-000681",
+      "name": "한자지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 7523,
+      "result": "issuer_course_not_found",
+      "finding": "Exact registration was not found in the 23 course categories linked on the checked issuer index; no issuer exam date could be verified.",
+      "new_future_exam_event": false,
+      "issuer_source": {
+        "url": "https://nile-edu.net/home/order/enroll.php?clc=00000",
+        "finding_basis": "23_categories_linked_on_checked_index"
+      }
+    }
+  ]
+}

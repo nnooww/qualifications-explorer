@@ -1,0 +1,311 @@
+{
+  "checked_at_kst": "2026-12-06T15:34:22+09:00",
+  "scope": "Ten additional national-professional or public qualifications with zero future events on 2026-12-06",
+  "official_snapshots": [
+    {
+      "name": "arte_qualification",
+      "url": "https://arte.or.kr/business/professionalTraining/history/intro/index.do",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/arte_qualification.html",
+      "sha256": "988798b9f92b769d2e141f32f4f282c25a076b5e8ffb4cf22671dd0d56745dca",
+      "bytes": 68098,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "arte_notices",
+      "url": "https://arte.or.kr/information/notice/Notice_BoardList.do",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/arte_notices.html",
+      "sha256": "59270fdfb810b1ae2e79321a93727c0bd5b26539d36ce19afd79ebd61e168cb1",
+      "bytes": 88000,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "nile_notices",
+      "url": "https://lledu.nile.or.kr/open/notice",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/nile_notices.html",
+      "sha256": "f2b5a8db7343bea996a3a8a65605eeb256122fef0c9a2c001174211bd21dbdcc",
+      "bytes": 32358,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "nile_reissue",
+      "url": "https://lledu.nile.or.kr/open/notice/4625",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/nile_reissue.html",
+      "sha256": "82c5cfd955785b2410f21065014567cc466292f2324ca3248701cb5758fc60cc",
+      "bytes": 27657,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "ts_bus",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050200",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/ts_bus.html",
+      "sha256": "035b82128b69385b65296a709fd020dc8a1bba4704fac290506d6337ad8f322f",
+      "bytes": 69456,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "ts_taxi",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050400",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/ts_taxi.html",
+      "sha256": "a134840be3f940047ae10295e526e73a57e01e9e57d3b8e4c71f88333e276039",
+      "bytes": 69508,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "ts_freight",
+      "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=01050300",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/ts_freight.html",
+      "sha256": "89dec175d2a14710d81eb42dd260d94a1cfc9bf7fcb05c8887ecdf11ce0ef224",
+      "bytes": 69775,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "ts_booking",
+      "url": "https://lic.kotsa.or.kr/",
+      "access": "fetch_error",
+      "error": "Exceeded 30 redirects."
+    },
+    {
+      "name": "koroad_schedule",
+      "url": "https://www.safedriving.or.kr/drvLicnsExam/selectDrvLicnsExamSchedule.do?menuCd=MN-PO-1131",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/koroad_schedule.html",
+      "sha256": "69c3ee71ab2e5dea6f1b0715b4e448c45ad52666ca8bacb907103f2552ccf02c",
+      "bytes": 158258,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kodia_notices",
+      "url": "https://datatrade.kodia.kr/board/boardList.do?boardTy=1",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/kodia_notices.html",
+      "sha256": "d96e3f0e4b8ecf67947040b3d46a1f40ebc5b3f8025818cb090c073a1148eca3",
+      "bytes": 20066,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "bcdm_exam_notices",
+      "url": "https://www.bcdm.or.kr/examinfo/announce.asp",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/bcdm_exam_notices.html",
+      "sha256": "471a2f144d21aae58671ab95c512f6dc92e21d4a036980132060fb057a349d24",
+      "bytes": 22728,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "bcdm_2027_standard",
+      "url": "https://www.bcdm.or.kr/community/notice.asp?Ls_Cate=&Ls_Mode=view&Ls_Page=1&Ls_UniqNum=20260907235950",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/bcdm_2027_standard.html",
+      "sha256": "036d2a84d25ec72741302178018c43f733d04940b38712fbf0db920bebb5db84",
+      "bytes": 16671,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "nfa_home",
+      "url": "https://nfa.go.kr/nfa/",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/nfa_home.html",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "http_status": 404,
+      "access": "http_error",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "nfa_notices",
+      "url": "https://nfa.go.kr/nfa/news/notice/",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/nfa_notices.html",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "http_status": 404,
+      "access": "http_error",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "nfa_search",
+      "url": "https://nfa.go.kr/nfa/news/notice/?searchCondition=all&searchKeyword=%ED%99%94%EC%9E%AC%EC%A1%B0%EC%82%AC%EA%B4%80",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/nfa_search.html",
+      "sha256": "1f4d828990cf81c9e6f34f6605a15f4d94ee8cdaa548eb4b5c5245d2d2db5b57",
+      "bytes": 262256,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "socinet_home",
+      "url": "https://www.socinet.go.kr/soci/main/main.jsp?MENU_TYPE=S_TOP_SY",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/socinet_home.html",
+      "sha256": "9a40f3ceb1d99fcb211b84ed8b1fa13a944797fadfe4c994a5ba58393801c212",
+      "bytes": 56546,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kiip_notices",
+      "url": "https://www.kiiptest.org/service/notice?field=all&page=1",
+      "raw_path": "raw/next_ten_national_public_2027_recheck_20261206_agent/kiip_notices.html",
+      "sha256": "7d8eaa6395dc5ef2c44cd3af37bfe1de0724c7c2dd36d017baabc6a797be1523",
+      "bytes": 6303,
+      "http_status": 200,
+      "access": "blocked",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    }
+  ],
+  "qualifications": [
+    {
+      "qualification_id": "NP:문화예술교육사",
+      "qualification_name": "문화예술교육사",
+      "family": "national_professional",
+      "managing_body": "한국문화예술교육진흥원",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "arte_notices",
+      "2027_exam_date_status": "no_common_exam_and_2027_issuance_unconfirmed",
+      "evidence_and_scope": "한국문화예술교육진흥원은 2급 자격교부와 교육과정 심사를 운영합니다. 2026년 자격교부 공고는 시험 공고가 아니며, 공식 공지 목록에서 2027년 자격교부 회차도 확인되지 않았습니다. 기관은 누적 취득자 38,660명을 직접 명시합니다."
+    },
+    {
+      "qualification_id": "NP:평생교육사",
+      "qualification_name": "평생교육사",
+      "family": "national_professional",
+      "managing_body": "평생교육기관, 국가평생교육진흥원(자격관리)",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "nile_notices",
+      "2027_exam_date_status": "no_common_exam_and_2027_new_issue_unconfirmed",
+      "evidence_and_scope": "국가평생교육진흥원의 2027년 재발급·전환발급 계획은 기존 자격증 발급 절차입니다. 신규 발급은 교육과정 이수 후 신청이며 공통 시험일이 아닙니다. 확인한 공식 목록에는 2027년 신규 발급 공고가 없습니다."
+    },
+    {
+      "qualification_id": "NP:버스운전자격",
+      "qualification_name": "버스운전자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "ts_bus",
+      "2027_exam_date_status": "rolling_booking_no_single_national_date",
+      "evidence_and_scope": "한국교통안전공단은 날짜 확인을 TS국가자격시험 통합홈페이지로 안내합니다. 시험장·좌석 예약형이므로 단일 전국 시험일을 만들 수 없습니다. 예약 화면은 수집 도구에서 접근되지 않았습니다."
+    },
+    {
+      "qualification_id": "NP:택시운전자격",
+      "qualification_name": "택시운전자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "ts_taxi",
+      "2027_exam_date_status": "rolling_booking_no_single_national_date",
+      "evidence_and_scope": "한국교통안전공단은 날짜 확인을 TS국가자격시험 통합홈페이지로 안내합니다. 시험장·좌석 예약형이므로 단일 전국 시험일을 만들 수 없습니다. 예약 화면은 수집 도구에서 접근되지 않았습니다."
+    },
+    {
+      "qualification_id": "NP:화물운송종사자격",
+      "qualification_name": "화물운송종사자격",
+      "family": "national_professional",
+      "managing_body": "한국교통안전공단",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "ts_freight",
+      "2027_exam_date_status": "rolling_booking_no_single_national_date",
+      "evidence_and_scope": "한국교통안전공단은 날짜 확인을 TS국가자격시험 통합홈페이지로 안내합니다. 시험장·좌석 예약형이므로 단일 전국 시험일을 만들 수 없습니다. 예약 화면은 수집 도구에서 접근되지 않았습니다."
+    },
+    {
+      "qualification_id": "NP:자동차운전면허",
+      "qualification_name": "자동차운전면허",
+      "family": "national_professional",
+      "managing_body": "도로교통공단 운전면허본부",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "koroad_schedule",
+      "2027_exam_date_status": "rolling_booking_no_single_national_date",
+      "evidence_and_scope": "한국도로교통공단 일정 조회는 신청 종류, 면허 종류, 시험장, 날짜를 순서대로 고르는 예약형입니다. 모든 면허와 시험장을 하나의 시험일로 합치지 않습니다."
+    },
+    {
+      "qualification_id": "NP:데이터거래사",
+      "qualification_name": "데이터거래사",
+      "family": "national_professional",
+      "managing_body": "한국AI데이터산업협회",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "kodia_notices",
+      "2027_exam_date_status": "no_common_exam_and_2027_education_unconfirmed",
+      "evidence_and_scope": "한국데이터산업협회 공지 목록의 최신 내용은 2026년 교육 및 2026-12-04 행사입니다. 2027년 교육 공고가 보이지 않으며 교육일은 공통 시험일이 아닙니다."
+    },
+    {
+      "qualification_id": "NP:기업재난관리사",
+      "qualification_name": "기업재난관리사",
+      "family": "national_professional",
+      "managing_body": "기업재해경감협회",
+      "saved_events": 2,
+      "future_events": 0,
+      "source_snapshot": "bcdm_exam_notices",
+      "2027_exam_date_status": "checked_no_published_2027_exam_date",
+      "evidence_and_scope": "기업재해경감협회 공식 시험공고 최신 목록은 2026년 제51회 실무와 제19회 인증 등입니다. 2027년 개정 기준·명칭 전환 예고는 있지만 시험 접수·시행·발표 날짜는 없습니다. 새 계획관리분야를 이전 실무·대행분야와 동일 회차로 취급하지 않습니다."
+    },
+    {
+      "qualification_id": "NP:화재조사관",
+      "qualification_name": "화재조사관",
+      "family": "national_professional",
+      "managing_body": "소방청 교육훈련담당관",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "nfa_search",
+      "2027_exam_date_status": "checked_no_published_2027_exam_date",
+      "evidence_and_scope": "소방청 공지사항의 화재조사관 검색 결과를 확인했습니다. 2026년 제21회 공고 뒤에 2027년 제22회 시행일 공고는 표시되지 않습니다. 일부 웹 도구에서는 방문자 확인이 나오지만 원본 검색 응답은 별도로 저장했습니다."
+    },
+    {
+      "qualification_id": "PUBLIC:kiip-permanent",
+      "qualification_name": "사회통합프로그램 영주용 종합평가",
+      "family": "public_certification",
+      "managing_body": "법무부",
+      "saved_events": 1,
+      "future_events": 0,
+      "source_snapshot": "socinet_home",
+      "2027_exam_date_status": "not_confirmed_due_access",
+      "evidence_and_scope": "법무부 사회통합정보망의 현재 신청가능 평가에는 영주용 종합평가가 없습니다. 한국이민재단 평가 공지 목록은 직접 접근되지 않아 2027 연간계획이 미공개라고 단정할 수 없습니다. 중간평가 2026-12-19는 별도 시험입니다."
+    }
+  ],
+  "acquirer_threshold": {
+    "NP:문화예술교육사": {
+      "official_cumulative_count": 38660,
+      "source_snapshot": "arte_qualification",
+      "note": "Issuer states cumulative recipients directly; none of the dates examined are a common examination."
+    },
+    "other_targets": "Not evaluated for new import because no exact common future exam date was verified."
+  },
+  "new_verified_2027_exam_dates": [],
+  "database_written": false,
+  "note": "No importer: qualification-issuance, training and per-seat reservation are not one common exam event. Access-limited sources remain unconfirmed, not unpublished."
+}

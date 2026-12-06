@@ -1,0 +1,306 @@
+{
+  "checked_at_kst": "2026-12-06T15:44:27+09:00",
+  "cutoff": "2026-12-06",
+  "scope": "Next 15 high-acquirer registered private qualifications without future DB exam; P:2012-1381 handled by another agent",
+  "pqi_2025_threshold": "highest individual grade reported acquirers >1000",
+  "new_future_exam_events": 0,
+  "nile_prior_category_archive": {
+    "path": "audit_private_top15_no_future_20261206_private_high_agent.json",
+    "sha256": "b76bb5c28e34e009eb11ec98e4ce59f91e0b83fa5830f9c0c6a06bffc558df41",
+    "checked_at_kst": "2026-12-06T15:44:06+09:00"
+  },
+  "korea_edu_course_index": {
+    "url": "https://www.korea-edu.net/home/order/enroll.php?clc=00000",
+    "http_status": 200,
+    "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_course_index.html.gz",
+    "raw_sha256": "4e96b69c10aa027b762a0ef342c728cb6f64b7a3437ae24d5a54aab3e7c5cb0d",
+    "bytes": 620051
+  },
+  "korea_edu_category_sources": [
+    {
+      "category": "건강·실버·복지 105",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03028",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03028.html.gz",
+      "raw_sha256": "36736dddc859f55faed6e57cc597cb9db787a44c95d40445987e173ec395b9ef",
+      "bytes": 243857
+    },
+    {
+      "category": "IT·AI·디지털 26",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03062",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03062.html.gz",
+      "raw_sha256": "05d9871b00f286d7de5ed92cecfd6650e99e52f3ce8fc188219c9720b49abbcb",
+      "bytes": 248749
+    },
+    {
+      "category": "교육·강사 82",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03041",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03041.html.gz",
+      "raw_sha256": "b77e05f6567a5febb6bb27dd4386698def58fa7e35fba4178d47ae26e9de0889",
+      "bytes": 291316
+    },
+    {
+      "category": "취업·창업·비즈니스 47",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03061",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03061.html.gz",
+      "raw_sha256": "b25ef9b50f9c659e7e37e4c57216deee3deb7aedad5bc51a3b0254ed8df80cda",
+      "bytes": 244394
+    },
+    {
+      "category": "생활·문화 34",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03044",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03044.html.gz",
+      "raw_sha256": "36943e4b4603e0d09ddaba0731afe18ad58e603777b3c042ac65b635049ea5ae",
+      "bytes": 213750
+    },
+    {
+      "category": "안전·산업·전문직 106",
+      "url": "https://www.korea-edu.net/home/order/enroll.php?clc=03040",
+      "http_status": 200,
+      "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_category_03040.html.gz",
+      "raw_sha256": "3039692297a02b122d62a4fd08a76997eeeb80770d9ffd5e5da0eecd8d55360d",
+      "bytes": 549639
+    }
+  ],
+  "caveat": "The six Korea Edu categories are only those linked on the checked index; other direct category URLs exist. Absence there does not prove that an exam does not exist. Course windows and sample certificate issue dates were not treated as fixed exams.",
+  "qualifications": [
+    {
+      "rank_in_no_future_cohort": 16,
+      "qualification_id": "P:2017-001040",
+      "name": "병원서비스매니저",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 7520,
+      "result": "individual_online_exam",
+      "reason": "Exact registration and issuer on the current course page; personal online exam, no common future exam date.",
+      "source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=471",
+        "http_status": 200,
+        "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_hospital_service_manager.html",
+        "raw_sha256": "49801040fcbc73b83f4a7a5cfb71e5eef434ff7b3bc05fa19446acc36f3ce2a5",
+        "bytes": 140163
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 17,
+      "qualification_id": "P:2016-003203",
+      "name": "노인미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 6912,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 18,
+      "qualification_id": "P:2016-002983",
+      "name": "웃음건강지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 6854,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 19,
+      "qualification_id": "P:2019-002049",
+      "name": "인지행동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 6587,
+      "result": "individual_online_exam",
+      "reason": "Exact registration and issuer on the current course page; personal online exam, no common future exam date.",
+      "source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=612",
+        "http_status": 200,
+        "raw_path": "raw/private_next15_20261206_private_high_agent/nile_cognitive_behavior_counselor.html",
+        "raw_sha256": "c97b5724ed8a9ea445708a09709b7815c7deb54920556fcbbd15d08d691b200e",
+        "bytes": 96965
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 20,
+      "qualification_id": "P:2016-002984",
+      "name": "캘리그라피지도사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 6583,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 21,
+      "qualification_id": "P:2016-002636",
+      "name": "커피바리스타",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 6583,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 22,
+      "qualification_id": "P:2018-001749",
+      "name": "요양병원코디네이터",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 6539,
+      "result": "operator_linked_categories_not_found",
+      "reason": "Exact registration absent from the six course categories linked on the public index; additional direct category URLs can exist, so exam status remains unverified.",
+      "source": {
+        "linked_category_count": 6
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 23,
+      "qualification_id": "P:2017-001915",
+      "name": "퍼스널컬러컨설턴트",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 6523,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 24,
+      "qualification_id": "P:2017-001038",
+      "name": "병원CSLeaders(관리사)",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 6452,
+      "result": "operator_linked_categories_not_found",
+      "reason": "Exact registration absent from the six course categories linked on the public index; additional direct category URLs can exist, so exam status remains unverified.",
+      "source": {
+        "linked_category_count": 6
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 25,
+      "qualification_id": "P:2017-004205",
+      "name": "요양병원보험심사청구사",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 6012,
+      "result": "operator_linked_categories_not_found",
+      "reason": "Exact registration absent from the six course categories linked on the public index; additional direct category URLs can exist, so exam status remains unverified.",
+      "source": {
+        "linked_category_count": 6
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 26,
+      "qualification_id": "P:2017-003360",
+      "name": "병원진료접수매니저",
+      "issuer": "한국병원코디네이터협회",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 5985,
+      "result": "individual_online_exam",
+      "reason": "Exact registration and issuer on the current course page; personal online exam, no common future exam date.",
+      "source": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=448",
+        "http_status": 200,
+        "raw_path": "raw/private_next15_20261206_private_high_agent/korea_edu_hospital_reception_manager.html",
+        "raw_sha256": "4b8fca6d3d0a10a511bb39faa5a9617e1621f9493447ef4fc398967337501a71",
+        "bytes": 140345
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 27,
+      "qualification_id": "P:2016-003209",
+      "name": "미술심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 5771,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 28,
+      "qualification_id": "P:2016-003206",
+      "name": "아동심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 5698,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 29,
+      "qualification_id": "P:2016-003204",
+      "name": "아동청소년심리상담사",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급,2급",
+      "pqi_2025_highest_single_grade_acquirers": 5369,
+      "result": "individual_online_exam",
+      "reason": "Exact registration and issuer on the current course page; personal online exam, no common future exam date.",
+      "source": {
+        "url": "https://nile-edu.net/home/curriculum/info.php?item=670",
+        "http_status": 200,
+        "raw_path": "raw/private_next15_20261206_private_high_agent/nile_child_teen_counselor.html",
+        "raw_sha256": "ec9b19bc00b2d529900b4b7054cc460430e55cf6bbc675733fe2a91ec62e9f74",
+        "bytes": 97246
+      },
+      "new_future_exam_event": false
+    },
+    {
+      "rank_in_no_future_cohort": 30,
+      "qualification_id": "P:2016-003234",
+      "name": "병원진료접수매니저",
+      "issuer": "한국자격검정진흥원",
+      "registered_grades": "1급",
+      "pqi_2025_highest_single_grade_acquirers": 5363,
+      "result": "issuer_course_not_found",
+      "reason": "Exact registration absent from the 23 course categories linked on the checked issuer index; other direct categories may exist, so no future exam date was verified.",
+      "source": {
+        "archive": "audit_private_top15_no_future_20261206_private_high_agent.json",
+        "category_count": 23
+      },
+      "new_future_exam_event": false
+    }
+  ]
+}

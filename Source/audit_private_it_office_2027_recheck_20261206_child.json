@@ -1,0 +1,72 @@
+{
+  "checked_on": "2026-12-06",
+  "scope": "2027 future dates for high-acquisition private IT and office qualifications with no 2027 exam_event in local catalog at check time",
+  "database_modified": false,
+  "new_importable_events": 0,
+  "findings": [
+    {
+      "qualification_id": "P:2008-0212",
+      "name": "네트워크관리사",
+      "issuer": "(사)한국정보통신자격협회",
+      "pqi_2025_highest_grade_acquisitions": 5376,
+      "official_url": "https://exam.icqa.or.kr/cn/page/network",
+      "finding": "Official exam table currently shows 2026 rounds only; no 2027 exact dates on inspected page."
+    },
+    {
+      "qualification_id": "P:2021-002652",
+      "name": "영상정보관리사",
+      "issuer": "(사)한국정보통신자격협회",
+      "pqi_2025_highest_grade_acquisitions": 2171,
+      "official_url": "https://exam.icqa.or.kr/cn/page/vi",
+      "finding": "Official exam table currently shows 2026 rounds only; no 2027 exact dates on inspected page."
+    },
+    {
+      "qualification_id": "P:2010-0516",
+      "name": "개인정보관리사(CPPG)",
+      "issuer": "(사)한국씨피오포럼",
+      "pqi_2025_highest_grade_acquisitions": 1133,
+      "official_url": "https://cpptest.or.kr/new/privacy/cpp3.php",
+      "finding": "Official schedule currently shows 2026 rounds 47-49 only; no 2027 exact dates on inspected page."
+    },
+    {
+      "qualification_id": "P:2008-0013",
+      "name": "국제무역사",
+      "issuer": "한국무역협회",
+      "pqi_2025_highest_grade_acquisitions": 3144,
+      "official_url": "https://newtradecampus.kita.net/outlink/user_certificate_exam1",
+      "finding": "Official exam page shows 2026 round 67, and inspected official notice list has no 2027 exact dates."
+    },
+    {
+      "qualification_id": "P:2008-0218",
+      "name": "무역영어",
+      "issuer": "대한상공회의소",
+      "pqi_2025_highest_grade_acquisitions": 3027,
+      "official_url": "https://license.korcham.net/customer/noticeview.do?num=267646",
+      "finding": "2027 notice names May, August and November Sundays but does not list individual exam dates for this qualification; 2027-01-08 first test date does not apply to 무역영어."
+    },
+    {
+      "qualification_id": "P:2014-2181",
+      "name": "창의프로그래밍능력평가",
+      "issuer": "(사)한국정보통신능력개발원",
+      "pqi_2025_highest_grade_acquisitions": 1351,
+      "official_url": "https://csk.or.kr/businessprogram.do",
+      "finding": "Official qualification description confirms issuer and grades, but no 2027 exact exam dates were found in the inspected official pages. Do not confuse with a similarly named credential from a different issuer."
+    },
+    {
+      "qualification_id": "P:2008-0429",
+      "name": "신용관리사",
+      "issuer": "신용정보협회",
+      "pqi_2025_highest_grade_acquisitions": 2040,
+      "official_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=584",
+      "finding": "PQI links a 2026 official exam notice; third-party 2027 date is marked expected, so it is not importable."
+    }
+  ],
+  "duplicate_confirmed": {
+    "qualification_id": "P:2016-005355",
+    "name": "코딩창의개발능력(CDT)",
+    "issuer": "사단법인 창의융합인재교육원",
+    "official_2027_annual_url": "https://www.ctce.or.kr/examguide/board.html?bcode=1&bidx=261&boardMode=view",
+    "database_event_prefix": "ctce-2027-annual",
+    "finding": "Official 2027 dates exist but were already imported in the local catalog; do not duplicate."
+  }
+}

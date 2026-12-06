@@ -1,0 +1,205 @@
+{
+  "checked_at_kst": "2026-12-06T15:26:18+09:00",
+  "scope": "Ten national-professional or public qualifications lacking an exact future exam date in the local catalog",
+  "official_snapshots": [
+    {
+      "name": "kuksiwon_assistant",
+      "url": "https://www.kuksiwon.or.kr/ss/index.do",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kuksiwon_assistant.html",
+      "sha256": "8aa3f6a11dfde0332efa164fb71b903ed6b15414cf9f66e5659e81aa47ee52a2",
+      "bytes": 38375,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kspo_annual",
+      "url": "https://sqms.kspo.or.kr/info/schedPlan.kspo",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kspo_annual.html",
+      "sha256": "9086048edab7809a10a0a1999d3aee7c51573dd02a1e6bee092a4fba7d108872",
+      "bytes": 78852,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kspo_notices",
+      "url": "https://sqms.kspo.or.kr/info/noticeList.kspo",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kspo_notices.html",
+      "sha256": "cc7ffd025e101fcf65a4fc23c60a801308e36a84b60af00368b528957d65b80b",
+      "bytes": 78621,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kea_energy_assessor",
+      "url": "https://min24.energy.or.kr/nbea/front/conts/103003000.do",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kea_energy_assessor.html",
+      "sha256": "1d938fbf9350dbcf6e6a424c58d8920c4cfe43ac3a1b4fcb548fe23d30493d30",
+      "bytes": 13262,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kimft_annual",
+      "url": "https://lems.seaman.or.kr/Lems/LAExamSchedule/selectLAExamScheduleView.do",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kimft_annual.html",
+      "sha256": "05b1a937852a2f58b177c00fc6afd28bea006e3806785e75214ce9ed65b2731c",
+      "bytes": 94232,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "kna_advanced_nurse",
+      "url": "https://exam.koreanursing.or.kr/www/front/exam/schedule.do",
+      "access": "fetch_error",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    },
+    {
+      "name": "kpc_lab_safety",
+      "url": "https://license.kpc.or.kr/nasec/qplus/main.do?qcertiCode=LSM&qtype=qplus",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/kpc_lab_safety.html",
+      "sha256": "26642da6ce8851ec0853789c61446e7da41982a4be00996b4277752a3572d12d",
+      "bytes": 4448,
+      "http_status": 200,
+      "access": "blocked",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": false
+    },
+    {
+      "name": "keep_environment",
+      "url": "https://www.keep.go.kr/license/cmmn/wtstPlace/practical/selectList.do",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/keep_environment.html",
+      "sha256": "0a24b3045a3d6217528a67951a8b9174c73fd3cbf745c53b77d14ad47bd536bd",
+      "bytes": 57393,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": false,
+      "has_2026_text_anywhere": true
+    },
+    {
+      "name": "incheon_ged",
+      "url": "https://jci.ice.go.kr/ice/na/ntt/selectNttList.do?bbsId=1776&mi=10988",
+      "raw_path": "raw/ten_national_public_2027_recheck_20261206_agent/incheon_ged.html",
+      "sha256": "7a50c136d18ac6771d6daa84472914dd46bfb18aa32dd1f7e28dc5d30eb0c6de",
+      "bytes": 197108,
+      "http_status": 200,
+      "access": "retrieved",
+      "has_2027_text_anywhere": true,
+      "has_2026_text_anywhere": true
+    }
+  ],
+  "qualifications": [
+    {
+      "qualification_id": "NP:간호조무사",
+      "qualification_name": "간호조무사",
+      "family": "national_professional",
+      "saved_events": 28,
+      "future_events": 0,
+      "source_snapshot": "kuksiwon_assistant",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "상시시험 홈페이지의 간호조무사 접수·발표 표와 공지 목록은 2026년까지입니다. 같은 목록의 2027년 요양보호사 공고를 간호조무사에 연결하지 않습니다."
+    },
+    {
+      "qualification_id": "NP:건강운동관리사",
+      "qualification_name": "건강운동관리사",
+      "family": "national_professional",
+      "saved_events": 2,
+      "future_events": 0,
+      "source_snapshot": "kspo_annual",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "체육지도자 연간일정 화면과 공지 목록은 2026년도이며 2027년 건강운동관리사 날짜를 표시하지 않습니다."
+    },
+    {
+      "qualification_id": "NP:건축물에너지평가사",
+      "qualification_name": "건축물에너지평가사",
+      "family": "national_professional",
+      "saved_events": 2,
+      "future_events": 0,
+      "source_snapshot": "kea_energy_assessor",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "한국에너지공단 종목별 일정표는 2026년 제12회 1·2차까지만 표시합니다."
+    },
+    {
+      "qualification_id": "NP:도선사",
+      "qualification_name": "도선사",
+      "family": "national_professional",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "kimft_annual",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "해양수산연수원 연간일정표의 도선사 면접·실기는 2026년도만 표시합니다. 도선수습생 전형과 구분했습니다."
+    },
+    {
+      "qualification_id": "NP:스포츠지도사",
+      "qualification_name": "스포츠지도사",
+      "family": "national_professional",
+      "saved_events": 4,
+      "future_events": 0,
+      "source_snapshot": "kspo_annual",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "체육지도자 연간일정과 공지 목록은 2026년도까지입니다. 스포츠지도사는 등급·종목별 실기와 구술을 별도로 확인해야 합니다."
+    },
+    {
+      "qualification_id": "NP:전문간호사",
+      "qualification_name": "전문간호사",
+      "family": "national_professional",
+      "saved_events": 2,
+      "future_events": 0,
+      "source_snapshot": "kna_advanced_nurse",
+      "2027_exam_date_status": "not_confirmed_due_access",
+      "evidence_and_scope": "대한간호협회 일정 페이지의 직접 수집 연결이 종료되었습니다. 검색 엔진에 남은 2026년도 제23회 표만으로 2027년 미공개를 확정하지 않습니다."
+    },
+    {
+      "qualification_id": "NP:연구실안전관리사",
+      "qualification_name": "연구실안전관리사",
+      "family": "national_professional",
+      "saved_events": 2,
+      "future_events": 0,
+      "source_snapshot": "kpc_lab_safety",
+      "2027_exam_date_status": "not_confirmed_due_access",
+      "evidence_and_scope": "KPC 전용 사이트 직접 수집은 차단 페이지를 반환했습니다. 검색 엔진의 최근 화면은 시험일정 없음과 2027년 합격자 교육훈련 공지를 보여 주나, 교육일을 시험일로 쓰지 않습니다."
+    },
+    {
+      "qualification_id": "NP:환경교육사",
+      "qualification_name": "환경교육사",
+      "family": "national_professional",
+      "saved_events": 6,
+      "future_events": 0,
+      "source_snapshot": "keep_environment",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "공식 실기평가 신청 목록 25건의 최신 시험일은 2026년 12월 5일이며 현재 목록에 2027년 실기평가가 없습니다. 양성기관별 일정을 한 날짜로 만들지 않습니다."
+    },
+    {
+      "qualification_id": "NP:통신사",
+      "qualification_name": "통신사",
+      "family": "national_professional",
+      "saved_events": 4,
+      "future_events": 0,
+      "source_snapshot": "kimft_annual",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "해양수산연수원 해기사 연간일정표는 통신사 포함 2026년도 시험만 표시합니다. 전파전자통신기능사와는 별도 자격입니다."
+    },
+    {
+      "qualification_id": "PUBLIC:ged-high",
+      "qualification_name": "고등학교 졸업학력 검정고시",
+      "family": "public_certification",
+      "saved_events": 0,
+      "future_events": 0,
+      "source_snapshot": "incheon_ged",
+      "2027_exam_date_status": "checked_no_published_2027_date",
+      "evidence_and_scope": "인천교육청 검정고시 공고 목록에는 2027년 출제 계획만 있으며 2027년 제1회 시행계획·접수·시험 날짜 공고는 없습니다."
+    }
+  ],
+  "new_verified_2027_exam_dates": [],
+  "database_written": false,
+  "note": "A 2027 mention anywhere on a page does not prove a date for the target qualification."
+}

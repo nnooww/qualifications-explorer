@@ -1,0 +1,1062 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<!--[if IE 9 ]><html lang="ko" class="ie9"><![endif]-->
+<!--[if (gt IE 9)]><!-->
+<html lang="ko">
+<!--<![endif]-->
+
+<head>
+	<title>
+		상시홈페이지
+		
+		
+	</title>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="format-detection" content="telephone=no, address=no, email=no">
+<link href="/images/favicon.ico" type="image/x-icon" rel="shortcut icon">
+<link rel="stylesheet" href="/css/common.css?css_ver=0.3">
+<link rel="stylesheet" href="/css/sub.css?css_ver=0.1">
+<link rel="stylesheet" href="/css/main.css?css_ver=0.1">
+<link rel="stylesheet" href="/css/jquery/jquery-ui.min.css?css_ver=0.1">
+<link rel="stylesheet" href="/css/sub2.css?version=0.1">
+<link rel="stylesheet" href="/css/individual.css?css_ver=0.1">
+<script src="/js/jquery-1.12.4.min.js?version=0.1"></script>
+<script src="/js/jquery-ui.min.js?version=0.1"></script>
+<!--[if IE 9 ]>
+<script src="/js/placeholder.min.js"></script>
+<script src="/js/matchMedia.js"></script>
+<script src="/js/matchMedia.addListener.js"></script>
+<![endif]-->
+<script src="/js/slick.js?version=0.1"></script>
+<script src="/js/ssui.js?version=0.2"></script>
+<script src="/js/miya_validator.js?version=0.1"></script>
+<script src="/js/wwwcommon.js?version=0.1"></script>
+<script src="/js/main.js?version=0.1"></script>
+<script src="/js/sb_common.js?version=0.1"></script>
+<script src="/js/commonUtils.js?version=0.1"></script>
+<script src="/js/jquery.cookie.js?version=0.1"></script>
+<script src="/js/sessionTimer.js?version=0.2"></script>
+<script src="/js/quickmenu.js?version=0.1"></script>
+</head>
+<body>
+	<div id="wrap">
+
+		
+
+
+
+
+
+
+
+
+
+
+
+<!-- //popup -->
+<div class="layer-popup-box modal-popup" data-popup="sessionExtendPromptPopup" style="z-index: 1000;">
+    <div class="popup-content">
+        <div class="popup_title">
+            <h1 class="popup_name">시스템 이용안내</h1>
+        </div>
+        <div class="popup_inner">
+            <div>
+                <h2>로그인 후 20분 동안 서비스 이용이 없는 경우 자동으로 로그아웃 됩니다.</h2>
+                <br>
+                <h2>자동 로그아웃까지 남은 시간 : <span id="popup-timer-text" style="color: red;"></span></h2>
+            </div>
+            <div class="popup_btn">
+                <button type="button" class="btn btn-blue-bg" onclick="SessionTimer.keepSessionAlive();LayerPopupClose('sessionExtendPromptPopup')">로그인 시간 연장</button>
+                <button type="button" class="btn btn-gray-bg" onclick="LayerPopupClose('sessionExtendPromptPopup');">취소</button>
+            </div>
+        </div>
+        <button type="button" class="btn_popup_close popup_close" onclick="LayerPopupClose('sessionExtendPromptPopup');"></button>
+    </div>
+</div>
+
+
+
+
+	<script type="text/javascript">
+		var ssl = String(window.location);
+		if(ssl.toLowerCase().indexOf("https") == -1){
+			ssl = ssl.replace("http","https");
+			window.location.href = ssl;
+		}
+	</script>
+
+
+
+<div class="headerArea">
+	<div class="header_inner">
+		<div class="logo"><a href="/ss/index.do">국시원 요양보호사 상시 국가자격시험</a></div>
+        <div class="login_info">
+            
+            
+				
+				
+					<a href="/login.do" class="bar pc_only">개인로그인</a>
+				
+			
+            <a href="/grp/sslogin.do" target="_blank" class="bar pc_only"><span>교육기관 로그인</span></a>
+<!--             <a href="http://757.co.kr/kuksiwon" target="_blank" class="bar pc_only">원격바로가기</a> -->
+            <a href="/main/indexNew.do?seq=2" target="_blank" class="btn_link_go">국시원 바로가기</a>
+            <button type="button" class="mobile_menu_open">모바일 메뉴 열기</button>
+        </div>
+	</div>
+</div>
+
+
+<div class="gnb-box">
+	<div class="inner-ctr">
+			<div class="m-navi-top">
+				<div class="tp">
+					
+						
+						
+							<a href="/login.do" class="login-link">로그인하세요</a>
+						
+					
+					<a href="#n" role="button"><span class="blind">닫기</span></a>
+				</div>
+				<div class="mb">
+					<ul>
+						<li><a href="/index.do">Home</a></li>
+						<li>
+						
+							
+							
+								<a href="/ss/login.do">Login</a>
+							
+						
+						</li>
+						<li><a href="/EngHome/index.do">English</a></li>
+					</ul>
+				</div>
+			</div>
+				<nav id="gnb">
+					<ul>
+					
+						<li>
+							<a href="javascript:;" class="1"><span>시험안내</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>시험안내</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/ss/cnt/c_ss/view.do?seq=7" >상시·기간제 시험정보</a>
+									</li>
+								
+									<li>
+										<a href="/ss/center/centerList.do?seq=8" >시험센터 안내</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8016/view.do?seq=9&seq=9" >CBT 체험하기</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8020/view.do?seq=30" >응시자 준비물</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="2"><span>원서접수 방법</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>원서접수 방법</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/ss/cnt/c_8001/view.do?seq=10" >개인 응시원서 접수안내</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8006/view.do?seq=11" >단체 응시원서 접수안내</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="3"><span>원서접수</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>원서접수</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/ss/ssExamPlan/examMonthPlan.do?seq=12" >상시(기간제) 시험일정</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_7015/view.do?seq=13" >응시원서 접수</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssSheet/payment/paymentList.do?seq=14" >응시수수료 결제</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8012/view.do?seq=15" >응시수수료 감면</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do?seq=16" >응시원서 접수결과</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8014/view.do?seq=17" >응시취소</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8017/view.do?seq=18" >편의제공 대상자 신청</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssSheet/modify/ssSheetModifyExamList.do?seq=19" >응시원서 수정</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssSheet/modify/ssExamInfoModifyExamList.do?seq=20" >시험일자/장소 변경</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do?seq=31" >접수 확인</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="4"><span>합격자 조회</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>합격자 조회</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/ss/ssMypage/ssMypageExamRslt/ssMypageExamRsltExamList.do?seq=21" >합격자 조회</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						<li>
+							<a href="javascript:;" class="5"><span>자격/증명서</span></a>
+							<div>
+								<div class="navi-dep2-tit"><strong>자격/증명서</strong></div>
+								<ul>
+								
+									<li>
+										<a href="/ss/license/licenseIssueApp.do?seq=22" >자격증 발급신청</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssMypage/ssMypageLicense/licenseIssueState.do?seq=29" >자격증 발급확인</a>
+									</li>
+								
+									<li>
+										<a href="/ss/cnt/c_8018/view.do?seq=23" >증명서 발급신청</a>
+									</li>
+								
+									<li>
+										<a href="/ss/license/certificateOpen.do?seq=25" >성적열람</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssIssue/ssIssueInfo.do?seq=26" >응시확인서 발급</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssIssueChk/ssIssueChkDoc.do?seq=28" >증명서 원본확인</a>
+									</li>
+								
+									<li>
+										<a href="/ss/ssLicense/kcertIdnty.do?seq=27" >자격증 원본확인</a>
+									</li>
+								
+								</ul>
+							</div>
+						</li>
+					
+						
+						<li class="m-ctn">
+							<a href="/PrivateInfo/brd/m_102/list.do">이용안내</a>
+							<div>
+								<div class="navi-dep2-tit"><strong>이용안내</strong></div>
+								<ul>
+									<li><a href="/PrivateInfo/brd/m_102/list.do">개인정보 목적외 이용·제공 안내</a></li>
+									<li><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+									<li><a href="/cnt/c_7003/view.do?seq=104&seq=104">사이트맵</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+
+<!-- mobile_menu -->
+<div class="mobile_menu">
+	
+		
+		
+			<div class="name"><a href="/login.do" class="login-link"><strong>로그인하세요</strong></a></div>
+		
+	
+
+    <div class="util_menu">
+        <ul>
+            
+	            
+	            
+	            	<li><a href="/ss/index.do">홈으로</a></li>
+	            	<li><a href="/login.do">로그인</a></li>
+	            
+			
+        </ul>
+    </div>
+    <div class="mobile_menu_inner">
+        <div class="mobile_menu_list">
+            <ul>
+				
+					<li class="menu_1 active">
+						<button type="button" class="s_menu_open" title="<span>시험안내 메뉴보기</span>">시험안내</button>
+	                    <div class="s_menu">
+	                        <span class="menu_title">시험안내</span>
+	                        <ul>
+		                        
+									<li><a href="/ss/cnt/c_ss/view.do?seq=7" >상시·기간제 시험정보</a></li>
+								
+									<li><a href="/ss/center/centerList.do?seq=8" >시험센터 안내</a></li>
+								
+									<li><a href="/ss/cnt/c_8016/view.do?seq=9&seq=9" >CBT 체험하기</a></li>
+								
+									<li><a href="/ss/cnt/c_8020/view.do?seq=30" >응시자 준비물</a></li>
+								
+							</ul>
+	                    </div>
+					</li>
+				
+					<li class="menu_2 ">
+						<button type="button" class="s_menu_open" title="<span>원서접수 방법 메뉴보기</span>">원서접수 방법</button>
+	                    <div class="s_menu">
+	                        <span class="menu_title">원서접수 방법</span>
+	                        <ul>
+		                        
+									<li><a href="/ss/cnt/c_8001/view.do?seq=10" >개인 응시원서 접수안내</a></li>
+								
+									<li><a href="/ss/cnt/c_8006/view.do?seq=11" >단체 응시원서 접수안내</a></li>
+								
+							</ul>
+	                    </div>
+					</li>
+				
+					<li class="menu_3 ">
+						<button type="button" class="s_menu_open" title="<span>원서접수 메뉴보기</span>">원서접수</button>
+	                    <div class="s_menu">
+	                        <span class="menu_title">원서접수</span>
+	                        <ul>
+		                        
+									<li><a href="/ss/ssExamPlan/examMonthPlan.do?seq=12" >상시(기간제) 시험일정</a></li>
+								
+									<li><a href="/ss/cnt/c_7015/view.do?seq=13" >응시원서 접수</a></li>
+								
+									<li><a href="/ss/ssSheet/payment/paymentList.do?seq=14" >응시수수료 결제</a></li>
+								
+									<li><a href="/ss/cnt/c_8012/view.do?seq=15" >응시수수료 감면</a></li>
+								
+									<li><a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do?seq=16" >응시원서 접수결과</a></li>
+								
+									<li><a href="/ss/cnt/c_8014/view.do?seq=17" >응시취소</a></li>
+								
+									<li><a href="/ss/cnt/c_8017/view.do?seq=18" >편의제공 대상자 신청</a></li>
+								
+									<li><a href="/ss/ssSheet/modify/ssSheetModifyExamList.do?seq=19" >응시원서 수정</a></li>
+								
+									<li><a href="/ss/ssSheet/modify/ssExamInfoModifyExamList.do?seq=20" >시험일자/장소 변경</a></li>
+								
+									<li><a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do?seq=31" >접수 확인</a></li>
+								
+							</ul>
+	                    </div>
+					</li>
+				
+					<li class="menu_4 ">
+						<button type="button" class="s_menu_open" title="<span>합격자 조회 메뉴보기</span>">합격자 조회</button>
+	                    <div class="s_menu">
+	                        <span class="menu_title">합격자 조회</span>
+	                        <ul>
+		                        
+									<li><a href="/ss/ssMypage/ssMypageExamRslt/ssMypageExamRsltExamList.do?seq=21" >합격자 조회</a></li>
+								
+							</ul>
+	                    </div>
+					</li>
+				
+					<li class="menu_5 ">
+						<button type="button" class="s_menu_open" title="<span>자격/증명서 메뉴보기</span>">자격/증명서</button>
+	                    <div class="s_menu">
+	                        <span class="menu_title">자격/증명서</span>
+	                        <ul>
+		                        
+									<li><a href="/ss/license/licenseIssueApp.do?seq=22" >자격증 발급신청</a></li>
+								
+									<li><a href="/ss/ssMypage/ssMypageLicense/licenseIssueState.do?seq=29" >자격증 발급확인</a></li>
+								
+									<li><a href="/ss/cnt/c_8018/view.do?seq=23" >증명서 발급신청</a></li>
+								
+									<li><a href="/ss/license/certificateOpen.do?seq=25" >성적열람</a></li>
+								
+									<li><a href="/ss/ssIssue/ssIssueInfo.do?seq=26" >응시확인서 발급</a></li>
+								
+									<li><a href="/ss/ssIssueChk/ssIssueChkDoc.do?seq=28" >증명서 원본확인</a></li>
+								
+									<li><a href="/ss/ssLicense/kcertIdnty.do?seq=27" >자격증 원본확인</a></li>
+								
+							</ul>
+	                    </div>
+					</li>
+				
+				
+            </ul>
+        </div>
+    </div>
+    <button type="button" class="btn_mobile_menu_close"></button>
+</div>
+<!-- //mobile_menu -->
+
+
+
+
+		
+
+	
+		
+
+
+
+
+
+
+
+
+
+
+<script src="/js/NETFUNNEL/netfunnel.js"></script>
+<script src="/js/NETFUNNEL/skin.js"></script>
+
+<script type="text/javascript">
+const defaultTabJjcode = "35";
+
+function mainClosePopup(obj){
+	$(obj).parents(".main_popup_box").hide();
+}
+
+//2024.01.12 netfunnel complete
+$( document ).ready(function() {
+	NetFunnel_Complete();
+	fn_initNotiTab();
+	
+	// 메인 레이어팝업 쿠키체크 후 노출 여부
+	$(".main_popup_box").each(function(e){
+		var pop = $(this);
+		if(getCookie($(this).attr("id"))){ // 오늘 하루 보지 않기 체크를 했다면
+			pop.hide();
+		}else{
+			pop.show();
+		}
+	});
+})
+
+function fn_initNotiTab() {
+	const divNotiCont = document.getElementById("div-notiCont");
+	if (cfn_isEmpty(divNotiCont)) {
+		return;
+	}
+
+	let jjCode = $.cookie("jjCodeOfSeletedTab");
+	if (cfn_isEmpty(jjCode)) {
+		jjCode = defaultTabJjcode;
+	}
+
+	const container = document.querySelector(".noti-tab-container");
+	const targetDiv = container.querySelector("div[data-tab-jjcode='" + jjCode + "']");
+	const notiCont = document.getElementById(`div-noti-${jjCode}`);
+
+	targetDiv.classList.add("selected");
+	notiCont.style.display = "block";
+}
+
+
+function fn_selectNoti(tabElmt) {
+	//이전에 선택된 탭과 공지사항 컨텐츠의 처리
+	const container = document.querySelector(".noti-tab-container");
+	const preSelectedTab = container.querySelector(".noti-tab.selected");
+	const jjCodeOfPreSelectedTab = preSelectedTab.getAttribute("data-tab-jjcode");
+	const preNotiCont = document.getElementById(`div-noti-${jjCodeOfPreSelectedTab}`);
+
+	preSelectedTab.classList.remove("selected");
+	preNotiCont.style.display = "none";
+
+	//선택한 탭과 공지사항 컨텐츠의 처리
+	const jjCodeOfSeletedTab = tabElmt.getAttribute("data-tab-jjcode");
+	const notiCont = document.getElementById(`div-noti-${jjCodeOfSeletedTab}`);
+
+	tabElmt.classList.add("selected");
+	notiCont.style.display = "block";
+
+	$.cookie("jjCodeOfSeletedTab", jjCodeOfSeletedTab, { expires: 365, path: "/" });
+}
+
+function fn_selectGuide(tabElmt) {
+	//이전에 선택된 탭과 공지사항 컨텐츠의 처리
+	const container = document.querySelector(".guide-tab-container");
+	const preSelectedTab = container.querySelector(".guide-tab.selected");
+	const jjCodeOfPreSelectedTab = preSelectedTab.getAttribute("data-tab-jjcode");
+	const preGuideCont = document.getElementById(`div-guide-${jjCodeOfPreSelectedTab}`);
+
+	preSelectedTab.classList.remove("selected");
+	preGuideCont.style.display = "none";
+
+	//선택한 탭과 공지사항 컨텐츠의 처리
+	const jjCodeOfSeletedTab = tabElmt.getAttribute("data-tab-jjcode");
+	const guideCont = document.getElementById(`div-guide-${jjCodeOfSeletedTab}`);
+
+	tabElmt.classList.add("selected");
+	guideCont.style.display = "block";
+}
+
+function fn_viewMore() {
+	window.open("/notice/brd/m_51/list.do?seq=51");
+}
+
+</script>
+
+<!-- 레이어 메인 팝업  부분-->
+<!--// id값은 팝업마다 다르게 줘야함-->
+<!-- <a href="#n" class="fl">[바로가기]</a> -->
+<!--// closePopup() 함수 첫번째 매개변수는 팝업 id값 -->
+<!-- popup2 : 위치 가운데 팝업 -->
+<!--
+<div class="main_popup_box" id="popup2" style="display:none; left:650px">
+	<div class="popup-top">
+		<a href="#n" class="btn-close" role="button" onclick="mainClosePopup(this);return false;"><span class="blind">닫기</span></a>
+	</div>
+	<div class="popup-cont">
+		<a href="#n"><img src="/images/popup/popup_20250927.jpg?ver2" alt="점검 안내"></a>
+		<div class="blind">
+			<div>.</div>
+			<p>..</p>
+		</div>
+	</div>
+	<div class="end-popup">
+		<a href="#n" role="button" onclick="closePopup('popup2', 1);return false;" class="fr">오늘 하루 보지 않기</a>
+	</div>
+</div>
+-->
+<!-- popup3, popup4 : 위치 좌우 2개 팝업 -->
+<!--
+<div class="main_popup_box" id="popup3" style="display:none; left:320px">
+	<div class="popup-top">
+		<a href="#n" class="btn-close" role="button" onclick="mainClosePopup(this);return false;"><span class="blind">닫기</span></a>
+	</div>
+	<div class="popup-cont">
+		<a href="#n"><img src="/images/popup/popup_20250929_1.jpg" alt="점검 안내"></a>
+		<div class="blind">
+			<div>일시적인 서비스 장애가 발생하였습니다.</div>
+			<p>bbbb</p>
+		</div>
+	</div>
+	<div class="end-popup">
+		<a href="#n" role="button" onclick="closePopup('popup3', 1);return false;" class="fr">오늘 하루 보지 않기</a>
+	</div>
+</div>
+<div class="main_popup_box" id="popup4" style="display:none; left:870px">
+	<div class="popup-top">
+		<a href="#n" class="btn-close" role="button" onclick="mainClosePopup(this);return false;"><span class="blind">닫기</span></a>
+	</div>
+	<div class="popup-cont">
+		<a href="#n"><img src="/images/popup/popup_20250929_2.jpg?ver=2" alt="점검 안내"></a>
+		<div class="blind">
+			<div>일시적인 서비스 장애가 발생하였습니다.</div>
+			<p>bbbb</p>
+		</div>
+	</div>
+	<div class="end-popup">
+		<a href="#n" role="button" onclick="closePopup('popup4', 1);return false;" class="fr">오늘 하루 보지 않기</a>
+	</div>
+</div>
+-->
+<!-- // 레이어 메인 팝업 -->
+
+<section class="container main_container">
+    <div class="main_visual">
+        <h1><strong>상시(기간제)</strong>시험</h1>
+        <div class="main_vs_cont">
+            <div class="box box_1">
+                <h2>원서접수</h2>
+                <ul>
+                    <li><a href="/ss/cnt/c_8001/view.do?seq=10">원서접수 방법</a></li>
+                    <li><a href="/ss/cnt/c_7015/view.do?seq=13">원서접수</a></li>
+                    <li><a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do">접수 확인</a></li>
+                    <li><a href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do">응시표 출력</a></li>
+                    <li><a href="/ss/cnt/c_8020/view.do?seq=30">응시자 준비물</a></li>
+                </ul>
+            </div>
+            <div class="box box_2">
+                <h2>합격조회</h2>
+                <ul>
+                    <li><a href="/ss/ssMypage/ssMypageExamRslt/ssMypageExamRsltExamList.do">나의 합격조회</a></li>
+                    <li><a href="/ss/cnt/c_8018/view.do?seq=23">증명서 발급신청</a></li>
+                </ul>
+            </div>
+            <div class="box box_3">
+                <h2>자격증 발급</h2>
+                <ul>
+                    <li><a href="/ss/license/licenseIssueApp.do">발급 신청</a></li>
+                    <li><a href="/ss/ssMypage/ssMypageLicense/licenseIssueState.do">발급 확인</a></li>
+                    <li><a href="/ss/ssLicense/kcertIdnty.do" target="_blank" rel="noopener noreferrer">진위 확인</a></li>
+                </ul>
+            </div>
+            <div class="main_notice_wrap">
+                <div class="main_notice">
+                    <h2>공지사항</h2>
+					<div class="noti-tab-container">
+						<div class="noti-tab" data-tab-jjcode="35" onclick="fn_selectNoti(this)">요양보호사</div>
+						<div class="noti-tab" data-tab-jjcode="26" onclick="fn_selectNoti(this)">간호조무사</div>
+					</div>
+	                <div id="div-notiCont">
+	                    <div id="div-noti-35" style="display: none;">
+	                		
+			                    
+			                
+			                    
+			                
+			                    
+			                
+			                    
+			                
+			                    
+			                
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=4025&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="요양보호사 교육 이수 및 자격증 발급 신청 관련 유의사항 안내">요양보호사 교육 이수 및 자격증 발급 신청 관련 유의사항 안내</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=4024&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2027~2029년도 보건의료인국가시험 시험센터 컴퓨터시험(CBT) 감독관 추천 기관 공모">2027~2029년도 보건의료인국가시험 시험센터 컴퓨터시험(CBT) 감독관 추천 기관 공모</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=4016&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2027년도 요양보호사 자격시험 1~2월 시험 세부일정 공개">2027년도 요양보호사 자격시험 1~2월 시험 세부일정 공개</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=4015&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2027년도 요양보호사 자격시험 시행계획 공고">2027년도 요양보호사 자격시험 시행계획 공고</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3991&amp;&itm_seq_1=2&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="『2026년 요양보호사 양성 표준교재』 출제 적용 시기 안내">『2026년 요양보호사 양성 표준교재』 출제 적용 시기 안내</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+			                    
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3983&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2026년도 요양보호사 자격시험 11~12월 시험 세부일정 공개">2026년도 요양보호사 자격시험 11~12월 시험 세부일정 공개</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+			                
+	                    </div>
+	                    <div id="div-noti-26" style="display: none;">
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3903&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2026년도 간호조무사 자격증 발급 계획 안내">2026년도 간호조무사 자격증 발급 계획 안내</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3889&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2026년도 보건의료인국가시험 외국학교 등 인정심사 신청 안내">2026년도 보건의료인국가시험 외국학교 등 인정심사 신청 안내</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3866&amp;&itm_seq_1=7&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2026년도 간호조무사 국가시험 응시원서 단체접수 매뉴얼 및 엑셀 템플릿 양식 공지">2026년도 간호조무사 국가시험 응시원서 단체접수 매뉴얼 및 엑셀 템플릿 양식 공지</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3857&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="2026년도 간호조무사 국가시험 시행계획 공고">2026년도 간호조무사 국가시험 시행계획 공고</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3824&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="간호조무사 국가시험 출제범위 변경 공지">간호조무사 국가시험 출제범위 변경 공지</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+				                    <ul>
+										<li>
+											<a href="/notice/brd/m_51/view.do?seq=3814&amp;&itm_seq_1=1&amp;&itm_seq_2=0" target="_blank">
+												<div class="no_tit" title="부정행위 온라인 신고센터 안내">부정행위 온라인 신고센터 안내</div>
+											</a>
+										</li>
+				                    </ul>
+			                    
+	                    	
+		                    	
+	                    	
+		                    	
+	                    	
+		                    	
+	                    	
+		                    	
+	                    	
+		                    	
+	                    	
+		                    	
+	                    	
+	                    </div>
+	                </div>
+                    <a href="#" onclick="fn_viewMore();" class="btn_more">더보기</a>
+                </div>
+                <div class="main_link">
+                    <ul>
+                        <li class="green_bg"><a href="/ss/center/centerList.do?seq=8"><span>시험센터<br>안내</span></a></li>
+                        <li class="orange_bg"><a href="/ss/cnt/c_8016/view.do?seq=9&seq=9"><span>CBT<br>체험하기</span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="main_cont">
+    	<div class="guide-tab-container">
+			<div class="guide-tab selected" data-tab-jjcode="35" onclick="fn_selectGuide(this)">요양보호사</div>
+			<div class="guide-tab" data-tab-jjcode="26" onclick="fn_selectGuide(this)">간호조무사</div>
+		</div>
+        <div id="div-guide-35" style="display: block;">
+            <table>
+                <caption>원서접수, 응시표출력, 시험일자, 합격자발표일에 대한 정보가 기재된표</caption>
+                <colgroup>
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">원서접수</th>
+                        <th scope="col">응시표 출력</th>
+                        <th scope="col">시험일자</th>
+                        <th scope="col">합격자 발표(예정)</th>
+                        <th scope="col">응시자 준비물</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span>시험일정 공개일로 부터 <br>시험일 7일전까지</span></td>
+                        <td><span>응시수수료 결제 후 <br>시험일 까지</span></td>
+                        <td><span>상시 <br>※ 센터마다 상이<br>공지사항 - 접수(시험)일정 참고</span></td>
+                        <td><span>다음날 10시 이후 <br>(주말 및 공휴일 제외)</span></td>
+                        <td><span>신분증, 응시표 <br><a href="/ss/cnt/c_8020/view.do?seq=30" style = "color:blue;font-weight: bold;">※인정 신분증 종류</a></span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div id="div-guide-26" style="display: none;">
+            <table>
+                <caption>원서접수, 응시표출력, 시험일자, 합격자발표일에 대한 정보가 기재된표</caption>
+                <colgroup>
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                    <col style="width:20%;">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th scope="col">원서접수</th>
+                        <th scope="col">응시표 출력</th>
+                        <th scope="col">시험일자</th>
+                        <th scope="col">합격자 발표(예정)</th>
+                        <th scope="col">응시자 준비물</th>
+                        <th scope="col">응시자 안내 동영상</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span>상반기 : 2026.1.12.(월)~29.(목)<br>하반기 : 2026.7.13.(월)~30.(목)</span></td>
+                        <td><span>응시수수료 결제 후 <br>시험일 까지</span></td>
+                        <td><span>기간제<br>※ 센터마다 상이<br>(공지사항내 별도 공지)</span></td>
+                        <td><span>상반기 : 2026.3.25.(수)<br>하반기 : 2026.9.23.(수)</span></td>
+                        <td><span>신분증, 응시표 <br><a href="/ss/cnt/c_8020/view.do?seq=30" style = "color:blue;font-weight: bold;">※인정 신분증 종류</a></span></td>
+                        <td><a href="https://youtu.be/aHAlIbXVPqc" style = "color:blue;font-weight: bold;" target="_blank">바로가기</a></span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- // 레이어 메인 팝업 -->
+
+<style>
+.main_popup_box {
+	display: none
+}
+
+@media screen and (min-width:1217px) , print {
+	.main_popup_box {
+		position: absolute;
+		z-index: 100000000;
+		top: 15%;
+/* 		width: 530px 팝업크기 조정 - 팝업이 2개이상일 때 적용 */
+	}
+	.main_popup_box .popup-top {
+		position: relative;
+		height: 35px;
+		padding-right: 50px;
+		background-color: #284885;
+		color: #fff
+	}
+	.main_popup_box .popup-top .btn-close {
+		position: absolute;
+		right: 10px;
+		top: 0;
+		width: 15px;
+		height: 100%;
+		background: url(/images/common/bg_btn_popClose.png) no-repeat center
+	}
+	.main_popup_box .popup-cont {
+		border-width: 5px;
+		border-style: none solid none solid;
+		border-color: #284885;
+/* 		padding: 20px 15px; */
+		background: #fff
+	}
+	.main_popup_box .end-popup {
+		padding: 10px;
+		background-color: #284885;
+		overflow: hidden
+	}
+	.main_popup_box .end-popup a {
+		color: #fff
+	}
+	.main_popup_box .end-popup .fl {
+		float: left
+	}
+	.main_popup_box .end-popup .fr {
+		float: right
+	}
+}
+</style>
+		
+
+<footer id="footer">
+	<div class="ft-tp">
+		<div class="inner-ctr">
+			<ul>
+				<li><a href="/cnt/c_7023/view.do?seq=108" class="font-color-blue3">개인정보처리방침</a></li>
+				<li><a href="/PrivateInfo/brd/m_102/list.do?seq=102">개인정보 목적외 이용·제공 안내</a></li>
+				<li class="dn"><a href="/employee/list.do?seq=79">전화번호 안내</a></li>
+				<li class="dn"><a href="/RelatedSite/brd/m_103/list.do?seq=103">관련기관 안내</a></li>
+				<li class="dn"><a href="/cnt/c_7003/view.do?seq=104">사이트맵</a></li>
+				<li class="dn"><a href="/cnt/c_3054/view.do?seq=64">찾아오시는 길</a></li>
+				<li class="dn"><a href="/EngHome/index.do" target="_blank" title="새창으로 열림">ENGLISH</a></li>
+			</ul>
+		</div>
+	</div>
+	<div class="ft-bm">
+		<div class="l">
+			<address>
+				<div>[본관] 05103 서울특별시 광진구 자양로 45 사업자등록번호 106-82-05880 <span>대표번호 1544-4244</span></div>
+				<div>[별관] 05043 서울특별시 광진구 자양로 126 성지하이츠 2층(원서접수, 면허신청)</div>
+			</address>
+			<small>Copyright &copy; 2007 Korea Health Personnel Licensing Examination Institute. All Rights Reserved</small>
+		</div>
+		<div class="r">
+			<img src="/images/common/img_footer_logo.png" alt="가족친화 우수기관 인증마크">
+		</div>
+	</div>
+</footer>
+	
+
+	<!-- quickmenu 위치 -->
+	<div class="menu-overlay"></div>
+	<div class="care menu-container">
+		<div class="quick-menu">
+			<div class="list-container">
+				<div class="menu-list-header">
+					<div>&#8226;</div>
+					<span>Quick Menu</span>
+					<div>&#8226;</div>
+				</div>
+				<ul class="menu-list">
+					<li><a href="/ss/cnt/c_7015/view.do?seq=13">
+							<div class="img">
+								<img src="/images/quickmenu/icon_acc_care.png" alt="응시원서 접수"
+									class="img_acc" />
+							</div>
+							<p>응시원서 접수</p>
+					</a></li>
+					<li><a
+						href="/ss/ssMypage/ssMypageSheet/ssMypageSheetExamList.do">
+							<div class="img">
+								<img src="/images/quickmenu/icon_loc_care.png" alt="시험일자/장소변경"
+									class="img_loc" />
+							</div>
+							<div class="flex">
+								<p>시험장 선택</p>
+								<span class="normal">(응시원서 수정)</span>
+							</div>
+					</a></li>
+					<li><a
+						href="/ss/ssMypage/ssMypageExamRslt/ssMypageExamRsltExamList.do">
+							<div class="img">
+								<img src="/images/quickmenu/icon_res_care.png" alt="시험결과"
+									class="img_res" />
+							</div>
+							<p>시험결과</p>
+					</a></li>
+					<li><a href="/ss/cnt/c_8018/view.do?seq=23">
+							<div class="img">
+								<img src="/images/quickmenu/icon_cer_care.png" alt="증명서 발급 신청"
+									class="img_cer" />
+							</div>
+							<div class="flex">
+								<p>증명서 발급신청</p>
+								<span class="normal">(성적·합격)</span>
+							</div>
+					</a></li>
+					<li><a href="/ss/license/licenseIssueApp.do?seq=22">
+							<div class="img">
+								<img src="/images/quickmenu/icon_chec_care.png"
+									alt="자격증 신청 (조회)" class="img_chec" />
+							</div>
+							<div class="flex">
+								<p>면허·자격증 신청</p>
+								<span class="normal">(조회)</span>
+							</div>
+					</a></li>
+					<li><a href="/faq/brd/m_52/list.do">
+							<div class="img">
+								<img src="/images/quickmenu/icon_que_care.png" alt="자주하는 질문"
+									class="img_chec" />
+							</div>
+							<div class="flex">
+								<p>자주하는 질문</p>
+							</div>
+					</a></li>
+				</ul>
+			</div>
+			<div class="toggle mb-2r">
+				<div class="menu-btn">
+					<p>Quick Menu</p>
+				</div>
+				<div class="quick-btn">
+					<img src="/images/quickmenu/icon_plus.png" alt="퀵메뉴 버튼"
+						class="icon_plus" />
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- quickmenu 위치 END-->
+	</div>
+	<div class="wrap-loading display-none">
+		<div>
+			<img src="/images/sub/loading_img4.svg" />
+		</div>
+	</div>
+</body>
+</html>

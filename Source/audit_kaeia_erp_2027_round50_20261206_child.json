@@ -1,0 +1,66 @@
+{
+  "checked_at_kst": "2026-12-06T15:28:19+09:00",
+  "qualification": {
+    "id": "P:2018-003772",
+    "name": "관리소ERP운영사",
+    "family": "private",
+    "managing_body": "사단법인 한국주거문화정보협회",
+    "status": "등록완료",
+    "registration_number": "2018-003772"
+  },
+  "pqi_url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=57189",
+  "pqi_2025_one_grade_acquirers": {
+    "grade": "1급",
+    "count": 1124
+  },
+  "source_url": "https://kaeia.or.kr/bbs/board.php?bo_table=news&wr_id=487",
+  "raw_path": "raw/kaeia_erp_2027_round50_20261206_child.html",
+  "source_sha256": "56286c5e76fbc6b9950fefa7b8dd71e3f691e82d9bc834226c104edb1b628ab9",
+  "registration_year_basis": "Notice for 2027-01-10 exam was posted and registration opened in December 2026; source says month/day but omits year in application line.",
+  "conditional_extra_registration": "12월 11일 10:00~12월 14일 16:00, only if cancellations create vacancies; not stored as guaranteed period",
+  "official_result_raw": "2026년 1월 22일 오후 4시 이후",
+  "result_date_reason": "Official text prints 2026-01-22, before 2027-01-10 exam; do not infer a corrected year/day.",
+  "events": [
+    {
+      "grade": "1급",
+      "phase": "written",
+      "phase_raw": "필기",
+      "exam_start_time": "09:30",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-10",
+      "exam_start": "2027-01-10",
+      "result_date": null
+    },
+    {
+      "grade": "1급",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "exam_start_time": "10:40",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-10",
+      "exam_start": "2027-01-10",
+      "result_date": null
+    },
+    {
+      "grade": "2급",
+      "phase": "written",
+      "phase_raw": "필기",
+      "exam_start_time": "09:30",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-10",
+      "exam_start": "2027-01-10",
+      "result_date": null
+    },
+    {
+      "grade": "2급",
+      "phase": "practical",
+      "phase_raw": "실기",
+      "exam_start_time": "10:40",
+      "registration_start": "2026-12-01",
+      "registration_end": "2026-12-10",
+      "exam_start": "2027-01-10",
+      "result_date": null
+    }
+  ],
+  "shared_database_modified": true
+}

@@ -1,0 +1,1144 @@
+
+ 
+
+
+
+
+
+ 
+  
+
+
+
+
+ 
+
+  
+
+   
+          
+ 
+
+ 
+  
+
+
+ 
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>  
+   
+
+
+
+
+
+ 
+  
+
+
+
+
+ 
+
+  
+
+  
+           
+ 
+    <meta charset="utf-8">  
+    <meta name="robots" content="index, follow" />
+      
+    <title>사회통합정보망</title> 
+
+	<link rel="stylesheet" type="text/css" href="/ext/style/import.css"/>
+	<link rel="stylesheet" type="text/css" href="/ext/style/alertstyle.css"/>
+	<script
+    src="https://www.socinet.go.kr/ext/netfunnel-statics/agents/client/javascript/netfunnel-javascript-agent.js"
+    data-nf-server-url="https://wait.visa.go.kr"
+    data-nf-setting-url="https://wait.visa.go.kr/assets/nf-setting/1/nf-setting.json"
+    data-nf-vwr-page-url="https://www.socinet.go.kr/ext/netfunnel-statics/assets/vwr-page/1/index.html"
+    data-nf-error-page-url="https://www.socinet.go.kr/ext/netfunnel-statics/assets/vwr-page/error/errorPage.html"
+    data-nf-retry-count="0"
+    data-nf-network-timeout="3000"
+    data-nf-return-key="false"></script>
+ 
+    <link rel="stylesheet" type="text/css" href="/ext/style/p_common.css"/>  
+    <link rel="stylesheet" type="text/css" href="/ext/style/SociStyle.css"/> 
+    <link rel="stylesheet" type="text/css" href="/ext/soci/css/style.css"/>
+    <script type="text/javascript" src="/ext/script/JControl.js"></script>  
+	
+<script type="text/javascript">
+//<![CDATA[  
+var messages = new JMessage();
+function JMessage() {
+    this.init; 
+    this.messages;
+    
+    this.get = function(id, args) {
+                   if (!this.init) {
+                       this.messages = new Array();
+                       this.messages["JSM-1001"] = "저장하시겠습니까?";
+                       this.messages["JSM-1002"] = "아이디";
+                       this.messages["JSM-1003"] = "삭제하시겠습니까?";
+                       this.messages["JSM-1004"] = "{0} 입력해야 합니다.";
+                       this.messages["JSM-1005"] = "{0}의 크기는 {1}이여야 합니다";
+                       this.messages["JSM-1006"] = "{0}의 크기는 {1}과 {2} 사이여야 합니다";
+                       this.messages["JSM-1007"] = "{0}에는 다음(', ., \) 특수 문자는 입력할 수 없습니다";
+                       this.messages["JSM-1008"] = "{0}에는 숫자만을 입력해야 합니다";
+                       this.messages["JSM-1009"] = "{0}의 숫자는 {1}이여야 합니다";
+                       this.messages["JSM-1010"] = "{0}의 숫자는 {1} {2} 사이여야 합니다";
+                       this.messages["JSM-1011"] = "{0} 선택해야 합니다";
+                       this.messages["JSM-1012"] = "선택할 수 있는 {0}의 수는 {1} 입니다";
+                       this.messages["JSM-1013"] = "선택할 수 있는 {0}의 수는 {1} {2} 사이여야 합니다";
+                       this.messages["JSM-1014"] = "{0}의 금액은 {1}이여야 합니다";
+                       this.messages["JSM-1015"] = "{0}의 금액는 {1} {2} 사이여야 합니다";
+                       this.messages["JSM-1016"] = "{0} 올바르게 입력하여 주십시오";
+                       this.messages["JSM-1017"] = "입력하신 {0} 전자우편주소로 유효하지 않습니다. 다시 입력하여 주십시오!";
+                       this.messages["JSM-1018"] = "입력하신 {0} 날짜로 유효하지 않습니다. 다시 입력하여 주십시오!";
+                       this.messages["JSM-1019"] = "{0}의 날짜는 {1} 이전 이어야 합니다";
+                       this.messages["JSM-1020"] = "{0}의 날짜는 {1} 이후 이어야 합니다";
+                       this.messages["JSM-1021"] = "선택할 수 있는 {0}의 날짜는 {1} {2} 사이여야 합니다";
+                       this.messages["JSM-1022"] = "올바른 파일명이 아닙니다. 파일을 다시 입력해 주시기 바랍니다";
+                       this.messages["JSM-1023"] = "{0}에 대한 파일을 첨부해야 합니다";
+                       this.messages["JSM-1024"] = "{0}에 대한 첨부 가능한 파일의 확장자는 {1} 입니다";
+                       this.messages["JSM-1025"] = "{0}에 대하여 확장자가 {1}인 파일은 첨부가 금지되어 있습니다";
+                       this.messages["JSM-1026"] = "입력하신 {0} Crontab 표현식으로 유효하지 않습니다. 다시 입력하여 주십시오!";
+                       this.messages["JSM-1027"] = "{0}의  {1} 올바른 속성 표현식이 아닙니다";
+                       this.messages["JSM-1028"] = "{0}의 속성  {1} 필요합니다";
+                       this.messages["JSM-1029"] = "관련 답글도 함께 삭제됩니다. 삭제하시겠습니까?";
+                       this.messages["JSM-1030"] = "저장되었습니다.";
+                       this.messages["FILE_UPLOAD_EXT_BIMG"] = "업로드가 가능한 확장자는 jpg, jpeg 입니다.";
+                       this.messages["DEL"] = "삭제";
+                       this.messages["FILE_UPLOAD_LIMIT_BIMG"] = "첨부 파일의 용량은 최대 95 kilobytes 입니다.";
+                       this.messages["FILE_UPLOAD_LIMIT_OTHER"] = "첨부 파일의 용량은 최대 1024 kilobytes 입니다.";
+                       this.init = true;
+                   }
+                   var message = this.messages[id];
+                   if (!message) {
+                       return id;
+                   }
+                   if (args) {
+                       if (typeof args == "object" && args.length) {
+                           for (var i = 0; i < args.length; i++) {
+                               var pattern = new RegExp("\\{" + i + "\\}", "g"); 
+                               message = message.replace(pattern, args[i]);
+                           }
+                       } else {
+                           message = message.replace(/\{0\}/g, args);
+                       }
+                   }
+                   return message;
+               };
+
+    this.alert = function(id, args) {
+                     alert(this.get(id, args));
+                 }
+}
+
+
+
+
+/* 내부함수 (한글 종성체크) */
+function isJongsong(wd) {
+    var INDETERMINATE = 0;
+    var NOJONGSONG = 1;
+    var JONGSONG = 2;
+
+    word = new String(wd);                    /* 숫자가 들어오는 등에 대비해 무조건 문자열로 바꿈 */
+    numStr1 = "013678lmnLMN";                 /* '조' 전까지는 0이 받침이 있는걸로 나옴 */
+    numStr2 = "2459aefhijkoqrsuvwxyzAEFHIJKOQRSUVWXYZ";
+    /* bdgpt들은 읽기에 따라 받침이 있기도 하고 없기도 한다고 판단. */
+    /* 대문자는 단독으로 읽을 때를 감안하면 받침 있다고 확정되는 것이 더 적음. */
+    
+    if (word == null || word.length < 1) {
+        return INDETERMINATE;
+    }
+    
+    lastChar = word.charAt(word.length - 1);
+    lastCharCode = word.charCodeAt(word.length - 1);
+    
+    if (numStr1.indexOf(lastChar) > -1) {
+        return JONGSONG;
+    }else if (numStr2.indexOf(lastChar) > -1) {
+        return NOJONGSONG;
+    }
+    
+    if (lastCharCode<0xac00 || lastCharCode>0xda0c) {
+        return INDETERMINATE;
+    }
+    else{
+        lastjongseong = (lastCharCode - 0xAC00) % (21*28) % 28  ;
+        
+        if (lastjongseong == 0){
+            return NOJONGSONG;
+        }else{
+            return JONGSONG;
+        }
+    }
+}
+
+/* 내부함수 (을/를) */
+function ul(s) {
+	
+
+    var ul0 = new Array("(을)를", "를", "을");
+    return s + ul0[isJongsong(s)];
+}
+
+/* 내부함수 (이/가) */
+function ka(s){
+	
+
+    var ka0 = new Array("(이)가", "가", "이");
+    return s + ka0[isJongsong(s)];
+}
+
+/* 내부함수 (은/는) */
+function un(s){
+	
+
+    var un0 = new Array("(은)는", "는", "은");
+    return s + un0[isJongsong(s)];
+}
+
+/* 내부함수 (와/과) */
+function wa(s){
+	
+
+    var arr = new Array("(와)과", "와", "과");
+    return s + arr[isJongsong(s)];
+}
+
+
+
+
+//*** 월 입력 형식 체크(1~12) ***//        
+function chkMonth(obj){
+    var month = obj.value;
+    month = parseInt(month,10);
+    
+    if(month > 12 || month < 1){
+        alert("월 입력 형식이 맞지 않습니다.");
+        obj.value = ""; // 데이터 초기화
+        eval(obj).focus();
+    }
+} 
+
+//*** 월 입력 형식 체크(0~12) ***//        
+function chkMonth_zero(obj){
+    var month = obj.value;
+    month = parseInt(month,10);
+    
+    if(month > 12 || month < 0){
+        alert("월 입력 형식이 맞지 않습니다.");
+        obj.value = ""; // 데이터 초기화
+        eval(obj).focus();
+    }
+} 
+//]]>
+</script>
+  
+    <script type="text/javascript" src="/ext/script/JDom.js"></script> 
+    <script type="text/javascript" src="/ext/script/JForm.js"></script>
+    <script type="text/javascript" src="/ext/script/JPopup.js"></script>
+
+    <script type="text/javascript" src="/ext/script/JUtil.js"></script>
+    <script type="text/javascript" src="/ext/script/JValidation.js"></script>
+    <script type="text/javascript" src="/ext/script/JHunetValidation.js"></script>
+    <script type="text/javascript" src="/ext/script/JHunetComm.js"></script>
+    <script type="text/javascript" src="/ext/script/JUpload.js"></script>
+    
+    
+	<script type="text/javascript" src="/ext/script/jquery.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery-1.7.1.min.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery.form.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery-ui-1.10.4.custom.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery.selectric.js"></script>
+	<script type="text/javascript" src="/ext/script/jquery.bxslider.js"></script>
+	<script type="text/javascript" src="/ext/script/palaceholders.js"></script>
+	<script type="text/javascript" src="/ext/script/ui.js"></script>
+	
+    
+    <script type="text/javascript">
+            
+    <!--                   
+    var isAjax = false;
+    function autoBlur(){ 
+      if(event.srcElement.tagName=="A"||event.srcElement.tagName=="IMG") 
+      document.body.focus(); 
+    } 
+      //document.onfocusin=autoBlur;      
+      
+    function noAction(){
+        return false;
+    }
+    document.oncontextmenu=noAction;
+    document.ondragstart=noAction;    
+    //-->        
+    </script>         
+      
+
+<script language="javascript" type="text/javascript">
+window.addEventListener("load", function(){
+	nfStop({
+		projectKey:"service_1",
+		segmentKey:"nf_soci_login_key"
+	}, function(response){
+	})
+});
+
+//<![CDATA[  
+function getCookie( name ) {
+    var nameOfCookie = name + "="; 
+    var x = 0; 
+    while ( x <= document.cookie.length ) { 
+        var y = (x+nameOfCookie.length); 
+        if ( document.cookie.substring( x, y ) == nameOfCookie ) { 
+            if ( (endOfCookie=document.cookie.indexOf( ";", y )) == -1 ) 
+            endOfCookie = document.cookie.length; 
+            return unescape( document.cookie.substring( y, endOfCookie ) ); 
+        } 
+        x = document.cookie.indexOf( " ", x ) + 1; 
+        if ( x == 0 ) 
+        break; 
+    } 
+    return ""; 
+}
+
+function goPopup(){
+    url2 = "/sPopup/UsrInfoPttPlcyRPopup.jsp";
+    ws2 = formatWindowProperty1("0", "0", "1200", "900", "yes");
+    window.open(url2, 'Poster2', ws2);
+}
+
+function gotoSurveyPopup(){
+    ws2 = formatWindowProperty1("0", "0", "800", "900", "yes");
+    window.open('https://www.visa.go.kr/biz/cc/po/openPollInfoPopUp.do?SURVEY_SEQ=15', 'Poster2', ws2);
+}
+
+var today = new Date();
+var currentTime;
+var year = today.getFullYear() + '';
+var month = today.getMonth() + 1 + '';
+var date = today.getDate() + '';
+var hours = today.getHours() + '';
+var minutes = today.getMinutes() + '';
+var seconds = today.getSeconds() + '';
+
+month = month.length == 1 ? '0' + month : month;
+date = date.length == 1 ? '0' + date : date;
+hours = hours.length == 1 ? '0' + hours : hours;
+minutes = minutes.length == 1 ? '0' + minutes : minutes;
+seconds = seconds.length == 1 ? '0' + seconds : seconds;
+currentTime = Number(year + month + date + hours + minutes + seconds);
+  
+var url = "";  
+var ws = "";
+ 
+
+if( currentTime > 20260831235959 && currentTime <= 20991231000000 ){
+    var open_pop;                                                                                                    
+    var open_pop1;
+    //오늘하루열지않음    
+    if ( getCookie( "popupPreview" ) != "done" ) { 
+
+//         url = "/soci/comm/board/BoardPopup.jsp?bbs_id=1";
+//         ws = formatWindowProperty1("650", "0", "600", "300", "no");
+//         window.open(url, 'Poster3', ws);
+        //팝업 하나더 띄우기
+        
+        if( currentTime > 2026010270000 && currentTime <= 20261107180000 ) {
+	        url1 = "/soci/comm/board/BoardPopup6.jsp";
+	        ws6 = formatWindowProperty1("650", "370", "650", "270", "no");
+	        open_pop = window.open(url1, 'BoardPopup6', ws6);
+
+       	}
+        
+        if( currentTime > 2026010270000 && currentTime <= 20261028213000 ) {
+	        url1 = "/soci/comm/board/BoardPopup1.jsp";
+	        ws1 = formatWindowProperty1("650", "370", "650", "360", "no");
+	        open_pop = window.open(url1, 'Poster6', ws1);
+
+       	}
+        
+        if( currentTime > 20260313090000 && currentTime <= 20261030235959 ) {
+	        url1 = "/soci/comm/board/BoardPopup5.jsp";
+	        ws1 = formatWindowProperty1("650", "370", "650", "240", "no");
+	        open_pop = window.open(url1, 'Poster10', ws1);
+
+       	}
+        
+        if( currentTime > 20250923090000 && currentTime <= 20251025233000 ) {
+	        url1 = "/pPopup/Poster2.jsp";
+	        ws1 = formatWindowProperty1("650", "0", "720", "1050", "no");
+	        open_pop = window.open(url1, 'Poster7', ws1);
+
+       	}
+        
+        if( currentTime > 20261010123000 && currentTime <= 20261101123000 ) {
+	        url1 = "/pPopup/Poster.jsp";
+	        ws1 = formatWindowProperty1("650", "0", "470", "690", "no");
+	        open_pop = window.open(url1, 'Poster8', ws1);
+
+       	}
+        
+    }
+}
+
+
+if( currentTime > 20260818235959 && currentTime <= 20261008180000 ){
+	url1 = "/soci/comm/board/BoardPopup4.jsp";
+	ws1 = formatWindowProperty1("650", "350", "600", "220", "no");
+	open_pop1 = window.open(url1, 'Poster9', ws1);
+}
+
+
+if( currentTime > 20260831235959 && currentTime <= 20991231000000 ){
+	url1 = "/soci/comm/board/BoardPopup2.jsp";
+	ws1 = formatWindowProperty1("650", "370", "600", "270", "no");
+	open_pop1 = window.open(url1, 'Poster4', ws1);
+}
+
+
+if( currentTime > 20260831235959 && currentTime <= 20991231000000 ){
+	url1 = "/soci/comm/board/BoardPopup3.jsp";
+	ws1 = formatWindowProperty1("600", "0", "670", "550", "no");
+	open_pop1 = window.open(url1, 'Poster5', ws1);
+}
+
+
+
+function fncMoveMenu(Type){
+	var sForm = document.sForm;
+	var url = "";
+	
+	
+	alert("로그인 하지 않았습니다. 로그인 해주시기 바랍니다.");
+	url = "/soci/login/SyLogin.jsp"
+	
+	if(url == ""){
+		alert("비정상적인 접근 입니다.");
+		return;
+	}
+	location.href = url;
+}
+
+//]]>
+</script>
+
+</head>
+
+<body onload="" onunload="" class="bodyback">
+<script type="text/javascript">
+<!--
+var d = new Date();
+d.setYear(2100);
+//-->
+</script>
+
+<script type="text/javascript" src="/ext/script/JUtil.js"></script>
+
+
+    <script type="text/javascript">
+    <!--
+    setCookie("LANG", "KR", d.toGMTString());
+    //-->
+    </script>
+ 
+                                    
+        
+
+
+
+
+
+
+
+<script type="text/javascript">   
+
+
+function doPrivacyAjax(request){
+    var response = request.responseXML.documentElement;
+    var code = getItem(response);
+    var session = code.getProperty("session");
+    
+    if(session == 'logout') {
+    	location.href = "/SociLogout.do";
+    }
+    
+	$("#dialog-message").dialog('close');
+	location.reload();
+}
+
+
+</script>
+
+
+<div id="wrap"> 
+    <!-- new-container -->
+    <div id="new-container" class="main"> 
+	
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">        
+//<![CDATA[
+//최상위 메뉴 핸들링
+function mouseAction1Depth(id,img,leftWidth,act) {
+    var menuForm = document.all || document.getElementsByTagName('*');          
+    mouseOverImg(id, img, act);
+    if(act == 'on') {
+        initMenu();  
+        if(id == 'S_SM_AN'){
+            leftWidth = parseInt(leftWidth)-250;
+        }else if (id == 'S_SY_AN'){
+            leftWidth = parseInt(leftWidth)-50;
+        }
+        position2depth(id, img, leftWidth, act);
+    } else if(act == 'off') {
+    }
+}
+
+//두번째 메뉴 핸들링
+function mouseAction2Depth(id, img, act) {
+    var menuForm = document.all || document.getElementsByTagName('*');
+    var onImg = img.replace('_off.gif', '_on.gif');
+    mouseOverImg(id, img, act);
+}
+
+//모든 메뉴 초기화
+function initMenu() {
+    var menuForm = document.all || document.getElementsByTagName('*');
+	
+	if(menuForm['S_SY_SIP']){
+        menuForm['S_SY_SIP'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_GIM']){
+        menuForm['S_SY_GIM'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_HS']){
+        menuForm['S_SY_HS'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_MP']){
+        menuForm['S_SY_MP'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_CITI']){
+        menuForm['S_SY_CITI'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_AN']){
+        menuForm['S_SY_AN'].style.display = 'none';
+    }
+	
+	if(menuForm['S_SY_MJ']){
+        menuForm['S_SY_MJ'].style.display = 'none';
+    }
+	
+}
+    
+//최상위 메뉴 마우스 오버시 처리
+function mouseOverImg(id, img, act) {
+    var menuForm = document.all || document.getElementsByTagName('*');
+   	
+    menuForm["S_SY_SIP_img"].src = '/ext/soci/images/top/menu01_off.gif';
+	
+    menuForm["S_SY_GIM_img"].src = '/ext/soci/images/top/menu02_off.gif';
+	
+    menuForm["S_SY_HS_img"].src = '/ext/soci/images/top/menu03_off.gif';
+	
+    menuForm["S_SY_MP_img"].src = '/ext/soci/images/top/menu04_off.gif';
+	
+    menuForm["S_SY_CITI_img"].src = '/ext/soci/images/top/menu04_off.gif';
+	
+    menuForm["S_SY_AN_img"].src = '/ext/soci/images/top/menu05_off.gif';
+	
+    menuForm["S_SY_MJ_img"].src = '/ext/soci/images/top';
+	
+    menuForm[id+'_img'].src = img.replace('_off.gif', '_on.gif');
+}
+
+function position2depth(id, img, leftWidth ,act) {
+    var menuForm = document.all || document.getElementsByTagName('*');
+    if(menuForm[id]) {
+        menuForm[id].style.left = leftWidth + 'px';
+		if (id != "S_SM_SEARCH") {
+			menuForm[id].style.width = (1000 - leftWidth) + 'px';
+        }else{
+            menuForm[id].style.width = '858px';
+        }
+        menuForm[id].style.display = 'inline-block';
+        menuForm[id].style.position = 'absolute';
+    }
+}
+
+function isLoginCheck() {
+	var id = '';
+    if(id == '') {
+        alert("로그인 하지 않았습니다. 로그인 해주시기 바랍니다.");
+        
+        location.href = "/soci/main/main.jsp?MENU_TYPE=S_TOP_SY";
+        
+    }else{
+        location.href = "/soci/myPage/stst/sy/SyMyStstForm.jsp?q_global_menu_id=S_MP_SUB01";
+    }
+}
+
+function moveLoginPage() {
+    var id = '';
+    if(id == '') {
+    	alert("로그인 하지 않았습니다. 로그인 해주시기 바랍니다.");
+        
+        location.href = "/soci/main/main.jsp?MENU_TYPE=S_TOP_SY";
+        
+    }    
+}
+
+function logout() {
+
+
+    var Form = document.forms[0];
+
+        Form.loginYS.value = "logout";
+        Form.action = "/SociLogout.do";
+        Form.submit();
+
+} 
+
+function mouseSmSearchOut(){
+    S_SM_SEARCH.style.display = "none";
+}
+
+
+function secureCheck(val,run_function){
+
+	if(val==""){
+		goSecurePopup(run_function);
+		return "";
+	}
+	else if(val=="N"){
+		return "N";
+	}
+	else if(val=="Y"){
+		return "Y";
+	}
+}
+
+function goSecurePopup(val){
+	var pageName = "";
+	var tempPageName = window.location.href;
+	var strPageName = tempPageName.split("/");
+	scrn_id = strPageName[strPageName.length-1].split("?")[0];
+	var scrn_nm = $.trim($(".navi span").text());   //메뉴명
+
+	if(val !="" && val !== undefined){
+		val = val.replace("''","_");
+	}
+	else if(val === undefined){
+		val = "";
+	}
+	url1 = "/sPopup/SecurePopup.jsp?scrn_id="+scrn_id+"&scrn_nm="+scrn_nm+"&run_function="+val;
+	var ws1 = formatWindowProperty1(100, 100, 550,280);
+	window.open(url1, 'securePop', ws1);
+}
+
+// 조기적응프로그램 일정관리 부분 개인정보 임시
+function secureCheckHapp(val,run_function){
+
+	if(val==""){
+		goSecurePopupHapp(run_function);
+		return "";
+	}
+	else if(val=="N"){
+		return "N";
+	}
+	else if(val=="Y"){
+		return "Y";
+	}
+}
+
+//조기적응프로그램 일정관리 부분 개인정보 임시
+function goSecurePopupHapp(val){
+	var pageName = "";
+	var tempPageName = window.location.href;
+	var strPageName = tempPageName.split("/");
+	scrn_id = strPageName[strPageName.length-1].split("?")[0];
+	var scrn_nm = "일정관리";   //메뉴명
+
+	if(val !="" && val !== undefined){
+		val = val.replace("''","_");
+	}
+	else if(val === undefined){
+		val = "";
+	}
+	url1 = "/sPopup/SecurePopup.jsp?scrn_id="+scrn_id+"&scrn_nm="+scrn_nm+"&run_function="+val;
+	var ws1 = formatWindowProperty1(100, 100, 550,280);
+	window.open(url1, 'securePop', ws1);
+}
+
+//]]>
+</script>
+<input type="hidden"   id="secure_check_yn"  name="secure_check_yn"  value="">
+
+
+
+
+
+
+
+                            <!-- 헤더 시작(new-header) -->
+                            <div id="new-header">
+                            	<div class="guide-nuri-box">
+									<div class="inner">
+										<span> <img src="/ext/soci/images2/common/top_direct1.png" alt="태극기"> 이 누리집은 대한민국 공식 전자정부 누리집입니다. </span>
+									</div>
+								</div>
+                                <!-- skipnavi -->
+                                <ul id="skipNavi">
+                                    <li><a href="#new-contentsBody">본문 바로가기</a></li>
+                                </ul>
+                                <!--// skipnavi -->
+
+                                <!--마이페이지-->
+                                <div id="Area-mypage">
+                                    <form method="post" name="languageForm" id="languageForm">
+                                        <!-- 로고 -->
+                                        <h1 class="hide">로고</h1>
+                                        <div class="logo"><a href="/soci/main/main.jsp?MENU_TYPE=S_TOP_SY" title="법무부|사회통합정보망 Socinet Immigration &amp; Social Integration Network"><img src="/ext/soci/images2/common/img_logo.png" alt="법무부|사회통합정보망 Socinet Immigration &amp; Social Integration Network" /></a></div>
+                                        <!--// 로고 -->
+
+                                        <!-- 마이페이지 -->
+                                        <h2 class="hide">마이페이지</h2>
+                                        
+                                        <div class="mypage">
+                                            <ul>
+                                                <li><a href="/soci/main/main.jsp?MENU_TYPE=S_TOP_SY" title="홈" class="home"><img src="/ext/soci/images2/main/btn_home.png" alt="홈"/></a></li>
+                                                <li><a href="/soci/login/SyLogin.jsp" title="회원로그인">회원로그인(Log in)</a></li>
+                                                <li><a href="/soci/main/opmain.jsp?MENU_TYPE=S_TOP_OP" title="운영기관로그인">운영기관로그인</a></li>
+                                                <li><a href="/soci/main/gsmain.jsp?MENU_TYPE=S_TOP_GS" title="강사로그인">강사로그인</a></li>
+                                                <li><a href="/soci/mem/join/sy/ServiceForm.jsp?q_global_menu_id=S_MJ_SUB01" title="회원가입">회원가입(join membership)</a></li>
+<!--                                                 <li><a href="/soci/comm/sitemap/SiteMap_sy.jsp" title="사이트맵" class="sitemap">사이트맵(siteMap)</a></li> -->
+                                            </ul>
+                                        </div>
+                                        
+                                        <!-- 마이페이지 -->
+                                    </form>
+                                </div>
+                                <!--// 마이페이지 -->
+
+                                <!-- 대메뉴 -->
+                                <div class="container_navi" id="Area_container_navi">
+                                    <div class="navi">
+                                        <div class="navi_menu">
+                                            <ul class="menu">
+                                                <li class="navi_li"> <a href="#none" class="menu"><span class="title">사회통합프로그램</span><img class="navi_sub_img" src="/ext/soci/images2/menu/nv_menu_.gif" alt="" /></a>
+                                                    <div class="navi_sub navi_sub0 off" id="submenu0">
+                                                        <ul class="smenu">
+                                                            <li><a href="/soci/contents/PgmIntrPurp.jsp?q_global_menu_id=S_SIP_SUB01">도입취지<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmCosCopl.jsp?q_global_menu_id=S_SIP_SUB02">과정 및 이수시간<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmApplStep.jsp?q_global_menu_id=S_SIP_SUB03">신청절차<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmBaseValu.jsp?q_global_menu_id=S_SIP_SUB04">기본소양평가<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmTecrBook.jsp?q_global_menu_id=S_SIP_SUB05">강사 및 교재<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmOperStan.jsp?q_global_menu_id=S_SIP_SUB06">지정기준<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/oper/mgmt/sy/SyOperOrgnList.jsp?q_global_menu_id=S_SIP_SUB07">운영기관현황<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmConnUser.jsp?q_global_menu_id=S_SIP_SUB12">연계과정<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/contents/PgmConnLt.jsp?q_global_menu_id=S_SIP_SUB13">영주·귀화신청안내<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');">단계배정<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');">과정신청<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');">평가신청<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="" /></a></li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="navi_li"> <a href="#none" class="menu"><span class="title">국제결혼안내프로그램</span><img class="navi_sub_img" src="/ext/soci/images2/menu/nv_menu_.gif" alt="" /> </a>
+                                                    <div class="navi_sub navi_sub1 off" id="submenu1">
+                                                        <ul class="smenu">
+                                                            <li><a href="/soci/contents/PgmIntrMarr.jsp?q_global_menu_id=S_GIM_SUB01">국제결혼안내프로그램 소개<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');">국제결혼안내프로그램 신청<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="navi_li"> <a href="#none" class="menu"><span class="title">조기적응프로그램</span><img class="navi_sub_img" src="/ext/soci/images2/menu/nv_menu_.gif" alt="" /> </a>
+                                                    <div class="navi_sub navi_sub2 off" id="submenu2">
+                                                        <ul class="smenu">
+                                                            <li><a href="/soci/contents/PgmHappStar.jsp?q_global_menu_id=S_HS_SUB01"><img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" />조기적응프로그램 소개</a></li>
+                                                            
+                                                            <li><a href="/soci/happ/appl/sy/SyHappPlanList.jsp?q_global_menu_id=S_HS_SUB02"><img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" />일정조회</a></li>
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');"><img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" />참여신청</a></li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <!-- 수정일 : 23.12.26 조영혜 수정내용 : 포탈-통합시민교육 프로그램 상단탭 주석처리. 추후 주석 제거 요망  -->
+                                                <li class="navi_li"> <a href="#none" class="menu"><span class="title">통합시민교육프로그램</span><img class="navi_sub_img" src="/ext/soci/images2/menu/nv_menu_.gif" alt="" /> </a>
+                                                    <div class="navi_sub navi_sub3 off" id="submenu3">
+                                                        <ul class="smenu">
+                                                            <li><a href="/soci/contents/PgmIntrCitizen.jsp?q_global_menu_id=S_CITI_SUB01">통합시민교육프로그램 소개<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            
+                                                            <li><a href="/soci/login/SyLogin.jsp" onclick="javascript:alert('로그인 하지 않았습니다. 로그인 해주시기 바랍니다.');">통합시민교육프로그램 신청<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="navi_li"> <a href="#none" class="menu"><span class="title">알림마당</span><img class="navi_sub_img" src="/ext/soci/images2/menu/nv_menu_.gif" alt="" /></a>
+                                                    <div class="navi_sub navi_sub4 off" id="submenu4">
+                                                        <ul class="smenu">
+                                                            <li><a href="/soci/comm/board/BoardList.jsp?q_global_menu_id=S_AN_BOARD">공지사항<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/board/BoardList.jsp?q_global_menu_id=S_AN_SUB02&amp;q_bbs_spc=files">자료실<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/board/BoardList.jsp?q_global_menu_id=S_AN_SUB03&amp;q_bbs_spc=role">관련규정<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/faq/FaqList.jsp?q_global_menu_id=S_AN_FAQ">FAQ<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/qna/QnaList.jsp?q_global_menu_id=S_AN_QNA">Q&amp;A<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/board/CertifiCheckForm.jsp?q_global_menu_id=S_AN_CHECK">증명서 확인<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            
+                                                            <li><a href="/soci/comm/board/FormatBoardList.jsp?q_global_menu_id=S_AN_FORMAT">민원서식<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                            <li><a href="/soci/comm/qna/OpQnaList.jsp?q_global_menu_id=S_AN_OPQNA">운영기관 공지<img src="/ext/soci/images2/menu/nv_s1-1.gif" alt="공백" /></a></li>
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!--// 대메뉴 -->
+
+                                 
+</div>
+
+
+<script type="text/javascript"> 
+
+</script>
+	<form name="sForm" action="main.jsp" method="post">
+	  	<!-- wrap -->
+		<!-- new-contentsBody -->
+        <div id="new-contentsBody"> 
+            <!-- new-mainVisual -->
+            <div id="new-mainVisual"> 
+                <!-- content-1 --> 
+                <div id="content-1">
+                    <div class="cont1"> 
+                        <!-- bxslider --> 
+                        <div class="slider" id="slider" style="visibility: hidden; opacity:0;">
+                            <ul class="bxslider">
+                            	
+                            	
+                            	
+	                            	
+		                            	<li> <img src="/ext/soci/images2/main/bg_main2.png" alt="사회통합정보망 soci-net" />
+		                                  	<div class="rolling-div2">
+		                                        <ul>
+		                                            <li class="rolling2-title"><span>사회통합프로그램 참여자 교육수수료 알림</span></li>
+		                                            <li class="rolling2-txt">
+		                                                <pre>사회통합프로그램 참여자 교육수수료 알림</pre>
+		                                            </li>
+		                                            <li>
+		                                            	<span class="notice-detail"><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3929&amp;q_global_menu_id=S_AN_BOARD" title="자세히보기">자세히보기</a></span>
+		                                           	</li>
+		                                        </ul>
+		                                    </div>
+		                                </li>
+	                                
+		                            	<li> <img src="/ext/soci/images2/main/bg_main2.png" alt="사회통합정보망 soci-net" />
+		                                  	<div class="rolling-div2">
+		                                        <ul>
+		                                            <li class="rolling2-title"><span>조기적응프로그램 신청 유의사항 안내</span></li>
+		                                            <li class="rolling2-txt">
+		                                                <pre>조기적응프로그램 신청 유의사항 안내</pre>
+		                                            </li>
+		                                            <li>
+		                                            	<span class="notice-detail"><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3928&amp;q_global_menu_id=S_AN_BOARD" title="자세히보기">자세히보기</a></span>
+		                                           	</li>
+		                                        </ul>
+		                                    </div>
+		                                </li>
+	                                
+		                            	<li> <img src="/ext/soci/images2/main/bg_main2.png" alt="사회통합정보망 soci-net" />
+		                                  	<div class="rolling-div2">
+		                                        <ul>
+		                                            <li class="rolling2-title"><span>사용자 계정 및 비밀번호 관리 철저 안내</span></li>
+		                                            <li class="rolling2-txt">
+		                                                <pre>사용자 계정 및 비밀번호 관리 철저 안내</pre>
+		                                            </li>
+		                                            <li>
+		                                            	<span class="notice-detail"><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3927&amp;q_global_menu_id=S_AN_BOARD" title="자세히보기">자세히보기</a></span>
+		                                           	</li>
+		                                        </ul>
+		                                    </div>
+		                                </li>
+	                                
+		                            	<li> <img src="/ext/soci/images2/main/bg_main2.png" alt="사회통합정보망 soci-net" />
+		                                  	<div class="rolling-div2">
+		                                        <ul>
+		                                            <li class="rolling2-title"><span>2026년도 사회통합프로그램 기본소양평가 일정</span></li>
+		                                            <li class="rolling2-txt">
+		                                                <pre>2026년도 사회통합프로그램 기본소양평가 일정</pre>
+		                                            </li>
+		                                            <li>
+		                                            	<span class="notice-detail"><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3795&amp;q_global_menu_id=S_AN_BOARD" title="자세히보기">자세히보기</a></span>
+		                                           	</li>
+		                                        </ul>
+		                                    </div>
+		                                </li>
+	                                
+		                            	<li> <img src="/ext/soci/images2/main/bg_main2.png" alt="사회통합정보망 soci-net" />
+		                                  	<div class="rolling-div2">
+		                                        <ul>
+		                                            <li class="rolling2-title"><span>교육수수료 결제 방법 안내</span></li>
+		                                            <li class="rolling2-txt">
+		                                                <pre>교육수수료 결제 방법 안내문</pre>
+		                                            </li>
+		                                            <li>
+		                                            	<span class="notice-detail"><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3661&amp;q_global_menu_id=S_AN_BOARD" title="자세히보기">자세히보기</a></span>
+		                                           	</li>
+		                                        </ul>
+		                                    </div>
+		                                </li>
+	                                
+                                
+                            </ul>
+                        </div>
+                        <!--// bxslider --> 
+                    </div>
+                </div>
+                <!--// content-1 --> 
+                
+                <!-- group-info -->
+                <div class="group-info">
+                    <h3 class="hide">메인화면 메뉴</h3>
+                    <div class="serviceBoxafter">
+                    	<a href="/soci/contents/PgmApplStep.jsp?q_global_menu_id=S_SIP_SUB03" class="btnBannerA">사회통합프로그램<br />신청안내</a> 
+                    	<a href="#" class="btnBannerB" onclick="fncMoveMenu('val');">귀화대상자 종합평가<br />신청</a> 
+                        <a href="#" class="btnBannerC" onclick="fncMoveMenu('val');">사회통합프로그램<br />평가신청</a> 
+                        <a href="#" class="btnBannerD" onclick="fncMoveMenu('edu');">사회통합프로그램<br />과정신청</a> 
+                        <a href="#" class="btnBannerE" onclick="fncMoveMenu('happ');">조기적응프로그램<br />신청</a> 
+                        <a href="#" class="btnBannerF" onclick="fncMoveMenu('marr');">국제결혼 안내 프로그램<br />신청</a>
+                     </div>
+                </div>
+                <!--// group-info --> 
+            </div>
+            <!--// new-mainVisual --> 
+            
+            <!-- new-tabBox -->
+            <div id="new-tabBox"> 
+                <!-- 제목 -->
+                <!-- Area-board -->
+                <div id="Area-board"> 
+                    <!-- AreaBox -->
+                    <div id="AreaBox"> 
+                        <!-- tabBoxLeft -->
+                        <div id="tabBoxLeft">
+                        	<div class="schedule">평가일정</div>
+                            <!-- new-tab -->
+                            <div class="new-tab"> 
+                                
+                                <div id="bbs-news1">
+                                    <h3> <a href="#none" onmouseover="LayerChg('left', 'ArList1'); return false;" onmouseout="this.onmouseover();" onfocus="LayerChg('left', 'ArList1'); return false;" title="사전평가" class="one">사전평가<img src="/ext/soci/images2/main/img_arrow_on.png" alt="" id="ArImg1" /> </a> </h3>
+                                    <!-- bbs-list -->
+                                    <div class="bbs-list" id="ArList1" style="display:block;">
+                                    
+                                    	
+                                    		<ul><li><span class="subject">신청가능한 평가가 없습니다.</span></li></ul>
+                                    	
+                                    	
+                                    
+                                    </div>
+                                    <!--// bbs-list --> 
+                                </div>
+                                <!--// 사전평가 --> 
+                                
+                                <!-- 중간평가 (bbs-news2) -->
+                                <div id="bbs-news2">
+                                    <h3> <a href="#none" onmouseover="LayerChg('left', 'ArList2'); return false;" onmouseout="this.onmouseover();" onfocus="LayerChg('left', 'ArList2'); return false;" title="중간평가" class="two">중간평가 <img src="/ext/soci/images2/main/img_arrow_on.png" alt="" id="ArImg2" /> </a> </h3>
+                                    <!-- bbs-list -->
+                                    <div class="bbs-list" id="ArList2" style="display:block;">
+                                    
+                                    	
+                                    	
+	                                    	<ul><li><span class="subject">-  평  가  명  :  2026년 중간평가 4차</span></li></ul>
+	                                        <ul><li><span class="subject">-  평가일자 :  2026.12.19</span></li></ul>
+	                                        <ul><li><span class="subject">-  입실마감시간 : 12:30</span></li></ul>
+	                                        <ul><li><span class="subject">-  신청시작일자 : 2026.12.07</span></li></ul>
+	                                        <ul><li><span class="subject">-  신청종료일자 : 2026.12.09</span></li></ul>
+                                    	
+                                    
+                                    </div>
+                                    <!--// bbs-list --> 
+                                </div>
+                                <!--// 중간평가 (bbs-news2) --> 
+                                
+                                <!-- 영주용 종합평가 (bbs-news3) -->
+                                <div id="bbs-news3">
+                                    <h3> <a href="#none" onmouseover="LayerChg('left', 'ArList3'); return false;" onmouseout="this.onmouseover();" onfocus="LayerChg('left', 'ArList3'); return false;" title="영주용 종합평가" class="three">영주용 종합평가 <img src="/ext/soci/images2/main/img_arrow_on.png" alt="" id="ArImg3" /> </a> </h3>
+                                    <!-- bbs-list -->
+                                    <div class="bbs-list" id="ArList3" style="display:block;">
+                                    
+                                    	
+                                    		<ul><li><span class="subject">신청가능한 평가가 없습니다.</span></li></ul>
+                                    	
+                                    	
+                                    
+                                    </div>
+                                    <!--// bbs-list --> 
+                                </div>
+                                <!--// 영주용 종합평가 (bbs-news3) --> 
+                                
+                                <!-- 귀화용 종합평가 (bbs-news4) -->
+                                <div id="bbs-news4">
+                                    <h3> <a href="#none" onmouseover="LayerChg('left', 'ArList4'); return false;" onmouseout="this.onmouseover();" onfocus="LayerChg('left', 'ArList4'); return false;" title="귀화용 종합평가" class="four">귀화용 종합평가 <img src="/ext/soci/images2/main/img_arrow_on.png" alt="" id="ArImg4" /> </a> </h3>
+                                    <!-- bbs-list -->
+                                    <div class="bbs-list" id="ArList4" style="display:block;">
+                                    
+                                    	
+                                    		<ul><li><span class="subject">신청가능한 평가가 없습니다.</span></li></ul>
+                                    	
+                                    	
+                                    
+                                    </div>
+                                    <!--// bbs-list --> 
+                                </div>
+                                <!--// 귀화용 종합평가 (bbs-news4) --> 
+                                
+                            </div>
+                            <!--// new-tab -->
+                            <a class="btnMore" href="#none" onclick="fncMoveMenu('val');"><span class="hide">평가일정 더보기</span></a>  
+                        </div>
+                        <!--// tabBoxLeft --> 
+                        
+                        <!-- tabBoxRight -->
+                        <div id="tabBoxRight"> 
+                        	<div class="notice">공지사항</div>
+                            <!-- new-tab-->
+                            <div class="new-tab2"> 
+                                <!-- bbs-list -->
+                                <div class="bbs-list2" id="ArList5" style="display:block;">
+                                    <ul>
+                                    	
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3984&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">2026년 사회통합프로그램 지자체 연계프로그램 지정 목록 알림(26.12. 3. 기준)</span></a> </li>
+                                        
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3979&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">2026년도 하반기 이민자 조기적응프로그램 외국어 전문강사 모집 공고</span></a> </li>
+                                        
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3974&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">2026년 사회통합프로그램 지자체 연계프로그램 지정 목록 알림(26.11.13.기준)</span></a> </li>
+                                        
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3969&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">2026년 사회통합프로그램 지자체 연계프로그램 지정 목록 알림(26.10.30.기준)</span></a> </li>
+                                        
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3964&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">2026년 사회통합프로그램 지자체 연계프로그램 지정 목록 알림(26.10.8.기준)</span></a> </li>
+                                        
+                                        	<li><a href="/soci/comm/board/BoardForm.jsp?bbs_id=3958&amp;q_global_menu_id=S_AN_BOARD"><span class="subject">서비스 중단 안내</span></a> </li>
+                                        
+                                    </ul>
+                                </div>
+                                <!--// bbs-list --> 
+                            </div>
+                            <!--// new-tab--> 
+                            <a class="btnMore" href="/soci/comm/board/BoardList.jsp?q_global_menu_id=S_AN_BOARD"><span class="hide">공지사항 더보기</span></a>
+                        </div>
+                        <!--// tabBoxRight --> 
+                        
+                    </div>
+                    <!--// AreaBox --> 
+                </div>
+                <!--// Area-board --> 
+            </div>
+            <!--// new-tabBox --> 
+        </div>
+        <!--// new-contentsBody --> 
+        
+        <!-- 하단요소 (bottom) -->
+        <div id="bottom"> 
+            <!-- newArea-network -->
+            <div class="newArea-network"><img src="/ext/soci/images2/common/img_logo2.png" alt="법무부" /> 
+                
+                <!-- bottom-info -->
+                <div class="bottom-info">
+                    <h3 class="hide">주소,전화번호,copyright</h3>
+                    <p class="address">(13809) 경기도 과천시 관문로 47 정부과천청사 1동 (TEL:국번없이 1345)</p>
+                    <p class="copyright">COPYRIGHT(C)2018 MINISTRY OF JUSTICE REPUBLIC OF KOREA. <br />ALL RIGHTS RESERVED.</p>
+                </div>
+                <!--// bottom-info --> 
+                
+                <!-- sitelink -->
+                <ul class="sitelink">
+                    <li class="policy"><a class="btnPolicy" href="#this" onclick="goPopup();" title="개인정보처리방침(새창으로이동)">개인정보처리방침</a> </li>
+                    <li class="faq"><a class="btnFaq" href="/soci/comm/board/BoardList.jsp?q_global_menu_id=S_AN_BOARD" title="FAQ">FAQ</a> </li>
+                    <li class="site"> 
+                        <!-- localDetail -->
+                        <div class="localDetail"> 
+                        	<a href="#site" class="familySite" title="관련사이트">관련사이트 <img class="open" src="/ext/soci/images2/common/img_open.png" alt="펼치기" id="localOpen" /> <img class="close" style="display:none;" src="/ext/soci/images2/common/img_closed.png" alt="닫기" id="localClose" /> </a> 
+                            <!-- open-list2 -->
+                            <div class="open-list2" style="visibility: hidden;"> 
+                                <!-- familySiteArea -->
+                                <ul class="familySiteArea">
+                                    <li><a target="_blank" href="http://www.kisf.org/main/main.php" title="한국이민재단(새창으로이동)">한국이민재단</a></li>
+                                    <li><a target="_blank" href="https://www.hikorea.go.kr/pt/main_kr.pt" title="하이코리아(새창으로이동)">하이코리아</a></li>
+                                    <li><a target="_blank" href="http://www.immigration.go.kr" title="이민정책본부(새창으로이동)">이민정책본부</a></li>
+                                    <li><a target="_blank" href="http://www.visa.go.kr" title="비자포털(새창으로이동)">비자포털</a></li>
+                                    <li><a target="_blank" href="http://fims.hikorea.go.kr" title="유학생정보시스템(새창으로이동)">유학생정보시스템</a></li>
+                                    <li><a target="_blank" href="http://www.ses.go.kr" title="자동출입국심사서비스(새창으로이동)">자동출입국심사서비스</a></li>
+                                    <li><a target="_blank" href="http://www.safekorea.go.kr" title="국민재난안전포털(새창으로이동)">국민재난안전포털</a></li>
+                                    <li><a target="_blank" href="http://www.safetyreport.go.kr" title="안전신문고(새창으로이동)">안전신문고</a></li>
+                                </ul>
+                                <!--// familySiteArea --> 
+                            </div>
+                            <!--// open-list2 --> 
+                        </div>
+                        <!--// localDetail --> 
+                    </li>
+                   	<!--  
+					<li class="move">
+                        <div class="btn_block"> <a class="btnDefault" href="#" target="_blank" title="새창으로 이동">이동</a> </div>
+                    </li> 
+                    -->
+                </ul>
+                <!--// sitelink --> 
+            </div>
+            <!--// newArea-network --> 
+        </div>
+        <!--// 하단요소 (bottom) --> 
+	</form>
+    </div>
+    <!--// new-container --> 
+</div>
+<!--// wrap -->
+
+
+
+
+
+
+
+
+ 
+  
+
+
+
+
+ 
+
+  
+
+ 
+           
+
+</body>
+</html>
+        
+
+
+

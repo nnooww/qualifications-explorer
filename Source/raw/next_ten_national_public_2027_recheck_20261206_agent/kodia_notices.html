@@ -1,0 +1,455 @@
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=yes">
+	<title>데이터거래사</title>
+	<meta name="naver-site-verification" content="">
+	<meta name="description" content="">
+	<meta name="keywords" content="데이터거래사">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="데이터거래사">
+	<meta property="og:description" content="">
+	<meta property="og:image" content=" ">
+	<meta property="og:url" content="">
+    <link rel="shortcut icon" href="/images/favicon.png;jsessionid=F88673C43831B554202DC83531AFE477" />
+    
+    
+    <link href="/css/common.css;jsessionid=F88673C43831B554202DC83531AFE477" rel="stylesheet">
+	<link href="/css/main.css;jsessionid=F88673C43831B554202DC83531AFE477" rel="stylesheet">
+	<link href="/css/sub.css;jsessionid=F88673C43831B554202DC83531AFE477" rel="stylesheet">
+	
+	<script src="/js/jquery.min.js;jsessionid=F88673C43831B554202DC83531AFE477"></script>
+	<script src="/js/jquery-ui.min.js;jsessionid=F88673C43831B554202DC83531AFE477"></script>
+	<script type="text/javascript" src="/js/slick.min.js;jsessionid=F88673C43831B554202DC83531AFE477"></script>
+	<script type="text/javascript" src="/js/jquery.touchSwipe.min.js;jsessionid=F88673C43831B554202DC83531AFE477"></script>
+	<script type="text/javascript" src="/js/common.js;jsessionid=F88673C43831B554202DC83531AFE477"></script> 
+
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+	<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    
+    <script type="text/javascript" src="/js/jquery.validate.min.js;jsessionid=F88673C43831B554202DC83531AFE477"></script>
+    <script src="//t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+    
+    <script type="text/javascript">
+	    $(document).ready(function () {
+// 		    document.cookie = "topPop=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+// 		    $('#topBanner .btnClose').click(function () {
+// 		    	if ($('#chkday').is(':checked')) {
+// 		         	setCookie('topPop', 'hiding', 1);
+// 		       	}
+// 		    	$('#topBanner').slideUp(500);
+// 		    });
+// 		    topPopup();
+// 		    menuSetting();
+// 		 	menusHover();
+	 	});
+	
+	    function setCookie(name, value, expiredays) {
+        	var todayDate = new Date();
+        	todayDate.setDate(todayDate.getDate() + expiredays);
+        	document.cookie = name + '=' + escape(value) + '; path=/; expires=' + todayDate.toGMTString() + ';';
+      	}
+
+      	function getCookie(cname) {
+        	let name = cname + '=';
+        	let decodedCookie = decodeURIComponent(document.cookie);
+        	let ca = decodedCookie.split(';');
+        	for (let i = 0; i < ca.length; i++) {
+          		let c = ca[i];
+          		while (c.charAt(0) == ' ') {
+            		c = c.substring(1);
+          		}
+          		if (c.indexOf(name) == 0) {
+            		return c.substring(name.length, c.length);
+          		}
+        	}
+        	return '';
+      	}
+    </script>
+	</head>
+	<body>
+		<section class="layer">
+	    	<div class="bg_mask"></div>
+	      	<div class="loadingImg">
+		        <img src="/images/loading.gif;jsessionid=F88673C43831B554202DC83531AFE477" />
+	      	</div>
+	      	<div class="layer_alert">
+	        	<div class="alert_form">
+	          		<h1 style="text-align: center; margin-top: 10px">알림</h1>
+	          		<div class="alert_content">수정하였습니다.</div>
+	          		<div class="company_bt" style="height: 30px; margin: 10px 0">
+	            		<button class="grayBtn" style="width: 100px; font-size: 18px" onclick="hideAlert();">닫기</button>
+	          		</div>
+	        	</div>
+	      	</div>
+	    </section>
+	    
+	    <div id="wrap">
+		    <div class="toTop">
+	      		<p>TOP</p>
+	    	</div>
+	    	
+			
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+	function logout() {
+		window.location.href = '/login/logout.do;jsessionid=F88673C43831B554202DC83531AFE477';
+	}
+</script>
+
+
+<header id="header">
+    <div class="flexbox">
+      <div class="header_top_wrap">
+        <div class="header_top">
+          <a href="#none" class="btn_gnb"> 
+            <span class="ico_menu m_top"></span> 
+            <span class="ico_menu m_mid"></span> 
+            <span class="ico_menu m_btm"></span> 
+          </a>
+          <h1 class="pc_only">
+            <a href="https://www.msit.go.kr/index.do" target="_blank" title="이동" ><img src="/images/common/logo2.jpg;jsessionid=F88673C43831B554202DC83531AFE477" alt="과학기술정보통신부"></a> 
+            <a href="http://www.kodia.kr/" target="_blank"  title="이동" ><img src="/images/common/logo_kodia.jpg;jsessionid=F88673C43831B554202DC83531AFE477" alt="한국데이터산업협회"></a>
+            
+          </h1>
+          <h1 class="m_only">
+            <a href="https://www.msit.go.kr/index.do" target="_blank" title="이동" ><img src="/images/common/logo2.jpg;jsessionid=F88673C43831B554202DC83531AFE477" alt="과학기술정보통신부"></a> 
+            <a href="http://www.kodia.kr/" target="_blank"  title="이동" ><img src="/images/common/logo_kodia.jpg;jsessionid=F88673C43831B554202DC83531AFE477" alt="한국데이터산업협회"></a>
+          </h1>
+        </div>
+       
+
+        <div class="top_global" >
+          <ul>
+            <li><a href="/;jsessionid=F88673C43831B554202DC83531AFE477">Home</a></li>            
+            
+            
+				
+				
+					<li><a href="/login/userRegist.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청 등록</a></li>
+					<li><a href="/login/login.do;jsessionid=F88673C43831B554202DC83531AFE477">로그인</a></li> 
+				
+			
+          </ul>
+        </div>
+
+        <div class="gnb-wrap">
+          <ul id="gnb" class="clearfix">
+            <li class="li_wwd fir"><a href="/datatrade/content1.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 안내</a>
+              <ul class="dep2">
+                <li><a href="/datatrade/content1.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 정의</a></li>
+                <li><a href="/datatrade/content2.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 관련규정</a></li>
+                <li><a href="/datatrade/content3.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 등록‧관리 지침</a></li>
+              </ul>
+            </li>
+            <li><a href="/datatrade/content4.do;jsessionid=F88673C43831B554202DC83531AFE477">교육안내</a>
+              <ul class="dep2">
+                <li><a href="/datatrade/content4.do;jsessionid=F88673C43831B554202DC83531AFE477">취득절차</a></li>
+                <li><a href="/datatrade/content5.do;jsessionid=F88673C43831B554202DC83531AFE477">신청자격 및 심사기준</a></li>
+                <li><a href="/datatrade/content6.do;jsessionid=F88673C43831B554202DC83531AFE477">교육내용</a></li>
+              </ul>
+            </li>   
+            <li><a href="/edu/eduList.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청</a>
+              <ul class="dep2">
+                <li><a href="/edu/eduApplyInfo.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청절차</a></li>
+                <li><a href="/edu/eduList.do;jsessionid=F88673C43831B554202DC83531AFE477">교육일정</a></li>
+                <li><a href="/edu/eduApply.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청</a></li>
+                <li><a href="/edu/eduApplyClaim.do;jsessionid=F88673C43831B554202DC83531AFE477">이의신청</a></li>
+              </ul>
+            </li>  
+            <li><a href="/analy/totalAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 양성통계</a>
+              <ul class="dep2">
+                <li><a href="/analy/totalAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">총 양성인원</a></li>
+                <li><a href="/analy/quartAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">기수별 양성인원</a></li>
+              </ul>
+            </li>     
+            <li class="li_wwd fir"><a href="/prmt/prmtList.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 홍보</a>
+            </li>
+            <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1">공지사항</a>
+              <ul class="dep2">
+                <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1">공지사항</a></li>
+                <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=2">자료실</a></li>
+                <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=3">게시판</a></li>
+                <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=4">보도자료</a></li>
+              </ul>
+            </li> 
+                    
+          </ul>
+        </div>   
+      </div>
+    </div>
+
+    <div class="gnb_m_wrap">
+      <ul id="m_gnb" class="clearfix">
+        <!-- <li class="hasMenu"><a href="">Home</a>
+        </li>  -->
+        <li class="hasMenu"><a href="/datatrade/content1.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 안내</a>
+          <ul class="dep2" style="display: none;">
+            <li><a href="/datatrade/content1.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 정의</a></li>
+            <li><a href="/datatrade/content2.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 관련규정</a></li>
+            <li><a href="/datatrade/content3.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 등록‧관리 지침</a></li>
+          </ul>
+        </li>
+        <li class="hasMenu"><a href="/datatrade/content4.do;jsessionid=F88673C43831B554202DC83531AFE477">교육안내</a>
+          <ul class="dep2">
+          	<li><a href="/datatrade/content4.do;jsessionid=F88673C43831B554202DC83531AFE477">취득절차</a></li>
+            <li><a href="/datatrade/content5.do;jsessionid=F88673C43831B554202DC83531AFE477">신청자격 및 심사기준</a></li>
+            <li><a href="/datatrade/content6.do;jsessionid=F88673C43831B554202DC83531AFE477">교육내용</a></li>
+          </ul>
+        </li> 
+        <li class="hasMenu"><a href="/edu/eduList.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청</a>
+          <ul class="dep2">
+          	<li><a href="/edu/eduApplyInfo.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청절차</a></li>
+          	<li><a href="/edu/eduList.do;jsessionid=F88673C43831B554202DC83531AFE477">교육일정</a></li>
+            <li><a href="/edu/eduApply.do;jsessionid=F88673C43831B554202DC83531AFE477">교육신청</a></li>
+            <li><a href="/edu/eduApplyClaim.do;jsessionid=F88673C43831B554202DC83531AFE477">이의신청</a></li>
+          </ul>
+        </li>
+         <li class="hasMenu"><a href="/analy/totalAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 양성통계</a>
+          <ul class="dep2">
+          	<li><a href="/analy/totalAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">총 양성인원</a></li>
+            <li><a href="/analy/quartAnaly.do;jsessionid=F88673C43831B554202DC83531AFE477">기수별 양성인원</a></li>
+          </ul>
+        </li>  
+        <li class="li_wwd fir"><a href="/prmt/prmtList.do;jsessionid=F88673C43831B554202DC83531AFE477">데이터거래사 홍보</a>
+        </li>
+        <li class="hasMenu"><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1">공지사항</a>
+          <ul class="dep2">
+          	<li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1">공지사항</a></li>
+            <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=2">자료실</a></li>
+            <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=3">게시판</a></li>
+            <li><a href="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=4">보도자료</a></li>
+          </ul>
+        </li>   
+       
+        <!--로그인 후 생성-->
+        
+        <!-- // -->
+      </ul>
+    </div>
+  </header>
+			
+			
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+	$(document).ready(function() {
+		$('#pageForm').validate();
+		$('#searchForm').validate();
+	});
+
+	function goPage(page) {
+		$('#currentPageNo').val(page);
+		$('#pageForm').submit();
+	}
+	
+	function detail(no) {
+		$('#no').val(no);
+		$('#detailForm').submit();
+	} 
+	
+	function search() {
+		$('#searchField').val($('#searchField1').val());
+		$('#searchKeyword').val($('#searchKeyword1').val());
+		$('#pageForm').submit();
+	}
+</script>
+<form method="post" id="pageForm" name="pageForm" action="/board/boardList.do;jsessionid=F88673C43831B554202DC83531AFE477">
+	<input type="hidden" id="currentPageNo" name="currentPageNo" value="1" /> 
+	<input type="hidden" id="searchField" name="searchField" value="" /> 
+	<input type="hidden" id="searchKeyword" name="searchKeyword" value="" />
+	<input type="hidden" id="boardTy" name="boardTy" value="1">
+</form>
+
+
+<div id="container">
+	<section class="sub_top_title sub01">
+			<article class="textarea">
+				
+					
+<!-- 						<p>공지사항</p> -->
+						<h2>공지사항</h2>
+					
+					
+					
+					
+				
+			</article>
+		</section>
+	<!-- s : container  -->
+	<div class="subinner">
+		
+		<section class="">
+			<article class="search_bod">
+				<fieldset>
+						<select id="searchField1" title="search" style="width:100px;">
+							
+								
+	                    		
+	                    		
+	                    		
+	                    			<option value="all" selected="selected">전체</option>
+	                    			<option value="title">제목</option>
+	                      			<option value="content">내용</option>
+	                    		
+	                    	
+		      			</select>
+		      			<input type="text" title="검색어" id="searchKeyword1" value="" style="width:300px;">
+						<button type="button" class="button2" onclick="search();">검색</button>
+					</fieldset>
+			</article>
+			<table class="tbl_nor_noti">
+				<thead>
+					<tr>
+						<th scope="col">번호</th>
+						<th scope="col">제목</th>
+						<th scope="col">담당자</th>
+						<th scope="col">등록일</th>
+						<th scope="col">조회수</th>
+					</tr>
+				</thead>
+				<tbody>
+					
+					
+						
+							<tr>
+								<td>41</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000907" style="color: black;">2026년도 데이터거래사 생태계 조성을 위한 아이디어 공유회 안내</a></td>
+								<td>관리자</td>
+								    <td>2026-12-04</td>
+								    <td>49</td>
+							</tr>
+						
+							<tr>
+								<td>40</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000902" style="color: black;">KODIA, &#039;2026 데이터거래사&#039; 교육 시작…“AI 시대 비즈니스 핵심”</a></td>
+								<td>관리자</td>
+								    <td>2026-07-21</td>
+								    <td>16576</td>
+							</tr>
+						
+							<tr>
+								<td>39</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000899" style="color: black;">2026년도 데이터거래사 교육 18·19기 안내(교육장, 유의사항 등)</a></td>
+								<td>관리자</td>
+								    <td>2026-07-16</td>
+								    <td>28382</td>
+							</tr>
+						
+							<tr>
+								<td>38</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000896" style="color: black;">2026년도 데이터거래사 교육 18·19기 대상자 선정 결과</a></td>
+								<td>관리자</td>
+								    <td>2026-07-10</td>
+								    <td>17487</td>
+							</tr>
+						
+							<tr>
+								<td>37</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000894" style="color: black;">[필독] 2026 데이터거래사 신청 방법 및 서류 확인 방법</a></td>
+								<td>관리자</td>
+								    <td>2026-06-17</td>
+								    <td>18643</td>
+							</tr>
+						
+							<tr>
+								<td>36</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000895" style="color: black;">[공고문] 2026년도 데이터거래사 교육 신청 공고</a></td>
+								<td>관리자</td>
+								    <td>2026-06-17</td>
+								    <td>20397</td>
+							</tr>
+						
+							<tr>
+								<td>35</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000892" style="color: black;">2026년도 데이터거래사 전문강사(pool) 공개모집 공고</a></td>
+								<td>관리자</td>
+								    <td>2026-06-08</td>
+								    <td>19353</td>
+							</tr>
+						
+							<tr>
+								<td>34</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000891" style="color: black;">26년도 데이터거래사 교육 일정 지연 안내</a></td>
+								<td>관리자</td>
+								    <td>2026-04-29</td>
+								    <td>19716</td>
+							</tr>
+						
+							<tr>
+								<td>33</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000876" style="color: black;">제 1회 데이터거래사 생태계 조성을 위한 아이디어 공유회 안내</a></td>
+								<td>관리자</td>
+								    <td>2025-12-03</td>
+								    <td>23187</td>
+							</tr>
+						
+							<tr>
+								<td>32</td>
+								<td><a href="/board/boardDetail.do;jsessionid=F88673C43831B554202DC83531AFE477?boardTy=1&no=BOD_00000875" style="color: black;">2025년 제 17기 데이터거래사 수료식</a></td>
+								<td>관리자</td>
+								    <td>2025-12-01</td>
+								    <td>37881</td>
+							</tr>
+						
+					
+				</tbody>
+			</table>
+			<!-- s : 페이징 -->
+			<div class="paginate_complex">
+				<a href="javascript:;" class="direction prev" alt="뒷 페이지로 이동" ><img src="/images/sub/list_prev.gif" alt="" /></a><strong>1</strong>&nbsp;<a href='javascript:;' class="default"  onClick='goPage(2)' >2</a>&nbsp;<a href='javascript:;' class="default"  onClick='goPage(3)' >3</a>&nbsp;<a href='javascript:;' class="default"  onClick='goPage(4)' >4</a>&nbsp;<a href='javascript:;' class="default"  onClick='goPage(5)' >5</a>&nbsp;<a href="javascript:;" class="direction next" alt="다음 페이지로 이동"  onClick='goPage(5)'  ><img src="/images/sub/list_next.gif" alt="" /></a>
+			</div>
+		<!-- // e : 페이징 -->
+		</section>
+	</div>
+	<!-- // e :container  -->
+</div>
+
+		</div>
+			
+		
+
+
+
+
+
+
+
+<div class="footerBottom_wrap">
+  <div class="copyright-inner">
+    <address>
+    <strong>한국데이터산업협회 KODIA</strong>
+<!--     <span>주소 : 03929) 서울특별시 마포구 성암로 189 중소기업 DMC타워 7층 706호, 한국데이터산업협회</span> -->
+    <span>주소 : 05556) 서울시 송파구 잠실동 178, 잠실M타워 2층 205호~206호, 한국데이터산업협회</span>
+    <span>TEL : <a href="tel:02-2677-7799">02-2677-7799</a></span>  <span>Mail : <a href="mailto:datatrade@kodia.kr">datatrade@kodia.kr</a></span>
+    </address>
+    <p>Copyright © KOREA Data Industry Association. All rights reserved.</p>
+  </div>
+</div>  	
+	    
+	</body>
+</html>

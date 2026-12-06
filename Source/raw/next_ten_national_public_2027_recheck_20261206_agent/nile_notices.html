@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+
+<html lang="ko" xml:lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+
+	<title>평생교육사 자격관리</title>
+    <meta content="https://lledu.nile.or.kr" property="og:url" />
+	<meta content="text/html; charset=UTF-8" http-equiv="Content-Type" />
+	<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible" />
+	<meta content="평생교육사, 자격증 안내, 자격증 조회" name="keywords" />
+	<meta content="평생교육사 소개, 자격증 안내, 실습기관정보, 자격취득 조회, 평생교육 현장전문가, 평생교육 진흥 관련 사업계획" name="description" />
+	<meta content="국가평생교육진흥원" name="author" />
+	<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, target-densitydpi=medium-dpi" name="viewport" />
+    <meta name="issue-csrf-token" />
+    
+    
+    <link href="/css/common.css?ver=2" rel="stylesheet" />
+    <link href="/css/layout.css?ver=2" rel="stylesheet" />
+    <link href="/css/font-awesome.css?ver=2" rel="stylesheet" />
+    
+    
+
+
+    <script src="/script/jquery-3.7.1.js" type="text/javascript"></script>
+    <script type="text/javascript">
+        (function ($) {
+            var token = $("meta[name='issue-csrf-token']").attr("content");
+            if (!token) return;
+            $.ajaxPrefilter(function (options, originalOptions, jqXHR) {
+                var method = (options.type || options.method || "GET").toUpperCase();
+                if (method === "POST" && options.url
+                        && options.url.indexOf("/api/issue/") !== -1) {
+                    jqXHR.setRequestHeader("X-ISSUE-CSRF-TOKEN", token);
+                }
+            });
+        })(jQuery);
+    </script>
+    <script src="/script/jquery-ui-1.14.2.js" type="text/javascript"></script>
+    <script src="/script/voca.min.js" type="text/javascript"></script>
+    <script src="/script/Tooltip.js" type="text/javascript"></script>
+    <script src="/script/js.cookie.js" type="text/javascript"></script>
+    <script src="/script/underscore.js" type="text/javascript"></script>
+    <script src="/script/datepicker-ko.js" type="text/javascript"></script>
+    <script src="/script/select2.min.js" type="text/javascript"></script>
+    <script src="/script/jquery.form.min.js" type="text/javascript"></script>
+    <script src="/script/excelexportjs.js" type="text/javascript"></script>
+    <script src="/script/browser_zoom.js" type="text/javascript"></script>
+    <script src="/script/common.js" type="text/javascript"></script>
+    <script src="/script/menu.js" type="text/javascript"></script>
+    <script src="/script/cookie.js" type="text/javascript"></script>
+    <script src="/script/jquery.bxslider.js?ver=1" type="text/javascript"></script>
+    <script src="/script/moment-2.30.1.js" type="text/javascript"></script>
+    <script src="/script/jquery.twbsPagination.min.js" type="text/javascript"></script>
+    <script src="/script/ax5core.min.js" type="text/javascript"></script>
+    <script src="/script/CommonUtils.js?ver=20261124" type="text/javascript"></script>
+    <script src="/script/AJAXUtils.js" type="text/javascript"></script>
+    <script src="/script/DateUtils.js" type="text/javascript"></script>
+    <script src="/script/MustacheUtils.js" type="text/javascript"></script>
+    <script src="/script/FormUtils.js" type="text/javascript"></script>
+    <!-- <script 
+			src="https://spi.maps.daum.net/imap/map_js_init/postcode.v2.js"></script>신우편번호 daum -->
+    <script src="https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script><!-- 신우편번호 kakao (t1.daumcdn.net 2026-11-30 종료) -->
+    	
+    <script src="/script/script.js" type="text/javascript"></script>
+	<script>
+		//세션 타임아웃: server web.xml의 session-timeout값을 이용한다.
+		/*<!CDATA[*/
+			var isNotNull = false;
+			var loginUserIp = '';
+			var loginUserId = '';
+			
+			
+			//var interval = null;
+			var interval = 3600;	// 60분 설정
+			$(document).ready(function() {
+				if(isNotNull) {
+					setTimeout(function() {
+						alert("로그인 후 약 60분동안 서비스 이용이 없어 로그아웃 됩니다.");
+						location.href='/logout';
+					}, interval*1000);
+				}
+			});
+		/*]]>*/
+	</script>
+    <script>
+    $(document).ready(function(){
+    	$(".menu-m").click(function(){
+			$(".m-bg").show();
+			$("#nav-m").css("right","0")
+		});
+
+		$(".m-close, .m-bg").click(function(){
+			$(".m-bg").hide();
+			$("#nav-m").css("right","-350px")
+		});
+
+		$(".m-menu li span").click(function(){
+				$(".m-menu ul").slideUp()
+				$(".m-menu li span").removeClass("on")
+			if($(this).next().css("display") == "none"){
+				$(this).next().slideDown()
+				$(this).addClass("on")
+			}
+		});
+    	$(".q-on").click(function() {
+			$(this).hide()
+			$(".q-off").show()
+			$("#nav-right ul").hide()
+			$("#footer").css("padding-bottom", "25px")
+		});
+
+		$(".q-off").click(function() {
+			$(this).hide()
+			$(".q-on").show()
+			$("#nav-right ul").show()
+			$("#footer").css("padding-bottom", "145px")
+		});
+		$(window).resize(function() {
+			var winW = $(window).width()
+			if (winW > 1364) {
+				$("#nav-right ul").show()
+				$("#footer").css("padding-bottom", "25px")
+				$(".btn-q").hide()
+			} else {
+				$("#nav-right ul").show()
+				$("#footer").css("padding-bottom", "145px")
+				$(".q-on").show()
+				$(".q-off").hide()
+			}
+		});
+    })
+    </script>
+
+	<style type="text/css">
+        .pagination{display:inline-block;padding-left:0;margin-top:1rem;margin-bottom:1rem;border-radius:.25rem}.page-item{display:inline}.page-item:first-child .page-link{margin-left:0;border-bottom-left-radius:.25rem;border-top-left-radius:.25rem}.page-item:last-child .page-link{border-bottom-right-radius:.25rem;border-top-right-radius:.25rem}.page-item.active .page-link,.page-item.active .page-link:focus,.page-item.active .page-link:hover{z-index:2;color:#fff;cursor:default;background-color:#0275d8;border-color:#0275d8}.page-item.disabled .page-link,.page-item.disabled .page-link:focus,.page-item.disabled .page-link:hover{color:#818a91;pointer-events:none;cursor:not-allowed;background-color:#fff;border-color:#ddd}.page-link{position:relative;float:left;padding:.5rem .75rem;margin-left:-1px;color:#0275d8;text-decoration:none;background-color:#fff;border:1px solid #ddd}.page-link:focus,.page-link:hover{color:#014c8c;background-color:#eceeef;border-color:#ddd}.pagination-lg .page-link{padding:.75rem 1.5rem;font-size:1.25rem}.pagination-lg .page-item:first-child .page-link{border-bottom-left-radius:.3rem;border-top-left-radius:.3rem}.pagination-lg .page-item:last-child .page-link{border-bottom-right-radius:.3rem;border-top-right-radius:.3rem}.pagination-sm .page-link{padding:.275rem .75rem;font-size:.875rem}.pagination-sm .page-item:first-child .page-link{border-bottom-left-radius:.2rem;border-top-left-radius:.2rem}.pagination-sm .page-item:last-child .page-link{border-bottom-right-radius:.2rem;border-top-right-radius:.2rem}.tag{display:inline-block;padding:.25em .4em;font-size:75%;font-weight:700;line-height:1;color:#fff;text-align:center;white-space:nowrap;vertical-align:baseline;border-radius:.25rem}.tag:empty{display:none}.btn .tag{position:relative;top:-1px}
+    </style>
+
+	<link href="/css/content.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div id="wrapper">
+    	<div id="header">
+		  <!-- 로고영역 -->
+		    <div class="box-area">
+		      <h1 class="main-logo">
+		        <a href="/">평생교육사 자격관리</a>
+		      </h1>
+		      
+			      <div class="head-right">
+			        <ul>
+			          <li><a class="join" href="/member/join/" title="회원가입"><span>회원가입</span></a></li>
+			          <li><a class="login" href="/member/login/" title="로그인"><span>로그인</span></a></li>
+			        </ul>
+			      </div>
+		      
+		      
+		      <div class="menu-m">모바일 메뉴</div> <!-- 퍼블 추가 11-12-->
+		    </div>
+		    <!-- 로고영역 끝-->
+		    <div id="nav-m">
+					<div class="m-top">
+						<div class="logo"><img alt="평생교육사 자격관리" src="/images/common/logo.gif" /></div>
+						<div class="m-close">모바일 메뉴닫기</div>
+					</div>
+					
+					  <ul class="m-top-menu">
+					  	<li><a class="login" href="/member/login/" title="로그인"><span>로그인</span></a></li>
+					  	<li><a class="join" href="/member/join/" title="회원가입"><span>회원가입</span></a></li>
+					  </ul>
+					
+					
+					
+
+					<ol class="m-menu">
+						<li><span>평생교육사</span>
+							<ul>
+								<li><a href="/info/about/" title="평생교육사란">평생교육사란</a></li>
+								<li><a href="/system/qualify/" title="자격제도">자격제도</a></li>
+								<li><a href="/system/class/" title="자격요건">자격요건</a></li>
+							</ul>
+						</li>
+
+						<li><span>연수 안내</span>
+							<ul>
+								<li><a href="/training/intro/" title="소개">소개</a></li>
+								<!-- <li><a href="/training/offlineEduList/" title="연수신청">연수신청</a></li> -->
+								<li><a href="/training/upgrade/upgradeTraining/" title="승급과정 연수신청">승급과정 연수신청</a></li>
+							</ul>
+						</li>
+
+						<li><span>실습기관정보</span>
+							<ul>
+								<li><a href="/practice/info" title="평생교육사 현장실습">평생교육사 현장실습</a></li> 
+								<li><a href="/practice/recruit" title="실습생 모집">실습생 모집</a></li>
+							</ul>
+						</li>
+
+						<li><span>열린광장</span>
+							<ul>
+								<li><a href="/open/notice/" title="공지사항">공지사항</a></li>
+								<li><a href="/pds/license/" title="자료실">자료실</a></li>
+								<li><a href="/pds/statistic/" title="연구/통계">연구/통계</a></li>
+								<li><a href="/open/faq/" title="자주하는 질문">자주하는 질문</a></li>
+							</ul>
+						</li>
+						
+						<li><span>마이페이지</span> 
+                      
+		          	  
+		          	  
+		          	  	<ul>
+			               <li>
+			               	<a href="/member/login/" onclick="alert('평생교육사 회원 로그인 후 이용이 가능합니다.')" title="나의 자격정보">나의 자격정보</a>
+			               </li>
+			               <li>
+			               	<a href="/member/login/" onclick="alert('양성기관 회원 로그인 후 이용이 가능합니다.')" title="나의 자격증신청현황">나의 자격증신청현황</a>
+			               </li>
+			               <!-- <li>
+			               	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="승급과정 연수신청">승급과정 연수신청</a>
+			               </li> -->
+			               <li>
+			               	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="나의 상담내역">나의 상담내역</a>
+			               </li>
+			               <li>
+			               	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="나의 연수내역">나의 연수내역</a>
+			               </li>
+			             </ul>
+		          	  
+
+		              </li>
+					</ol>
+
+					<!-- 퀵메뉴 -->
+					<div class="m-link">
+						<ul>
+				          <li><a class="menu-right-01" href="/issue/application/" title="자격증 신규발급"><span>자격증<br />신규발급</span></a></li>
+				          <li><a class="menu-right-02" href="/issue/reIssue/" title="자격증 재(전환)발급"><span>자격증<br />재(전환)발급</span></a></li>
+				          
+				          <li><a class="menu-right-03" href="/certificate/truth/" title="자격증 조회"><span>자격증 조회</span></a></li>
+		   		          <li><a class="menu-right-06" href="/system/popup/admitSubject" target="_blank" title="유사과목 인정교과목 조회"><span>유사과목<br />인정교과목 조회</span></a></li>
+		   		          <li><a class="menu-right-07" target="_blank" title="사이버상담실" href="/member/login/"><span>사이버상담실</span></a></li>
+				          <li><a class="menu-right-04" href="http://www.nile.or.kr/" target="_blank" title="국가평생교육 진흥원 링크"><span>국가평생교육<br />진흥원</span></a></li>
+				          <li><a class="menu-right-05" href="http://www.cb.or.kr/" target="_blank" title="학점은행 링크"><span>학점은행</span></a></li>
+				        </ul>
+					</div>
+					<!-- 퀵메뉴 끝-->
+					
+				</div>
+				<div class="m-bg"></div>
+		    <!-- 탑메뉴 -->
+		    <div id="nav">
+		      <ul>
+		        <li>
+		          <a href="/info/about/"><span>평생교육사</span></a>
+		          <div class="nav-sub">
+		            <ul>
+		              <li><a href="/info/about/" title="평생교육사란"><span>평생교육사란</span></a></li>
+		              <li><a href="/system/qualify/" title="자격제도"><span>자격제도</span></a></li>
+		              <li><a href="/system/class/" title="자격요건"><span>자격요건</span></a></li>
+		            </ul>
+		          </div>
+		        </li>
+		        <li>
+		          <a href="/training/intro/" title="연수안내"><span>연수 안내</span></a>
+		          <div class="nav-sub">
+		            <ul>
+		              <li><a href="/training/intro/" title="소개"><span>소개</span></a></li>
+		              <!-- <li><a href="/training/offlineEduList/" title="연수신청"><span>연수신청</span></a></li> -->
+		              	<li><a href="/training/upgrade/upgradeTraining/" title="승급과정 연수신청"><span>승급과정 연수신청</span></a></li>
+		            </ul>
+		          </div>
+		        </li>
+		        <li>
+		          <a href="/practice/info" title="실습기관정보"><span>실습기관정보</span></a>
+		          <div class="nav-sub">
+		            <ul>
+		              <li><a href="/practice/info" title="평생교육사 현장실습"><span>평생교육사 현장실습</span></a></li>
+		              <li><a href="/practice/recruit" title="실습생 모집"><span>실습생 모집</span></a></li>
+		              
+		            </ul>
+		          </div>  
+		        </li>
+		        <li>
+		          <a href="/open/notice" title="열린광장"><span>열린광장</span></a>
+		          <div class="nav-sub">
+		            <ul>
+		              <li><a href="/open/notice/" title="공지사항"><span>공지사항</span></a></li>
+		              <li><a href="/pds/license/" title="자료실"><span>자료실</span></a></li>
+		              <li><a href="/pds/statistic/" title="연구/통계"><span>연구/통계</span></a></li>
+		              <li><a href="/open/faq/" title="자주하는 질문"><span>자주하는 질문</span></a></li>
+		            </ul>
+		          </div>
+		        </li>
+		        <li>
+		          <a href="/member/login/"><span>마이페이지</span></a>
+		          <div class="nav-sub">
+		          	
+		          	
+		          		<ul>
+			              <li>
+			              	<a href="/member/login/" onclick="alert('평생교육사 회원 로그인 후 이용이 가능합니다.')" title="나의 자격정보"><span>나의 자격정보</span></a>
+			              </li>
+			              <li>
+			              	<a href="/member/login/" onclick="alert('양성기관 회원 로그인 후 이용이 가능합니다.')" title="나의 자격증신청현황"><span>나의 자격증신청현황</span></a>
+			              </li>
+			              <!-- <li>
+			              	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="승급과정 연수신청"><span>승급과정 연수신청</span></a>
+			              </li> -->
+			              <li>
+			              	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="나의 상담내역"><span>나의 상담내역</span></a>
+			              </li>
+			              <li>
+			              	<a href="/member/login/" onclick="alert('로그인 후 이용이 가능합니다.')" title="나의 연수내역"><span>나의 연수내역</span></a>
+			              </li>
+			            </ul>
+		          	
+		          </div>
+		        </li>
+		      </ul>
+		      <div class="bg-nav"></div>
+		    </div>
+		    <!-- 탑메뉴 끝 -->
+		    <!-- 퀵메뉴 -->
+		    <div id="nav-right">
+					<div class="btn-q q-on"><img src="/images/common/btn_right_off.png" /></div><!-- 추가 11.16-->
+					<div class="btn-q q-off"><img src="/images/common/btn_right.png" /></div><!-- 추가 11.16-->
+		        <ul>
+		          <li><a class="menu-right-01" href="/issue/application/" title="자격증 신규발급"><span>자격증<br />신규발급</span></a></li>
+		          <li><a class="menu-right-02" href="/issue/reIssue/" title="자격증 재(전환)발급"><span>자격증<br />재(전환)발급</span></a></li>
+		          
+		          <li><a class="menu-right-03" href="/certificate/truth/" title="자격증 조회"><span>자격증 조회</span></a></li>
+   		          <li><a class="menu-right-06" href="/system/popup/admitSubject" target="_blank" title="유사과목 인정교과목 조회"><span>유사과목<br />인정교과목 조회</span></a></li>
+   		          <li><a class="menu-right-07" target="_blank" title="사이버상담실" href="/member/login/"><span>사이버상담실</span></a></li>
+		          <li><a class="menu-right-04" href="http://www.nile.or.kr/" target="_blank" title="국가평생교육 진흥원 링크"><span>국가평생교육<br />진흥원</span></a></li>
+		          <li><a class="menu-right-05" href="http://www.cb.or.kr/" target="_blank" title="학점은행 링크"><span>학점은행</span></a></li>
+		        </ul>
+		    </div>
+		   <!-- 퀵메뉴 끝-->
+		  </div><!-- E : header -->
+
+		<div id="container">
+	<div class="sub-contents" id="notice"> 
+      <div class="box-area">
+      
+      <!-- 사이드메뉴 -->
+      <div id="aside">
+        <div class="side-title">
+          <h3>열린광장</h3>
+          <span>Open Square</span>
+        </div>
+        <ul>
+          <li><a href="/open/notice/" title="공지사항"><span class="active">공지사항</span></a></li>
+          <li><a href="/pds/license/" title="자료실"><span>자료실</span></a></li>
+          <li><a href="/pds/statistic/" title="연구/통계"><span>연구/통계</span></a></li>
+          <li><a href="/open/faq/" title="자주하는 질문"><span>자주하는 질문</span></a></li>
+        </ul>
+      </div>
+      <!-- 사이드메뉴 끝 -->
+      
+      <div id="section">
+        <div class="sub-title">
+          <h2>공지사항</h2>
+          <div class="locationArea">
+            <span class="home">HOME</span> > <span>열린광장</span> > <span><strong>공지사항</strong></span>
+          </div>
+          <p>평생교육사 자격제도와 관련된 새로운 소식을 확인할 수 있습니다.</p>
+        </div>
+        <div class="contents">
+        <!-- 검색영역 -->
+          <div class="board-info" id="boardSeach"></div>
+          <div class="board-search">
+              <fieldset>
+                <legend>게시글 검색</legend>
+                  <select id="sltSearchOption" title="분류">
+                    <option selected="selected" value="1">제목</option>
+                    <option value="2">내용</option>
+                  </select>
+                  <input alt="검색" id="txtSearchKeyword" placeholder="검색어를 입력해주세요" title="검색어를 입력해주세요" type="text" />
+                  <a href="#" id="btnSearch" title="검색">검색</a>
+               </fieldset>
+          </div>
+          <!-- 검색영역 끝 -->
+          <div class="board-list">
+            <table summary="공지사항 번호, 제목, 등록일, 첨부파일유무, 조회수">
+              <colgroup>
+                <col width="8%" />
+                <col width="*" />
+                <col width="15%" />
+                <col width="8%" />
+                <col width="10%" />
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>번호</th>
+                  <th>제목</th>
+                  <th>등록일</th>
+                  <th>첨부파일</th>
+                  <th>조회수</th>
+                </tr>
+              </thead>
+              <tbody id="tbdNoticeList">
+                <tr class="topNotice" style="line-height:16px !important;">
+                	<td class="blue">[중요]</td>
+                	<td style="text-align:left;">
+                		<a href="#" style="width:100%; display:inline-block;" title="공지사항" onclick="javascript:TableScope.view(&#39;4625&#39;);">[공지] 2026년도 재발급, 전환발급 마감(12.23 신청 마감) 및 2027년도 재(전환) 발급 계획 안내(27년 2월)</a>
+                	</td>
+                	<td>2026-12-01</td>
+                	<td></td>
+                	<td>285</td>
+                </tr>
+                <tr class="topNotice" style="line-height:16px !important;">
+                	<td class="red">[공지]</td>
+                	<td style="text-align:left;">
+                		<a href="#" style="width:100%; display:inline-block;" title="공지사항" onclick="javascript:TableScope.view(&#39;4623&#39;);">[공지] 2026년 평생교육사 실태조사 참여 협조 안내</a>
+                	</td>
+                	<td>2026-10-06</td>
+                	<td></td>
+                	<td>1458</td>
+                </tr>
+                <tr class="generalNotice">
+                </tr>
+              </tbody>
+            </table>
+            <div class="paging" style="text-align:center; margin-top:15px;">
+                <ul class="pagination" id="pagination"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div><!-- E : box-area -->  
+    </div><!-- E : main-contents -->  
+    </div>
+        
+        <script type="text/javascript">
+    $(document).ready(function() {
+        Page.initialize();
+    });
+	
+    $("#txtSearchKeyword").keydown(function(event){
+    	if(event.keyCode===13){
+    		CriteriaScope.search();
+    	}
+    });
+    
+    var Page = {
+        initialize: function () {
+            CriteriaScope.initialize();
+
+            CriteriaScope.search();
+        }
+    };
+
+    var CriteriaScope = {
+        searchOption: $("#sltSearchOption"),
+        searchKeyword: $("#txtSearchKeyword"),
+        searchButton: $("#btnSearch"),
+
+        initialize: function () {
+            this.searchButton.click(function () {
+                CriteriaScope.search();
+            });
+        },
+        
+        getSearchParameters: function (pageNumber) {
+            var searchParameters = {
+                pageNumber: pageNumber,
+                rowsPerPage: 10
+            };
+
+            if (this.searchOption.val() === "1")
+                searchParameters.subject = this.searchKeyword.val();
+            else
+                searchParameters.content = this.searchKeyword.val();
+
+            return searchParameters
+        },
+
+        search: function (pageNumber) {
+            if (!pageNumber) pageNumber = 1;
+
+            AJAXUtils.request({
+                url: "/api/open/notice",
+                data: CriteriaScope.getSearchParameters(pageNumber),
+                success: function (data) {
+                    TableScope.renderTable(data);
+                }
+            });
+        }
+    };
+
+    var TableScope = {
+        noticeList: $("#tbdNoticeList"),
+
+        paging: {
+            pagination: $('#pagination'),
+
+            pageNumber: 1,
+
+            rowsPerPage: 10
+        },
+
+        renderTable: function (data) {
+            TableScope.noticeList.find(">tr:not(.topNotice)").remove();
+
+            $.each(data, function (i, e) {
+                if (e.fileCount !== 0) {
+                    e.fileIcon = "<img src=\"/images/common/file_icon.gif\" alt=\"첨부파일  이미지\" title=\"첨부파일 이미지\" />";
+                }
+
+                e.modDate = DateUtils.format(e.modDate);
+            });
+            $("#boardSeach").html("");
+            $("#boardSeach").html("<p>전체 "+data[0].totalCount+"건 | 페이지 "+data[0].pageNumber+" / "+data[0].totalPage+"</p>");
+            var template =
+                "{{#@each}}" +
+                "{{#@value}}" +
+                "<tr style='line-height: 16px !important;'>" +
+                "<td>{{@value.dtsSeqDesc}}</td>" +
+                "<td style='text-align:left;'><a href='#' onclick='javascript:TableScope.view({{@value.idx}});' title='공지사항' style='font-weight:normal !important;width:100%; display:inline-block;  overflow:hidden; text-overflow:ellipsis; white-space: nowrap;'>{{@value.subject}}</a></td>" +
+                "<td>{{@value.modDate}}</td>" +
+                "<td style='padding:0px !important;'>{{{@value.fileIcon}}}</td>" +
+                "</td>" +
+                "<td>{{@value.viewCount}}</td>" +
+                "</tr>" +
+                "{{/@value}}" +
+                "{{/@each}}";
+	
+            TableScope.noticeList.append(MustacheUtils.render(template, data));
+
+            CommonUtils.renderPagination(TableScope, data);
+        },
+
+        reload: function (pageNumber) {
+            CriteriaScope.search(pageNumber);
+        },
+
+        view: function (noticeIdx) {
+            location.href = "/open/notice/" + noticeIdx;
+        }
+    };
+</script>
+        
+        <form accept-charset="UTF-8" action="/attach/download" id="commonDownloadFileForm" method="post">
+            <input id="commonFileSavedName" name="savedName" readonly="readonly" type="hidden" />
+            <input id="commonFileOriginalName" name="originalName" readonly="readonly" type="hidden" />
+            <input id="commonFileIdx" name="idx" readonly="readonly" type="hidden" />
+        </form>
+
+        <script type="text/javascript">
+            var Common = {
+                fileDownload: function (savedName, originalName) {
+                    Common.submitFileDownload("/attach/download", savedName, originalName);
+                },
+                trainingFileDownload: function (savedName, originalName) {
+                    Common.submitFileDownload("/attach/downloadTraining", savedName, originalName);
+                },
+                reIssueFileDownload: function (idx) {
+                    var downloadForm = $("#commonDownloadFileForm");
+                    downloadForm.attr("action", "/attach/downloadReIssue");
+                    $("#commonFileSavedName").val("");
+                    $("#commonFileOriginalName").val("");
+                    $("#commonFileIdx").prop("disabled", false).val(idx);
+                    downloadForm.submit();
+                },
+                submitFileDownload: function (url, savedName, originalName) {
+                    var downloadForm = $("#commonDownloadFileForm");
+
+                    downloadForm.attr("action", url);
+                    $("#commonFileSavedName").val(savedName);
+                    $("#commonFileOriginalName").val(originalName);
+                    $("#commonFileIdx").val("").prop("disabled", true);
+                    downloadForm.submit();
+                },
+                insertLog: function (parameter) {
+                	var programPath = location.pathname.substr(1);
+
+                    parameter.programPath = programPath;
+
+                	AJAXUtils.request({
+                		type: "post",
+                		url: "/api/common/insert-log",
+                		data: parameter
+                	});
+                },
+                dupLoginChk : function() {
+                	
+                	
+                	
+                	
+                	var hidUserId = loginUserId;
+                	var hidLoginIp = loginUserIp;
+                	
+                	if(isNotNull && hidUserId != undefined && hidUserId != '' && hidLoginIp != undefined) {
+                		AJAXUtils.request({
+                    		type: "post",
+                    		url: "/api/common/loginIp",
+                    		data: {"id" : hidUserId},
+                    		async: false,
+                    		success: function (requestInfo) {
+                    			var loginIp = requestInfo.resultObject.loginIp;
+                    			
+                    			if(hidLoginIp != loginIp) {
+                    				alert("다른 PC에서 동일한 계정으로 로그인하여, 로그아웃 처리되었습니다.");
+                        			location.href = "/logout";
+                    			}
+                    		}
+                    	});
+                	}
+                },
+                callPop: function () {
+            		AJAXUtils.request({
+                		type: "get",
+                		url: "/api/call",
+                		async: false,
+                		success: function (response) {
+                			var res = response;
+                			console.log(res.callId);
+                			if($.trim(response.savedName) == ''){
+                				alert("준비중입니다.");
+                				return false;
+                			} else {
+                				var width = res.callWidth ? res.callWidth : "500";
+                    			var height = res.callHeight ? res.callHeight : "600";
+                    			CommonUtils.popup(width, height, "/call");
+                			}
+                		}
+                	});
+                }
+            };
+            
+            Common.dupLoginChk();
+        </script>
+		
+		<!-- 상담전화 -->
+		  <div id="customer-area">
+		    <div class="box-area">
+		      <h3>평생교육사 안내전화<span><a href="javascript:void(0);" onclick="javascript:Common.callPop();">1577-3867</a></span></h3><p>평일 13:00 ~17:00</p>
+		      <div class="customer-btn">
+		        <a class="customer-btn01" href="/member/login/"><span>사이버상담실</span></a>
+		        <a class="customer-btn02" href="/open/faq/"><span>자주하는질문</span></a>
+		      </div>
+		    </div>
+		  </div>
+		  <!-- 상담전화  끝-->
+		  
+		  <div id="footer">
+		    <div class="box-area">
+		     <div class="footerContent">
+		       <div class="addrArea">
+		         <ul>
+		             <li><a href="/guide/persnal/" style="color:#049be4;" title="개인정보처리방침">개인정보처리방침</a></li>
+		             |
+		             <li><a href="/guide/info/" title="약관안내">약관안내</a></li>
+		             |
+		             <li><a href="/guide/email/" title="이메일무단수집거부">이메일무단수집거부</a></li>
+		         </ul>
+		         <!-- 패밀리사이트 링크 -->
+		       <div class="family-site">
+		         <form name="famSite">
+		           <fieldset>
+		             <legend>관련사이트</legend>
+		               <select id="fsFirstDepth" title="관련사이트">
+		                 <option value="">관련사이트 바로가기</option>
+		                 <option value="https://www.moe.go.kr/">교육부</option>
+		                 <option value="https://www.kmooc.kr/">K-MOOC</option>
+		                 <option value="https://www.nile.or.kr/">국가평생교육진흥원</option>
+		                 <option value="https://www.cb.or.kr/">학점은행제</option>
+		                 <option value="https://www.all.go.kr/">온국민평생배움터</option>
+		               </select>
+		           </fieldset>
+		         </form>
+		         <script>
+		         $(function(){
+		             // bind change event to select
+		             $('#fsFirstDepth').on('change', function () {
+		                 var url = $(this).val();
+		                 if (url) { 
+		                	
+		                	 window.open(url, "", "");
+		                	 
+		                     } else {
+		                         alert('관련사이트를 선택하세요.');
+		                 }
+		                 return false;
+		             });
+		           });
+		         </script>
+		       </div>
+		       <!-- 패밀리사이트 링크 끝-->
+		       </div>
+		           <address style="font-style:normal;">
+				   <!--<p>[우:04520] 서울특별시 중구 청계천로 14 (무교동, 국가평생교육진흥원) <span>TEL : 1577-3867</span></p>-->
+		               <p>(07800) 서울특별시 강서구 마곡중앙로 105-7 K스퀘어 마곡 타워1 4층 <span>TEL : 1577-3867</span></p>
+		               <p class="copyright">COPYRIGHTⓒ NATIONAL INSTITUTE FOR LIFELONG EDUCATION. ALL RIGHTS RESERVED.</p>
+		           </address>
+		       </div>
+		       
+		    </div>
+		  </div><!-- E : footer -->
+    </div>
+
+</body></html>
