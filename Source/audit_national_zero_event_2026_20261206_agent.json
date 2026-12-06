@@ -1,0 +1,154 @@
+{
+  "as_of_kst": "2026-12-06",
+  "sources": [
+    {
+      "url": "https://www.ntok.go.kr/staff/examguide/examschedule",
+      "snapshot": "raw/ntok_stage_exam_calendar_2026_20261206_agent.html",
+      "sha256": "d2b7bbced162dd786ccdcbffbe05ed05f473e9993f318f40cac0c1a65277554a",
+      "qualification_id": "NP:무대예술전문인"
+    },
+    {
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1364&mi=2895&nttSn=10159866&nttSnUrl=74f6f6742f6801c26f4e542e63ee976a",
+      "attachment_url": "https://www.customs.go.kr/common/nttFileDownload.do?fileKey=838e20f64d4ab0dc6bdc0e76fe2d7632",
+      "snapshot": "raw/customs_bonded_exam_notice_2026_20261206_agent.hwp",
+      "sha256": "88e5e3ab3fadd7ee0dbcdf25aac0b33781abe9f09cc20ab71f2bc0fc1a44ed6e",
+      "qualification_id": "NP:보세사"
+    },
+    {
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1364&mi=2895&nttSn=10159866&nttSnUrl=74f6f6742f6801c26f4e542e63ee976a",
+      "snapshot": "raw/customs_bonded_exam_notice_2026_20261206_agent.html",
+      "sha256": "9ebe7679ee312f2c82216c7f6fb85adceefcbaec5c6a98045f4d3ef1dc848d06"
+    },
+    {
+      "url": "https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10173424&nttSnUrl=f15fd34f1078e6751a9bd8c99c31b2d4",
+      "snapshot": "raw/customs_bonded_result_2026_20261206_agent.html",
+      "sha256": "c764e4f854c1c5adf8cdb3536ce6824de3f483d24d187c69a0e95d2cf9b3ef7b"
+    },
+    {
+      "url": "https://www.index.go.kr/unity/potal/main/EachDtlPageDetail.do?idx_cd=1636",
+      "snapshot": "raw/ntok_stage_output_stats_2025_20261206_agent.html",
+      "sha256": "f8f2c1c3858ebd53db2307b5774c9395758963140de5e52be54ab6a27fccbff0"
+    },
+    {
+      "url": "https://www.ntok.go.kr/upload/common/2025/doc_c87be068-bd14-43e5-9dbd-eb7dcab1d7481741824620848.pdf#page=838",
+      "snapshot": "raw/ntok_stage_70years_holder_2018_20261206_agent.pdf",
+      "sha256": "48754ee81c4eac4ab87cc5ce7239d6a27e5aa1bec1f7803fba3f16b4692ffa36",
+      "pdf_page_one_based": 838
+    }
+  ],
+  "note": "These are completed 2026 cycles; no future exam date is inferred.",
+  "published_acquisition_evidence": {
+    "stage_2018_sound_holders": 1892,
+    "stage_2018_field_total_holders": 4564,
+    "stage_2014_2025_certificates_issued": 3854,
+    "bonded_2025_credential_acquirers": 1073
+  },
+  "acquired_count_basis": "The National Theater yearbook states 1,892 stage-sound certificate holders in 2018, establishing at least 1,892 unique holders for this credential even if fields overlap. Its stated 4,564 total across fields is not used as a unique-person count. The government indicator's 3,854 issuances are kept separate. Customs says 1,073 people acquired the bonded officer credential in 2025 alone.",
+  "cumulative_1000_person_threshold_verified": {
+    "NP:무대예술전문인": true,
+    "NP:보세사": true
+  },
+  "event_count": 11,
+  "by_qualification": {
+    "NP:무대예술전문인": 10,
+    "NP:보세사": 1
+  },
+  "event_dates": [
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 필기",
+      "registration_start": "2026-04-27",
+      "registration_end": "2026-05-01",
+      "exam_start": "2026-05-31",
+      "result_date": "2026-06-19"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대조명 3급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-07-28",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대조명 2급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-07-29",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대조명 1급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-07-30",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대음향 3급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-03",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대음향 2급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-04",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대음향 1급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-05",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대기계 3급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-11",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대기계 2급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-12",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:무대예술전문인",
+      "title": "2026년 제28회 무대예술전문인 실기 (무대기계 1급)",
+      "registration_start": "2026-06-22",
+      "registration_end": "2026-06-26",
+      "exam_start": "2026-08-13",
+      "result_date": "2026-08-26"
+    },
+    {
+      "qualification_id": "NP:보세사",
+      "title": "2026년도 보세사 자격시험",
+      "registration_start": "2026-04-06",
+      "registration_end": "2026-04-17",
+      "exam_start": "2026-07-04",
+      "result_date": "2026-08-12"
+    }
+  ],
+  "imported": true,
+  "outcome": {
+    "before": 10599,
+    "after": 10610,
+    "replaced": 0,
+    "inserted": 11,
+    "unrelated_events_unchanged": true
+  }
+}

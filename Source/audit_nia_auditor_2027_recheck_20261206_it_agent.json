@@ -1,0 +1,15 @@
+{
+  "checked_at_kst": "2026-12-06T02:16:18+09:00",
+  "qualification_id": "P:2008-0506",
+  "qualification_name": "정보시스템감리사",
+  "issuer": "한국지능정보사회진흥원",
+  "official_source_url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99977",
+  "raw_path": "raw/nia_auditor_notice_list_20261206_it_agent.html",
+  "sha256": "1438e75b3e9f0649b3b8fc14da2854ac51f877a80c0e153beb9c3da591f8f81f",
+  "official_list_finding": "공식 감리사 자격검정 계획 목록의 최신 시행공고는 2026년 제27회(게시일 2026-08-24)입니다. 이 목록에는 2027년 검정 공고가 없습니다.",
+  "new_2027_exact_date_found": false,
+  "display_status_recommendation": "일정 공개 안됨",
+  "scope_limit": "이 판정은 확인한 공식 검정 계획 목록에 한정되며, 향후 새 공고가 나오면 갱신해야 합니다.",
+  "existing_source_file": "non_qnet_schedule_sources.json",
+  "existing_source_note_action": "기존 P:2008-0506 source status_label을 일정 공개 안됨으로 바꾸고, 공식 목록 검증에 근거해 CONFIRMED_NO_DATE_QUALIFICATIONS에 등록합니다."
+}

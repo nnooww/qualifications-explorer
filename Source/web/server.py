@@ -73,6 +73,7 @@ QUALIFICATION_SOURCE_FILES = (
     ROOT / "private_high_annual_schedule_sources_20261128.json",
     ROOT / "private_fda_schedule_note_20261204.json",
     ROOT / "private_kait_ai_common_schedule_note_20261206_agent.json",
+    ROOT / "national_six_display_notes_20261206_agent.json",
     *PRIVATE_SOURCE_FILES[1:],
 )
 
@@ -339,6 +340,13 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "NP:환경영향평가사",
     "NP:무대예술전문인",
     "NP:치유농업사",
+    "NP:목재교육전문가",
+    "NP:보건의료정보관리사",
+    "NP:상수도관망시설운영관리사",
+    "NP:언어재활사",
+    "NP:작업치료사",
+    "NP:환경교육사",
+    "P:2008-0506",
     "P:2008-0118",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
     "PUBLIC:ged-elementary",
@@ -779,14 +787,19 @@ def quality_issue(event: dict) -> str | None:
 
 def event_dict(row: sqlite3.Row) -> dict:
     item = dict(row)
-    # These two reviewed annual notices list exam dates but explicitly omit
-    # result dates (see audit_aice_2027_announcement.json and
-    # audit_kstqb_2027.json). Other missing fields remain unverified.
-    item["unpublished_date_fields"] = (
-        ["result_date"] if item["source_id"] in {
-            "aice-2027-official-notice", "kstqb-2026-2027-annual",
-        } else []
-    )
+    # Mark only fields absent from a checked official annual notice.
+    # Other missing fields still need confirmation.
+    unpublished_fields_by_source = {
+        "aice-2027-official-notice": ["result_date"],
+        "kstqb-2026-2027-annual": ["result_date"],
+        "history-exam-2027-notice": ["result_date"],
+        "public-2028-csat-date": ["registration_start", "registration_end"],
+        "public-2029-csat-date": ["registration_start", "registration_end"],
+    }
+    item["unpublished_date_fields"] = [
+        field for field in unpublished_fields_by_source.get(item["source_id"], [])
+        if not item.get(field)
+    ]
     if item["source_id"] == "history-exam-2027-notice":
         raw = json.loads(item["raw_payload_json"])
         if raw.get("registration_weekday_conflict"):

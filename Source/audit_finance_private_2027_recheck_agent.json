@@ -1,0 +1,52 @@
+{
+  "checked_at_kst": "2026-12-06",
+  "scope": "2025 취득자 1,000명 초과 금융·무역 민간자격 중 다음 시험일이 비어 있던 네 종목",
+  "selection_note": "PQI 2025 취득자 수는 연간 수치다. 이미 등록된 자격을 숨기지 않으며 미래 날짜를 추정하지 않는다.",
+  "items": [
+    {
+      "id": "P:2008-0218",
+      "name": "무역영어",
+      "issuer": "대한상공회의소",
+      "acquisitions_2025": 3678,
+      "future_date_action": "none",
+      "reason": "2027년 5월, 8월, 11월 일요일 상시검정과 2027-01-04 접수 시작만 공지했다. 시험 개설 여부는 각 시험장 상황에 따라 다르므로 특정 일요일을 확정 시험일로 저장하지 않는다.",
+      "sources": [
+        "https://license.korcham.net/customer/popupView.do?num=20543",
+        "https://license.korcham.net/co/examguide03.do?cd=0301&mm=51"
+      ]
+    },
+    {
+      "id": "P:2008-0013",
+      "name": "국제무역사",
+      "issuer": "한국무역협회",
+      "acquisitions_2025": 3144,
+      "future_date_action": "none",
+      "reason": "무역아카데미 시험 안내의 최신 명시 회차는 2026-11-28 제67회이며 2027 날짜는 해당 공식 안내에서 확인되지 않았다.",
+      "sources": [
+        "https://newtradecampus.kita.net/page/user_certificate_exam1",
+        "https://newtradecampus.kita.net/page/user_academy_service_notice?post_seq=24589"
+      ]
+    },
+    {
+      "id": "P:2008-0429",
+      "name": "신용관리사",
+      "issuer": "신용정보협회",
+      "acquisitions_2025": 2040,
+      "future_date_action": "none",
+      "reason": "발급기관 사이트 https://www.cica.or.kr 접속이 시간 초과되었고 공식 검색에서도 2027 시험일 공고를 확인하지 못했다. '일정 공개 안 됨'이라고 단정할 근거가 없으므로 미확인 상태를 유지한다.",
+      "sources": [
+        "https://www.cica.or.kr"
+      ]
+    },
+    {
+      "id": "P:2008-0389",
+      "name": "건강보험사",
+      "issuer": "(사)대한병원행정관리자협회",
+      "acquisitions_2025": 1040,
+      "future_date_action": "none",
+      "historical_date_action": "one completed 2026 sitting prepared for import",
+      "reason": "발급기관 원본의 2026-11-08 시험은 이미 종료됐다. 2027 시험일을 2026 회차에서 반복 추정하지 않는다.",
+      "detailed_audit": "audit_kcha_health_insurance_2026_history_agent.json"
+    }
+  ]
+}

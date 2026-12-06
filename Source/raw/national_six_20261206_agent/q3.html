@@ -1,0 +1,1712 @@
+<!DOCTYPE html>
+<!-- templates/layout/layout.html -->
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    
+    
+
+    <!-- 참고 : Controller 거치는 페이지일 경우 사용하는 방식 -->
+    <!-- jQuery 먼저 로드 -->
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery.min.js?v=20250314"></script>
+
+    <!-- jQuery UI 추가 -->
+    <link rel="stylesheet"
+          href="https://pro.kwwa.or.kr/css/common/jquery-ui.css?v=20250314" />
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery-ui.js?v=20250314"></script>
+    <script src="https://pro.kwwa.or.kr/js/common/jquery/jquery.ui.monthpicker.js?v=20250314"></script>
+
+    <!-- 그 외 공통 JS -->
+    <script src="https://pro.kwwa.or.kr/js/common/ui.js?v=20250314"></script>
+    <script src="https://pro.kwwa.or.kr/js/common/common.js?v=20250314"></script>
+
+    <!-- 참고 : 정적 페이지에서 사용하는 방식 -->
+    <!-- 공통 CSS -->
+    <link rel="stylesheet" href="https://pro.kwwa.or.kr/css/common/common.css?v=20250314">
+
+    
+    <title>공지사항 | 고객지원 | 한국상하수도협회 - 한국상하수도협회 국가전문자격</title>
+
+    <meta property="og:title" content="한국상하수도협회 국가전문자격"/>
+    <meta property="og:description" content="한국상하수도협회 국가전문자격 사이트 상수도관망시설운영관리사 정수시설운영관리사 양성과정 검정형"/>
+    <meta charset="UTF-8"/>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content=""/>
+    <meta property="og:image" content=""/>
+    <meta name="format-detection" content="telephone=no"/>
+    
+
+</head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF2LF8VBML"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BF2LF8VBML');
+</script>
+<body data-type="pipe12" data-path-code="1" data-list-base="/pipe12/cs/notice">
+
+<div id="wrap" class="wrap">
+    <a href="#container" id="skipTop" class="skipTo">본문 바로가기</a>
+
+    <div>
+    <div class="side_dim" style="display: none"></div>
+    <!-- header(s) -->
+    <header id="header" class="header" data-type="pipe12">
+        <div class="rside">
+            <div class="button_box">
+                <a href="/pipe12"
+                   class="btn_primary_sm active"
+                   onpointerdown="return fastGo('/pipe12')" onclick="return false;">
+                    상수도관망시설운영관리사
+                </a>
+
+                <!--    <a href="/puri12"
+                       th:class="${type}=='puri12' ? 'btn_primary_sm active' : 'btn_primary_sm'"
+                       onpointerdown="return fastGo('/puri12')" onclick="return false;">
+                        정수시설운영관리사
+                    </a>-->
+
+                <a href="/puri3"
+                   class="btn_primary_sm"
+                   onpointerdown="return fastGo('/puri3')" onclick="return false;">
+                    정수시설운영관리사 3급
+                </a>
+            </div>
+        </div>
+
+        <div class="lyinner">
+            <div class="inner_header">
+                <h1 class="logo">
+                    <a href="/pipe12">
+                        <!-- puri12 전용 -->
+                        
+
+                        <!-- 그 외 (pipe12, puri3 등) -->
+                        
+                            <em>상하수도 국가전문자격 양성과정</em>
+                            <span>
+                                <strong>상수도관망시설</strong> 운영관리사
+                                
+                            </span>
+                        
+                    </a>
+
+                    
+                </h1>
+                <div class="utility">
+                    <div class="box">
+                        <button type="button" class="btn_allsearch">
+                            검색
+                            <span class="hidden">검색창 열기</span>
+                        </button>
+                        <a href="/pipe12/login/loginPage" class="btn_login">로그인</a>
+                        <a href="/pipe12/join/step1" class="btn_join">회원가입</a>
+
+                        <!-- 로그인 상태에서 사용자 이름 표시 -->
+                        
+                        
+                    </div>
+
+                    <div class="box_utility">
+                        <a href="/pipe12/myPage/alarmService" class="btn_outline_sm">알림서비스 신청</a>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="btn_hamburger sideOpen"><span class="hidden">주요 서비스 메뉴 펼치기</span></button>
+        </div>
+
+        <!-- search(s) -->
+        <div id="allSearchBox" class="allsearch" style="display: none">
+            <div class="inner">
+                <div class="allsearch_wrap">
+                    <label for="searchstring" class="hidden">검색어 입력</label>
+                    <div class="form_item">
+                        <div class="inp">
+                            <input type="text" id="searchstring" placeholder="검색어를 입력해 주세요" autocomplete="off"/>
+                            <button type="button" class="btn_reset"><span class="hidden">입력 내용 지우기</span></button>
+                        </div>
+                    </div>
+                    <button type="button" class="btn_search" id="metaSearch"><span class="hidden">검색</span></button>
+                </div>
+                <div class="tag_area" id="rcmTagArea">
+                    <a href="javascript:;" class="tag"
+                       data-kw="자격증 발급">자격증 발급</a><a href="javascript:;" class="tag"
+                       data-kw="실무교육">실무교육</a><a href="javascript:;" class="tag"
+                       data-kw="계정이전">계정이전</a>
+                </div>
+                <button type="button" class="btn_allsearch_close"><span class="hidden">통합검색 닫기</span></button>
+            </div>
+        </div>
+        <!--// search(e) -->
+
+        <!-- gnb(s) -->
+        <div class="nav_area">
+            <div class="inner">
+                <nav id="gnb" class="gnb">
+                    <ul class="depth1">
+                        <li>
+                            <a href="javascript:;">자격&middot;과정안내</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/info">자격증개요</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/process">취득방법 및
+                                            절차</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/requirements">요건
+                                            및 결격사유</a></li>
+                                    <li>
+                                        <a href="/pipe12/certificateGuide/diagnosis">취득가능여부<br/>자가진단</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">양성교육</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduGuide">교육내용 및 이수기준</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduFee">교육비 안내</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/eduApply">교육신청</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/applyStatus">신청현황 조회</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/lectureRoom">강의실 입장</a>
+                                    </li>
+
+                                    <li>
+                                        <a href="/pipe12/nurtureEdu/certificateIssue">수료증 발급</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">평가시험</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/evlGuide">평가안내</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/evlTestList">평가시험 신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/rcptPrstList">접수현황 조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/passYnList">합격조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/evaluationTest/opnnSbmsn">의견제출</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">실무교육 </a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/realWork/handin">서류제출</a></li>
+                                    <li>
+                                        <a href="/pipe12/realWork/confirm">실무교육 확인조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/realWork/completion">이수증 발급</a>
+                                    </li>
+                                    <!--   <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/handin')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">서류제출</a></li>
+                                       <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/confirm')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">실무교육 확인조회</a></li>
+                                       <li th:class="${#httpServletRequest.getRequestURI().contains('/realWork/completion')} ? 'on' : ''">
+                                           <a href="#" class="coming-soon">이수증 발급</a>
+                                       </li>-->
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">자격증발급</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <!-- <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/process')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격증 발급절차</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/documents')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">제출서류안내</a>
+                                     </li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/apply')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격증 발급신청</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/status')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">발급현황 조회</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/confirmation')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">자격취득 확인서 발급</a></li>
+                                     <li th:class="${#httpServletRequest.getRequestURI().contains('/certification/verification')} ? 'on' : ''">
+                                         <a href="#" class="coming-soon">진위여부 조회</a></li>-->
+                                    <li>
+                                        <a href="/pipe12/certification/process">자격증 발급절차</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/documents">제출서류안내</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/certification/apply">자격증 발급신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/status">신청현황 조회</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/confirmation">자격취득 확인서
+                                            발급</a></li>
+                                    <li>
+                                        <a href="/pipe12/certification/verification">진위여부
+                                            조회</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a href="javascript:;">마이페이지</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li>
+                                        <a href="/pipe12/myPage/myEdu/myNurtureEduList">나의 교육과정</a>
+                                    </li>
+                                    <li role="none">
+                                        <a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a>
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/myPage/qualification/issuedList">자격증 신청현황</a>
+                                        <!--<a href="#" class="coming-soon">자격증 발급현황</a>-->
+                                    </li>
+                                    <li>
+                                        <a href="/pipe12/myPage/qna/list">문의현황</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/alarmService">알림서비스신청</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/confirmIssue">확인서 발급내역</a></li>
+                                    <!--<a href="#" class="coming-soon">확인서 발급내역</a></li>-->
+                                    <!--<li th:class="${#httpServletRequest.getRequestURI().contains('/myPage/myBilling')} ? 'on' : ''">-->
+                                    <!--<a th:href="@{|/${type}/myPage/myBilling|}">영수증,계산서 발급</a></li>-->
+                                    <li>
+                                        <a href="/pipe12/myPage/member/edit">회원정보수정</a></li>
+                                    <li>
+                                        <a href="/pipe12/myPage/member/withdraw">회원탈퇴</a></li>
+                                </ul>
+                            </div>
+                        </li>
+
+                        <li class="on">
+                            <a href="javascript:;">고객지원</a>
+                            <div class="sub">
+                                <ul class="depth2">
+                                    <li><a href="/pipe12/cs/notice">공지사항</a></li>
+                                    <li><a href="/pipe12/cs/dataRoom">자료실</a></li>
+                                    <li><a href="/pipe12/cs/faq">자주묻는 질문과<br/>답변</a></li>
+                                    <li><a href="/pipe12/cs/recruit">채용공고</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="bg"></div>
+        </div>
+        <!--// gnb(e) -->
+    </header>
+    <!--// header(e) -->
+    <form id="metaSearchFormHdr" action="/pipe12/sc/metaSearch" method="post" style="display:none"
+          autocomplete="off"><input type="hidden" name="keyword" id="metaKeyword" autocomplete="off"> </form>
+    <script src="/js/common/jquery/jquery-2.2.4.min.js"></script>
+    <script src="/js/common/common.js"></script>
+    <script src="/js/header/header.js"></script>
+</div>
+
+    <div id="container" class="container">
+        <div class="lyinner">
+            <!-- aside(s): 조건부 렌더링 -->
+            <aside id="aside" class="aside">
+                <div class="aside" role="navigation">
+    <!--- 자격,과정안내 -->
+    <div class="lnb_wrap menuitem-01"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">자격&middot;과정안내</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-01" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/info" role="menuitem">자격증개요</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/process" role="menuitem">취득방법
+                        및 절차</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/requirements" role="menuitem">요건
+                        및 결격사유</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/certificateGuide/diagnosis" role="menuitem">
+                        취득가능여부 자가진단
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!---// 자격,과정안내 -->
+
+    <!-- 양성교육 -->
+    <div class="lnb_wrap menuitem-02"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">양성교육</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-02" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduGuide" role="menuitem">교육내용
+                        및 이수기준</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduFee" role="menuitem">교육비
+                        안내</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/eduApply" role="menuitem">교육신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/applyStatus" role="menuitem">신청현황
+                        조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/lectureRoom" role="menuitem">강의실
+                        입장</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/nurtureEdu/certificateIssue" role="menuitem">수료증 발급</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 양성교육 -->
+
+    <!-- 평가시험 -->
+    <div class="lnb_wrap menuitem-03"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">평가시험</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+            <ul id="lnb-03" class="lnb depth1" role="menubar">
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/evlGuide" role="menuitem">평가안내</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/evlTestList" role="menuitem">평가시험
+                        신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/rcptPrstList" role="menuitem">접수현황
+                        조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/passYnList" role="menuitem">합격조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/evaluationTest/opnnSbmsn" role="menuitem">의견제출</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 평가시험 -->
+
+    <!-- 실무교육 -->
+    <div class="lnb_wrap menuitem-04"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">실무교육</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-04" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/realWork/handin" role="menuitem">서류제출</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/realWork/confirm" role="menuitem">실무교육
+                        확인조회</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/realWork/completion" role="menuitem">이수증
+                        발급</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 실무교육 -->
+
+    <!-- 자격증발급 -->
+    <div class="lnb_wrap menuitem-05"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">자격증발급</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-05" class="lnb depth1" role="menubar">
+                <!-- 자격증 발급절차 -->
+                <li role="none">
+                    <a href="/pipe12/certification/process" role="menuitem">자격증
+                        발급절차</a>
+                </li>
+                <!-- 제출서류안내 -->
+                <li role="none">
+                    <a href="/pipe12/certification/documents" role="menuitem">제출서류안내</a>
+                </li>
+                <!-- 자격증 발급신청 -->
+                <li role="none">
+                    <a href="/pipe12/certification/apply" role="menuitem">자격증
+                        발급신청</a>
+                </li>
+                <!-- 발급현황 조회 -->
+                <li role="none">
+                    <a href="/pipe12/certification/status" role="menuitem">신청현황
+                        조회</a>
+                </li>
+                <!-- 자격취득 확인서 발급 -->
+                <li role="none">
+                    <a href="/pipe12/certification/confirmation" role="menuitem">자격취득
+                        확인서 발급</a>
+                </li>
+                <!-- 진위여부 조회 -->
+                <li role="none">
+                    <a href="/pipe12/certification/verification" role="menuitem">진위여부
+                        조회</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 자격증발급 -->
+
+    <!-- 마이페이지 -->
+    <div class="lnb_wrap menuitem-06"
+         style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">마이페이지</h2>
+        </div>
+
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on" -->
+                <li role="none">
+                    <!-- 개발적용 시  aria-expanded="false"로 변경해주세요. -->
+                    <!-- 활성화 : (depth2가 있는경우만 해당) aria-expanded="true" // 비활성화 시 aria-expanded="false" -->
+
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="site-select-my1"
+                       aria-expanded="false">나의 교육과정</a>
+                    <!-- 개발적용 시  style="display: none;, aria-hidden="true"로 변경해주세요. -->
+                    <!-- aria-controls값과 id값 동일적용 -->
+                    <ul class="depth2" id="site-select-my1" role="menu" aria-hidden="true"
+                        style="display: none;">
+                        <!-- 활성화 : li요소에 class "on" -->
+                        <li role="none">
+                            <!-- 개발적용 시 현재 위치 페이지에 aria-current="page" 추가해주세요. -->
+                            <a href="/pipe12/myPage/myEdu/myNurtureEduList" role="menuitem" aria-current="page">양성과정</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/myEvlTestList" role="menuitem">평가시험</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a>
+                        </li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/myEdu/satisfactionSurvey" role="menuitem">만족도조사</a>
+                        </li>
+                    </ul>
+                </li>
+                
+                <li role="none">
+
+                    <a href="javascript:;" role="menuitem"
+                       aria-haspopup="true"
+                       aria-controls="lnb-qualification" aria-expanded="false">
+                        자격증 신청현황
+                    </a>
+
+                    <ul class="depth2" id="lnb-qualification" role="menu"
+                        style="display:none" aria-hidden="true">
+                        <li role="none">
+                            <a href="/pipe12/myPage/qualification/issuedList" role="menuitem">발급내역</a>
+                            <!--<a href="#" class="coming-soon" role="menuitem">발급내역</a>-->
+                        </li>
+                    </ul>
+                </li>
+
+                <li role="none">
+                    <a href="/pipe12/myPage/qna/list">문의현황</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/alarmService">알림서비스 신청</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/confirmIssue">확인서 발급내역</a>
+                    <!--<a href="#" class="coming-soon">확인서 발급내역</a>-->
+                </li>
+<!--                <li role="none"-->
+<!--                    th:class="${#httpServletRequest.getRequestURI().contains('/myPage/myBilling')} ? 'on' : ''">-->
+<!--                    <a th:href="@{|/${type}/myPage/myBilling|}">영수증, 계산서 발급</a>-->
+<!--                </li>-->
+                <li role="none">
+                    <a href="/pipe12/myPage/member/edit">회원정보수정</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/myPage/member/withdraw">회원탈퇴</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 마이페이지 -->
+
+    <!-- 고객지원 -->
+    <!--    <div class="lnb_wrap menuitem-07" style="display: none">-->
+    <div class="lnb_wrap menuitem-07"
+         style="display: block;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">고객지원</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb-07" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none" class="on">
+                    <a href="/pipe12/cs/notice">공지사항</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/dataRoom">자료실</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/faq">자주 묻는 질문과 답변</a>
+                </li>
+                <li role="none">
+                    <a href="/pipe12/cs/recruit" role="menuitem">채용공고</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <!--// 고객지원 -->
+
+    <!-- 통합검색 -->
+    <div class="lnb_wrap menuitem-08"  style="display: none;">
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">통합검색</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="javascript:void(0)" onclick="openAllSearch()">검색</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- 서비스 -->
+    <div class="lnb_wrap menuitem-09" style="display: none;" >
+        <div class="banner-bg"></div>
+        <div class="aside_title">
+            <h2 class="tit">이용안내</h2>
+        </div>
+        <nav role="navigation" aria-label="로컬 내비게이션">
+            <ul id="lnb" class="lnb depth1" role="menubar">
+                <!-- 활성화 : li요소에 class "on", a요소에 aria-current="page" 추가 -->
+                <li role="none">
+                    <a href="/pipe12/terms/use" role="menuitem">서비스 이용약관</a>
+                </li>
+                <li role="none">
+                    <!-- 협회 개인정보처리방침 통합 개정(2026.08.26)으로 대표홈페이지 링크로 대체 -->
+                    <!--<a th:href="@{|/${type}/terms/privacy|}" role="menuitem">개인정보처리방침</a>-->
+                    <a href="https://www.kwwa.or.kr/kr/fmenu/privacy.do" role="menuitem" target="_blank" rel="noopener">개인정보처리방침</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>
+            </aside>
+
+            <!-- contents(s): 본문 영역 -->
+            <section id="contents" class="contents">
+    <!-- breadcrumb(s) -->
+    <div>
+    <nav class="breadcrumb_wrap" aria-label="현재 경로">
+        <ol class="breadcrumb">
+            <li><a href="/pipe12" class="txt">홈</a></li>
+            <li><a href="javascript:;" class="txt">고객지원</a></li>
+            <li><span>공지사항</span></li>
+        </ol>
+    </nav>
+    <div class="page_title">
+        <h2 class="tit">공지사항</h2>
+    </div>
+</div>
+    <!--// breadcrumb(e) -->
+
+    <!-- section(s) -->
+    <div class="section">
+        <!-- board -->
+        <div class="board_area">
+            <!-- board_search -->
+            <form class="board_search"
+                  action="/pipe12/cs/notice"
+                  method="post" id="searchForm">
+                <div class="form_item">
+                    <div class="inp_select size_190">
+                        <select name="searchType" title="검색 조건 선택">
+                            <option value="" selected="selected">전체</option>
+                            <option value="title">제목</option>
+                            <option value="content">내용</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form_item wide">
+                    <div class="inp">
+                        <input type="text" name="keyword" value="" placeholder="검색어 입력" autocomplete="off"/>
+                        <button type="button" class="btn_reset"
+                                onclick="this.previousElementSibling.value=''; this.previousElementSibling.focus();">
+                            <span class="hidden">입력 내용 지우기</span>
+                        </button>
+                    </div>
+                    <!-- submit 대신 JS로 페이지 1로 POST -->
+                    <button type="button" class="btn_search" onclick="CSBoard.setPage(1)">
+                        <span class="hidden">검색</span>
+                    </button>
+                </div>
+
+                <!-- hidden 상태값 -->
+                <input type="hidden" name="page" value="1"/>
+                <input type="hidden" name="size" value="15"/>
+            </form>
+            <!--// board_search -->
+
+            <div class="board_desc_top">
+                <div class="lside">
+                    <div class="board_count">
+                        전체 <span>19</span>
+                    </div>
+                </div>
+                <div class="rside">
+                    <div class="form_item inblock">
+                        <div class="inp_select size_80">
+                            <!-- GET 이동 제거 → POST -->
+                            <select class="sm" title="노출 개수 선택" onchange="CSBoard.setSize(this.value)">
+                                <option value="15" selected="selected">15</option>
+                                <option value="30">30</option>
+                                <option value="50">50</option>
+                                <option value="100">100</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- board_list -->
+            <table class="tbl react">
+                <caption>No, 구분, 제목, 첨부파일, 등록일, 조회 정보 제공</caption>
+                <colgroup>
+                    <col style="width: 80px" span="2"/>
+                    <col/>
+                    <col style="width: 88px"/>
+                    <col style="width: 111px" span="2"/>
+                </colgroup>
+                <thead>
+                <tr>
+                    <th scope="col">No</th>
+                    <th scope="col">구분</th>
+                    <th scope="col">제목</th>
+                    <th scope="col">첨부파일</th>
+                    <th scope="col">등록일</th>
+                    <th scope="col">조회</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr data-pstat-no="6054">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6054"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">[중요] 제30회 상수도관망시설운영관리사 이수평가 부정행위 방지 강화 안내</a>
+                            <img src="/images/icon/ico_new.svg" alt="new뱃지"/>
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-11-28</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>535</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6053">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6053"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제30회 상수도관망시설운영관리사 양성과정 이수평가 실시 계획 공고</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-11-13</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1208</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6050">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>교육안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6050"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">[등록업체·기술인력 대상] 상수도관망관리대행업 교육과정 수요조사 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-10-15</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>377</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6049">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>교육안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6049"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">상수도관망시설운영관리사 양성과정 교육생 모집 공고(30기)</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-09-17</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1010</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6048">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6048"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제29회 상수도관망시설운영관리사 양성과정 이수평가 합격자 발표 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-09-07</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1523</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6045">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6045"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제29회 상수도관망시설운영관리사 양성과정 이수평가 실시 계획 공고</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-08-03</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>2026</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6036">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>교육안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6036"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">상수도관망시설운영관리사 양성과정 교육생 모집 공고(29기)</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-06-05</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1777</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6032">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>일반안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6032"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">[공지] 이전 홈페이지 가입자 계정이전 방법 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-05-11</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>338</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6028">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6028"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제28회 상수도관망시설운영관리사 양성과정 이수평가 시행계획 공고</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-04-17</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>2451</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6015">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>일반안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6015"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">2026년 상수도관망시설운영관리사 양성과정 일정 공지</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2025-12-29</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>4516</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="5020">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              <span class="data_badge1">공지</span>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>자격안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/5020"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">실무교육 및 자격증 발급 신청 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2025-11-24</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>2516</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6034">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              
+                            <span>8</span>
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6034"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제28회 상수도관망시설운영관리사 양성과정 이수평가 합격자 발표 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-06-01</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1589</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6023">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              
+                            <span>7</span>
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>교육안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6023"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">상수도관망시설운영관리사 양성과정 교육생 모집 공고(28기)</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-02-19</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>2384</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6022">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              
+                            <span>6</span>
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>기타</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6022"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">WATER KOREA 2026 상하수도 시설견학 신청 안내</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              <span class="ico_file">
+                <span class="hidden">첨부파일</span>
+              </span>
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2026-02-12</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>1120</div>
+                    </td>
+                </tr>
+                <tr data-pstat-no="6011">
+                    <!-- No: 고정글이면 '공지' 뱃지, 아니면 행번호 -->
+                    <td data-cell-header="No">
+                        <div>
+              
+                            <span>5</span>
+                        </div>
+                    </td>
+
+                    <!-- 구분 -->
+                    <td data-cell-header="구분">
+                        <div>시험안내</div>
+                    </td>
+
+                    <!-- 제목 (GET 상세 이동) -->
+                    <td data-cell-header="제목" class="left">
+                        <div class="new_set">
+                            <a href="/pipe12/cs/noticeDetail/6011"
+                               onclick="__markListGet()"
+                            class="txt_ellipsis">제27회 상수도관망시설운영관리사 양성과정 이수평가 시행계획 공고</a>
+                            
+                        </div>
+                    </td>
+
+                    <!-- 첨부파일 아이콘 (Y/N) -->
+                    <td data-cell-header="첨부파일">
+                        <div>
+              
+                        </div>
+                    </td>
+
+                    <!-- 등록일 -->
+                    <td data-cell-header="등록일">
+                        <div>2025-12-05</div>
+                    </td>
+
+                    <!-- 조회수 -->
+                    <td data-cell-header="조회">
+                        <div>2225</div>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+            
+            <!--// board_list -->
+            <!-- pagenation -->
+            <div class="pagination">
+                <ul>
+                    <!-- 이전 -->
+                    <li class="arrow prev  disabled">
+                        
+                        <button type="button" disabled>
+                            <span class="pc_only">이전</span>
+                        </button>
+                    </li>
+
+                    <!-- 처음 -->
+                    
+
+                    <!-- 앞쪽 생략(...): 현재 페이지에서 (blockSize-2)만큼 뒤로 점프, 1 미만 방지 -->
+                    
+
+                    <!-- 번호들 -->
+                    <li class=" on">
+                        <button type="button"
+                                onclick="CSBoard.setPage(1)" title="선택 됨">1</button>
+                    </li>
+                    <li>
+                        <button type="button"
+                                onclick="CSBoard.setPage(2)">2</button>
+                    </li>
+
+                    <!-- 뒤쪽 생략(...): 현재 페이지에서 (blockSize-2)만큼 앞으로 점프, totalPages 초과 방지 -->
+                    
+
+                    <!-- 마지막 -->
+                    
+
+                    <!-- 다음 -->
+                    <li class="arrow next">
+                        <button type="button" onclick="CSBoard.setPage(2)" title="다음">
+                            <span class="pc_only">다음</span>
+                        </button>
+                        
+                    </li>
+                </ul>
+            </div>
+            <!-- pagenation end-->
+        </div> <!-- //.board_area -->
+
+        <!-- 상세 POST 전용 숨은 폼 (searchForm 밖) -->
+        <form id="noticeDetailForm"
+              action="/pipe12/cs/noticeDetail"
+              method="post" style="display:none">
+            <input type="hidden" name="pstatNo"/>
+        </form>
+        <!--// board -->
+    </div>
+    <!--// section(e) -->
+    <script src="/js/notice/helper.js"></script>
+    <script src="/js/common/jquery/jquery-2.2.4.min.js"></script>
+</section>
+        </div>
+        <!--모바일 메뉴 /side.html에 메뉴 다 넣기 ==> 원래 .lyinner 안에 있었지만 거기에 넣어두면 웹사이트가 깨짐-->
+        <aside id="side" class="side">
+            <div id="sideGnb" class="side_gnb" aria-hidden="true">
+    <div class="side_nav_wrap">
+        <div class="global_link">
+            <div class="utility">
+                <a href="/pipe12/login/loginPage" class="btn_login">로그인</a>
+                <a href="/pipe12/join/step1" class="btn_join">회원가입</a>
+                
+
+                
+            </div>
+            <!-- <div class="btn_area">
+                <a href="javascript:;" class="btn_warmblue_sm">상수도관망시설운영관리사<span class="ico_arrow"></span></a>
+                <a href="javascript:;" class="btn_warmblue_sm">정수시설운영관리사 1급/2급<span class="ico_arrow"></span></a>
+            </div> -->
+
+            <div class="rside">
+                <a href="/pipe12/" class="btn_primary_mo active">상수</a>
+                <!--<a th:href="@{/puri12/}" class="btn_primary_mo"  th:classappend="${type} == 'puri12' ? 'active' : ''">정수 1급/2급</a>-->
+                <a href="/puri3/" class="btn_primary_mo">정수 3급</a>
+            </div>
+
+        </div>
+        <nav class="side_nav" role="navigation" aria-label="글로벌 내비게이션">
+            <ul id="moGnb" class="mo_gnb depth1" role="menubar">
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu1"
+                       aria-expanded="false">
+                        자격&middot;과정안내
+                    </a>
+                    <ul id="menu1" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/certificateGuide/info" role="menuitem">자격증개요</a></li>
+                        <li role="none"><a href="/pipe12/certificateGuide/process" role="menuitem">취득방법 및 절차</a></li>
+                        <li role="none"><a href="/pipe12/certificateGuide/requirements" role="menuitem">요건 및 결격사유</a></li>
+                        <li role="none">
+                            <a href="/pipe12/certificateGuide/diagnosis"  role="menuitem">취득가능여부<br />자가진단</a>
+                        </li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu2" aria-expanded="false">양성교육</a>
+                    <ul id="menu2" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduGuide" role="menuitem">교육내용 및 이수기준</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduFee" role="menuitem">교육비 안내</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/eduApply" role="menuitem">교육신청</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/applyStatus" role="menuitem">신청현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/lectureRoom" role="menuitem">강의실 입장</a></li>
+                        <li role="none"><a href="/pipe12/nurtureEdu/certificateIssue" role="menuitem">수료증 발급</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu3" aria-expanded="false">평가시험</a>
+                    <ul id="menu3" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/evaluationTest/evlGuide" role="menuitem">평가안내</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/evlTestList" role="menuitem">평가시험 신청</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/rcptPrstList" role="menuitem">접수현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/evaluationTest/passYnList" role="menuitem">합격조회</a></li>
+                        <!--                        <li role="none"><a href="#" role="menuitem">합격조회</a></li>-->
+                        <li role="none"><a href="/pipe12/evaluationTest/opnnSbmsn" role="menuitem">의견제출</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu4" aria-expanded="false">실무교육 </a>
+                    <ul id="menu4" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/realWork/handin" role="menuitem">서류제출</a></li>
+                        <li role="none"><a href="/pipe12/realWork/confirm" role="menuitem">실무교육 확인조회</a></li>
+                        <li role="none"><a href="/pipe12/realWork/completion" role="menuitem">이수증 발급</a></li>
+
+                        <!-- <li role="none"><a href="#" role="menuitem">서류제출</a></li>
+                         <li role="none"><a href="#" role="menuitem">실무교육 확인조회</a></li>
+                         <li role="none"><a href="#" role="menuitem">이수증 발급</a></li>-->
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu5" aria-expanded="false">자격증발급</a>
+                    <ul id="menu5" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <li role="none"><a href="/pipe12/certification/process" role="menuitem">자격증 발급절차</a></li>
+                        <li role="none"><a href="/pipe12/certification/documents" role="menuitem">제출서류안내</a></li>
+                        <li role="none"><a href="/pipe12/certification/apply" role="menuitem">자격증 발급신청</a></li>
+                        <li role="none"><a href="/pipe12/certification/status" role="menuitem">신청현황 조회</a></li>
+                        <li role="none"><a href="/pipe12/certification/confirmation" role="menuitem">자격취득 확인서 발급</a></li>
+                        <li role="none"><a href="/pipe12/certification/verification" role="menuitem">진위여부 조회</a></li>
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격증 발급절차</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">제출서류안내</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격증 발급신청</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">발급현황 조회</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">자격취득 확인서 발급</a></li>-->
+                        <!--                        <li role="none"><a href="#" role="menuitem">진위여부 조회</a></li>-->
+                    </ul>
+                </li>
+                <!-- 활성화 : li요소에 class "on" -->
+                <li class="on" role="none">
+                    <!-- 개발적용 시  aria-expanded="false"로 변경해주세요. -->
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu6" aria-expanded="false">마이페이지</a>
+                    <!-- 개발적용 시  style="display: none;, aria-hidden="true"로 변경해주세요. -->
+                    <!-- aria-controls값과 id값 동일적용 -->
+                    <ul id="menu6" role="menu" class="depth2" aria-hidden="true" style="display: none">
+                        <!-- 활성화 : li요소에 class "on" -->
+                        <li role="none">
+                            <a role="menuitem" style="pointer-events: none;" >나의 교육과정</a>
+                            <ul class="depth3" role="menu">
+                                <!-- 활성화 : li요소에 class "on" -->
+                                <li role="none"><a href="/pipe12/myPage/myEdu/myNurtureEduList" role="menuitem">양성과정</a></li>
+                                <li role="none"><a href="/pipe12/myPage/myEdu/myEvlTestList" role="menuitem">평가시험</a></li>
+                                <!--                                <li role="none"><a href="#" role="menuitem">평가시험</a></li>-->
+                                <li role="none"><a href="/pipe12/myPage/myEdu/stlmList" role="menuitem">결제내역</a></li>
+                                <li role="none"><a href="/pipe12/myPage/myEdu/satisfactionSurvey" role="menuitem">만족도 조사</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li role="none">
+                            <a role="menuitem" aria-expanded="false" style="pointer-events: none;">자격증 신청현황</a>
+                            <ul role="menu" class="depth3">
+                                <li>
+                                    <!--<a href="#" role="menuitem">발급내역</a>-->
+                                    <a href="/pipe12/myPage/qualification/issuedList" role="menuitem">발급내역</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li role="none"><a href="/pipe12/myPage/qna/list" role="menuitem">문의현황</a></li>
+                        <li role="none"><a href="/pipe12/myPage/alarmService" role="menuitem">알림서비스 신청</a></li>
+                        <li role="none">
+                            <a href="/pipe12/myPage/confirmIssue" role="menuitem">확인서 발급내역</a>
+                            <!--<a href="#" role="menuitem">확인서 발급내역</a>-->
+                        </li>
+                        <!--                        <li role="none"><a th:href="@{|/${type}/myPage/myBilling|}" role="menuitem">영수증, 계산서 발급</a></li>-->
+                        <li role="none"><a href="/pipe12/myPage/member/edit">회원정보수정</a></li>
+                        <li role="none"><a href="/pipe12/myPage/member/withdraw">회원탈퇴</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    <a href="javascript:;" role="menuitem" aria-haspopup="menu" aria-controls="menu7" aria-expanded="false">고객지원</a>
+                    <ul id="menu7" role="menu" class="depth2" aria-hidden="false" style="display: none">
+                        <li role="none"><a href="/pipe12/cs/notice" role="menuitem">공지사항</a></li>
+                        <li role="none"><a href="/pipe12/cs/dataRoom" role="menuitem">자료실</a></li>
+                        <li role="none">
+                            <a href="/pipe12/cs/faq" role="menuitem">자주묻는 질문과<br />답변</a>
+                        </li>
+                        <li role="none"><a href="/pipe12/cs/recruit" role="menuitem">채용공고</a></li>
+                    </ul>
+                </li>
+                <li role="none">
+                    
+                </li>
+            </ul>
+
+        </nav>
+        <button type="button" class="btn_side_close sideClose"><span class="hidden">주요 서비스 메뉴 접기</span></button>
+
+
+    </div>
+
+</div>
+        </aside>
+    </div>
+
+    <footer id="footer" class="footer">
+        <div>
+    <div class="lyinner">
+        <!-- foot_service -->
+        <div class="foot_service">
+            <div class="link_policy">
+                <a href="/pipe12/terms/use">이용약관</a>
+                <!-- 협회 개인정보처리방침 통합 개정(2026.08.26)으로 대표홈페이지 링크로 대체 -->
+                <!--<a th:href="@{|/${type}/terms/privacy|}">개인정보처리방침</a>-->
+                <a href="https://www.kwwa.or.kr/kr/fmenu/privacy.do" target="_blank" rel="noopener">개인정보처리방침</a>
+                <a href="/pipe12/cs/faq">FAQ</a>
+                <a href="https://939.co.kr/kwwa91" target="_blank" rel="noopener">원격지원</a>
+            </div>
+            <div class="relation_info">
+
+                
+                <div class="select_layer">
+                    <button type="button" class="select_tit" aria-expanded="false" aria-controls="familySite">Family Site</button>
+                    <!-- 그 외 타입 -->
+                    <div id="familySite" class="select_box" style="display: none">
+                        <ul>
+                            <li><a href="https://www.kwwa.or.kr/" target="_blank" title="새 창 열림">한국상하수도협회</a></li>
+                            <li><a href="https://edu.kwwa.or.kr" target="_blank" title="새 창 열림">물산업인재교육원</a></li>
+                            <li><a href="http://www.waterkorea.kr/" target="_blank" title="새 창 열림">WATER KOREA</a></li>
+                            <li><a href="http://sps.kbiz.or.kr/portal/default/kbizMain.page" target="_blank" title="새 창 열림">단체표준인증</a></li>
+                            <li><a href="http://www.tapwater.or.kr/" target="_blank" title="새 창 열림">수돗물홍보협의회</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="select_layer">
+                    <button type="button" class="select_tit" aria-expanded="false" aria-controls="relatedSite">관련 기관 바로가기</button>
+                    <div id="relatedSite" class="select_box" style="display: none">
+                        <ul>
+                            <li>
+                                <a href="https://www.me.go.kr" target="_blank" title="새 창 열림">기후에너지환경부</a>
+                            </li>
+                            <li>
+                                <a href="https://www.hrdkorea.or.kr" target="_blank" title="새 창 열림">한국산업인력공단</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--// foot_service -->
+        <!-- foot_info -->
+        <div class="foot_info">
+            <div class="kwwa_logo"><span class="hidden">한국상하수도협회</span></div>
+            <div class="contact_area">
+                <address>(07379) 서울특별시 영등포구 대림로 244(대림동) | 대표자명 : 유정복 | 사업자번호 : 110-82-09245</address>
+                <div class="cs">
+                    <strong>상수도관망시설운영관리사</strong>
+                    <p>교육·이수평가 문의: <a href="tel:02-3156-7881">02-3156-7881</a>
+                    <p>자격증 발급 문의: <a href="tel:02-3156-7883">02-3156-7883</a></p>
+                </div>
+            </div>
+            <p class="copyright">Copyright(c) 2025 Korea Water and Wastewater Works Association All rights reserved.</p>
+        </div>
+        <!--// foot_info -->
+    </div>
+</div>
+    </footer>
+</div>
+<div>
+    <div id="wrap" class="wrap">
+        <div class="layerFix alertPopup" id="cellPhoneValidationPop" style="display: none" tabindex="0">
+            <div class="layer_wrap">
+                <div class="head">
+                    <strong class="tit">상하수도 국가전문자격시스템</strong>
+                </div>
+                <div class="cont">
+                    <div class="alert_msg">
+                        <div class="msg completion">인증이 완료되었습니다.</div>
+                    </div>
+                </div>
+                <div class="foot">
+                    <div class="btn_area">
+                        <button type="button" id="popupConfirmBtn" class="btn_primary_md layer_close">확인</button>
+                    </div>
+                </div>
+                <button class="btn_close layer_close"><span class="hidden">계정확인 닫기</span></button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="layerFix alertPopup" role="dialog" aria-modal="true" id="alertPopUnified" style="display: none" tabindex="0">
+    <div class="layer_wrap">
+        <div class="head">
+            <strong class="tit">상하수도 국가전문자격시스템</strong>
+        </div>
+        <div class="cont">
+            <div class="alert_msg">
+                <div class="msg" id="alertPopupCodeMessage">메시지 코드</div>
+                <div class="txt" id="alertPopupDetailMessage">상세 메시지</div>
+            </div>
+        </div>
+        <div class="foot">
+            <div class="btn_area" id="alertPopupButtons">
+                <!-- 성공용 버튼 -->
+                <div class="lside">
+                    <button type="button" class="btn_primary_md layer_close" id="alertPopupConfirmBtn">확인</button>
+                </div>
+                <div class="rside" id="alertPopupCancelWrap">
+                    <button type="button" class="btn_outline_md layer_close" id="alertPopupCancelBtn">취소</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,147 @@
+{
+  "checked_at_kst": "2026-12-06T02:07:40+09:00",
+  "scope": "Six national-professional source notes with no next dated exam in checked official pages",
+  "notes_path": "national_six_display_notes_20261206_agent.json",
+  "sources": [
+    {
+      "qualification_id": "NP:목재교육전문가",
+      "source_url": "https://winz.forest.go.kr/usr/edu/tem/selectTmbrEdctnNticMtterDtl.do?twbbsId=1351",
+      "raw_path": "raw/national_six_20261206_agent/q1.html",
+      "sha256": "17b9f275429d39148867ad1a83ba6c29d56b5a2f50662df3ef89482c3710c2cd",
+      "http_status": 200,
+      "byte_count": 638397,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:보건의료정보관리사",
+      "source_url": "https://www.kuksiwon.or.kr/subcnt/c_2018/1/view.do?itm_seq=14&seq=7",
+      "raw_path": "raw/national_six_20261206_agent/q2.html",
+      "sha256": "b51933e664eab6a7db17fd08f2df839d53ce74987fc7b40a231dafe70a7dba75",
+      "http_status": 200,
+      "byte_count": 29891,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:상수도관망시설운영관리사",
+      "source_url": "https://pro.kwwa.or.kr/pipe12/cs/notice",
+      "raw_path": "raw/national_six_20261206_agent/q3.html",
+      "sha256": "88e65b1c70feffebe4e67bbfff3922c345d31c874be8bb07c3f0d148c0eb64de",
+      "http_status": 200,
+      "byte_count": 82404,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": false
+    },
+    {
+      "qualification_id": "NP:언어재활사",
+      "source_url": "https://www.kuksiwon.or.kr/subcnt/c_2024/1/view.do?itm_seq=37&seq=7",
+      "raw_path": "raw/national_six_20261206_agent/q4.html",
+      "sha256": "5b0c5fcd2222be3df581c402bb934cc99d6552c0002c18ec8f67b5037d2aa735",
+      "http_status": 200,
+      "byte_count": 26403,
+      "year_2027_text_occurrences": 2,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:작업치료사",
+      "source_url": "https://www.kuksiwon.or.kr/subcnt/c_2015/1/view.do?itm_seq=13&seq=7",
+      "raw_path": "raw/national_six_20261206_agent/q5.html",
+      "sha256": "a50e0ca3130da4ea7dc6e957175b20ea6d5092c360971e380f3666987d0c96a2",
+      "http_status": 200,
+      "byte_count": 26789,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:환경교육사",
+      "source_url": "https://www.keep.go.kr/license/cmmn/wtstPlace/practical/selectList.do?pageIndex=3",
+      "raw_path": "raw/national_six_20261206_agent/q6.html",
+      "sha256": "7d614c8b0445b7a63d329b1b19ea61f01074e01b96b464f2deee03e1ea3d7444",
+      "http_status": 200,
+      "byte_count": 57274,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:목재교육전문가",
+      "source_url": "https://winz.forest.go.kr/usr/main.do",
+      "raw_path": "raw/national_six_20261206_agent/wood_home.html",
+      "sha256": "d7149bb7055388ff6656f4420dc75c1da3a551333cf52cb3e3476403dfe69a9b",
+      "http_status": 200,
+      "byte_count": 816987,
+      "year_2027_text_occurrences": 4,
+      "tls_verified": true
+    },
+    {
+      "qualification_id": "NP:상수도관망시설운영관리사",
+      "source_url": "https://pro.kwwa.or.kr/pipe12/cs/noticeDetail/6053",
+      "raw_path": "raw/national_six_20261206_agent/kwwa_notice_30.html",
+      "sha256": "8a2beb25c8c61fd472c8004cdb46f38df50e1d160510bc6a8abf0bc71c66b5ab",
+      "http_status": 200,
+      "byte_count": 124570,
+      "year_2027_text_occurrences": 0,
+      "tls_verified": false
+    }
+  ],
+  "qualification_ids": [
+    "NP:목재교육전문가",
+    "NP:보건의료정보관리사",
+    "NP:상수도관망시설운영관리사",
+    "NP:언어재활사",
+    "NP:작업치료사",
+    "NP:환경교육사"
+  ],
+  "findings_by_qualification": {
+    "NP:목재교육전문가": {
+      "last_verified_evaluation_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q1.html",
+        "raw/national_six_20261206_agent/wood_home.html"
+      ],
+      "next_date_finding": "No 2027 evaluation-exam date in the checked notice and recent homepage exam notice. The homepage's 2027 date refers to training-course enrollment."
+    },
+    "NP:보건의료정보관리사": {
+      "last_verified_exam_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q2.html"
+      ],
+      "next_date_finding": "The profession-specific Kuksiwon exam schedule shows 2026-12-05 and no 2027 exam date."
+    },
+    "NP:상수도관망시설운영관리사": {
+      "last_verified_evaluation_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q3.html",
+        "raw/national_six_20261206_agent/kwwa_notice_30.html"
+      ],
+      "previous_exact_date_audit": "audit_kwwa_pipe_manager_2026_30.json",
+      "next_date_finding": "The checked official notice list reaches the 30th training-course completion evaluation and shows no 2027 evaluation-exam date."
+    },
+    "NP:언어재활사": {
+      "last_verified_exam_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q4.html"
+      ],
+      "next_date_finding": "The profession-specific Kuksiwon schedule shows the 15th exam on 2026-12-05. Its two 2027 mentions are titles of general half-year guides in the sidebar, not a 2027 speech-language rehabilitation exam date."
+    },
+    "NP:작업치료사": {
+      "last_verified_exam_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q5.html"
+      ],
+      "next_date_finding": "The profession-specific Kuksiwon exam schedule shows 2026-12-05 and no 2027 exam date."
+    },
+    "NP:환경교육사": {
+      "last_verified_practical_evaluation_date": "2026-12-05",
+      "checked_source_paths": [
+        "raw/national_six_20261206_agent/q6.html"
+      ],
+      "next_date_finding": "The checked practical-evaluation application list reaches 2026-12-05 and shows no 2027 practical-evaluation date. It does not cover every training-center course."
+    }
+  },
+  "limitations": [
+    "A checked page proves only the content of that page at the capture time, not that an issuer will never schedule another exam.",
+    "The WINZ homepage mentions a 2027 training-course enrollment, which is not an evaluation-test date.",
+    "The KWWA server certificate chain could not be validated by Python; its two public pages were fetched with TLS verification disabled, and this limitation is recorded per source."
+  ]
+}

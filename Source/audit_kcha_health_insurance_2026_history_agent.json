@@ -1,0 +1,36 @@
+{
+  "checked_at_kst": "2026-12-06T02:11:26+09:00",
+  "imported": true,
+  "issuer_pdf_url": "http://www.kcha.or.kr/download/14455",
+  "result_announcement_url": "http://www.kcha.or.kr/center/board/notice/view?idx=44674",
+  "source_hashes": {
+    "raw/kcha_2026_health_insurance_issuer_direct_20261205_agent.pdf": "1b3451a2d68339c1352e18397356cdeaee2ba797bb21428e6c884509502a3d63",
+    "raw/kcha_2026_results_notice_20261205_agent.html": "c42bf9b39a77d68508cb17c7fb02ddbb6e17bceb933c14d6acb799b6dbc351fc",
+    "raw/kcha_2026_results_notice_image_20261204_agent.jpg": "d4218f472bfff6e297c3f8de6de9e6884cf682ecd186aef23aa7dc9bbefb282a",
+    "raw/private_b_pqi_2008-0389_20261125.html": "e98b0542605ddc1054f6d1f67a37fb7d7f1eeff2087a128f2b008a37cf80ab72",
+    "raw/kcha_2026_exam_issuer_notice_university_mirror_20261125.pdf": "19290b2c6b9c41ceb1a7fc6b00cfe52b24cdd1cffc65acfacb6ba78610317727"
+  },
+  "qualification": {
+    "qualification_id": "P:2008-0389",
+    "registration_number": "2008-0389",
+    "qualification_name": "건강보험사",
+    "grade": "등급없음",
+    "issuer": "(사)대한병원행정관리자협회",
+    "acquisitions_2025": 1040
+  },
+  "historical_exam": {
+    "registration_start": "2026-09-09",
+    "registration_end": "2026-10-15",
+    "registration_close_time": "18:00",
+    "exam_date": "2026-11-08",
+    "exam_time": "11:30~13:30",
+    "exam_region": "서울 및 경기, 부산, 대구, 대전, 광주, 전북, 충북",
+    "result_date": "2026-11-26"
+  },
+  "supersession": {
+    "older_university_mirror": "Original 2026 letter gave registration end 2026-10-08 and planned result 2026-12-08; issuer's later directly hosted PDF changed both.",
+    "issuer_pdf_result_plan": "The later PDF planned 2026-11-30; the issuer posted an actual exam-results announcement on 2026-11-26 at 13:58, explicitly naming 건강보험사 and linking result confirmation. Use announcement date as result_date."
+  },
+  "future_exam_date": null,
+  "future_exam_status": "2027 fixed exam date not verified; do not infer from the 2026 sitting"
+}
