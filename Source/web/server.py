@@ -358,6 +358,8 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "P:2008-0213",
     "P:2021-002652",
     "P:2008-0118",
+    "P:2008-0013",
+    "P:2008-0280",
     "P:2020-001066",  # FDA issuer explicitly says next year's schedule will follow.
     "PUBLIC:ged-elementary",
     "PUBLIC:ged-middle",

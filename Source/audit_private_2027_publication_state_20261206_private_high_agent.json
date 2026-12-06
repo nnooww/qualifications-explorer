@@ -1,0 +1,88 @@
+{
+  "checked_on_kst": "2026-12-06",
+  "scope": "Future-date gaps among popular registered private qualifications; only observed official publication state, no inferred dates",
+  "new_exact_2027_exam_dates": 0,
+  "checked_no_next_date_candidates": [
+    {
+      "qualification_id": "P:2008-0013",
+      "name": "국제무역사",
+      "pqi_2025_highest_single_grade_acquirers": 3144,
+      "recommended_ui_state": "일정 공개 안됨",
+      "basis": "Issuer's international trade exam page still lists 2026-11-28 round 67 as the latest exam. The filtered official qualification-notice board has 12 rows on its first page, including the 2026-11-30 round 67 answer notice; no 2027 or round 68 notice appears in those current rows.",
+      "official_urls": [
+        "https://newtradecampus.kita.net/outlink/user_certificate_exam1",
+        "https://newtradecampus.kita.net/page/user_certificate_service_notice?board_id=CRSNOTICE"
+      ],
+      "raw": [
+        "raw/kita_international_trade_exam_20261206_private_high_agent.html",
+        "raw/kita_cert_notice_list_20261206_private_high_agent.json"
+      ]
+    },
+    {
+      "qualification_id": "P:2008-0280",
+      "name": "한자어능력",
+      "pqi_2025_highest_single_grade_acquirers": 2662,
+      "recommended_ui_state": "일정 공개 안됨",
+      "basis": "Issuer's complete schedule lists only the four 2026 rounds, last exam 2026-11-21 and result 2026-12-11. Its notice board's latest item is the fourth-round notice dated 2026-09-21; no 2027 entry appears.",
+      "official_urls": [
+        "http://www.kaim.co.kr/type6/usermagic/user_magic.php?fun=23",
+        "http://www.kaim.co.kr/type6/board/board.php?code=78"
+      ],
+      "raw": [
+        "raw/kaim_2026_hanja_exam_schedule_20261206_private_high_agent.html",
+        "raw/kaim_hanja_notice_board_20261206_private_high_agent.html"
+      ]
+    }
+  ],
+  "already_checked_no_next_date": [
+    {
+      "qualification_id": "P:2008-0118",
+      "name": "한자실력급수",
+      "pqi_2025_highest_single_grade_acquirers": 16897,
+      "basis": "Issuer's complete schedule ends at round 126, exam 2026-11-21. The server's confirmed-no-date allowlist already contains this qualification.",
+      "official_url": "https://www.hanja114.org/common/intro/examInfoList.do",
+      "raw": "raw/hanja114_2026_exam_schedule_20261206_private_high_agent.html"
+    }
+  ],
+  "rolling_exams_keep_existing_label": [
+    {
+      "qualification_id": "P:2008-0218",
+      "name": "무역영어",
+      "pqi_2025_highest_single_grade_acquirers": 3027,
+      "reason": "Official 2027 poster gives May, August and November Sundays for grade 1, not a specific open venue or sitting. Keep rolling-exam wording; do not fabricate a day."
+    },
+    {
+      "qualification_id": "P:2008-0221",
+      "name": "상공회의소한자",
+      "pqi_2025_highest_single_grade_acquirers": 1996,
+      "reason": "Official 2027 poster states year-round testing with site-specific openings. Keep rolling-exam wording."
+    }
+  ],
+  "remain_unverified": [
+    {
+      "qualification_id": "P:2008-0429",
+      "name": "신용관리사",
+      "pqi_2025_highest_single_grade_acquirers": 2040,
+      "reason": "PQI registration page attaches a 2026 announcement but is not a complete current issuer calendar; no verified 2027 issuer announcement."
+    },
+    {
+      "qualification_id": "P:2008-0033",
+      "name": "병원행정사",
+      "pqi_2025_highest_single_grade_acquirers": 1689,
+      "reason": "Issuer board access limited; a full 2027 notice-list check was not possible."
+    },
+    {
+      "qualification_id": "P:2018-002754",
+      "name": "국제선항공예약",
+      "pqi_2025_highest_single_grade_acquirers": 1130,
+      "reason": "Issuer site verifies qualification identity but course dates are not a verified exam schedule; a full 2027 notice-list check was not possible."
+    }
+  ],
+  "raw_sha256": {
+    "raw/kita_international_trade_exam_20261206_private_high_agent.html": "b8508237014911dda2444da65ae61413447c2c866f2188a04a0fc8dbb6847f01",
+    "raw/kita_cert_notice_list_20261206_private_high_agent.json": "9eeeced04ce1868ca857f1de27647c086f8d82b96b3e150721340462a8c1f36f",
+    "raw/kaim_2026_hanja_exam_schedule_20261206_private_high_agent.html": "e7bbb0cb20609522c79774a8895451c9c8c975f175aa04eb60f3be5e1924928c",
+    "raw/kaim_hanja_notice_board_20261206_private_high_agent.html": "b0f5c5d5dd79c298cc33f3d0eb89a20cf7d638bcb46cf08400f378b28469d685",
+    "raw/hanja114_2026_exam_schedule_20261206_private_high_agent.html": "82d289f051cf92cb184701f3b266f19d45dbd146c4cb6a8ee1dd29de8399c986"
+  }
+}

@@ -1,0 +1,859 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<title>한국한자실력평가원</title>
+
+
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+ 
+
+  
+
+
+<!-- jQuery -->
+<script src="/js/jquery-1.7.2.min.js;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5"></script>
+<script src="/js/gnb.js;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5"></script>
+<script src="/js/script.js;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5"></script>
+<script src="/js/jquery-cookie/src/jquery.cookie.js;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5"></script>
+
+<!-- front CSS -->
+<link rel="stylesheet" type="text/css" href="/css/layout.css">
+<link rel="stylesheet" type="text/css" href="/css/sub.css?ver=0.7">
+<link rel="stylesheet" type="text/css" href="/css/style.css?ver=0.6">
+<link rel="stylesheet" type="text/css" href="/css/gnb.css">
+<link rel="stylesheet" type="text/css" href="/css/popup.css">
+
+<link rel="stylesheet" type="text/css" href="/css/main.css">
+<link rel="stylesheet" type="text/css" href="/css/ui.css">
+
+
+<script type="text/javascript">
+
+	//페이지 이동
+	function fn_movePage(val){
+		var url = "/common/intro/examInfoList.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+		
+	    $("input[name=pageNo]").val(val);
+	    $("input[name=seq]").val(0);
+	    $("form[name=frm]").attr("method", "post");
+	    $("form[name=frm]").attr("action", url).submit();
+	}
+   
+</script>
+</head>
+
+<body style="text-align:center" align="center">
+<form name="frm" id="frm" class="form-inline" >
+<input type="hidden" name="pageNo" value="1" />	<!-- //페이지 번호 -->
+<input type="hidden" name="seq" />		<!-- //게시글 번호 -->
+<input type="hidden" name="examType" value="국가공인 한자자격시험" />		<!-- //시험타입 -->
+<input type="hidden" name="examType2" />		<!-- //등록급수 한자자격시험 -->
+<input type="hidden" name="gubun" />		<!-- //기출문제 시험타입 -->
+<input type="hidden" name="district" />		<!-- //지역코드 -->
+<input type="hidden" name="tabId" />		<!-- //탭ID -->
+
+<div id="wrap">
+	
+
+
+  
+
+
+<div class="header">
+	<div class="layout_w">
+		<h1><a href="/common/main/main.do"><img src="/img/logo.jpg" alt="로고" /></a><a href="#"></a></h1>
+		<ul class="unb">
+			
+				
+					<li><a href="/common/login.do">로그인</a></li>
+					<li>|</li>
+					<li><a href="/common/join/memberJoin.do">회원가입</a></li>
+				
+				
+			
+			<li>|</li>
+			<li><a href="/common/customerCenter/useGuideSub3.do">이용안내</a></li>
+		</ul>
+		<!--/unb/--><!--/tnb/-->         
+	</div><!--/layout_w/-->
+</div><!--/header/-->
+ 
+	
+
+<div class="header_menu">
+	<div id="menu">
+		<ul class='main_menu'>
+        	<!--<li><a href="#"><img src="/img/menu01.jpg" alt="한자소개" /></a></li>
+			<li><a href="#"><img src="/img/menu02.jpg" alt="원서접수" /></a></li>
+			<li><a href="#"><img src="/img/menu03.jpg" alt="합격자발표" /></a></li>
+			<li><a href="#"><img src="/img/menu04.jpg" alt="증명서발급신청" /></a></li>
+			<li><a href="#"><img src="/img/menu05.jpg" alt="마이페이지" /></a></li>
+			<li><a href="#"><img src="/img/menu06.jpg" alt="고객센터" /></a></li>-->
+        	<li><a href="#"><span style="margin-top:10px;">자격시험소개</span></a></li>
+			<li><a href="#"><span style="margin-top:10px;">원서접수</span></a></li>
+			<li><a href="#"><span style="margin-top:10px;">합격자발표</span></a></li>
+			<li><a href="#"><span style="margin-top:10px;">자격증·증명서 신청</span></a></li>
+			<li><a href="#"><span style="margin-top:10px;">마이페이지</span></a></li>
+			<li><a href="#"><span style="margin-top:10px;">고객센터</span></a></li>
+	  	</ul> 
+		<div id="menu_dept">
+			<ul class='menu_dept_ul'>
+       			<li>
+					<div class='menu_open' >
+						<ul class='sub_menu'>
+							<li><a href="/common/intro/exam.do">시험소개</a></li>
+							<li><a href="/common/intro/examInfoList.do">시험일정</a></li>
+							<li><a href="/common/intro/examGuide.do">시험요강/응시료</a></li>
+							<li><a href="/common/intro/examGrade.do">평가한자(급수별) </a></li>
+							<li><a href="/common/intro/examCert.do">자격취득시우대사항</a></li>
+							<li><a href="/common/intro/examCenterList.do">고사장 안내</a></li>
+           					<li><a href="/common/intro/examCertSend.do">자격증교부안내</a></li> 
+           					<li><a href="/common/intro/boardFileList.do">기출문제</a></li>      
+						</ul>
+	  				</div>	
+				</li>
+       			<li>
+					<div class='menu_open'>
+						<ul class='sub_menu'>
+							<li><a href="/common/apply/main.do">원서접수 신청</a></li>
+							<!-- li><a href="/apply/receiptMain.do"><span class="txt_letter">원서접수 확인 및 수험표 출력</span></a></li> -->
+							<li><a href="/common/intro/examInfoList.do">시험일정</a></li>	
+							<li><a href="/common/intro/examGuide.do">시험요강/응시료</a></li>
+							<li><a href="/common/intro/examCenterList.do">고사장 안내</a></li>
+							<li><a href="/common/customerCenter/receptionGuideList.do">접수처 안내 </a></li>
+						</ul> 
+	  				</div>
+       			</li>
+       			<li>
+					<div id='menu_3' class='menu_open'>
+						<ul class='sub_menu'>
+							<li><a href="/common/exam/passSearch.do">합격자 발표 조회</a></li>
+							<li><a href="/exam/opinionList.do">의견제시</a></li>
+							<li><a href="/common/exam/answerView.do">최종 정답 발표</a></li>
+							<!-- <li><a href="/common/exam/questionList.do">시험문제 보기</a></li>-->
+							<li><a href="/exam/examResult.do">지난시험 확인</a></li>
+						</ul>
+	  				</div>
+				</li>
+       			<li>
+					<div id='menu_4' class='menu_open'>
+						<ul class='sub_menu'>
+							<li><a href="/cert/sub1.do">자격증·증명서 신청</a></li>
+							<li><a href="/cert/certList.do"><span class="txt_letter">자격증·증명서 신청 내역 조회 </span></a><br /></li>
+							<!-- li><a href="/cert/main1.do">증명서 발급 신청</a> <br /></li>
+							<li><a href="/cert/mainList.do"><span class="txt_letter">증명서 발급 신청 내역 조회</span></a></li -->
+						</ul> 
+	  				</div>	
+	 			</li>
+       			<li>
+		 			<div id='menu_5' class='menu_open'>
+						<ul class='sub_menu'>
+							<!-- li><a href="/myPage/passSearch.do">합격자발표 조회</a></li> -->
+							<li><a href="/myPage/receiptList.do"><span class="txt_letter">원서접수 확인 및 수험표 출력</span></a></li>
+							<li><a href="/cert/certList.do"><span class="txt_letter">자격증 재발급 신청 내역조회</span></a></li>
+           					<li><a href="/myPage/paymentList.do">결제 및 환불정보확인</a></li>
+           					<!-- <li><a href="/customerCenter/qnaList.do">1:1상담</a></li>-->
+           					<li><a href="/myPage/memberUpdate.do">개인정보 수정</a></li>
+           					<li><a href="/myPage/memberLeave.do">회원탈퇴</a></li>
+		 				</ul> 
+		 			</div>
+	 			</li>
+      			<li>
+					<div id='menu_6' class='menu_open'>
+						<ul class='sub_menu'>
+							<li><a href="/common/customerCenter/noticeList.do">공지사항</a></li>
+							<li><a href="/common/customerCenter/faqList.do">자주찾는 질문(FAQ)</a> </li>
+							<li><a href="/customerCenter/qnaList.do">1:1 상담 </a></li>
+							<li><a href="/common/customerCenter/newsList.do">새소식 </a></li>
+							<li><a href="/common/customerCenter/useGuideSub3.do">이용 안내 </a></li>
+							<!-- li><a href="/common/customerCenter/receptionGuideList.do">접수처 안내 </a></li> -->
+							<li><a href="/common/customerCenter/refundGuide.do">환불안내 </a></li>
+							<li><a href="/common/customerCenter/examPaper.do">연습용 답안지</a></li>
+							<li><a href="/common/customerCenter/referenceRoomList.do">자료실</a></li>
+							<li><a href="/common/customerCenter/mapGuide.do">찾아오시는 길</a></li>
+						</ul> 
+	  				</div>	
+	 			</li>
+	  		</ul>  
+			<p class="close_img">
+				<a href="#" onclick="closeMenu();">
+				<img src="/img/icon_colos.gif" width="12" height="12" alt="닫기" />
+				</a>
+			</p>
+		</div>
+	</div> 
+</div>
+
+	
+	<div id="subContents">
+		
+	   	
+
+
+  
+
+
+<script type="text/javascript">
+	function fn_search(menu, examType){
+		var examType2;
+		if(examType == '국가공인 한자자격시험'){
+			examType2 = '등록급수 한자자격시험';
+		}
+		
+		var gubun;
+		if (examType == '국가공인 한자자격시험') {
+			gubun = 'A';
+		} else if (examType == '한자한문 지도사 자격시험') {
+			gubun = 'C';
+		} else if (examType == '아동한자 지도사 자격시험') {
+			gubun = 'D';
+		} else if (examType == '동양고전교육사 자격시험') {
+			gubun = 'F';
+		} else if (examType == '한자혼용 국어실력평가시험') {
+			gubun = 'E';
+		} else if (examType == '한중일공용한자 자격시험') {
+			gubun = 'G';
+		}
+
+		var url = "";
+		if(menu == 'm1'){
+			url = "/common/intro/exam.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+		}else if(menu == 'm2'){
+			url = "/common/intro/examInfoList.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+	        $("input[name=examType2]").val(examType2);
+		}else if(menu == 'm3'){
+			url = "/common/intro/examGuide.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+		}else if(menu == 'm4'){
+			url = "/common/intro/examGrade.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+		}else if(menu == 'm5'){
+			url = "/common/intro/examCert.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+		}else if(menu == 'm6'){
+			url = "/common/intro/examCenterList.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=tabId]").val('');
+	        $("input[name=district]").val('서울');
+	        $("input[name=examType]").val(examType);
+	        $("input[name=examType2]").val(examType2);
+		}else if(menu == 'm7'){
+			url = "/common/intro/examCertSend.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+		}else if(menu == 'm8'){
+			url = "/common/intro/boardFileList.do;jsessionid=0724F95B34A8BC0BC25E70E5E3B8FAC5";
+			$("input[name=examType]").val(examType);
+			$("input[name=gubun]").val(gubun);
+		}
+		
+		var pageNo = 1;
+	    $("input[name=pageNo]").val(pageNo);
+	    $("input[name=seq]").val(1);
+	    $("form[name=frm]").attr("method", "post");
+	    $("form[name=frm]").attr("action", url).submit();
+	}
+</script>
+
+<div>
+	
+	
+	<img src="/img/int_menu.jpg" alt="" usemap="#Map_menu" border="0">
+   	<map name="Map_menu" id="Map_menu">
+       	<area shape="rect" coords="31,14,132,118" href="javascript:fn_search('m2','국가공인 한자자격시험');" />
+       	<area shape="rect" coords="180,18,302,128" href="javascript:fn_search('m2','한자한문 지도사 자격시험');" />
+       	<area shape="rect" coords="340,15,470,125" href="javascript:fn_search('m2','아동한자 지도사 자격시험');" />
+       	<area shape="rect" coords="502,13,631,123" href="javascript:fn_search('m2','동양고전교육사 자격시험');" />
+       	<area shape="rect" coords="664,11,794,129" href="javascript:fn_search('m2','한자혼용 국어실력평가시험');" />
+       	<area shape="rect" coords="825,12,959,128" href="javascript:fn_search('m2','한중일공용한자 자격시험');" />
+   	</map>
+</div>
+
+<div class="leftMeun">
+	<div class="lnb">
+		<h2 class="title">
+        	
+				
+				
+				
+				
+				
+				
+					한자실력급수
+				
+			
+       	</h2>
+      	<div class="menu">
+        	<ul>
+        		<li ><a href="javascript:fn_search('m1','국가공인 한자자격시험');" >시험소개</a></li>
+        		<li class="onpage"><a href="javascript:fn_search('m2','국가공인 한자자격시험');" >시험일정</a></li>
+				<li ><a href="javascript:fn_search('m3','국가공인 한자자격시험');" >시험요강/응시료</a></li>
+          		
+          			<li ><a href="javascript:fn_search('m4','국가공인 한자자격시험');" >평가한자(급수별)</a></li>
+          			<li ><a href="javascript:fn_search('m5','국가공인 한자자격시험');" >자격취득시 우대사항</a></li>
+          		
+          		<li ><a href="javascript:fn_search('m6','국가공인 한자자격시험');" >고사장 안내</a></li>
+          		<li ><a href="javascript:fn_search('m7','국가공인 한자자격시험');" >자격증 교부 안내</a></li>
+          		<li ><a href="javascript:fn_search('m8','국가공인 한자자격시험');" >기출문제</a></li>
+        	</ul>
+      	</div>
+	</div>
+</div>
+
+	   	
+		<div class="rightContents">
+			<div class="commTitle">
+			<p class="title_c">시험일정</p>
+				
+					
+					
+					
+					
+					
+					
+						<ul class="list_01 step1">
+			            	<li class="txt16" style="text-align:left">공인급수: 한자실력 사범, 1급, 2급, 3급(이상 4개 급수)</li>
+			                <li class="txt16" style="text-align:left">등록급수: 한자실력 준3급, 4급, 준4급, 5급, 준5급, 6급, 7급, 8급(이상 8개 급수)</li>
+		                </ul>
+					
+				
+		        <p style="text-align:left">※ 사정에 따라 시험 일정 및 접수기간은 조정될 수 있습니다.</p>
+		        <p style="text-align:left">※ 시험시간 :
+		        
+					
+						<span class="txt4">매회 전 급수(사범~8급) 오후 3시</span>
+					
+					
+				  
+		        </p>
+			</div>
+			<div class="section">
+				<div class="substance">
+		   			
+						
+						
+						
+						
+						
+						
+							<h4 class="bull01" style="text-align:left"> 한자실력급수 자격시험 회차별 일정</h4>
+						
+					
+					<div class="table_p">
+						<table class="table_vv" summary="">
+			            	<colgroup>
+		
+							</colgroup>
+			             	<thead>    
+			             		<tr>
+			                    	<th >회차</th>
+			                    	
+										
+											<th>인터넷 접수기간</th>
+											<th>방문 접수기간</th>
+										
+										
+									
+									<th>시험일시</th>
+									<th>합격자발표</th>
+									<th>지원가능급수</th>
+			                    </tr>
+			             	</thead>
+			                <tbody>
+			                	
+									
+										
+										
+										
+										<tr>
+						                      <td>126회</td>
+						                      
+											  	
+													<td>2026-10-13 [화] ~ 2026-10-22 [목]</td>
+						                      		<td>2026-10-13 [화] ~ 2026-10-22 [목]</td>
+												
+												
+											  
+						                      <td>2026-11-21 [토]</td>
+						                      <td>2026-12-17 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>125회</td>
+						                      
+											  	
+													<td>2026-07-14 [화] ~ 2026-07-23 [목]</td>
+						                      		<td>2026-07-14 [화] ~ 2026-07-23 [목]</td>
+												
+												
+											  
+						                      <td>2026-08-22 [토]</td>
+						                      <td>2026-09-17 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>124회</td>
+						                      
+											  	
+													<td>2026-04-14 [화] ~ 2026-04-23 [목]</td>
+						                      		<td>2026-04-14 [화] ~ 2026-04-23 [목]</td>
+												
+												
+											  
+						                      <td>2026-05-16 [토]</td>
+						                      <td>2026-06-11 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>123회</td>
+						                      
+											  	
+													<td>2026-01-13 [화] ~ 2026-01-22 [목]</td>
+						                      		<td>2026-01-13 [화] ~ 2026-01-22 [목]</td>
+												
+												
+											  
+						                      <td>2026-02-28 [토]</td>
+						                      <td>2026-03-26 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>122회</td>
+						                      
+											  	
+													<td>2025-10-14 [화] ~ 2025-10-23 [목]</td>
+						                      		<td>2025-10-14 [화] ~ 2025-10-23 [목]</td>
+												
+												
+											  
+						                      <td>2025-11-22 [토]</td>
+						                      <td>2025-12-18 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>121회</td>
+						                      
+											  	
+													<td>2025-07-15 [화] ~ 2025-07-24 [목]</td>
+						                      		<td>2025-07-15 [화] ~ 2025-07-24 [목]</td>
+												
+												
+											  
+						                      <td>2025-08-23 [토]</td>
+						                      <td>2025-09-18 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>120회</td>
+						                      
+											  	
+													<td>2025-04-15 [화] ~ 2025-04-24 [목]</td>
+						                      		<td>2025-04-15 [화] ~ 2025-04-24 [목]</td>
+												
+												
+											  
+						                      <td>2025-05-17 [토]</td>
+						                      <td>2025-06-12 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>119회</td>
+						                      
+											  	
+													<td>2025-01-14 [화] ~ 2025-01-23 [목]</td>
+						                      		<td>2025-01-14 [화] ~ 2025-01-23 [목]</td>
+												
+												
+											  
+						                      <td>2025-02-15 [토]</td>
+						                      <td>2025-03-13 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>118회</td>
+						                      
+											  	
+													<td>2024-10-15 [화] ~ 2024-10-24 [목]</td>
+						                      		<td>2024-10-15 [화] ~ 2024-10-24 [목]</td>
+												
+												
+											  
+						                      <td>2024-11-23 [토]</td>
+						                      <td>2024-12-19 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+										
+										
+										<tr>
+						                      <td>117회</td>
+						                      
+											  	
+													<td>2024-07-16 [화] ~ 2024-07-25 [목]</td>
+						                      		<td>2024-07-16 [화] ~ 2024-07-25 [목]</td>
+												
+												
+											  
+						                      <td>2024-08-24 [토]</td>
+						                      <td>2024-09-26 [목]</td>
+						                      <td>
+						                      	
+													
+														
+															
+																사범~8급
+															
+															
+															
+															
+														
+													
+													
+													
+													
+													
+													
+													
+												
+						                      </td>
+						                    </tr>
+			                    		
+									
+								
+								
+							</tdoby>
+						</table>
+					</div>
+									
+						<div id="paging">
+							<div class="area">
+								
+
+
+
+	<nav>
+		<ul class="pagination pagination-sm">                                
+	
+		
+		
+		
+			
+				
+					<li class="active"><a href="#" class="current">1<!-- <span class="sr-only">(current)</span> --></a></li>
+				
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(2)">2</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(3)">3</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(4)">4</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(5)">5</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(6)">6</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(7)">7</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(8)">8</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(9)">9</a></li>
+				
+			
+		
+			
+				
+				
+					<li><a href="javascript:fn_movePage(10)">10</a></li>
+				
+			
+		
+        
+            <li><a href="javascript:fn_movePage(2)" aria-label="Next" class="btn">
+            	<img src="/img/paging_next.gif" alt="다음" />
+            	<!-- <span aria-hidden="true">&raquo;</span> -->
+            </a>
+            </li>
+        
+        
+    
+		</ul>
+	</nav>
+
+							</div>
+						</div>
+					
+				</div>
+        	</div>
+    	</div>
+	</div>
+	
+<style>
+.footer .footer_b .img a {font-size:1.2em; font-weight:bold; line-height:20px;}
+</style>
+<div class="footer">
+	<div class="layout_w"><!--/bor/--><!--/footer_t/-->
+		<div class="footer_b">
+			<div class="img"><a href="/common/main/info2.do">(사)한자교육진흥회</a></div><div class="hr"></div>
+<!-- 			<div class="img"><a href="/common/main/info2.do"><img src="/img/footer_b1.jpg" alt="" width="118" height="16" /></a></div><div class="hr"></div>
+ -->			<div class="img"><a href="/common/main/info1.do" style="color:#1338BE; font-size:1.3em;">개인정보처리방침</a></div><div class="hr"></div>
+<!-- 			<div class="img"><a href="/common/main/info1.do"><img src="/img/footer_b2.jpg" alt="" width="109" height="16" /></a></div><div class="hr"></div>
+ -->			<div class="img"><a href="/common/main/agreem.do">이용약관</a></div><div class="hr"></div>
+<!-- 			<div class="img"><a href="/common/main/agreem.do"><img src="/img/footer_b3.jpg" alt="" width="64" height="16" /></a></div><div class="hr"></div>
+ -->		 	<!-- <div class="img"><a href="/common/main/partnership.do"><img src="/img/footer_b4.jpg" alt="" width="63" height="16" /></a></div><div class="hr"></div>  -->
+			<!--/footer_b/-->
+			<!--address><img src="/img/footer.jpg" alt=""></address-->
+		</div><!--/layout_w/-->
+	</div><!--/footer/-->
+	<div style="background:#fff;">
+		<div class="footer_bottom_container">
+			<div class="footer_logo">
+				<img src="/img/img_footer_logo.gif" alt="하단 로고"/>
+			</div>
+			<div class="footer_info">(사)한자교육진흥회  &nbsp; &nbsp; 사업자등록번호 : 211-82-07706  &nbsp; &nbsp; 통신판매신고번호 : 2014-서울중구-0010호      |      대표자 : 장형식 <br>
+                 	서울시 중구 수표로 45 (저동2가 78번지) 을지비즈센터 420호. 우 04551     |      Tel. 02-3406-9111      |      Fax. 02-3406-9118      |      E-mail. hanja114@hanja114.org<br>
+         			Copyrightⓒ By 한자자격시험. All Rights Reserved.
+			</div>
+		</div>
+	</div>
+</div>
+
+</div>
+</form>
+</body>
+</html>

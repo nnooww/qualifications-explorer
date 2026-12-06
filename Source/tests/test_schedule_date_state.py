@@ -49,10 +49,12 @@ class ScheduleDateStateTests(unittest.TestCase):
                     "unsupported", False, {**source, "kind": kind}), "unverified")
 
     def test_only_exact_reviewed_qualification_can_be_unpublished(self):
-        checked = server.QUALIFICATION_SCHEDULE_SOURCES["NP:응급구조사"]
-        self.assertEqual(server.schedule_date_state(
-            "unsupported", False, checked,
-            qualification_id="NP:응급구조사"), "checked_no_date")
+        for identifier in ("NP:응급구조사", "P:2008-0013", "P:2008-0280"):
+            with self.subTest(qualification=identifier):
+                checked = server.QUALIFICATION_SCHEDULE_SOURCES[identifier]
+                self.assertEqual(server.schedule_date_state(
+                    "unsupported", False, checked,
+                    qualification_id=identifier), "checked_no_date")
         older_notice = server.QUALIFICATION_SCHEDULE_SOURCES["NP:가맹거래사"]
         self.assertEqual(server.schedule_date_state(
             "unsupported", False, older_notice,
@@ -60,7 +62,7 @@ class ScheduleDateStateTests(unittest.TestCase):
 
     def test_insufficient_publication_evidence_stays_unverified(self):
         identifiers = (
-            "P:2008-0280", "P:2020-004060",
+            "P:2020-004060",
         )
         for identifier in identifiers:
             with self.subTest(qualification=identifier):
