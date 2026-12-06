@@ -12,12 +12,14 @@ from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 
-RELEASE = "qualifications-web-20261206-144205-dee1d5"
+# Keep the release name, tag, and digest together. Changing this file also
+# invalidates Docker's cached download layer for each published release.
+RELEASE = "qualifications-web-20261206-150651-2a191c"
 URL = (
     "https://github.com/nnooww/qualifications-explorer/releases/"
-    f"download/v0.2.26/{RELEASE}.zip"
+    f"download/v0.2.27/{RELEASE}.zip"
 )
-SHA256 = "15fa4e252f00c05bfd2b703826208b804166a84d85d12b3696f3ee690fc8ff07"
+SHA256 = "fc28d50429e8a32474b7c19084ac57615cb8ea644ff7790f9eb452731dc52a95"
 DESTINATION = Path("/app")
 
 
