@@ -1,0 +1,77 @@
+{
+  "checked_at_kst": "2026-12-06T15:59:42+09:00",
+  "problem": "Existing NP:환경영향평가사 note links Q-Net jmCd=9696, which is 경매사(청과), not 환경영향평가사.",
+  "existing_source_note_identity_error": {
+    "qualification_id": "NP:환경영향평가사",
+    "existing_note_snapshot": {
+      "url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9696&jmInfoDivCcd=B0",
+      "label": "공식 출처",
+      "kind": "official_notice",
+      "note": "Q-Net 환경영향평가사 종목별 공식 일정표는 2026년 제24회까지만 표시하며 2027년 시험일은 아직 게시하지 않았습니다. 기존 한국환경산업기술원의 자격검정 절차 안내와 달리 실제 종목 일정표를 대조했습니다.",
+      "status_label": "일정 공개 안됨"
+    },
+    "qnet_code_in_existing_url": "9696",
+    "qnet_code_actual_identity": {
+      "qnet_code": "9696",
+      "qualification_id": "QN:S:9696",
+      "name": "경매사(청과)"
+    },
+    "proposed_replacement": {
+      "url": "https://www.keiti.re.kr/site/keiti/ex/board/View.do?bcIdx=39497&cbIdx=277",
+      "label": "한국환경산업기술원 공식 시행계획",
+      "kind": "provider_access_limited",
+      "note": "한국환경산업기술원은 2026년 제27회와 제28회 환경영향평가사 시험 시행계획을 공고했습니다. 2027년 일정은 별도 시험 포털의 공개 내용을 확인하지 못해 아직 확인 못함으로 표시합니다. 확인 가능한 공고가 나오면 갱신합니다.",
+      "status_label": "아직 확인 못함"
+    },
+    "database_written": false
+  },
+  "official_evidence": [
+    {
+      "name": "qnet_national_qualification_catalog",
+      "url": "http://openapi.q-net.or.kr/api/service/rest/InquiryListNationalQualifcationSVC/getList",
+      "raw_path": "raw/qnet_catalog.xml",
+      "sha256": "c82114b1e6bd2546df96a287e5cd43f576041be4536e924c5b5b749698302a67",
+      "bytes": 195035,
+      "observed": "Catalog item jmcd=9696, jmfldnm=경매사(청과)"
+    },
+    {
+      "name": "qnet_9696_2026_schedule",
+      "url": "http://openapi.q-net.or.kr/api/service/rest/InquiryTestInformationNTQSVC/getJMList?jmCd=9696",
+      "raw_path": "raw/qnet_schedule_xml_2026/9696.xml",
+      "sha256": "dbe2d9efd03374ab59f160a491cf20936c393971a27ff39a8334be2deeb0f738",
+      "bytes": 824,
+      "observed": "Schedule item implplannm=2026년 제 24회 경매사, jmfldnm=경매사(청과)"
+    },
+    {
+      "name": "keiti_2026_assessor_plan_attachment",
+      "url": "https://www.keiti.re.kr/common/board/Download.do?bcIdx=39497&cbIdx=277&fileNo=1&streFileNm=c51e55ba-275b-4112-937d-452cc5648817",
+      "raw_path": "raw/third_ten_national_public_2027_recheck_20261206_agent/keiti_2026_assessor_plan_attachment.hwp",
+      "sha256": "a2b5f1525714d37fc562bfea31c1308a6da012e2c3b14ddfdd12fbc8baae6d4a",
+      "bytes": 188928,
+      "observed": "Official HWP title: 한국환경산업기술원 공고 제2025-151호; 제27회 및 제28회 환경영향평가사 국가자격시험 시행계획"
+    }
+  ],
+  "official_keiti_notice": {
+    "name": "keiti_2026_assessor_plan",
+    "url": "https://www.keiti.re.kr/site/keiti/ex/board/View.do?bcIdx=39497&cbIdx=277",
+    "raw_path": "raw/third_ten_national_public_2027_recheck_20261206_agent/keiti_2026_assessor_plan.html",
+    "sha256": "1d6a1b2d0503b096cb57298410c49b113e4baebb7e22bf421b8f1f51d65d9c18",
+    "bytes": 83735,
+    "http_status": 200,
+    "access": "retrieved",
+    "contains_2027_text_anywhere": false,
+    "contains_exam_schedule_none": false
+  },
+  "access_limit": {
+    "name": "ecosq_schedule_portal",
+    "url": "https://ecosq.or.kr/websquare.do",
+    "raw_path": "raw/third_ten_national_public_2027_recheck_20261206_agent/ecosq_schedule_portal.html",
+    "sha256": "696bda3935e478ce575499b5f266773eccabaed59c3fd0144b4f23fc858e3844",
+    "bytes": 16099,
+    "http_status": 200,
+    "access": "javascript_shell",
+    "contains_2027_text_anywhere": false,
+    "contains_exam_schedule_none": false
+  },
+  "shared_files_modified": false
+}

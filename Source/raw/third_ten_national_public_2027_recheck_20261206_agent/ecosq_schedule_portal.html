@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script>
+       var tmpSsoByPass = 1;
+       var anyidAdaptor = anyidAdaptor || {};
+       /*이용기관 수정 영역 Start*/
+       anyidAdaptor.orgLogin = function(data){
+           const params = new URLSearchParams(location.search);
+           var obj ={
+               ssob : data.ssob
+               , tag : params.get("tx")
+               , UP_MBR_TYPE_CD : params.get("mbrtypeCd")
+               , MFCMM_TYPE_YN : params.get("mfcmmTypeYn")
+           }
+	
+            var xhr = new XMLHttpRequest();
+            xhr.open("POST", "/anyid/jsp/orgLogin.jsp", true);
+            xhr.setRequestHeader("Content-Type", "application/json");
+            
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+                    var response = JSON.parse(xhr.responseText);
+                    if (response.status == "success") {
+
+        				var mbrCnt = response.MBR_CNT;
+        				
+        				if (mbrCnt == 0 || mbrCnt > 1) {
+        					var msg = "";
+        					if (mbrCnt == 0) {
+            					msg = "연동된 계정을 확인할 수 없습니다.<br>로그인 후 마이페이지에서 간편인증 연동<br>또는 회원가입을 진행해주시기 바랍니다.";
+        					} else {
+        						msg = "조회된 정보가 여러개입니다.<br>마이페이지에서 간편인증 로그인 여부를<br>체크해주시기 바랍니다.";
+        					}
+        					
+        					com.alert(msg, null, function(v) {
+        						if (v) {
+        							var bsUrl = "/websquare.do#w2xPath=/ui/com/oz/COOZ130M01.xml";
+        							
+        							if (params.get("mbrtypeCd") == "P01") {
+        								if (params.get("mfcmmTypeYn") == "Y") {
+        									//심사위원 페이지
+        									window.location.replace(bsUrl + "&UP_MBR_TYPE_CD=" + params.get("mbrtypeCd") + "&MFCMM_TYPE_YN=" + params.get("mfcmmTypeYn"));
+        								}
+        								//개인페이지
+       									window.location.replace(bsUrl + "&UP_MBR_TYPE_CD=" + params.get("mbrtypeCd") + "&MFCMM_TYPE_YN=" + params.get("mfcmmTypeYn"));
+        							} else if (params.get("mbrtypeCd") == "E01") {
+        								//기업페이지
+       									window.location.replace(bsUrl + "&UP_MBR_TYPE_CD=" + params.get("mbrtypeCd"));
+        							}
+        						}
+        					});
+        					return false;
+        					
+        				} else {
+       						var storage = window['sessionStorage'];
+       						storage.clear();
+       						
+       						var param = com.getParameter();
+       						
+       						if(param != null && !com.isEmpty(param.retPage)){
+       							location.href = "/#w2xPath=" + unescape(param.retPage) + "&isLogin=Y";
+       						} else {
+      							location.replace("/");
+       						}
+        				}
+                    } else {
+                    	//fail
+                    }
+                }
+            };
+            xhr.send(JSON.stringify(obj));
+            
+        }
+        /*이용기관 수정 영역 End*/
+        
+        
+        /*이용기관 문구수정 영역 Start*/
+        anyidAdaptor.JoinConfirm = function(portalJoinUri, memberData){
+            if(!confirm('Any-ID 사용자등록 하시겠습니까?')) {
+                anyidAdaptor.orgLogin();
+                return;
+            }else{
+                anyidAdaptor.receiveAnyIdJoin(portalJoinUri, memberData);
+            }
+        }
+        /*이용기관 문구수정 영역 End*/
+        
+        
+        
+
+        anyidAdaptor.portalJoinUri = "null";
+        anyidAdaptor.certData = null;
+        anyidAdaptor.ssoByPass = "1";
+        anyidAdaptor.niRegYn = "null";
+        anyidAdaptor.agencyContextPath = "";
+        
+        
+        anyidAdaptor.success = function(data){
+            if(anyidAdaptor.ssoByPass != 0 || !data.useSso) {
+                anyidAdaptor.orgLogin(data);
+            } else {
+                anyidAdaptor.certData = data;
+                anyidAdaptor.userCheck();
+            }  
+        }
+        
+        anyidAdaptor.userCheck = function(){
+            var xhr = new XMLHttpRequest();
+            xhr.open("POST", anyidAdaptor.agencyContextPath + "/oidc/userCheck", true);
+            xhr.setRequestHeader("Content-Type", "application/x-www-form-urlencoded");
+
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+                    var response = JSON.parse(xhr.responseText);
+                    if (response.success) {
+                        anyidAdaptor.ssoLogin();
+                    } else {
+                        setTimeout(function() {
+                            anyidAdaptor.receiveAnyIdJoin(response.uri, response.data);
+                        }, 100);  
+                    }
+                }
+            };
+
+            let jsonObject = new Object();
+            jsonObject.txId = anyidAdaptor.certData.txId;
+            jsonObject.ssob = anyidAdaptor.certData.ssob;
+            jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+            
+            let jsonStr = JSON.stringify(jsonObject);
+            let encodedString = btoa(jsonStr);
+            
+            var data = "data=" + encodedString + "&txId=" + anyidAdaptor.certData.txId;
+            xhr.send(data);
+            
+        }
+
+        //anyid가입
+        anyidAdaptor.receiveAnyIdJoin = function(portalJoinUri, memberData){
+        
+            var url = portalJoinUri+encodeURIComponent(memberData);
+            anyidAdaptor.popup(url,"openAnyIdRegistUserIdv",700,740);
+
+            window.addEventListener("message", function(event) {
+                var result;
+                try {
+                    result = JSON.parse(event.data);
+                } catch (error) {
+                    console.error("Received message is not valid JSON:", error);
+                    return;
+                }
+                
+                if(!result.funcName || (result.funcName !== "trmsAgreComplete" && result.funcName !== "registUserComplete")) {
+                    return;
+                }
+                if(result.status === "success") {
+                    if(result.trmsAgreYn == "Y"){
+                        anyidAdaptor.ssoLogin();
+                    }else{
+                        anyidAdaptor.orgLogin();
+                    }
+                }else{
+                    
+                    anyidAdaptor.orgLogin();
+                }
+
+            }, false);
+        }
+
+        // 팝업 호출
+        anyidAdaptor.popup = function(url, name, width, height){
+            let left = (screen.width) ? (screen.width-width)/2 : 0;
+            let top = (screen.height) ? (screen.height-height)/2 : 0;
+            let popup=window.open(url, name ,"resizable=yes,toolbar=no,scrollbars=yes,location=no,top="+top+"px,left="+left+"px,width="+width+"px,height="+height+"px");
+            if(popup){
+                popup.focus();
+            }
+        }
+
+        anyidAdaptor.ssoLogin = function(){
+            let jsonObject = new Object();
+            jsonObject.txId = anyidAdaptor.certData.txId;
+            jsonObject.ssob = anyidAdaptor.certData.ssob;
+            jsonObject.userSeCd = anyidAdaptor.certData.userSeCd;
+            let jsonStr = JSON.stringify(jsonObject);
+            let encodedString = btoa(jsonStr);
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogin";
+            var urlWithParams = baseUrl + "?data=" + encodedString;
+            window.location.href = urlWithParams;
+            
+        }
+        
+        anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues, mbrtypeCd, mfcmmTypeYn){
+            var subUrl = "";
+            
+            if (endPoint && endPoint.trim() !== "") {
+                subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+            }
+            
+            if (!acrValues && acrValues.trim() == "") {
+                acrValues = "3" 
+            }
+            
+            if (acrValues && acrValues.trim() !== "") {
+                if(subUrl == ""){
+                    subUrl = "?";
+                }else{
+                    subUrl = subUrl + "&";
+                }
+                subUrl = subUrl + "acrValues=" + acrValues;
+            }
+            
+            window.location.replace(baseUrl+subUrl+ "&" + "mbrtypeCd=" + mbrtypeCd + "&" + "mfcmmTypeYn=" + mfcmmTypeYn);
+        }
+        
+        /**/
+        anyidAdaptor.ssoLogout = function(endPoint) {
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+            baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+            window.location.replace(baseUrl);
+        }
+        /**/
+        anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+
+        }
+        
+        /*로그인 버튼 클릭시 */
+        anyidAdaptor.ssoLoginPage = function(endPoint, acrValues, data){
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+            var mbrtypeCd = data.UP_MBR_TYPE_CD
+            var mfcmmTypeYn = data.MFCMM_TYPE_YN
+            
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues, mbrtypeCd, mfcmmTypeYn)
+        }
+        
+        /**/
+        anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+            var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);;
+            window.open(baseUrl, "_blank");
+        }
+
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="에코스퀘어는 중소환경기업 사업화지원, 정책자금융자, 녹색제품정보, 환경표지인증, 환경영향평가사자격검증 등 맞춤형 서비스를 제공합니다.">
+<meta name="keywords" content="에코스퀘어,중소환경기업 사업화지원,정책자금융자,녹색제품정보,환경표지인증,환경영향평가사자격검증">
+<title>에코스퀘어</title>
+		<script type="text/javascript">
+		let ctrlKeyChk = false;
+
+	   	// 기본 우클릭 동작 방지
+		document.addEventListener('contextmenu', function(event) {
+		    
+			// ctrl 키 동시 여부 체크
+		    event.preventDefault();
+			
+		}, false);
+		
+
+		if(location.href.indexOf("w2xPath") > 0){			
+			movePage = location.href.split("w2xPath=")[1].split("&")[0];
+		}else{
+			movePage = "/cm/main/index.xml";
+		}
+		
+		var WebSquareExternal = {"baseURI": "/websquare/"
+								,"w2xHome" : "/websquare/"
+								, "w2xPath" : "" + movePage };
+		
+		</script>	
+		<script type="text/javascript" src="/websquare/javascript.wq?q=/bootloader"></script>
+		<script type="text/javascript">
+			window.onload = init;
+
+			function init() {
+				try{
+
+					//2026.08.27 유입경로 확인 후 전달
+					var stref = document.referrer ;
+					var re = '/&/g;';
+					var reff = stref.replace(re,"*");	
+					var nowPage = window.location.href;
+					
+					var locationHost = document.location.host;
+					var screenSz = screen.width + " * " + screen.height;
+
+					
+					
+					//로컬
+					if(locationHost.indexOf("localhost") > -1 || locationHost.indexOf("127.0.0.1") > -1){
+						document.title = "(로컬)에코스퀘어";		
+						
+					} else if(locationHost.indexOf("172.25.4.21") > -1){// 개발
+						document.title = "(개발)에코스퀘어";
+					}
+					// 페이지 redirect일 경우 페이지로 전환
+					var type = getParameter('type');
+					if(type != null && type == "redirect"){
+						// 세션값 없을 경우 로그인 페이지로 이동
+						WebSquare.startApplication(WebSquareExternal.w2xPath);
+					} else {
+						var params = {'menuSn':getParameter('menuSn'),'reff': reff, 'nowPage': nowPage, 'screenSz': screenSz};
+						var storage = window['sessionStorage'];
+						storage.clear();
+						$.ajax({
+					        url:"/com/zz/900/selectMainInfos.do",
+					        data:params,
+					        dataType:"json",
+					        type :"post",
+					        complete   : function() {},
+					        success : function(response){
+					        	
+								if(response != null){
+									storage.setItem("gdlt_MenuList", JSON.stringify(response.gdlt_MenuList));
+									storage.setItem("gdlt_AllAuthList", JSON.stringify(response.gdlt_AllAuthList));
+									storage.setItem("gdlt_Msg", JSON.stringify(response.gdlt_Msg));
+									storage.setItem("gdma_LoginInfo", JSON.stringify(response.gdma_LoginInfo));
+									storage.setItem("dlt_Conts", JSON.stringify(response.dlt_Conts));
+									
+									// w2xPath 메뉴 확인하여 로그인 필요 화면이면 로그인으로 이동
+									var menuSn = getParameter('menuSn');
+									if(menuSn != null ){
+										var menu = response.gdlt_MenuList[response.gdlt_MenuList.findIndex(function(item1,idx1){return item1.MENU_SN == menuSn})];
+										if(menu.LGN_YN != null && menu.LGN_YN == "Y" ){
+											// 세션 값 체크
+											if(response.gdma_LoginInfo == null || response.gdma_LoginInfo.MBR_NO == null){												
+												// 세션값 없을 경우 로그인 페이지로 이동
+												location.replace("/websquare.do#w2xPath=/ui/com/oz/COOZ130M04.xml");
+											}
+										}
+									}
+									
+									//2025-02-20 장재완 기관회원 기존 아이디 확인 팝업 호출(임시)
+									if (Number(response.gdma_LoginInfo.GP_CNT) > 0) {
+										//해당 페이지 메뉴등록해서 화면처럼 사용할 수 있게 하고 테스트 한 다음에 긴급반영 요청
+										location.replace("/websquare.do#w2xPath=/ui/eco/gp/oj/GPOJ100P03.xml");
+									}
+									
+									// 마이페이지 일 경우 세션 이 없으면 / 으로 이동
+									if(location.href.indexOf("/ui/com/oz/COOZ150M01.xml") > 0) {		// 마이페이지 
+										// 세션 값 체크
+										if(response.gdma_LoginInfo == null || response.gdma_LoginInfo.MBR_NO == null){												
+											// 세션값 없을 경우 로그인 페이지로 이동
+											location.href = "/websquare.do#w2xPath=/cm/main/index.xml";
+										}
+									}
+
+									WebSquare.startApplication(WebSquareExternal.w2xPath);
+								} else {
+									alert("서버오류가 발생했습니다. 관리자에게 문의 하시기바랍니다.");
+								}
+					        },
+					        error: function(response, exception) {
+					        	alert("서버오류가 발생했습니다. 관리자에게 문의 하시기바랍니다.");
+					        }
+					    });
+					}
+				} catch(e) {
+					alert(e.message);
+				}
+			}
+			
+		 	function getParameter(param) {
+				var qs = location.href.split('#')[1]
+		 		if(qs != null){
+		 			qs = qs.split('&');
+					var result = {};
+					
+					for(var i = 0; i < qs.length; i++){
+						var key = qs[i].split('=')[0];
+						var value = qs[i].split('=')[1];
+	
+						if (typeof paramKey !== "undefined") {
+							if(key == paramKey){
+								result[key] = unescape(unescape(value));
+							}
+						}else{
+							result[key] = unescape(unescape(value));
+						}
+				    }
+					return result[param];
+		 		} else {
+		 			return null;
+		 		}
+			};
+			
+		</script>
+</head>
+<body>
+</body>
+</html>

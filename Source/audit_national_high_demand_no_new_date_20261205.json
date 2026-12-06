@@ -30,9 +30,11 @@
     },
     {
       "qualification_id": "NP:환경영향평가사",
-      "official_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9696&jmInfoDivCcd=B0",
-      "observed": "Q-Net's item schedule displays the 2026 twenty-fourth examination, with the second-stage examination on 2026-06-20 and result on 2026-07-15. It does not display a 2027 examination day.",
-      "verified_new_exam_day": null
+      "official_url": "https://www.keiti.re.kr/site/keiti/ex/board/View.do?bcIdx=39497&cbIdx=277",
+      "observed": "Corrected on 2026-12-06: Q-Net code 9696 belongs to 경매사(청과), so its 2026 twenty-fourth examination was not evidence for 환경영향평가사. KEITI officially announced the 2026 twenty-seventh and twenty-eighth examinations. The separate 2027 schedule portal could not be verified; future publication status remains unknown.",
+      "verified_new_exam_day": null,
+      "correction_on_kst": "2026-12-06",
+      "2027_schedule_status": "unverified_due_portal_access"
     }
   ],
   "limitation": "The findings reflect the official pages checked on the stated date. A missing published day is not evidence that the qualification was abolished or that a future examination will not be held. No prior-year recurrence or third-party forecast was imported."

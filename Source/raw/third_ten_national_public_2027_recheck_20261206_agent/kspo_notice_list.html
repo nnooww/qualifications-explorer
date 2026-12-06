@@ -1,0 +1,1858 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge"> <!--20220221 추가-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
+<meta name="naver-site-verification" content="2497bf7244a7166c9d5fa5f375650de2068781c4">
+
+<title>체육지도자 자격검정 및 연수</title>
+<meta name="description" content="체육지도자 자격검정 및 연수 자격요건, 시험일정, 연수과정 등 안내">
+
+<script type="text/javascript" src="/common/js/jquery-3.5.1.min.js"></script>
+<script type="text/javascript" src="/common/js/jquery-migrate-3.3.2.min.js"></script>
+<script type="text/javascript" src="/common/js/common.js"></script>
+<script type="text/javascript" src="/common/js/jquery.form.min.js"></script>
+<script type="text/javascript" src="/common/js/jquery-ui.min.js"></script>
+
+<link rel="stylesheet" href="/common/css/default.css">
+<link rel="stylesheet" href="/common/css/common.css">
+<link rel="stylesheet" href="/common/css/layout.css">
+
+</head>
+
+<body>
+	<div class="skip"><a class="quickBtn" href="#container">본문바로가기</a></div>
+	<div class="wrap">
+		
+
+
+
+
+
+
+
+
+
+<!-- gnb -->
+<header class="lytGnb">
+	<script type="text/javascript">
+	
+		$(document).ready(function() {
+			
+			if("" == ""){
+			//로그오프상태시
+				$(".mLogin").removeClass("in");
+				$(".mLogin").addClass("off");
+				
+			}else{
+			//로그인상태시
+				$(".mLogin").removeClass("off");
+				$(".mLogin").addClass("in");
+				
+			}
+			
+		});
+		
+		function fnPageMove(url, id, name, viewYn){
+			if(viewYn == "Y" && url != null && url != ''){
+				var pageUrl = "" + url;
+				$("#pageFrm input[name=MENU_ID]").val(id)
+				$("#pageFrm").attr("action",pageUrl);
+				$("#pageFrm").submit();
+			}else{
+				fnAlert("[" + name + "] 메뉴는 현재 준비중입니다.");
+			}
+		}
+		
+		function fnPageOpen(url, id, name, viewYn){
+			if(viewYn == "Y" && url != null && url != ''){
+				var pageUrl = "" + url;
+				$("#pageFrm input[name=MENU_ID]").val(id)
+				$("#pageFrm").attr("action",pageUrl);
+				$("#pageFrm").attr("target","_blank");
+				$("#pageFrm").submit();
+			}else{
+				fnAlert("[" + name + "] 메뉴는 현재 준비중입니다.");
+			}
+		}
+		
+		//로그아웃
+		function logOut(){
+			document.location.href = "/login/logout.kspo";
+		}
+		
+		//페이지이동
+		function fn_pageUrl(url,menu){
+			$("#pageFrm input[name=MENU_ID]").val(menu);
+			$("#pageFrm").attr("action", url);
+			$("#pageFrm").submit();
+		}
+
+
+	</script>
+    <div class="gnbArea">
+        <!-- <div class="gnbLogo"><h1><a href="/applyIndex.kspo"><img src="/common/images/common/logo.png" alt="국민체육진흥공단 체육지도자" /></a></h1></div> -->
+        <div class="gnbLogo"><h1><a href="/"><img src="/common/images/common/logo.png" alt="국민체육진흥공단 체육지도자" /></a></h1></div>
+
+        <ul class="quickLink">
+        	<!-- 20220311 추가 -->
+        	
+            <!-- //20220311 추가 -->
+        	
+        		
+        		
+		            <li class="item" id="login"><a href="javascript:fn_pageUrl('/login/login.kspo','A01_B01');">로그인</a></li>
+<!-- 		            <li class="item" id="logout" style="display:none"><a href="/login/logout.kspo">로그아웃</a></li> -->
+	    	        <li class="item" id="join"><a href="javascript:fn_pageUrl('/member/regStep01.kspo','A01_B02');">회원가입</a></li>
+        		
+        	
+            <li class="item"><a href="javascript:fn_pageUrl('/guide/sitemap.kspo','A08_B03');">사이트맵</a></li>
+        </ul>
+
+        <div class="menuArea">
+            <div class="mMenu">
+                <button class="mHambuger" type="button">전체 메뉴 열기</button>
+            </div>
+
+            <nav class="gnbMenu mOpen"> <!--class 'mOpen' : 모바일 좌메뉴 열기-->
+                <div class="mView">
+                    <div class="mHeader">
+                        <div class="mHome"><a href="/">홈으로</a></div> <!-- 20220113 mLogo 삭제, mHome으로 대체-->
+                        <div class="mbtns">
+							<!--20220117 삭제-->
+                            <!-- <button type="button" class="btnSearch">검색하기</button> --> 
+                            <!--//20220117 삭제-->
+                            <button type="button" class="btnClose" >메뉴 닫기</button>
+                        </div>
+                    </div>
+                    <div class="mLogin"> <!--class 'in' : 로그인 상태 /// class 'off' : 로그오프 상태-->
+                        <div class="login">
+                            <a href="/login/login.kspo" class="goLink"><b>로그인</b> 해주세요</a>
+                        </div>
+                        <div class="logout">
+                            <a href="#" class="goLink"><b></b> 님</a>
+                            <button type="button" class="btnLogout" onclick="logOut();">로그아웃</button>
+                        </div>
+                    </div>
+                </div>
+                <ul class="depth1Group">
+                	
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A02">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+	                								
+	                									
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/info/noticeList.kspo','A02_B01', '시험안내', 'Y');">시험안내</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">시험안내</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/noticeList.kspo', 'A02_B01', '공지사항', 'Y');">공지사항</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/saOrgInfoList.kspo', 'A02_B03', '연수기관별 시행공고', 'Y');">연수기관별 시행공고</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/dispoList.kspo', 'A02_B02', '행정처분 공지', 'Y');">행정처분 공지</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/schedPlan.kspo', 'A02_B04', '연간일정계획', 'Y');">연간일정계획</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/licenseInfoPsc1.kspo', 'A02_B05', '자격제도안내', 'Y');">자격제도안내</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/examOrgInfo.kspo', 'A02_B06', '자격검정기관·주관단체', 'Y');">자격검정기관·주관단체</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/gradeOrgInfo.kspo', 'A02_B07', '자격등급별 연수기관', 'Y');">자격등급별 연수기관</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/info/commisionInfo.kspo', 'A02_B08', '응시수수료안내', 'Y');">응시수수료안내</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A03">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+														
+		                									
+		                										
+		                									
+		                									
+	                												
+	                								
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/apply/applyWrReq.kspo','A03_B01_C02', '원서접수 및 결제', 'Y');">원서접수 및 결제</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">원서접수 및 결제</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                							
+							                							
+								                						<a href="javascript:fnPageMove('/apply/applyWrInfo.kspo', 'A03_B01_C01', '필기시험 접수', 'Y');">필기시험 접수</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+						                                        <ul class="depth3Group">
+							                                        
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyWrInfo.kspo', 'A03_B01_C01', '필기시험 접수안내', 'Y');">필기시험 접수안내</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyWrReq.kspo', 'A03_B01_C02', '필기시험 접수신청', 'Y');">필기시험 접수신청</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyWrPreReq.kspo', 'A03_B01_C03', '필기시험 사전 입력서비스', 'Y');">필기시험 사전 입력서비스</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+						                                		</ul>
+					                                		
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                							
+							                							
+								                						<a href="javascript:fnPageMove('/apply/applyPrInfo.kspo', 'A03_B02_C01', '실기·구술시험 접수', 'Y');">실기·구술시험 접수</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+						                                        <ul class="depth3Group">
+							                                        
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyPrInfo.kspo', 'A03_B02_C01', '실기·구술시험 접수안내', 'Y');">실기·구술시험 접수안내</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyPrReq.kspo', 'A03_B02_C02', '실기·구술시험 접수신청', 'Y');">실기·구술시험 접수신청</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applyPrPreReq.kspo', 'A03_B02_C03', '실기·구술시험 사전 입력서비스', 'Y');">실기·구술시험 사전 입력서비스</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+						                                		</ul>
+					                                		
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                							
+							                							
+								                						<a href="javascript:fnPageMove('/apply/applySaInfo.kspo', 'A03_B03_C01', '연수 등록', 'Y');">연수 등록</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+						                                        <ul class="depth3Group">
+							                                        
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applySaInfo.kspo', 'A03_B03_C01', '연수 등록안내', 'Y');">연수 등록안내</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applySaCurr.kspo', 'A03_B03_C02', '연수 등록현황', 'Y');">연수 등록현황</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/apply/applySaReq.kspo', 'A03_B03_C03', '연수 등록신청', 'Y');">연수 등록신청</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+						                                		</ul>
+					                                		
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/applyList.kspo', 'A03_B04', '원서접수내역', 'Y');">원서접수내역</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/paymentList.kspo', 'A03_B05', '수수료 납부', 'Y');">수수료 납부</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/examIdPrint.kspo', 'A03_B06', '수험표 출력', 'Y');">수험표 출력</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A04">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+	                								
+	                									
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/exam/wrTotal.kspo','A04_B01', '시험문제·정답', 'Y');">시험문제·정답</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">시험문제·정답</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/exam/wrTotal.kspo', 'A04_B01', '필기시험과목 총괄표', 'Y');">필기시험과목 총괄표</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/exam/wrStandard.kspo', 'A04_B02', '필기시험 출제기준', 'Y');">필기시험 출제기준</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/exam/wrQnaList.kspo', 'A04_B03', '필기시험 문제·정답', 'Y');">필기시험 문제·정답</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/exam/diffReqStep01.kspo', 'A04_B04', '이의신청', 'Y');">이의신청</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A05">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+	                								
+	                									
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/license/licenseIssue.kspo','A05_B01', '자격증발급·진위확인', 'Y');">자격증발급·진위확인</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">자격증발급·진위확인</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/license/licenseIssue.kspo', 'A05_B01', '자격증 발급신청', 'Y');">자격증 발급신청</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/license/licenseOkIssue.kspo', 'A05_B02', '확인서 발급신청', 'Y');">확인서 발급신청</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/license/licenseTrueCheck.kspo', 'A05_B06', '자격증 진위확인', 'Y');">자격증 진위확인</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/license/docTrueCheck.kspo', 'A05_B03', '증명서류 진위확인', 'Y');">증명서류 진위확인</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/license/licenseStat.kspo', 'A05_B04', '자격증 취득현황', 'Y');">자격증 취득현황</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A06">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+	                								
+	                									
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/support/dataList.kspo','A06_B01', '고객지원', 'Y');">고객지원</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">고객지원</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/dataList.kspo', 'A06_B01', '자료실', 'Y');">자료실</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/faqList.kspo', 'A06_B02', '자주하는 질문', 'Y');">자주하는 질문</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/licenseStatistics.kspo', 'A06_B03', '자격취득통계', 'Y');">자격취득통계</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/jobInfo.kspo', 'A06_B04', '일자리정보', 'Y');">일자리정보</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/minwon.kspo', 'A06_B05', '민원·신고센터', 'Y');">민원·신고센터</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/support/scoreQna.kspo', 'A06_B06', '실기구술채점열람', 'Y');">실기구술채점열람</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/scoreQnaList.kspo', 'A06_B08', '실기구술채점열람내역', 'Y');">실기구술채점열람내역</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/exam/expertInfoList.kspo', 'A06_B07', '체육지도자 시험위원 지원', 'Y');">체육지도자 시험위원 지원</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+	                		<li class="depth1Menu" id="A07">
+	                			<h2 class="depth1Name">
+	                				
+	                					
+	                						
+	                						
+	                							
+	                								
+	                								
+	                									
+	                								
+	                							
+	                						
+	                						<a href="javascript:fnPageMove('/mypage/applyList.kspo','A07_B01', '마이페이지', 'Y');">마이페이지</a>
+	                					
+	                					
+	                				
+	                			</h2>
+	                			
+	                				<div class="depth2Area">
+	                					<div class="depth2Field">
+	                						<h2 class="depth1NameTit">마이페이지</h2>
+	                						<ul class="depth2Group">
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/applyList.kspo', 'A07_B01', '원서접수내역', 'Y');">원서접수내역</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/examResult.kspo', 'A07_B04', '합격·성적조회', 'Y');">합격·성적조회</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/diffReqList.kspo', 'A07_B05', '정답이의제기내역', 'Y');">정답이의제기내역</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/disposeList.kspo', 'A07_B06', '행정처분조회', 'Y');">행정처분조회</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/renameReq01.kspo', 'A07_B09', '개명신고', 'Y');">개명신고</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/mscReq01.kspo', 'A07_B10', '병적증명서 제출', 'Y');">병적증명서 제출</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/gscReq01.kspo', 'A07_B12', '졸업증명서 제출', 'Y');">졸업증명서 제출</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                						<a href="javascript:fnPageMove('/mypage/grndsPracticeAtndcList.kspo', 'A07_B11', '현장실습 출석 입력', 'Y');">현장실습 출석 입력</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                								
+		                								<li class="depth2Menu">
+					                                        <h3 class="depth2Name">
+					                                        	
+								                					
+								                						
+								                						
+								                							
+							                							
+								                						<a href="javascript:fnPageMove('/mypage/pwdCheck.kspo', 'A07_B07_C01', '회원정보관리', 'Y');">회원정보관리</a>
+								                					
+								                					
+								                				
+					                                        </h3>
+					                                        <!-- 20220112 3depth 추가 -->
+					                                        
+						                                        <ul class="depth3Group">
+							                                        
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/mypage/pwdCheck.kspo', 'A07_B07_C01', '개인정보', 'Y');">개인정보</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+			                											
+								                							<li class="depth3Menu">
+								                                        	
+											                					
+											                						
+											                						
+											                						<a href="javascript:fnPageMove('/mypage/memberLeaveStep01.kspo', 'A07_B07_C03', '회원탈퇴', 'Y');">회원탈퇴</a>
+											                					
+											                					
+											                				
+								                                            </li>
+																		
+																	
+						                                		</ul>
+					                                		
+					                                        <!-- //20220112 3depth 추가 -->
+					                                    </li>
+				                                    
+	                							
+	                						</ul>
+	                					</div>
+	                				</div>
+	                			
+	                		</li>
+                		
+                	
+                		
+                	
+                </ul>
+            </nav>
+
+            <!--20220117 삭제-->
+            <!-- <ul class="quickMenu">
+                <li class="item">
+                    <button type="button" class="search">검색</button>
+                </li>
+            </ul> -->
+            <!--//20220117 삭제-->
+        </div>
+    </div>
+
+	<form id="pageFrm" name="pageFrm" method="post">
+		<input type="hidden" name="MENU_ID" id="MENU_ID" value="" />
+	</form>
+</header>
+
+<script>
+    $(document).ready(function(){
+        //모바일 메뉴 open
+        $(".lytGnb .mHambuger").click(function(){
+            $(".lytGnb .menuArea").addClass("mOpen") //20220211 script 수정
+            $("#A02").addClass("mOn");
+        })
+
+        //모바일 메뉴 close
+        $(".lytGnb .gnbMenu .btnClose").click(function(){
+            $(".lytGnb .menuArea").removeClass("mOpen")//20220211 script 수정
+        })
+
+        //미디어쿼리
+        var tVer = window.matchMedia("screen and (max-width: 1199px)")
+
+        if(tVer.matches){//1199px 이하 화면 스크립트
+
+            //20220112 수정 및 추가
+            //모바일 2depth open/close
+            $(".lytGnb .depth1Menu .depth1Name a").click(function(e){
+                event.preventDefault();
+                $(".lytGnb .depth1Menu").removeClass("mOn");
+                $(this).parents(".depth1Menu").addClass("mOn");
+            })
+
+            //모바일 3depth 없는 2depth bg
+            $(".lytGnb .depth2Menu").each(function(){
+                var hav3 = $(this).find(".depth3Group")
+                
+                if(hav3.length==1){
+                    $(this).find(".depth2Name a").addClass("hav3D")
+                }
+            })
+
+            //모바일 3depth open/close
+            $(".lytGnb .depth2Name a.hav3D").click(function(e){
+                event.preventDefault();
+                var view3 = $(this).parents(".depth2Menu").hasClass("m3DpOn");
+
+                if(view3) {
+                    $(this).parents(".depth2Menu").removeClass("m3DpOn");
+                } else {
+                    $(this).parents(".depth2Menu").addClass("m3DpOn");
+                }
+            })
+            //20220112 수정 및 추가
+
+        } else { //768px 이상 화면
+            $(".lytGnb .depth1Menu .depth1Name a").unbind();
+            $(".lytGnb .depth2Name a.hav3D").unbind(); //20220112 추가
+        }
+
+        tVer.addListener(function(e){
+            if(e.matches) {
+                //1199px 이하 화면 스크립트
+
+                //20220112 수정 및 추가
+                //모바일 2depth open/close
+                $(".lytGnb .depth1Menu .depth1Name a").click(function(e){
+                    event.preventDefault();
+                    $(".lytGnb .depth1Menu").removeClass("mOn");
+                    $(this).parents(".depth1Menu").addClass("mOn");
+                })
+
+                //모바일 3depth 없는 2depth bg
+                $(".lytGnb .depth2Menu").each(function(){
+                    var hav3 = $(this).find(".depth3Group")
+                    
+                    if(hav3.length==1){
+                        $(this).find(".depth2Name a").addClass("hav3D")
+                    }
+                })
+
+                //모바일 3depth open/close
+                $(".lytGnb .depth2Name a.hav3D").click(function(e){
+                    event.preventDefault();
+                    var view3 = $(this).parents(".depth2Menu").hasClass("m3DpOn");
+
+                    if(view3) {
+                        $(this).parents(".depth2Menu").removeClass("m3DpOn");
+                    } else {
+                        $(this).parents(".depth2Menu").addClass("m3DpOn");
+                    }
+                })
+                //20220112 수정 및 추가
+            } else{
+                //768px 이상 화면 스크립트
+                $(".lytGnb .depth1Menu .depth1Name a").unbind();
+                $(".lytGnb .depth2Name a.hav3D").unbind();//20220112 추가
+            }
+        })
+
+
+    })
+</script>
+	    <div class="container">
+	        <!-- 로케이션 -->
+	        <div class="comLocation">
+	            <div class="locaArea">
+	                <ul class="location"></ul>
+	            </div>
+	        </div>
+	        <!-- //로케이션 -->
+	        
+	        <div class="lytSub">
+	            <!-- 좌메뉴 영역 -->
+	            <div class="navArea">
+	                <!-- 좌메뉴 -->
+	                
+
+
+
+
+
+
+
+
+
+
+<div class="cptSnv">
+    <div class="snvArea">
+        <div class="depth1Tit">
+            <h2 class="tit">
+	            
+	        </h2>
+        </div>
+        
+    </div>
+</div>
+
+<script type="text/javascript">
+    	var menuDepth1 	= "";
+    	var menuDepth2 	= "";
+    	var menuDepth3 	= "";
+    	var menuNavi 	= "";
+    	
+    	menuDepth1 = $(".depth1Tit h2.tit span").text();
+    	
+    	$(".depth2Menu").each(function(){
+    		$(this).find(".item").each(function(){
+    			if($(this).hasClass("on")){
+    				menuDepth2 = $(this).find("a.depth2Tit").text();
+    				
+    				$(this).find(".depth3Tit").each(function(){
+    					if($(this).hasClass("now")){
+    						menuDepth3 = $(this).find("a").text();
+    					}
+    				})
+    			}
+    		})
+    	});
+
+    	menuNavi = "<li class='item home'>홈</li>";
+    	if(menuDepth1 != "") menuNavi += "<li class='item'>"+menuDepth1+"</li>";
+    	if(menuDepth2 != "") menuNavi += "<li class='item'>"+menuDepth2+"</li>";
+    	if(menuDepth3 != "") menuNavi += "<li class='item'>"+menuDepth3+"</li>";
+
+    	$(".comLocation .locaArea .location").html(menuNavi);
+</script>
+	                <div class="cptBanner">
+	                    <div class="bannerArea">
+	                        <ul class="bannGroup">
+	                            <li class="item icon01">
+	                                <a href="javascript:fnPageMove('/info/licenseInfo.kspo','A02_B05', '자격제도안내', 'Y');">자격제도안내</a>
+	                            </li>
+	                            <li class="item icon02">
+	                                <a href="javascript:fnPageMove('/apply/applyWrReq.kspo','A03_B01_C02', '필기시험 접수', 'Y');">필기시험접수</a>
+	                            </li>
+	                            <li class="item icon03">
+	                                <a href="javascript:fnPageMove('/apply/applyPrReq.kspo','A03_B02_C02', '실기·구술 접수', 'Y');">실기·구술시험접수</a>
+	                            </li>
+	                            <li class="item icon04">
+	                                <a href="javascript:fnPageMove('/apply/applySaReq.kspo','A03_B03_C03', '연수 등록', 'Y');">연수등록</a>
+	                            </li>
+	                        </ul>
+	                    </div>            
+	                </div>
+	            </div>
+	
+	            <!-- 컨텐츠 -->
+	            
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+	$(document).ready(function(){
+
+		var rawTabType = $("#TAB_TYPE").val();
+		if (rawTabType != "") {
+			// 알파벳 대소문자, 숫자, 언더바(_), 하이픈(-)을 제외한 모든 특수문자 및 공격
+			var safeTabType = rawTabType.replace(/[^a-zA-Z0-9_-]/g, "");
+			
+			$(".tab_" + safeTabType).addClass('on');
+		}else {
+			$(".tab_NOW").addClass('on');
+		}
+		
+		var rawKeyWord = $("#KEY_WORD").val();
+		if (rawKeyWord != "") {
+			// 시큐어 코딩 : 한글, 영문, 숫자, 공백, 하이픈, 언더바만 허용하고 악성 태그 기호는 소멸시킴
+			var safeKeyWord = rawKeyWord.replace(/[^a-zA-Z0-9ㄱ-ㅎㅏ-ㅣ가-힣 _-]/g, "");
+		
+			// 검색 폼 입력란에 안전하게 정제된 값을 세팅해 줍니다.
+			$("#KEY_WORD").val(safeKeyWord);
+		}
+
+	});
+	
+	function fn_tab(tab){
+		$("#KEY_WORD").val("");
+		$("#TAB_TYPE").val(tab);
+		$("#frm input[name=PAGE_NO]").val("1");
+		$("#frm").attr("action","/info/noticeList.kspo");
+		$("#frm").submit();
+	}
+	
+	//상세화면
+	function fn_view(BRD_CON_SN){
+		$("#BRD_CON_SN").val(BRD_CON_SN);
+		$("#frm").attr("action","/info/noticeView.kspo");
+		$("#frm").submit();
+	}
+	
+	//FAQ바로가기
+	function fn_faqMove(){
+		$("#frm input[name=MENU_ID]").val("A06_B02");
+		$("#frm").attr("action","/support/faqList.kspo");
+		$("#frm").submit();
+	}
+	
+	//조회
+	function fnSearch(){
+		$("#frm input[name=PAGE_NO]").val("1");
+		$("#frm").submit();
+	}
+	
+</script>
+
+<div class="contArea">
+	<!-- 서브타이틀 -->
+	<div class="comSubtit">
+	    <div class="subtitArea">
+	        <h4 class="subtit">공지사항</h4>
+	    </div>
+	</div>
+	
+	<div class="comReference">
+	    <div class="refList">
+	        <ul>
+	            <li class="item">회원 여러분들과 원활한 소통을 위해 항상 노력하는 모습으로 임하겠습니다.</li>
+	            <li class="item">자세한 문의사항은 자주하는 질문을 통하여 정보를 이용해주시기 바랍니다.  <a href="javascript:fn_faqMove();" class="txtBlue">[자주하는 질문 바로가기]</a></li>
+	            <li class="item">과거년도 자료는 과거년도 공지 탭을 이용해주시기 바랍니다.</li>
+	        </ul>
+	    </div>
+	</div>
+	
+	<div class="comBtnGroup mid">
+	    <div class="btnArea">
+	        <a href="javascript:fn_view('7935');" class="btn blue quickLink">2026년도 체육지도자 자격검정 및 연수 시행계획 공고</a>
+	    </div>                    
+	</div> 
+	
+	<!-- 게시판 탑 -->
+	<div class="comBoardtop">
+	    <div class="boardtopFlexArea">
+	    	<div class="LArea">
+    		    <div class="modSubtab">
+			        <ul class="tabGroup">
+			        	<li class="item tab_NOW"> <!--class 'on' : 현재페이지 탭 활성화 -->
+			                <a href="javascript:fn_tab('NOW');" class="tabItem"><div class="tit">2026년도 공지</div></a>
+			            </li>
+			        	<li class="item tab_BEFORE">
+			                <a href="javascript:fn_tab('BEFORE');" class="tabItem"><div class="tit">과거년도 공지</div></a>
+			            </li>
+			        </ul>
+				</div>
+	    	</div>
+	        <div class="RArea">
+	            <div class="formGroup">
+	                <form id="frm" name="frm" method="post" action="/info/noticeList.kspo">
+	                	<input type="hidden" name="PAGE_NO" value="1">
+	                	<input type="hidden" name="MENU_ID" id="MENU_ID" value="">
+	                	<input type="hidden" name="TAB_TYPE" id=TAB_TYPE value="">
+	                	<input type="hidden" name="BRD_CON_SN" id="BRD_CON_SN" value="">
+		                <ul class="formList inline">
+		                    <li class="item slct">
+		                        <select name="KEY_KIND">
+		                            <option value="TIT" >제목</option>
+		                        </select>
+		                    </li>
+		                    <li class="item srch">
+		                        <div class="searchForm">
+		                            <input type="text" id="KEY_WORD" name="KEY_WORD" value="" onkeydown="if(event.keyCode==13){fnSearch()}" placeholder="검색어를 입력하세요."/>
+									<button type="button" class="searchBtn" onclick="fnSearch();">검색</button>
+		                        </div>
+		                    </li>
+		                </ul>
+					</form>
+	            </div>
+	        </div>
+	    </div>
+	</div>
+	
+	<!-- 게시판 리스트 -->
+	<div class="cptBoardList">
+	    <div class="boardArea">
+	        <table>
+	            <caption>공지사항 : 번호, 구분 제목, 게시기관, 게시일, 조회수를 포함한 표입니다.</caption>
+	            <colgroup>
+					<col style="width: 75px;">
+	              	<col style="width: auto;">
+	              	<col style="width: 130px;">
+	              	<col style="width: 100px;">
+	              	<col style="width: 75px;">
+	            </colgroup>
+	            <thead>
+	                <tr>
+	                    <th>번호</th>
+	                    <th>제목</th>
+	                    <th>게시기관</th>
+	                    <th>게시일</th>
+	                    <th>조회수</th>
+	                </tr>
+	            </thead>
+	            <tbody>
+	            	
+						
+						
+			            	
+								<tr>
+									
+										
+											<td><span class="tag ntc">공지</span></td>
+										
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8228');" class="boardTit">2026년도 스포츠지도사 합격자 발표 안내</a>
+				                        
+				                        	<span class="new">새 글</span>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.12.03</td>
+				                    <td class="light view">10,476</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+											<td><span class="tag ntc">공지</span></td>
+										
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8208');" class="boardTit">2026년 체육지도자 자격종목 공모 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.08.19</td>
+				                    <td class="light view">14,316</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+											<td><span class="tag ntc">공지</span></td>
+										
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8189');" class="boardTit">(대한체육회) 2026년도 대한체육회 실기·구술 콜센터 운영 종료 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">대한체육회</td>
+				                    <td class="light">2026.07.31</td>
+				                    <td class="light view">3,035</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+											<td><span class="tag ntc">공지</span></td>
+										
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('7931');" class="boardTit">2026년 체육지도자 달라지는 정책 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.01.02</td>
+				                    <td class="light view">79,908</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">160</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8198');" class="boardTit">2026년도 건강운동관리사 추가접수 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.08.05</td>
+				                    <td class="light view">5,718</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">159</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8197');" class="boardTit">건강운동관리사 연수원(조선대학교) 폐강 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.08.04</td>
+				                    <td class="light view">1,599</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">158</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8186');" class="boardTit">2026년도 건강운동관리사 연수정원 증원 안내(7.31 증원)</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.07.30</td>
+				                    <td class="light view">2,729</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">157</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8185');" class="boardTit">2026년도 건강운동관리사 연수 접수 안내</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.07.29</td>
+				                    <td class="light view">2,881</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">156</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8182');" class="boardTit">2026년도 체육지도자 연수정원 추가 증원 안내(7.28 증원)</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.07.27</td>
+				                    <td class="light view">4,838</td>
+								</tr>
+		 					
+								<tr>
+									
+										
+										
+											<td class="mNone">155</td>
+										
+									
+				                    <td class="left mTit">
+				                        <a href="javascript:fn_view('8180');" class="boardTit">2026년도 체육지도자 연수 추가접수 안내(잔여석 및 환불 안내 포함)_0724 17:43 수정</a>
+				                        
+				                    </td>
+				                    <td class="light">국민체육진흥공단</td>
+				                    <td class="light">2026.07.24</td>
+				                    <td class="light view">7,970</td>
+								</tr>
+		 					
+		 				
+	 				
+	            </tbody>
+	        </table>
+	    </div>
+	</div>
+	
+	<!-- 페이지네이션 -->
+    <div class="comPagination">
+		<div class="arrPage firstPage"><a href="javascript:fnGoPage(1,frm)">처음으로</a></div><div class="arrPage prevPage"><a href="javascript:fnGoPage(1,frm)">이전</a></div><div class="pageGroup"><ul class=pageList><li class="pageNum on"><a href="#">1</a></li><li class="pageNum"><a href="javascript:fnGoPage(2,frm)">2</a></li><li class="pageNum"><a href="javascript:fnGoPage(3,frm)">3</a></li><li class="pageNum"><a href="javascript:fnGoPage(4,frm)">4</a></li><li class="pageNum"><a href="javascript:fnGoPage(5,frm)">5</a></li></ul></div><div class="arrPage nextPage"><a href="javascript:fnGoPage(6,frm)">다음</a></div><div class="arrPage lastPage"><a href="javascript:fnGoPage(17,frm)">끝으로</a></div>
+
+	</div>
+</div>
+           
+	        </div>
+	
+	    </div>
+		
+
+
+
+
+
+
+
+
+
+
+
+<div class="lytFooter">
+    <div class="comScrollTop">
+        <button class="scrollTop" type="button">위로</button>
+    </div>
+
+    <div class="footerArea">
+        <div class="footCont">
+            <ul class="footMenu">
+                <li><a href="javascript:fn_pageUrl('/guide/agree.kspo','A08_B01')">이용약관</a></li>
+                <li><a href="https://kspo.or.kr/kspo/privacy/privacyPolicy/privacy_policy.do?menuNo=200438" target="_blank" style="color:#0050a9; font-weight:bold;">개인정보처리방침</a></li>
+                <li><a href="javascript:fn_pageUrl('/guide/location.kspo','A08_B05')">찾아오시는길</a></li>
+                <li><a href="https://www.kspo.or.kr/kspo/main/contents.do?menuNo=200167" target="_blank">국민체육진흥공단 소개</a></li>
+                <li><a href="https://kvpn.kspo.or.kr" target="_blank">기관사용자 VPN</a></li>
+            </ul>
+            <div class="footAddr">
+                <div class="address">(우)05540<br class="mOnly"/> 서울특별시 송파구 올림픽로 424 올림픽회관 신관 4층 국민체육진흥공단 스포츠인재실</div>
+                <ul class="info">
+                    <li>TEL:1670-1859</li>
+                </ul>
+                <div class="copyright">copyright 2021 by 체육지도자 자격검정·연수원.All right reserved.</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="alertPop" class="modPopup modal"></div>
+
+<div class="loadingBar modLoading" style="display: none;">
+    <div class="dim">로딩화면 딤</div>
+    <div class="loadingArea">
+        <ul class="loadingGroup">
+            <li class="unit">로</li>
+            <li class="unit">딩</li>
+            <li class="unit">중</li>
+        </ul>
+        <div class="loadingTxt">
+            <b class="bold">처리중입니다</b>
+            잠시만 기다려 주세요
+        </div>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function(){
+        $(".scrollTop").click(function(){
+            $("html, body").stop().animate({
+                scrollTop:0
+            }, 400);
+        })
+
+        $(window).scroll(function(){
+            var scrT = $(document).scrollTop();
+            var contT = $(document).height() - $(window).height() - $(".lytFooter").height() + 169;
+            if(scrT > contT) {
+                $(".comScrollTop").addClass("fixed")
+            } else {
+                $(".comScrollTop").removeClass("fixed")
+            }
+        })
+    }).ajaxStart(function(){
+		$(".loadingBar").show();
+	}).ajaxStop(function(){
+		$(".loadingBar").hide();
+	});
+</script>
+
+
+	    
+	</div>
+	<div id="errorResponseText" style="display: none;"></div>
+</body>
+</html>

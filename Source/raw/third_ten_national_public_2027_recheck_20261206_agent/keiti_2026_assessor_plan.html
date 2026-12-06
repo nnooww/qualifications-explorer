@@ -1,0 +1,2462 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8"/>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+	<meta name="Keywords" content="한국환경산업기술원"/>
+	<meta name="Description" content=""/>
+	<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+	<meta name="naver-site-verification" content="18fd1fb3fd7863f744265d2bc03526cd588cdf94"/>
+
+
+	
+		<title>
+		
+			
+				
+								
+				
+				한국환경산업기술원|HOME &gt; 알림·자료 &gt; 공지·공고 &gt; 공지·공고
+				
+			
+			
+			
+			
+							
+				   
+				 
+				   
+				
+				   	
+				
+				
+					 >전체
+					
+					
+					
+					
+							
+					
+									
+						
+							 > 상세
+						   
+							
+					
+				
+				
+				
+				
+				
+				
+				
+				
+					
+						
+				   		
+					
+			
+			
+			
+				
+				
+				
+				
+				
+				
+				
+				
+				
+				
+			
+						
+		</title>
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+<!-- 		신규 -->
+	<link rel="stylesheet" type="text/css" href="/css/keiti/swiper-bundle.min.css" />	
+	<link rel="stylesheet" type="text/css" href="/css/keiti/common_new.css" />
+	<link rel="stylesheet" type="text/css" href="/css/keiti/contents_new.css" />	
+		
+<!-- 		퍼블전 -->
+<!-- 	<link rel="stylesheet" type="text/css" href="/css/keiti/base.css" /> -->
+<!-- 	<link rel="stylesheet" type="text/css" href="/css/keiti/main.css" /> -->
+<!-- 	<link rel="stylesheet" type="text/css" href="/css/keiti/menu.css" /> -->
+<!-- 	<link rel="stylesheet" type="text/css" href="/css/keiti/common.css" /> -->
+<!-- 	<link rel="stylesheet" type="text/css" href="/css/keiti/contents.css" /> -->
+	
+	<script type="text/javascript" src="/js/keiti/jquery-1.12.4.min.js"></script>
+	<script type="text/javascript" src="/js/keiti/jquery-ui.min.js"></script>
+	<script type="text/javascript" src="/js/keiti/jquery.bxslider.js"></script>
+<!-- 	퍼블전 js -->
+<!-- 	<script type="text/javascript" src="/js/keiti/common.js"></script> -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-132200055-1"></script> 
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		
+		gtag('config', 'UA-132200055-1');
+	</script>
+	
+	<span itemscope="" itemtype="http://schema.org/Organization">
+	  <link itemprop="url" href="http://www.keiti.re.kr">
+<!-- 	  <a itemprop="sameAs" href="https://www.facebook.com/keitipr" class="sameAs" title="facebook">페이스북</a> -->
+<!-- 	  <a itemprop="sameAs" href="http://blog.naver.com/lovekeiti" class="sameAs" title="naver">네이버</a> -->
+<!-- 	  <a itemprop="sameAs" href="https://www.instagram.com/love_keiti/" class="sameAs" title="instar">instar</a> -->
+<!-- 	  <a itemprop="sameAs" href="https://www.youtube.com/channel/UCxHS5PPZmSEgT9v7qJNMGbg" class="sameAs" title="youtube">youtube</a> -->
+	 </span>
+	
+	
+		
+</head>
+<body>
+
+
+<script type="text/javascript">
+//<![CDATA[
+    //행정정보공개 담당부서 분리
+	if('277' == '321'){
+		sessionStorage.setItem('ext1','');
+	}                  
+    function fn_convert(atchFileId, fileSn , conseq) {
+		//location.href = "/cmm/fms/FileConvert.do?atchFileId=" + atchFileId + "&fileSn=" + fileSn;
+		//atchFileId = "/upload/board/"+ "277" +"/";
+		var openNewWindow = window.open("about:blank");
+		openNewWindow.location.href =  "/cmm/fms/FileConvert2.do?atchFileId=" + atchFileId + "&fileSn=" + fileSn + "&conseq=" + conseq;
+		
+	}              
+	function doBbsContentFList() {
+		
+			$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/List.do?cbIdx=277").submit();
+		
+	}
+
+	function doBbsContentFForm() {
+		//	$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/Form.do?cbIdx=277&bcIdx=39497").submit();
+       // alert($("#dupCode").val());
+        var s_dupCode =$("#dupCode").val();
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/Form.do?cbIdx=277&bcIdx=39497&dupcode="+s_dupCode).submit();
+	}
+
+	function doBbsContentFRmv() {
+		if(!confirm("정말 삭제하시겠습니까?")) return;
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/RmvProcess.do?cbIdx=277&bcIdx=39497").submit();
+	}
+	
+	function doPWChekedMod(param) {
+		$("#param").val(param);
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/Confirm.do?cbIdx=277&bcIdx=39497").submit();
+	}
+	
+	function doPWChekedDel(param) {
+		if(!confirm("정말 삭제하시겠습니까?")) return;
+		$("#param").val(param);		
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/Confirm.do?cbIdx=277&bcIdx=39497").submit();
+	}		
+	
+	function goReload() {
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/View.do?cbIdx=277&bcIdx=39497").submit();
+	}
+	//이전글 다음글
+	function doPrevNext(cbIdx, bcIdx){		
+		document.BbsContentFVo.action = "/site/keiti/ex/board/View.do?cbIdx="+cbIdx+"&bcIdx="+bcIdx;
+		document.BbsContentFVo.submit();
+	}       
+	function fn_go(code){
+		document.BbsContentFVo.pageIndex.value = "1";
+		$("#searchExt1").val(code);
+		$("#BbsContentFVo").attr("action", "/site/keiti/ex/board/List.do?cbIdx=277").submit();
+	}
+//]]>
+</script>
+
+
+
+
+
+
+
+<div class="skip-nav">
+  <a href="#container">본문 바로가기</a>
+</div>
+
+	<!-- 상단 -->
+<div id="wrap" tabindex="-1">
+
+  <!-- ============================================================
+       Header / GNB
+       ============================================================ -->
+  <header id="header">
+    <div class="header__top">
+      <div class="inner">
+        <p class="header__logo">
+          <a href="/site/keiti/main.do"><img src="/images/keiti/new/common/logo-keiti.svg" alt="KEITI 한국환경산업기술원"></a>
+        </p>
+
+        <form class="header__search" action="#" method="POST" role="search" name="frm" id="frm" onsubmit="doMainSearch(); return false;" >
+          <label for="query" class="blind">통합검색</label>
+          <input type="search" id="query" name="query" onkeypress="if(event.keyCode==13) {doMainSearch(); return false;}" class="search__input" placeholder="검색어를 입력해주세요">
+          <button type="submit" class="search__submit">
+            <img src="/images/keiti/new/icon/icon-search.png" alt="검색">
+          </button>
+        </form>
+
+        <button type="button" class="header__search-toggle" aria-expanded="false" aria-controls="totalSearch">
+          <img src="/images/keiti/new/icon/icon-search.png" alt="">
+          <span class="blind">검색창 열기</span>
+        </button>
+
+        <div class="header__lang">
+          <img class="lang__globe" src="/images/keiti/new/icon/icon-globe.svg" alt="">
+          <button type="button" class="lang__text" aria-expanded="false" aria-controls="langList">한국어</button>
+          <img class="lang__arrow" src="/images/keiti/new/icon/icon-arrow-drop-down.svg" alt="">
+          <ul class="lang__list" id="langList" hidden>
+            <li><button type="button" class="lang__item is-current">한국어</button></li>
+            <li><button type="button" class="lang__item">ENGLISH</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <nav class="header__nav" aria-label="주메뉴">
+      <div class="inner">
+        <p class="header__sitemap-title">전체메뉴</p>
+        <ul class="gnb" id="gnbList">
+
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/01/10101010000002018092810.jsp" aria-haspopup="true"> 기관소개</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/01/10101010000002018092810.jsp">	원장</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10101010000002018092810.jsp">인사말</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10101030000002018092810.jsp">역대원장</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=235">기관장 동정</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/01/10102010000002018092810.jsp">	비전/가치</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10102010000002018092810.jsp">비전/핵심가치</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10102010000002018092811.jsp">경영목표/전략과제</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/01/10103010000002018092810.jsp">	기관안내</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10103010000002018092810.jsp">설립목적</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10102030000002018092810.jsp">연혁</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10103020000002018092810.jsp">기관법 및 정관</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/01/10104010000002018092810.jsp">	조직안내</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10104010000002018092810.jsp">조직체계</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/emp/Emp_List.do">구성원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10106000000002018102601.jsp">찾아오시는길</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/01/10105010000002018102909.jsp">	CI소개</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10105010000002018102909.jsp">로고</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/01/10105020000002018102909.jsp">슬로건</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/02/10202080000002023101610.jsp" aria-haspopup="true"> 주요사업</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/02/10208000000002018092809.jsp">	ESG 인프라 지원</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202080000002023101610.jsp">ESG경영지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202090000002023101610.jsp">녹색투자지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202100000002023101610.jsp">전과정평가</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/mainB1.do">	환경기술개발</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201010000002018092810.jsp">기후대기기술개발 </a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201020000002018092810.jsp">물·토양기술개발</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201030000002018092810.jsp">생태·보건기술개발</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201032000002018092810.jsp">미래순환자원기술개발</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201040000002018092810.jsp">환경연구개발 성과확산</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201040000002018092810_2.jsp">환경산업기술 종합정보 제공</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10201060000002025040110.jsp">토양환경센터 운영</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/02/10202000000002018092809.jsp">	환경산업육성</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202010000002018092810.jsp">환경기업육성</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202050000002018121004.jsp">환경금융지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202020000002018092810.jsp">환경인력육성</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202050000002018092810.jsp">환경기술 인증</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202040000002018092810.jsp">창업·벤처 녹색융합클러스터 운영</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202030000002018092810.jsp">해외진출지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10202060000002020090709.jsp">국제환경협력센터 운영</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/02/10203000000002018092809.jsp">	친환경생활촉진</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10203010000002018092810.jsp">환경인증제도</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10203020000002018092810.jsp">친환경 소비촉진</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10203040000002018121311.jsp">자원순환이용</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10203050000002023122011.jsp">순환경제 규제샌드박스</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/02/10206000000002018092809.jsp">	환경보건안전</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10206010000002018092810.jsp">생활화학제품 안전관리</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10206040000002019072204.jsp">환경피해구제 지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10206030000002018092810.jsp">환경보건·복지 지원</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/02/10209050000002026101903.jsp">	가습기살균제 피해지원</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/02/10209050000002026101903.jsp">가습기살균제 피해구제</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/ex/board/List.do?cbIdx=237" aria-haspopup="true"> 민원·서비스</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/03/10309050000002018102909.jsp">	민원신청</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=276">	자주 묻는 질문(FAQ)</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=378">	사업별 상담</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=378">환경 R&D ON</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=281">연구개발 상담센터</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=363">친환경 인증 상담센터</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=365">기업성장 응답센터</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=278">기타 상담센터</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=377">	우수직원 칭찬방</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10405020000002018092811.jsp">	신고센터</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10405010000002018092811.jsp">공익신고자 보호제도 안내</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10413030000002021091004.jsp">사전컨설팅감사 국민청구제</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=320">신고물품 처리결과 공개</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10423030000002021091004.jsp">연구부정행위 신고센터</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10407010000002020111110.jsp">	국민참여</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10407010000002020111110.jsp">적극행정 소개</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="http://www.mpm.go.kr/proactivePublicService">적극행정 온(on)</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=330">혁신제안 의견 수렴</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/03/10308010000002020081403.jsp">	고객서비스</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10308010000002020081403.jsp">고객헌장</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10308020000002020081403.jsp">기업민원 보호·서비스헌장</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10308030000002020081403.jsp">핵심서비스 이행표준</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10308040000002020081403.jsp">고객응대서비스 이행표준</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/ex/board/List.do?cbIdx=277" aria-haspopup="true"> 알림·자료</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=277">	공지·공고</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=277&searchExt1=24000100">공지사항</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=277&searchExt1=24000200">채용공고</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=277&searchExt1=24000300">입찰공고</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=277&searchExt1=24000400">연구개발</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=277&searchExt1=24000500">공시송달</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=237">	기관소식</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=237">보도자료</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=236">언론보도</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=318">	연구·사업자료</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/rnd/selectRndSubjectList.do">환경 연구개발 과제보고서</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=318&searchExt1=BIZ010A001">학술자료</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=318&searchExt1=BIZ010A003">세미나</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=319">	법률·규정·서식</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=319&searchExt1=BIZ013A001">법률·규정</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=319&searchExt1=BIZ013A002">서식·기타</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/03/10304000000002018092809.jsp">	통계</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092809.jsp">인검증</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092810.jsp">환경표지인증</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092811.jsp">환경성적표지</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092813.jsp">녹색구매</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092814.jsp">해외진출지원</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/03/10304000000002018092815.jsp">금융지원</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=274">	홍보자료실</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=274">홍보책자</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=279">그림자료</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=257">영상자료</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/08/10802010000002018092811.jsp" aria-haspopup="true"> 정보공개</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/08/10802010000002018092811.jsp">	정보공개제도</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/08/10802010000002018092811.jsp">정보공개제도 안내</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/08/10802010000002018092812.jsp">정보공개처리절차</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/08/10802010000002018092813.jsp">불복구제</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/08/10802040000002018092811.jsp">	정보공개 청구</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/publicList/PublicListF.do">	사전정보공표</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=375">	사전정보 개선건의</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=321">	행정정보공개</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/data/openList/screen.do">	정보목록</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=374">	주요 정보공개</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/08/10806050000002020072902.jsp">	비공개 대상정보</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/08/10805000000002018092809.jsp">	공공데이터</a>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/ex/board/List.do?cbIdx=317">	사업실명제</a>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+			 <li class="gnb__item">
+				<a class="gnb__link" href="/site/keiti/04/10401010000002018102909.jsp" aria-haspopup="true"> ESG경영</a>	
+			
+			
+				 <div class="gnb-sub">
+					<div class="inner gnb-sub__inner">
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10401010000002018102909.jsp">	ESG경영</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10401010000002018102909.jsp">ESG 추진체계</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10401010000002023092501.jsp">대표성과</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10403080000002023100410.jsp">	E(환경)</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403080000002023100410.jsp">환경경영 추진체계</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403090000002023100410.jsp">환경경영 정보</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10406000000002020012012.jsp">	S(사회)</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10406000000002020012012.jsp">안전경영</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=334">사회공헌</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403010000002023092701.jsp">동반성장</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10404020000002021041902.jsp">인권경영</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10406000000002023092701.jsp">일자리 창출</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10403010000002018102909.jsp">	G(지배구조)</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10408010000002025031310.jsp">이사회</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403010000002018102909.jsp">윤리경영</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10413030000002023100401.jsp">지속가능경영보고서</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+				 	<div class="gnb-sub__col">
+	                  <a class="gnb-sub__main" href="/site/keiti/04/10403020000002018092811.jsp">	경영공시</a>
+			
+		
+							<ul class="gnb-sub__list">
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403020000002018092811.jsp">경영현황</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/04/10403030000002018092811.jsp">대내외감사결과</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=316">임원업무추진비</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=280">공용차량 현황</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=311">부패행위 징계현황</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/ex/board/List.do?cbIdx=326">공무국외출장결과 보고서</a></li>
+						
+						
+								<li><a class="gnb-sub__item" href="/site/keiti/05/10503010000002018092811.jsp">경영공시 안내</a></li>
+						
+			
+							</ul>
+			
+					</div>
+			
+					</div>
+				</div>
+			
+		</li>
+	</ul>
+        <button type="button" class="header__sitemap" aria-expanded="false" aria-controls="sitemap gnbList">
+          <img class="is-desktop" src="/images/keiti/new/icon/icon-sitemap.svg" alt="전체메뉴 열기">
+          <img class="is-mobile" src="/images/keiti/new/icon/icon-sitemap-dark.svg" alt="전체메뉴 열기">
+          <img class="is-close" src="/images/keiti/new/icon/icon-sitemap-close.svg" alt="전체메뉴 닫기">
+          <img class="is-close-pc" src="/images/keiti/new/icon/icon-sitemap-close-white.svg" alt="전체메뉴 닫기">
+        </button>
+      </div>
+
+      <button type="button" class="header__gnb-lang">
+        <img src="/images/keiti/new/icon/icon-globe-white.svg" alt="">
+        <span>영어</span>
+      </button>
+    </nav>
+
+    <div class="header__search-dim" data-search-dim></div>
+  </header>
+
+	<!-- //상단 -->
+
+
+
+
+
+
+
+
+
+	        		
+
+											
+
+	
+
+
+
+			
+
+<script type="text/javascript">
+/* 인쇄 */
+function printView(){
+	window.open("/site/keiti/common/Print.do", "p_pop", "width=850,height=650,top=50,left=50,scrollbars=yes,resizable=yes,toolbar=no,status=no,menubar=no");
+}
+function is_ie() {
+	  if(navigator.userAgent.toLowerCase().indexOf("chrome") != -1) return false;
+	  if(navigator.userAgent.toLowerCase().indexOf("firefox") != -1) return false;
+	  if(navigator.userAgent.toLowerCase().indexOf("msie") != -1) return true;
+	  if(navigator.userAgent.toLowerCase().indexOf("windows nt") != -1) return true;	  
+	  return false;
+	}
+function copy_traceback(address){
+	  
+	  if( is_ie() ) {
+			//if(confirm("이 글의 주소를 클립보드에 복사하시겠습니까?"))
+				window.clipboardData.setData("Text", address);
+		} else {
+			temp = prompt("이 글의 주소입니다. Ctrl+C를 눌러 클립보드로 복사하세요", address);
+		}	
+}
+</script>  		
+
+<main id="container">
+	<section class="sub-kv">
+	      <div class="sub-kv__bg">
+	        <img src="/images/keiti/sub/bg_sub4.jpg" alt="">
+	      </div>
+	      
+		<h1 class="sub-kv__title"> 공지·공고</h1>	
+		<!-- 로컬 내비 -->
+      <nav class="local-nav" aria-label="현재 위치">
+        <div class="inner">
+          <ul class="local-nav__path">
+			
+				
+					
+						<li class="local-nav__home">
+			              <a href="/html/keiti/index.jsp">
+			                <img src="/images/keiti/new/icon/icon-home.svg" alt="홈">
+			              </a>
+			            </li>
+					
+										
+          			  
+          				
+     				
+				
+					
+										
+          			            	
+          				       					
+							<li class="local-nav__item">
+				              <button type="button" class="local-nav__btn" aria-expanded="false" aria-controls="localNav1">
+				                <span class="local-nav__name"> 알림·자료 </span>
+				                <img class="local-nav__arrow is-desktop" src="/images/keiti/new/icon/icon-arrow-down-white.svg" alt="">
+				                <img class="local-nav__arrow is-mobile" src="/images/keiti/new/icon/icon-arrow-down.svg" alt="">
+				                <span class="blind">하위 메뉴 열기</span>
+				              </button>
+				              <ul class="local-nav__list" id="localNav1" hidden>
+				              	
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/01/10101010000002018092810.jsp">기관소개</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/02/10202080000002023101610.jsp">주요사업</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=237">민원·서비스</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/04/10401010000002018102909.jsp">ESG경영</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/08/10802010000002018092811.jsp">정보공개</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              </ul>
+				            </li>
+						
+						
+						
+						
+						
+						  
+          				
+     				
+				
+					
+										
+          			            	
+          				
+						
+						       					
+							<li class="local-nav__item">
+				              <button type="button" class="local-nav__btn" aria-expanded="false" aria-controls="localNav2">
+				                <span class="local-nav__name"> 공지·공고 </span>
+				                <img class="local-nav__arrow is-desktop" src="/images/keiti/new/icon/icon-arrow-down-white.svg" alt="">
+				                <img class="local-nav__arrow is-mobile" src="/images/keiti/new/icon/icon-arrow-down.svg" alt="">
+				                <span class="blind">하위 메뉴 열기</span>
+				              </button>
+				              <ul class="local-nav__list" id="localNav2" hidden>
+				              	
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=318">연구·사업자료</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=319">법률·규정·서식</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/03/10304000000002018092809.jsp">통계</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=237">기관소식</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=274">홍보자료실</a></li>
+				              		
+				                
+				              </ul>
+				            </li>
+						
+						
+						
+						  
+          				
+     				
+				
+					
+										
+          			            	
+          				
+						
+						
+						
+						       					
+							<li class="local-nav__item">
+				              <button type="button" class="local-nav__btn" aria-expanded="false" aria-controls="localNav3">
+				                <span class="local-nav__name"> 공지·공고</span>
+				                <img class="local-nav__arrow is-desktop" src="/images/keiti/new/icon/icon-arrow-down-white.svg" alt="">
+				                <img class="local-nav__arrow is-mobile" src="/images/keiti/new/icon/icon-arrow-down.svg" alt="">
+				                <span class="blind">하위 메뉴 열기</span>
+				              </button>
+				              <ul class="local-nav__list" id="localNav3" hidden>
+				              	
+				              		
+				                
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=277&amp;searchExt1=24000100">공지사항</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=277&amp;searchExt1=24000200">채용공고</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=277&amp;searchExt1=24000300">입찰공고</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=277&amp;searchExt1=24000400">연구개발</a></li>
+				              		
+				                
+				              		
+				              			<li><a class="local-nav__option" href="/site/keiti/ex/board/List.do?cbIdx=277&amp;searchExt1=24000500">공시송달</a></li>
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              		
+				                
+				              </ul>
+				            </li>
+						
+						  
+          				
+     				
+          </ul>
+
+          <ul class="local-nav__share">
+            <li>
+              <a class="share-btn" href="https://www.facebook.com/keitipr/" target="_blank" rel="noopener">
+                <img src="/images/keiti/new/icon/icon-share-facebook.svg" alt="">
+                <span class="blind">페이스북으로 공유 (새 창 열림)</span>
+              </a>
+            </li>
+            <li>
+              <a class="share-btn" href="https://www.youtube.com/channel/UCxHS5PPZmSEgT9v7qJNMGbg" target="_blank" rel="noopener">
+                <img src="/images/keiti/new/icon/icon-sns-youtube-white.svg" alt="">
+                <span class="blind">유튜브 (새 창 열림)</span>
+              </a>
+            </li>
+            <li>
+              <button type="button" class="share-btn" onclick="javascript:printView();">
+                <img src="/images/keiti/new/icon/icon-share-print.svg" alt="">
+                <span class="blind">현재 페이지 인쇄</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </section>
+	<!-- 컨텐츠 시작 -->
+		
+		
+
+<form id="BbsContentFVo" name="BbsContentFVo" action="/site/keiti/ex/board/View.do?bcIdx=39497&amp;cbIdx=277" method="post">
+<input type="hidden" id="pageIndex" name="pageIndex" value="1" />
+<input type="hidden" id="searchCondition" name="searchCondition" value="" />
+<input type="hidden" id="searchKeyword" name="searchKeyword" value="" />
+<input type="hidden" id="searchCateCont" name="searchCateCont" value="" />
+<!--dupCode 추가 -21.10.20  -->
+<input type="hidden" id="dupCode" name="dupCode" value="null"/>
+<input type="hidden" id="searchExt1" name="searchExt1" value="" />
+<input type="hidden" id="gubun" name="gubun"  />
+
+<!-- 비밀글 여부 -->
+<input type="hidden" id="openYnCont" name="openYnCont" value="21000200 ">
+<input type="hidden" id="param" name="param" />
+
+	<section class="board-common-view">
+		<div class="inner">
+		
+		
+		
+
+
+
+
+
+
+
+
+
+
+		
+		<article class="board-view">
+
+			
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				<div class="board-view__head">
+						<h2 class="board-view__title">'26년(제27회ㆍ제28회) 환경영향평가사 국가자격시험 시행계획 공고</h2>
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+						<div class="board-view__row board-view__meta">
+							
+					
+					
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+							<span><b>등록일</b>
+					              	 <time datetime="2025-11-10">
+				             			
+											2025-11-10
+										
+			              			</time>
+		               		</span>	
+					
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+						
+									<span><b>조회수</b>3106</span>
+								</div>
+							</div>				
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+										
+						
+							<div class="board-view__row">
+					              <span class="board-view__label">첨부파일</span>
+					              <div>
+						              	
+								              <a class="board-view__file-link"  href="/common/board/Download.do?bcIdx=39497&amp;cbIdx=277&amp;streFileNm=c51e55ba-275b-4112-937d-452cc5648817&amp;fileNo=1" download>
+								                <span class="board-view__file-name">2026년_환경영향평가사_국가자격시험_시행계획_공고문.hwp</span>
+								                <img src="/images/keiti/new/icon/icon-download.svg" alt="내려받기">
+								              </a>
+						              
+					              </div>
+					         </div>	
+							
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+					<div class="board-view__body">
+						
+						<img alt="" src="/ckeditor/fileDownload.do?file_name=본문_2025111014590104.jpg" style="width: 1018px; height: 1349px;" />
+<p>「환경영향평가법 시행규칙」제31조제1항에 따라 제27회 및 제28회 환경영향평가사 국가자격시험 시행계획을 다음과 같이 공고합니다.</p>
+
+<p>&nbsp;</p>
+
+<p>자세한 사항은 첨부파일 공고문을 확인하여 주시기 바랍니다.</p>
+					</div>
+				
+				
+				
+					
+				
+			
+			
+			
+			
+			
+			
+			
+			
+				
+				
+							
+				
+				
+				
+				
+				
+				
+					
+				
+				
+				
+				
+				
+			
+				
+				
+				
+				
+				
+					
+					
+					
+										
+							
+				
+					
+				
+			
+			
+			
+			
+			
+		
+		
+		
+		</article>
+		
+		
+		
+		
+		
+	        <nav class="board-nav" aria-label="이전글 다음글">
+	          
+	          	
+	          	
+	          				<a class="board-nav__item board-nav__item--prev" href="#next" onclick="doPrevNext('277', '39498');return false;">
+				            	<img src="/images/keiti/new/icon/icon-arrow-left-dark.svg" alt="">
+				            	<span class="blind board-nav__label">이전글</span>
+				            	<span class="board-nav__title">&#039;지역 환경기술 혁신 프로젝트 사업(가칭)&#039; 기술수요조사 안내(~11.18.)</span>
+				         	</a>
+	          	
+	          
+	          <a class="board-nav__list" href="javascript:doBbsContentFList();">
+	            <img src="/images/keiti/new/icon/icon-all-menu.svg" alt="">
+	            <span class="blind">목록</span>
+	          </a>
+	          
+	          	
+	          	
+	          			<a class="board-nav__item board-nav__item--next" href="#" onclick="doPrevNext('277', '39496');return false;">
+					            <span class="blind board-nav__label">다음글</span>
+					            <span class="board-nav__title">「2025년 글로벌 녹색금융 컨퍼런스」 개최 안내</span>
+					            <img src="/images/keiti/new/icon/icon-arrow-right-dark.svg" alt="">
+					    </a>
+	          	
+	          
+	          
+	        </nav>
+        
+
+		<!-- 답변 -->
+		
+    </section>
+    
+</form>
+
+	 
+			<div class="survey__meta move_survey">
+			       <p class="survey__meta-item">
+			            <img src="/images/keiti/new/icon/icon-people.svg" alt="">
+			            <span class="survey__meta-label">담당부서 |</span>
+			            <span class="survey__meta-value">인재경영실</span>
+			        </p>
+			         <p class="survey__meta-item">
+			             <img src="/images/keiti/new/icon/icon-phone.svg" alt="">
+			             <span class="survey__meta-label">연락처 |</span>
+			             <span class="survey__meta-value">02-2284-1139</span>
+			        </p>
+			</div>
+
+
+
+
+
+
+<script type="text/javascript">
+
+function fn_update() {
+	
+	var comchk = -1;
+	var comfrm = document.fSatisfaction;	
+	for(var c=0;c < comfrm.recommendScore.length; c++){
+	
+			if(comfrm.recommendScore[c].checked) {
+		   comchk = c;	
+		}
+	}
+	
+	if(comchk == -1){
+		alert("만족도 값을 선택하세요");
+		return ;
+	} else {
+		
+		var recommendScore = "5" ;
+		if(comchk == 0) {recommendScore = 5; }
+		if(comchk == 1) {recommendScore = 4; }
+		if(comchk == 2) {recommendScore = 3; }
+		if(comchk == 3) {recommendScore = 2; }
+		if(comchk == 4) {recommendScore= 1; }	
+		
+		
+		var pageDetail = document.fSatisfaction.pageDetail.value;
+		var recommendText =  "";
+		
+		var pageNm =  document.getElementById("pageNm").value;
+		var strArg = "pageDetail=" +pageDetail + "&recommendText=" +recommendText + "&recommendScore=" +recommendScore  + "&pageNm=" +pageNm ;
+		
+		$.ajax({
+			url : "/site/keiti/user/insertSatisfaction.do",
+			type : "POST",
+			data : strArg,
+			dataType : "html",
+				success:function(object){
+					
+					$("input[name=recommendScore]").prop("checked",false);
+					alert("만족도 등록이 완료되었습니다. 감사합니다.!");
+				}, 		 
+			error:function(xhr,status,error){alert(status);}
+		});
+	
+		
+	}	
+}
+</script>
+<!-- 컨텐츠 끝 -->
+
+
+
+    <section class="survey">
+      <h2 class="blind">페이지 만족도 조사</h2>
+      <div class="inner">
+        <form class="survey__box" action="#" method="post" name="fSatisfaction">
+          <input type="hidden" id="pageDetail"  value="10901010000002024032503"/>
+		  <input type="hidden" id="recommendText" />
+		  <input type="hidden" id="pageNm" value="10901010000002024032503">
+		  
+          <div class="survey__head">
+            <p class="survey__title" id="surveyTitle">이 페이지에서 제공하는 정보에 대해 만족하셨습니까?</p>
+
+            <div class="survey__act">
+              <div class="survey__radios" role="radiogroup" aria-labelledby="surveyTitle">
+                <span class="btn-radio">
+                  <input type="radio" id="sv1" name="recommendScore" value="5" checked>
+                  <label for="sv1">매우만족</label>
+                </span>
+                <span class="btn-radio">
+                  <input type="radio" id="sv2" name="recommendScore" value="4">
+                  <label for="sv2">만족</label>
+                </span>
+                <span class="btn-radio">
+                  <input type="radio" id="sv3" name="recommendScore" value="3">
+                  <label for="sv3">보통</label>
+                </span>
+                <span class="btn-radio">
+                  <input type="radio" id="sv4" name="recommendScore" value="2">
+                  <label for="sv4">불만족</label>
+                </span>
+                <span class="btn-radio">
+                  <input type="radio" id="sv5" name="recommendScore" value="1">
+                  <label for="sv5">매우불만족</label>
+                </span>
+              </div>
+
+              <button type="button" class="btn-confirm" onclick="fn_update();">확인</button>
+            </div>
+          </div>
+		
+         
+         
+        </form>
+      </div>
+    </section>
+    
+
+
+</main>
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+//게시판 ext1 분류별 담당부서처리
+
+//행정정보공개
+if('10901010000002024032503' =='10502020000002018092811'){;
+	var ext1 = sessionStorage.getItem('ext1');
+	/*
+	if(ext1==('BIZ0170003')){
+		$('.icon1').append('<b>담당부서: </b>감사실');
+	}else if(ext1==('BIZ0170004')){  //수의계약 현황
+		$('.icon1').append('<b>담당부서: </b>경영지원실');
+	}else{
+		$('.icon1').append('<b>담당부서: </b>기획조정실');
+	}
+	*/
+}else{
+	sessionStorage.removeItem('ext1');
+}
+</script>
+
+	<footer id="footer">
+	    <div class="footer__link">
+	      <div class="inner">
+	        <div class="fdrop">
+	          <button type="button" class="link-btn" aria-expanded="false" aria-controls="fdrop-biz">
+	            <span class="link-btn__text">사업별 웹사이트 바로가기</span>
+	            <span class="link-btn__arrow ico-swap">
+	              <img class="is-default" src="/images/keiti/new/icon/icon-arrow-top.svg" alt="">
+	              <img class="is-hover" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	            </span>
+	          </button>
+	          <div class="fdrop__panel" id="fdrop-biz" hidden>
+	            <ul class="fdrop__list">
+	              <li>
+	                <a class="fdrop__link" href="https://www.iris.go.kr" target="_blank" rel="noopener">
+	                  <span>범부처통합연구지원시스템(IRIS)</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/pms/se/oc/SEOC310M01.xml&valVl=tab2&menuSn=10191200" target="_blank" rel="noopener">
+	                  <span>토양환경센터</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/cer/ic/oa/ICOA110M01.xml&valVl=0&menuSn=20011100" target="_blank" rel="noopener">
+	                  <span>환경표지 인증</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/eco/gi/oh/GIOH100M01.xml&valVl=&menuSn=30020610" target="_blank" rel="noopener">
+	                  <span>녹색제품 정보</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://www.konetic.or.kr" target="_blank" rel="noopener">
+	                  <span>국가환경산업기술정보시스템(KONETIC)</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/eve/ev/ok/EVOK100M01.xml&valVl=&menuSn=40201100" target="_blank" rel="noopener">
+	                  <span>사이버환경 실무교육</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/pms/pf/oz/PFOZ100M10.xml&valVl=BBS0137%2c1&menuSn=10080100" target="_blank" rel="noopener">
+	                  <span>환경정책자금 융자 지원</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/cer/ic/oc/ICOC110M01.xml&valVl=0&menuSn=20019001" target="_blank" rel="noopener">
+	                  <span>환경신기술정보</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/eve/ev/ov/EVOV100M01.xml&valVl=&menuSn=40301100" target="_blank" rel="noopener">
+	                  <span>환경기술 전문인력</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/eve/ev/oa/EVOA100M01.xml&valVl=&menuSn=40401100" target="_blank" rel="noopener">
+	                  <span>환경영향평가사 자격검정</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="http://www.gmi.go.kr" target="_blank" rel="noopener">
+	                  <span>환경책임투자종합플랫폼</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://www.green-card.co.kr" target="_blank" rel="noopener">
+	                  <span>그린카드 홈페이지</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/eco/gp/of/GPOF180M02.xml&valVl=&menuSn=30030620" target="_blank" rel="noopener">
+	                  <span>녹색구매 정보</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="http://www.k-eco.or.kr" target="_blank" rel="noopener">
+	                  <span>대한민국 친환경대전</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/cer/ic/oh/ICOH110M01.xml&valVl=tabs1&menuSn=20018000" target="_blank" rel="noopener">
+	                  <span>환경성적표지, LCI DB</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="http://www.env-info.kr/" target="_blank" rel="noopener">
+	                  <span>환경정보공개시스템</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://www.greencluster.kr/frt/main/portalMain.do" target="_blank" rel="noopener">
+	                  <span>창업·벤처 녹색융합클러스터</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ecosq.or.kr/websquare.do#w2xPath=/ui/cer/ic/oa/ICOA110M01.xml&valVl=4&menuSn=20011113" target="_blank" rel="noopener">
+	                  <span>제품 환경성 시험분석</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="https://ezepd.epd.or.kr" target="_blank" rel="noopener">
+	                  <span>환경성적표지 인증신청</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	            </ul>
+	          </div>
+	        </div>
+	        <div class="fdrop">
+	          <button type="button" class="link-btn" aria-expanded="false" aria-controls="fdrop-org">
+	            <span class="link-btn__text">유관기관 및 단체 웹사이트 바로가기</span>
+	            <span class="link-btn__arrow ico-swap">
+	              <img class="is-default" src="/images/keiti/new/icon/icon-arrow-top.svg" alt="">
+	              <img class="is-hover" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	            </span>
+	          </button>
+	          <div class="fdrop__panel" id="fdrop-org" hidden>
+	            <div class="fdrop__group">
+	              <button type="button" class="fdrop__group-btn" aria-expanded="true" aria-controls="fdrop-org-1">
+	                <span>기후에너지환경부 및 소속기관</span>
+	                <img class="fdrop__group-arrow" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	              </button>
+	              <ul class="fdrop__list" id="fdrop-org-1">
+	                <li>
+	                  <a class="fdrop__link" href="https://www.mcee.go.kr/" target="_blank" rel="noopener">
+	                    <span>기후에너지환경부</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.nier.go.kr" target="_blank" rel="noopener">
+	                    <span>국립환경과학원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.nibr.go.kr" target="_blank" rel="noopener">
+	                    <span>국립생물자원관</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.gir.go.kr" target="_blank" rel="noopener">
+	                    <span>온실가스종합정보센터</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.air.go.kr" target="_blank" rel="noopener">
+	                    <span>국가미세먼지정보센터</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.mcee.go.kr/mamo" target="_blank" rel="noopener">
+	                    <span>수도권대기환경청</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kma.go.kr" target="_blank" rel="noopener">
+	                    <span>기상청</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://ehrd.mcee.go.kr" target="_blank" rel="noopener">
+	                    <span>국립환경인력개발원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://ecc.mcee.go.kr" target="_blank" rel="noopener">
+	                    <span>중앙환경분쟁조정위원회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://nics.mcee.go.kr" target="_blank" rel="noopener">
+	                    <span>화학물질안전원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.mcee.go.kr/niwdc" target="_blank" rel="noopener">
+	                    <span>국가야생동물질병관리원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.mcee.go.kr/hg" target="_blank" rel="noopener">
+	                    <span>한강유역환경청</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	              </ul>
+	            </div>
+	            <div class="fdrop__group">
+	              <button type="button" class="fdrop__group-btn" aria-expanded="false" aria-controls="fdrop-org-2">
+	                <span>공공기관</span>
+	                <img class="fdrop__group-arrow" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	              </button>
+	              <ul class="fdrop__list" id="fdrop-org-2">
+	                <li>
+	                  <a class="fdrop__link" href="https://www.keco.or.kr" target="_blank" rel="noopener">
+	                    <span>한국환경공단</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.knps.or.kr" target="_blank" rel="noopener">
+	                    <span>국립공원공단</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.keci.or.kr" target="_blank" rel="noopener">
+	                    <span>한국환경보전원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kdhc.co.kr" target="_blank" rel="noopener">
+	                    <span>한국지역난방공사</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kesco.or.kr" target="_blank" rel="noopener">
+	                    <span>한국전기안전공사</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kwtc.or.kr" target="_blank" rel="noopener">
+	                    <span>한국물기술인증원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.hnibr.re.kr" target="_blank" rel="noopener">
+	                    <span>국립호남권생물자원관</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.slc.or.kr" target="_blank" rel="noopener">
+	                    <span>수도권매립지관리공사</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.nie.re.kr" target="_blank" rel="noopener">
+	                    <span>국립생태원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.knps.or.kr" target="_blank" rel="noopener">
+	                    <span>국립공원공단</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kepco.co.kr" target="_blank" rel="noopener">
+	                    <span>한국전력공사</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kwater.or.kr" target="_blank" rel="noopener">
+	                    <span>한국수자원공사</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.nnibr.re.kr" target="_blank" rel="noopener">
+	                    <span>국립낙동강생물자원관</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.energy.or.kr" target="_blank" rel="noopener">
+	                    <span>한국에너지공단</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	              </ul>
+	            </div>
+	            <div class="fdrop__group">
+	              <button type="button" class="fdrop__group-btn" aria-expanded="false" aria-controls="fdrop-org-3">
+	                <span>관련기관, 단체, 협회</span>
+	                <img class="fdrop__group-arrow" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	              </button>
+	              <ul class="fdrop__list" id="fdrop-org-3">
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kihs.re.kr" target="_blank" rel="noopener">
+	                    <span>한국수자원조사기술원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kwwa.or.kr" target="_blank" rel="noopener">
+	                    <span>한국상하수도협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kcma.or.kr" target="_blank" rel="noopener">
+	                    <span>한국화학물질관리협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kwaste.or.kr" target="_blank" rel="noopener">
+	                    <span>한국폐기물협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.geca.or.kr/" target="_blank" rel="noopener">
+	                    <span>녹색환경지원센터연합회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kosenv.or.kr" target="_blank" rel="noopener">
+	                    <span>대한환경공학회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kswe.org" target="_blank" rel="noopener">
+	                    <span>한국물환경학회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kei.re.kr" target="_blank" rel="noopener">
+	                    <span>한국환경보전원</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://koreca.or.kr" target="_blank" rel="noopener">
+	                    <span>한국환경컨설팅협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.aea.or.kr" target="_blank" rel="noopener">
+	                    <span>한국자동차환경협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.eiaa.or.kr" target="_blank" rel="noopener">
+	                    <span>환경영향평가협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.keia.kr/" target="_blank" rel="noopener">
+	                    <span>한국환경산업협회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://kosae.or.kr:50010" target="_blank" rel="noopener">
+	                    <span>한국대기환경학회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	                <li>
+	                  <a class="fdrop__link" href="https://www.kscc.re.kr" target="_blank" rel="noopener">
+	                    <span>한국기후변화학회</span>
+	                    <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                  </a>
+	                </li>
+	              </ul>
+	            </div>
+	          </div>
+	        </div>
+	        <div class="fdrop">
+	          <button type="button" class="link-btn" aria-expanded="false" aria-controls="fdrop-intro">
+	            <span class="link-btn__text">기관소개 바로가기</span>
+	            <span class="link-btn__arrow ico-swap">
+	              <img class="is-default" src="/images/keiti/new/icon/icon-arrow-top.svg" alt="">
+	              <img class="is-hover" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	            </span>
+	          </button>
+	          <div class="fdrop__panel" id="fdrop-intro" hidden>
+	            <ul class="fdrop__list">
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/01/10103010000002018092810.jsp">
+	                  <span>설립목적</span>
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/01/10101010000002018092810.jsp">
+	                  <span>원장실</span>
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/ex/emp/Emp_List.do">
+	                  <span>조직/구성원</span>
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/01/10106000000002018102601.jsp">
+	                  <span>찾아오시는길</span>
+	                </a>
+	              </li>
+	            </ul>
+	          </div>
+	        </div>
+	        <div class="fdrop">
+	          <button type="button" class="link-btn" aria-expanded="false" aria-controls="fdrop-info">
+	            <span class="link-btn__text">정보공개 바로가기</span>
+	            <span class="link-btn__arrow ico-swap">
+	              <img class="is-default" src="/images/keiti/new/icon/icon-arrow-top.svg" alt="">
+	              <img class="is-hover" src="/images/keiti/new/icon/icon-arrow-top-white.svg" alt="">
+	            </span>
+	          </button>
+	          <div class="fdrop__panel" id="fdrop-info" hidden>
+	            <ul class="fdrop__list">
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/04/10402010000002018102909.jsp">
+	                  <span>통합공시</span>
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="http://www.alio.go.kr/popSusi.do?apbaId=C0391&reportFormRootNo=21110" target="_blank" rel="noopener">
+	                  <span>내부규정</span>
+	                  <img class="fdrop__ext" src="/images/keiti/new/icon/icon-open-new-window-white.svg" alt="새 창 열림">
+	                </a>
+	              </li>
+	              <li>
+	                <a class="fdrop__link" href="/site/keiti/ex/board/List.do?cbIdx=321">
+	                  <span>행정정보공개</span>
+	                </a>
+	              </li>
+	            </ul>
+	          </div>
+	        </div>
+	      </div>
+	    </div>
+	
+	    <div class="footer__policy">
+	      <div class="inner">
+	        <a class="is-strong" href="/site/keiti/06/10603000000002023090101.jsp">개인정보처리방침</a>
+	        <a href="/site/keiti/06/10709000000002024090201.jsp">알기쉬운 개인정보처리방침</a>
+	        <a href="/site/keiti/06/10604000000002018120303.jsp">저작권정책</a>
+	        <a href="/site/keiti/06/10607000000002018120404.jsp">이메일무단수집거부</a>
+	        <a href="/site/keiti/06/10605000000002023091101.jsp">고정형 영상정보처리기기 운영 · 관리 방침</a>
+	      </div>
+	    </div>
+	
+	    <div class="footer__info inner">
+	      <div class="inner">
+	        <img class="footer__logo" src="/images/keiti/new/common/logo-keiti-footer.svg" alt="KEITI 한국환경산업기술원">
+	        <address class="footer__addr">(03367) 서울시 은평구 진흥로 215 한국환경산업기술원</address>
+	        <p class="footer__tel">대표전화 : 02-2284-1000</p>
+	      </div>
+	      <div>
+                <a href="/site/keiti/06/10606000000002018120404.jsp"><img src="/images/keiti/common/wa_2026.png" style="width:120px; height:82px;" alt="웹접근성 인증마크"></a>
+		  </div>
+	    </div>
+	
+	    <div class="footer__copy-row">
+	      <div class="inner"
+	        <p class="footer__copy">COPYRIGHT ⓒ KEITI. ALL RIGHTS RESERVED.</p>
+	      </div>
+	    </div>
+	    
+	  </footer>
+<div id="overlay"></div>
+  <script type="text/javascript" src="/js/keiti/swiper-bundle.min.js"></script>	
+  <script type="text/javascript" src="/js/keiti/ui_new.js"></script>
+  <script type="text/javascript" src="/js/keiti/common_new.js"></script>
+  <script type="text/javascript" src="/js/keiti/main-new.js"></script>	
+<!--   <script type="text/javascript" src="/js/keiti/common.js"></script> -->
+<!--   <script type="text/javascript" src="/js/keiti/comn.js"></script> -->
+<!--   <script type="text/javascript" src="/js/keiti/main.js"></script> -->
+ </div>
+</body>
+</html>
+
+
+<script type="text/javascript"> 
+	
+	$(".tabBar.board ul li").focusout(function() {
+		$(this).find("a").attr("title","");		
+ 	});	
+	
+	$(".tabBar.board ul li").click(function() {
+		$(".initTab").attr("title","");	
+		$(this).find("a").attr("title","선택됨");
+ 	});
+
+</script>
+
+
