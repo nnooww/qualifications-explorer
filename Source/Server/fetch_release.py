@@ -14,12 +14,12 @@ from zipfile import ZipFile
 
 # Keep the release name, tag, and digest together. Changing this file also
 # invalidates Docker's cached download layer for each published release.
-RELEASE = "qualifications-web-20261206-160543-255196"
+RELEASE = "qualifications-web-20261206-162553-e150a9"
 URL = (
     "https://github.com/nnooww/qualifications-explorer/releases/"
-    f"download/v0.2.29/{RELEASE}.zip"
+    f"download/v0.2.30/{RELEASE}.zip"
 )
-SHA256 = "23cc8169cf7acfe809fa8989e8ea890daa5bd14dd7e408462acaa2f15ec32e21"
+SHA256 = "241c332f50e4ab4947a8dd9ccf4fa45a3567842c7ce517da535f4360f9d287cc"
 DESTINATION = Path("/app")
 
 
