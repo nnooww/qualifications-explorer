@@ -368,6 +368,18 @@ CONFIRMED_NO_DATE_QUALIFICATIONS = frozenset({
     "PUBLIC:ged-middle",
     "PUBLIC:ged-high",  # Checked current education-office announcement lists on 2026-12-04.
 })
+NO_COMMON_EXAM_QUALIFICATIONS = frozenset({
+    "NP:국외여행인솔자",
+    "NP:도시농업관리사",
+    "NP:보육교사",
+    "NP:사서",
+    "NP:장례지도사",
+    "NP:정신건강사회복지사",
+    "NP:정신건강임상심리사",
+    "NP:학교사회복지사",
+})
+
+
 PERSONAL_EXAM_SOURCE_KINDS = frozenset({
     "on_demand_exam", "official_course_online_exam", "course_schedule",
     "issuer_course_exam_schedule", "academic_assessment",
@@ -391,6 +403,10 @@ def schedule_date_state(status: str, has_next_exam: bool,
         return "preliminary_window"
     if has_next_exam:
         return "dated"
+    if (qualification_id in NO_COMMON_EXAM_QUALIFICATIONS
+            and exact_source.get("kind") == "no_common_exam"
+            and exact_source.get("url") and exact_source.get("note")):
+        return "no_common_exam"
     if (qualification_id in CONFIRMED_NO_DATE_QUALIFICATIONS
             and exact_source.get("url") and exact_source.get("note")
             and exact_source.get("kind") in CHECKED_NO_DATE_SOURCE_KINDS):

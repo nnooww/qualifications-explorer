@@ -1,0 +1,32 @@
+{
+  "captured_at_kst": "2026-12-06T16:40:02+09:00",
+  "qualification_id": "NP:어린이집원장",
+  "name": "어린이집원장",
+  "old_managing_body": "한국보육진흥원",
+  "new_managing_body": "한국영유아보육·교육진흥원",
+  "decision": "Update the site's operating certificate-issuer label only. The Minister of Education retains the statutory qualification authority.",
+  "official_evidence": "Current qualification guide p.13 names 한국영유아보육·교육진흥원 as the operator for childcare teacher and center-director qualification review and certificate issuance. Current center-director requirements page carries the same agency footer and document submission route.",
+  "source_pages": {
+    "current_childcare_qualification_guide": [
+      13,
+      20,
+      30
+    ]
+  },
+  "sources": {
+    "current_director_requirements": {
+      "url": "https://chrd.childcare.go.kr/ctis/content/fcl_kind_01_1.jsp",
+      "raw_path": "raw/childcare_director_manager_20261206_agent/current_director_requirements.html",
+      "sha256": "c98dbef341a18fb23ba2a85ac95e2de89fc3fd24809cc42a9566d2a625e61bb0",
+      "bytes": 41902,
+      "http_status": 200
+    },
+    "current_childcare_qualification_guide": {
+      "url": "https://chrd.childcare.go.kr/ctis/community/common/DownloadBoardFile.jsp?ATCHMNFLSEQ=1&BBSGB=641&BID=113084",
+      "raw_path": "raw/childcare_director_manager_20261206_agent/current_childcare_qualification_guide.pdf",
+      "sha256": "f9170cd67a4adde723d37d222f76979269032dc150fea7ec724bd476d303c8b9",
+      "bytes": 4366578,
+      "http_status": 200
+    }
+  }
+}

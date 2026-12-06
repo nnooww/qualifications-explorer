@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-06T16:21:50+09:00",
+  "as_of_kst": "2026-12-06T16:42:23+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
   "visible_qualifications": 69171,
   "visible_certification_exams": 15,
@@ -14,9 +14,9 @@
     },
     "private": {
       "visible": 68349,
-      "without_saved_future_exam": 68002,
-      "without_future_exam_or_window": 68002,
-      "saved_future_exam": 347
+      "without_saved_future_exam": 68001,
+      "without_future_exam_or_window": 68001,
+      "saved_future_exam": 348
     },
     "public_certification": {
       "visible": 15,
@@ -93,7 +93,7 @@
       "id": "NP:보육교사",
       "name": "보육교사",
       "family": "national_professional",
-      "managing_body": "한국보육진흥원",
+      "managing_body": "한국영유아보육·교육진흥원",
       "preliminary_window_only": false
     },
     {
@@ -114,7 +114,7 @@
       "id": "NP:어린이집원장",
       "name": "어린이집원장",
       "family": "national_professional",
-      "managing_body": "한국보육진흥원",
+      "managing_body": "한국영유아보육·교육진흥원",
       "preliminary_window_only": false
     },
     {
@@ -562,7 +562,7 @@
       "id": "NP:장례지도사",
       "name": "장례지도사",
       "family": "national_professional",
-      "managing_body": "신고된 교육기관",
+      "managing_body": "시·도지사",
       "preliminary_window_only": false
     },
     {

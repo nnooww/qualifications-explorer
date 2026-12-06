@@ -1,0 +1,88 @@
+{
+  "checked_on_kst": "2026-12-06",
+  "scope": "발표에 중요한 정보처리, 보안, 데이터, 네트워크, AI 자격 중 2026-12-06 이후 시험일 공란을 공식 시행기관 자료와 재대조",
+  "new_qualification_specific_exact_exam_dates": [],
+  "importer_needed": false,
+  "already_saved_future_examples": [
+    {"qualification_id": "NT:기능사:프로그래밍기능사", "next_exam_start": "2027-01-19"},
+    {"qualification_id": "NT:기사:정보처리기사", "next_exam_start": "2027-02-12"},
+    {"qualification_id": "NT:산업기사:정보처리산업기사", "next_exam_start": "2027-02-12"},
+    {"qualification_id": "LAW2026:377", "next_exam_start": "2027-02-10"},
+    {"qualification_id": "LAW2026:378", "next_exam_start": "2027-02-10"},
+    {"qualification_id": "LAW2026:368", "next_exam_start": "2027-04-10"},
+    {"qualification_id": "P:2014-1112", "next_exam_start": "2027-02-27"},
+    {"qualification_id": "P:2011-0771", "next_exam_start": "2027-03-13"},
+    {"qualification_id": "P:2008-0307", "next_exam_start": "2027-03-27"},
+    {"qualification_id": "P:2023-003043", "next_exam_start": "2027-01-30"}
+  ],
+  "remaining_gap_groups": [
+    {
+      "qualification_ids": ["LAW2026:14", "LAW2026:15", "LAW2026:16", "LAW2026:9", "LAW2026:10"],
+      "names": ["워드프로세서", "컴퓨터활용능력1급", "컴퓨터활용능력2급", "전산회계운용사2급", "전산회계운용사3급"],
+      "status": "지역별 상시검정",
+      "finding": "대한상공회의소의 2027 연간표는 각 종목의 시험일을 상시로 안내한다. 2027-01-08은 상시검정 최초 시행일이라는 포괄 공지이며 각 종목·등급·시험 단계의 확정 회차가 아니다. 지역·시험장별 개설 확인 전 공통 시험일로 저장하지 않는다.",
+      "official_urls": [
+        "https://license.korcham.net/customer/noticeview.do?num=267646",
+        "https://license.korcham.net/customer/noticeview.do?num=268906",
+        "https://license.korcham.net/customer/faq.do?bigCate=11&pg=2&searchType=title&searchWord="
+      ]
+    },
+    {
+      "qualification_id": "P:2008-0212",
+      "name": "네트워크관리사",
+      "grades": ["1급", "2급"],
+      "status": "확인한 공식 표에서 2027 일정 공개 안됨",
+      "finding": "한국정보통신자격협회 종목별 표는 등록번호 2008-0212와 2026년 회차만 게시한다. 2026-12-06 2급 실기가 마지막 저장 시험일이다.",
+      "official_url": "https://www.icqa.or.kr/cn/page/network"
+    },
+    {
+      "qualification_id": "P:2008-0213",
+      "name": "PC정비사",
+      "grades": ["1급", "2급"],
+      "status": "확인한 공식 표에서 2027 일정 공개 안됨",
+      "finding": "한국정보통신자격협회 종목별 표는 등록번호 2008-0213과 2026년 회차만 게시한다. 2026-12-06 2급 실기가 마지막 저장 시험일이다.",
+      "official_url": "https://www.icqa.or.kr/cn/page/pc"
+    },
+    {
+      "qualification_id": "P:2008-0506",
+      "name": "정보시스템감리사",
+      "status": "확인한 공식 목록에서 2027 일정 공개 안됨",
+      "finding": "한국지능정보사회진흥원 감리사 자격검정 공지 목록에서 최신 시행공고는 2026년 제27회다. 2027 회차 공고를 확인하지 못했다.",
+      "official_url": "https://auditor.nia.or.kr/front/guide/bbsList.do?bbsSn=4"
+    },
+    {
+      "qualification_id": "P:2011-0185",
+      "name": "디지털포렌식전문가",
+      "status": "확인한 공식 표에서 2027 일정 공개 안됨",
+      "finding": "한국포렌식학회 자격검정 사이트의 연간 일정 표제는 2026이다. 2027 확정 회차가 없고 누적 취득자 1,000명 초과 증빙도 확인되지 않았다.",
+      "official_url": "https://exam.forensickorea.org/web/exam/schedule.do"
+    },
+    {
+      "qualification_id": "NP:데이터거래사",
+      "name": "데이터거래사",
+      "status": "교육 및 등록 경로, 자격시험 회차와 다름",
+      "finding": "공식 안내는 교육 이수와 과기정통부 등록 절차를 설명한다. 교육 기수의 날짜를 시험 날짜로 옮기지 않는다. 공식 공지 목록에서 2027 교육도 확인하지 못했다.",
+      "official_urls": [
+        "https://datatrade.kodia.kr/",
+        "https://datatrade.kodia.kr/board/boardList.do?boardTy=1"
+      ]
+    },
+    {
+      "qualification_id": "P:2025-006371",
+      "name": "AICE Generative",
+      "status": "누적 취득자 기준 보류",
+      "finding": "2025년 공시 취득 42건이고 누적 취득자 1,000명 초과 근거가 없다. 기존 2027 AICE 연간 일정 수입에서도 이 등록번호는 제외됐다.",
+      "official_url": "https://aice.study/board/notice/detail/17952"
+    }
+  ],
+  "official_raw_evidence": [
+    {"path": "raw/kcci_2027_examschedule01.jpg", "sha256": "8447ef9e88f909af0b98e7faa1e978a6156da40353ab0fe7ec5b1126802e2469", "url": "https://license.korcham.net/kor/images/common/img_2027_examschedule01.jpg"},
+    {"path": "raw/korcham_2027_always_notice.html", "sha256": "027ece263f2eb021059251eef633407a24db7f919af851f3a495b04f7aa7f466", "url": "https://license.korcham.net/customer/noticeview.do?num=267646"},
+    {"path": "raw/icqa_network_2026_20261206_it_agent.html", "sha256": "304e11f3e66090e0dac0d7f13e1c87a78d9fb9999bdadb4e319ac553b0065891", "url": "https://exam.icqa.or.kr/cn/page/network"},
+    {"path": "raw/icqa_pc_2026_20261206_it_agent.html", "sha256": "5955247f847bd424e4f2abfe5d6d65be225b41fa78d045db732848f31de0233a", "url": "https://exam.icqa.or.kr/cn/page/pc"},
+    {"path": "raw/nia_auditor_notice_list_20261206_it_agent.html", "sha256": "1438e75b3e9f0649b3b8fc14da2854ac51f877a80c0e153beb9c3da591f8f81f", "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99977"},
+    {"path": "raw/forensic_2026_schedule_page_20261206_agent.html", "sha256": "0c9aa0f39de563206ecbd067292a9cb90cecb518551eacd5c3fe8e567193a9e6", "url": "https://exam.forensickorea.org/web/exam/schedule.do"},
+    {"path": "raw/next_ten_national_public_2027_recheck_20261206_agent/kodia_notices.html", "sha256": "d96e3f0e4b8ecf67947040b3d46a1f40ebc5b3f8025818cb090c073a1148eca3", "url": "https://datatrade.kodia.kr/board/boardList.do?boardTy=1"}
+  ],
+  "shared_db_server_notes_build_and_deployment_modified": false
+}

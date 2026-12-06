@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<!-------------------------------------------------------------------------
+                            ## jsp header 정의 ##
+-------------------------------------------------------------------------->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+//<![CDATA[
+  var activexRootPath = "/activex";
+  var activexPath     = "/activex/common";
+  var imageRootPath   = "https://chrd.childcare.go.kr";
+  var imagePath       = "https://chrd.childcare.go.kr/ctis";
+  var imageCtisPath   = "https://chrd.childcare.go.kr";
+  var serverType      = "P";
+  var serverId        = "ctis";
+
+  var MSG_SESSION_TIMEOUT  = "인가되지 않은 접근이거나 세션이 종료되어 로그아웃됩니다.";
+
+
+//]]>
+document.oncontextmenu = function()
+  {
+    alert("오른쪽 마우스는 사용할 수 없습니다.");
+    return false;
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html lang="ko">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>보육교직원 통합정보</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" src="/js/ctis/ctismenu.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/common.css?version=1.3" />
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/sub.css?version=1.3" />
+<link rel="stylesheet" type="text/css" href="https://chrd.childcare.go.kr/css/ctis/jquery-ui.css?version=1.3" />
+
+
+<script type="text/javascript" src="/js/ctis/jquery-3.4.1.min.js?version=1.3"></script>
+<script type="text/javascript" src="/js/common/fncommon.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/uicommon.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/common.js?version=1.3"></script>
+<script type="text/javascript" src="/js/common/common.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/xmlHttpRequest.js?version=1.3"></script>
+<script type="text/javascript" src="/js/ctis/AC_RunActiveContent.js?version=1.3"></script>
+
+<script type="text/javascript" src="/js/common/IssacWebJs.js"></script>
+<script type="text/javascript" src="/js/common/IBSheetInfo.js"></script>
+<script type="text/javascript" src="/js/common/IBUpload.js"></script>
+
+<script type="text/javascript" src="/js/ctis/ibsheet_config2.js"></script>
+<script type="text/javascript" src="/js/ctis/editor.js"></script>
+
+
+<!-- <script type="text/javascript" src="/html/Xecure/xecureweb_up.js"></script> --> <!-- êµ¬ë²ì  XecureWeb ëª¨ë  -->
+<!-- <script type="text/javascript" src="/html/Xecure/xecureCommon.js"></script> -->  <!-- êµ¬ë²ì  XecureWeb ê³µíµ  -->
+
+<script type="text/javascript" src="/AnySignLitePlus/anySign4PCInterface.js"></script>
+<script type="text/javascript" src="/AnySignLitePlus/xkeypad/plugin/js/xkeypad_config.js"></script>
+<script type="text/javascript" src="/AnySignLitePlus/xkeypad/plugin/js/xkeypad_plugin.js"></script>
+
+
+
+
+<META http-equiv="Pragma" content="no-cache">
+<META http-equiv="Expires" content="0">
+<META http-equiv="Cache-Control" content="no-cache">
+
+
+</head>
+
+<body>
+
+    <!-- 전체 영역 start -->
+<div id="wrap">
+  <ul id="skipnavi">
+    <li><a href="#lnb" onclick="">좌측메뉴로 바로가기</a></li>
+    <li><a href="#content" onclick="">본문으로 바로가기</a></li>
+  </ul>
+  <hr />
+  <!-- top menu -->
+  
+
+
+
+<!-- <script type="text/javascript" src="/js/common/tajax.js"></script> -->
+<script language="javascript">
+// 세션 타임 시작
+  var sessionDate = "20261206162650";
+  var sessionYear = sessionDate.substring(0,4);
+  var sessionMonth = sessionDate.substring(4,6);
+  var sessionDay = sessionDate.substring(6,8);
+  var sessionHour = sessionDate.substring(8,10);
+  var sessionMin = sessionDate.substring(10,12);
+  var sessionSec = sessionDate.substring(12,14);
+  sessionMonth = sessionMonth*1 -1;
+
+  var sessionChk = "";
+
+
+  var sessionAuto = setInterval( "fnChangeTime()", 1000);
+
+  var dSessionTime = new Date(sessionYear, sessionMonth, sessionDay, sessionHour, sessionMin, sessionSec);  // 마지막 세션 접근 시간
+
+  var addSessionTime = dSessionTime.getTime();
+
+  addSessionTime = addSessionTime + 1000*60*120; // 2시간 후: 1000ms(1초) * 60 * 120 -> 120분
+  var finalSessionTime = new Date(addSessionTime);
+
+
+  function fnChangeTime() {
+
+      var t = new Date();
+      var dmt = ( finalSessionTime - t ) / 86400000;
+      var dhs = ( finalSessionTime - t ) / 3600000 % 60;
+      var dmn = ( finalSessionTime - t ) / 60000 % 60;
+      var dsd = ( finalSessionTime - t ) / 60000 * 60 % 60;
+      var hour = (finalSessionTime - t) / (1000 * 60 * 60);
+
+      // 여기서 화면 뿌려주고
+      if(sessionChk == ""){
+        document.getElementById("sessionTimeText2").innerHTML = "";
+      }else{
+        document.getElementById("sessionTimeText2").innerHTML = parseInt(hour) + "시간" + parseInt(dmn) + "분" + parseInt(dsd) + "초";
+      }
+
+      if ( finalSessionTime < t ) { // 인타발 종료
+        clearInterval(sessionAuto);
+      }
+  }
+
+    function fnSetChangeTime() {
+
+    sessionDate = document.getElementById("sessionMenuTime").value;
+    sessionYear = sessionDate.substring(0,4);
+    sessionMonth = sessionDate.substring(4,6);
+    sessionDay = sessionDate.substring(6,8);
+    sessionHour = sessionDate.substring(8,10);
+    sessionMin = sessionDate.substring(10,12);
+    sessionSec = sessionDate.substring(12,14);
+    sessionMonth = sessionMonth*1 -1;
+
+    dSessionTime = new Date(sessionYear, sessionMonth, sessionDay, sessionHour, sessionMin, sessionSec);  // 마지막 세션 접근 시간
+    addSessionTime = dSessionTime.getTime();
+
+    addSessionTime = addSessionTime + 1000*60*120; // 2시간 후: 1000ms(1초) * 60 * 120 -> 120분
+    finalSessionTime = new Date(addSessionTime);
+  }
+
+    //ajax 송신 이벤트
+function fnSessionTimeAjax(){
+
+   var frm = document.sessionFrm;
+
+   frm.sessionFlag.value = "sessionTimenfo";
+
+   //tj.ajax('/ctis/indexAjax.jsp',frm,'',fnResSessionTimeAjax);
+   $.ajax({
+		url:"/ctis/indexAjax.jsp",
+		data:{
+			sessionFlag:"sessionTimenfo"
+			},
+		dataType:"json",
+		cache:false,
+		success:function(data){			
+			document.getElementById("sessionMenuTime").value = data.SESSIONREDATE;
+			//alert(data.SESSIONREDATE);
+			  clearInterval(sessionAuto);
+			  fnSetChangeTime();
+			  sessionAuto = setInterval( "fnChangeTime()", 1000);			
+		}
+	});
+
+}
+
+  //ajax 수신 이벤트
+function fnResSessionTimeAjax(){
+
+  var v = arguments;
+  var obj = eval(v[0]);
+  var SESSIONREDATE        = obj[0].SESSIONREDATE;
+
+  document.getElementById("sessionMenuTime").value = SESSIONREDATE;
+
+  clearInterval(sessionAuto);
+  fnSetChangeTime();
+  sessionAuto = setInterval( "fnChangeTime()", 1000);
+
+}
+
+
+</script>
+    <form name="sessionFrm" id="sessionFrm" method="post">
+      <input type="hidden" name="sessionFlag" value="">
+    </form>
+<input type='hidden' id="sessionMenuTime" name="sessionMenuTime" value="20261206162650">
+<!-- header 영역 start -->
+<header>
+<!-- 메뉴 이외 start -->
+<div id="logo-tnb" class="comm_top" style=""><!-- logo-tnb start -->
+ 	<div class="inner"><!-- inner start -->
+            <h1 style=""><a href="/ctis/main.jsp"><img src="https://chrd.childcare.go.kr/ctis/img/common/logo_n.png" alt="보육인력 국가자격증"  /></a></h1>
+			
+			    <ul id="tnb" class="lnb">
+			      <li><span  id="sessionTimeText2" style="font-size: 12px;" ></span> </li>
+			      <li><a href="/ctis/main.jsp">HOME</a></li>
+			      <li><a href="/ctis/loginF.jsp">로그인</a></li>
+			      <li><a href="/ctis/usr/MbrSbscrbStep10.jsp">회원가입</a></li>
+			      <li><a href="/ctis/content/sitemap.jsp">사이트맵</a></li>
+			    </ul>
+			
+				
+	</div> <!-- inner end -->
+</div><!-- logo-tnb end -->
+<!--  메뉴 이외  끝 -->
+   
+<!--  메뉴 start -->
+<div id="gnb" class="gnb"><!--gnb start -->
+	<div id="gnbarea" class="posiRel inner"><!-- gnbarea start -->
+    <!--   depth1 메뉴 start -->
+    <ul id="depth1">
+    <!-- <div class="inner"> -->
+	
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_intro_03.jsp">보육교직원</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_03.jsp">보육교직원 정의</a>
+						
+						       <a href="/ctis/content/cnt_kind_01_1.jsp">보육교직원 종류</a>
+						
+						       <a href="/ctis/content/cnt_intro_02.jsp">연혁</a>
+						
+						       <a href="/ctis/content/cnt_intro_04.jsp">연도별 교부현황</a>
+						
+						       <a href="/ctis/content/tch_kind_02_1.jsp">보육관련 교과목</a>
+						
+						       <a href="/ctis/content/tch_kind_03.jsp">교육 및 실습</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_intro_01.jsp">자격</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_01.jsp">자격증발급 안내</a>
+						
+						       <a href="/ctis/content/tch_kind_01_0.jsp">자격기준 및 제출 서류</a>
+						
+						       <a href="/ctis/indvdl/reqst/IndvdlCrqfcReqst01.jsp">개인 자격증 신청</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/content/cnt_job_01.jsp">인력뱅크</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_job_01.jsp">인력뱅크 이용안내</a>
+						
+						       <a href="/ctis/job/JobOfferSlPL.jsp">구인</a>
+						
+						       <a href="/ctis/job/JobSearchSlPL.jsp">구직</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/community/data/DataSlPL.jsp?BBSGB=641">자료실</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=641">정책자료</a>
+						
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=644">통계자료</a>
+						
+						       <a href="/ctis/community/data/DataSlPL.jsp?BBSGB=645">서식자료</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/community/notice/NoticeSlPL.jsp?BBSGB=640">정보마당</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/community/notice/NoticeSlPL.jsp?BBSGB=640">공지사항</a>
+						
+						       <a href="/ctis/community/faqboard/FaqBoardSlPL.jsp?flag=SlPL&amp;FAQGBCODE=CTF001">자주하는 질문(FAQ)</a>
+						
+						       <a href="/ctis/cnfirm/CnfirmDocIssuSl.jsp">확인서 발급 내역 확인</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	          
+		    	<li>
+		    		<h2><a href="/ctis/edu/EdcManage.jsp?page_type=SUBPAGE=banner">교육</a></h2>
+		    		<div>				        	    	        
+						 
+						       <a href="/ctis/content/cnt_intro_07.jsp">교육일정안내</a>
+						
+						       <a href="/ctis/edu/EduInfoSlL.jsp">교육신청</a>
+						
+		    		</div>
+		    	</li>
+		    
+	    
+	
+	<!-- </div>-->
+	</ul>
+	
+    		
+   	   <script type="text/javascript">cms.setTopMenu()</script>
+     
+	</div><!-- gnbarea end-->
+</div><!--gnb end -->
+<!--  메뉴 end -->
+</header>
+
+
+
+  
+
+ 
+  <!-- //top menu -->
+
+  <!-- left menu & navi -->
+  
+  <!-- container 영역 start -->
+  <div id="container"> <!-- container :: LeftMenu.jspf start --> 
+  <div class="inner"> <!-- inner :: LeftMenu.jspf  start -->  
+  		<div id="left"><!-- left  영역 start -->
+	     
+	     <!-- lnb 영역 start (left메뉴)-->
+        <div id="lnb">
+           
+			<h2>자격</h2>
+            <ul class="depth1"> 
+                                            
+                  
+                     
+                  	
+                  		<li class="">
+                  		<a href="/ctis/content/cnt_intro_01.jsp">자격증발급 안내<span></span></a>  
+                  	    
+                  	     
+                  	                    	   
+                          <ul class="depth2">
+                          
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_intro_01.jsp" > 자격증제도 소개</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_intro_06.jsp" > 발급절차</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_reissue_01.jsp" > 자격증(자격 확인서) 재발급</a>
+			                      
+		                      </li>
+		                      
+	                    </ul>
+	                    
+                        
+                    </li>
+                      
+                                           
+                  
+                    
+                  		<li class="hvdepth">
+                  		<a class="dropbtn" href="/ctis/content/tch_kind_01_0.jsp">자격기준 및 제출 서류<span></span></a>  
+                  	 
+                  	    
+                  	     
+                  	                    	   
+                          <ul class="depth2">
+                          
+	                          <li>
+			                      	 	                      
+			                     	<a class="active"  href="/ctis/content/tch_kind_01_0.jsp" > 보육교사</a>
+			                      
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/fcl_kind_01_0.jsp" > 어린이집원장</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/trtch_kind_01_1.jsp" > 장애영유아를 위한 보육교사</a>
+			                      
+		                      </li>
+		                  
+	                          <li>
+			                      
+			                      	 	                      
+			                     	<a class=""  href="/ctis/content/cnt_doc_01.jsp" > 경력 증명 제출 서류</a>
+			                      
+		                      </li>
+		                      
+	                    </ul>
+	                    
+                        
+                    </li>
+                      
+                                           
+                  
+                     
+                  	
+                  		<li class="">
+                  		<a href="/ctis/indvdl/reqst/IndvdlCrqfcReqst01.jsp">개인 자격증 신청<span></span></a>  
+                  	    
+                  	     
+                  	     
+                        
+                    </li>
+                      
+             
+        </div>         
+        <!-- lnb 영역 end -->
+	        <div id="bannerCustomer"><!--bannerCustomer  start -->
+	            <span>문의전화 안내</span>
+	            <div class="number"><p>자격&middot;교육</p><em>1661-5666</em><br /><span>한국영유아보육·교육진흥원</span></div>
+	            <div class="number"><p>경력&middot;급여</p><span class="noNum lsm">관할 지자체, 어린이집</span></div>
+	            <div class="number"><p>시스템 오류</p><em>1566-3232</em><br /><span class="lsm">한국사회보장정보원</span></div>
+	        </div><!--bannerCustomer  end -->
+        </div><!-- left  영역 end -->   
+        <div id="location"> HOME &gt; 자격 &gt; 자격기준 및 제출 서류 &gt; 보육교사</div>   
+        
+        <!-- content 영역 start -->
+        <div id="content"> <!-- content :: LeftMenu.jspf  start -->           
+          <div id="content_title"><!-- content_title start -->
+           <h3>보육교사</h3>
+          </div><!-- content_title end -->        
+          <script type="text/javascript">cms.setLeftMenu('ctis_2502020000', 'ctis_2502020100') ;</script>
+
+  <!-- //left menu & navi -->
+
+   <!-- 본문 시작 -->
+
+   <div id="contentarea">
+  <div class="pd_15">
+    <div class="ml_15">
+      <ul class="tab_newnold mgB20">
+        <li class="active">
+          <a href="/ctis/content/tch_kind_01_0.jsp">2024.9.20. 시행</a> 
+        </li>          
+        <li>
+       	  <a href="/ctis/content/tch_kind_01_1.jsp">2014.3.1. 시행</a> 
+        </li>
+        <li>
+        	<a href="/ctis/content/cnt_kind_02_1a.jsp">2005.1.30 ~ 2014.2.28</a>
+        </li>  
+        <li>
+          <a href="/ctis/content/tch_kind_01_2.jsp">2005.1.29이전</a>
+         </li>          
+      </ul>
+      <!-- 이미지 --> <!-- 1.테이블 시작 -->
+     	<div class="icoTxtBox">
+			<div class="img"><img src="https://chrd.childcare.go.kr/ctis/img/sub/ico0503.png" alt=" " /></div>
+			<p>
+				<strong class="tit dpi"><span class="cOrange">영유아보육법(2024.9.20.시행)</span></strong> 에 따른 <strong class="cBlue">보육교사 자격검정 및 구비서류</strong><br />
+                <span>- 2024.9.20.이후 법 제21조의2(어린이집의 원장 또는 보육교사 자격 취득의 결격사유)에 해당하는 사람은 자격을 취득할 수 없음</span>
+                <span>- 보육교사 자격기준(영유아보육법 시행령 제21조[별표1] 보육교사 자격기준)을 갖춘자</span>
+			</p>
+		</div>
+     
+      <table class="Bbox_round mgB20" summary="제출서류 유의사항">
+        <tbody>
+          <tr>
+            <td class="Bbg_lt"></td>
+            <td class="Bbg_top"></td>
+            <td class="Bbg_rt"></td>
+          </tr>
+          <tr>
+            <td class="Bbg_left"></td>
+            <td class="pd_15">
+              <img alt="제출서류 유의사항" src="https://chrd.childcare.go.kr/ctis/img/sub/sub_docunote.gif" /><br/>
+              <br />
+              <span style="color:#2267c9;"><b>※ 성범죄 경력 확인: 자격증 인터넷 신청 시, 행정정보공동이용 동의 후 진흥원 일괄 조회</b></span><br/>
+              <span style="color:#2267c9;"><b>※ 마약대마향정신성 의약품 중독자 확인: 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본<br/>&nbsp;&nbsp;&nbsp;* 2024.9.20. 자격증 신청자부터 적용</b></span>
+              <div class="sub_detail04">
+                인터넷 신청 후, 자격기준 별 제출서류를 등기우편으로 한국영유아보육·교육진흥원에 제출해야만 자격증 발급절차 진행이<br/>
+                가능합니다.</div>
+              <div class="sub_detail04">
+                경력시작시점에 따라 자격인정일자가 달라질 수 있으므로 최초의 보육업무 경력증명서부터 제출하여 주시기<br/>
+                바랍니다.</div>
+              <div class="sub_detail04">
+                서류 도착 이후 수수료 및 서류 반환은 일체 불가합니다.</div>
+              <div class="sub_detail04">
+                한국영유아보육·교육진흥원은 자격취득을 위한 서류보완이 필요할 경우 민원사무 처리에 관한 법률에 의해 제출서류 외에<br/>
+                추가서류의 제출을 요청할 수 있습니다.</div>
+              <div class="sub_detail04">
+                자격증 발급 시, 인터넷 신청단계에서 등록하신 사진 파일로 제작되므로 서류제출 시, 증명사진 원본은 제출하지<br/>
+                않으셔도 됩니다.</div>
+              <div class="sub_detail04">
+                교육통합관리시스템에서 승급교육 수료 이력이 확인 가능한 경우, 수료증 사본 제출이 가능합니다.</div>
+            </td>
+            <td class="Bbg_right"></td>
+          </tr>
+          <tr>
+            <td class="Bbg_lb"></td>
+            <td class="Bbg_bottom"></td>
+            <td class="Bbg_rb"></td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- 1.테이블 끝 --><!-- 3.테이블 시작 --><!-- 타이틀 -->
+      <div class="sstitle mgB5 mgT20">
+        <h4>
+          보육교사 1급</h4>
+      </div>
+      <table class="tableCol" summary="보육교사 1급">
+      <caption>보육교사 1급</caption>
+        <colgroup>
+          <col width="50%" />
+          <col width="50%" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>
+              자격기준</th>
+            <th class="last">
+              제출서류</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="alignL pd_10">
+                1. 보육교사 2급 자격을 취득한 후 3년 이상의 보육업무
+                <div class="pdl15">
+                  경력이 있는 사람으로서 보건복지부장관이 정하는 승급교육을 받은 사람</div>
+              </div>
+            </td>
+            <td class="last">
+              <div class="alignL pd_10">
+                ① 보육교사 2급 자격증 사본<br />
+                ② 경력증명서 원본<br />
+                ③ 사진파일(인터넷 신청 시 사진 등록)<br />
+                ④ 자격증 발급신청서(인터넷 신청 후 출력)<br />
+                ⑤ (마약류 중독 여부) 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본</div>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="alignL pd_10">
+                2. 보육교사 2급 자격을 취득한 후 보육 관련 대학원에서
+                <div class="pdl15">
+                  석사학위 이상을 취득하고 1년 이상의 보육업무 경력이 있는 사람으로서 보건복지부장관이 정하는 승급교육을 받은 사람</div>
+              	※ 보육교사2급 자격을 취득한 후 보육관련 대학원 입학 <br/>
+              	전에 1년 이상의 보육업무 경력도 인정.<br/>
+              	단, 대학원 재학기준 중 보육업무 경력 인정 불가
+              </div>
+            </td>
+            <td class="last">
+              <div class="alignL pd_10">
+                ① 보육교사 2급 자격증 사본<br />
+                ② 석사학위증명서 원본<br />
+                ③ 석사성적증명서 원본<br />
+                ④ 경력증명서 원본<br />
+                ⑤ 사진파일(인터넷 신청 시 사진 등록)<br />
+                ⑥ 자격증 발급신청서(인터넷 신청 후 출력)<br />
+                ⑦ (마약류 중독 여부) 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본
+            </div>
+            </td>
+          </tr>
+        </tbody>
+      </table></br>
+      <!-- 3.테이블 끝 --><!-- 4.테이블 시작 -->
+      <table class="tableCol" summary="보육관련 대학원">
+      <caption>보육관련 대학원</caption>
+        <colgroup>
+          <col width="100%" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th class="last">
+              보육관련 대학원</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="last">
+              <div class="alignL pdl10">
+                가. 학과(전공) 및 학위명에 '보육, (영)유아, 아동'의 단어가 포함된 대학원<br />
+                나. 가의 경우가 해당되지 않을 경우 보육관련 교과목 이수기준으로 인정<br />
+                <div class="pdl20">
+                  (보육관련 교과목 최소 15학점 이상 이수하고 석사 학위를 취득한 경우 인정)</div>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- 4.테이블 끝 --><!-- 5.테이블 시작 --><!-- 타이틀 -->
+      <div class="sstitle mgB5 mgT20">
+        <h4>
+          보육교사 2급</h4>
+      </div>
+      <table class="tableCol" summary="보육교사 2급">
+      <caption>보육교사 2급</caption>
+        <colgroup>
+          <col width="50%" />
+          <col width="50%" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>
+              자격기준</th>
+            <th class="last">
+              제출서류</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="alignL pd_10">
+                1 .전문대학 또는 이와 같은 수준 이상의 학교에서 보건복
+                <div class="pdl15">
+                  지부령으로 정하는 <a href="tch_kind_02_1.jsp"><b><u>보육 관련 교과목 및 학점을 이수하고 졸업한 사람</u></b></a></div>
+                <!--<div class="note_subB mgT10">
+                  현행법에 의한 석사 졸업자 포함</div>--></div>
+            </td>
+            <td class="last">
+              <div class="alignL pd_10">
+                ① 보육관련 교과목 및 학점을 이수하고 졸업한 학교의<br/><b>졸업증명서 원본</b><br />
+                ② 보육관련 교과목 및 학점을 이수하고 졸업한 학교의<br/><b>성적증명서 원본</b><br />
+                ③ <a href="/ctis/content/tch_kind_03.jsp">보육실습확인서 <u>원본</u>(☑상세보기)</a><br />
+                ④ 사진파일(인터넷 신청 시 사진등록)<br />
+                ⑤&nbsp;자격증 발급신청서(인터넷 신청 후 출력)<br />
+                ⑥ (마약류 중독 여부) 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본</div>
+                
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <div class="alignL pd_10">
+                2. 보육교사 3급 자격을 취득한 후 <b><u>2년 이상의 보육업무</u></b>
+                <div class="pdl15">
+                  경력이 있는 사람으로서 보건복지부장관이 정하는 승급교육을 받은 사람</div>
+              </div>
+            </td>
+            <td class="last">
+              <div class="alignL pd_10">
+                ① 보육교사 3급 자격증 사본<br />
+                ② <b><u>경력증명서 원본</u></b><br />
+                ③ 사진파일(인터넷 신청 시 사진 등록)<br />
+                ④ 자격증 발급신청서(인터넷 신청 후 출력)<br />
+                ⑤ (마약류 중독 여부) 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본</div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="note_sub mgT10">
+        학점은행제로 보육관련 교과목 및 학점(17과목 51학점-보육실습포함)을 이수하여 학위를 취득하시는 경우<br />
+        반드시 학위취득 이후에 보육교사 자격증을 신청하시기 바랍니다.</div>
+      <div class="note_sub mgT10">
+        전문대학 또는 이와 같은 수준 이상의 학교에서 보육관련 교과목과 학점 중 일부를 이수하고 전문학사학위 이상을 취득한 경우,<br />
+        이후 대학(교) 또는 학점은행제에서 나머지 교과목과 학점을 이수하고 반드시 전문학사학위 이상을 다시 취득해야 함</div>
+      <!-- 5.테이블 끝 --><!-- 보육관련 교과목 및 학점기준--><!-- 버튼 -->
+      <table border="0" cellpadding="0" cellspacing="0"  width="100%"  >
+      	  <tr height="10px">
+      	  	<td rowspan="2" >&nbsp;</td>
+      	  </tr>
+	      <tr>
+		      <td class="alignL">
+		      <span class="button small"><a  href="https://www.moleg.go.kr/lawinfo/nwLwAnInfo.mo?mid=a10106020000&cs_seq=41409&currentPage=1&keyField=6&keyWord=10-0021&sort=date" target="_blank" class="btn_sky" alt="법적사례링크">법적사례 링크</a></span>		      
+		      </td>
+		      <td class="alignR">
+		      <span class="button small"><a  href="tch_kind_02_1.jsp" alt="보육관련 교과목 및 학점기준" >보육관련 교과목 및 학점기준</a></span>
+		      </td>
+	      </tr>
+      </table>
+      	
+      <!-- 7.테이블 시작 --><!-- 타이틀 -->
+      <div class="alignR">
+        <br />
+        <div class="sstitle mgB5 mgT20">
+          <h4>
+            보육교사 3급</h4>
+        </div>
+      </div>
+      <table class="tableCol" summary="보육교사 3급">
+      <caption>보육교사 3급</caption>
+        <colgroup>
+          <col width="50%" />
+          <col width="50%" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>
+              자격기준</th>
+            <th class="last">
+              제출서류</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="alignL pd_10">
+                고등학교 또는 이와 같은 수준 이상의 학교를 졸업한 사람으로서 보건복지부령으로 정하는 교육훈련시설에서 정해진 교육과정을 수료한 사람</div>
+            </td>
+            <td class="last">
+              <div class="alignL pd_10">
+                ①&nbsp;졸업증명서 원본(양성교육과정 수료이전)<br />
+                ② 교육훈련시설 성적증명서 원본<br />
+                ③ <a href="/ctis/content/tch_kind_03.jsp">보육실습확인서 <u>원본</u>(☑상세보기)</a><br />
+                ④ 사진파일(인터넷 신청 시 사진 등록)<br />
+                ⑤ 자격증 발급신청서(인터넷 신청 후 출력)<br />
+                ⑥ (마약류 중독 여부) 의료기관에서 개별 검진 후 의사의 진단서 원본 또는 검사결과통보서 원본</div>
+            </td>
+          </tr>
+        </tbody>
+      </table></br>
+      <!-- 6.테이블 끝 --><!-- 7.테이블 시작 -->
+      <table class="tableCol" summary="보육업무 경력">
+      <caption>보육업무 경력</caption>
+        <colgroup>
+          <col width="100%" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th class="last">
+              보육업무 경력</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="last">
+              <div class="alignL pdl10">
+                <span style="font-size: 12px">
+                  &nbsp;</span>
+                <div>
+                  <span style="font-size: 12px">
+                    가.</span>
+                  다음의 어느 하나에 해당하는 경력</div>
+                <p style="margin-left: 4.7pt">
+                  1)어린이집에서 어린이집의 원장,보육교사,특수교사 또는 치료사로 근무한 경력</p>
+                <p style="margin-left: 4.7pt">
+                  2)육아종합지원센터에서 육아종합지원센터의 장,보육전문요원,특수교사,대체교사 또는 시간제보육 담당 보육교사로 근무한 경력</p>
+                <p style="margin-left: 4.7pt">
+                  3)법 제26조의2제2항에 따른 시간제보육서비스지정기관에서 기관의 장 또는 시간제보육 담당 보육교사로 근무한 경력</p><br/>
+<!-- 2020.10.29 변경 요청에 따라 변경                   
+                나.『유아교육법』에 따른 교육과정과 방과후 과정을 운영하는 유치원에서 원장, 원감, 수석교사 또는 교사로 근무한 &nbsp;&nbsp;&nbsp;&nbsp;경력<br />
+                <div class="pdl30">
+                  * 『유아교육법』 제20조 규정에 따라 교원(원장,원감,수석교사,교사)으로 근무한 경력만 해당되며 같은 법<br />
+                  &nbsp;&nbsp; 제23조에 의한 강사, 기간제교사, 명예교사 등으로 근무한 경력은 해당하지 않음.</div>
+                <div class="pdl30">
+                  * 자격취득 및 승급을 위한 경력으로, 호봉인정 근무경력과는 다른 개념임</div>
+                <div class="pdl30">
+                  * 『남녀고용평등과 일·가정 양립 지원에 관한 법률』에 따른 육아휴직 기간, 『근로기준법』 및<br />
+                  &nbsp;&nbsp;『산업재해보상보험법』에 따른업무상 재해로 인한 병가기간(1개월 이상)은 보육교사 승급을 위한 경력기간에<br />
+                  &nbsp;&nbsp;산입하지 않음</div>
+-->
+			<div>
+                  <span style="font-size: 12px">
+                    나.</span>
+                  『유아교육법』에 따른 유치원에서 원장, 원감, 수석교사 또는 교사로 근무한 경력</div>
+        <div class="pdl30">* 『유아교육법』 제20조 규정에 따라 유치원에서 교원(원장,원감,수석교사,교사)으로 근무한 경력 및  <br />
+                                같은법 제23조에 의해 유치원에서 기간제 교사(「교육공무원법」 제32조 제1-5호에 따라 기간제 교원)로 근무한 <br />
+                                경력은 인정하되, 강사·명예교사 등으로 근무한 경력은 해당하지 않음.</div>
+        <div class="pdl30">* 자격취득 및 승급을 위한 경력으로, 호봉인정 근무경력과는 다른 개념임</div>
+        <div class="pdl30">* 「남녀고용평등과 일·가정 양립 지원에 관한 법률」에 따른 육아휴직 기간 및 육아기 근로시간 단축의 사용으로 <br />
+                                실제 근무하지 않은 시간, 「근로기준법」 및 「산업재해보상보험법」에 따른업무상 재해로 인한 병가기간(1개월 이상)은 보육업무 경력에서 제외</div>          
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- 7.테이블 끝 --><!-- 본문 끝--></div>
+    <!-- 보육교사 자격기준 변경사항 안내 다운로드 --><!-- 버튼 -->
+    
+  </div>
+</div>
+<!-- 본문 끝-->
+<div>
+  &nbsp;</div>
+<div>
+  &nbsp;</div>
+<!-- container 영역 end -->
+
+   <!-- 본문 끝-->
+
+
+
+    	 </div><!-- content // LeftMenu.jspf  end -->  
+    </div> <!-- inner // LeftMenu.jspf  end --> 
+<!-- footer 영역 start -->
+<div id="footer">
+   <div id="footerMenu">
+     <ul class="inner">
+       <li><a href="/ctis/content/cnt_usag_01.jsp">이용약관</a></li>
+       <li class="personalInfo"><a href="/ctis/content/cnt_usag_02.jsp">개인정보 처리방침</a></li>
+       <li><a href="/ctis/content/cnt_usag_03.jsp">저작권정책</a></li>
+       <li><a href="/ctis/content/cnt_usag_04.jsp">이메일무단수집거부</a></li>
+     </ul>
+   </div><!--//footerMenu-->
+   <div id="footerInfo">
+     <div class="inner">
+       <h2>한국영유아보육·교육진흥원</h2>
+
+         (04303) 서울특별시 용산구 청파로 345 주연빌딩 5층 한국영유아보육·교육진흥원 자격관련부서 / 사업자 등록번호: 106-82-14642 / 대표전화: 1661-5666 / 대표자: 조용남</br>
+         <span>COPYRIGHT (C) 2020 CERTIFICATION FOR CHILDCARE TEACHER. ALL RIGHT RESERVED.</span>
+
+       <!-- <div id="contact">
+         <p>TEL: <a href="tel:1661-5666">1661-5666</a> / FAX: 02-6901-0240</p>
+         <p>(아이디/비밀번호 문의 : <a href="tel:1661-3232">1566-3232)</a></p>
+       </div> -->
+     </div>
+   </div><!--//footerInfo-->
+ </div><!--//footer-->
+
+<!-- footer 영역 end -->
+  </div><!-- container :: LeftMenu.jspf end --> 
+  <!-- container 영역 end -->
+  <div align="right" style="display:none"><font size="15" color="white">w2</font></div>
+</div><!-- 본문 :: wrapper end-->
+<!-- 전체 영역 end -->
+
+
+</body>
+</html><!-- This page is generated by CMS -->

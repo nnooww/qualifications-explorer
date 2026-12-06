@@ -1,0 +1,61 @@
+{
+  "captured_at_kst": "2026-12-06T16:26:50+09:00",
+  "decision": "Two managing_body labels only. No exam-event import; both credentials are acquired without a shared dated national exam.",
+  "corrections": [
+    {
+      "qualification_id": "NP:장례지도사",
+      "exact_name": "장례지도사",
+      "old": "신고된 교육기관",
+      "new": "시·도지사"
+    },
+    {
+      "qualification_id": "NP:보육교사",
+      "exact_name": "보육교사",
+      "old": "한국보육진흥원",
+      "new": "한국영유아보육·교육진흥원"
+    }
+  ],
+  "evidence": {
+    "NP:장례지도사": "Current law Art. 29-2(2)-(3): licensed funeral education institution delivers training; provincial/metropolitan governor conducts no-exam qualification review and issues certificate. Government24 also describes filing to governor.",
+    "NP:보육교사": "Current Child Care Act Art. 22(1): Minister of Education has statutory certificate authority. Current official childcare qualification guide states 한국영유아보육·교육진흥원 performs qualification review and certificate issuance as operating institution; current portal gives the same name. This field names that operating institution, not the Minister."
+  },
+  "source_scope": "The current law and portal were checked on 2026-12-06. The Child Care Act direct HTML is a JavaScript shell with the current effective-date heading; the official 2026 childcare qualification PDF page 13 contains the operative issuing-authority and delegated-operator text. The issuing entity and training provider are separate. Do not substitute a college exam or education schedule for a national certification test.",
+  "childcare_guide_pdf_page": 13,
+  "sources": {
+    "funeral_current_law": {
+      "url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032584469",
+      "raw_path": "raw/two_manager_corrections_20261206_agent/funeral_current_law.html",
+      "sha256": "8c4ed1389db838d1eecf10abfa4e1e809d146164f580b5bb78c8f4bcda1dc94e",
+      "bytes": 16243,
+      "http_status": 200
+    },
+    "funeral_government24": {
+      "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13520000008",
+      "raw_path": "raw/two_manager_corrections_20261206_agent/funeral_government24.html",
+      "sha256": "274c7551b2413c9bb6c29cdaaedfa16ff32b739357c3d14bef6c5e73bbd4a553",
+      "bytes": 222612,
+      "http_status": 200
+    },
+    "childcare_current_law": {
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=000191",
+      "raw_path": "raw/two_manager_corrections_20261206_agent/childcare_current_law.html",
+      "sha256": "49eeb09d183133677dee5a05efe471ede30a326f9872bb5c62473d89668309d0",
+      "bytes": 150197,
+      "http_status": 200
+    },
+    "childcare_current_guide": {
+      "url": "https://chrd.childcare.go.kr/ctis/community/common/DownloadBoardFile.jsp?ATCHMNFLSEQ=1&BBSGB=641&BID=113084",
+      "raw_path": "raw/two_manager_corrections_20261206_agent/childcare_current_guide.pdf",
+      "sha256": "f9170cd67a4adde723d37d222f76979269032dc150fea7ec724bd476d303c8b9",
+      "bytes": 4366578,
+      "http_status": 200
+    },
+    "childcare_qualification_page": {
+      "url": "https://chrd.childcare.go.kr/ctis/content/tch_kind_01_0.jsp",
+      "raw_path": "raw/two_manager_corrections_20261206_agent/childcare_qualification_page.html",
+      "sha256": "428bff141ba8d0e7e2364b6e440ad50fa8765c55cfd4b991a6c8b13a14185939",
+      "bytes": 36718,
+      "http_status": 200
+    }
+  }
+}

@@ -194,6 +194,7 @@ function scheduleLookupMarkup(qualification) {
     partial: ['아직 확인 못함', '공식 API에 일부 정보만 있어 시험 날짜는 추가 확인이 필요합니다.'],
   };
   const sourceDetails = {
+    no_common_exam: ['공통 시험일 없음', '공식 취득 절차를 확인해 주세요.'],
     on_demand_exam: ['개인별 시험 안내', '기관의 공식 안내에서 응시 방식을 확인해 주세요.'],
     issuer_exam_guide: ['과정별 시험 안내', '기관의 공식 과정에서 응시 방식을 확인해 주세요.'],
     official_course_online_exam: ['과정별 온라인 시험 안내', '해당 자격의 과정에서 응시 가능 시점을 확인해 주세요.'],
@@ -219,7 +220,8 @@ function scheduleLookupMarkup(qualification) {
   const calendarStatus = reviewedCalendarStatus(lookup);
   const title = qualification.next_exam_is_preliminary_window
     ? '사전공고 시험 기간'
-    : specialStatus || calendarStatus || (lookup.date_state === 'checked_no_date' ? '일정 공개 안됨'
+    : specialStatus || calendarStatus || (lookup.date_state === 'no_common_exam' ? '공통 시험일 없음'
+      : lookup.date_state === 'checked_no_date' ? '일정 공개 안됨'
       : lookup.date_state === 'unverified' ? '아직 확인 못함'
       : lookup.status !== 'live' && lookup.status_label
         ? lookup.status_label.replaceAll('미확인', '확인 필요') : details[0]);
@@ -299,6 +301,7 @@ function resultMarkup(item) {
   const preliminaryWindow = hasNextExam && Boolean(item.next_exam_is_preliminary_window);
   const documentReview = hasNextExam && String(item.next_exam_title || '').includes('청소년지도사 2급 서류심사');
   const nonDateLabels = {
+    no_common_exam: '취득 절차',
     on_demand_exam: '시험 방식',
     issuer_exam_guide: '시험 안내',
     official_course_online_exam: '시험 방식',
@@ -325,7 +328,8 @@ function resultMarkup(item) {
     : item.next_exam_status === 'ongoing' ? '진행 중인 시험 기간' : '다음 시험 기간';
   const nextPhase = hasNextExam && item.next_exam_phase && item.next_exam_phase !== 'unspecified'
     ? `, ${phaseLabel(item.next_exam_phase)}` : '';
-  const statusLabel = dateState === 'checked_no_date'
+  const statusLabel = dateState === 'no_common_exam' ? '공통 시험일 없음'
+    : dateState === 'checked_no_date'
     ? (publishedNoDateStatus(item.schedule_lookup) || '일정 공개 안됨')
     : calendarStatus || (dateState === 'unverified' ? '아직 확인 못함'
       : item.schedule_lookup?.status_label?.replaceAll('미확인', '확인 필요'));
@@ -333,9 +337,11 @@ function resultMarkup(item) {
     ? compactCardDateRange(item.next_exam_start, item.next_exam_end)
     : dateState === 'rolling' ? (statusLabel || '지역별 상시검정')
       : dateState === 'individual' ? (statusLabel || '개인별 응시')
+        : dateState === 'no_common_exam' ? statusLabel
         : dateState === 'checked_no_date' || calendarStatus ? statusLabel : '아직 확인 못함';
   const noDateNote = preliminaryWindow ? '종목별 정확한 시험일 미공개, 최종 공고 확인'
     : hasNextExam ? ''
+    : dateState === 'no_common_exam' ? '공식 출처에서 취득 요건 확인'
     : dateState === 'rolling' ? '공식 접수 화면에서 시험장별 날짜 확인'
     : dateState === 'individual' ? '기관 안내에서 응시 시점 확인'
     : dateState === 'checked_no_date' ? (publishedNoDateStatus(item.schedule_lookup)
@@ -540,10 +546,13 @@ function detailMarkup(data) {
   const noNextExam = q.schedule_lookup?.status === 'empty' || !Boolean(q.next_exam_start || q.next_exam_end);
   const dateState = q.schedule_lookup?.date_state;
   const dateScope = q.next_exam_requested_grade ? `요청한 ${q.next_exam_requested_grade}급의` : '이 자격의';
-  const noNextTitle = dateState === 'rolling' ? (q.schedule_lookup?.status_label || '상시검정')
+  const noNextTitle = dateState === 'no_common_exam' ? '공통 시험일 없음'
+    : dateState === 'rolling' ? (q.schedule_lookup?.status_label || '상시검정')
     : dateState === 'individual' ? (q.schedule_lookup?.status_label || '개인별 응시')
       : dateState === 'checked_no_date' ? (publishedNoDateStatus(q.schedule_lookup) || '일정 공개 안됨') : '아직 확인 못함';
-  const noNextExplanation = dateState === 'rolling'
+  const noNextExplanation = dateState === 'no_common_exam'
+    ? '공식 출처에서 교육, 수련, 경력 등 취득 요건을 확인해 주세요.'
+    : dateState === 'rolling'
     ? '시험일은 지역과 시험장별로 다릅니다. 공식 접수 화면에서 예약 가능한 날짜를 확인해 주세요.'
     : dateState === 'individual'
       ? '공통 시험일 대신 과정 또는 개인별 응시 시점을 발급기관 안내에서 확인해 주세요.'
@@ -552,6 +561,10 @@ function detailMarkup(data) {
         : `${dateScope} 다음 시험 날짜를 공식 공고에서 아직 확인하지 못했습니다. 시험이 없다는 뜻은 아닙니다.`;
   const noNextNotice = noNextExam && (!lookup || q.schedule_lookup?.status === 'stored')
     ? `<div class="notice-card"><p><strong>${escapeHtml(noNextTitle)}</strong></p><p>${escapeHtml(noNextExplanation)}</p></div>` : '';
+  const scheduleHeading = dateState === 'no_common_exam'
+    ? '취득 절차' : `시험일정 <span class="section-count">${countFormat.format(events.length)}건</span>`;
+  const scheduleCaveat = dateState === 'no_common_exam'
+    ? '' : '<p class="source-note">시험 기간은 개별 시험장의 예약 가능 날짜와 다를 수 있습니다.</p>';
   const eventSection = events.length
     ? `${shown.length ? `<div class="event-list">${shown.map(eventMarkup).join('')}</div>` : ''}${state.showAllEvents || events.length > shown.length ? `<button type="button" class="more-button" data-show-events>${state.showAllEvents ? '주요 일정만 보기' : `전체 일정 ${countFormat.format(events.length)}건 보기`}</button>` : ''}`
     : lookup || noNextNotice ? '' : '<div class="notice-card"><p>아직 확인 못함. 시행기관의 공식 공고를 확인해 주세요.</p></div>';
@@ -573,7 +586,7 @@ function detailMarkup(data) {
   const introSection = formerNotice || q.overview
     ? `<section class="detail-section"><h3>${q.family === 'public_certification' ? '시험 소개' : '자격 소개'}</h3>${formerNotice}${q.overview ? `<div class="detail-card"><p class="multiline">${escapeHtml(q.overview)}</p></div>` : ''}</section>` : '';
   return `<header class="detail-header"><span class="tag ${familyClass}">${familyName}</span><h2 id="detail-title">${escapeHtml(q.name || '자격 정보')}</h2>${q.managing_body ? `<p>${escapeHtml(q.managing_body)}</p>` : ''}<div class="detail-meta">${meta}</div></header>
-    <section class="detail-section"><h3>시험일정 <span class="section-count">${countFormat.format(events.length)}건</span></h3>${lookup}${noNextNotice}${eventSection}${events.some((event) => String(event.source_record_id || '').startsWith('KFSI:fire-safety:')) ? '<p class="source-note">같은 날짜와 시험장이어도 공식 접수 ID가 다르면 별도 접수 회차입니다.</p>' : ''}<p class="source-note">시험 기간은 개별 시험장의 예약 가능 날짜와 다를 수 있습니다.</p></section>
+    <section class="detail-section"><h3>${scheduleHeading}</h3>${lookup}${noNextNotice}${eventSection}${events.some((event) => String(event.source_record_id || '').startsWith('KFSI:fire-safety:')) ? '<p class="source-note">같은 날짜와 시험장이어도 공식 접수 ID가 다르면 별도 접수 회차입니다.</p>' : ''}${scheduleCaveat}</section>
     ${issuanceSection}
     ${introSection}
     <section class="detail-section"><h3>공식 출처</h3>${privateStatusNotice}<ul class="source-list">${sourceList || directSource || '<li>공식 출처 링크 확인 필요</li>'}</ul></section>`;

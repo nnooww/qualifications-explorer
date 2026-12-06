@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>국외여행인솔자 인력관리시스템</title>
+
+    <link rel="stylesheet" href="/css/common.css?ver=3"/>
+
+    <script src="/js/jquery/jquery-1.7.1.min.js"></script>
+    <script src="/js/jquery/jquery.validate.min.js"></script>
+    <script src="/js/dayjs.min.js"></script>
+
+    <script src="/js/jquery/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="/css/jquery/jquery-ui.min.css">
+
+    
+
+    <script src="/js/fontawesome/fontawesome.min.js"></script>
+    <script src="/js/fontawesome/fontawesome.solid.min.js"></script>
+
+    <link rel="stylesheet" href="/css/main-ccd02a706fb1c90eacc80ea342d0b475.css"/>
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700&display=swap" rel="stylesheet">
+
+    
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KMYMB8G917"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'G-KMYMB8G917');
+        </script>
+    
+
+    <style>
+        /* Custom Reset Css End*/
+
+        @media (max-width: 1024px) {
+            html {
+                scroll-behavior: smooth;
+            }
+        }
+        button {
+            user-select: none;
+        }
+
+        #headerMenu > div:hover > a {
+            color: #1a907f;
+        }
+        #headerMenu > div:hover > a:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            display: block;
+            width: 100%;
+            height: 4px;
+            background: #1a907f;
+        }
+        #headerMenu > div:hover > div > div > a > span {
+            position: relative;
+        }
+        #headerMenu > div:hover > div > div > a > span:hover:before {
+            content: "";
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            display: block;
+            width: 100%;
+            height: 1px;
+            background: #000000;
+        }
+
+        .text-overflow {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: normal;
+            word-wrap: break-word;
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            -webkit-box-orient: vertical;
+        }
+
+        /* Editor Hr, u tag */
+        hr {
+            box-sizing: content-box;
+            background: #000000 !important;
+            height: 2px !important;
+        }
+        u {
+            text-underline-offset: 4px;
+        }
+
+        /* 게시글 폰트 고정 */
+        .board-content * {
+            font-family: s-core-dream, serif !important;
+        }
+
+        /* 유튜브 iframe */
+        iframe {
+            width: 100% !important;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            padding-top: 30px;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-container iframe,
+        .video-container object,
+        .video-container embed {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .main-sub-text {
+            padding-left: 6px;
+        }
+
+        .ck-content h1, .ck-content h2, .ck-content h3, .ck-content h4, .ck-content h5, .ck-content h6 {
+            line-height: 1.2;
+        }
+
+        @media (min-width: 1720px) {
+            #headerMenu > button {
+                margin-left: 2.2em;
+                margin-right: 2.2em;
+            }
+        }
+        @media (max-width: 1024px) {
+            body {
+                line-height: 1.7;
+            }
+
+            .mobile-board {
+                font-family: 'Noto Sans KR', sans-serif;
+            }
+            .mobile-board thead {
+                display: none;
+            }
+            .mobile-board tr {
+                display: block;
+                padding: 10px 5px;
+                overflow: hidden;
+            }
+            .mobile-board td {
+                display: block;
+                text-align: left;
+            }
+            .mobile-board .cell-hidden {
+                display: none;
+            }
+            .mobile-board .tag-inline {
+                color: #666666;
+            }
+            .mobile-board .cell-inline {
+                float: left;
+            }
+            .mobile-board td.cell-inline:not([hidden])~:not([hidden]) {
+                position: relative;
+                margin-left: 5px;
+                padding-left: 10px;
+            }
+            .mobile-board td.cell-inline:not([hidden])~:not([hidden])::after {
+                position:absolute;
+                left: 0;
+                top: 0;
+                content: "|";
+            }
+
+            .board-content * {
+                font-size: 15px !important;
+            }
+        }
+        @media not all and (min-resolution:.001dpcm) {
+            @media {
+                .main-sub-text {
+                    padding-left: 0;
+                }
+            }
+        }
+    </style>
+    <script>
+        function setSubTitle(subTitle) {
+            return document.title = `${document.title} - ${subTitle}`;
+        }
+
+        // File Valid
+        function getFileExtension(fileName) {
+            return fileName.split('.').pop().toLowerCase();
+        }
+
+        function validCertificatePhoto(file) {
+            const fileExtensions = ['jpg', 'jpeg', 'png'];
+            const fileTypes = ['image/jpg', 'image/jpeg', 'image/png'];
+            const fileMaxSize = 1 * 1024 * 1024;
+
+            if (!fileExtensions.includes(getFileExtension(file.name))) {
+                return "자격증 사진은 jpg, jpeg, png만 업로드 가능합니다.";
+            }
+
+            if (!fileTypes.includes(file.type)) {
+                return "파일 자료형이 올바르지 않습니다.";
+            }
+
+            if (file.size > fileMaxSize) {
+                return "자격증 사진은 최대 1MB 이내로 등록 가능합니다.";
+            }
+        }
+
+        function reduceRatio(numerator, denominator) {
+            var gcd, temp, divisor, left, right;
+
+            gcd = function (a, b) {
+                if (b === 0) return a;
+                return gcd(b, a % b);
+            }
+
+            if (numerator === denominator) return '1 : 1';
+
+            if (+numerator < +denominator) {
+                temp        = numerator;
+                numerator   = denominator;
+                denominator = temp;
+            }
+
+            divisor = gcd(+numerator, +denominator);
+
+            if ('undefined' === typeof temp) {
+                left = numerator / divisor;
+                right = denominator / divisor;
+            } else {
+                left = denominator / divisor;
+                right = numerator / divisor;
+            }
+
+            if (8 === left && 5 === right) {
+                left = 16;
+                right = 10;
+            }
+
+            return `${left} : ${right}`;
+        }
+
+        function calculatePaddingThumbnailName(element) {
+            const name = element.innerText;
+            const length = name.length;
+
+            const englishRegex = /^[a-zA-Z\s]*$/;
+
+            if (!englishRegex.test(name) && length < 5) {
+                let size = 0;
+
+                switch (length) {
+                    case 4:
+                        size = 0.6;
+                        break;
+                    case 3:
+                        size = 1.15;
+                        break;
+                    case 2:
+                        size = 3.2;
+                        break;
+                }
+
+                element.style.letterSpacing = `${size}em`;
+                element.style.marginRight = `-${size}em`;
+            } else {
+                element.style.letterSpacing = 0;
+                element.style.marginRight = 0;
+            }
+        }
+
+        function numberOnlyInput(object, mark, index1, index2) {
+            let number = object.value.replace(/[^0-9]/g, "");
+            let str = "";
+
+            if (mark == null && index1 == null && index2 == null) {
+                str = number;
+            } else if (index1 !== null && index2 == null) {
+                if (number.length < index1) {
+                    str = number;
+                } else if (number.length >= index1) {
+                    str += number.substring(0, index1 - 1);
+                    str += mark;
+                    str += number.substr(index1 - 1);
+                }
+            } else if (index1 !== null && index2 != null) {
+                if (number.length < index1) {
+                    str = number;
+                } else if (number.length < index2) {
+                    str += number.substring(0, index1 - 1);
+                    str += mark;
+                    str += number.substr(index1 - 1);
+                } else {
+                    str += number.substring(0, index1 - 1);
+                    str += mark;
+                    str += number.substring(index1 - 1, index2 - 1);
+                    str += mark;
+                    str += number.substr(index2 - 1);
+                }
+            }
+            object.value = str;
+        }
+
+        function inputTextMaxLength(object, maxByte) {
+            const strValue = object.value;
+            const strLen = strValue.length;
+            let totalByte = 0;
+            let len = 0;
+            let oneChar = "";
+            let str2 = "";
+
+            for (let i = 0; i < strLen; i++) {
+                oneChar = strValue.charAt(i);
+                if (escape(oneChar).length > 4 || oneChar === '\n') {
+                    totalByte += 2;
+                } else {
+                    totalByte++;
+                }
+
+                if (totalByte <= maxByte) {
+                    len = i + 1;
+                }
+            }
+
+            if (totalByte > maxByte) {
+                str2 = strValue.substr(0, len);
+                object.value = str2;
+            }
+        }
+
+        function regexEnglishNameValue(event) {
+            event.value = event.value.replace(/[^A-Z\-\s]/ig, '').replace(/\s+/ig, ' ').toUpperCase();
+        }
+
+        $(document).ready(function() {
+            $("iframe[title*=YouTube]").wrap("<div class='video-container'></div>");
+
+            $(document).ajaxStart(function () {
+                $(".loader-area").css("display", 'flex');
+            });
+
+            $(document).ajaxStop(function () {
+                $(".loader-area").css("display", 'none');
+            });
+
+            $.ajaxSetup({
+                statusCode: {
+                    401: function() {
+                        setTimeout(function () {
+                            location.reload();
+                        }, 2000);
+                    }
+                }
+            });
+        });
+    </script>
+
+        
+        
+    <script>setSubTitle('자격증 취득절차');</script>
+
+    </head>
+    <body>
+        
+    <style>
+        .loader-area {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            /*background: rgb(0 0 0 / 25%);*/
+            z-index: 10000;
+        }
+
+        .loader {
+            width: 120px;
+            padding: 15px;
+            background: #0773e8;
+
+            aspect-ratio: 1;
+            border-radius: 50%;
+            --_m: conic-gradient(#0000, #000),
+            linear-gradient(#000 0 0) content-box;
+            -webkit-mask: var(--_m);
+            mask: var(--_m);
+            -webkit-mask-composite: source-out;
+            mask-composite: subtract;
+            box-sizing: border-box;
+            animation: load 1s linear infinite;
+        }
+
+        @keyframes load {
+            to {
+                transform: rotate(1turn)
+            }
+        }
+
+        .gnb-mobile {
+            position: fixed;
+            left: 0;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #ffffff;
+            z-index: 2;
+        }
+        .gnb-mobile .menu > div {
+            padding: 15px 0;
+            border-right: 1px solid #c9d6dd;
+            border-bottom: 1px solid #c9d6dd;
+        }
+        .gnb-mobile .menu > div.active {
+            border-right: 0;
+            border-left: 4px solid rgb(0 144 127);
+            background-color: #ffffff;
+        }
+        .gnb-mobile .menu-detail {
+            padding: 0 20px;
+        }
+        .gnb-mobile .menu-detail > div {
+            display: none;
+        }
+        .gnb-mobile .menu-detail > div.active {
+            display: block;
+        }
+        .gnb-mobile .menu-detail > div > a > div {
+            padding: 15px 0;
+            border-bottom: 1px solid #c9d6dd;
+        }
+
+        .nav-button.active {
+            background: #ffffff;
+            color: #00907F;
+        }
+        .nav-button .up-arrow {
+            transform: rotate(180deg);
+        }
+    </style>
+    <script>
+        function openMobileMenu() {
+            resetMenu();
+            $(".gnb-mobile").show();
+        }
+
+        function closeMobileMenu() {
+            $(".gnb-mobile").hide();
+        }
+
+        function resetMenu() {
+            $(".menu > div").removeClass("active");
+            $(".menu > div:first-child").addClass("active");
+
+            $(".menu-detail > div").removeClass("active");
+            $(".menu-detail > div:first-child").addClass("active");
+        }
+
+        $(document).ready(function() {
+            $(".menu > div").click(function() {
+                let menu = $(this).attr("detail-id");
+
+                if (menu) {
+                    $(".menu > div").removeClass("active");
+                    $(this).addClass("active");
+
+                    $(".menu-detail > div").removeClass("active");
+                    $(".menu-detail > div[detail-id=" + menu + "]").addClass("active");
+                }
+            });
+
+            $(".nav-area .nav-button").unbind('click').bind('click', function() {
+                console.log("");
+                if ($(this).hasClass("active")) {
+                    $(this).removeClass("active");
+
+                    $(".nav-area .nav-button .down-arrow").removeClass("hidden");
+                    $(".nav-area .nav-button .up-arrow").addClass("hidden");
+                    $(this).next().addClass("hidden");
+                    $(this).next().removeClass("block");
+                } else {
+                    $(this).addClass("active");
+
+                    $(".nav-area .nav-button .down-arrow").addClass("hidden");
+                    $(".nav-area .nav-button .up-arrow").removeClass("hidden");
+                    $(this).next().addClass("block");
+                    $(this).next().removeClass("hidden");
+                }
+            });
+
+            $("body").click(function(e) {
+                if ($(e.target).parents(".nav-area").length < 1 && !$(e.target).hasClass(".nav-area")) {
+                    if ($(".nav-area .nav-button").hasClass("active")) {
+                        $(".nav-area .nav-button").trigger("click");
+                    }
+                }
+            });
+        });
+    </script>
+    <div class="loader-area">
+        <div class="loader"></div>
+    </div>
+    <div class="w-full relative">
+        <div class="hidden lg:block lg:mx-auto lg:w-[85%] xl:w-[75%]">
+            <div class="flex h-[100px] justify-between">
+                <div class="w-full flex items-center justify-between">
+                    <a href="/" class="flex items-center space-x-[.3125rem] hover:cursor-pointer">
+                        <img src="/img/logo.png" alt="logo" />
+                        <img src="/img/logo-text.png" alt="logo-text" />
+                    </a>
+                    <!-- menu -->
+                    <div class="flex items-center justify-between font-bold lg:text-[13px] xl:text-[15px] 2xl:text-[18px] text-[#323232] z-[99999]" id="headerMenu">
+                        <div class="group h-[100px] flex items-center mx-auto lg:px-[1em] xl:px-[1.1em] 2xl:px-[1.22em] hover:cursor-pointer">
+                            <a href="/certificate/info/leader" class="relative flex items-center h-full">
+                                <span>
+                                    자격증 소개
+                                </span>
+                            </a>
+                            <div class="hidden flex group-hover:flex w-full h-[60px] bg-[#f1f5f8] absolute top-[100px] left-0 justify-center shadow-[0_2px_10px_0px_rgba(0,0,0,0.5)]"></div>
+                            <div class="hidden flex group-hover:flex justify-center h-[60px] absolute top-[100px]">
+                                <div class="flex justify-start items-center space-x-[15px] py-[10px] divide-x-2">
+                                    <a href="/certificate/info/leader">
+                                        <span>자격증 소개</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group h-[100px] flex items-center mx-auto lg:px-[1em] xl:px-[1.1em] 2xl:px-[1.22em] hover:cursor-pointer">
+                            <a href="/education/info" class="relative flex items-center h-full">
+                                <span>
+                                    교육정보
+                                </span>
+                            </a>
+                            <div class="hidden flex group-hover:flex w-full h-[60px] bg-[#f1f5f8] absolute top-[100px] left-0 justify-center shadow-[0_2px_10px_0px_rgba(0,0,0,0.5)]"></div>
+                            <div class="hidden flex group-hover:flex justify-center h-[60px] absolute top-[100px]">
+                                <div class="flex justify-start items-center space-x-[15px] py-[10px] divide-x-2">
+                                    <a href="/education/info">
+                                        <span>교육정보</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group h-[100px] flex items-center mx-auto lg:px-[1em] xl:px-[1.1em] 2xl:px-[1.22em] hover:cursor-pointer">
+                            <a href="/application/step" class="relative flex items-center h-full">
+                                <span>
+                                    자격증 신청·조회
+                                </span>
+                            </a>
+                            <div class="hidden flex group-hover:flex w-full h-[60px] bg-[#f1f5f8] absolute top-[100px] left-0 justify-center shadow-[0_2px_10px_0px_rgba(0,0,0,0.5)]"></div>
+                            <div class="hidden flex group-hover:flex justify-center h-[60px] absolute top-[100px] left-[48%]">
+                                <div class="flex justify-start items-center space-x-[15px] py-[10px] divide-x-2">
+                                    <a href="/application/step">
+                                        <span>자격증 신청</span>
+                                    </a>
+                                    <a href="/certificate/search" class="pl-[15px]">
+                                        <span>자격증 조회</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group h-[100px] flex items-center mx-auto lg:px-[1em] xl:px-[1.1em] 2xl:px-[1.22em] hover:cursor-pointer">
+                            <a href="/board/content" class="relative flex items-center h-full">
+                                <span>
+                                    정보공개
+                                </span>
+                            </a>
+                            <div class="hidden flex group-hover:flex w-full h-[60px] bg-[#f1f5f8] absolute top-[100px] left-0 justify-center shadow-[0_2px_10px_0px_rgba(0,0,0,0.5)]"></div>
+                            <div class="hidden flex group-hover:flex justify-center h-[60px] absolute top-[100px] left-[50%]">
+                                <div class="flex justify-start items-center space-x-[15px] py-[10px] divide-x-2">
+                                    <a href="/board/content">
+                                        <span>자료실</span>
+                                    </a>
+                                    <a href="/board/safety" class="pl-[15px]">
+                                        <span>해외 안전공지</span>
+                                    </a>
+                                    <a href="/board/travel-alert-adjustment" class="pl-[15px]">
+                                        <span>해외 여행경보 조정</span>
+                                    </a>
+                                    <a href="/board/recruit" class="pl-[15px]">
+                                        <span>채용정보</span>
+                                    </a>
+                                    <a href="/stat" class="pl-[15px]">
+                                        <span>통계정보</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="group h-[100px] flex items-center mx-auto lg:px-[1em] xl:px-[1.1em] 2xl:px-[1.22em] hover:cursor-pointer">
+                            <a href="/board/notice" class="relative flex items-center h-full">
+                                <span>
+                                    열린광장
+                                </span>
+                            </a>
+                            <div class="hidden flex group-hover:flex w-full h-[60px] bg-[#f1f5f8] absolute top-[100px] left-0 justify-center shadow-[0_2px_10px_0px_rgba(0,0,0,0.5)]"></div>
+                            <div class="hidden flex group-hover:flex justify-center h-[60px] absolute top-[100px] left-[63%]">
+                                <div class="flex justify-start items-center space-x-[15px] py-[10px] divide-x-2">
+                                    <a href="/board/notice">
+                                        <span>공지사항</span>
+                                    </a>
+                                    <a href="/board/faq" class="pl-[15px]">
+                                        <span>자주하는 질문</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-[10px] lg:text-[10px] xl:text-[11px] 2xl:text-[15px]">
+                        
+                        <div class="flex items-center pr-[10px]">
+                            <img src="/img/login.png" alt="login" class="mr-[5px]" />
+                            <a href="/login">로그인</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="lg:hidden w-[90%] mx-auto">
+        <div class="flex items-center justify-between h-[65px]">
+            <a href="/" class="flex items-center space-x-[.3125rem]">
+                <img class="sm:w-[90%] lg:w-[100%]" src="/img/logo.png" alt="logo" />
+                <img class="sm:w-[90%] lg:w-[100%]" src="/img/logo-text.png" alt="logo-text" />
+            </a>
+            <div class="flex items-center">
+                <button class="w-[1.25em]" style="-webkit-tap-highlight-color: rgba(0,0,0,0);" onclick="openMobileMenu()">
+                    <img src="/img/hamburger.png" alt="hamburger" />
+                </button>
+                <div class="hidden gnb-mobile">
+                    <div class="flex justify-between header w-[100%] p-[15px] h-[65px] bg-[#00907f]">
+                        <div class="flex space-x-[5px]">
+                            
+                            <a class="flex items-center border-[#868686] bg-white rounded-[5px] p-[5px_10px]" href="#" onclick="alert('PC로 작업해 주세요.')">
+                                <img src="/img/login.png" alt="login" class="mr-[5px]"/>로그인
+                            </a>
+                            
+                            
+                        </div>
+                        <button class="text-black" onclick="closeMobileMenu()" aria-label="Close">
+                            <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="body flex justify-center h-[100%]">
+                        <div class="menu flex flex-col text-center w-[40%] bg-[#f4f5f6]">
+                            <div detail-id="certificateInfo">
+                                자격증 소개
+                            </div>
+                            <div detail-id="education">
+                                교육정보
+                            </div>
+                            <div detail-id="certificate">
+                                자격증 신청·조회
+                            </div>
+                            <div detail-id="information">
+                                정보공개
+                            </div>
+                            <div detail-id="openSquare">
+                                열린광장
+                            </div>
+                            <div class="h-full"></div>
+                        </div>
+                        <div class="menu-detail w-[60%] bg-[#ffffff]">
+                            <div detail-id="certificateInfo">
+                                <a href="/certificate/info/leader">
+                                    <div>
+                                        국외여행인솔자란
+                                    </div>
+                                </a>
+                                <a href="/certificate/info/procedure">
+                                    <div>
+                                        자격증 취득절차
+                                    </div>
+                                </a>
+                                <a href="/certificate/info/law">
+                                    <div>
+                                        법적근거 및 벌칙
+                                    </div>
+                                </a>
+                                <a href="/certificate/info/history">
+                                    <div>
+                                        자격제도 연혁
+                                    </div>
+                                </a>
+                            </div>
+                            <div detail-id="education">
+                                <a href="/education/info">
+                                    <div>
+                                        교육정보
+                                    </div>
+                                </a>
+                            </div>
+                            <div detail-id="certificate">
+                                <a href="/application/step">
+                                    <div>
+                                        자격증 신청
+                                    </div>
+                                </a>
+                                <a href="/certificate/search">
+                                    <div>
+                                        자격증 조회
+                                    </div>
+                                </a>
+                            </div>
+                            <div detail-id="information">
+                                <a href="/board/content">
+                                    <div>
+                                        자료실
+                                    </div>
+                                </a>
+                                <a href="/board/safety">
+                                    <div>
+                                        해외 안전공지
+                                    </div>
+                                </a>
+                                <a href="/board/travel-alert-adjustment">
+                                    <div>
+                                        해외 여행경보 조정
+                                    </div>
+                                </a>
+                                <a href="/board/recruit">
+                                    <div>
+                                        채용정보
+                                    </div>
+                                </a>
+                                <a href="/stat">
+                                    <div>
+                                        통계정보
+                                    </div>
+                                </a>
+                            </div>
+                            <div detail-id="openSquare">
+                                <a href="/board/notice">
+                                    <div>
+                                        공지사항
+                                    </div>
+                                </a>
+                                <a href="/board/faq">
+                                    <div>
+                                        자주하는 질문
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div>
+            
+    <style>
+        .sub-btn-active {
+            color: #000000;
+            background-color: #f1f5f8;
+            border: 1px solid #000000;
+        }
+
+        .list-circle {
+            counter-reset: li;
+            list-style-type: none;
+        }
+        .list-circle > li {
+            position: relative;
+            padding-left: 20px;
+        }
+        .list-circle > li:before {
+            content: counter(li);
+            counter-increment: li;
+            position: absolute;
+            left: 0;
+            top: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 16px;
+            width: 16px;
+            border: 1px solid;
+            border-radius: 50%;
+            padding-top: 2px;
+            font-size: 0.7em;
+            text-align: center;
+        }
+
+        @media (max-width: 1024px) {
+            .list-circle > li {
+                padding-left: 18px;
+            }
+            .list-circle > li:before {
+                width: 14px;
+                height: 14px;
+                top: 7px;
+                padding-top: 0;
+                font-size: 0.8em;
+            }
+        }
+        @media (min-width: 1280px) {
+            .list-circle > li {
+                padding-left: 25px;
+            }
+            .list-circle > li:before {
+                width: 18px;
+                height: 18px;
+            }
+        }
+
+        .list-hyphen {
+            list-style-type: none;
+        }
+        .list-hyphen > li {
+            position: relative;
+            padding-left: 10px;
+        }
+        .list-hyphen > li::marker {
+            content: '-';
+        }
+    </style>
+    <script>
+        $(document).ready(function(){
+            $(".con02-btn").on("click", function() {
+                $(".con02-sub, .con03-sub").hide();
+                $(".con02-sub-btn, .con03-sub-btn, .con03-btn").removeClass("sub-btn-active");
+                $(".con02").show();
+                $(".con03").hide();
+                $(this).addClass("sub-btn-active");
+            });
+
+            $(".con03-btn").on("click", function() {
+                $(".con02-sub, .con03-sub").hide();
+                $(".con02-sub-btn, .con03-sub-btn, .con02-btn").removeClass("sub-btn-active");
+                $(".con03").show();
+                $(".con02").hide();
+                $(this).addClass("sub-btn-active");
+            });
+
+            $(".con02-sub-btn").click(function () {
+                $(".con02-sub-btn").removeClass("sub-btn-active");
+                $(this).addClass("sub-btn-active");
+
+                let attr = $(this).attr("sub-type");
+
+                $(".con02-sub").hide();
+                $(".con02-sub[sub-type=\"" + attr + "\"]").show();
+            });
+
+            $(".con03-sub-btn").click(function () {
+                $(".con03-sub-btn").removeClass("sub-btn-active");
+                $(this).addClass("sub-btn-active");
+
+                let attr = $(this).attr("sub-type");
+
+                $(".con03-sub").hide();
+                $(".con03-sub[sub-type=\"" + attr + "\"]").show();
+            });
+        });
+    </script>
+    <div class="bg-[url('/img/certificationBanner.png')] bg-no-repeat bg-center bg-cover h-[210px] lg:h-[260px]">
+        <div class="tracking-normal text-white">
+            <div class="text-[25px] h-[160px] lg:h-[200px] flex justify-center lg:justify-start items-center lg:w-[85%] xl:w-[75%] mx-auto">
+                <span>TOUR CONDUCTOR LICENSE</span>
+            </div>
+            <div class="w-full h-[50px] lg:h-[60px] bg-black/20">
+                <div class="flex items-center lg:w-[85%] xl:w-[75%] h-full mx-auto">
+                    <div class="bg-[#313131] h-full w-[50px] hidden lg:flex items-center justify-center">
+                        <a href="/">
+                            <img src="/img/ico_home.png" alt="ico_home" />
+                        </a>
+                    </div>
+                    <div class="hidden lg:flex items-center justify-start w-full gap-1">
+                        <div class="flex items-center justify-center h-[50px] lg:h-[60px] w-1/4 max-w-[220px] bg-[#00907F] text-white font-bold">
+                            <span class="flex items-center justify-center text-[20px]">자격증 소개</span>
+                        </div>
+                    </div>
+                    <div class="flex lg:hidden relative w-full lg:w-fit h-full nav-area">
+                        <button class="flex items-center justify-between h-full w-full lg:w-[240px] bg-[#00907F] font-bold relative px-[20px] nav-button">
+                            <div class="w-[90%]">
+                                <span class="flex items-center justify-center text-[20px]">자격증 소개</span>
+                            </div>
+                            <div>
+                                <div class="down-arrow">
+                                    <svg fill="#ffffff" height="18px" width="18px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg"
+                                         viewBox="0 0 330 330" xml:space="preserve" transform="rotate(0)" stroke="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path id="XMLID_225_" d="M325.607,79.393c-5.857-5.857-15.355-5.858-21.213,0.001l-139.39,139.393L25.607,79.393 c-5.857-5.857-15.355-5.858-21.213,0.001c-5.858,5.858-5.858,15.355,0,21.213l150.004,150c2.813,2.813,6.628,4.393,10.606,4.393 s7.794-1.581,10.606-4.394l149.996-150C331.465,94.749,331.465,85.251,325.607,79.393z"></path> </g></svg>
+                                </div>
+                                <div class="hidden up-arrow">
+                                    <svg fill="#00907f" height="18px" width="18px" version="1.1" id="Layer_1"
+                                         xmlns="http://www.w3.org/2000/svg"
+                                         viewBox="0 0 330 330" xml:space="preserve" transform="rotate(0)"
+                                         stroke="#00907f"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path id="XMLID_225_" d="M325.607,79.393c-5.857-5.857-15.355-5.858-21.213,0.001l-139.39,139.393L25.607,79.393 c-5.857-5.857-15.355-5.858-21.213,0.001c-5.858,5.858-5.858,15.355,0,21.213l150.004,150c2.813,2.813,6.628,4.393,10.606,4.393 s7.794-1.581,10.606-4.394l149.996-150C331.465,94.749,331.465,85.251,325.607,79.393z"></path> </g></svg>
+                                </div>
+                            </div>
+                        </button>
+                        <div class="hidden absolute top-[50px] lg:top-[60px] left-0 w-full lg:w-[240px]">
+                            <div class="flex flex-col bg-white text-black shadow-lg">
+                                <a href="/certificate/info/leader" class="h-[60px] justify-center flex items-center border-b hover:bg-[#00907F] hover:text-[#ffffff]">국외여행인솔자란</a>
+                                <a href="/certificate/info/procedure" class="h-[60px] justify-center flex items-center border-b hover:bg-[#00907F] hover:text-[#ffffff]">자격증 취득절차</a>
+                                <a href="/certificate/info/law" class="h-[60px] justify-center flex items-center border-b hover:bg-[#00907F] hover:text-[#ffffff]">법적근거 및 벌칙</a>
+                                <a href="/certificate/info/history" class="h-[60px] justify-center flex items-center border-b hover:bg-[#00907F] hover:text-[#ffffff]">자격제도 연혁</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="w-[90%] lg:w-[85%] xl:w-[75%] mx-auto tracking-normal lg:text-[12px] xl:text-[13px] 2xl:text-[15px] mb-[100px]">
+        <div class="h-[80px] lg:h-[100px] flex items-center justify-center font-bold text-[22px] lg:text-[28px] border-b-2 border-black lg:border-0 text-[#323232]">
+            <span class="inline-block lg:hidden">자격증 취득절차</span>
+            <span class="hidden lg:inline-block">자격증 소개</span>
+        </div>
+        <div class="hidden lg:flex justify-between tracking-normal space-x-[5px] font-bold border-b-2 border-black text-[20px] text-[#2B2B2B]">
+            <button class="w-[350px] h-[70px] rounded-t-[15px] bg-[#F1F5F8] flex justify-center items-center" onclick="location.href = '/certificate/info/leader'">
+                <span>국외여행인솔자란</span>
+            </button>
+            <div class="w-[350px] h-[70px] rounded-t-[15px] bg-[#00907F] flex justify-center items-center text-white">
+                <span>자격증 취득절차</span>
+            </div>
+            <button class="w-[350px] h-[70px] rounded-t-[15px] bg-[#F1F5F8] flex justify-center items-center" onclick="location.href = '/certificate/info/law'">
+                <span>법적근거 및 벌칙</span>
+            </button>
+            <button class="w-[350px] h-[70px] rounded-t-[15px] bg-[#F1F5F8] flex justify-center items-center" onclick="location.href = '/certificate/info/history'">
+                <span>자격제도 연혁</span>
+            </button>
+        </div>
+        <div class="tracking-normal min-h-screen text-[14px] lg:text-[16px] xl:text-[18px]">
+            <div class="h-[120px] hidden lg:flex items-center font-bold text-[25px] text-[#2B2B2B]">
+                <span>자격증 취득절차</span>
+            </div>
+            <div class="flex flex-col lg:flex-row items-center justify-center font-bold lg:space-x-[10px] xl:space-x-[20px] space-y-2 lg:space-y-0 mt-[30px] lg:mt-0">
+                <div class="w-[100%] lg:w-[260px] xl:w-[310px] h-[60px] lg:h-[100px] xl:h-[140px] flex items-center bg-[#00907F] rounded-[5px] lg:rounded-[70px] px-0 lg:px-[20px]">
+                    <div class="hidden lg:flex lg:w-[70px] lg:h-[70px] 2xl:w-[100px] 2xl:h-[100px] rounded-full bg-white flex justify-center items-center">
+                        <img src="/img/step1.png" alt="step1" class="w-[90%] lg:w-[40px] 2xl:w-[50px]" />
+                    </div>
+                    <div class="ml-[10px] flex flex-row lg:flex-col items-center lg:items-baseline pb-0 lg:pb-[20px] lg:pt-[15px]">
+                        <div class="text-white/50 text-[24px] lg:text-[2.25rem] lg:text-[40px]">
+                            <span>01</span>
+                        </div>
+                        <div class="text-white text-[18px] lg:text-[20px] pl-[10px] lg:pl-0">
+                            <div class="leading-0 lg:leading-5 text-[20px] text-center">
+                                <div class="inline-block lg:block">자격요건 확인</div>
+                                <a href="#check">
+                                    <button class="mt-0 lg:mt-[7px] text-[16px] text-[#fff] bg-[#08594F] rounded-[10px] w-[60px] p-[3px] ">
+                                        <span>go</span><img src="/img/step_02_right_arrow.png" class="inline-block pl-[5px] w-[25px]" />
+                                    </button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <img src="/img/step-arrow.png" alt="step-arrow" />
+                </div>
+                <div class="w-[100%] lg:w-[260px] xl:w-[310px] h-[60px] lg:h-[100px] xl:h-[140px] flex items-center bg-[#56BC42] rounded-[5px] lg:rounded-[70px] px-0 lg:px-[20px] cursor-pointer">
+                    <div class="hidden lg:flex lg:w-[70px] lg:h-[70px] xl:w-[100px] xl:h-[100px] rounded-full bg-white flex justify-center items-center">
+                        <img src="/img/step1.png" alt="step1" class="w-[90%] lg:w-[40px] 2xl:w-[50px]" />
+                    </div>
+                    <div class="ml-[10px] flex flex-row lg:flex-col items-center lg:items-baseline p-0 lg:pb-[20px]">
+                        <div class="text-white/50 text-[24px] lg:text-[2.25rem] lg:text-[40px]">
+                            <span>02</span>
+                        </div>
+                        <div class="text-white text-[18px] lg:text-[20px] pl-[10px] lg:pl-0">
+                            <div class="leading-0 lg:leading-5 text-[20px] text-center">
+                                <div class="inline-block lg:block">교육 접수</div>
+                                <a href="/education/info">
+                                    <button class="mt-0 lg:mt-[7px] text-[16px] text-[#fff] bg-[#397A2C] rounded-[10px] w-[60px] p-[3px] ">
+                                        <span>go</span><img src="/img/step_02_right_arrow.png" class="inline-block pl-[5px] w-[25px]" />
+                                    </button>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <img src="/img/step-arrow.png" alt="step-arrow" />
+                </div>
+                <div class="w-[100%] lg:w-[260px] xl:w-[310px] h-[60px] lg:h-[100px] xl:h-[140px] flex items-center bg-[#E4AE1A] rounded-[5px] lg:rounded-[70px] px-0 lg:px-[20px]">
+                    <div class="hidden lg:flex lg:w-[70px] lg:h-[70px] xl:w-[100px] xl:h-[100px] rounded-full bg-white flex justify-center items-center">
+                        <img src="/img/step1.png" alt="step1" class="w-[90%] lg:w-[40px] 2xl:w-[50px]" />
+                    </div>
+                    <div class="ml-[10px] flex flex-row lg:flex-col items-center lg:items-baseline p-0 lg:pb-[20px] lg:pt-[10px]">
+                        <div class="text-white/50 text-[24px] lg:text-[2.25rem] lg:text-[40px]">
+                            <span>03</span>
+                        </div>
+                        <div class="text-white text-[18px] lg:text-[20px] pl-[10px] lg:pl-0">
+                            <p class="leading-5">
+                                교육이수<br />
+                                <span class="mt-[5px] text-[14px] lg:text-[16px]">(소양·양성)</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden lg:block">
+                    <img src="/img/step-arrow.png" alt="step-arrow" />
+                </div>
+                <div class="w-[100%] lg:w-[260px] xl:w-[310px] h-[60px] lg:h-[100px] xl:h-[140px] flex items-center bg-[#435A7C] rounded-[5px] lg:rounded-[70px] px-0 lg:px-[20px]">
+                    <div class="hidden lg:flex lg:w-[70px] lg:h-[70px] xl:w-[100px] xl:h-[100px] rounded-full bg-white flex justify-center items-center">
+                        <img src="/img/step1.png" alt="step1" class="w-[90%] lg:w-[40px] 2xl:w-[50px]" />
+                    </div>
+                    <div class="ml-[10px] flex flex-row lg:flex-col items-center lg:items-baseline pb-0 lg:pb-[20px]">
+                        <div class="text-white/50 text-[24px] lg:text-[2.25rem] lg:text-[40px]">
+                            <span>04</span>
+                        </div>
+                        <div class="text-white text-[18px] lg:text-[20px] pl-[10px] lg:pl-0">
+                            <span>자격증 신청</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="check" class="flex items-start lg:items-center flex-col lg:flex-row justify-between lg:h-[120px] border-y mt-[50px] p-[10px] lg:p-0">
+                <div class="flex flex-col lg:flex-row w-[100%]">
+                    <div class="font-bold min-w-[210px]">
+                        <span class="py-[10px] border-b-2 border-[#00907f] text-[20px] lg:text-[25px]">01.</span>
+                        <span class="text-[#00907f] text-[18px] lg:text-[22px] main-sub-text">관광통역안내사</span>
+                    </div>
+                    <div class="ml-[42px] leading-[30px] lg:leading-[40px]"><span class="text-[#A50C39] underline font-bold">별도의 교육이수 없이</span> 자격증 신청이 가능합니다.</div>
+                </div>
+                <button class="flex items-center justify-center bg-[#5B7AA7] rounded-[10px] lg:rounded-[999px] h-[40px] lg:h-[50px] text-[#fff] lg:text-[18px] w-[200px] ml-[42px] lg:ml-[50px] lg:ml-0" onclick="location.href='/application/step'">
+                    자격증신청하기
+                </button>
+            </div>
+            <div class="flex items-start lg:items-center flex-col lg:flex-row justify-between lg:h-[120px] border-b p-[10px] lg:p-0 con-m02">
+                <div class="flex flex-col lg:flex-row w-[100%]">
+                    <div class="font-bold min-w-[210px]">
+                        <span class="py-[10px] border-b-2 border-[#00907f] text-[20px] lg:text-[25px]">02.</span>
+                        <span class="text-[#00907f] text-[18px] lg:text-[22px] main-sub-text">소양교육 대상자</span>
+                    </div>
+                    <div class="ml-[42px] leading-[30px] lg:leading-[40px]">
+                        <span class="text-[#A50C39] underline font-bold">여행업체에서 6개월 이상 근무</span>하고
+                        <span class="text-[#A50C39] underline font-bold">해외여행경험</span>이 있는자
+                    </div>
+                </div>
+                <button class="flex items-center justify-center bg-[#5B7AA7] rounded-[10px] lg:rounded-[999px] h-[40px] lg:h-[50px] text-[#fff] lg:text-[18px] w-[200px] ml-[42px] lg:ml-[50px] lg:ml-0 con02-btn">
+                    자세히보기
+                </button>
+            </div>
+            <div class="pl-[50px] lg:pl-[250px] border-b pb-[20px] hidden con02">
+                <div class="leading-[30px] lg:leading-[40px]">
+                    <p>소양교육 대상자는 다음과 같은 서류를 확인합니다. (단,<span class="text-red-500 font-bold">공공기관에서 발행</span>한 서류만 인정합니다)</p>
+                    <div class="mb-[10px] pl-[8px] lg:pl-[10px]">
+                        <ul class="list-circle mb-[10px]">
+                            <li>관광사업등록증(업종 '여행업' 확인)</li>
+                            <li>
+                                <span>①의 여행업체에서 6개월(180일)이상 근무한 사실이 확인되는 서류(예: 4대 보험 관련 서류)</span>
+                                <div>
+                                    <p class="mb-[10px] space-y-[5px] lg:space-y-0">
+                                        <button class="px-[15px] bg-[#5B7AA7] text-white rounded-lg lg:text-[16px] con02-sub-btn" sub-type="1">국내 여행업체 대표, 임원 등</button>
+                                        <button class="px-[15px] bg-[#5B7AA7] text-white rounded-lg lg:text-[16px] con02-sub-btn" sub-type="2">파견근로자/일용직 근로자(프리랜서)</button>
+                                    </p>
+                                    <div class="hidden con02-sub" sub-type="1">
+                                        <p>여행업체 대표 또는 임원으로 4대 보험 관련 서류 제출이 불가한 경우 아래의 서류를 통해 증빙 가능합니다.</p>
+                                        <ul class="list-disc pl-[20px]">
+                                            <li>
+                                                <span>대표의 경우</span>
+                                                <ul class="list-hyphen">
+                                                    <li>관광사업등록일로부터 6개월 이상 근무한 사실이 확인되는 서류</li>
+                                                    <li>부가세과세표준증명원(6개월 이상)</li>
+                                                </ul>
+                                            </li>
+                                            <li>
+                                                <span>임원의 경우</span>
+                                                <ul class="list-hyphen">
+                                                    <li>6개월 이상 재직한 사실이 확인되는 법인등기부등본</li>
+                                                </ul>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="hidden con02-sub" sub-type="2">
+                                        <ul class="list-disc pl-[20px]">
+                                            <li>여행업체에서 6개월 이상 근무한 사실 또는 근무한 여행업체의 재직증명서를 <span class="text-[#ff0000]">공증서류</span>로 제출합니다.</li>
+                                            <li>일용직 근로자(프리랜서)의 경우 고용보험 일용근로내역서로 제출 가능하며 근로일수가 120일 이상인 경우 인정됩니다.</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </li>
+                            <li>여권 사본 또는 출입국사실증명서(해외여행경험이 확인되는 서류)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-start lg:items-center flex-col lg:flex-row justify-between lg:h-[120px] p-[10px] lg:p-0">
+                <div class="flex flex-col lg:flex-row w-[100%]">
+                    <div class="font-bold min-w-[210px]">
+                        <span class="py-[10px] border-b-2 border-[#00907f] text-[20px] lg:text-[25px]">03.</span>
+                        <span class="text-[#00907f] text-[18px] lg:text-[22px] main-sub-text">양성교육 대상자</span>
+                    </div>
+                    <div class="ml-[42px] leading-[30px] lg:leading-[40px]">
+                        <span class="text-[#A50C39] underline font-bold">특수목적고등학교</span> 또는
+                        <span class="text-[#A50C39] underline font-bold">특성화고등학교</span>에서 <span class="text-[#A50C39] underline font-bold">관광관련학과를 졸업</span>한자 및
+                        <span class="text-[#A50C39] underline font-bold">전문대학 이상</span>의 학교에서
+                        <span class="text-[#A50C39] underline font-bold">관광관련학과를 졸업</span>한 자 또는 <span class="text-[#A50C39] underline font-bold">졸업예정</span>자
+                    </div>
+                </div>
+                <button class="flex items-center justify-center bg-[#5B7AA7] rounded-[10px] lg:rounded-[999px] h-[40px] lg:h-[50px] text-[#fff] lg:text-[18px] w-[200px] ml-[42px] lg:ml-[50px] lg:ml-0 con03-btn">
+                    자세히보기
+                </button>
+            </div>
+            <div class="pl-[50px] lg:pl-[250px] border-b pb-[20px] hidden con03 mb-[10px]">
+                <div class="leading-[30px] lg:leading-[40px]">
+                    <p>양성교육 대상자는 아래와 같은 서류를 확인합니다.</p>
+                    <div class="mb-[10px] pl-[8px] lg:pl-[10px]">
+                        <p>- 졸업예정증명서 또는 졸업증명서</p>
+                        <div class="pl-[8px] lg:pl-[14px]">
+                            <p class="mb-[10px] space-y-[5px] lg:space-y-0">
+                                <button class="px-[15px] bg-[#5B7AA7] text-white rounded-lg lg:text-[16px] con03-sub-btn" sub-type="1">졸업학교의 범위 </button>
+                                <button class="px-[15px] bg-[#5B7AA7] text-white rounded-lg lg:text-[16px] con03-sub-btn" sub-type="2">관광 관련학과의 범위</button>
+                                <button class="px-[15px] bg-[#5B7AA7] text-white rounded-lg lg:text-[16px] con03-sub-btn" sub-type="3">관광 관련학과 전공자의 범위</button>
+                            </p>
+                            <div class="hidden con03-sub" sub-type="1">
+                                <p>양성교육대상자의 졸업학교의 범위는 아래와 같습니다.</p>
+                                <ul class="list-disc pl-[30px]">
+                                    <li>일반대학, 전문대, 대학원, 학점은행제 등</li>
+                                    <li>특수목적고등학교 또는 특성화고등학교</li>
+                                </ul>
+                            </div>
+                            <div class="hidden con03-sub" sub-type="2">
+                                <p>양성교육대상자의 관광 관련학과 인정 범위는 다음과 같습니다.</p>
+                                <ul class="list-circle pl-[10px]">
+                                    <li>관광학과, 관광외국어학과, 호텔관광과, 관광경영학과 등</li>
+                                    <li>관광진흥법상 관광사업으로 포함되는 학과</li>
+                                    <li>단, 관광관련 전공 중 전공 명칭만으로 판단이 애매한 경우, 교육기관이 성적증명서를 근거로 교육기관별 관광관련학과 기준 전공 필수과목을 모두 이수한 경우에만 인정</li>
+                                </ul>
+                            </div>
+                            <div class="hidden con03-sub" sub-type="3">
+                                <p>양성교육대상자의 관광 관련학과 전공자 범위는 다음과 같습니다.</p>
+                                <ul class="list-circle pl-[10px]">
+                                    <li>관광관련학과를 전공한 자</li>
+                                    <li>관광관련학과를 복수전공한 자</li>
+                                    <li>관광관련학과를 부전공한 자(단, 부전공자인 경우 관광관련학과의 필수과목을 이수해야 하며 성적증명서, 졸업장 등 추가 제출 필요)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        </div>
+    </body>
+    
+    <footer>
+        <div class="tracking-normal">
+            <!--약관 -->
+            <div class="text-sm lg:text-[13px] lg:h-[3.125rem] bg-[#F1F5F8] flex items-center">
+                <div class="hidden lg:block w-[90%] xl:w-[75%] mx-auto text-center lg:text-left lg:text-[.9125rem] space-x-[.3125rem] lg:space-x-[.625rem] ">
+                    <span><a href="/policy/service">이용약관</a></span>
+                    <span>/</span>
+                    <span class="lg:underline text-red-500"><a href="/policy/privacy">개인정보처리방침</a></span>
+                    <span>/</span>
+                    <span><a href="/policy/email-no-spam">이메일무단수집거부</a></span>
+                    <span>/</span>
+                    <span><a href="/map">찾아오시는 길</a></span>
+                </div>
+                <div class="block lg:hidden w-[90%] mx-auto text-left space-y-[.625rem] m-2 text-left">
+                    <div class="space-x-[.1rem]">
+                        <span>
+                            <a href="/policy/service">이용약관</a>
+                        </span>
+                        <span>|</span>
+                        <span class="text-red-500">
+                            <a href="/policy/privacy">개인정보처리방침</a>
+                        </span>
+                        <span>|</span>
+                        <span>
+                            <a href="/policy/email-no-spam">이메일무단수집거부</a>
+                        </span>
+                    </div>
+                    <div>
+                        <span>
+                            <a href="/map">찾아오시는 길</a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <!-- 정보 -->
+            <div class="bg-[#414B57] text-white">
+                <div class="flex items-center lg:h-[8.125rem] w-[90%] xl:w-[75%] mx-auto">
+                    <!-- left -->
+                    <div class="mr-[2.5rem] hidden lg:block">
+                        <img src="/img/footer-logo.png" alt="footer-logo" />
+                    </div>
+                    <!-- right -->
+                    <div class="space-y-[.1875rem] text-left w-[100%] lg:w-[85%] m-2 lg:mx-auto text-xs lg:text-sm lg:text-[.9125rem]">
+                        <div>
+                            <span>(04158) 서울시 마포구 마포대로 49 성우빌딩 1206호 </span>
+                        </div>
+                        <div class="hidden lg:block">
+                            <span>· 전화 02-6200-3916</span>
+                            <span>&nbsp;&nbsp;(업무시간 : 평일 9시 ~ 18시/점심시간 : 12시 ~ 13시/주말 및 공휴일 휴무)</span>
+                            <span>· 팩스 02-752-8694</span>
+                            <span>· 이메일 tc@kata.or.kr</span>
+                        </div>
+                        <div class="block lg:hidden">
+                            <span class="block">(업무시간 : 평일 9시 ~ 18시/점심시간 : 12시 ~ 13시/주말 및 공휴일 휴무)</span>
+                            <span class="block">· 전화 02-6200-3916 · 팩스 02-752-8694 · 이메일 tc@kata.or.kr</span>
+                        </div>
+                        <div>
+                            <span>Copyright ⓒKATA. All rights reserved.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</html>
