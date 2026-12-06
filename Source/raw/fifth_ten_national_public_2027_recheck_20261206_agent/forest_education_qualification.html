@@ -1,0 +1,2185 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+	<head>
+		<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no">
+		<title>숲교육 포털</title>
+		<!-- favicon -->
+		<link rel="shortcut icon" href="/images/favicon.ico">
+		<!-- css -->
+		<link rel="stylesheet" href="/css/layout.css?v=20261206_16:16:20">
+		<link rel="stylesheet" href="/css/default.css?v=20261206_16:16:20">
+		<link rel="stylesheet" href="/css/sub.css?v=20261206_16:16:20">
+		<link rel="stylesheet" href="/css/plugin/swiper-bundle.min.css?v=20261206_16:16:20">
+	    <link rel="stylesheet" href="/css/plugin/jquery.modal.css?v=20261206_16:16:20">
+	    <link rel="stylesheet" href="/css/plugin/jquery-ui.css?v=20261206_16:16:20">
+		
+	    <!-- script -->
+	    <script src="/js/jquery-3.6.0.min.js?v=20261206_16:16:20"></script>
+	    <script src="/js/jquery-ui-1.13.2.custom.min.js?v=20261206_16:16:20"></script>
+	    <script src="/js/jquery.mousewheel.min.js?v=20261206_16:16:20"></script>
+	    <script src="/js/plugin/jquery.modal.js?v=20261206_16:16:20"></script>
+	    <script src="/js/tui-tree.min.js?v=20261206_16:16:20"></script>
+	    <script src="/js/style.js?v=20261206_16:16:20"></script>
+		<script src="/js/plugin/swiper-bundle.min.js?v=20261206_16:16:20"></script>
+		<script src="/js/common.js?v=20261206_16:16:20"></script>
+		<!-- daum 지도 api key -->
+		<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=4a30211e89079b81660d4237d370f900&libraries=services"></script>
+		<script src="//t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+		
+		<script>
+		function fn_fepsCopyUrl(){
+			const url = window.location.href;
+			navigator.clipboard.writeText(url);
+       		alert("URL이 복사되었습니다.");
+		}
+		function fn_print(){
+			window.print();
+		}
+		
+		var nowZoom = 100;   // 현재 배율
+		var minZoom = 70;    // 최소 배율
+		var maxZoom = 150;   // 최대 배율
+		var step = 10;       // 확대/축소 단위(%)
+		var zoomControl = {
+			// 초기 실행 시: 저장된 세션 값 불러오기
+			init: function () {
+				if (sessionStorage.getItem('zoomLevel')) {
+					nowZoom = parseInt(sessionStorage.getItem('zoomLevel'));
+					zoomControl.applyZoom();
+				}
+				zoomControl.updateText();
+			},
+			
+			// 확대 (+)
+			zoomIn: function () {
+				if (nowZoom < maxZoom) {
+					nowZoom += step; // 확대 단위만큼 증가
+					zoomControl.applyZoom();
+				} else {
+					alert("더 이상 확대할 수 없습니다."); // 최대 배율 도달
+				}
+				zoomControl.updateText();
+			},
+			
+			// 축소 (-)
+			zoomOut: function () {
+				if (nowZoom > minZoom) {
+					nowZoom -= step; // 축소 단위만큼 감소
+					zoomControl.applyZoom();
+				} else {
+					alert("더 이상 축소할 수 없습니다."); // 최소 배율 도달
+				}
+				zoomControl.updateText();
+			},
+			
+			// 초기화 (100%)
+			zoomReset: function () {
+				nowZoom = 100; // 원래 크기로 초기화
+				zoomControl.applyZoom();
+				zoomControl.updateText();
+			},
+			
+			// 실제 확대/축소 적용
+			applyZoom: function () {
+				var ua = navigator.userAgent.toLowerCase();
+
+				if (ua.indexOf("firefox") >= 0) {
+					// Firefox는 CSS transform 으로 처리 (zoom 미지원)
+					$('body').css({
+						'transform': 'scale(' + (nowZoom / 100) + ')',
+						'transform-origin': '0 0'
+					});
+				} else {
+					// 크롬, 엣지, 등은 zoom 속성 사용
+					document.body.style.zoom = nowZoom + "%";
+				}
+				
+				// 현재 배율을 세션에 저장 → 새로고침해도 유지
+				sessionStorage.setItem('zoomLevel', nowZoom);
+			},
+			
+			// 화면에 배율 텍스트 업데이트
+			updateText: function () {
+				$('#zoom-text').text(nowZoom + "%");
+			}
+		};
+
+		$(document).ready(function () {
+			zoomControl.init();
+		});
+		</script>
+		
+		<!-- 폰트 preload -->
+		<link rel="preload" href="/fonts/PretendardGOV/PretendardGOV-Regular.subset.woff2" as="font" type="font/woff2" crossorigin>
+		<link rel="preload" href="/fonts/PretendardGOV/PretendardGOV-Medium.subset.woff2"  as="font" type="font/woff2"crossorigin>
+		<link rel="preload" href="/fonts/PretendardGOV/PretendardGOV-Bold.subset.woff2"    as="font" type="font/woff2" crossorigin>
+		
+	</head>
+	<body>
+		<!-- 백그라운드 없는 버전 -->
+		<div id="loadingBar" class="loading-overlay" style="background:none">
+			<div class="spinner"></div>
+			<span class="sr-only">페이지 로딩 중입니다...</span>
+		</div>
+		<!-- 백그라운드 있는 버전 -->
+		<div id="loadingBarBg" class="loading-overlay">
+			<div class="spinner"></div>
+			<span class="sr-only">페이지 로딩 중입니다...</span>
+		</div>
+		<div id="wrap">
+			
+
+
+
+
+
+
+
+
+
+
+
+<script>
+//로그아웃
+//로그인페이지이동
+function fn_loginPage(){
+	location.href="/nlrv/com/login.do";
+}
+//로그아웃
+function fn_logout(){
+	if(confirm("로그아웃 하시겠습니까?")){
+		location.href="/nlrv/com/actionLogout.do";
+	}
+}
+//회원가입
+function fn_mmberSbscrPage(){
+	location.href="/acc/sbr/selectMmberSbscrAgreeView.do";
+}
+
+/* ANY-ID Adaptor */
+var anyidAdaptor = anyidAdaptor || {};
+
+/* ANY-ID 로그인 버튼 */
+anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+    endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+    var baseUrl = window.location.origin + "/" + "oidc/auth";
+    anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues)
+}
+
+/* ANY-ID 로그인 버튼 */
+anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+    var subUrl = "";
+    if (endPoint && endPoint.trim() !== "") {
+        subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+    }
+    if (!acrValues && acrValues.trim() == "") {
+        acrValues = "3" 
+    }
+    if (acrValues && acrValues.trim() !== "") {
+        if(subUrl == ""){
+            subUrl = "?";
+        }else{
+            subUrl = subUrl + "&";
+        }
+        subUrl = subUrl + "acrValues=" + acrValues;
+    }
+    window.location.replace(baseUrl+subUrl);
+}
+
+function fn_login(flag) {
+    // ✅ 세션에 동적 flag 저장
+    $.post("/acc/sbr/saveAnyIdFlag.do", { flag: flag }, function(){});
+    
+    // ✅ 여기서 간편인증 시작
+    anyidAdaptor.ssoLoginPage('', '3');
+}
+
+let sessionDuration = 3599; // 60분
+let remainingTime = sessionDuration;
+let timerInterval = null;
+const isLoggedIn = false;
+
+if (isLoggedIn) {
+	//페이지 로드 시 타이머 시작
+	window.onload = function() {
+	startSessionTimer();
+	};
+}
+
+function startSessionTimer() {
+updateDisplay(remainingTime);
+
+timerInterval = setInterval(function() {
+    remainingTime--;
+
+    if (remainingTime <= 0) {
+        clearInterval(timerInterval);
+        updateDisplay(0);
+        window.location.href = "/nlrv/com/actionLogout.do";
+        alert("세션이 만료되어 로그아웃됩니다.");
+    } else {
+        updateDisplay(remainingTime);
+    }
+}, 1000);
+}
+
+function updateDisplay(seconds) {
+let m = Math.floor((seconds % 3600) / 60);
+let s = seconds % 60;
+
+const formattedTime =
+    String(m).padStart(2, '0') + ":" +
+    String(s).padStart(2, '0');
+
+  // PC용 표시
+  const pcEl = document.getElementById("leftTimeInfo");
+  if (pcEl) pcEl.textContent = formattedTime;
+
+  // 모바일용 표시
+  const mobileEl = document.getElementById("leftTimeMobileInfo");
+  if (mobileEl) mobileEl.textContent = formattedTime;
+}
+
+window.fn_extendSession = function() {
+  remainingTime = sessionDuration;
+  updateDisplay(remainingTime);
+};
+
+//통합검색
+function fn_naviTotalSearch(){
+	var searchInputWord = $('#naviSearchInputWord').val().trim();
+	if(searchInputWord == null || searchInputWord == ''){
+		alert("검색어를 입력해주세요.");
+		return false;
+	}
+	
+	document.naviTotalSearchForm.action = "/selectGnrlSrchView.do";
+	document.naviTotalSearchForm.submit();
+}
+</script>
+<!-- 건너뛰기 링크 영역 -->
+        <div id="skip-link">
+            <a href="#gnb">메뉴 바로가기</a>
+            <a href="#contents">본문 바로가기</a>
+        </div><!-- //건너뛰기 링크 영역 -->
+
+        <!-- 공식배너 영역 -->
+        <div id="masthead">
+            <div class="inner">
+                <span class="nuri-txt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+                <div class="top-actions">
+                	 
+	                	<a href="javascript:void(0);" class="btn-navi login" onclick="javascript:fn_login('login');return false;">
+							<i class="iconoir-log-in small"></i>로그인
+						</a>
+						<a href="javascript:void(0);" class="btn-navi join" onclick="fn_mmberSbscrPage();return false;">
+							<i class="iconoir-user-plus small"></i>회원가입
+						</a>
+                	
+					
+                </div>
+            </div>
+        </div>
+        
+		
+        <!-- //공식배너 영역 -->
+        
+<header id="header">
+	<!-- 헤더 컨텐츠 영역  -->
+          	<div class="header-in">
+              	<div class="header-container">
+                  	<div class="inner">
+						<div class="header-branding">
+
+							<!-- CI 영역 -->
+							<h1 class="logo">
+								<a href="/nlrv/usr/main.do">
+									<span class="sr-only">숲교육포털</span>
+								</a>
+							</h1><!-- //CI 영역 -->
+							
+							<!-- 아이콘버튼 영역 -->
+							<div class="header-actions">
+								<button type="button" class="btn-navi sch" title="통합검색 레이어 열기" id="btn-open-search" aria-controls="total-search-wrap" aria-expanded="false">
+									<i class="iconoir-search"></i>통합검색
+								</button>
+								<button type="button" class="btn-navi sitemap">
+									<i class="iconoir-menu"></i>사이트맵
+								</button>
+								<button type="button" class="btn-navi all" aria-controls="mobile-nav">
+								<i class="iconoir-menu"></i>전체메뉴
+								</button>
+							</div><!-- //아이콘버튼 영역 -->
+							
+							<!-- 사이트맵 영역 -->
+							<div class="sitemap-wrap">
+								<div class="inner">
+									<h2 class="sr-only">전체 사이트맵</h2>
+									<ul class="sitemap-menu">
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">숲교육포털 안내</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=36&menuId=001001">숲교육포털 소개</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">숲교육 프로그램</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/fep/pls/selectAlPrgrmList.do?menuId=003001">프로그램 찾기</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/fep/fcp/selectUsrCrtfcPrgrmPbannInfoView.do">인증 프로그램 신청 안내</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=48&menuId=003004">학교숲교육 신청 안내</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">숲교육 시설</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=45&menuId=002006">시설 유형 소개</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/eis/ils/selectAlEdctnInsttList.do?menuId=002001">시설 현황</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/eis/ils/selectEdctnInsttMapList.do?menuId=002002">시설 찾기</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">산림교육전문가</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=46&menuId=007001">산림교육전문가 소개</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=47&menuId=007002">양성기관 소개</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/tim/etm/selectTrnsRcrtPbannList.do">교육생 모집공고</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">콘텐츠</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000005&menuId=006002">매뉴얼·참고자료</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000008&menuId=006004">교수·학습 자료</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/vrc/selectVideoRsrmCntnsList.do">동영상 교육 콘텐츠</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<div class="d1-menu">
+														<a href="javascript:void(0);">소통공간</a>
+														
+													</div>
+													<ul class="d2-menu">
+														
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000002&menuId=004001">공지사항</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/pot/bbs/selectFaqBbrssList.do?menuId=004002">자주하는 질문 (FAQ)</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/contentViewer.do?cntnsId=44&menuId=004003">숲교육 통계</a></li>
+		                                                   
+		                                                
+		                                                   
+															  <li><a href="/obm/obp/selectOprtnBsnssPbannList.do?menuId=004006">운영사업공고</a></li>
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+		                                                   
+		                                                
+													</ul>
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+									</ul>
+								</div>
+							</div><!-- //사이트맵 영역 -->
+							
+							<!-- 메인메뉴 : 데스크탑 -->
+							<nav class="main-menu" id="gnb">
+								<div class="inner">
+									<ul class="gnb-menu" aria-label="메인 메뉴">
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger ">숲교육포털 안내<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">숲교육포털 안내</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=36&menuId=001001">숲교육포털 소개</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger ">숲교육 프로그램<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">숲교육 프로그램</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																				<li><a href="/fep/pls/selectAlPrgrmList.do?menuId=003001">프로그램 찾기</a></li>
+																			
+																		
+																			
+																				<li><a href="/fep/fcp/selectUsrCrtfcPrgrmPbannInfoView.do">인증 프로그램 신청 안내</a></li>
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=48&menuId=003004">학교숲교육 신청 안내</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger ">숲교육 시설<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">숲교육 시설</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=45&menuId=002006">시설 유형 소개</a></li>
+																			
+																		
+																			
+																				<li><a href="/eis/ils/selectAlEdctnInsttList.do?menuId=002001">시설 현황</a></li>
+																			
+																		
+																			
+																				<li><a href="/eis/ils/selectEdctnInsttMapList.do?menuId=002002">시설 찾기</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger selected">산림교육전문가<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">산림교육전문가</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=46&menuId=007001">산림교육전문가 소개</a></li>
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=47&menuId=007002">양성기관 소개</a></li>
+																			
+																		
+																			
+																				<li><a href="/tim/etm/selectTrnsRcrtPbannList.do">교육생 모집공고</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger ">콘텐츠<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">콘텐츠</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																				<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000005&menuId=006002">매뉴얼·참고자료</a></li>
+																			
+																		
+																			
+																				<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000008&menuId=006004">교수·학습 자료</a></li>
+																			
+																		
+																			
+																				<li><a href="/vrc/selectVideoRsrmCntnsList.do">동영상 교육 콘텐츠</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+												<li>
+													<button type="button" class="gnb-main-trigger ">소통공간<i class="iconoir-nav-arrow-down"></i></button>
+													<!-- gnb-toggle-wrap -->
+													<div class="gnb-toggle-wrap">
+														<!-- gnb-main-list -->
+														<div class="gnb-main-list">
+															<!-- gnb-sub-list -->
+															<div class="gnb-sub-list single-list between">
+																<div class="gnb-sub-title">
+																	<p class="title">소통공간</p>
+																	<p class="text">숲과 교육이 만나는 공간</p>
+																</div>
+																<div class="gnb-sub-content">
+																	<ul>
+																		
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																				<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000002&menuId=004001">공지사항</a></li>
+																			
+																		
+																			
+																				<li><a href="/pot/bbs/selectFaqBbrssList.do?menuId=004002">자주하는 질문 (FAQ)</a></li>
+																			
+																		
+																			
+																				<li><a href="/contentViewer.do?cntnsId=44&menuId=004003">숲교육 통계</a></li>
+																			
+																		
+																			
+																				<li><a href="/obm/obp/selectOprtnBsnssPbannList.do?menuId=004006">운영사업공고</a></li>
+																			
+																		
+																			
+																		
+																			
+																		
+																			
+																		
+																	</ul>
+																</div>
+															</div><!-- //gnb-sub-list -->
+														</div><!-- //gnb-main-list -->
+													</div><!-- //gnb-toggle-wrap -->
+												</li>
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+											
+										
+									</ul>
+								</div>
+							</nav><!-- //메인메뉴 : 데스크탑 -->
+
+                      	</div><!-- //header-branding-->
+                  	</div><!-- inner -->
+                  	<div class="total-search-wrap" id="total-search-wrap">
+						<div class="inner">
+							<div class="search-box">
+								<div class="search-tit">
+									<p class="title">통합검색</p>
+								</div>
+								<div class="sch-form-wrap">
+									<div class="sch-input">
+										<form id="naviTotalSearchForm" name="naviTotalSearchForm" method="get" onsubmit="return false;">
+											<input type="text" id="naviSearchInputWord" name="searchInputWord" class="form-input large" placeholder="검색어를 입력해주세요." onkeydown="if(event.keyCode === 13){fn_naviTotalSearch();event.preventDefault();}">
+											<button type="button" onclick="fn_naviTotalSearch();return false;">
+												<span class="sr-only">검색</span>
+												<i class="iconoir-search xlarge"></i>
+											</button>
+										</form>
+									</div>
+								</div>
+								<button type="button" class="btn-close" id="btn-close-search">
+									<span class="sr-only">닫기</span>
+									<i class="iconoir-xmark xlarge"></i>
+								</button>
+							</div>
+						</div>
+					</div>
+              	</div><!-- header-container -->
+        	</div><!-- //헤더 컨텐츠 영역  -->
+    
+          	<!-- 메인메뉴 : 모바일 -->
+          	<nav id="mobile-nav" class="main-menu-mobile">
+            	<div class="gnb-wrap">
+					<!-- gnb-header -->
+					<div class="gnb-header">
+                		<!-- gnb-login -->
+                		<div class="gnb-login">
+                    		
+                    		
+                  				<button type="button" class="login" onclick="fn_loginPage();return false;"><i class="iconoir-log-in large"></i>로그인을 해주세요</button>
+                    		
+                		</div><!-- //gnb-login -->
+              		</div><!-- //gnb-header -->
+              
+              		<!-- gnb-body -->
+              		<div class="gnb-body">
+                		<!-- gnb-menu -->
+                		<div class="gnb-menu">
+                  			<div class="submenu-wrap">
+                    			
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">숲교육포털 안내</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=36&menuId=001001" class="gnb-sub-trigger">숲교육포털 소개</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">숲교육 프로그램</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+												
+													
+												
+													
+														<li><a href="/fep/pls/selectAlPrgrmList.do?menuId=003001" class="gnb-sub-trigger">프로그램 찾기</a></li>
+													
+												
+													
+														<li><a href="/fep/fcp/selectUsrCrtfcPrgrmPbannInfoView.do" class="gnb-sub-trigger">인증 프로그램 신청 안내</a></li>
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=48&menuId=003004" class="gnb-sub-trigger">학교숲교육 신청 안내</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">숲교육 시설</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=45&menuId=002006" class="gnb-sub-trigger">시설 유형 소개</a></li>
+													
+												
+													
+														<li><a href="/eis/ils/selectAlEdctnInsttList.do?menuId=002001" class="gnb-sub-trigger">시설 현황</a></li>
+													
+												
+													
+														<li><a href="/eis/ils/selectEdctnInsttMapList.do?menuId=002002" class="gnb-sub-trigger">시설 찾기</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">산림교육전문가</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=46&menuId=007001" class="gnb-sub-trigger">산림교육전문가 소개</a></li>
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=47&menuId=007002" class="gnb-sub-trigger">양성기관 소개</a></li>
+													
+												
+													
+														<li><a href="/tim/etm/selectTrnsRcrtPbannList.do" class="gnb-sub-trigger">교육생 모집공고</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">콘텐츠</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+														<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000005&menuId=006002" class="gnb-sub-trigger">매뉴얼·참고자료</a></li>
+													
+												
+													
+														<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000008&menuId=006004" class="gnb-sub-trigger">교수·학습 자료</a></li>
+													
+												
+													
+														<li><a href="/vrc/selectVideoRsrmCntnsList.do" class="gnb-sub-trigger">동영상 교육 콘텐츠</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+		                  				<div class="gnb-sub-list">
+		                      				<h2 class="sub-title">소통공간</h2>
+	                  						<ul>
+	                  							
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+												
+													
+														<li><a href="/pot/bbs/selectBbrssTwbbsList.do?bbrssId=B000000002&menuId=004001" class="gnb-sub-trigger">공지사항</a></li>
+													
+												
+													
+														<li><a href="/pot/bbs/selectFaqBbrssList.do?menuId=004002" class="gnb-sub-trigger">자주하는 질문 (FAQ)</a></li>
+													
+												
+													
+														<li><a href="/contentViewer.do?cntnsId=44&menuId=004003" class="gnb-sub-trigger">숲교육 통계</a></li>
+													
+												
+													
+														<li><a href="/obm/obp/selectOprtnBsnssPbannList.do?menuId=004006" class="gnb-sub-trigger">운영사업공고</a></li>
+													
+												
+													
+												
+													
+												
+													
+												
+											</ul>
+		                   				</div>
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  					
+                  				
+                  			</div>
+                		</div><!-- //gnb-menu -->
+              		</div><!-- //gnb-body -->
+              
+              		<!-- gnb-close -->
+              		<button type="button" id="close-nav">
+                		<i class="iconoir-xmark large"></i>
+                		<span class="sr-only">전체메뉴 닫기</span>
+              		</button><!-- //gnb-close -->
+
+           		</div><!-- //gnb-wrap -->
+          	</nav><!-- //메인메뉴 : 모바일 -->
+</header>
+			<div id="container">
+				<!-- breadcrumb -->
+				<nav class="breadcrumb-wrap" aria-label="현재 경로" id="breadcrumb">
+					<div class="inner">
+						<ol class="breadcrumb">
+							<li class="home"><a href="/nlrv/usr/main.do"><i class="iconoir-home-alt small"></i>홈</a></li>
+							
+								<li><a href="#">산림교육전문가</a></li>
+							
+								<li><a href="/contentViewer.do?cntnsId=46&menuId=007001">산림교육전문가 소개</a></li>
+							
+						</ol>
+						<div class="font-util">
+							<button type="button" onclick="zoomControl.zoomOut();">
+								<i class="iconoir-minus-circle"></i>
+								<span class="sr-only">화면크기 축소</span>
+							</button>
+							<span>화면크기 <em id="zoom-text">100%</em></span>
+							<button type="button" onclick="zoomControl.zoomIn();">
+								<i class="iconoir-plus-circle"></i>
+								<span class="sr-only">화면크기 확대</span>
+							</button>
+							<button type="button" onclick="zoomControl.zoomReset();">
+								<i class="iconoir-refresh small"></i>
+								<span class="sr-only">화면크기 초기화</span>
+							</button>
+						</div>
+					</div>
+				</nav><!-- breadcrumb -->
+				<div class="inner">
+					<div class="contents">
+						<!-- page-title -->
+						<div div class="page-title-wrap">
+							<h2 class="h-tit">산림교육전문가 소개</h2>
+							<ul class="h-util">
+								<li>
+									<button type="button" onclick="fn_fepsCopyUrl();" class="btn-copy">
+										<i class="iconoir-copy large"></i>
+										<span class="sr-only">현재 URL 복사</span>
+									</button>
+								</li>
+								<li>
+									<button type="button" onclick="fn_print();" class="btn-print">
+										<i class="iconoir-printing-page large"></i>
+										<span class="sr-only">프린트</span>
+									</button>
+								</li>
+	                        </ul>
+						</div><!-- //page-title -->
+						
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="contents"><!-- 산림교육전문가란? 영역 -->
+<div class="box-cont icon">
+<div class="box-top">
+<div class="icon-wrap"><img alt="" src="/images/sub/intro_expert.png" /></div>
+
+<div class="text-wrap">
+<div class="title">
+<p>산림교육전문가란?</p>
+
+<div class="btn-wrap"><a class="btn primary xsmall" href="/eis/ils/selectFtiEdctnInsttList.do?menuId=007002">양성기관 확인하기</a> <!-- <a href="javascript:void(0);" class="btn tertiary xsmall">산림교육전문가 모집공고 확인하기<i class="iconoir-arrow-right small"></i></a> --></div>
+</div>
+
+<p>자연휴양림, 유아숲체험원, 숲길 등에서 국민이 산림에 대한 지식을 습득하고 올바른 가치관을 가질 수 있도록 해설하거나 지도·교육하는 전문가로서 <strong class="underline">숲해설가, 유아숲지도사, 숲길등산지도사</strong>로 구분됩니다.</p>
+</div>
+</div>
+</div>
+<!-- //산림교육전문가란? 영역 --><!-- 산림교육전문가란? 영역-->
+
+<h3 class="cont-tit-h3">산림교육전문가란?</h3>
+
+<div class="indent">
+<h4 class="cont-tit-h4">종류 및 역할 <span class="text-size-medium text-point-gray">(산림교육법 제2조제2호)</span></h4>
+
+<div class="indent">
+<div class="box-txt2-wrap">
+<div class="box-txt2">
+<div class="title">숲해설가</div>
+
+<div class="text">
+<ul class="list-dash">
+	<li>
+	<div class="title">정의 :</div>
+
+	<div class="text">국민이 산림문화·휴양에 관한 활동을 통하여 산림에 대한 지식을 습득하고 올바른 가치관을 가질 수 있도록 해설하거나 지도·교육하는 사람</div>
+	</li>
+	<li>
+	<div class="title">역할 :</div>
+
+	<div class="text">자연휴양림, 수목원, 도시숲 등에서 국민들에게 숲에서 살아가는 다양한 생물의 이야기, 역할 등에 관한 지식을 전달.<br />
+	나무나 식물에 대한 생태적 지식을 포함하여 숲에 얽힌 역사, 숲과 인간과의 관계 등에 대해서 해설과 체험활동을 연계하여 이해하기 쉽도록 설명하고 지도ㆍ교육하는 역할 수행</div>
+	</li>
+</ul>
+</div>
+</div>
+
+<div class="box-txt2">
+<div class="title">유아숲지도사</div>
+
+<div class="text">
+<ul class="list-dash">
+	<li>
+	<div class="title">정의 :</div>
+
+	<div class="text">유아가 산림교육을 통하여 정서를 함양하고 전인적(全人的) 성장을 할 수 있도록 지도·교육하는 사람</div>
+	</li>
+	<li>
+	<div class="title">역할 :</div>
+
+	<div class="text">유아숲체험원에 배치되어 유아들의 정서 함양과 전인적 성장을 할 수 있도록 지도하고 교육함.<br />
+	숲생태에 대한 지식 뿐 아니라 유아에 대한 정서를 이해하고 숲에서의 체험활동을 통해 유아의 성장을 돕는 역할을 수행함</div>
+	</li>
+</ul>
+</div>
+</div>
+
+<div class="box-txt2">
+<div class="title">숲길등산지도사</div>
+
+<div class="text">
+<ul class="list-dash">
+	<li>
+	<div class="title">정의 :</div>
+
+	<div class="text">국민이 안전하고 쾌적하게 등산 또는 트레킹을 할 수 있도록 해설하거나 지도·교육하는 사람</div>
+	</li>
+	<li>
+	<div class="title">역할 :</div>
+
+	<div class="text">숲길에 배치되어 국민이 안전하고 쾌적하게 등산 또는 트레킹을 할 수 있도록 도와주며 건전한 등산문화 정착을 위한 다양한 등산서비스를 제공함.<br />
+	국민들이 단순히 숲을 오르는 것 뿐 아니라 지역의 역사, 문화를 체험하고 안전하게 경관을 즐기며 건강을 증진할 수 있도록 도와주는 역할을 수행함</div>
+	</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="cont-tit-wrap">
+<h4 class="cont-tit-h4">자격 취득 절차</h4>
+
+<p class="text-point-danger text-bold">※ 교육기간, 수강료, 모집시기 등은 양성기관 마다 상이</p>
+</div>
+
+<div class="indent">
+<ul class="box-txt3">
+	<li>
+	<div class="icon icon01"> </div>
+
+	<div class="text-wrap">
+	<div class="title">누구나 지원 가능하며, 연 1~2회 교육 진행</div>
+
+	<div class="text">
+	<ul class="list-dot text-small">
+		<li>학력, 경력, 연령 등 <span class="text-point-point text-medium">제한 사항 없음</span></li>
+		<li>2회의 경우 평균 상·하반기</li>
+	</ul>
+	</div>
+	</div>
+	</li>
+	<li>
+	<div class="icon icon02"> </div>
+
+	<div class="text-wrap">
+	<div class="title">모집시기에 맞춰 개별 접수</div>
+
+	<div class="text">
+	<ul class="list-dot text-small">
+		<li>양성기관마다 교육시기가 다름으로 <span class="text-point-point text-medium">세부일정 등은 기관에 문의 필수!</span></li>
+	</ul>
+	</div>
+	</div>
+	</li>
+	<li>
+	<div class="icon icon03"> </div>
+
+	<div class="text-wrap">
+	<div class="title">평균 교육기간</div>
+
+	<div class="text">
+	<ul class="list-dot text-small">
+		<li>숲해설가 <span class="text-point-point text-medium">4개월</span></li>
+		<li>유아숲지도사 <span class="text-point-point text-medium">5개월</span></li>
+		<li>숲길등산지도사 <span class="text-point-point text-medium">2개월</span></li>
+	</ul>
+	</div>
+	</div>
+	</li>
+	<li>
+	<div class="icon icon04"> </div>
+
+	<div class="text-wrap">
+	<div class="title">산림교육전문가 취득 방법: 양성과정 수료 + 평가 통과</div>
+
+	<div class="text">
+	<ul class="list-dot text-small">
+		<li>출석률 <span class="text-point-point text-medium">충족</span></li>
+		<li>교육 실습 <span class="text-point-point text-medium">30시간 이상</span></li>
+		<li>이론 및 실습의 평가점수 <span class="text-point-point text-medium">70점 이상</span></li>
+	</ul>
+	</div>
+	</div>
+	</li>
+</ul>
+</div>
+</div>
+<!-- //산림교육전문가란? 영역 --><!--  운영처 정보안내 영역 -->
+
+<div class="cont-wrap">
+<h3 class="cont-tit-h3">산림교육전문가 양성기관 정보안내</h3>
+
+<div class="indent">
+<p>숲교육포털에서 산림교육전문가 양성기관의 등록 정보와 위치를 확인할 수 있습니다.<br />
+자세한 프로그램 안내나 상담은 각 기관의 홈페이지 또는 공식 채널을 통해 확인하실 수 있습니다.</p>
+
+<div class="btn-wrap center mt20"><a class="btn primary large" href="/eis/ils/selectFtiEdctnInsttList.do?menuId=007002">양성기관 확인하기</a> <!-- <a href="javascript:void(0);" class="btn tertiary large">산림교육전문가 모집공고 확인하기<i class="iconoir-arrow-right"></i></a> --></div>
+</div>
+</div>
+<!-- //운영처 정보안내 영역 -->
+
+<div class="comment-btm-wrap text-right">
+<p>출처1. 산림교육법 시행령 제 9조</p>
+
+<p>출처2. 산림청 https://www.forest.go.kr</p>
+
+<p>출처3. (24.2.15)2024년도 산림교육전문가 양성기관 지정 계획 공고문</p>
+</div>
+</div>
+<!-- //#contents -->
+
+<script>
+	function fn_prgrmRqest(){
+		
+			alert("로그인이 필요한 서비스입니다. 로그인 후 이용해주세요.");
+		
+		
+	}
+</script>
+					</div>
+				</div>
+				<!-- 상단이동 버튼 영역 -->
+				<a href="javascript:void(0);" id="pagetop-btn">
+					<i class="iconoir-fast-arrow-up xlarge"></i>
+					<span class="sr-only">페이지 상단으로 이동</span>
+				</a>
+			</div>
+			
+
+ <!-- 푸터 영역 -->
+        <footer id="footer">
+			<div class="foot-quick">
+				<div class="inner">
+					<div class="link-wrap">
+						<!-- <button type="button" class="link" title="소속기관 레이어">소속기관 <i class="iconoir-plus"></i></button>
+						<button type="button" class="link" title="관련 누리집 레이어">관련 누리집 <i class="iconoir-plus"></i></button> -->
+						<button type="button" class="link" aria-expanded="false">관련 사이트 바로가기<i class="iconoir-plus"></i></button>
+						<ul class="link-list" style="display: none;">
+							<li>
+								<a href="https://forest.go.kr/kfsweb/kfs/idx/Index.do" target="_blank" title="새창 열림">
+									<i class="iconoir-open-new-window small"></i>산림청
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+          	<div class="inner">
+				<div class="f-logo">
+					<span class="sr-only">숲교육포털</span>
+				</div>
+				<div class="f-cnt">
+					<div class="f-info">
+						<p class="info-addr">
+							ⓘ 사용자 안내 및 시스템 관련 문의 : <strong>070-4903-5140</strong> (월~금 09:00~18:00, 공휴일 제외)<br/>
+				            ⓘ 산림청 대표전화 : <strong>042-481-1813</strong> 팩스 : 042-481-4173 <br/>
+				            (우)35208 대전광역시 서구 청사로 189 1동(산림청)<br/>
+						</p>
+					</div>
+					<!-- <div class="f-link">
+						<div class="link-go">
+							<a href="#">누리집 이용방법 <i class="iconoir-nav-arrow-right"></i></a>
+						</div>
+						<div class="link-sns">
+							<a href="#" class="instagram" target="_blank" title="새 창 열기">
+								<span class="sr-only">인스타그램</span>
+								<i class="iconoir-instagram large"></i>
+							</a>
+						</div>
+					</div> -->
+				</div>
+				<div class="f-btm">
+					<div class="f-btm-text">
+						<div class="f-menu">
+							<a href="/selectSiteUsTrmsView.do">이용약관</a>
+							<a href="/selectIninfCllctView.do" class="point">개인정보보호방침</a>
+							<!-- !수정필요 <a href="#">사이트맵</a> -->
+						</div>
+						<p class="f-copy">COPYRIGHTⒸ 산림청 SINCE 2025. ALL RIGHTS RESERVED.</p>
+					</div>
+					<div class="identifier">
+						<span class="logo"><span class="sr-only">산림청</span></span>
+						<span class="ban-txt">이 누리집은 산림청이 운영하는 숲교육포털입니다.</span>
+					</div>
+				</div>
+          	</div>
+        </footer><!-- //footer -->
+		</div>
+	<script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
+	<script type="text/javascript">
+	if(!wcs_add) var wcs_add = {};
+	wcs_add["wa"] = "1632453c03a5760";
+	if(window.wcs) {
+		wcs_do();
+	}
+	</script>
+	</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "checked_at_kst": "2026-12-06T16:21:29+09:00",
+  "official_sources": [
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=10144",
+      "path": "raw/kcp_clinical_2027_private_high_agent/pqi.html",
+      "sha256": "69e3871a808e651d6b298a36291a89f1e217959baa1da7d7e3fe5df801076096"
+    },
+    {
+      "url": "https://www.koreanpsychology.or.kr/psychology/license.html",
+      "path": "raw/kcp_clinical_2027_private_high_agent/koreanpsych_license.html",
+      "sha256": "f863569fe7302eb4c89577d25e023097dc1de6f35a9a90f49bfb13c0519165b7"
+    },
+    {
+      "url": "https://www.kcp.or.kr/new/page/sub02_3.asp",
+      "path": "raw/kcp_clinical_2027_private_high_agent/kcp_2027_schedule.html",
+      "sha256": "c4b7b5010ed656e75b99f3e9bc1934960396d67c2c73e239517d901a7c98a102"
+    }
+  ],
+  "evidence": {
+    "qualification_id": "P:2013-1527",
+    "qualification_name": "임상심리전문가",
+    "registration_number": "2013-1527",
+    "issuer": "(사)한국심리학회",
+    "operating_society": "한국임상심리학회",
+    "grade": "단일등급",
+    "official_cumulative_unique_holders": 2081,
+    "holder_count_as_of": "2023-02",
+    "pqi_2025_annual_acquirers_separate": 124,
+    "sittings": [
+      {
+        "stage": "필기",
+        "official_title": "임상심리전문가 자격시험(필기) 및 정신건강임상심리사 학습평가",
+        "exam_date": "2027-01-29",
+        "exam_date_raw": "일자 : 2027년 1월 29일(금)",
+        "phase": "written",
+        "location": "신수중학교(광흥창역 근처)"
+      },
+      {
+        "stage": "면접",
+        "official_title": "임상심리전문가 자격시험(면접)",
+        "exam_date": "2027-01-30",
+        "exam_date_raw": "일자 : 2027년 1월 30일(토)",
+        "phase": "practical_or_oral",
+        "location": "신수중학교(광흥창역 근처)"
+      }
+    ],
+    "registration_dates_published": false,
+    "result_dates_published": false
+  },
+  "event_dates": [
+    {
+      "phase": "written",
+      "exam_start": "2027-01-29",
+      "registration_start": null,
+      "registration_end": null,
+      "result_date": null
+    },
+    {
+      "phase": "practical_or_oral",
+      "exam_start": "2027-01-30",
+      "registration_start": null,
+      "registration_end": null,
+      "result_date": null
+    }
+  ],
+  "no_unpublished_dates_inferred": true,
+  "imported": true,
+  "outcome": {
+    "before": 10665,
+    "after": 10667,
+    "replaced": 0
+  }
+}

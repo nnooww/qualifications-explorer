@@ -1,0 +1,2110 @@
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, minimum-scale=1.0, user-scalable=yes">
+	<meta name="keywords" content="kaces, arte, 한국문화예술교육진흥원, 문화예술교육진흥원">
+	<meta name="description" content="문화예술교육을 통한 국민의 삶의 질 향상 ">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>알림마당 &gt; 공지사항 &gt; 목록</title>
+	<link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="/images/comm/favicon_72.png" type="image/png" sizes="72x72">
+	<link rel="apple-touch-icon" href="/images/comm/apple-touch-icon.png">
+
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/default.css">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/font.css">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/slick.css">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/popup.css">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/sub.css">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/2024_common.css?v=20261103-footer-layout-member-dropdown">
+	<link rel="stylesheet" type="text/css" href="/2024_new/css/2024_sub.css">
+	<link rel="stylesheet" type="text/css" href="/js/plugin/jquery/jquery-ui.1.13.2.min.css?_date=20260408">
+	<link rel="stylesheet" type="text/css" href="/css/search.css?_date=20171201">
+	
+
+	<script src="/2024_new/js/jquery-1.11.1.min.js"></script>
+	<script src="/js/plugin/jquery/jquery-ui.1.13.2.min.js?_date=20260408"></script>
+	<script src="/js/common/jquery.easing.1.3.js?_date=20171101"></script>
+	<script src="/js/common/main.js?_date=20171101"></script>
+	<script src="/js/common/jquery.d_tabMotionWideBanner.min.js?_date=20171101"></script>
+	<script src="/js/common/jquery.bxslider.min.js?_date=20171101"></script>
+	<script src="/js/plugin/validation/jquery.validate.min.js?_date=20171101"></script>
+	<script src="/js/plugin/validation/messages_ko.min.js?_date=20171101"></script>
+	<script src="/js/plugin/jquery/i18n/datepicker-ko.js?_date=20180301"></script>
+	<script src="/js/common/fwCommon.js?_date=20221230"></script>
+	<script src="/js/common/common.js?_date=20221230"></script>
+	<script src="/js/common/layer.js?_date=20171201"></script>
+	<script src="/js/kdlutil/file-util-1.0.js?_date=20180320"></script>
+	<script src="/js/common/ios-orientationchange-fix.js?_date=20200813"></script>
+	<script src="/js/common/jquery.rwdImageMaps.min.js?_date=20191106"></script>
+	<script src="/2024_new/js/slick.js"></script>
+	<script src="/2024_new/js/2024_common.js?v=20261103-member-dropdown"></script>
+
+	
+<script>
+        var anyidAdaptor = anyidAdaptor || {};
+
+
+
+
+
+
+
+        /*이용기관 수정 영역 Start*/
+        anyidAdaptor.orgLogin = function(data){
+            const params = new URLSearchParams(location.search);
+            $("#ssob").val(data.ssob);
+            $("#tag").val(params.get("tx"));
+            $("#frmLogin").attr("action", "/member/auth/anyidloginExe.do").submit();
+        }
+        /*이용기관 수정 영역 End*/
+
+
+        /*이용기관 문구수정 영역 Start*/
+        anyidAdaptor.JoinConfirm = function(){
+            // This browser callback has no trusted server-to-server assertion.
+            // Do not carry Any-ID response data into a URL or a popup.
+            window.location.replace("/member/auth/login.do");
+        }
+        /*이용기관 문구수정 영역 End*/
+        anyidAdaptor.agencyContextPath = "";
+
+
+        anyidAdaptor.success = function(data){
+            anyidAdaptor.orgLogin(data);
+        }
+
+        anyidAdaptor.ssoLoginPageSub = function(baseUrl, endPoint, acrValues){
+            var subUrl = "";
+
+            if (endPoint && endPoint.trim() !== "") {
+                subUrl = "?endPoint=" + encodeURIComponent(endPoint);
+            }
+
+            if (!acrValues && acrValues.trim() == "") {
+                acrValues = "3";
+            }
+
+            if (acrValues && acrValues.trim() !== "") {
+                if(subUrl == ""){
+                    subUrl = "?";
+                }else{
+                    subUrl = subUrl + "&";
+                }
+                subUrl = subUrl + "acrValues=" + acrValues;
+            }
+
+            window.location.replace(baseUrl+subUrl);
+        }
+
+        /**/
+        anyidAdaptor.ssoLogout = function(endPoint) {
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/ssoLogout";
+            baseUrl = baseUrl + "?endPoint=" + encodeURIComponent(endPoint);
+            window.location.replace(baseUrl);
+        }
+        /**/
+        anyidAdaptor.reAuthLevel = function(endPoint, acrValues){
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/reAuthLevel";
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+
+        }
+        /**/
+        anyidAdaptor.ssoLoginPage = function(endPoint, acrValues){
+            endPoint = typeof endPoint !== 'undefined' ? endPoint : "/";
+            var baseUrl = window.location.origin + anyidAdaptor.agencyContextPath + "/oidc/auth";
+            anyidAdaptor.ssoLoginPageSub(baseUrl, endPoint, acrValues);
+        }
+
+        /**/
+        anyidAdaptor.ssoSvcToSvc = function(url, endPoint){
+            var baseUrl = url + "/oidc/svcToSvc?endPoint=" + encodeURIComponent(endPoint);
+            window.open(baseUrl, "_blank");
+        }
+</script>
+
+
+	<script>
+		function getContextPath(){
+			return "";
+		}
+		$(function() {
+			var url = document.location.href,
+					title = document.title,
+					board_id = $("#board_id").val();
+			if(url.indexOf("board_id") == -1){
+				url +=	url.substring(url.length-2,url.length) == "do" ? "?board_id="+board_id : "&board_id="+board_id;
+			}
+
+			// 인쇄
+			$(".btnWrap .print").click(function() {
+				var _opener = window.open("/common/print.do", "", "width=1025, height=600, scrollbar=auto");
+			});
+			// 주소복사
+			$(".btnWrap .link").click(function() {
+				fnCopyURL(url);
+			});
+			// 페이지북
+			$(".shareFB").click(function() {
+				var menu_id = document.frmMenuId.menu_id.value;
+				/* KACES-CSR-4190, 웹 취약점 조치, 20211116, 조승배, url 파라미터 변조 방지 */
+				//fnToSNS("FACEBOOK", url, title, menu_id);
+				fnToSNS("FACEBOOK", board_id, title, menu_id);
+			});
+			// 트위터
+			$(".shareX").click(function() {
+				var menu_id = document.frmMenuId.menu_id.value;
+				/* KACES-CSR-4190, 웹 취약점 조치, 20211116, 조승배, url 파라미터 변조 방지 */
+				//fnToSNS("TWITTER", url, title, menu_id);
+				fnToSNS("TWITTER", board_id, title, menu_id);
+			});
+
+			var accessIdYn = "";
+
+			if (accessIdYn == null || accessIdYn == "") {
+				$('.access-id-n').show();
+				$('.access-id-y').hide();
+			} else {
+				$('.access-id-n').hide();
+				$('.access-id-y').show();
+			}
+		});
+	</script>
+	<!-- 한국문화예술교육진흥원 - 한국문화예술교육진흥원 통합운영시스템 웹로그 수집  TAG 시작 -->
+	<script>
+		/* 기존 웹로그 주석처리 0924 hjkim
+		//분석로그 수집 : 고정
+		var _BT_SITE = "log.kcisa.kr";
+		// 로그인사용자에 대한 정보. 로그인되었을 경우 첨부
+		// var _BT_LOGINSEG = "userid" + "_/" + "성별( 1 :남성, 2:여성, 3:기타(법인포함) )" + "_/" + "연령";
+		// 로그인 되었을 경우 해당 값을 위 예시를 참고하여 작성하여 주시기 바랍니다.
+		var _BT_LOGINSEG = ("") ? ""+"_/_/":"";
+
+		//DEBUG 용도. on 으로 되어 있으면 script 실행결과가 alert 으로 나옴
+		var _BT_DEBUG_ = "off";
+		document.write("<sc" + "ript type='text/java" + "scr" + "ipt' src='"
+			+ ( document.location.protocol == "https:" ? "https://" : "http://" )
+			+ _BT_SITE + "/tag/WebNibbler_arte_or_kr.js" + "'>");
+			document.write("<\/sc" + "ript>");
+		*/
+	</script>
+</head>
+<body>
+
+
+
+<!-- skipNavigation-->
+<div id="skipNav">
+	<a href="#contentsWrap">본문 내용 바로가기</a>
+	<a href="#headGnb">주 메뉴 바로가기</a>
+</div>
+<!-- //skipNavigation -->
+<!--WRAP-->
+<div id="wrap">
+	<div id="headerTop">
+		<div class="inner">
+			<span class="nuriTxt">이 누리집은 대한민국 공식 전자정부 누리집입니다.</span>
+		</div>
+	</div>
+
+	
+
+	<!--HEADER-->
+	<div id="header">
+		<!-- 헤더 링크 영역 -->
+		<div class="headerLink">
+			<div class="inner">
+				<div class="right">
+					
+					<!-- 글자/화면 설정 -->
+					<div class="krds-drop-wrap krds-resize btn-navi dvsn" data-adjust="scale">
+						<button type="button" class="krds-btn small text drop-btn">글자·화면 설정 <i class="svg-icon ico-toggle"></i></button>
+						<div class="drop-menu" style="display: none;">
+							<div class="drop-in">
+								<h3>글자·화면 표시 설정</h3>
+								<ul class="drop-list">
+									<li><button type="button" class="item-link sm" data-adjust-scale="sm">작게</button></li>
+									<li><button type="button" class="item-link md active" data-adjust-scale="md">보통</button></li>
+									<li><button type="button" class="item-link lg" data-adjust-scale="lg">조금 크게</button></li>
+									<li><button type="button" class="item-link xlg" data-adjust-scale="xlg">크게</button></li>
+									<li><button type="button" class="item-link xxlg" data-adjust-scale="xxlg">가장크게</button></li>
+								</ul>
+								<div class="drop-bottom">
+									<button type="button" class="krds-btn medium text" data-adjust-scale="md" onclick="ZoomSelect('md')">
+										<i class="svg-icon ico-reset"></i> 초기화
+									</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<!-- //글자/화면 설정 -->
+					
+						
+							<!-- 로그인/회원가입 -->
+							<div class="krds-drop-wrap krds-member btn-navi dvsn access-id-n">
+								<button type="button" class="krds-btn small text drop-btn member-drop-btn btn-navi join" aria-expanded="false" aria-controls="memberDropMenu">
+									로그인 및 회원가입 <i class="svg-icon ico-toggle" aria-hidden="true"></i>
+								</button>
+								<div class="drop-menu" id="memberDropMenu" style="display: none;">
+									<div class="drop-in">
+										<ul class="drop-list">
+											<li><a href="/member/auth/login.do" class="item-link">로그인</a></li>
+											<li><button type="button" class="item-link" onclick="location.href='/member/register/index.do'">회원가입</button></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+							<!-- //로그인/회원가입 -->
+						
+						
+					
+					
+					<a class="btn-navi lang dvsn btnTranslate" title="ENGLISH">ENGLISH</a>
+					<button type="button" class="btn-navi allMenu" id="sitemap">전체메뉴</button>
+				</div>
+
+				<!-- 사이트맵 영역 -->
+				<div class="sitemapWrap" style="display:none;"
+><h2>사이트맵</h2>
+<div class="inner">
+		<ul class="sitemap">
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">01</small> <strong>문화예술교육사업</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/business/citizenSociety/lifeCycle/intro/index.do">시민·사회 문화예술교육</a>
+						<li class="mapDepth2Item">							<a href="/business/schoolColtureEdu/instructor/intro/index.do">학교 문화예술교육</a>
+						<li class="mapDepth2Item">							<a href="/business/professionalTraining/training/intro/index.do">전문인력 양성 및 연수</a>
+						<li class="mapDepth2Item">							<a href="/business/policy/web/intro/index.do">문화예술교육 R&D 및 정책공감</a>
+						<li class="mapDepth2Item">							<a href="/business/inmun/activity/intro/index.do">인문정신문화 사회적 확산 사업</a>
+						<li class="mapDepth2Item">							<a href="/business/internationalDiversity/diversity/intro/index.do">국제교류·문화다양성 확산</a>
+						<li class="mapDepth2Item">							<a href="/business/dreamArt/dreamArt/intro/index.do">꿈의 예술단 지원</a>
+						<li class="mapDepth2Item">							<a href="/business/esg/cooperation/intro/index.do">문화예술교육 거버넌스</a>
+				</ul>
+			</li>
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">02</small> <strong>사업공모·입찰</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/notice/business/notice/Business_BoardList.do">사업공모</a>
+						<li class="mapDepth2Item">							<a href="/notice/bidding/notice/Bidding_BoardList.do">입찰공고</a>
+				</ul>
+			</li>
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">03</small> <strong>알림마당</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/information/notice/Notice_BoardList.do">공지사항</a>
+						<li class="mapDepth2Item">							<a href="/arteperson/talent/index.do">채용안내</a>
+						<li class="mapDepth2Item">							<a href="/information/report/ReportData_BoardList.do">보도자료</a>
+						<li class="mapDepth2Item">							<a href="/information/caremony/Caremony_BoardList.do">유관기관 소식</a>
+				</ul>
+			</li>
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">04</small> <strong>열린경영</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/introduction/moral/moral_01/index.do">윤리경영</a>
+						<li class="mapDepth2Item">							<a href="/introduction/humanright/humanright_01/index.do">인권경영</a>
+						<li class="mapDepth2Item">							<a href="/introduction/Innovation/index.do">지속가능경영</a>
+						<li class="mapDepth2Item">							<a href="/disclosure/guide/intro/index.do">정보공개</a>
+						<li class="mapDepth2Item">							<a href="/disclosure/management/index.do">경영공시</a>
+						<li class="mapDepth2Item">							<a href="/disclosure/data/Data_BoardList.do">정보공개자료</a>
+						<li class="mapDepth2Item">							<a href="/disclosure/businessrealname/BusinessRealName_BoardList.do">사업실명제</a>
+				</ul>
+			</li>
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">05</small> <strong>고객센터</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/customer/info/offline/index.do">고객센터 안내</a>
+						<li class="mapDepth2Item">							<a href="/customer/faq/FAQ_BoardList.do">자주 묻는 질문</a>
+						<li class="mapDepth2Item">							<a href="/customer/qna/index.do">묻고답하기</a>
+						<li class="mapDepth2Item">							<a href="/customer/certificate/certificate_all/index.do">제증명서 발급안내</a>
+						<li class="mapDepth2Item">							<a href="/customer/compliment/index.do">칭찬합시다</a>
+						<li class="mapDepth2Item">							<a href="/integrityreport/integrity/index.do">청렴신고센터</a>
+				</ul>
+			</li>
+				<li class="mapDepth1">
+					<div class="mapDepth1Text">
+						<a href="javascript:void(0)"><small class="txtPoint">06</small> <strong>기관소개</strong></a>
+					</div>
+					<ul class="mapDepth2">
+						<li class="mapDepth2Item">							<a href="/introduction/greeting/index.do">기관장 인사말</a>
+						<li class="mapDepth2Item">							<a href="/introduction/history/history/index.do">연혁</a>
+						<li class="mapDepth2Item">							<a href="/introduction/mission/index.do">미션과 비전</a>
+						<li class="mapDepth2Item">							<a href="/introduction/cinbi/ci/index.do">CI&BI&전용서체</a>
+						<li class="mapDepth2Item">							<a href="/introduction/facility/library/index.do">운영시설</a>
+						<li class="mapDepth2Item">							<a href="/introduction/organizationbusiness/organization/index.do">조직도</a>
+						<li class="mapDepth2Item">							<a href="/introduction/location/index.do">찾아오는 길</a>
+				</ul>
+			</li>
+</ul>
+		</div>
+<div class="menuClose">
+<a href="javascript:void(0);">
+<span class="sr-only">사이트맵 닫기</span>
+<span class="bar top"></span>
+<span class="bar bottom"></span>
+</a>
+</div>
+</div>
+
+
+				<!-- //사이트맵 영역 -->
+
+				<div class="linkSns">
+					<a href="https://www.youtube.com/channel/UC5Ecd7719wyFQMiopTToWIw" class="youtube" target="_blank" title="새 창 열림"><span class="sr-only">유튜브</span></a>
+					<a href="https://www.instagram.com/arte_kaces/" class="instagram" target="_blank" title="새 창 열림"><span class="sr-only">인스타그램</span></a>
+					<a href="https://www.facebook.com/artejockey" class="facebook" target="_blank" title="새 창 열림"><span class="sr-only">페이스북</span></a>
+					<a href="https://blog.naver.com/artezine" class="blog" target="_blank" title="새 창 열림"><span class="sr-only">블로그</span></a>
+				</div>
+			</div>
+		</div>
+		<!-- //헤더 링크 영역 -->
+
+		<!-- 헤더 컨텐츠 영역  -->
+		<div class="headerCon">
+			<div class="headIn">
+				<div class="inner">
+					<h1 class="logo">
+						<a href="/index.do">
+							<img src="/2024_new/images/common/logo.png" alt="한국문화예술교육진흥원">
+						</a>
+					</h1>
+
+					<!-- 웹 : 메뉴 영역 -->
+					<nav class="headGnb" id="headGnb">
+					<ul class="gnb">
+						<li class="li">							<a href="/business/citizenSociety/lifeCycle/intro/index.do" class="mn" title="클릭 시 문화예술교육사업 메뉴로 이동합니다.">문화예술교육사업</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>문화예술교육사업</h2>
+<p>국민의 보편적 문화향유기회 확대 및<br>
+                                                    삶의 질 향상을 위해<br>
+                                                    생애주기별 맞춤형 문화예술교육을 지원합니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li><a href="/business/citizenSociety/lifeCycle/intro/index.do" class="sm" title="클릭 시 시민·사회 문화예술교육메뉴로 이동합니다.">시민·사회 문화예술교육</a></li>
+								<li><a href="/business/schoolColtureEdu/instructor/intro/index.do" class="sm" title="클릭 시 학교 문화예술교육메뉴로 이동합니다.">학교 문화예술교육</a></li>
+								<li><a href="/business/professionalTraining/training/intro/index.do" class="sm" title="클릭 시 전문인력 양성 및 연수메뉴로 이동합니다.">전문인력 양성 및 연수</a></li>
+								<li><a href="/business/policy/web/intro/index.do" class="sm" title="클릭 시 문화예술교육 R&D 및 정책공감메뉴로 이동합니다.">문화예술교육 R&D 및 정책공감</a></li>
+								<li><a href="/business/inmun/activity/intro/index.do" class="sm" title="클릭 시 인문정신문화 사회적 확산 사업메뉴로 이동합니다.">인문정신문화 사회적 확산 사업</a></li>
+								<li><a href="/business/internationalDiversity/diversity/intro/index.do" class="sm" title="클릭 시 국제교류·문화다양성 확산메뉴로 이동합니다.">국제교류·문화다양성 확산</a></li>
+								<li><a href="/business/dreamArt/dreamArt/intro/index.do" class="sm" title="클릭 시 꿈의 예술단 지원메뉴로 이동합니다.">꿈의 예술단 지원</a></li>
+								<li><a href="/business/esg/cooperation/intro/index.do" class="sm" title="클릭 시 문화예술교육 거버넌스메뉴로 이동합니다.">문화예술교육 거버넌스</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+						<li class="li">							<a href="/notice/business/notice/Business_BoardList.do" class="mn" title="클릭 시 사업공모·입찰 메뉴로 이동합니다.">사업공모·입찰</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>사업공모·입찰</h2>
+<p>사업 및 입찰 공고를 안내합니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li><a href="/notice/business/notice/Business_BoardList.do" class="sm" title="클릭 시 사업공모메뉴로 이동합니다.">사업공모</a></li>
+								<li><a href="/notice/bidding/notice/Bidding_BoardList.do" class="sm" title="클릭 시 입찰공고메뉴로 이동합니다.">입찰공고</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+						<li class="li focus">							<a href="/information/notice/Notice_BoardList.do" class="mn" title="클릭 시 알림마당 메뉴로 이동합니다.">알림마당</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>알림마당</h2>
+<p>한국문화예술교육진흥원의 <br>최신 소식을 가장 먼저 알려드립니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li class="on" title="선택됨"><a href="/information/notice/Notice_BoardList.do" class="sm active" aria-current="true" title="클릭 시 공지사항메뉴로 이동합니다.">공지사항</a></li>
+								<li><a href="/arteperson/talent/index.do" class="sm" title="클릭 시 채용안내메뉴로 이동합니다.">채용안내</a></li>
+								<li><a href="/information/report/ReportData_BoardList.do" class="sm" title="클릭 시 보도자료메뉴로 이동합니다.">보도자료</a></li>
+								<li><a href="/information/caremony/Caremony_BoardList.do" class="sm" title="클릭 시 유관기관 소식메뉴로 이동합니다.">유관기관 소식</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+						<li class="li">							<a href="/introduction/moral/moral_01/index.do" class="mn" title="클릭 시 열린경영 메뉴로 이동합니다.">열린경영</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>열린경영</h2>
+<p>한국문화예술교육진흥원을 소개합니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li><a href="/introduction/moral/moral_01/index.do" class="sm" title="클릭 시 윤리경영메뉴로 이동합니다.">윤리경영</a></li>
+								<li><a href="/introduction/humanright/humanright_01/index.do" class="sm" title="클릭 시 인권경영메뉴로 이동합니다.">인권경영</a></li>
+								<li><a href="/introduction/Innovation/index.do" class="sm" title="클릭 시 지속가능경영메뉴로 이동합니다.">지속가능경영</a></li>
+								<li><a href="/disclosure/guide/intro/index.do" class="sm" title="클릭 시 정보공개메뉴로 이동합니다.">정보공개</a></li>
+								<li><a href="/disclosure/management/index.do" class="sm" title="클릭 시 경영공시메뉴로 이동합니다.">경영공시</a></li>
+								<li><a href="/disclosure/data/Data_BoardList.do" class="sm" title="클릭 시 정보공개자료메뉴로 이동합니다.">정보공개자료</a></li>
+								<li><a href="/disclosure/businessrealname/BusinessRealName_BoardList.do" class="sm" title="클릭 시 사업실명제메뉴로 이동합니다.">사업실명제</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+						<li class="li">							<a href="/customer/info/offline/index.do" class="mn" title="클릭 시 고객센터 메뉴로 이동합니다.">고객센터</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>고객센터</h2>
+<p>여러분을 먼저 생각하는 <br>한국문화예술교육진흥원이 되겠습니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li><a href="/customer/info/offline/index.do" class="sm" title="클릭 시 고객센터 안내메뉴로 이동합니다.">고객센터 안내</a></li>
+								<li><a href="/customer/faq/FAQ_BoardList.do" class="sm" title="클릭 시 자주 묻는 질문메뉴로 이동합니다.">자주 묻는 질문</a></li>
+								<li><a href="/customer/qna/index.do" class="sm" title="클릭 시 묻고답하기메뉴로 이동합니다.">묻고답하기</a></li>
+								<li><a href="/customer/certificate/certificate_all/index.do" class="sm" title="클릭 시 제증명서 발급안내메뉴로 이동합니다.">제증명서 발급안내</a></li>
+								<li><a href="/customer/compliment/index.do" class="sm" title="클릭 시 칭찬합시다메뉴로 이동합니다.">칭찬합시다</a></li>
+								<li><a href="/integrityreport/integrity/index.do" class="sm" title="클릭 시 청렴신고센터메뉴로 이동합니다.">청렴신고센터</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+						<li class="li">							<a href="/introduction/greeting/index.do" class="mn" title="클릭 시 기관소개 메뉴로 이동합니다.">기관소개</a>
+<div class="gnbSubWrap">
+<div class="inner">
+<div class="tit">
+<h2>기관소개</h2>
+<p>한국문화예술교육진흥원을 소개합니다.</p>
+</div>
+<div class="gnbMenu">
+		<div class="menuWrap">
+							<ul class="subUl">
+								<li><a href="/introduction/greeting/index.do" class="sm" title="클릭 시 기관장 인사말메뉴로 이동합니다.">기관장 인사말</a></li>
+								<li><a href="/introduction/history/history/index.do" class="sm" title="클릭 시 연혁메뉴로 이동합니다.">연혁</a></li>
+								<li><a href="/introduction/mission/index.do" class="sm" title="클릭 시 미션과 비전메뉴로 이동합니다.">미션과 비전</a></li>
+								<li><a href="/introduction/cinbi/ci/index.do" class="sm" title="클릭 시 CI&BI&전용서체메뉴로 이동합니다.">CI&BI&전용서체</a></li>
+								<li><a href="/introduction/facility/library/index.do" class="sm" title="클릭 시 운영시설메뉴로 이동합니다.">운영시설</a></li>
+								<li><a href="/introduction/organizationbusiness/organization/index.do" class="sm" title="클릭 시 조직도메뉴로 이동합니다.">조직도</a></li>
+								<li><a href="/introduction/location/index.do" class="sm" title="클릭 시 찾아오는 길메뉴로 이동합니다.">찾아오는 길</a></li>
+							</ul>
+			</div>
+		</div>
+			</div>
+		</div>
+						</li>
+					</ul>
+ 			  </nav>
+
+
+					<!-- //웹 : 메뉴 영역 -->
+
+					<!-- 검색 영역 -->
+					<div class="totalSearch">
+						<div id="m_searchOpen" class="m_">
+							<button><span class="sr-only">모바일 통합검색 열기</span></button>
+						</div>
+						<div class="inner">
+							<form name="frmSearch" id="frmSearch" method="get" action="/search/index.do">
+								<input type="hidden" name="search_menu" value="">
+								<fieldset>
+									<legend>통합검색</legend>
+									<label for="main_search_string" class="sr-only">검색어 입력</label>
+									<input type="text" id="main_search_string" name="search_string" title="검색어 입력" class="input_text" value="" placeholder="검색어를 입력하세요">
+									<button type="button" class="searchClearBtn" data-search-clear-for="main_search_string" aria-label="검색어 삭제" aria-controls="main_search_string" hidden></button>
+									<button type="submit" class="searchBtn"><span class="sr-only">검색</span></button>
+								</fieldset>
+							</form>
+							<button type="button" id="m_searchClose" class="btn-ico icoClose m_">
+								<span class="sr-only">모바일 통합검색 닫기</span>
+							</button>
+						</div>
+					</div>
+					<!-- 검색 영역 -->
+
+					<!-- 모바일 메뉴 버튼 -->
+					<button type="button" class="allMenu m_" id="mGnbOpen"><span class="sr-only">모바일 메뉴</span></button>
+					<!-- //모바일 메뉴 버튼 -->
+				</div>
+			</div>
+
+
+		</div>
+		<!-- //헤더 컨텐츠 영역  -->
+		
+
+		<!-- 모바일 : 전체메뉴 -->
+		<div id="mGnb">
+			<div class="mGnbIn">
+				<div class="mGnbHead">
+					<div class="mGnbTopEtc">
+						<ul>
+						
+							
+								<li><a href="/member/auth/login.do" class="btn-navi login access-id-n">로그인</a></li>
+								<li><button type="button" class="btn-navi join access-id-n" onclick="location.href='/member/register/index.do'">회원가입</button></li>
+							
+							
+						
+							
+							<li><a class="btn-navi lang btnTranslate" title="ENGLISH">ENGLISH</a></li>
+						</ul>
+					</div>
+				</div>
+				<!-- 모바일 메뉴 -->
+							<ul>
+				<li>					<a href="javascript:void(0);">문화예술교육사업</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/business/citizenSociety/lifeCycle/intro/index.do"><span>시민·사회 문화예술교육</span></a>
+						<li>
+							<a href="/business/schoolColtureEdu/instructor/intro/index.do"><span>학교 문화예술교육</span></a>
+						<li>
+							<a href="/business/professionalTraining/training/intro/index.do"><span>전문인력 양성 및 연수</span></a>
+						<li>
+							<a href="/business/policy/web/intro/index.do"><span>문화예술교육 R&D 및 정책공감</span></a>
+						<li>
+							<a href="/business/inmun/activity/intro/index.do"><span>인문정신문화 사회적 확산 사업</span></a>
+						<li>
+							<a href="/business/internationalDiversity/diversity/intro/index.do"><span>국제교류·문화다양성 확산</span></a>
+						<li>
+							<a href="/business/dreamArt/dreamArt/intro/index.do"><span>꿈의 예술단 지원</span></a>
+						<li>
+							<a href="/business/esg/cooperation/intro/index.do"><span>문화예술교육 거버넌스</span></a>
+						</ul>
+					</div>
+				</li>
+				<li>					<a href="javascript:void(0);">사업공모·입찰</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/notice/business/notice/Business_BoardList.do"><span>사업공모</span></a>
+						<li>
+							<a href="/notice/bidding/notice/Bidding_BoardList.do"><span>입찰공고</span></a>
+						</ul>
+					</div>
+				</li>
+				<li>					<a href="javascript:void(0);">알림마당</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/information/notice/Notice_BoardList.do"><span>공지사항</span></a>
+						<li>
+							<a href="/arteperson/talent/index.do"><span>채용안내</span></a>
+						<li>
+							<a href="/information/report/ReportData_BoardList.do"><span>보도자료</span></a>
+						<li>
+							<a href="/information/caremony/Caremony_BoardList.do"><span>유관기관 소식</span></a>
+						</ul>
+					</div>
+				</li>
+				<li>					<a href="javascript:void(0);">열린경영</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/introduction/moral/moral_01/index.do"><span>윤리경영</span></a>
+						<li>
+							<a href="/introduction/humanright/humanright_01/index.do"><span>인권경영</span></a>
+						<li>
+							<a href="/introduction/Innovation/index.do"><span>지속가능경영</span></a>
+						<li>
+							<a href="/disclosure/guide/intro/index.do"><span>정보공개</span></a>
+						<li>
+							<a href="/disclosure/management/index.do"><span>경영공시</span></a>
+						<li>
+							<a href="/disclosure/data/Data_BoardList.do"><span>정보공개자료</span></a>
+						<li>
+							<a href="/disclosure/businessrealname/BusinessRealName_BoardList.do"><span>사업실명제</span></a>
+						</ul>
+					</div>
+				</li>
+				<li>					<a href="javascript:void(0);">고객센터</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/customer/info/offline/index.do"><span>고객센터 안내</span></a>
+						<li>
+							<a href="/customer/faq/FAQ_BoardList.do"><span>자주 묻는 질문</span></a>
+						<li>
+							<a href="/customer/qna/index.do"><span>묻고답하기</span></a>
+						<li>
+							<a href="/customer/certificate/certificate_all/index.do"><span>제증명서 발급안내</span></a>
+						<li>
+							<a href="/customer/compliment/index.do"><span>칭찬합시다</span></a>
+						<li>
+							<a href="/integrityreport/integrity/index.do"><span>청렴신고센터</span></a>
+						</ul>
+					</div>
+				</li>
+				<li>					<a href="javascript:void(0);">기관소개</a>
+					<div class="depth2">
+						<ul>
+						<li>
+							<a href="/introduction/greeting/index.do"><span>기관장 인사말</span></a>
+						<li>
+							<a href="/introduction/history/history/index.do"><span>연혁</span></a>
+						<li>
+							<a href="/introduction/mission/index.do"><span>미션과 비전</span></a>
+						<li>
+							<a href="/introduction/cinbi/ci/index.do"><span>CI&BI&전용서체</span></a>
+						<li>
+							<a href="/introduction/facility/library/index.do"><span>운영시설</span></a>
+						<li>
+							<a href="/introduction/organizationbusiness/organization/index.do"><span>조직도</span></a>
+						<li>
+							<a href="/introduction/location/index.do"><span>찾아오는 길</span></a>
+						</ul>
+					</div>
+				</li>
+									<li class="off site_mhidden"><ul class="depth2"><li><a href="javascript:void(0);" class="menulayer_closebtn">닫기</a></li></ul></li>
+			</ul>
+
+
+				<button type="button" id= "mGnbClose" class="btn-ico icoClose">
+					<span class="sr-only">모바일 메뉴 닫기</span>
+				</button>
+			</div>
+		</div>
+		<!-- //모바일 : 전체메뉴 -->
+	</div>
+
+	<!--// HEADER -->
+
+	<!-- CONTAINER -->
+	<div id="container">
+		<div class="inner">
+			<!-- 사이드 메뉴 영역 -->
+			<div class="lnb">
+				<div class="lnbIn">
+										<h2 class="lnbTit">알림마당</h2>
+					<ul class="lnbList">
+						<li class="depth_2 active">								<a href="/information/notice/Notice_BoardList.do">공지사항</a>
+</li>
+						<li class="depth_2">								<a href="/arteperson/talent/index.do">채용안내</a>
+</li>
+						<li class="depth_2">								<a href="/information/report/ReportData_BoardList.do">보도자료</a>
+</li>
+						<li class="depth_2">								<a href="/information/caremony/Caremony_BoardList.do">유관기관 소식</a>
+</li>
+					</ul>
+
+
+				</div>
+			</div>
+
+
+
+<script>
+	function linkPage(page_no) {
+		$("#page_no").val(page_no);
+		$("#frm").attr("action", "/information/notice/Notice_BoardList.do").submit();
+	}
+
+	function fnView(board_id) {
+		$("#board_id").val(board_id);
+		$("#frm").attr("action", "/information/notice/Notice_BoardView.do").submit();
+	}
+	
+	$(document).ready(function () {
+		//var search_status = "";
+		var search_key = "tit";
+		var search_keyword = "문화예술교육사";
+		
+		//if(search_status !="") $('#search_status').val(search_status);
+		if(search_key !="") $('#search_key').val(search_key);
+		if(search_keyword !="") $('#search_keyword').val(search_keyword);
+	});
+
+
+</script>
+			<!--페이지정보-->
+			<div class="contentsWrap" id="contentsWrap">
+				<nav class="breadcrumbWrap" aria-label="브레드크럼">
+					<ol class="breadCrumb">
+						<li class="home"><a href="/index.do"><span class="sr-only">홈</span></a></li>
+						<li><a href="/information/notice/Notice_BoardList.do">알림마당</a></li>
+						<li><a href="/information/notice/Notice_BoardList.do">공지사항</a></li>
+					</ol>
+				</nav>
+			<div class="pageTit">
+				<h3 class="hTit">공지사항</h3>
+				<div class="btnWrap">
+					<button type="button" title="인쇄하기 새 창 열림" class="print"><span class="sr-only">인쇄하기</span></button>
+					<button type="button" title="스크랩" class="scrap btn_OpenlayerScrap"><span class="sr-only">스크랩</span></button>
+					<button type="button" title="주소복사" class="link"><span class="sr-only">주소복사</span></button>
+					<button class="share button" title="SNS공유 펼치기"></button>
+					<ul class="layerList" style="display:none;">
+						<li><a href="javascript:void(0);" title="새 창 열림" class="shareFB shareSNS"><span class="sr-only">페이스북 공유하기</span></a></li>
+						<li><a href="javascript:void(0);" title="새 창 열림" class="shareX shareSNS"><span class="sr-only">X 공유하기</span></a></li>
+					</ul>
+				</div>
+			</div>
+			<!--//페이지정보-->
+			<!--컨텐츠영역-->
+			<form id="frm" name="frm" action="#" method="get">
+			<input id="page_no" name="page_no" type="hidden" value="">
+			<input id="board_id" name="board_id" type="hidden" value="">
+			<div class="contents">
+				<!--검색영역-->
+				<div class="borad_srch font_dl">
+					<select id="search_key" name="search_key" class="mr2" title="제목 내용별 검색조건선택">
+						<option value="tit" selected="selected">제목</option>
+						<option value="content">내용</option>
+					</select>
+					<!-- 요구사항번호 : CSR-2020-1769, 요청내역 : 웹 접근성 품질인증 심사결과서 부적합 항목  수정 , 작업일자 : 2020.12.02, 작업자 : 김세훈 -->
+					<!-- <label for="search_keyword" class="dnone" title="검색어를 입력하세요">검색어를 입력하세요</label> -->
+					<input id="search_keyword" name="search_keyword" class="mr2 font_l" title="검색어를 입력하세요" placeholder="검색어를 입력하세요" type="text" value="">
+					<a href="javascript:linkPage(1);" class="btn_srch font_m" id="btn_search">검색</a>
+				</div>
+				<!--//검색영역-->
+				<!--리스트 사이즈-->
+				<div class="srch_result font_dl">
+					<span class="cont_count">* 총 <strong>125</strong>건</span>
+				</div>
+				<!--//리스트 사이즈-->
+				<!--게시물 리스트-->
+				<div class="listtable">
+					<table>
+						<caption>공지사항 게시물의  No, 제목, 담당부서, 등록일, 조회수 내용이 보여집니다.</caption>
+						<colgroup>
+							<col style="width:8%" class="mbhi">
+							<col style="width:auto;">
+							<col style="width:15%" class="mWP20">
+							<col style="width:10%" class="mWP20">
+							<col style="width:8%" class="mbhi">
+						</colgroup>
+						<thead>
+							<tr>
+								<th scope="col" class="mbhi">No</th>
+								<th scope="col">제목</th>
+								<th scope="col" class="mWP20">담당부서</th>
+								<th scope="col" class="mWP20">등록일</th>
+								<th scope="col" class="mbhi">조회수</th>
+							</tr>
+						</thead>
+						<tbody>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084136');">
+										
+											<img style="vertical-align:middle;" src="/images/comm/icon/ico_new.png" alt="새글">
+										
+										<span>2027 학교예술강사 지원사업 강사 선발 면접 심사 대상자 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										학교교육팀
+									
+								</td>
+								<td class="mWP20">2026-12-03</td>
+								<td class="mbhi">4307</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084133');">
+										
+											<img style="vertical-align:middle;" src="/images/comm/icon/ico_new.png" alt="새글">
+										
+										<span>2026 &lt;아르떼365 매거진 토크&gt; ‘심사유감 심사공감’ 참가 신청 및 독자 설문조사 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										정책확산팀
+									
+								</td>
+								<td class="mWP20">2026-12-03</td>
+								<td class="mbhi">593</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084132');">
+										
+											<img style="vertical-align:middle;" src="/images/comm/icon/ico_new.png" alt="새글">
+										
+										<span>2026 문화예술교육 전문인력 주제 공론장  - 의견 있습니다만? 참여자 모집 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										창의연수팀
+									
+								</td>
+								<td class="mWP20">2026-12-02</td>
+								<td class="mbhi">932</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084131');">
+										
+											<img style="vertical-align:middle;" src="/images/comm/icon/ico_new.png" alt="새글">
+										
+										<span>2026 전국민 회고록 쓰기 성과전시 &lt;사사(私史)로운 기억들, 모두의 서사가 되다&gt; 전시 및 특별 대담 프로그램 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										인문문화확산팀
+									
+								</td>
+								<td class="mWP20">2026-12-01</td>
+								<td class="mbhi">493</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084128');">
+										
+										<span>지역 문화예술교육 시리즈 포럼②-기초지역: 2026 생활밀착형 문화예술교육 지원사업 성과 포럼 참여 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										시민교육팀
+									
+								</td>
+								<td class="mWP20">2026-11-30</td>
+								<td class="mbhi">1000</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084127');">
+										
+										<span>지역 문화예술교육 시리즈 포럼①-광역문화예술교육센터: 2026 지역 문화예술교육 성과 포럼 참여 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										시민교육팀
+									
+								</td>
+								<td class="mWP20">2026-11-30</td>
+								<td class="mbhi">884</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084122');">
+										
+										<span>「2026 꿈다락 문화예술학교」 생활거점형 성과공유회 개최 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										시민교육팀
+									
+								</td>
+								<td class="mWP20">2026-11-27</td>
+								<td class="mbhi">759</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084121');">
+										
+										<span>「2027 학교예술강사 지원사업」 지원학교 신청 모집 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										학교교육팀
+									
+								</td>
+								<td class="mWP20">2026-11-27</td>
+								<td class="mbhi">4049</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084090');">
+										
+										<span> 2026 온라인 아르떼 아카데미 - 신규 과정 오픈 이벤트(11월)</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										창의연수팀
+									
+								</td>
+								<td class="mWP20">2026-11-25</td>
+								<td class="mbhi">1984</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084089');">
+										
+										<span>2026 EIDF 아트앤컬처섹션 특별상영회 및 연계 연수(다큐토크) 참여 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										창의연수팀
+									
+								</td>
+								<td class="mWP20">2026-11-25</td>
+								<td class="mbhi">783</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084084');">
+										
+										<span>2026 아르떼 아카데미 &lt;문화예술교육 전문가 세미나 시리즈&gt; 참여 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										창의연수팀
+									
+								</td>
+								<td class="mWP20">2026-11-24</td>
+								<td class="mbhi">1023</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0084020');">
+										
+										<span>2026 문화예술교육사 자격제도 성과포럼 「사이의 기록 – 문화예술교육사가 목격한 변화의 순간들」 참여자 모집 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2026-11-11</td>
+								<td class="mbhi">2198</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0083877');">
+										
+										<span>미인증회원(중복회원) 본인인증 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										법무 · 정보화팀
+									
+								</td>
+								<td class="mWP20">2026-10-22</td>
+								<td class="mbhi">508</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0083705');">
+										
+										<span>한국문화예술교육진흥원 직원 사칭 납품요구 주의</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										총무회계팀
+									
+								</td>
+								<td class="mWP20">2026-08-13</td>
+								<td class="mbhi">1031</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi"><span class="notice">공지</span></td>
+								<td class="Lalign td_lg">
+									<a href="javascript:fnView('BRD_ID0083397');">
+										
+										<span>심사 고충처리 옴부즈만 제도 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										법무 · 정보화팀
+									
+								</td>
+								<td class="mWP20">2026-05-08</td>
+								<td class="mbhi">848</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="mbhi">125</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0084020');">2026 문화예술교육사 자격제도 성과포럼 「사이의 기록 – 문화예술교육사가 목격한 변화의 순간들」 참여자 모집 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0084020');">
+										
+										<span>2026 문화예술교육사 자격제도 성과포럼 「사이의 기록 – 문화예술교육사가 목격한 변화의 순간들」 참여자 모집 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2026-11-11</td>
+								<td class="mbhi">2198</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">124</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0083796');"> 「2026 문화예술교육사 활동 수기 공모전」 최종결과 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0083796');">
+										
+										<span> 「2026 문화예술교육사 활동 수기 공모전」 최종결과 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2026-09-18</td>
+								<td class="mbhi">1367</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">123</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0083667');">「2026 문화예술교육사 활동 수기 공모전」 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0083667');">
+										
+										<span>「2026 문화예술교육사 활동 수기 공모전」 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2026-07-30</td>
+								<td class="mbhi">2110</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">122</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0083017');">2026-1차 문화예술교육사 2급 자격 교부 신청접수 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0083017');">
+										
+										<span>2026-1차 문화예술교육사 2급 자격 교부 신청접수 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2026-03-06</td>
+								<td class="mbhi">11165</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">121</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0073347');">[26~28년] 2급 문화예술교육사 교육기관 지정 공모 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0073347');">
+										
+										<span>[26~28년] 2급 문화예술교육사 교육기관 지정 공모 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										문예교육사운영팀
+									
+								</td>
+								<td class="mWP20">2025-11-28</td>
+								<td class="mbhi">4886</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">120</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0073331');">2025 문화예술교육사 자격제도 성과 포럼 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0073331');">
+										
+										<span>2025 문화예술교육사 자격제도 성과 포럼 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										연구조사팀
+									
+								</td>
+								<td class="mWP20">2025-11-26</td>
+								<td class="mbhi">1587</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">119</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0072337');">2025-2차 문화예술교육사 2급 자격 교부 신청접수 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0072337');">
+										
+										<span>2025-2차 문화예술교육사 2급 자격 교부 신청접수 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										연구조사팀
+									
+								</td>
+								<td class="mWP20">2025-09-05</td>
+								<td class="mbhi">6148</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">118</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0071267');">&lt;2025 예비 문화예술교육사 현장 실습처 지원&gt; 사업설명회 개최 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0071267');">
+										
+										<span>&lt;2025 예비 문화예술교육사 현장 실습처 지원&gt; 사업설명회 개최 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										연구조사팀
+									
+								</td>
+								<td class="mWP20">2025-07-07</td>
+								<td class="mbhi">2670</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">117</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0071241');">2025년 예비 문화예술교육사 현장 실습처 지원사업 공모 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0071241');">
+										
+										<span>2025년 예비 문화예술교육사 현장 실습처 지원사업 공모 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										연구조사팀
+									
+								</td>
+								<td class="mWP20">2025-06-26</td>
+								<td class="mbhi">9688</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">116</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0070408');">2025-1차 문화예술교육사 2급 자격 교부 신청 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0070408');">
+										
+										<span>2025-1차 문화예술교육사 2급 자격 교부 신청 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										연구조사팀
+									
+								</td>
+								<td class="mWP20">2025-03-06</td>
+								<td class="mbhi">11364</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">115</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0066857');">2024 대한민국 문화예술교육 축제 기념행사 「2024 문화예술교육사 현장 역량 강화 사업 성과공유 포럼」 참여 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0066857');">
+										
+										<span>2024 대한민국 문화예술교육 축제 기념행사 「2024 문화예술교육사 현장 역량 강화 사업 성과공유 포럼」 참여 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										교육연수센터
+									
+								</td>
+								<td class="mWP20">2024-11-08</td>
+								<td class="mbhi">2059</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">114</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0066803');">문화예술교육사 온라인 자격증 발급 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0066803');">
+										
+										<span>문화예술교육사 온라인 자격증 발급 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										교육연수센터
+									
+								</td>
+								<td class="mWP20">2024-11-05</td>
+								<td class="mbhi">4922</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">113</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0066163');">2024년 2차 2급 문화예술교육사 자격교부 신청 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0066163');">
+										
+										<span>2024년 2차 2급 문화예술교육사 자격교부 신청 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										교육연수센터
+									
+								</td>
+								<td class="mWP20">2024-08-29</td>
+								<td class="mbhi">4779</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">112</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0065935');">2024년 &#034;문화예술교육사 자격활용 실태조사 연구&#034; 개인정보처리 위탁사항 알림
+									-->
+									<a href="javascript:fnView('BRD_ID0065935');">
+										
+										<span>2024년 &#034;문화예술교육사 자격활용 실태조사 연구&#034; 개인정보처리 위탁사항 알림</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										교육연수센터
+									
+								</td>
+								<td class="mWP20">2024-07-30</td>
+								<td class="mbhi">1441</td>
+							</tr>
+						
+							<tr>
+								<td class="mbhi">111</td>
+								<td class="Lalign td_lg">
+									<!-- 
+									<a href="javascript:fnView('BRD_ID0065847');">2024 문화예술교육사 실습처 운영 지원사업 관련 실습처 운영기관 안내
+									-->
+									<a href="javascript:fnView('BRD_ID0065847');">
+										
+										<span>2024 문화예술교육사 실습처 운영 지원사업 관련 실습처 운영기관 안내</span>
+									</a>
+								</td>
+								<td class="mWP20 td_lg">
+									
+										
+										교육연수센터
+									
+								</td>
+								<td class="mWP20">2024-07-09</td>
+								<td class="mbhi">8606</td>
+							</tr>
+						
+						</tbody>
+					</table>
+				</div>
+				<!--//게시물 리스트-->
+				<!--페이징 -->
+				<div class="paginate font_dl">
+					<p>
+						<a href="?page_no=1" onclick="linkPage(1);return false;" class="prevend"><img src="/images/comm/btn/btn_page_prevend.gif" alt="맨처음" title="맨처음"></a>
+						<a href="?page_no=1" onclick="linkPage(1);return false;" class="prev"><img src="/images/comm/btn/btn_page_prev.gif" alt="이전페이지" title="이전페이지"></a>
+						<a href="#" class="on" title="현재위치">1</a>
+						<a href="?page_no=2" onclick="linkPage(2);return false;">2</a>
+						<a href="?page_no=3" onclick="linkPage(3);return false;">3</a>
+						<a href="?page_no=4" onclick="linkPage(4);return false;">4</a>
+						<a href="?page_no=5" onclick="linkPage(5);return false;">5</a>
+						<a href="?page_no=6" onclick="linkPage(6);return false;" class="next"><img src="/images/comm/btn/btn_page_next.gif" alt="다음페이지" title="다음페이지"></a>
+						<a href="?page_no=9" onclick="linkPage(9);return false;" class="nextend"><img src="/images/comm/btn/btn_page_nextend.gif" alt="맨끝" title="맨끝"></a>
+					</p>
+				</div>
+
+
+				<!--//페이징 -->
+			</div>
+			</form>
+			<!--//컨텐츠영역-->
+
+
+
+
+<!--  20240321 네이버 연동 김현재 부장님 소스 생성 -->
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+	if(!wcs_add) var wcs_add = {};
+	wcs_add["wa"] = "311f17ef58c4ac";
+	if(window.wcs) {
+		wcs_do();
+	}
+</script>
+
+<!--만족도조사-->
+<div class="evaluArea">
+	<form name="frmSatisfaction" id="frmSatisfaction" method="post" action="#">
+		<input type="hidden" name="menu_id" value="MENU_ID00000070">
+		<div class="evalu_header eng0">
+			이 페이지에서 제공하는 정보에 만족하셨습니까?
+			<div class="survey txtgray">
+				<span><input type="radio" name="sat_point_cd" id="sat_point_cd01" value="S5"><label for="sat_point_cd01">매우만족</label></span>
+				<span><input type="radio" name="sat_point_cd" id="sat_point_cd02" value="S4"><label for="sat_point_cd02">만족</label></span>
+				<span><input type="radio" name="sat_point_cd" id="sat_point_cd03" value="S3"><label for="sat_point_cd03">보통</label></span>
+				<span><input type="radio" name="sat_point_cd" id="sat_point_cd04" value="S2"><label for="sat_point_cd04">불만</label></span>
+				<span><input type="radio" name="sat_point_cd" id="sat_point_cd05" value="S1"><label for="sat_point_cd05"class="pr0">매우불만</label></span>
+			</div>
+		</div>
+		<div class="evalu_content mt5 eng4">
+			<!-- 요구사항번호 : CSR-2020-1334, 요청내역 : 웹접근성 관련 수정  , 작업일자 : 2020.08.31, 작업자 : 김세훈 -->
+			<textarea rows="1" class="font_l nobor" title="여러분의 의견을 적어주세요." placeholder="여러분의 의견을 적어주세요." name="opinion" maxlength="300"></textarea>
+			<a href="javascript:void(0);" class="btn btn_ok font_dl" id="btn_sat_submit">확인</a>
+		</div>
+	</form>
+	
+	<div id="contents_realname" style="display: none" class="evalu_footer mt13">
+		<div class="page_info">
+			<p class="eng4">이 페이지에 게시된 정보 문의는 아래의 담당자 연락처로 문의 주시기 바랍니다.</p>
+			<ul class="txtgray">
+				<li>담당부서 :</li>
+				<li>담당자 :</li>
+				<li class="mr0">연락처 :</li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!--//만족도조사-->
+</div>
+</div>
+</div>
+<!--//container-->
+
+
+<!-- Footer -->
+<footer id="footer">
+	<div class="inner">
+		<div class="fTop">
+			<div class="fLogo"><img src="/2024_new/images/common/logo.png" alt="한국문화예술교육진흥원"></div>
+		</div>
+
+		<div class="fCnt">
+			<div class="fCntinner">
+				<div class="fInfo">
+					<p class="infoAddr">(03926) 서울특별시 마포구 상암산로 76 YTN 뉴스퀘어 11-12층 한국문화예술교육진흥원</p>
+					<ul class="infoCs">
+						<li>TEL <a href="tel:02-6209-5900" class="tel">02-6209-5900</a></li>
+						<li>FAX 02-6209-1392</li>
+						<li>E-MAIL <a href="mailto:contact@arte.or.kr" class="email">contact@arte.or.kr</a></li>
+					</ul>
+				</div>
+
+				<div class="fCntLink">
+					<ul class="footQuick">
+						<li>
+							<button type="button" class="link" title="지역문화예술교육지원센터 레이어 펼치기">지역문화예술교육지원센터</button>
+							<div class="footLinkWrap" style="display:none;">
+								<ul class="footLinkList">
+									<li><a href="https://www.sfac.or.kr/site/SFAC_KOR/10/11003010100002020110204.jsp" target="_blank" title="새 창 열림">서울문화예술교육지원센터</a></li>
+									<li><a href="https://bsarte.bscf.or.kr/#main_sec01" target="_blank" title="새 창 열림">부산문화예술교육지원센터</a></li>
+									<li><a href="https://www.dgarte.or.kr/" target="_blank" title="새 창 열림">대구문화예술교육지원센터</a></li>
+									<li><a href="http://www.gjarte.or.kr/" target="_blank" title="새 창 열림">광주문화예술교육지원센터</a></li>
+									<li><a href="http://arte.ifac.or.kr/" target="_blank" title="새 창 열림">인천문화예술교육지원센터</a></li>
+									<li><a href="https://dcaf.or.kr/web/userSprtbsnsList.do?menuIdx=363&search_sprtbsns_ty_code=A70_D" target="_blank" title="새 창 열림">대전문화예술교육지원센터</a></li>
+									<li><a href="https://www.usarte.or.kr/webuser/page/main.html" target="_blank" title="새 창 열림">울산문화예술교육지원센터</a></li>
+									<li><a href="https://www.sjcf.or.kr/content.do?key=2111060033" target="_blank" title="새 창 열림">세종문화예술교육지원센터</a></li>
+									<li><a href="https://ggarte.ggcf.kr/" target="_blank" title="새 창 열림">경기문화예술교육지원센터</a></li>
+									<li><a href="http://www.gwarte.or.kr/" target="_blank" title="새 창 열림">강원문화예술교육지원센터</a></li>
+									<li><a href="https://www.cbfc.or.kr/arte/main.php" target="_blank" title="새 창 열림">충북문화예술교육지원센터</a></li>
+									<li><a href="https://sites.google.com/cacf.or.kr/cnartedu/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80" target="_blank" title="새 창 열림">충남문화예술교육지원센터</a></li>
+									<li><a href="https://www.jb-artedumap.com/" target="_blank" title="새 창 열림">전북문화예술교육지원센터</a></li>
+									<li><a href="https://jncf.or.kr/jact/active/education.do" target="_blank" title="새 창 열림">전남문화예술교육지원센터</a></li>
+									<li><a href="https://www.gacf.kr/" target="_blank" title="새 창 열림">경북문화예술교육지원센터</a></li>
+									<li><a href="https://gcaf.or.kr/bbs/business.php?co_id=40&me_code=4010" target="_blank" title="새 창 열림">경남문화예술교육지원센터</a></li>
+									<li><a href="https://www.jfac.kr/foundation/education/IntroductionToJejuCulture" target="_blank" title="새 창 열림">제주문화예술교육지원센터</a></li>
+								</ul>
+							</div>
+						</li>
+						<li><button type="button" class="link" title="유관기관 레이어 펼치기">유관기관</button>
+							<div class="footLinkWrap" style="display:none;">
+								<ul class="footLinkList">
+									<li><a href="https://www.mcst.go.kr/kor/main.jsp" target="_blank" title="새 창 열림">문화체육관광부</a></li>
+									<li><a href="https://www.karts.ac.kr/index_karts.jsp" target="_blank" title="새 창 열림">한국예술종합학교</a></li>
+									<li><a href="https://www.koreafilm.or.kr/main" target="_blank" title="새 창 열림">한국영상자료원</a></li>
+									<li><a href="https://www.ebs.co.kr/" target="_blank" title="새 창 열림">한국교육방송공사(EBS)</a></li>
+									<li><a href="https://www.gugak.go.kr/site/main/index001" target="_blank" title="새 창 열림">국립국악원</a></li>
+									<li><a href="https://www.kosac.re.kr/main" target="_blank" title="새 창 열림">한국과학창의재단</a></li>
+									<li><a href="https://www.kedi.re.kr/khome/main/webhome/Home.do" target="_blank" title="새 창 열림">한국교육개발원</a></li>
+									<li><a href="https://www.gokams.or.kr/main/main.aspx" target="_blank" title="새 창 열림">(재)예술경영지원센터</a></li>
+									<li><a href="https://www.unesco.or.kr/" target="_blank" title="새 창 열림">유네스코 한국위원회</a></li>
+									<li><a href="http://www.kawf.kr/" target="_blank" title="새 창 열림">한국예술인복지재단</a></li>
+									<li><a href="https://www.kcisa.kr/" target="_blank" title="새 창 열림">한국문화정보원</a></li>
+									<li><a href="https://www.kcti.re.kr/" target="_blank" title="새 창 열림">한국문화관광연구원</a></li>
+									<li><a href="https://www.arko.or.kr/" target="_blank" title="새 창 열림">한국문화예술위원회</a></li>
+									<li><a href="https://www.kcdf.or.kr/main" target="_blank" title="새 창 열림">한국공예디자인문화진흥원</a></li>
+									<li><a href="https://www.culture.go.kr/" target="_blank" title="새 창 열림">문화포털</a></li>
+									<li><a href="https://stat.mcst.go.kr/portal/main" target="_blank" title="새 창 열림">문화통계포털</a></li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+
+					<div class="linkSns">
+						<a href="https://www.youtube.com/channel/UC5Ecd7719wyFQMiopTToWIw" class="youtube" target="_blank" title="새 창 열림"><span class="sr-only">유튜브</span></a>
+						<a href="https://www.instagram.com/arte_kaces/" class="instagram" target="_blank" title="새 창 열림"><span class="sr-only">인스타그램</span></a>
+						<a href="https://www.facebook.com/artejockey" class="facebook" target="_blank" title="새 창 열림"><span class="sr-only">페이스북</span></a>
+						<a href="https://blog.naver.com/artezine" class="blog" target="_blank" title="새 창 열림"><span class="sr-only">블로그</span></a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<div class="fBtm">
+			<div class="fBtmTop">
+				<div class="fBtmCpy">
+					<div class="fMenu">
+						<a href="/disclosure/data/Data_BoardView.do?board_id=BRD_ID0084044" class="txtPoint">개인정보처리방침</a>
+						<a href="/disclosure/data/Data_BoardView.do?board_id=BRD_ID0084066">고정형 영상정보처리기기 운영방침</a>
+						<a href="#" onclick="window.open('/policy/homepage/index.do', '', 'width=1025, height=800, scrollbars=yes');return false;" title="새 창 열림">홈페이지저작권정책</a>
+					</div>
+					<p class="fCopy">COPYRIGHT ⓒ KOREA ARTS & CULTURE EDUCATION SERVICE ALL RIGHTS RESERVED.</p>
+				</div>
+
+				<div class="fLink">
+					<div class="linkMark">
+						<a href="https://www.kogl.or.kr/index.do" class="kogl" target="_blank" title="새 창 열림"><img src="https://www.arte.or.kr/images/comm/mark_o.gif" alt="공공누리"></a>
+						<a href="http://wa.or.kr/board/list.asp?search=title&SearchString=%C7%D1%B1%B9%B9%AE%C8%AD%BF%B9%BC%FA%B1%B3%C0%B0%C1%F8%C8%EF%BF%F8&BoardID=0006" class="wa" target="_blank" title="새 창 열림"><img src="https://www.arte.or.kr/images/comm/mark_wa.png" alt="(사)한국장애인단체총연합회 한국웹접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)"></a>
+						<a class="mark" href="#none" onclick="window.open('/html/popupInfo2.html', 'eprivacy', 'top=100px, left=100px, height=750px, width=550px'); return false;" title="새 창 열림"><img src="https://www.arte.or.kr/images/comm/mark_mu.png" alt="여성가족부 가족친화 우수기관 마크"></a>
+						<a class="mark" href="#none" onclick="window.open('https://www.eprivacy.or.kr/front/certifiedSiteMark/certifiedSiteMarkPopup.do?certCmd=E&certNum=2025-E-R035','seal','width=527,height=720,location=no,status=no,scrollbars=no'); return false;" title="새 창 열림">
+							<!-- 내용 수정 전
+                             <img src="https://www.eprivacy.or.kr/images/mng/sub/mark1_eprivacy.png" style="cursor: pointer;" width="50" alt="개인정보보호 우수사이트 인증마크">
+                             -->
+							<img src="https://www.eprivacy.or.kr/images/mng/sub/mark1_eprivacy.png" style="cursor:pointer;" />
+						</a>
+						<a class="mark mark_webaward" href="http://www.i-award.or.kr/Web/Assess/FinalCandidateView.aspx?REG_SEQNO=7875" title="새 창으로 열림" target="_blank"><img src="https://www.arte.or.kr/images/comm/mark_WebAward.png" alt="웹어워드 코리아 2018 공공기관분야 대상" title="웹어워드 코리아 2018 공공기관분야 대상"></a>
+						<a href="https://happyoffice.rcda.or.kr/base/board/list?boardManagementNo=7&menuLevel=2&menuNo=94&searchCategory=&searchWord=%ED%95%9C%EA%B5%AD%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B5%90%EC%9C%A1%EC%A7%84%ED%9D%A5%EC%9B%90&searchType1=&searchType2=&searchType3=&searchType4=&searchType5=" target="_blank" title="새 창 열림"><img src="/2024_new/images/common/mark_happyoffice.png" alt="여가친화인증 로고"></a>
+					</div>
+				</div>
+			</div>
+
+			<div class="fBtmBanner">
+				<span class="banTxt">이 누리집은 문화체육관광부 산하기관 누리집입니다.</span>
+			</div>
+		</div>
+	</div>
+</footer>
+<!-- //푸터 영역 -->
+
+<!-- top btn -->
+<button type="button" class="topBtn"><span class="sr-only">상단으로</span></button>
+<!-- //top btn -->
+
+<!-- 서브 메뉴 배경 영역 -->
+<div class="gnbSubBg" style="display:none;"></div>
+<!-- //서브 메뉴 배경 영역 -->
+
+<!-- 메일보내기 -->
+<div class="popup_Area off" id="popup_mail">
+	<div class="popup_wrap popuptbl">
+		<!--헤더-->
+		<div class="pop_header">
+			<strong>메일발송</strong> <span class="btn_close"></span>
+		</div>
+		<!--//헤더-->
+		<!-- 내용 -->
+		<form name="frmMail" id="frmMail" method="post" action="#">
+			<div class="pop_content">
+				<ul class="font_dl horizontbl">
+					<li>
+						<div class="htbl_th">
+							제목 <img alt="필수입력사항" src="/images/comm/icon/ic_star.gif">
+						</div>
+						<div class="htbl_td">
+							<label for="mail_tit" class="hidden">제목</label>
+							<input ype="text" name="tit" id="mail_tit" value="" maxlength="100">
+						</div>
+					</li>
+					<li>
+						<div class="htbl_th">
+							<span>위치</span>
+						</div>
+						<div class="htbl_td">
+							<p></p>
+						</div>
+					</li>
+					<li>
+						<div class="htbl_th">
+							보내는 사람 <img alt="필수입력사항" src="/images/comm/icon/ic_star.gif">
+						</div>
+						<div class="htbl_td">
+							<label for="mail_email_from" class="hidden">보내는 사람</label>
+							<input type="text" name="email_from" id="mail_email_from" value="" maxlength="50">
+						</div>
+					</li>
+					<li>
+						<div class="htbl_th">
+							받는 사람 <img alt="필수입력사항" src="/images/comm/icon/ic_star.gif">
+						</div>
+						<div class="htbl_td">
+							<label for="mail_email_to" class="hidden">받는 사람</label>
+							<input ype="text" name="email_to" id="mail_email_to" value="" maxlength="50">
+						</div>
+					</li>
+					<li>
+						<div class="htbl_th">
+							내용 <img alt="필수입력사항" src="/images/comm/icon/ic_star.gif">
+						</div>
+						<div class="htbl_td">
+							<label for="mail_content" class="hidden">내용</label>
+							<textarea name="content" id="mail_content" rows="5"></textarea>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</form>
+		<!-- //내용 -->
+		<div class="pop_footer">
+			<!--버튼-->
+			<div class="ft_inct">
+				<span class="btnArea">
+					<a href="javascript:void(0);" class="btn btn_black" id="btn_send_mail">메일보내기</a>
+					<a href="javascript:void(0);" class="btn btn_black btn_close">취소</a>
+				</span>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- 메일보내기 -->
+
+<!-- 저작권 이의제기 -->
+<div class="popup_Area off" id="popup_copyright">
+	<div class="popup_wrap popuptbl">
+		<!--헤더-->
+		<div class="pop_header">
+			<strong>저작권이의제기</strong> <span class="btn_close"></span>
+		</div>
+		<!--//헤더-->
+		<!-- 내용 -->
+		<form name="frmCopyright" id="frmCopyright" method="post" action="#">
+			<input type="hidden" name="tit" value="">
+			<input type="hidden" name="out_link" id="out_link" value="">
+			<input type="hidden" name="con_menu_id" id="con_menu_id" value="MENU_ID00000070">
+			<div class="pop_content">
+				<ul class="font_dl horizontbl">
+					<li>
+						<div class="htbl_th">콘텐츠위치</div>
+						<div class="htbl_td">
+							<span>알림마당 &gt; 공지사항 &gt; 목록</span>
+						</div>
+					</li>
+					<li>
+						<div class="htbl_th">콘텐츠명</div>
+						<div class="htbl_td"></div>
+					</li>
+					<li>
+						<div class="htbl_th">내용</div>
+						<div class="htbl_td">
+							<label for="copyright_content" class="hidden">내용</label>
+							<textarea id="copyright_content" name="content" rows="5"></textarea>
+						</div>
+					</li>
+				</ul>
+			</div>
+		</form>
+		<!-- //내용 -->
+		<div class="pop_footer">
+			<!--버튼-->
+			<div class="ft_inct">
+				<span class="btnArea">
+					<a href="javascript:void(0);" class="btn btn_black" id="btn_submit_copyright">등록</a>
+					<a href="javascript:void(0);" class="btn btn_black btn_close">취소</a>
+				</span>
+			</div>
+			<!--//버튼-->
+		</div>
+	</div>
+</div>
+<!-- 저작권 이의제기 -->
+
+<!-- 스크랩 -->
+<div class="popup_Area off" id="popup_scrap">
+	<div class="popup_wrap popupmsg">
+		<!--헤더-->
+		<div class="pop_header">
+			<strong>스크랩하기</strong>
+			<!-- 웹접근성 X표시에 키보드 초점 가능하도록 tabindex="0" 수정 -->
+			<span class="btn_close" tabindex="0"></span>
+		</div>
+		<!--//헤더-->
+		<!-- 내용 -->
+		<form name="frmScrap" id="frmScrap" method="post" action="#">
+			<input type="hidden" name="tit" value="">
+			<input type="hidden" name="scrap_url" value="">
+			<div class="pop_content">
+				<div class="formw">
+					<p>해당 게시물(메뉴)를 스크랩 하시겠습니까?</p>
+					<select name="scrap_cate_id" title="카테고리 선택">
+						<option value="">카테고리 선택</option>
+					</select>
+				</div>
+			</div>
+		</form>
+		<!-- //내용 -->
+		<div class="pop_footer">
+			<!--버튼-->
+			<div class="ft_inct">
+				<span class="btnArea">
+				<a href="javascript:void(0);" class="btn btn_black" id="btn_submit_scrap">확인</a>
+				<a href="javascript:void(0);" class="btn btn_black btn_close">취소</a>
+				</span>
+			</div>
+		</div>
+	</div>
+</div>
+<!-- 스크랩 -->
+</div>
+<!--//WRAP-->
+
+<form name="frmMenuId" id="frmMenuId" method="post" action="#">
+	<input type="hidden" name="menu_id" value="MENU_ID00000070">
+	<input type="hidden" name="return_url" value="">
+	<input type="hidden" name="sns" value="">
+	<input type="hidden" name="board_id" value="">
+	
+	</form>
+
+	<form id="frmFileViewer" name="frmFileViewer" target="_blank" method="POST" action="https://webview.arte.or.kr/SynapDocViewServer/job" accept-charset="UTF-8">
+		<input type="hidden" name="filePath" /> <input type="hidden" name="fid" />
+		<input type="hidden" name="fileType" value="URL" />
+		<input type="hidden" name="convertType" value="0" />
+		<input type="hidden" name="convertLocale" value="ko_KR" />
+		<input type="hidden" name="urlEncoding" value="UTF-8" />
+		<input type="hidden" name="refererUrl" />
+		<input type="hidden" name="downloadUrl" />
+		<input type="hidden" name="sync" value="true" />
+		<input type="hidden" name="force" value="true" />
+	</form>
+
+	<script>
+	$(function() {
+		function decodeAccessEmail(encodedEmail) {
+			if (!/%[0-9A-Fa-f]{2}/.test(encodedEmail)) {
+				return encodedEmail;
+			}
+
+			try {
+				return decodeURIComponent(encodedEmail.replace(/\+/g, "%20"));
+			} catch (e) {
+				return encodedEmail;
+			}
+		}
+		var menu_id = document.frmMenuId.menu_id.value;
+
+		// 저작권이의제기 콘텐츠명 표시
+		$(".btn_OpenlayerCopyright").click(function() {
+			//2020 종료감리 - [SP] 크로스사이트 스크립트
+			
+			
+			var boardId = '';
+	
+			
+			
+			
+			var tit = $(".board_tit_area .board_tit").text(),
+				board_id = boardId,
+				link = document.location.href.replace("?board_id="+ board_id, "") + ((board_id != "") ? "?board_id="+ board_id:"");
+	
+			$("#popup_copyright .pop_content ul li:eq(1) .htbl_td").text(tit);
+	
+			document.frmCopyright.tit.value = tit;
+			document.frmCopyright.out_link.value = link;
+			document.frmCopyright.content.focus();
+	
+			
+				alert("로그인 전입니다. 로그인 화면으로 이동합니다.");
+				$(".pop_footer .btn_close").trigger("click");
+				document.location.href = "/member/auth/login.do?return_url="+ link;
+			
+		});
+
+		// 저작권이의제기 등록
+		$("#btn_submit_copyright").click(function() {
+			var content = document.frmCopyright.content.value,
+			board_cd = "Notice";
+	
+			if (content.trim() == "") {
+				alert("내용을 입력해주세요.");
+				document.frmCopyright.content.focus();
+			} else {
+				var action_url = document.location.pathname.replace("/"+ board_cd +"_BoardView.do", "/CopyrightObjection_BoardRegistExeAjax.do"),
+					dataString = $("#frmCopyright").serialize();
+		
+				$.ajax({
+					url: action_url
+					, type: "POST"
+					, data: dataString
+					, contentType: "application/x-www-form-urlencoded; charset=UTF-8"
+					, dataType: "text"
+					, success:function(json) {
+						var data = JSON.parse(json),
+						result = data.result,
+						msg = data.msg;
+			
+						if (result == "success") {
+							alert(msg);
+							$(".pop_footer .btn_close").trigger("click");
+						} else {
+							alert(msg)
+						}
+					}
+				});
+			}
+		});
+
+		// 메뉴 담당자 정보 확인
+		$.getJSON(
+			"/common/getConRealNameByMenuIdAjax.do",
+			{"menu_id": menu_id},
+			function(json) {
+				if(json) {
+					var tel = (json.tel) ? json.tel:"",
+						team_nm = (json.team_nm) ? json.team_nm:"",
+						name = (json.name) ? json.name:"",
+						obj = $("div.evalu_footer ul.txtgray li");
+			
+					$(obj).eq(0).html("담당부서 : "+ team_nm);
+					$(obj).eq(1).html("담당자 : "+ name);
+					$(obj).eq(2).html("연락처 : "+ tel);
+			
+					$("#description_team_nm").html(team_nm);
+			
+					if(tel!=null && tel!= ""){
+						$("#contents_realname").show();
+					}
+				}
+			}
+		);
+
+		// 만족도
+		$("#btn_sat_submit").click(function() {
+			if($("input[name=sat_point_cd]:checked").length <= 0) {
+				alert("만족도를 선택해주세요.");
+				/* KACES-CSR-3514, 웹접근성 관련 수정 ,20210909 김현중 */
+				/* $('#sat_point_cd01').focus(); */
+				$("#sat_point_cd01").prop("checked", true);
+				$("#sat_point_cd01").focus();
+				return;
+			} else {
+			$.getJSON(
+				"/common/setSatisfactionExeAjax.do",
+				$("#frmSatisfaction").serialize(),
+				function(json) {
+					if(json.msg == "success") {
+						$("input[name=sat_point_cd]:checked").prop("checked", false);
+						document.frmSatisfaction.opinion.value = "";
+						alert("의견이 반영되었습니다.");
+					} else {
+						alert("등록중 오류가 발생하였습니다.\r\n잠시후 다시 시도해주시기 바랍니다.");
+					}
+				});
+			}
+		});
+
+		// 메일보내기
+		$(".btn_OpenlayerMail").click(function() {
+			//2020 종료감리 - [SP] 크로스사이트 스크립트
+			
+			
+	
+			
+			
+			
+			var boardId = '';
+			var board_id = boardId,
+				tit = document.title,
+				link = document.location.href.replace("?board_id="+ board_id, "") + ((board_id != "") ? "?board_id="+ board_id:"");
+	
+			$("#popup_mail .pop_content .htbl_td:eq(1)").text(tit);
+	
+			
+				$(".pop_footer .btn_close").trigger("click");
+				alert("로그인 전입니다. 로그인 화면으로 이동합니다.");
+				document.location.href = "/member/auth/login.do?return_url="+ link;
+			
+			
+		});
+
+		// 메일보내기 버튼
+		$("#btn_send_mail").click(function() {
+			if ($("#frmMail").valid()) {
+				var dataString = $("#frmMail").serialize();
+				$.ajax({
+					url: "/common/emailSendExe.do"
+					, type: "POST"
+					, data: dataString
+					, contentType: "application/x-www-form-urlencoded; charset=UTF-8"
+					, dataType: "text"
+					, success:function(json) {
+						var data = JSON.parse(json),
+							result = data.result,
+							msg = data.msg;
+						if (result == "success") {
+							$(".pop_footer .btn_close").trigger("click");
+							document.frmMail.tit.value = "";
+							document.frmMail.email_from.value = "";
+							document.frmMail.email_to.value = "";
+							document.frmMail.content.value = "";
+							alert(msg);
+						} else {
+							alert(msg)
+						}
+					}
+				});
+			}
+		});
+
+		// 스크랩
+		$(".btn_OpenlayerScrap").click(function() {
+			//2020 종료감리 - [SP] 크로스사이트 스크립트
+			
+			
+			var boardId = '';
+	
+			
+			
+			
+			var board_id = boardId
+				,tit = $(".board_tit_area .board_tit").text()
+				,link = document.location.href.replace("?board_id="+ board_id, "") + ((board_id != "") ? "?board_id="+ board_id:"");
+	
+			if (tit.trim() == "") {
+				tit = document.title;
+			}
+	
+			document.frmScrap.tit.value = tit;
+			document.frmScrap.scrap_url.value = link;
+	
+			
+				$(".pop_footer .btn_close").trigger("click");
+				alert("로그인 전입니다. 로그인 화면으로 이동합니다.");
+				document.location.href = "/member/auth/login.do?return_url="+ link;
+			
+			
+
+		});
+
+		// 스크랩 저장
+		$("#btn_submit_scrap").click(function() {
+			if ($("#frmScrap select option").length > 1) {
+				if (document.frmScrap.scrap_cate_id.value == "") {
+					alert("카테고리를 선택해주세요.");
+					return;
+				}
+			}
+
+			var dataString = $("#frmScrap").serialize();
+			$.ajax({
+			url: "/mypage/scrap/ScrapInsertExeAjax.do"
+				, type: "POST"
+				, data: dataString
+				, contentType: "application/x-www-form-urlencoded; charset=UTF-8"
+				, dataType: "text"
+				, success:function(json) {
+					var data = JSON.parse(json),
+					result = data.result,
+					msg = data.msg;
+
+					if (result == "success") {
+						alert(msg);
+						$(".pop_footer .btn_close").trigger("click");
+					} else {
+						alert(msg)
+					}
+				}
+			});
+		});
+	});
+
+	// 웹뷰 기존소스
+	function fnFileView_old(file_id) {
+		var url = document.location.href,
+		arrUrl = url.split("/"),
+		board_id = $("#board_id").val(),
+		download_url = arrUrl[0] +"//"+ arrUrl[2] +"/common/attachFile/getAttachFileDownLoad.do?file_id="+ file_id;
+
+		if (board_id != "") url += "?board_id=" + board_id;
+		document.frmFileViewer.filePath.value = download_url;
+
+		if (arrUrl[2].indexOf("arte.or.kr") > -1) {
+			document.frmFileViewer.fid.value = file_id;
+		} else {
+			document.frmFileViewer.fid.value = "KDL"+ file_id;
+		}
+
+		document.frmFileViewer.refererUrl.value = url;
+		document.frmFileViewer.downloadUrl.value = download_url;
+		document.frmFileViewer.submit();
+	}
+
+	// 웹뷰 수정 소스
+	function fnFileView(file_id) {
+		try {
+			$.ajax({
+				type: 'POST',
+				url: "https://webview.arte.or.kr/SynapDocViewServer/jobJson",
+				data: {
+					"fileType": "URL",
+					//"filePath": location.href + "/common/attachFile/getAttachFileDownLoad.do?file_id="+ file_id,
+					"filePath": "https://arte.or.kr" + "/common/attachFile/getAttachFileDownLoad.do?file_id=" + file_id,
+					"fid": location.protocol.indexOf("arte.or.kr") > -1 ? file_id : "KDL"+ file_id,
+					"sync": "true"
+				},
+				dataType:"JSON",
+				success: function (data, textStatus, request) {
+					var jobJsonData = JSON.stringify(data);
+					var key_val = JSON.parse(jobJsonData).key;
+					var viewer = "https://webview.arte.or.kr/SynapDocViewServer/viewer/doc.html?key=" + key_val + "&convType=img&convLocale=ko_KR&contextPath=/SynapDocViewServer";
+					window.open(viewer, "view_windows", "width=1200,height=1000");
+				},
+				error: function (error) {
+					console.log(error.status + " : " + error.statusText);
+					alert("문서보기를 할 수 없습니다. \n 다시 시도해주세요.");
+					return false;
+				}
+			});
+		} catch (ex) {
+			alert("문서보기를 할 수 없습니다. \n 다시 시도해주세요.");
+			return false;
+		}
+	}
+	</script>
+
+
+
+<script>
+	function fnSearchMain(menu, string) {
+		if (string) document.frmSearchMain.search_string.value = string
+		document.frmSearchMain.search_menu.value = menu;
+		document.frmSearchMain.submit();
+	}
+
+	function fnSearch(string) {
+		document.frmSearch.search_menu.value = "";
+		document.frmSearch.search_string.value = string;
+		document.frmSearch.submit();
+	}
+</script>
+
+<script type='text/javascript' src='https://cdn.jsdelivr.net/npm/js-cookie@3.0.1/dist/js.cookie.min.js'></script> 
+<script src="/js/common/pageTranslate.js"></script>
+<script src="/js/common/pageZoom.js"></script>
+
+</body>
+</html>
+	

@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="format-detection" content="telephone=no, address=no, email=no, date=no, url=no" />
+<meta name="keywords" content="환경교육사, 환경교육 양성기관, 환경교육 홈페이지">
+<meta name="description" content="환경교육사, 환경교육 양성기관, 환경교육 홈페이지">
+<meta property="og:type" content="website">
+<meta property="og:title" content="환경교육사 자격취득">
+<meta property="og:description" content="환경교육사, 환경교육 양성기관, 환경교육 홈페이지">
+<meta property="og:url" content="https://keep.go.kr/license/">
+<meta property="og:image" content="/license/static/common/images/www/common/logo.png"><title>환경교육사 자격평가 </title>
+	<link rel="shortcut icon" type="image/x-icon" href="/license/static/common/images/www/common/favicon.ico">
+	<link rel="stylesheet" href="/license/static/common/font/Pretendard.css">
+	<link rel="stylesheet" href="/license/static/common/font/notosanskr.css">
+	<link rel="stylesheet" href="/license/static/common/font/material-icons.css">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap">
+	<script src="/license/static/common/js/jquery/jquery-1.9.1.min.js"></script>
+	<!-- jquery ui -->
+	<link rel="stylesheet" href="/license/static/lib/jquery-ui-1.13.1.custom/jquery-ui.min.css">
+	<script src="/license/static/lib/jquery-ui-1.13.1.custom/jquery-ui.min.js"></script>
+	<!-- //jquery ui -->
+	<script src="/license/static/lib/slick.min.js"></script>
+	<script src="/license/static/lib/jquery.rwdImageMaps.min.js"></script>
+	<script src="/license/static/common/js/www/design.js"></script>
+	<link rel="stylesheet" href="/license/static/common/css/www/common.css">
+	<link rel="stylesheet" href="/license/static/common/css/www/slick.css">
+	<link rel="stylesheet" href="/license/static/common/css/www/xeicon.min.css">
+	<script src="/license/static/js/common/jquery.imui.cmmt.min.js"></script>
+	<script src="/license/static/js/common/jquery.imui.request.i18n.bundle.ko.min.js"></script>
+	<script src="/license/static/js/common/jquery.imui.request.min.js"></script>
+	<script src="/license/static/common/js/jquery/jquery-slick.min.js"></script>
+	<style type="text/css">
+		.history:focus-within .quick_link {
+			display: block;
+		}
+
+		.faq:focus-within .quick_link {
+			display: block;
+		}
+
+		.pop_ban:focus {
+			outline: none;
+		}
+
+		/* 웹접근성: 닫기버튼 DOM은 마지막, 시각적으로는 우상단 고정 */
+		.pop_ban > .inner {
+			position: relative;
+		}
+		.pop_ban .btn_close {
+			position: absolute;
+			top: 28px;
+			right: 27px;
+		}
+		.pop_ban .btn_close i::before {
+			font-size: 34px;
+			color: #fff;
+		}
+	</style>
+	<script type="text/javaScript" language="javascript">
+		var lastClickedButton = null;
+
+		var GREQ = {
+			req : {
+				login : null
+			},
+			popupkey : 'openkek220322', 
+			init: function(){
+				this.req.login = imRequest();
+				this.req.login.cfg.formId = "FormLoginParam";
+				this.req.login.cfg.url    = "https://www.keep.go.kr/login.html";
+				GREQ.popupSetOpen();
+				$(".mainpageItem").show();
+				GREQ.chekIe();
+				
+			},
+			login : function(){
+				GREQ.req.login.go();
+			},
+			chekIe : function(){
+				var agent = navigator.userAgent.toLowerCase();
+				if ( (navigator.appName == 'Netscape' && agent.indexOf('trident') != -1) || (agent.indexOf("msie") != -1)) {
+				//   alert("ie ");
+				}else{
+					// ie가 아닐 경우
+				}
+			},
+			loginClose : function(){
+				$("#manage_login").hide();
+				
+				// 마지막으로 클릭된 버튼에 포커스
+				if (lastClickedButton) {
+					$(lastClickedButton).focus();
+				}
+			},
+			loginReturnUrl : function(returnUrl){
+				$("#_paramReturnUrl").val("https://www.keep.go.kr/license"+returnUrl);
+			},
+			loginShow : function(){
+				$("#manage_login").show();
+			},
+			loginChekShow : function(gourl){
+				if(gourl=='dir'){
+					return;
+				}
+				
+				if(gourl.substr(1, 4).toLowerCase()=='user'){
+					GREQ.loginReturnUrl(gourl);
+					$("#manage_login").show();	
+				}else{
+					window.location.href=COMMT.contextPath + gourl;	
+				}
+				
+				
+				
+			},
+			loginChek : function(gourl){
+				GREQ.loginReturnUrl(gourl);
+				$("#manage_login").show();
+			},
+			popupCheck : function(){
+				var checkboxVal = document.getElementById('pcheck');
+				checkbox.checked = !checkbox.checked;
+			},
+			popupSetOpen : function(){
+				if(""==COMMT.getCookie(GREQ.popupkey)){
+					$("#popup_notice_div").show();
+				}
+				
+			},
+			popupCloseBtn : function(){
+				var checkboxVal = document.getElementById('pcheck');
+				if(checkboxVal.checked){
+					$("#popup_notice_div").hide();
+					var expdate = new Date();
+					// 기본적으로 30일동안 기억하게 함. 일수를 조절하려면 * 30에서 숫자를 조절하면 됨
+					expdate.setTime(expdate.getTime() + 1000 * 3600 * 24 ); // 30일
+					COMMT.setCookie(GREQ.popupkey, "Y", expdate);
+				}
+				else{
+					document.getElementById("skip").focus();
+					$("#popup_notice_div").hide();
+					
+				}
+			}
+		}
+
+		jQuery(document).ready(function(){
+			IMGLBObject.parameters = jQuery("#FormMenuParam").serialize(); // 공통파라미터
+			COMMT.contextPath = '/license';
+			GREQ.init();
+			
+			//특정 영역에 포커스 가두기
+			//메인 팝업
+			const dialog = document.getElementById('popup_notice_div');
+			dialog.focus();
+
+			// 스크롤 가능한 콘텐츠 영역이 자동으로 탭 순서에 포함되지 않도록 제외
+			dialog.querySelectorAll('.ban_item').forEach(function(el) {
+				el.setAttribute('tabindex', '-1');
+			});
+
+			const focusableElements = dialog.querySelectorAll('a, button, input, textarea, select, [tabindex]:not([tabindex="-1"])');
+			const firstElement = focusableElements[0];
+			const lastElement = focusableElements[focusableElements.length - 1];
+			
+			dialog.addEventListener('keydown', function(e) {
+				if (e.key === 'Tab') {
+					if (e.shiftKey) {
+						if (document.activeElement === firstElement) {
+							e.preventDefault();
+							lastElement.focus();
+						}
+					} else {
+						if (document.activeElement === lastElement) {
+							e.preventDefault();
+							firstElement.focus();
+						}
+					}
+				}
+		});
+			
+		//로그인 확인 팝업
+		$(document).keydown(function (event) {
+			if (event.key === "Tab") {
+				const activeDialog = $('#manage_login').filter(function () {
+					return $(this).css('display') !== 'none';
+				});
+
+				if (activeDialog.length > 0) {
+					const focusableElements = activeDialog.find('a, button, input:not([type="hidden"]), textarea, select, [tabindex]:not([tabindex="-1"])');
+					const firstElement = focusableElements.first();
+					const lastElement = focusableElements.last();
+
+					// 기본 Tab 동작 방지
+					event.preventDefault();
+
+					// Shift + Tab
+					if (event.shiftKey) {
+						if (document.activeElement === firstElement[0]) {
+							lastElement.focus(); // 마지막 요소로 포커스 이동
+						} else {
+							const previousElement = focusableElements.eq(focusableElements.index(document.activeElement) - 1);
+							if (previousElement.length) {
+								previousElement.focus(); // 이전 요소로 포커스 이동
+							}
+						}
+					} else { // Tab
+						if (document.activeElement === lastElement[0]) {
+							firstElement.focus(); // 첫 번째 요소로 포커스 이동
+						} else {
+							const nextElement = focusableElements.eq(focusableElements.index(document.activeElement) + 1);
+							if (nextElement.length) {
+								nextElement.focus(); // 다음 요소로 포커스 이동
+							}
+						}
+					}
+				}
+			}
+		});
+
+		$(document).bind('keydown',function(e){
+			/* F12 방지 */
+			if ( e.keyCode == 123 ) {
+				e.preventDefault(); 
+				e.returnValue = false;
+			}
+		});
+			
+		// 모든 버튼 클릭 이벤트에 대해 마지막으로 클릭된 버튼을 저장
+		$("a").on("click", function() {
+			// x 닫기 클래스는 제외
+			if (!$(this).hasClass("p_close")) {
+				lastClickedButton = this;
+			}
+		});
+		
+
+		// 슬라이드 탭이동시 해당 탭에 해당하는 area 버튼으로  슬라이드 멈춤
+		$(".slide_item area").on("focus", function() {
+			var currentSlideIndex = $(this).closest('.slide_item').index('.slide_item');
+		
+			$(".m_sd.black-focus").attr('data-slick-autoplay-status', 'N'); 
+			
+			$("[data-slick-index]").css({
+				'z-index': '',      // 기본 z-index 초기화
+				'opacity': ''       // 기본 opacity 초기화
+			}).removeClass('slick-active');
+			
+			// 현재 슬라이드만 보이도록 설정
+			$("[data-slick-index='" + currentSlideIndex + "']").css({
+				'z-index': 999,
+				'opacity': 1
+			}).addClass('slick-active');
+			
+			$("[id^='slick-slide']").css({
+				'display': 'none'
+			}).removeClass('slick-active'); 
+			
+			$("[id='slick-slide0" + currentSlideIndex + "']").css({
+				'z-index': 999,
+				'opacity': 1,
+				'display': 'block'
+			}).addClass('slick-active');
+		});
+		
+		// 슬라이드 다시 이동 시작
+		$(".slick-prev.slick-arrow, .slick-next.slick-arrow").on("focus", function() {
+			// 이전 상태로 이동
+			$(".m_sd.black-focus").attr('data-slick-autoplay-status', 'Y');
+			
+			$("[data-slick-index]").css({
+				'z-index': '',
+				'opacity': ''
+			}).removeClass('slick-active');
+			
+			$("[id^='slick-slide']").css({
+				'z-index': '',
+				'opacity': '',
+				'display': ''
+			}).removeClass('slick-active');   
+		});
+	
+		// 슬라이드 다시 이동 시작 (shift+tab 눌렀을 경우)
+		$(".m_sd.black-focus").on("focus", function(event) {
+			$(document).on("keydown", function(e) {
+				// Shift + Tab 키 조합이 눌렸는지 확인
+				if (e.shiftKey && e.key === "Tab") {
+					// 원하는 코드 실행
+					$(".m_sd.black-focus").attr('data-slick-autoplay-status', 'Y');
+					
+					$("[data-slick-index]").css({
+						'z-index': '',
+						'opacity': ''
+					}).removeClass('slick-active');
+					
+					$("[id^='slick-slide']").css({
+						'z-index': '',
+						'opacity': '',
+						'display': ''
+					}).removeClass('slick-active');
+				}
+			});
+		});
+	});
+
+	document.onmousedown=disableclick; 
+	function disableclick(event){ 
+		if (event.button==2) { 
+			alert('마우스 우클릭은 사용할 수 없습니다.'); 
+			return false; 
+		} 
+	}
+
+	function fn_move_board() {
+		var dataSet = $('#boardUl').find('li.current').attr('data-set');
+		switch (dataSet) {
+			case 'A': GREQ.loginChekShow('/cmmn/cop/bbs/notice/selectList.do'); break;
+			case 'B': GREQ.loginChekShow('/cmmn/cop/bbs/resource/selectList.do'); break;
+			case 'C': GREQ.loginChekShow('/cmmn/cop/faq/selectList.do'); break;
+		}
+	}
+
+	function fn_move_edu() {
+		var dataSet = $('#eduUl').find('li.current').attr('data-set');
+		
+		switch (dataSet) {
+			case 'A': GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do'); break;
+			case 'B': GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do?advanceSearchOption3=CRS_DVSN_001'); break;
+			case 'C': GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do?advanceSearchOption3=CRS_DVSN_002'); break;
+			case 'D': GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do'); break;
+		}
+	}
+
+	$(function(){
+		$('.tab_box .tab .btn').on('click', function(e){
+			var thisText = $(this).text();
+			$('.notice .slide_btn .more .sr_only').text(thisText + ' 더보기');
+			$('.schedule .slide_btn .more .sr_only').text(thisText + ' 더보기');
+			
+			if(thisText == "전체과정") {
+				$('.schedule .slide_btn .more').attr("onclick", "javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');");
+			} else if(thisText == "기본과정") {
+				$('.schedule .slide_btn .more').attr("onclick", "javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do?advanceSearchOption3=CRS_DVSN_001');");
+			} else if(thisText == "실무과정") {
+				$('.schedule .slide_btn .more').attr("onclick", "javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do?advanceSearchOption3=CRS_DVSN_002');");
+			} else if(thisText == "보수교육") {
+				$('.schedule .slide_btn .more').attr("onclick", "javascript:GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do?advanceSearchOption3=CRS_DVSN_003');");
+			}
+		});		  
+	});
+</script>
+</head>
+
+<body oncontextmenu='return false'>
+	<div id="skip" tabindex="1">
+		<a href="#gnb">주메뉴 바로가기</a>
+		<a href="#content">본문 바로가기</a>
+	</div>
+	<div class="ctm main">
+		<!-- header -->
+		<div id="header" class="">
+			<div class="global">
+				<div class="top rows">
+					<div class="logo">
+						<a href="/license/cmmn/index.do" title="메인으로 이동"><span class="sr_only">환경교육사</span></a>
+					</div>
+					<a href="#sidr" class="nav_toggle">
+						<span class="line"></span>
+						<span class="line"></span>
+						<span class="line"></span>
+						<span class="sr_only">모바일 메뉴</span>
+					</a>
+				</div>
+				<div class="rows">
+					<div class="link">
+						<ul>
+							<li>
+								<a href="https://mcee.go.kr/" target="_blank" title="기후에너지환경부 홈페이지-새 창 열림"><span>기후에너지환경부</span></a>
+							</li>
+							<li>
+								<a href="https://www.keep.go.kr/" target="_blank" title="국가환경교육 통합플랫폼 홈페이지-새 창 열림"><span>국가환경교육 통합플랫폼</span></a>
+							</li>
+							<li>
+								<a href="https://www.keep.go.kr/edu/" target="_blank" title="온라인 학습(단짝) 홈페이지-새 창 열림"><span>온라인 학습(단짝)</span></a>
+							</li>
+						</ul>
+					</div>
+					<div class="member">
+						<ul>
+								<li>
+									<a href="https://www.keep.go.kr/login.html?returnUrl=https://www.keep.go.kr/license/" class="log">
+										<span class="material-symbols-outlined icon" aria-hidden="ture">login</span> 로그인
+									</a>
+								</li>
+								<li>
+									<a href="https://www.keep.go.kr/front/membership/step1.html?returnUrl=https://www.keep.go.kr/license/" target="_blank" class="join" title="새 창으로 이동">
+										<span class="material-symbols-outlined icon" aria-hidden="ture">person_add</span> 회원가입
+									</a>
+								</li>
+							</ul>
+						</div>
+				</div>
+			</div>
+			<div class="frm">
+				<div class="nav">
+					<div class="rows">
+						<ul class="menu" id="gnb">
+						<li>
+					            <a href="javascript:;" onclick="javascript:GREQ.loginChekShow('dir');">환경교육사란?</a>
+					            <!-- 등록한 하위 메뉴가 없을 경우 아래 .inner_list가 노출되지 않게 해주세요.  -->
+					            <div class="inner_list">
+					                <div class="gnb_tit"><span class="text">환경교육사란?</span></div>
+					                <ul>
+					                    <li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro01/page.do');">
+																	제도소개</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro06/page.do');">
+																	취득절차</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro03/page.do');">
+																	보수교육</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro04/page.do');">
+																	양성현황</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro08/page.do');">
+																	양성기관 현황</a>
+															</li>
+														</ul>
+					            </div>
+					        </li>
+					    <li>
+					            <a href="javascript:;" onclick="javascript:GREQ.loginChekShow('dir');">교육일정</a>
+					            <!-- 등록한 하위 메뉴가 없을 경우 아래 .inner_list가 노출되지 않게 해주세요.  -->
+					            <div class="inner_list">
+					                <div class="gnb_tit"><span class="text">교육일정</span></div>
+					                <ul>
+					                    <li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/tot/index.do');">
+																	전체 교육일정 조회</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/crs/index.do');">
+																	양성과정 연간일정</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/mro/index.do');">
+																	보수교육 연간일정</a>
+															</li>
+														</ul>
+					            </div>
+					        </li>
+					    <li>
+					            <a href="javascript:;" onclick="javascript:GREQ.loginChekShow('dir');">교육·평가 신청</a>
+					            <!-- 등록한 하위 메뉴가 없을 경우 아래 .inner_list가 노출되지 않게 해주세요.  -->
+					            <div class="inner_list">
+					                <div class="gnb_tit"><span class="text">교육·평가 신청</span></div>
+					                <ul>
+					                    <li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');">
+																	양성과정 신청</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/written/selectList.do');">
+																	필기평가 신청</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/practical/selectList.do');">
+																	실기평가 신청</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do');">
+																	보수교육 신청</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/dissent/apply/selectList.do');">
+																	이의신청·결과</a>
+															</li>
+														</ul>
+					            </div>
+					        </li>
+					    <li>
+					            <a href="javascript:;" onclick="javascript:GREQ.loginChekShow('dir');">알림마당</a>
+					            <!-- 등록한 하위 메뉴가 없을 경우 아래 .inner_list가 노출되지 않게 해주세요.  -->
+					            <div class="inner_list">
+					                <div class="gnb_tit"><span class="text">알림마당</span></div>
+					                <ul>
+					                    <li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/notice/selectList.do');">
+																	공지사항</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/resource/selectList.do');">
+																	자료실</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/faq/selectList.do');">
+																	FAQ</a>
+															</li>
+														</ul>
+					            </div>
+					        </li>
+					    <li>
+					            <a href="javascript:;" onclick="javascript:GREQ.loginChekShow('dir');">마이페이지</a>
+					            <!-- 등록한 하위 메뉴가 없을 경우 아래 .inner_list가 노출되지 않게 해주세요.  -->
+					            <div class="inner_list">
+					                <div class="gnb_tit"><span class="text">마이페이지</span></div>
+					                <ul>
+					                    <li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/selectDetail.do');">
+																	자격취득 진행상태</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/crsAplcnt/selectList.do');">
+																	교육신청내역</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/wtstAplcnt/selectList.do');">
+																	응시현황</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/issuAply/selectList.do');">
+																	자격증 발급·재발급</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/pstpndAply/selectList.do');">
+																	보수교육 신청·유예</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/objcAply/selectList.do');">
+																	문의하기</a>
+															</li>
+														<li >
+																<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/page/intro05/page.do');">
+																	회원정보수정</a>
+															</li>
+														</ul>
+					            </div>
+					        </li>
+					    </ul>
+						<a href="#n" class="btn_sitemap" title="사이트맵 열기">사이트맵</a>
+					</div>
+				</div>
+			</div>
+			<div class="sitemap" id="sitemap">
+				<div class="logo">환경교육사</div>
+				<div class="inner_wrap">
+					<button type="button" class="btn_close" title="닫기"><span class="sr_only">사이트맵 닫기</span></button>
+					<ul class="gnb_list">
+						<li class="menu ">
+								<h2 class="menu_tit">환경교육사란?</h2>
+								<ul class="inner_list">
+									<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro01/page.do');">제도소개</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro06/page.do');">취득절차</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro03/page.do');">보수교육</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro04/page.do');">양성현황</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro08/page.do');">양성기관 현황</a>
+													</li>
+												</ul>
+							</li>
+							<li class="menu ">
+								<h2 class="menu_tit">교육일정</h2>
+								<ul class="inner_list">
+									<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/tot/index.do');">전체 교육일정 조회</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/crs/index.do');">양성과정 연간일정</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/mro/index.do');">보수교육 연간일정</a>
+													</li>
+												</ul>
+							</li>
+							<li class="menu ">
+								<h2 class="menu_tit">교육·평가 신청</h2>
+								<ul class="inner_list">
+									<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');">양성과정 신청</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/written/selectList.do');">필기평가 신청</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/practical/selectList.do');">실기평가 신청</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do');">보수교육 신청</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/dissent/apply/selectList.do');">이의신청·결과</a>
+													</li>
+												</ul>
+							</li>
+							<li class="menu ">
+								<h2 class="menu_tit">알림마당</h2>
+								<ul class="inner_list">
+									<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/notice/selectList.do');">공지사항</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/resource/selectList.do');">자료실</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/faq/selectList.do');">FAQ</a>
+													</li>
+												</ul>
+							</li>
+							<li class="menu ">
+								<h2 class="menu_tit">마이페이지</h2>
+								<ul class="inner_list">
+									<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/selectDetail.do');">자격취득 진행상태</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/crsAplcnt/selectList.do');">교육신청내역</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/wtstAplcnt/selectList.do');">응시현황</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/issuAply/selectList.do');">자격증 발급·재발급</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/pstpndAply/selectList.do');">보수교육 신청·유예</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/objcAply/selectList.do');">문의하기</a>
+													</li>
+												<li>
+														<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/page/intro05/page.do');">회원정보수정</a>
+													</li>
+												</ul>
+							</li>
+							</ul>
+				</div>
+			</div>
+		</div>
+		<!-- //header -->
+
+		<!-- 모바일 메뉴 -->
+		<div class="side_bar" id="sidr">
+			<div class="inner">
+				<div class="head">
+					<ul class="gl">
+						<li>
+								<a href="https://www.keep.go.kr/front/membership/step1.html?returnUrl=https://www.keep.go.kr/license/" target="_blank" title="새 창으로 이동"><span class="material-symbols-outlined icon" aria-hidden="ture">person_add</span>회원가입</a>
+							</li>
+							<li>
+								<a href="https://www.keep.go.kr/login.html?returnUrl=https://www.keep.go.kr/license/"><span class="material-symbols-outlined icon">login</span>로그인</a>
+							</li>
+						</ul>
+					<button type="button" class="tog"><i class="m_icon close" aria-hidden="ture"></i></button>
+				</div>
+				<ul class="nav">
+					<li>
+							<a href="#">환경교육사란?</a>
+							<ul>
+								<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro01/page.do');">제도소개</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro06/page.do');">취득절차</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro03/page.do');">보수교육</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro04/page.do');">양성현황</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro08/page.do');">양성기관 현황</a>
+										</li>
+									</ul>
+						</li>
+					<li>
+							<a href="#">교육일정</a>
+							<ul>
+								<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/tot/index.do');">전체 교육일정 조회</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/crs/index.do');">양성과정 연간일정</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/mro/index.do');">보수교육 연간일정</a>
+										</li>
+									</ul>
+						</li>
+					<li>
+							<a href="#">교육·평가 신청</a>
+							<ul>
+								<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');">양성과정 신청</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/written/selectList.do');">필기평가 신청</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/practical/selectList.do');">실기평가 신청</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do');">보수교육 신청</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/dissent/apply/selectList.do');">이의신청·결과</a>
+										</li>
+									</ul>
+						</li>
+					<li>
+							<a href="#">알림마당</a>
+							<ul>
+								<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/notice/selectList.do');">공지사항</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/bbs/resource/selectList.do');">자료실</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/cmmn/cop/faq/selectList.do');">FAQ</a>
+										</li>
+									</ul>
+						</li>
+					<li>
+							<a href="#">마이페이지</a>
+							<ul>
+								<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/selectDetail.do');">자격취득 진행상태</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/crsAplcnt/selectList.do');">교육신청내역</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/wtstAplcnt/selectList.do');">응시현황</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/issuAply/selectList.do');">자격증 발급·재발급</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/pstpndAply/selectList.do');">보수교육 신청·유예</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/objcAply/selectList.do');">문의하기</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/page/intro05/page.do');">회원정보수정</a>
+										</li>
+									<li >
+											<a href="javascript:;" onclick="javascript:GREQ.loginChekShow('/user/teacher/profile/profile.do');">강사 프로필 관리</a>
+										</li>
+									</ul>
+						</li>
+					</ul>
+				<ul class="foot" style="display:none">
+					<li>
+						<a href="https://mcee.go.kr/home/web/main.do" target="_blank" title="새 창으로 이동">
+							<img src="/license/static/common/images/www/common/img_gl_me.png" alt="기후에너지환경부">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.keep.go.kr/portal/1" target="_blank" title="새 창으로 이동">
+							<img src="/license/static/common/images/www/common/img_gl_keep.png" alt="국가환경교육 통합플랫폼">
+						</a>
+					</li>
+					<li>
+						<a href="https://www.keep.go.kr/edu/" target="_blank" title="새 창으로 이동">
+							<img src="/license/static/common/images/www/common/img_gl_danzzak.png" alt="단짝">
+						</a>
+					</li>
+				</ul>
+			</div>
+		</div>
+		<!-- //모바일 메뉴 -->
+
+
+		<div id="content">
+			<!-- visual  -->
+			<div class="visual">
+				<!-- 팝업 공지 -->
+				<!--  팝업이 리스트가 없을 경우 출력 x -->
+				<div class="pop_ban" id="popup_notice_div" style="display: none" tabindex="0"
+					     role="dialog" aria-modal="true" aria-labelledby="popup_notice_title">
+					<div class="inner">
+						<div class="head">
+							<p class="title" id="popup_notice_title">2026년 환경교육사 최종 자격발급일 안내</p>
+						</div>
+						<div class="frm">
+							<div class="pop_sd">
+								<div class="viewer">
+									<!-- 팝업 공지 리스트  -->
+									<div>
+										<div class="ban_item" data-pop-title="2026년 환경교육사 최종 자격발급일 안내">
+											<p><span style="color:#c0392b"><strong>2026년 제2차 환경교육사 3급 실기평가 합격자 대상 범죄경력조회 이후 최종 자격발급 예정입니다.</strong></span></p>
+
+<p><span style="color:#0000ff"><strong><span style="background-color:#ffff00">ㅇ 자격발급일 12.11.(금)</span></strong></span><br />
+<span style="color:null"><strong>ㅇ 자격발급 신청 방법 : 로그인 &gt; 마이페이지 &gt; 자격증 발급&middot;재발급 &gt; 기본증명서(일반) 첨부 &gt; 승인 (약 7일 소요)</strong></span></p>
+
+<p><span style="color:null"><strong>※ 기본증명서는 https://efamily.scourt.go.kr에서 발급 가능합니다.&nbsp;<br />
+&nbsp; &nbsp; 열람용이 아닌 원본 첨부(PC로만 발급가능)&nbsp;</strong></span><span style="color:null"><strong>대한민국 법원 전자가족관계등록시스템에서 &quot;기본증명서&quot; 신청,<br />
+&nbsp; &nbsp; 수령방법: 화면열람이아닌 직접인쇄로 신청</strong></span><br />
+&nbsp;</p></div>
+									</div>
+									<div>
+										<div class="ban_item" data-pop-title="2026년 환경교육사 인력 현황 및 자격 활용 실태조사 실시 안내">
+											<p><strong><span style="color:#e74c3c">ㅇ (조사기간) &#39;26. 10. 27.(화) ~ 11. 22.(일) 기한연장!★</span></strong><br />
+<strong>ㅇ (조사대상) 환경교육사 자격 취득자 4,080명<br />
+ㅇ (조사방법) 문자/메일 &nbsp;(개별링크)<br />
+ㅇ (문의사항) 환경교육사 운영사무국 (licence@keci.or.kr)</strong></p>
+
+<p>&nbsp; ※ 추첨을 통해 <strong>1만원 상당의 답례품</strong> 지급 예정<br />
+&nbsp; ※ 응답 도중 페이지를 이탈하여도, 중간 기입한 문항부터 <strong>이어서 응답 가능</strong><br />
+&nbsp; ※ 응답 내용은 통계 목적 외에는 사용하지 아니하며, 통계법 제33조에 따라 개인의 비밀은 절대 보장됨</p></div>
+									</div>
+									<div>
+										<div class="ban_item" data-pop-title="2026년 환경교육사 양성과정 일정 안내">
+											<p style="text-align:center"><span style="font-size:18px">2026년 환경교육사 양성과정 일정은</span></p>
+
+<p style="text-align:center"><span style="font-size:18px"><u><a href="https://keep.go.kr/license/cmmn/cop/bbs/notice/selectDetailOpen.do?nttIdOpn=pZE+LG7W3hw@&amp;_paramMenuNo=908001&amp;link=1"><span style="color:#c0392b">여기를 클릭</span></a></u>하면 확인하실 수 있습니다.</span></p></div>
+									</div>
+									<div>
+										<div class="ban_item" data-pop-title="환경교육사 사이트 매뉴얼  안내">
+											<p>교육신청, 자격증 재발급 등 사이트 이용 방법(매뉴얼)에 관한 내용은</p>
+
+<p><a href="https://www.keep.go.kr/license/cmmn/cop/bbs/resource/selectDetailOpen.do?_paramMenuNo=908002&amp;nttIdOpn=oKU7ML4HoQc@"><span style="color:#e74c3c">여기를 클릭</span></a>하시면 확인하실 수 있습니다.</p>
+
+<p>&nbsp;</p>
+
+<p>환경교육사 사이트 브라우저로 &quot;엣지&quot; 또는 &quot;크롬&quot;을&nbsp;권장드립니다.</p></div>
+									</div>
+									<!-- //팝업공지 리스트  -->
+								</div>
+							</div>
+							<div class="foot">
+								<input type="checkbox" id="pcheck" title="팝업공지 오늘 하루 닫기" onclick="GREQ.popupCheck();">
+								<label for="pcheck">팝업공지 오늘 하루 닫기</label>
+							</div>
+						</div>
+						<button type="button" class="btn_close" onclick="GREQ.popupCloseBtn();" onkeydown="if(event.key === 'Enter' || event.key === ' ') { GREQ.popupCloseBtn(); }" title="닫기">
+							<i class="m_icon clear" aria-hidden="true"></i><span class="sr_only">팝업 닫기</span>
+						</button>
+					</div>
+				</div>
+				<div class="rows">
+					<div class="slide_btn">
+						<button type="button" class="btn prev" title="이전"><span class="sr_only">이전 슬라이드</span><i class="xi-angle-up-min icon" aria-hidden="true"></i></button>
+						<div class="count"><strong class="now"></strong></div>
+						<button type="button" class="btn next" title="다음"><span class="sr_only">다음 슬라이드</span><i class="xi-angle-down-min icon" aria-hidden="true"></i></button>
+						<button type="button" class="btn stop" title="일시정지"><span class="sr_only">슬라이드 일시정지</span><i class="xi-pause icon" aria-hidden="true"></i></button>
+						<button type="button" class="btn play" title="재생"><span class="sr_only">슬라이드 재생</span><i class="xi-play icon" aria-hidden="true"></i></button>
+					</div>
+					<div class="slide_wrap">
+						<ul class="slide_inner">
+							<li class="slide_box">
+								<h1 class="subject">
+									환경교육사 보수교육 의무화 안내</h1>
+								<div class="text">
+									2022년 시행된 환경교육법에 의거하여 자격취득일 기준 3년마다 1일(7시간) 보수교육 수료가 의무화 되었습니다.</div>
+								<a href="https://keep.go.kr/license/cmmn/cop/bbs/notice/selectDetailOpen.do?nttIdOpn=hQkdnxwAUqg@&_paramMenuN"  title="해당 페이지로 이동" class="btn_more">자세히 보기</a>
+								</li>
+							</ul>
+					</div>
+
+					<div class="quick_menu">
+						<ul class="inner">
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/tot/index.do');" class="link" title="연간교육일정 페이지로 이동">
+									<span class="icon ic01" aria-hidden="ture">연간교육일정 아이콘</span>
+									<span class="text">연간교육일정</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');" class="link" title="교육신청 페이지로 이동">
+									<span class="icon ic02" aria-hidden="ture">양성과정 아이콘</span>
+									<span class="text">양성과정 신청</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/R/A/selectList.do');" class="link" title="교육신청 페이지로 이동">
+									<span class="icon ic08" aria-hidden="ture">보수교육 신청 아이콘</span>
+									<span class="text">보수교육 신청</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/wtstPlace/written/selectList.do');" class="link" title="평가신청 페이지로 이동">
+									<span class="icon ic03" aria-hidden="ture">필기평가 신청 아이콘</span>
+									<span class="text">필기평가 신청</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/wtstAplcnt/selectList.do');" class="link" title="평가결과 페이지로 이동">
+									<span class="icon ic05" aria-hidden="ture">평가결과 아이콘</span>
+									<span class="text">평가결과</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/crsAplcnt/selectList.do?scAplyStts=02A');" class="link" title="수료증 출력 페이지로 이동">
+									<span class="icon ic04" aria-hidden="ture">수료증 출력 아이콘</span>
+									<span class="text">수료증 출력</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/user/issuAply/selectList.do');" class="link" title="자격증 출력 페이지로 이동">
+									<span class="icon ic06" aria-hidden="ture">자격증 출력 아이콘</span>
+									<span class="text">자격증 출력</span>
+								</a>
+							</li>
+							<li class="quick">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/user/uss/mypage/selectDetail.do');" class="link" title="진행상태확인 페이지로 이동">
+									<span class="icon ic07" aria-hidden="ture">진행상태확인 아이콘</span>
+									<span class="text">진행상태확인</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+
+			<!-- section 1 -->
+			<div class="rows">
+				<div class="section notice">
+					<div class="left">
+						<div class="flex tab_wrap">
+							<h2 class="main_tit">알림마당</h2>
+							<ul class="tab_box" id="boardUl">
+								<li class="tab current" data-set="A">
+									<a href="#n" class="btn" data-tab="t1_1" title="선택됨">공지사항</a>
+								</li>
+								<!-- <li class="tab">
+									<a href="#n" class="btn" data-tab="t1_2" title="선택되지 않음">양성기관 공지</a>
+								</li> -->
+								<li class="tab" data-set="B">
+									<a href="#n" class="btn" data-tab="t1_3" title="선택되지 않음">자료실</a>
+								</li>
+								<li class="tab" data-set="C">
+									<a href="#n" class="btn" data-tab="t1_4" title="선택되지 않음">FAQ</a>
+								</li>
+							</ul>
+							<div class="slide_btn">
+								<!-- <button type="button" class="btn prev tab_prev" title="이전"><i class="xi-angle-left-min icon"></i></button> -->
+								<!-- <button type="button" class="btn next tab_next" title="다음"><i class="xi-angle-right-min icon"></i></button> -->
+								<a href="javascript:void(0);" onclick="fn_move_board();" class="btn more" title="더보기">
+									<span class="sr_only">공지사항 더보기</span>
+									<i class="xi-plus-min icon" aria-hidden="ture"></i>
+								</a>
+							</div>
+						</div>
+						<div class="board_list">
+							<div class="tab_con t1_1 current slide_wrap">
+								<span class="sr_only">공지사항 탭 목록</span>
+								<ul class="inner slide_inner">
+									<li class="board_txt slide_box">
+										<a href="/license/cmmn/cop/bbs/notice/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=2823&_paramMenuNo=908001" class="link" title="해당 게시물 자세히보기">
+											<h3 class="subject">(사)한국환경교육학회 2026년 하반기 학술대회</h3>
+											<ul class="info">
+												<li class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+													운영사무국</li>
+												<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i>
+													2026-12-04</li>
+											</ul>
+										</a>
+									</li>
+									<li class="board_txt slide_box">
+										<a href="/license/cmmn/cop/bbs/notice/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=2822&_paramMenuNo=908001" class="link" title="해당 게시물 자세히보기">
+											<h3 class="subject">[시흥에코센터]2026년 환경교육사 3급 보수교육 시행 계획 공고</h3>
+											<ul class="info">
+												<li class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+													시흥에코센터</li>
+												<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i>
+													2026-12-02</li>
+											</ul>
+										</a>
+									</li>
+									<li class="board_txt slide_box">
+										<a href="/license/cmmn/cop/bbs/notice/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=2821&_paramMenuNo=908001" class="link" title="해당 게시물 자세히보기">
+											<h3 class="subject">[시흥에코센터]2026년 환경교육사 2급 보수교육 시행 계획 공고</h3>
+											<ul class="info">
+												<li class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+													시흥에코센터</li>
+												<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i>
+													2026-12-02</li>
+											</ul>
+										</a>
+									</li>
+									<li class="board_txt slide_box">
+										<a href="/license/cmmn/cop/bbs/notice/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=2811&_paramMenuNo=908001" class="link" title="해당 게시물 자세히보기">
+											<h3 class="subject">[원주지속가능발전협의회] 2026년 제2차 환경교육사 3급 실기평가 시행 공고</h3>
+											<ul class="info">
+												<li class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+													원주지속가능발전협의회</li>
+												<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i>
+													2026-11-21</li>
+											</ul>
+										</a>
+									</li>
+									</ul>
+							</div>
+							<!-- 						<div class="tab_con t1_2 slide_wrap"> -->
+							<!-- 							<ul class="inner slide_inner"> -->
+							<!-- 								<li class="board_txt slide_box"> -->
+							<!-- 									<a href="#n" class="link" title="해당 게시물 자세히보기"> -->
+							<!-- 										<h3 class="subject">양성기관 공지 탭 게시물</h3> -->
+							<!-- 										<ul class="info"> -->
+							<!-- 											<li class="info_txt name"><i class="xi-maker icon"></i>청주국제에코콤플렉스</li> -->
+							<!-- 											<li class="info_txt date"><i class="xi-time-o icon"></i>2024.12.16</li> -->
+							<!-- 										</ul> -->
+							<!-- 									</a> -->
+							<!-- 								</li> -->
+							<!-- 							</ul> -->
+							<!-- 						</div> -->
+							<div class="tab_con t1_3 slide_wrap">
+								<span class="sr_only">자료실 탭 목록</span>
+								<ul class="inner slide_box slide_inner">
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/bbs/resource/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=1855&_paramMenuNo=908002" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">환경교육사 자격제도 운영 지침(2025.7.2)</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2025-07-07</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/bbs/resource/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=1442&_paramMenuNo=908002" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">환경교육사 자격제도 소개 영상</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2025-02-10</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/bbs/resource/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=1422&_paramMenuNo=908002" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">★환경교육사 3급 양성과정(기본, 실무) 공통교재</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2024-12-16</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/bbs/resource/selectDetail.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?nttId=1413&_paramMenuNo=908002" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">★환경교육사 2급 양성과정(기본, 실무) 공통교재</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2024-12-16</li>
+												</ul>
+											</a>
+										</li>
+									</ul>
+							</div>
+							<div class="tab_con t1_4 slide_wrap">
+								<span class="sr_only">FAQ 탭 목록</span>
+								<ul class="inner slide_inner">
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/faq/selectList.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?faqId=FAQ_0000000000000042&ariaExp=Y" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">자격증내용변경</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2023-03-10</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/faq/selectList.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?faqId=FAQ_0000000000000041&ariaExp=Y" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">자격교부신청</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2023-03-07</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/faq/selectList.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?faqId=FAQ_0000000000000031&ariaExp=Y" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">환불기준</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2022-05-23</li>
+												</ul>
+											</a>
+										</li>
+									<li class="board_txt slide_box">
+											<a href=" /license/cmmn/cop/faq/selectList.do;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1?faqId=FAQ_0000000000000022&ariaExp=Y" class="link" title="해당 게시물 자세히보기">
+												<h3 class="subject">문의사항</h3>
+												<ul class="info">
+													<li class="info_txt date"><i class="xi-time-o icon" aria-hidden="ture"></i> 2022-05-18</li>
+												</ul>
+											</a>
+										</li>
+									</ul>
+							</div>
+						</div>
+					</div><!-- left -->
+
+					<div class="right">
+						<div class="about grid">
+							<div class="about_box a01 grid_box">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro08/page.do');" class="link" title="양성기관 현황 페이지로 이동">
+									<h2 class="main_tit2 wht">양성기관 소개</h2>
+									<div class="text">각 지역의 양성기관을 빠르게 <br />조회하실 수 있습니다.</div>
+									<span class="more">자세히 보기</span>
+								</a>
+							</div>
+							<div class="about_box a02 grid_box">
+								<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro03/page.do');" class="link" title="보수교육 페이지로 이동">
+									<h2 class="main_tit2 wht">보수교육 소개</h2>
+									<div class="text">보수교육 대상자 및 유예신청 <br />내용을 확인할 수 있습니다.</div>
+									<span class="more">자세히 보기</span>
+								</a>
+							</div>
+							<div class="sch_box grid_box">
+								<div class="typo">
+									<h2 class="main_tit2">교육일정 조회하기</h2>
+									<div class="text">양성과정, 보수교육을 <br />쉽고 빠르게 조회하세요!</div>
+								</div>
+								<ul class="quick_btn">
+									<li class="quick icon01">
+										<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/tot/index.do');" title="교육일정 조회 페이지로 이동" class="link">
+											<span class="sr_only">교육일정 조회</span>
+										</a>
+										<span class="text">교육일정 조회</span>
+									</li>
+									<li class="quick icon02">
+										<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/crs/index.do');" title="양성과정 일정 페이지로 이동" class="link">
+											<span class="sr_only">양성과정 일정</span>
+										</a>
+										<span class="text">양성과정 일정</span>
+									</li>
+									<li class="quick icon03">
+										<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/plan/mro/index.do');" title="보수교육 일정 페이지로 이동" class="link">
+											<span class="sr_only">보수교육 일정</span>
+										</a>
+										<span class="text">보수교육 일정</span>
+									</li>
+								</ul>
+							</div>
+						</div>
+					</div><!-- right -->
+				</div><!-- notice -->
+			</div><!-- section 1 -->
+
+			<!-- about_banner -->
+			<div class="about_banner">
+				<div class="rows">
+					<div class="typo">
+						<h2 class="main_tit2 wht">환경교육사란 무엇인가요?</h2>
+						<div class="text">환경교육사는 환경교육프로그램을 기획·진행·분석·평가하거나 환경교육을 수행하는 직업으로 3개 등급으로 구분되며 <br /><b>1급은 환경교육기관 책임자, 2급은 중간관리자, 3급은 강사·해설가</b> 역할을 수행합니다.</div>
+					</div>
+					<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro01/page.do');" title="제도소개 페이지로 이동" class="btn_more">소개 바로가기</a>
+				</div>
+			</div><!-- about_banner -->
+
+			<!-- section 2 -->
+			<div class="rows">
+				<div class="section schedule">
+					<div class="flex tab_wrap">
+						<h2 class="main_tit">교육일정</h2>
+						<ul class="tab_box">
+							<li class="tab current"><a href="#n" class="btn" data-tab="t2_1" title="선택됨">전체과정</a></li>
+							<li class="tab"><a href="#n" class="btn" data-tab="t2_2" title="선택되지 않음">기본과정</a></li>
+							<li class="tab"><a href="#n" class="btn" data-tab="t2_3" title="선택되지 않음">실무과정</a></li>
+							<li class="tab"><a href="#n" class="btn" data-tab="t2_4" title="선택되지 않음">보수교육</a></li>
+						</ul>
+						<div class="slide_btn">
+							<button type="button" class="btn prev tab_prev" title="이전">
+								<span class="sr_only">이전</span><i class="xi-angle-left-min icon" aria-hidden="ture"></i>
+							</button>
+							<button type="button" class="btn next tab_next" title="다음">
+								<span class="sr_only">다음</span><i class="xi-angle-right-min icon" aria-hidden="ture"></i>
+							</button>
+							<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/crs/A/A/selectList.do');" class="btn more" title="더보기">
+								<span class="sr_only">교육일정 더보기</span><i class="xi-plus-min icon" aria-hidden="ture"></i>
+							</a>
+						</div>
+					</div>
+					<div class="board_list">
+						<div class="tab_con t2_1 current slide_wrap">
+							<span class="sr_only">전체과정 탭 목록</span>
+							<ul class="inner slide_inner">
+								<li class="board_txt slide_box">
+										<a href="/license/cmmn/crs/;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1R/R/selectDetail.do?crsId=CRSOP000000000001941" class="link" title="해당 게시물 자세히보기">
+											<div class="d-day">신청중</div>
+												<div class="info_txt name">
+												<i class="xi-maker icon" aria-hidden="ture"></i>
+												시흥에코센터</div>
+											<h3 class="subject">
+												환경교육사
+												 3급 보수교육</h3>
+											<div class="info_txt date">신청기간 :
+												2026.12.04 10시 ~ 2026.12.10 17시</div>
+											<div class="count">
+												<span class="material-symbols-outlined icon" aria-hidden="ture">group</span> 
+												<strong>
+													17</strong> /
+												40</div>
+										</a>
+									</li>
+								<li class="board_txt slide_box">
+										<a href="/license/cmmn/crs/;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1R/R/selectDetail.do?crsId=CRSOP000000000001940" class="link" title="해당 게시물 자세히보기">
+											<div class="d-day">신청중</div>
+												<div class="info_txt name">
+												<i class="xi-maker icon" aria-hidden="ture"></i>
+												시흥에코센터</div>
+											<h3 class="subject">
+												환경교육사
+												 2급 보수교육</h3>
+											<div class="info_txt date">신청기간 :
+												2026.12.04 10시 ~ 2026.12.10 17시</div>
+											<div class="count">
+												<span class="material-symbols-outlined icon" aria-hidden="ture">group</span> 
+												<strong>
+													9</strong> /
+												40</div>
+										</a>
+									</li>
+								</ul>
+						</div>
+						<div class="tab_con t2_2 slide_wrap">
+							<span class="sr_only">기본과정 탭 목록</span>
+							<ul class="inner slide_inner">
+								</ul>
+						</div>
+						<div class="tab_con t2_3 slide_wrap">
+							<span class="sr_only">실무과정 탭 목록</span>
+							<ul class="inner slide_inner">
+								</ul>
+						</div>
+						<div class="tab_con t2_4 slide_wrap">
+							<span class="sr_only">보수교육 탭 목록</span>
+							<ul class="inner slide_inner">
+								<li class="board_txt slide_box">
+										<a href="/license/cmmn/crs/;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1R/R/selectDetail.do?crsId=CRSOP000000000001941" class="link" title="해당 게시물 자세히보기">
+											<div class="d-day">신청중</div>
+												<div class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+												시흥에코센터</div>
+											<h3 class="subject">
+												환경교육사
+												 3급 보수교육</h3>
+											<div class="info_txt date">신청기간 :
+												2026.12.04 10시 ~ 2026.12.10 17시</div>
+											<div class="count">
+												<span class="material-symbols-outlined icon" aria-hidden="ture">group</span> 
+												<strong>
+													17</strong> /
+												40</div>
+										</a>
+									</li>
+								<li class="board_txt slide_box">
+										<a href="/license/cmmn/crs/;LICSSESSIONID=A88FE923595F119D717D17A0E82C6968.keepwas1R/R/selectDetail.do?crsId=CRSOP000000000001940" class="link" title="해당 게시물 자세히보기">
+											<div class="d-day">신청중</div>
+												<div class="info_txt name"><i class="xi-maker icon" aria-hidden="ture"></i>
+												시흥에코센터</div>
+											<h3 class="subject">
+												환경교육사
+												 2급 보수교육</h3>
+											<div class="info_txt date">신청기간 :
+												2026.12.04 10시 ~ 2026.12.10 17시</div>
+											<div class="count">
+												<span class="material-symbols-outlined icon" aria-hidden="ture">group</span> 
+												<strong>
+													9</strong> /
+												40</div>
+										</a>
+									</li>
+								</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="state_map">
+				<div class="rows">
+					<div class="typo">
+						<h2 class="text">환경교육사 양성 현황</h2>
+						<div class="main_tit2 wht">국민에게 더 나은 환경교육 서비스를 제공하기 위해 <br />우수한 환경교육사를 양성하고 있습니다.</div>
+						<a href="javascript:void(0);" onclick="javascript:GREQ.loginChekShow('/cmmn/page/intro04/page.do');" title="소개 페이지로 이동" class="btn_more">현황 바로가기</a>
+					</div>
+					<div class="map">
+						<ul class="map_tab">
+							<li class="tab m1 current">
+										<a href="#n" class="btn">수도권</a>
+										<span class="num">
+											1,919명
+										</span>
+									</li>
+								<li class="tab m2">
+										<a href="#n" class="btn">강원권</a>
+										<span class="num">
+											180명
+										</span>
+									</li>
+								<li class="tab m3">
+										<a href="#n" class="btn">충청권</a>
+										<span class="num">
+											478명
+										</span>
+									</li>
+								<li class="tab m4">
+										<a href="#n" class="btn">영남권</a>
+										<span class="num">
+											973명
+										</span>
+									</li>
+								<li class="tab m5">
+										<a href="#n" class="btn">호남권</a>
+										<span class="num">
+											420명
+										</span>
+									</li>
+								<li class="tab m6">
+										<a href="#n" class="btn">제주권</a>
+										<span class="num">
+											110명
+										</span>
+									</li>
+								</ul>
+					</div>
+				</div>
+			</div><!-- state_map -->
+
+			<!-- footer -->
+			<div id="footer">
+				<div class="f_top">
+					<div class="rows">
+						<ul class="link_list">
+							<li class="list_txt point">
+								<a href="https://keep.go.kr/front/helper/privacyPolicy.html" title="개인정보처리방침(새 창 열림)" target="_blank" class="link">개인정보처리방침</a>
+							</li>
+							<li class="list_txt">
+								<a href="https://www.keep.go.kr/front/helper/termsOfUse.html" title="이용약관 페이지로 이동(새 창 열림)" target="_blank" class="link">이용약관</a>
+							</li>
+							<!-- <li class="list_txt"><a href="#n" title="이용안내 페이지로 이동" class="link">이용안내</a></li> -->
+						</ul>
+						<div class="family_site">
+							<a href="#n" class="list_open" title="유관기관 목록 열기">유관기관 바로가기</a>
+							<ul class="site_list">
+								<li class="list_txt">
+										<a href="https://www.keep.go.kr/edu/" title="새 창 열림" target="_blank" class="link">환경교육 단짝</a>
+									</li>
+								<li class="list_txt">
+										<a href="https://mcee.go.kr/home/web/main.do" title="새 창 열림" target="_blank" class="link">기후에너지환경부</a>
+									</li>
+								<li class="list_txt">
+										<a href="https://www.keep.go.kr/main.html" title="새 창 열림" target="_blank" class="link">국가기후에너지환경교육플랫폼</a>
+									</li>
+								</ul>
+						</div>
+					</div>
+				</div><!-- f_top -->
+				<div class="rows f_bottom">
+					<span class="sr_only">환경교육사 로고</span>
+					<ul class="f_info">
+						<li class="text">서울특별시 성동구 광나루로6길 35, 우림이비즈센터 809호 (우:04799)</li>
+						<li class="text">(구주소 : 서울특별시 성동구 성수동2가 280-21 성수동 우림 이비즈센터 809호)</li>
+						<!-- <li class="text">TEL:02-0000-0000</li> -->
+						<li class="text">E-mail:licence@keci.or.kr</li>
+						<li class="copy">Copyright © NATIONAL ENVIRONMENTAL EDUCATION CENTER. All Rights Reserved.
+						</li>
+					</ul>
+					<div class="mark_img">
+						<a href="http://www.wa.or.kr/board/list.asp?BoardID=0006" target="_black" title="새창">
+							<img class="wa" src="/license/static/common/images/www/common/wa_mark.png" alt="(사)한국장애인단체총연합회 한국정보접근성인증평가원 웹 접근성 우수사이트 인증마크(WA인증마크)" />
+						</a>
+					</div>
+				</div>
+			</div>
+			<!-- //footer -->
+
+
+			<!-- <a href="#" class="btn_top" title="TOP"><i class=""></i></a> -->
+			<div class="ct_dialog alert" id="manage_login" style="display:none;"
+				     role="dialog" aria-modal="true" aria-labelledby="manage_login_title">
+					<div class="tb">
+						<div class="inner">
+							<div class="outer" style="max-width:300px;"><!-- max-width 값 필수 -->
+								<div class="top">
+									<div class="bowl">
+										<h4 class="title" id="manage_login_title">Confirm</h4>
+										<a href="#" onclick="GREQ.loginClose()" class="p_close"><span class="sr_only">닫기</span></a>
+									</div>
+								</div>
+								<div class="ct">
+									<!-- 콘텐츠 -->
+									<p class="at_desc">로그인이 필요한 기능입니다. <br>로그인 페이지로 이동하겠습니까?</p>
+									<div class="fb_box">
+										<a href="javascript:;" onclick="GREQ.login()" class="c_btn d_green">확인</a>
+										<a href="javascript:;" onclick="GREQ.loginClose()" class="c_btn wt">취소</a>
+									</div>
+									<!-- //콘텐츠 -->
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		<form name="FormMenuParam" id="FormMenuParam" method="post" onsubmit="return false;">
+			<input type="hidden" name="_paramMenuNo" value="" />
+			<input type="hidden" name="_paramMenuName" />
+		</form>
+		<form name="FormLoginParam" id="FormLoginParam" method="get" onsubmit="return false;">
+			<input type="hidden" name="returnUrl" id="_paramReturnUrl" />
+		</form>
+	</div>
+</body>
+</html>

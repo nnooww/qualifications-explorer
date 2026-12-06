@@ -1,0 +1,62 @@
+{
+  "checked_at_kst_date": "2026-12-06",
+  "scope": "현재 서비스의 국가기술·국가전문 Q-Net 종목 코드 매핑과 출처 노트의 jmCd 링크 식별자 대조",
+  "current_service_mismatches": [],
+  "checks": {
+    "qnet_catalog_map_rows": 591,
+    "national_technical_rows": 491,
+    "national_professional_rows": 100,
+    "rows_matching_official_payload_jmcd_jmfldnm_and_db_qualification_name": 591,
+    "active_qnet_verified_institutions_jmcd_links": 180,
+    "active_qnet_verified_institutions_code_id_and_name_matches": 180,
+    "active_qualification_schedule_source_notes_with_jmcd": 0,
+    "service_generated_detail_links_use_qnet_catalog_map_code": true
+  },
+  "other_active_qnet_link": {
+    "file": "verified_institutions.json",
+    "qualification_id": "LAW2026:368",
+    "qualification_name": "빅데이터분석기사",
+    "jmCd": "1324",
+    "url": "https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=1324",
+    "assessment": "Q-Net 공식 상세 페이지가 빅데이터분석기사로 표시한다. 이 종목은 로컬 qnet_catalog_map에는 없으나 링크의 종목명은 일치한다."
+  },
+  "historical_error_already_corrected": {
+    "qualification_id": "NP:환경영향평가사",
+    "wrong_historical_url": "https://www.q-net.or.kr/crf005.do?gId=&gSite=Q&id=crf00503s02&jmCd=9696&jmInfoDivCcd=B0",
+    "jmCd": "9696",
+    "actual_qnet_qualification_id": "QN:S:9696",
+    "actual_qnet_name": "경매사(청과)",
+    "archival_snapshot_files": [
+      "audit_environmental_assessor_source_identity_correction_20261206_agent.json",
+      "audit_third_ten_national_public_2027_recheck_20261206_agent.json"
+    ],
+    "current_active_note_file": "national_secondhalf_display_notes_20261125.json",
+    "current_active_note_url": "https://www.keiti.re.kr/site/keiti/ex/board/View.do?bcIdx=39497&cbIdx=277",
+    "assessment": "과거 오류 기록 2곳에만 남은 스냅샷이며 현재 서비스 출처 노트의 오류가 아니다."
+  },
+  "official_evidence": [
+    {
+      "title": "Q-Net 국가자격 종목 목록 OpenAPI 원본",
+      "url": "http://openapi.q-net.or.kr/api/service/rest/InquiryListNationalQualifcationSVC/getList",
+      "raw_path": "raw/qnet_catalog.xml",
+      "sha256": "c82114b1e6bd2546df96a287e5cd43f576041be4536e924c5b5b749698302a67",
+      "observed": "jmcd=9696은 경매사(청과), 7931은 남성복기능사, 7932는 여성복기능사"
+    },
+    {
+      "title": "Q-Net 빅데이터분석기사 종목별 상세정보",
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=1324",
+      "observed": "종목명 빅데이터분석기사"
+    },
+    {
+      "title": "Q-Net 남성복기능사 종목별 상세정보",
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=7931",
+      "observed": "현재 종목명 남성복기능사. 기본정보 일부 옛 양복기능사 표제는 이름 변경 이전 문구다."
+    },
+    {
+      "title": "Q-Net 여성복기능사 종목별 상세정보",
+      "url": "https://www.q-net.or.kr/crf005.do?id=crf00503&jmCd=7932",
+      "observed": "현재 종목명 여성복기능사. 기본정보 일부 옛 양장기능사 표제는 이름 변경 이전 문구다."
+    }
+  ],
+  "shared_notes_database_server_and_deployment_modified": false
+}
