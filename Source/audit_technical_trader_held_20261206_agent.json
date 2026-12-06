@@ -1,0 +1,65 @@
+{
+  "checked_at_kst": "2026-12-06T13:28:45+09:00",
+  "finding": {
+    "qualification_id": "NP:기술거래사",
+    "cumulative_registrants_as_of_2025_12": 7722,
+    "cumulative_count_directly_stated": true,
+    "main_exam_date_exactly_published_in_calendar": false,
+    "main_exam_calendar_entry": [
+      "등록교육 시험",
+      "오프라인 교육 다음 주",
+      "온라인교육센터 (비대면 실시간)",
+      "추후 안내 예정"
+    ],
+    "retest_calendar_entry": [
+      "등록교육 재시험",
+      "‘26 . 11. 5.(목)",
+      "온라인교육센터 (비대면 실시간)",
+      ""
+    ],
+    "retest_is_not_first_time_exam": true,
+    "2027_registration_notice_on_latest_board_page": false,
+    "eligible_main_exam_events": 0,
+    "eligible_retest_events": 1
+  },
+  "sources": {
+    "holders": {
+      "url": "https://kttaa.or.kr/index.php?hCode=INTRO_01_05",
+      "raw_path": "raw/kttaa_technical_trader_holders_20261206_agent.html",
+      "sha256": "293cd01c5e25158542a242fed8fcedffaf82f1c3ed34c1c07625052119836026"
+    },
+    "notice": {
+      "url": "https://kttaa.or.kr/index.php?bo_idx=1&hCode=BOARD&idx=372&page=view",
+      "raw_path": "raw/kttaa_technical_trader_notice_20261206_agent.html",
+      "sha256": "a1fdf2e04ca76fbc467a063c2025587d04897309277ca49e8941011731e41983"
+    },
+    "training": {
+      "url": "https://www.kttaa.or.kr/index.php?hCode=INFO_02_03",
+      "raw_path": "raw/kttaa_technical_trader_training_20261206_agent.html",
+      "sha256": "5d65774264f5d1af502239021ac4cd017935a4575d2c36669c678f5de5a12d31"
+    },
+    "notice_list": {
+      "url": "https://kttaa.or.kr/index.php?bo_idx=1&bo_rows=&hCode=BOARD&pg=1&sfc=&sfl=&stx=",
+      "raw_path": "raw/kttaa_technical_trader_notice_list_20261206_agent.html",
+      "sha256": "b145affdf4c7344ac643b04f71b3a79f06f561f00bf89ff5f5d00f1051428f65"
+    },
+    "training_application": {
+      "url": "https://edukttaa.or.kr/index.php?hCode=TRAINING_INSERT",
+      "raw_path": "raw/kttaa_technical_trader_training_application_20261206_agent.html",
+      "sha256": "0c634bac7c631e831d1100961f2fa534e57c96c26d3eaf418126f98d8e13ffe7"
+    },
+    "calendar_hwp": {
+      "url": "https://kttaa.or.kr/NFUpload/nfupload_down.php?name=%EB%B6%99%EC%9E%845.+2026%EB%85%84+%EA%B8%B0%EC%88%A0%EA%B1%B0%EB%9E%98%EC%82%AC+%EB%93%B1%EB%A1%9D%EC%8B%A0%EC%B2%AD+%EB%B0%8F+%EA%B5%90%EC%9C%A1+%EC%9D%BC%EC%A0%95%ED%91%9C.hwp&tmp_name=1794412763_66badb3f.hwp",
+      "raw_path": "raw/kttaa_technical_trader_calendar_2026_20261206_agent.hwp",
+      "sha256": "de57a74323a0f50373bebc75e0db355f32f13e5fcb2c5a81a6f8cdab93a0ff48"
+    }
+  },
+  "derived_calendar_html": {
+    "raw_path": "raw/kttaa_technical_trader_calendar_2026_20261206_agent.html",
+    "sha256": "cca25f2019e42813248cdc44033a10b08d0a124334a15d277d0cb96d7f5e0da9",
+    "method": "hwp5html conversion of the official HWP; the HWP is the authoritative source"
+  },
+  "decision": "hold_main_exam_import_no_exact_date; retest_date_is_independently_importable",
+  "limitation": "The newest public notice list page was checked as a snapshot; trainee-specific exam details could exist behind login or in later notices.",
+  "future_date_inferred": false
+}

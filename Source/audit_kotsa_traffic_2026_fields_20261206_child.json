@@ -1,0 +1,135 @@
+{
+  "checked_at_kst": "2026-12-06T13:27:58+09:00",
+  "database_written": true,
+  "qualification_id": "NP:교통안전관리자",
+  "evidence": {
+    "official_schedule_url": "https://lic.kotsa.or.kr/board/boardFile/download/11/1469/4458.do",
+    "official_issuance_url": "https://www.data.go.kr/data/15003928/fileData.do",
+    "schedule_sha256": "98749b1a60a0aa0ffe5d99885230831dc781c12cf0b92121c7a34e232e26356c",
+    "issuance_csv_sha256": "9dd687bd0ef07af82c60ab6196385e0e5a97a86287547eaeb44f928e7e9f6d25",
+    "issuance_published_rows": 22,
+    "issuance_2002_2025_published_row_sum": {
+      "도로교통": 15217,
+      "철도교통": 34012,
+      "항공교통": 6514,
+      "항만교통": 206,
+      "삭도교통": 481
+    },
+    "issuance_2002_2025_total": 56430,
+    "issuance_interpretation": "These are qualifications issued to people who passed the exam and met requirements. The CSV does not identify unique people across years or categories.",
+    "rail_2025_after_exam_issuances": 4014,
+    "online_opening_date": "2026-09-21",
+    "walk_in_opening_date": "2026-09-22",
+    "online_cutoff_rule": "시험일 기준 7일 전 18시까지",
+    "result_rule": "시험 종료 직후 응시한 PC에서 확인 가능"
+  },
+  "event_count": 15,
+  "events": [
+    {
+      "id": "kotsa-traffic-safety-2026-dec:구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산:2026-12-20",
+      "exam_start": "2026-12-20",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-13",
+      "result_date": "2026-12-20"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:상주/제주:2026-12-20",
+      "exam_start": "2026-12-20",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-13",
+      "result_date": "2026-12-20"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:청주:2026-12-20",
+      "exam_start": "2026-12-20",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-13",
+      "result_date": "2026-12-20"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산:2026-12-21",
+      "exam_start": "2026-12-21",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-14",
+      "result_date": "2026-12-21"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:청주:2026-12-21",
+      "exam_start": "2026-12-21",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-14",
+      "result_date": "2026-12-21"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산:2026-12-22",
+      "exam_start": "2026-12-22",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-15",
+      "result_date": "2026-12-22"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:상주/제주:2026-12-22",
+      "exam_start": "2026-12-22",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-15",
+      "result_date": "2026-12-22"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:청주:2026-12-22",
+      "exam_start": "2026-12-22",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-15",
+      "result_date": "2026-12-22"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:화성:2026-12-22",
+      "exam_start": "2026-12-22",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-15",
+      "result_date": "2026-12-22"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산:2026-12-23",
+      "exam_start": "2026-12-23",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-16",
+      "result_date": "2026-12-23"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:청주:2026-12-23",
+      "exam_start": "2026-12-23",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-16",
+      "result_date": "2026-12-23"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:구로/수원/대전/대구/부산/광주/인천/춘천/전주/창원/울산:2026-12-24",
+      "exam_start": "2026-12-24",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-17",
+      "result_date": "2026-12-24"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:상주/제주:2026-12-24",
+      "exam_start": "2026-12-24",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-17",
+      "result_date": "2026-12-24"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:청주:2026-12-24",
+      "exam_start": "2026-12-24",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-17",
+      "result_date": "2026-12-24"
+    },
+    {
+      "id": "kotsa-traffic-safety-2026-dec:화성:2026-12-24",
+      "exam_start": "2026-12-24",
+      "online_start": "2026-09-21",
+      "online_end": "2026-12-17",
+      "result_date": "2026-12-24"
+    }
+  ],
+  "note": "Online dates are exact from the official schedule rule. Walk-in cutoff is seat-dependent and is not stored as an exact date. The 2025 rail issuance count is post-exam issuance evidence, not a verified unique-person total."
+}

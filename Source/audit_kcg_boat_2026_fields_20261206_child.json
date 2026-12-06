@@ -1,0 +1,294 @@
+{
+  "checked_at_kst": "2026-12-06T13:38:17+09:00",
+  "database_written": true,
+  "qualification_id": "NP:동력수상레저기구조종면허",
+  "event_count": 38,
+  "practical_count": 36,
+  "special_written_count": 2,
+  "evidence": {
+    "official_notice_url": "https://boat.kcg.go.kr/home/downloadfile.do?fname=26%EB%85%84%20%EC%A1%B0%EC%A2%85%EB%A9%B4%ED%97%88%EC%8B%9C%ED%96%89%20%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf&fid=8609",
+    "official_booking_url": "https://boat.kcg.go.kr/home/lcnsExpr/exprSchdulRcpt/exprRcpt1.do",
+    "official_written_guide_url": "https://boat.kcg.go.kr/home/lcnsExpr/lcnsExprGdnc/infoView10.do",
+    "official_acquisition_press_url": "https://www.kcg.go.kr/kcg/na/ntt/selectNttInfo.do?mi=2799&nttSn=9143",
+    "raw_sha256": {
+      "kcg_boat_license_2026_notice.pdf": "56d41005bf12750d2dfa2f6e279993bbb04c3ee996efb9467888693c01aa9439",
+      "kcg_boat_live_booking_20261206_child.html": "2878661a7590a37ec43bb8a18d42bfecdd71337f8fcb5cd958f354d6f9a6e817",
+      "kcg_boat_live_written_20261206_child.html": "99c9d0902c087742d84bfcf14de3e87f315e644d363bf0da7273ced24dfe4889",
+      "kcg_boat_acquirers_2018_press_20261206_child.html": "e4029c3b0fc49597f35df0026953aca891cba7c94b54b5baa40e642d5acf0f4e"
+    },
+    "acquisition_evidence": "해경 공식 보도자료: 2018년 신규 취득자 21,241명; 누적 1,000명 초과는 이 단년도 수치만으로 충족",
+    "registration_end_rule": "필기·실기 시험 당일 30분 전까지",
+    "paper_written_result_rule": "종이 필기시험 종료 즉시 합격 여부 발표",
+    "special_written_identification": "2026 공고는 충북(충주)·경남(합천)을 포함한 내륙 4개 시험장에서 월 1회 종이 필기시험을 실시한다고 명시",
+    "registration_start_note": "공고의 '각 시험일 2개월 전부터'는 60일 전인지 달력상 두 달 전인지 확인되지 않아 날짜로 저장하지 않음",
+    "practical_result_note": "실기 합격 발표의 정확한 날짜는 공식 안내에서 찾지 못함"
+  },
+  "events": [
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경기(여주):2026-12-06",
+      "phase": "practical",
+      "exam_start": "2026-12-06",
+      "registration_end": "2026-12-06",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경남(통영):2026-12-06",
+      "phase": "practical",
+      "exam_start": "2026-12-06",
+      "registration_end": "2026-12-06",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서울(마포):2026-12-06",
+      "phase": "practical",
+      "exam_start": "2026-12-06",
+      "registration_end": "2026-12-06",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:충남(아산):2026-12-06",
+      "phase": "practical",
+      "exam_start": "2026-12-06",
+      "registration_end": "2026-12-06",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:경남(거제):2026-12-07",
+      "phase": "practical",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:전남:2026-12-07",
+      "phase": "practical",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서부경남(합천):2026-12-07",
+      "phase": "practical",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서울(양화):2026-12-07",
+      "phase": "practical",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:충북(충주):2026-12-07",
+      "phase": "practical",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:written:일반 1급/2급 및 요트:충북(충주):2026-12-07",
+      "phase": "written",
+      "exam_start": "2026-12-07",
+      "registration_end": "2026-12-07",
+      "result_date": "2026-12-07"
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:경북:2026-12-08",
+      "phase": "practical",
+      "exam_start": "2026-12-08",
+      "registration_end": "2026-12-08",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:강원(춘천):2026-12-08",
+      "phase": "practical",
+      "exam_start": "2026-12-08",
+      "registration_end": "2026-12-08",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:부산:2026-12-09",
+      "phase": "practical",
+      "exam_start": "2026-12-09",
+      "registration_end": "2026-12-09",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경기(가평):2026-12-10",
+      "phase": "practical",
+      "exam_start": "2026-12-10",
+      "registration_end": "2026-12-10",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전남(나주):2026-12-10",
+      "phase": "practical",
+      "exam_start": "2026-12-10",
+      "registration_end": "2026-12-10",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경북(포항):2026-12-11",
+      "phase": "practical",
+      "exam_start": "2026-12-11",
+      "registration_end": "2026-12-11",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:경남(통영):2026-12-12",
+      "phase": "practical",
+      "exam_start": "2026-12-12",
+      "registration_end": "2026-12-12",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전남서부(영암):2026-12-12",
+      "phase": "practical",
+      "exam_start": "2026-12-12",
+      "registration_end": "2026-12-12",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경북(영덕):2026-12-13",
+      "phase": "practical",
+      "exam_start": "2026-12-13",
+      "registration_end": "2026-12-13",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:울산:2026-12-13",
+      "phase": "practical",
+      "exam_start": "2026-12-13",
+      "registration_end": "2026-12-13",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서울(양화):2026-12-14",
+      "phase": "practical",
+      "exam_start": "2026-12-14",
+      "registration_end": "2026-12-14",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서울(반포):2026-12-15",
+      "phase": "practical",
+      "exam_start": "2026-12-15",
+      "registration_end": "2026-12-15",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경남(마산):2026-12-16",
+      "phase": "practical",
+      "exam_start": "2026-12-16",
+      "registration_end": "2026-12-16",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경북2(안동):2026-12-16",
+      "phase": "practical",
+      "exam_start": "2026-12-16",
+      "registration_end": "2026-12-16",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전북(김제):2026-12-17",
+      "phase": "practical",
+      "exam_start": "2026-12-17",
+      "registration_end": "2026-12-17",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전남동부(여수):2026-12-18",
+      "phase": "practical",
+      "exam_start": "2026-12-18",
+      "registration_end": "2026-12-18",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:경기(시흥):2026-12-19",
+      "phase": "practical",
+      "exam_start": "2026-12-19",
+      "registration_end": "2026-12-19",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:충남(아산):2026-12-19",
+      "phase": "practical",
+      "exam_start": "2026-12-19",
+      "registration_end": "2026-12-19",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:서부경남(합천):2026-12-20",
+      "phase": "practical",
+      "exam_start": "2026-12-20",
+      "registration_end": "2026-12-20",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전남(나주):2026-12-20",
+      "phase": "practical",
+      "exam_start": "2026-12-20",
+      "registration_end": "2026-12-20",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:충남(태안):2026-12-20",
+      "phase": "practical",
+      "exam_start": "2026-12-20",
+      "registration_end": "2026-12-20",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:충북(충주):2026-12-20",
+      "phase": "practical",
+      "exam_start": "2026-12-20",
+      "registration_end": "2026-12-20",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:written:일반 1급/2급 및 요트:경남(합천):2026-12-20",
+      "phase": "written",
+      "exam_start": "2026-12-20",
+      "registration_end": "2026-12-20",
+      "result_date": "2026-12-20"
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:강원(춘천):2026-12-22",
+      "phase": "practical",
+      "exam_start": "2026-12-22",
+      "registration_end": "2026-12-22",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:전남서부(영암):2026-12-22",
+      "phase": "practical",
+      "exam_start": "2026-12-22",
+      "registration_end": "2026-12-22",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:제주:2026-12-26",
+      "phase": "practical",
+      "exam_start": "2026-12-26",
+      "registration_end": "2026-12-26",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:일반 1급/2급:부산:2026-12-27",
+      "phase": "practical",
+      "exam_start": "2026-12-27",
+      "registration_end": "2026-12-27",
+      "result_date": null
+    },
+    {
+      "id": "kcg-boat-licence-2026-dec:practical:요트:부산:2026-12-28",
+      "phase": "practical",
+      "exam_start": "2026-12-28",
+      "registration_end": "2026-12-28",
+      "result_date": null
+    }
+  ]
+}

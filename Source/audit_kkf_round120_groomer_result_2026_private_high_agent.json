@@ -1,0 +1,39 @@
+{
+  "checked_at_kst": "2026-12-06T13:39:56+09:00",
+  "qualification_id": "P:2008-0204",
+  "registration_number": "2008-0204",
+  "event_id": "kkf-groomer-applications-20261125:a629ce6249bb67b227b3",
+  "official_sources": [
+    {
+      "url": "https://www.thekkf.or.kr/m/10_etc/01_notice.php?mode=view&page=1&seq=12791",
+      "retrieval_url": "https://r.jina.ai/https://www.thekkf.or.kr/m/10_etc/01_notice.php?mode=view&page=1%26seq=12791",
+      "path": "raw/kkf_round120_groomer_result_notice_extract_20261206_private_high_agent.txt",
+      "sha256": "3057a5e4999c397747b74f22a25fe5af94640981c02275f2b85976f1a42dd274",
+      "capture_note": "Issuer notice header only; omitted the examinee table and masked personal identifiers"
+    },
+    {
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=339",
+      "path": "raw/pqi_kkf_groomer_2008_0204_20261206_private_high_agent.html",
+      "sha256": "010dddf32960a28016ca09d190f189013ed0e9dce530f5c102f444cf8fccdc8b"
+    },
+    {
+      "url": "https://www.thekkf.or.kr/new_home/05_license/test_apply.php?t=1",
+      "note": "Original KKF application list preserves the exact personal-sitting application dates"
+    }
+  ],
+  "evidence": {
+    "2025_grade3_acquirers": 3879,
+    "exam_date": "2026-12-12",
+    "result_date": "2026-12-18",
+    "result_time": "16:00 이후",
+    "application_url": "https://www.thekkf.or.kr/new_home/05_license/test_apply.php?t=1"
+  },
+  "scope": "Only the 2026-12-12 round-120 personal sitting; not the 2026-12-07 institution exam or other 2026-12-12 institution exams",
+  "imported": true,
+  "outcome": {
+    "event_id": "kkf-groomer-applications-20261125:a629ce6249bb67b227b3",
+    "previous_result_date": null,
+    "result_date": "2026-12-18",
+    "rows_changed": 1
+  }
+}
