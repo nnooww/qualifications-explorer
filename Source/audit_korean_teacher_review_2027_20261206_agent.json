@@ -1,0 +1,67 @@
+{
+  "checked_at_kst": "2026-12-06T14:57:03+09:00",
+  "qualification_id": "NP:한국어교원",
+  "official_snapshots": [
+    {
+      "raw_path": "raw/korean_teacher_review_2027_20261206_agent/notice.html",
+      "url": "https://klp.korean.go.kr/certif/inform/35632",
+      "sha256": "ff0b191a881ab3dc81e76dcb4be3f24ce068afdba6df6f515305512208ced2de",
+      "bytes": 232059,
+      "status_code": 200
+    },
+    {
+      "raw_path": "raw/korean_teacher_review_2027_20261206_agent/statistics_page.html",
+      "url": "https://klp.korean.go.kr/certif/reference/35479",
+      "sha256": "38da146cb692e4d17ea87577bae48b282933fd367766d2cecf56aec154e51a5b",
+      "bytes": 115640,
+      "status_code": 200
+    },
+    {
+      "raw_path": "raw/korean_teacher_review_2027_20261206_agent/statistics_2026_11.pdf",
+      "url": "https://klp.korean.go.kr/certif/file/download?fileNo=11069&bigCate=board&cate=reference",
+      "sha256": "7285ef32f1d51aac25e86ea4514a10b556a63904cbf5267e989a737ccba72787",
+      "bytes": 30903,
+      "status_code": 200
+    }
+  ],
+  "source_notice": {
+    "title": "2027년 한국어교원 자격 심사 일정 공고",
+    "issuer": "국립국어원",
+    "publication_date": "2026-12-04",
+    "notice_number": "국립국어원 공고 제2026-196호",
+    "scope": "개인 자격심사, 모든 한국어교원 취득 경로의 공통 시험 아님",
+    "personal_review_rounds": [
+      {
+        "round": 1,
+        "application_start": "2027-03-03",
+        "application_end": "2027-03-10",
+        "result": "2027-05-07"
+      },
+      {
+        "round": 2,
+        "application_start": "2027-08-25",
+        "application_end": "2027-09-01",
+        "result": "2027-11-05"
+      },
+      {
+        "round": 3,
+        "application_start": "2027-12-03",
+        "application_end": "2027-12-10",
+        "result": "2028-02-04"
+      }
+    ],
+    "excluded_section": "대학 등의 교육과정 및 교과목 확인: 양성기관 심사로 개인 자격과 다름"
+  },
+  "acquirer_threshold_evidence": {
+    "source": "국립국어원 한국어교원 자격 취득자 통계(2026년 11월 기준)",
+    "pdf_page": 1,
+    "cumulative_acquirers": 115909,
+    "single_2026_grade_2_acquirers": 12083,
+    "threshold_1000_met": true,
+    "interpretation": "공식 표의 누적 취득자 수 115,909명. 중복 우려와 무관하게 2026년 2급 한 등급만 12,083명."
+  },
+  "new_verified_2027_exam_dates": [],
+  "database_written": false,
+  "reason_no_exam_import": "공고는 자격 부여 서류심사 일정이며 공통 시험일을 제시하지 않음.",
+  "existing_note_file": "national_secondhalf_display_notes_20261125.json"
+}

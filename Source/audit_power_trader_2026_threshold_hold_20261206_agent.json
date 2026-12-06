@@ -1,0 +1,57 @@
+{
+  "checked_at_kst": "2026-12-06T15:01:32+09:00",
+  "qualification_id": "P:2023-002995",
+  "qualification_name": "전력거래사",
+  "registration_number": "2023-002995",
+  "existing_exam_events": 0,
+  "official_snapshots": [
+    {
+      "raw_path": "raw/power_trader_2026_threshold_20261206_agent/kpx_exam_notice.html",
+      "url": "https://www.kpx.or.kr/board.es?act=view&bid=0042&list_no=78107&mid=a10501010000&nPage=1",
+      "sha256": "5144e049366ea99346fbcc4395660e32f75d2ad1c05569a3edb8abdd3e032e2b",
+      "bytes": 70506,
+      "status_code": 200
+    },
+    {
+      "raw_path": "raw/power_trader_2026_threshold_20261206_agent/kpx_exam_plan.pdf",
+      "url": "https://www.kpx.or.kr/boardDownload.es?bid=0042&list_no=78107&seq=2",
+      "sha256": "0ffc1c7a5f3c91b590c01cb960204f931402c7c74740a7ee595c78bd7166501a",
+      "bytes": 309239,
+      "status_code": 200
+    },
+    {
+      "raw_path": "raw/power_trader_2026_threshold_20261206_agent/pqi_acquisition.html",
+      "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=104999",
+      "sha256": "419f2919191513e8dade3b824d31f8b71d9bb404242a31f2352ad62c357e8046",
+      "bytes": 53460,
+      "status_code": 200
+    }
+  ],
+  "verified_future_stage": {
+    "round": "2026년 제4회",
+    "phase": "제2차시험",
+    "registration_start": "2026-11-19",
+    "registration_end": "2026-11-22",
+    "exam_date": "2026-12-12",
+    "result_date": "2027-01-08",
+    "plan_pdf_page": 1,
+    "source": "한국전력거래소 공고 제2026-0001호"
+  },
+  "acquisition_evidence": {
+    "source": "PQI 자격취득현황, 발급기관 직접 입력",
+    "years": {
+      "2023": 94,
+      "2024": 126,
+      "2025": 68
+    },
+    "reported_sum_through_2025": 288,
+    "2026_final_acquisition_count": null,
+    "cumulative_unique_acquirers_above_1000_proven": false,
+    "limitation": "PQI 자체가 미입력 자료 가능성을 알리며 2026 최종 취득자 수는 아직 표시하지 않음"
+  },
+  "database_written": false,
+  "new_exam_events_imported": 0,
+  "decision": "사용자의 누적 취득자 1,000명 초과 기준이 입증되지 않아 새 일정 수입 보류, 기존 자격 유지",
+  "kpc_live_page_url": "https://license.kpc.or.kr/nasec/qplus/main.do?qcertiCode=KPX&qtype=qplus",
+  "kpc_live_page_access": "web search/open indexed current schedule, requests download blocked; primary KPX PDF independently confirms exam dates"
+}

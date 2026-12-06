@@ -1,0 +1,95 @@
+{
+  "checked_on_kst": "2026-12-06",
+  "edited_file": "private_high_annual_schedule_sources_20261128.json",
+  "changed_qualifications": [
+    {
+      "qualification_id": "P:2015-000456",
+      "source_path": "raw/pqi_world_coffee_2015_000456_20261206_private_high_agent.html",
+      "sha256": "dce87fd01ff22353ac06f81a6b2a6ba184c60a505dd7477c53e95c439028b963",
+      "required_phrases": [
+        "2015-000456",
+        "(주) 월드커피바리스타협회"
+      ],
+      "new_note": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=22240",
+        "label": "PQI 등록정보",
+        "kind": "provider_access_limited",
+        "status_label": "아직 확인 못함",
+        "note": "PQI에 등록된 (주) 월드커피바리스타협회 2015-000456의 다음 시험일을 아직 확인하지 못했습니다. 기존 링크의 cbaw.co.kr은 2019-001960으로 등록된 다른 자격이므로 이 자격의 일정에 적용하지 않습니다."
+      }
+    },
+    {
+      "qualification_id": "P:2018-001149",
+      "source_path": "raw/pqi_nano_abacus_2018_001149_20261206_private_high_agent.html",
+      "sha256": "f42de9d2894215974c4d1b3c7c0b5da77b3b570a59adb3aee9634b74aba7bc26",
+      "required_phrases": [
+        "2018-001149",
+        "사단법인한국나노주산암산교육협회"
+      ],
+      "new_note": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=53071",
+        "label": "PQI 등록정보",
+        "kind": "provider_access_limited",
+        "status_label": "아직 확인 못함",
+        "note": "PQI에 등록된 사단법인한국나노주산암산교육협회 2018-001149의 다음 시험일을 아직 확인하지 못했습니다. 기존 nanoedu.kr은 (주)나노암산 사이트로, 이 자격의 발급기관과 일치하지 않습니다."
+      }
+    },
+    {
+      "qualification_id": "P:2018-001151",
+      "source_path": "raw/pqi_nano_abacus_2018_001151_20261206_private_high_agent.html",
+      "sha256": "ec4f4093d394a4e2b3eaed5d2fbbac0460902e304c6717811294606e27c97258",
+      "required_phrases": [
+        "2018-001151",
+        "사단법인한국나노주산암산교육협회"
+      ],
+      "new_note": {
+        "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?searchQulId=53063",
+        "label": "PQI 등록정보",
+        "kind": "provider_access_limited",
+        "status_label": "아직 확인 못함",
+        "note": "PQI에 등록된 사단법인한국나노주산암산교육협회 2018-001151의 다음 시험일을 아직 확인하지 못했습니다. 기존 nanoedu.kr은 (주)나노암산 사이트로, 이 자격의 발급기관과 일치하지 않습니다."
+      }
+    },
+    {
+      "qualification_id": "P:2017-002251",
+      "source_path": "raw/provider_hospital_online_P_2017_002251_20261206_private_high_agent.html",
+      "sha256": "4ea6c5e68f57cc72d0667e420962b08cc795a7aafb437f628cb509830e837929",
+      "required_phrases": [
+        "2017 - 002251",
+        "한국병원코디네이터협회",
+        "온라인 시험"
+      ],
+      "new_note": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=498",
+        "label": "실버병원코디네이터 온라인 시험 안내",
+        "kind": "official_course_online_exam",
+        "status_label": "과정별 온라인 시험",
+        "note": "교육 운영기관이 등록번호 2017-002251과 발급기관 한국병원코디네이터협회를 명시하고 온라인 수강 후 온라인 시험을 안내합니다. 공개된 공통 시험일이나 합격 발표일은 없으며, 개인별 응시 가능 시점은 운영기관에서 확인해야 합니다."
+      }
+    },
+    {
+      "qualification_id": "P:2018-000166",
+      "source_path": "raw/provider_hospital_online_P_2018_000166_20261206_private_high_agent.html",
+      "sha256": "7bdc9857e73e1ea976eaa52b042bcb7c468835243eab7a0be099ce164b2b863d",
+      "required_phrases": [
+        "2018 - 000166",
+        "한국병원코디네이터협회",
+        "온라인 시험"
+      ],
+      "new_note": {
+        "url": "https://www.korea-edu.net/home/curriculum/info.php?item=546",
+        "label": "요양병원관리사 온라인 시험 안내",
+        "kind": "official_course_online_exam",
+        "status_label": "과정별 온라인 시험",
+        "note": "교육 운영기관이 등록번호 2018-000166과 발급기관 한국병원코디네이터협회를 명시하고 온라인 수강 후 온라인 시험을 안내합니다. 공개된 공통 시험일이나 합격 발표일은 없으며, 개인별 응시 가능 시점은 운영기관에서 확인해야 합니다."
+      }
+    }
+  ],
+  "excluded_other_registration": {
+    "url": "https://www.cbaw.co.kr/page/sub2_1.php",
+    "registration_number": "2019-001960",
+    "not_for": "P:2015-000456"
+  },
+  "future_exam_events_added": 0,
+  "shared_db_server_build_release_modified": false
+}

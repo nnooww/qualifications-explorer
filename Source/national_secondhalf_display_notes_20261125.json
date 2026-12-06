@@ -326,11 +326,13 @@
       "status_label": "선행 시험 일정 미공개"
     },
     "NP:한국어교원": {
-      "url": "https://klp.korean.go.kr/certif/info/detail/relNote",
+      "url": "https://klp.korean.go.kr/certif/inform/35632",
       "label": "공식 출처",
       "kind": "official_notice",
-      "note": "한국어교원은 등급과 취득 경로에 따라 자격심사를 받습니다. 양성과정 이수자가 3급을 취득하려면 한국어교육능력검정시험에 합격한 후 개인 자격심사를 거쳐야 합니다. 2027년 검정시험 날짜는 이 경로의 선행 시험이며 모든 한국어교원 자격의 시험일은 아닙니다.",
-      "status_label": "3급 양성과정 선행 시험",
+      "note": "국립국어원은 2027년 한국어교원 개인 자격심사 3회를 공고했습니다. 첫 신청은 3월 3~10일, 결과 발표는 5월 7일입니다. 이는 모든 취득 경로에 공통인 시험일이 아닙니다. 양성과정 이수자의 3급 선행 한국어교육능력검정시험은 별도 종목에서 확인하세요. 국립국어원의 2026년 11월 통계에는 누적 취득자 115,909명이 기재되어 있습니다.",
+      "status_label": "2027년 개인 자격심사 공고",
+      "acquirer_source_url": "https://klp.korean.go.kr/certif/reference/35479",
+      "acquirer_count": 115909,
       "related_qualification_id": "QN:S:9660",
       "related_qualification_label": "양성과정 이수자 3급 검정시험 보기"
     },

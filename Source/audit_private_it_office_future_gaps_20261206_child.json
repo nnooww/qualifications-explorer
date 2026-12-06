@@ -1,0 +1,132 @@
+{
+  "checked_at_kst": "2026-12-06T15:03:43+09:00",
+  "scope": "Already saved private IT/office future exam events with open registration or result fields",
+  "new_exact_exam_registration_or_result_fields": 0,
+  "sources": {
+    "kma": {
+      "url": "https://www.kma.or.kr/usrs/eduRegMgnt/eduRegInfoDetailForm.do?CRSCD=&CRSSEQ_ID=129415&mkey=36333&p_crscd=&p_crsseq_id=129415&p_ctgry_id=565&p_edutype_cd=002&p_hmpgcd=30&p_view_type=S",
+      "raw_path": "raw/kma_climate_2026_dec_20261125.html",
+      "sha256": "650c7c27542830d03ad81946ad1d2ffcd362e65ad164685165c4412c59eda7d2",
+      "required_text": [
+        "기후공시 전문가 자격 과정",
+        "2026-12-10 ~ 2026-12-11",
+        "2026-11-06 ~ 2026-12-09",
+        "기후공시전문가 자격시험",
+        "2025-007288"
+      ],
+      "snapshot_origin": "Previously saved official HTML; live page also checked in browser on 2026-12-06"
+    },
+    "csk": {
+      "url": "https://csk.or.kr/usraccept1.do",
+      "raw_path": "raw/private_it_office_gap_20261206_child/csk_cpt_registration.html",
+      "sha256": "35ee5b4823a917468dad901cc6154ad3c4b70b477fe25ea7aa4dc1e8fb2dacf4",
+      "required_text": [
+        "2612",
+        "창의프로그래밍능력평가",
+        "2026년 12월 18일",
+        "2026년 12월 22일"
+      ]
+    },
+    "kdima": {
+      "url": "https://kdima.or.kr/notice",
+      "raw_path": "raw/private_it_office_gap_20261206_child/kdima_notice_list.html",
+      "sha256": "a6cbbb87ae8dc35b21080570b3e506068cecd7e8c34a85842efa3f03eecd7864",
+      "required_text": [
+        "2027년 치과보험청구사 연간 시험 일정안내",
+        "12월 20일 시행 치과보험청구사 3급, 2급 필기, 1급 접수기간 안내"
+      ]
+    }
+  },
+  "existing_sources": {
+    "kbi": {
+      "url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualTestScheduleList",
+      "raw_path": "raw/kbi_exam_calendar_2027_20261201.json",
+      "sha256": "81e74c81766b85538388d1db14c3b694fdc9dcec56c54602673be1fe465a4e0c"
+    },
+    "topas": {
+      "url": "https://www.topasweb.com/user/subj/SubjSeqUserList.do?searchEduCategoryCd=DAAA03",
+      "raw_path": "raw/topas_online_test_20261206.html",
+      "sha256": "47eff8ac3790fb3c2d6c48b471eb7e6b273c877fb49e775d3c06d40e26c0c527"
+    }
+  },
+  "findings": {
+    "kma_course_exam": {
+      "event": {
+        "id": "kma-climate-disclosure-2026-dec:2026-12-11",
+        "qualification_id": "P:2025-007288",
+        "exam_title": "기후공시 전문가 자격 과정 2일차 시험 (해당 교육 수강자 대상)",
+        "registration_start": null,
+        "registration_end": null,
+        "exam_start": "2026-12-11",
+        "result_date": null,
+        "source_record_url": "https://www.kma.or.kr/usrs/eduRegMgnt/eduRegInfoDetailForm.do?CRSCD=&CRSSEQ_ID=129415&mkey=36333&p_crscd=&p_crsseq_id=129415&p_ctgry_id=565&p_edutype_cd=002&p_hmpgcd=30&p_view_type=S"
+      },
+      "course_application_start": "2026-11-06",
+      "course_application_end": "2026-12-09",
+      "decision": "Leave exam registration blank: official date labels are course application, not exam application."
+    },
+    "kbi_cpb_second": {
+      "event": {
+        "id": "kbi-2027-official-calendar:25:12:2027-10-23",
+        "qualification_id": "P:2018-004091",
+        "exam_title": "2027년 제10회 2차 프라이빗뱅커 2차 실무교육",
+        "registration_start": null,
+        "registration_end": null,
+        "exam_start": "2027-10-23",
+        "result_date": "2027-11-12",
+        "source_record_url": "https://www.kbi.or.kr/platformWeb/Qual.do?cmd=openPage&pageName=qualInfo&p_iQlfn=25&p_dYy=2027&p_qNum=12"
+      },
+      "official_registration_raw": "~",
+      "decision": "Leave registration blank: issuer 2027 calendar has no period for second-stage training."
+    },
+    "csk_cpt": {
+      "events": [
+        {
+          "id": "csk-cpt-2026-december-registration:2026-12-18",
+          "qualification_id": "P:2014-2181",
+          "exam_title": "2612회 창의프로그래밍능력평가 (13:50~15:50)",
+          "registration_start": "2026-12-04",
+          "registration_end": "2026-12-08",
+          "exam_start": "2026-12-18",
+          "result_date": null,
+          "source_record_url": "https://csk.or.kr/usraccept1.do"
+        },
+        {
+          "id": "csk-cpt-2026-december-registration:2026-12-22",
+          "qualification_id": "P:2014-2181",
+          "exam_title": "2612회 창의프로그래밍능력평가 (08:00~08:40)",
+          "registration_start": "2026-12-04",
+          "registration_end": "2026-12-10",
+          "exam_start": "2026-12-22",
+          "result_date": null,
+          "source_record_url": "https://csk.or.kr/usraccept1.do"
+        }
+      ],
+      "decision": "Registration and exam are saved; issuer registration page has no exact result announcement day."
+    },
+    "topas": {
+      "future_events_missing_result": 35,
+      "decision": "Live test listing has registration and exam fields, but no result day; other official result channel not verified."
+    },
+    "kdima_practical": {
+      "event": {
+        "id": "kdima-dental-2026-winter:2027-01-17:2급:practical",
+        "qualification_id": "P:2015-006363",
+        "exam_title": "치과보험청구사 2급 실기",
+        "registration_start": null,
+        "registration_end": null,
+        "exam_start": "2027-01-17",
+        "result_date": null,
+        "source_record_url": "https://kdima.or.kr/bbs/board.php?bo_table=notice&wr_id=1571"
+      },
+      "decision": "2027-01-17 practical application/result dates not found in current notice-list snapshot; do not derive from earlier rounds."
+    }
+  },
+  "already_audited_without_published_exact_result_day": [
+    "AICE 2027 (28 events)",
+    "KSTQB 2026–2027 (15 events)",
+    "치과보험청구사 2026-12-20 written (3 events)",
+    "앱창의개발능력 ADT 2026-12-19 expert (1 event)"
+  ],
+  "shared_database_modified": false
+}
