@@ -118,6 +118,7 @@ body.detail-open { overflow: hidden; }
 .tag:last-child { border-right: 0; }
 .tag.technical, .tag.professional, .tag.certification { color: var(--accent-dark); font-weight: 800; }
 .tag.private { color: #606a72; font-weight: 800; }
+.tag.registration-open { color: #35694f; font-weight: 800; }
 .tag.review { color: #855b29; }
 .result-name { display: block; margin: 6px 0; color: #252b30; font-size: 1.17rem; line-height: 1.3; font-weight: 750; letter-spacing: -.055em; overflow-wrap: anywhere; }
 .result-sub, .result-alias { display: block; margin-top: 3px; color: #737d84; font-size: .76rem; overflow-wrap: anywhere; }

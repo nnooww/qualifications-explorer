@@ -26,7 +26,7 @@ const state = {
 };
 
 const countFormat = new Intl.NumberFormat('ko-KR');
-const validFamilies = new Set(['national_technical', 'national_professional', 'public_certification', 'private']);
+const validFamilies = new Set(['national_technical', 'national_professional', 'public_certification', 'private', 'registration_open']);
 
 function updateFamilyTabs() {
   refs.familyTabs.querySelectorAll('[data-family]').forEach((tab) => {
@@ -355,15 +355,21 @@ function resultMarkup(item) {
     : '공식 공고 추가 확인 필요';
   const nextExamTitle = hasNextExam && !preliminaryWindow && item.next_exam_title
     ? `<span class="result-date-scope">${escapeHtml(item.next_exam_title)}</span>` : '';
+  const openRegistration = refs.family.value === 'registration_open' ? item.open_registration : null;
+  const openExamLabel = openRegistration?.phase && openRegistration.phase !== 'unspecified'
+    ? `${phaseLabel(openRegistration.phase)} 시험일` : '시험일';
+  const registrationSide = openRegistration
+    ? `<span class="result-date-label">접수 마감</span><span class="result-date">${escapeHtml(dateText(openRegistration.registration_end))}</span><span class="result-date-note">접수 ${escapeHtml(compactCardDateRange(openRegistration.registration_start, openRegistration.registration_end))}</span>${openRegistration.exam_start ? `<span class="result-date-scope">${escapeHtml(openExamLabel)} ${escapeHtml(dateText(openRegistration.exam_start))}</span>` : ''}`
+    : '';
   return `<button type="button" class="result-card" data-id="${escapeMarkup(item.id)}">
     <span class="result-main">
-      <span class="result-eyebrow"><span class="tag ${familyClass}">${familyName}</span>${categoryTag}${fieldTag}${ministryTag}</span>
+      <span class="result-eyebrow"><span class="tag ${familyClass}">${familyName}</span>${openRegistration ? '<span class="tag registration-open">접수 중</span>' : ''}${categoryTag}${fieldTag}${ministryTag}</span>
       <span class="result-name">${escapeHtml(item.name)}</span>
       ${alias}
       ${managingBody}
       ${liveHint}
     </span>
-    <span class="result-side"><span class="result-date-label">${nextLabel}${nextPhase}</span><span class="result-date${hasNextExam ? '' : ' unknown'}">${escapeHtml(nextDate)}</span>${noDateNote ? `<span class="result-date-note">${escapeHtml(noDateNote)}</span>` : ''}${nextExamTitle}</span>
+    <span class="result-side">${registrationSide || `<span class="result-date-label">${nextLabel}${nextPhase}</span><span class="result-date${hasNextExam ? '' : ' unknown'}">${escapeHtml(nextDate)}</span>${noDateNote ? `<span class="result-date-note">${escapeHtml(noDateNote)}</span>` : ''}${nextExamTitle}`}</span>
   </button>`;
 }
 
@@ -391,7 +397,11 @@ async function loadQualifications() {
   refs.results.innerHTML = '<div class="detail-loading">자료를 불러오는 중입니다.</div>';
   const params = new URLSearchParams({ page: state.qualificationPage, limit: 15 });
   const search = refs.search.value.trim();
-  refs.sortNote.hidden = Boolean(search);
+  const openTab = refs.family.value === 'registration_open';
+  refs.sortNote.textContent = openTab
+    ? '한국 시간과 저장된 공식 일정 기준입니다. 응시 자격, 마감 시각, 변경 사항은 공식 출처에서 확인하세요.'
+    : '접수, 시험, 발표일이 공개된 자격부터 표시합니다.';
+  refs.sortNote.hidden = Boolean(search) && !openTab;
   if (search) params.set('q', search);
   if (refs.family.value) params.set('family', refs.family.value);
   try {
@@ -404,11 +414,15 @@ async function loadQualifications() {
       return loadQualifications();
     }
     state.qualificationItems = new Map(data.items.map((item) => [item.id, item]));
-    refs.resultsCount.textContent = search || refs.family.value
-      ? `검색 결과 ${countFormat.format(data.total)}건` : '전체 자격 목록';
+    refs.resultsCount.textContent = openTab && !search
+      ? `오늘 신청 가능 ${countFormat.format(data.total)}건`
+      : search || refs.family.value ? `검색 결과 ${countFormat.format(data.total)}건` : '전체 자격 목록';
     refs.results.innerHTML = data.items.length
       ? data.items.map(resultMarkup).join('')
-      : emptyMarkup('검색 결과가 없습니다.', '다른 이름이나 줄임말로 검색해 보세요.');
+      : openTab
+        ? emptyMarkup(search ? '접수 중인 자격에서 검색 결과가 없습니다.' : '오늘 접수 가능한 자격이 없습니다.',
+          search ? '다른 이름이나 줄임말로 검색해 보세요.' : '새 접수 일정은 공식 공고에서 확인해 주세요.')
+        : emptyMarkup('검색 결과가 없습니다.', '다른 이름이나 줄임말로 검색해 보세요.');
     updatePagination(data.total, data.page, data.limit, refs.prev, refs.next, refs.pageLabel);
     if (state.focusResultsAfterLoad) {
       refs.resultsCount.scrollIntoView({ block: 'start' });

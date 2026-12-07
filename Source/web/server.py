@@ -114,7 +114,8 @@ PQI_DETAIL_LINKS = json.loads((ROOT / "pqi_detail_links.json").read_text(encodin
 PQI_DETAIL_IDS = PQI_DETAIL_LINKS["by_qualification"]
 PQI_DETAIL_URL_TEMPLATE = PQI_DETAIL_LINKS["url_template"]
 KST = timezone(timedelta(hours=9))
-FAMILIES = {"private", "national_technical", "national_professional", "public_certification"}
+FAMILIES = {"private", "national_technical", "national_professional", "public_certification",
+            "registration_open"}
 
 # Keep representative, fully sourced records visible before the date-sorted catalog.
 # IDs are used instead of names so a renamed qualification does not move silently.
@@ -687,6 +688,94 @@ def enrich_qualification_items(connection: sqlite3.Connection, items: list[dict]
     return items
 
 
+def open_registration_qualifications(connection: sqlite3.Connection, search: str,
+                                     page: int, limit: int) -> dict:
+    """Browse stored official exam sittings whose application window includes today.
+
+    One qualification can have several open grades or rounds. The card shows the
+    sitting with the nearest application deadline; its detail still shows all
+    stored sittings. Dates are interpreted in Korea Standard Time by date_today.
+    """
+    today = date_today()
+    website_column = (
+        "q.website" if any(row[1] == "website" for row in connection.execute(
+            "PRAGMA table_info(qualification)")) else "NULL AS website"
+    )
+    rows = connection.execute(f"""
+        WITH open_sittings AS (
+            SELECT e.qualification_id, e.registration_start, e.registration_end,
+                   e.exam_start, e.exam_end, e.phase,
+                   COALESCE(NULLIF(e.source_record_url, ''), event_source.source_url)
+                       AS registration_source_url,
+                   ROW_NUMBER() OVER (
+                       PARTITION BY e.qualification_id
+                       ORDER BY e.registration_end, e.exam_start, e.id
+                   ) AS sitting_rank
+            FROM exam_event e
+            JOIN source_dataset event_source ON event_source.id=e.source_id
+            WHERE e.qualification_id IS NOT NULL
+              -- These sittings are tied to particular schools or academies;
+              -- a listed date does not establish general public registration.
+              AND e.source_id<>'topas-online-test-live-20261206'
+              AND e.source_id<>'ncook-cafe-barista-dec2026-private-high-agent'
+              AND e.source_id<>'kbia-cafe-2026-p1'
+              AND e.source_id NOT LIKE 'cbaw-coffee-future-20261206-%'
+              AND COALESCE(e.exam_title, '') NOT LIKE '%접수%예정%'
+              AND COALESCE(e.exam_title, '') NOT LIKE '%응시 가능 여부 확인%'
+              AND COALESCE(e.exam_title, '') NOT LIKE '%해당 기관%'
+              AND COALESCE(e.exam_title, '') NOT LIKE '%해당기관%'
+              AND COALESCE(e.exam_title, '') NOT LIKE '%소속자만%'
+              AND e.registration_start<=? AND e.registration_end>=?
+              AND e.registration_start<=e.registration_end
+              AND e.exam_start IS NOT NULL
+              AND COALESCE(e.exam_end, e.exam_start)>=?
+              AND (e.exam_end IS NULL OR e.exam_end>=e.exam_start)
+              AND (e.result_date IS NULL OR e.result_date>=e.exam_start)
+              AND COALESCE(e.schedule_year_basis, '')<>'official_preannouncement_window'
+              AND NOT (e.source_id='qnet-2027-professional-preannouncement'
+                       AND e.phase_raw='종목별 분산 시행기간')
+        )
+        SELECT q.id, q.name, q.family, q.grade, q.managing_body, q.ministry,
+               q.status, {website_column}, q.registered_on, s.source_url,
+               1 AS has_schedule,
+               o.registration_start AS open_registration_start,
+               o.registration_end AS open_registration_end,
+               o.exam_start AS open_exam_start,
+               o.exam_end AS open_exam_end,
+               o.phase AS open_phase,
+               o.registration_source_url AS open_source_url
+        FROM open_sittings o
+        JOIN qualification q ON q.id=o.qualification_id
+        JOIN source_dataset s ON s.id=q.source_id
+        WHERE o.sitting_rank=1 AND {visible_qualification_sql(connection)}
+        ORDER BY o.registration_end, o.exam_start, q.name COLLATE NOCASE, q.id
+    """, (today, today, today)).fetchall()
+    matches = {match["id"]: match for match in search_matches(connection, search)
+               } if search else {}
+    if search:
+        rows = [row for row in rows if row["id"] in matches]
+    total = len(rows)
+    selected = rows[(page - 1) * limit:page * limit]
+    items = []
+    for row in selected:
+        item = dict(row)
+        item["open_registration"] = {
+            "registration_start": item.pop("open_registration_start"),
+            "registration_end": item.pop("open_registration_end"),
+            "exam_start": item.pop("open_exam_start"),
+            "exam_end": item.pop("open_exam_end"),
+            "phase": item.pop("open_phase"),
+            "source_url": item.pop("open_source_url"),
+        }
+        item["has_schedule"] = True
+        if search:
+            item["matched_alias"] = matches[item["id"]]["matched_alias"]
+            item["matched_alias_kind"] = matches[item["id"]]["matched_alias_kind"]
+        items.append(item)
+    return {"items": enrich_qualification_items(connection, items),
+            "total": total, "page": page, "limit": limit, "as_of_date": today}
+
+
 def qualifications(connection: sqlite3.Connection, query: dict[str, list[str]]) -> dict:
     family = param(query, "family", "all") or "all"
     if family != "all" and family not in FAMILIES:
@@ -694,6 +783,8 @@ def qualifications(connection: sqlite3.Connection, query: dict[str, list[str]]) 
     search = param(query, "q")[:120]
     page = integer_param(query, "page", 1, 100_000)
     limit = integer_param(query, "limit", 20, 50)
+    if family == "registration_open":
+        return open_registration_qualifications(connection, search, page, limit)
     website_column = (
         "q.website" if any(row[1] == "website" for row in connection.execute(
             "PRAGMA table_info(qualification)")) else "NULL AS website"
