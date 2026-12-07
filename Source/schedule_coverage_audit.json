@@ -1,5 +1,5 @@
 {
-  "as_of_kst": "2026-12-06T18:28:37+09:00",
+  "as_of_kst": "2026-12-07T10:03:02+09:00",
   "meaning": "saved_future_exam counts published individual future exam days, not preliminary multi-day windows. preliminary_window_only is a subset of without_saved_future_exam; without_future_exam_or_window is the remainder. Q-Net live API may supply additional dates on search. Visible registrations are not a completion denominator because a fixed future date may be unpublished or unavailable.",
   "visible_qualifications": 69171,
   "visible_certification_exams": 15,
@@ -7,16 +7,16 @@
   "by_source_scope": {
     "national_non_qnet": {
       "visible": 232,
-      "saved_future_exam": 112,
-      "without_saved_future_exam": 120,
-      "without_future_exam_or_window": 119,
+      "saved_future_exam": 111,
+      "without_saved_future_exam": 121,
+      "without_future_exam_or_window": 120,
       "preliminary_window_only": 1
     },
     "private": {
       "visible": 68349,
-      "without_saved_future_exam": 68012,
-      "without_future_exam_or_window": 68012,
-      "saved_future_exam": 337
+      "without_saved_future_exam": 68019,
+      "without_future_exam_or_window": 68019,
+      "saved_future_exam": 330
     },
     "public_certification": {
       "visible": 15,
@@ -808,6 +808,13 @@
       "name": "환경영향평가사",
       "family": "national_professional",
       "managing_body": "한국환경산업기술원",
+      "preliminary_window_only": false
+    },
+    {
+      "id": "NP:환경측정분석사",
+      "name": "환경측정분석사",
+      "family": "national_professional",
+      "managing_body": "국립환경인재개발원",
       "preliminary_window_only": false
     },
     {

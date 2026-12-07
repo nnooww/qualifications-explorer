@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import gzip
 import hashlib
 import json
 import shutil
@@ -77,6 +78,12 @@ def validate_catalog(path: Path) -> dict:
 
 
 def required_files() -> dict[Path, Path]:
+    private_grade_report = json.loads(
+        (ROOT / "audit_private_grade_lower_bounds_20261207.json").read_text(encoding="utf-8")
+    )
+    private_grade_raw = {
+        ROOT / entry["raw_path"] for entry in private_grade_report["entries"]
+    }
     roots = {
         ROOT / "law_fields_2026.json",
         ROOT / "pqi_detail_links.json",
@@ -92,6 +99,8 @@ def required_files() -> dict[Path, Path]:
     }
     others = {
         ROOT / "requirements-runtime.txt", ROOT / "README.md", ROOT / "RELEASE.md",
+        ROOT / "audit_private_grade_lower_bounds_20261207.json",
+        *private_grade_raw,
         ROOT / "schedule_coverage_audit.json",
         ROOT / "audit_schedule_explanations_20261125.json",
         ROOT / "audit_pqi_detail_links.json",
@@ -629,6 +638,9 @@ def validate_audits(catalog_counts: dict) -> None:
     ))
     quality = json.loads((ROOT / "quality_issues.json").read_text(encoding="utf-8"))
     pqi_links = json.loads((ROOT / "audit_pqi_detail_links.json").read_text(encoding="utf-8"))
+    private_grades = json.loads(
+        (ROOT / "audit_private_grade_lower_bounds_20261207.json").read_text(encoding="utf-8")
+    )
     for filename, report, time_field in (
         ("schedule_coverage_audit.json", coverage, "as_of_kst"),
         ("audit_schedule_explanations_20261125.json", explanations, "as_of_kst"),
@@ -648,6 +660,24 @@ def validate_audits(catalog_counts: dict) -> None:
             or pqi_links.get("output_sha256") != sha256(ROOT / "pqi_detail_links.json")
             or pqi_links.get("snapshot_sha256") != server.PQI_DETAIL_LINKS["snapshot_sha256"]):
         raise ValueError("PQI direct-link audit no longer matches the catalog or link map")
+    entries = private_grades.get("entries", [])
+    if not private_grades.get("applied") or private_grades.get("candidate_count") != len(entries):
+        raise ValueError("Private grade lower-bound audit was not applied")
+    with closing(sqlite3.connect(ROOT / "catalog.sqlite3")) as connection:
+        for entry in entries:
+            saved = connection.execute(
+                "SELECT lower_bound_count,period_end_year,source_url,source_sha256,verdict "
+                "FROM qualification_acquisition_evidence WHERE qualification_id=?",
+                (entry["qualification_id"],),
+            ).fetchone()
+            if saved != (
+                entry["lower_bound_count"], entry["period_end_year"],
+                entry["source_url"], entry["source_sha256"], "over_1000_verified",
+            ):
+                raise ValueError(f"Private acquisition proof changed: {entry['qualification_id']}")
+            raw = gzip.decompress((ROOT / entry["raw_path"]).read_bytes())
+            if hashlib.sha256(raw).hexdigest() != entry["source_sha256"]:
+                raise ValueError(f"Private PQI snapshot changed: {entry['qualification_id']}")
 
 
 def build() -> tuple[Path, Path]:

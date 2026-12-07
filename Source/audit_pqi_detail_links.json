@@ -1,8 +1,8 @@
 {
-  "checked_at_kst": "2026-12-06T00:08:38+09:00",
-  "snapshot_path": "raw/pqi_current_20261206.json",
-  "snapshot_sha256": "e5c44396c7ca9f0be4f61be0bfc958f2fddeba80642d0c8b07696c71ba51f67a",
-  "snapshot_retrieved_at_kst": "2026-12-06T00:07:52+09:00",
+  "checked_at_kst": "2026-12-07T10:02:53+09:00",
+  "snapshot_path": "raw/pqi_current_20261207.json",
+  "snapshot_sha256": "210ad5b338a2656b5cccf5002f204c0868f9f9f1b854bf5806308341a4fdad7c",
+  "snapshot_retrieved_at_kst": "2026-12-07T10:02:18+09:00",
   "current_registrations": 68349,
   "unique_detail_ids": 68349,
   "database_identity_mismatches": 0,
@@ -14,7 +14,7 @@
       "detail_id": "1",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=1",
       "http_status": 200,
-      "response_sha256": "d449ef32c2ee231144bb43d4d198d6e561c9ae10c2bde3198b4228d73c1157c0",
+      "response_sha256": "f167de399e14d537aff9cc46488e81ad9028f3d57d545f16c7c4d25e31c81803",
       "registration_and_name_visible": true
     },
     {
@@ -23,7 +23,7 @@
       "detail_id": "48063",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=48063",
       "http_status": 200,
-      "response_sha256": "d0481ce6c7082fa40b983a6e44d32d35777a171fe03a7a64f959866fa8657b4b",
+      "response_sha256": "a613d33da59e0b1f6ece3d436c4c0622b62807abe14321d4761994214def972f",
       "registration_and_name_visible": true
     },
     {
@@ -32,7 +32,7 @@
       "detail_id": "85947",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=85947",
       "http_status": 200,
-      "response_sha256": "1867d08b6d25cebe2ff7a699332181fa1a2e9df0e55782443ab476456e52a01e",
+      "response_sha256": "e6e115966dea6a51a3364956e8cc2e54cce6066efb1d8732a6de382c063993ae",
       "registration_and_name_visible": true
     },
     {
@@ -41,7 +41,7 @@
       "detail_id": "115777",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=115777",
       "http_status": 200,
-      "response_sha256": "1224c85e1516f10e4ec5782bfc6afdf747ff41815d10440cb4fd1f1871cfce39",
+      "response_sha256": "2fd8c4a6a4ee25488e8f279b813784b87b2715400bcef18b04eac880cf0937aa",
       "registration_and_name_visible": true
     },
     {
@@ -50,9 +50,9 @@
       "detail_id": "147802",
       "url": "https://www.pqi.or.kr/inf/qul/infQulBasDetail.do?qulId=147802",
       "http_status": 200,
-      "response_sha256": "e11b02e721876c400dc9763d5f5276c474090fbc981c84a7e72a325f61e07a67",
+      "response_sha256": "7dbab8bddc2cde61938a4243fe2f7ec48e04ae8e9bcd312a3ecab8a95a636c72",
       "registration_and_name_visible": true
     }
   ],
-  "output_sha256": "f8993bd9121938c9470f499e09e7e0930f45251d09d2151c58b3021d742ac8de"
+  "output_sha256": "8b2ccdc7bef46822a0003cea3dc07ae4cf9152702e6daa4e2f1be315effdd438"
 }
