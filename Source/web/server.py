@@ -692,9 +692,10 @@ def open_registration_qualifications(connection: sqlite3.Connection, search: str
                                      page: int, limit: int) -> dict:
     """Browse stored official exam sittings whose application window includes today.
 
-    One qualification can have several open grades or rounds. The card shows the
-    sitting with the nearest application deadline; its detail still shows all
-    stored sittings. Dates are interpreted in Korea Standard Time by date_today.
+    One qualification can have several open grades or rounds. The card shows
+    the most recently opened sitting whose deadline has not arrived today,
+    when available. Today-deadline sittings follow all others. Its detail
+    still shows all stored sittings. Dates use Korea Standard Time.
     """
     today = date_today()
     website_column = (
@@ -709,7 +710,9 @@ def open_registration_qualifications(connection: sqlite3.Connection, search: str
                        AS registration_source_url,
                    ROW_NUMBER() OVER (
                        PARTITION BY e.qualification_id
-                       ORDER BY e.registration_end, e.exam_start, e.id
+                       ORDER BY CASE WHEN e.registration_end=? THEN 1 ELSE 0 END,
+                                e.registration_start DESC, e.registration_end,
+                                e.exam_start, e.id
                    ) AS sitting_rank
             FROM exam_event e
             JOIN source_dataset event_source ON event_source.id=e.source_id
@@ -748,8 +751,10 @@ def open_registration_qualifications(connection: sqlite3.Connection, search: str
         JOIN qualification q ON q.id=o.qualification_id
         JOIN source_dataset s ON s.id=q.source_id
         WHERE o.sitting_rank=1 AND {visible_qualification_sql(connection)}
-        ORDER BY o.registration_end, o.exam_start, q.name COLLATE NOCASE, q.id
-    """, (today, today, today)).fetchall()
+        ORDER BY CASE WHEN o.registration_end=? THEN 1 ELSE 0 END,
+                 o.registration_start DESC, o.registration_end,
+                 o.exam_start, q.name COLLATE NOCASE, q.id
+    """, (today, today, today, today, today)).fetchall()
     matches = {match["id"]: match for match in search_matches(connection, search)
                } if search else {}
     if search:

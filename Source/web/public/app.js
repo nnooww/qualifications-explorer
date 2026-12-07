@@ -359,7 +359,7 @@ function resultMarkup(item) {
   const openExamLabel = openRegistration?.phase && openRegistration.phase !== 'unspecified'
     ? `${phaseLabel(openRegistration.phase)} 시험일` : '시험일';
   const registrationSide = openRegistration
-    ? `<span class="result-date-label">접수 마감</span><span class="result-date">${escapeHtml(dateText(openRegistration.registration_end))}</span><span class="result-date-note">접수 ${escapeHtml(compactCardDateRange(openRegistration.registration_start, openRegistration.registration_end))}</span>${openRegistration.exam_start ? `<span class="result-date-scope">${escapeHtml(openExamLabel)} ${escapeHtml(dateText(openRegistration.exam_start))}</span>` : ''}`
+    ? `<span class="result-date-label">접수 마감일</span><span class="result-date">${escapeHtml(dateText(openRegistration.registration_end))}</span><span class="result-date-note">접수 ${escapeHtml(compactCardDateRange(openRegistration.registration_start, openRegistration.registration_end))}</span>${openRegistration.exam_start ? `<span class="result-date-scope">${escapeHtml(openExamLabel)} ${escapeHtml(dateText(openRegistration.exam_start))}</span>` : ''}`
     : '';
   return `<button type="button" class="result-card" data-id="${escapeMarkup(item.id)}">
     <span class="result-main">
@@ -399,7 +399,7 @@ async function loadQualifications() {
   const search = refs.search.value.trim();
   const openTab = refs.family.value === 'registration_open';
   refs.sortNote.textContent = openTab
-    ? '한국 시간과 저장된 공식 일정 기준입니다. 응시 자격, 마감 시각, 변경 사항은 공식 출처에서 확인하세요.'
+    ? '한국 시간 기준, 저장된 공식 일정의 최근 접수 시작 순입니다. 오늘 마감은 맨 뒤이며 응시 자격과 마감 시각은 공식 출처에서 확인하세요.'
     : '접수, 시험, 발표일이 공개된 자격부터 표시합니다.';
   refs.sortNote.hidden = Boolean(search) && !openTab;
   if (search) params.set('q', search);

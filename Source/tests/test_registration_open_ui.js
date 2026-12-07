@@ -31,14 +31,16 @@ const item = {
 const openCard = context.renderCard(item);
 assert.match(openCard, /국가기술자격/);
 assert.match(openCard, /접수 중/);
-assert.match(openCard, /접수 마감/);
+assert.match(openCard, /<span class="result-date-label">접수 마감일<\/span>/);
 assert.match(openCard, /2026\.12\.07/);
 assert.match(openCard, /접수 2026\.12\.01 ~ 12\.07/);
 assert.match(openCard, /필기 시험일 2027\.01\.10/);
 
 family.value = 'national_technical';
 const ordinaryCard = context.renderCard(item);
-assert.doesNotMatch(ordinaryCard, /접수 중|접수 마감/);
+assert.doesNotMatch(ordinaryCard, /접수 중|접수 마감일/);
 assert.match(ordinaryCard, /다음 시험 기간/);
+assert.match(script, /최근 접수 시작 순/);
+assert.match(script, /오늘 마감은 맨 뒤/);
 
 console.log('Registration open tab/card UI: 2 rendering cases passed');

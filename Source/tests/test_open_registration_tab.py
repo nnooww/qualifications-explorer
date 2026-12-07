@@ -123,7 +123,7 @@ class OpenRegistrationTabTests(unittest.TestCase):
         with patch.object(server, "date_today", return_value=day):
             return server.qualifications(self.connection, params)
 
-    def test_inclusive_boundaries_dedup_and_deadline_order(self) -> None:
+    def test_inclusive_boundaries_and_representative_sitting(self) -> None:
         first = self.browse("2026-12-07")
         self.assertEqual(first["as_of_date"], "2026-12-07")
         self.assertEqual(first["total"], 2)
@@ -131,19 +131,41 @@ class OpenRegistrationTabTests(unittest.TestCase):
                          ["NT:open-a", "NT:open-b"])
         self.assertEqual(first["items"][0]["open_registration"], {
             "registration_start": "2026-12-07",
-            "registration_end": "2026-12-07",
-            "exam_start": "2026-12-10",
+            "registration_end": "2026-12-08",
+            "exam_start": "2026-12-11",
             "exam_end": None,
             "phase": "written",
             "source_url": "https://example.org/sitting",
         })
         second = self.browse("2026-12-08")
         self.assertEqual(second["total"], 2)
-        self.assertEqual(second["items"][0]["open_registration"]["registration_end"],
-                         "2026-12-08")
+        self.assertEqual([item["id"] for item in second["items"]],
+                         ["NT:open-b", "NT:open-a"])
         self.assertEqual([item["id"] for item in self.browse("2026-12-09")["items"]],
                          ["NT:open-b"])
         self.assertEqual(self.browse("2026-12-10")["total"], 0)
+
+    def test_newly_opened_first_and_today_deadline_last(self) -> None:
+        self.connection.executemany(
+            "INSERT INTO qualification (id,name,family,status,source_id) "
+            "VALUES (?,?,?,?,?)",
+            [("NT:newer", "어제 열린 자격", "national_technical", "시행중", "official"),
+             ("NT:today-only", "오늘 마감 자격", "national_technical", "시행중", "official")],
+        )
+        self.connection.executemany("""
+            INSERT INTO exam_event (
+                id, qualification_id, source_id, registration_start,
+                registration_end, exam_start, phase
+            ) VALUES (?, ?, 'official', ?, ?, '2026-12-20', 'written')
+        """, [("newer", "NT:newer", "2026-12-06", "2026-12-12"),
+              ("today-only", "NT:today-only", "2026-12-07", "2026-12-07")])
+        items = self.browse("2026-12-07")["items"]
+        self.assertEqual([item["id"] for item in items],
+                         ["NT:open-a", "NT:newer", "NT:open-b", "NT:today-only"])
+        self.assertEqual(items[0]["open_registration"]["registration_end"],
+                         "2026-12-08")
+        self.assertEqual(items[-1]["open_registration"]["registration_end"],
+                         "2026-12-07")
 
     def test_search_filters_before_total_and_pagination(self) -> None:
         matches = [
