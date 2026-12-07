@@ -7,7 +7,6 @@ const refs = {
   quickSearch: $('.quick-search'),
   familyTabs: $('.category-tabs'),
   results: $('#results'), resultsCount: $('#results-count'),
-  sortNote: $('#sort-note'),
   prev: $('#page-prev'), next: $('#page-next'), pageLabel: $('#page-label'),
   backdrop: $('#detail-backdrop'), detailPanel: $('#detail-panel'),
   detailClose: $('#detail-close'), detailContent: $('#detail-content'),
@@ -398,10 +397,6 @@ async function loadQualifications() {
   const params = new URLSearchParams({ page: state.qualificationPage, limit: 15 });
   const search = refs.search.value.trim();
   const openTab = refs.family.value === 'registration_open';
-  refs.sortNote.textContent = openTab
-    ? '한국 시간 기준, 저장된 공식 일정의 최근 접수 시작 순입니다. 오늘 마감은 맨 뒤이며 응시 자격과 마감 시각은 공식 출처에서 확인하세요.'
-    : '접수, 시험, 발표일이 공개된 자격부터 표시합니다.';
-  refs.sortNote.hidden = Boolean(search) && !openTab;
   if (search) params.set('q', search);
   if (refs.family.value) params.set('family', refs.family.value);
   try {

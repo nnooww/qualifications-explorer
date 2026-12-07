@@ -40,7 +40,7 @@ family.value = 'national_technical';
 const ordinaryCard = context.renderCard(item);
 assert.doesNotMatch(ordinaryCard, /접수 중|접수 마감일/);
 assert.match(ordinaryCard, /다음 시험 기간/);
-assert.match(script, /최근 접수 시작 순/);
-assert.match(script, /오늘 마감은 맨 뒤/);
+assert.doesNotMatch(html, /id="sort-note"/);
+assert.doesNotMatch(script, /refs\.sortNote/);
 
 console.log('Registration open tab/card UI: 2 rendering cases passed');
